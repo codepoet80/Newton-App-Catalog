@@ -140,3 +140,20 @@ to say something other than the entry's description. An empty `new` shows the
 latest additions from `additions.json`. The full list with filters is at
 `#/browse`; the home page's search and category links open it filtered
 (`#/browse?q=chess`, `#/browse?category=games`).
+
+## Deploying
+
+The site is `site/`: static files, no server code, no build step. On the web
+server:
+
+```sh
+git clone https://github.com/codepoet80/Newton-App-Catalog.git
+# serve Newton-App-Catalog/site/ as the web root (or any path under it)
+git -C Newton-App-Catalog pull   # to update
+```
+
+Downloads come from the storage container in `site/config.json`, so the
+server needs nothing else. Turn on gzip for `.json` (the catalog is 7 MB,
+under 1 MB compressed). Rebuilding the data (`extract.py`, `screenshots.py`)
+needs the UNNA mirror, the additions and the tools in `Newton-Toolkit`; the
+server doesn't.
