@@ -1,0 +1,49 @@
+{
+ "id": "apple-development-examples-samplecodemac-viewscripts3sea",
+ "docs": [
+  {
+   "file": "ViewScripts-3.sea.hqx/ViewScripts-3/ViewScripts.text",
+   "kind": "text",
+   "text": "// Text of project ViewScripts written on 11/21/95 at 3:00 PM\n// Beginning of file ViewScripts.t\nMainView :=\n    {title: \"View Scripts Example\",\n     viewBounds: {left: 0, top: 0, right: 240, bottom: 332},\n     viewSetupDoneScript:\n       func()\n       begin\n           print(\"mainView viewSetupDoneScript\");\n       end,\n     viewSetupFormScript:\n       func()\n       begin\n       \tconstant kMaxWidth := 240;\n       \tconstant kMaxHeight := 336;\n\n       \tlocal b := GetAppParams();\n\n       \tself.viewBounds := RelBounds(b.appAreaLeft, b.appAreaTop,\n       \t\t\t\t\t\t\t\t\t\t\tMin(b.appAreaWidth, kMaxWidth),\n       \t\t\t\t\t\t\t\t\t\t\tMin(b.appAreaHeight, kMaxHeight)\n       \t\t\t\t\t\t\t\t\t\t);\n\n           Print(\"mainView viewSetupFormScript\");\n       end,\n     viewSetupChildrenScript:\n       func()\n       begin\n           print(\"mainView viewSetupChildrenScript\");\n       end,\n     viewDrawScript:\n       func()\n       begin\n           print(\"mainView viewDrawScript\");\n       end,\n     viewQuitScript:\n       func()\n       begin\n           print(\"mainView viewQuitScript\");\n           'postQuit;\t// want postQuitScript called\n       end,\n     viewPostQuitScript:\n       func()\n       begin\n       \tprint(\"mainView viewPostQuitScript\");\n       end,\n     viewClickScript:\n       func(unit)\n       begin\n       \tprint(\"mainView viewClickScript (returns true)\");\n       \ttrue;\n       end,\n     viewFlags: 517,\n     debug: \"MainView\",\n     _proto: @157\n    };\n\nchild1 :=\n    {viewFlags: 513,\n     viewFormat: 337,\n     viewBounds: {left: 50, top: 66, right: 186, bottom: 130},\n     viewSetupFormScript:\n       func()\n       begin\n           print(\"\\tchild1 viewSetupFormScript\");\n       end,\n     viewSetupChildrenScript:\n       func()\n       begin\n           print(\"\\tchild1 viewSetupChildrenScript\");\n       end,\n     viewSetupDoneScript:\n       func()\n       begin\n           print(\"\\tchild1 viewSetupDoneScript\");\n       end,\n     viewDrawScript:\n       func()\n       begin\n           print(\"\\tchild1 viewDrawScript\");\n       end,\n     viewFont: ROM_fontSystem9,\n     viewLineSpacing: 20,\n     text: \"child1\",\n     viewQuitScript:\n       func()\n       begin\n           print(\"\\tchild1 viewQuitScript\");\n           'postQuit;\t// want postQuitScript called\n       end,\n     viewPostQuitScript:\n       func()\n       begin\n       \tprint(\"\\tchild1 viewPostQuitScript\");\n       end,\n     viewClickScript:\n       func(unit)\n       begin\n       \tprint(\"\\tchild1 viewClickScript (returns nil)\");\n       \tnil;\n       end,\n     debug: \"child1\",\n     viewClass: 81\n    };\nAddStepForm(MainView, child1);\n\ngrandchild11 :=\n    {viewFlags: 513,\n     viewFormat: 337,\n     viewBounds: {left: 32, top: 24, right: 104, bottom: 48},\n     viewSetupFormScript:\n       func()\n       begin\n           print(\"\\t\\tgrandchild11 viewSetupFormScript\");\n       end,\n     viewSetupChildrenScript:\n       func()\n       begin\n           print(\"\\t\\tgrandchild11 viewSetupChildrenScript\");\n       end,\n     viewSetupDoneScript:\n       func()\n       begin\n           print(\"\\t\\tgrandchild11 viewSetupDoneScript\");\n       end,\n     viewDrawScript:\n       func()\n       begin\n           print(\"\\t\\tgrandchild11 viewDrawScript\");\n       end,\n     viewLineSpacing: 20,\n     viewFont: ROM_fontSystem9,\n     text: \"grandchild11\"\n     ,\n     viewQuitScript:\n       func()\n       begin\n           print(\"\\t\\tgrandchild11 viewQuitScript\");\n           'postQuit;\t// want postQuitScript called\n       end,\n     viewPostQuitScript:\n       func()\n       begin\n       \tprint(\"\\t\\tgrandchild11 viewPostQuitScript\");\n       end,\n     viewClickScript:\n       func(unit)\n       begin\n       \tprint(\"\\t\\tgrandchild11 viewClickScript (returns nil)\");\n       \tnil;\n       end,\n     debug: \"grandchild11\",\n     viewClass: 81\n    };\nAddStepForm(child1, grandchild11);\n\n\nchild2 :=\n    {viewFlags: 513,\n     viewFormat: 337,\n     viewBounds: {left: 50, top: 162, right: 186, bottom: 218},\n     viewSetupFormScript:\n       func()\n       begin\n           print(\"\\tchild2 viewSetupFormScript\");\n       end,\n     viewSetupChildrenScript:\n       func()\n       begin\n           print(\"\\tchild2 viewSetupChildrenScript\");\n       end,\n     viewSetupDoneScript:\n       func()\n       begin\n           print(\"\\tchild2 viewSetupDoneScript\");\n       end,\n     viewDrawScript:\n       func()\n       begin\n           print(\"\\tchild2 viewDrawScript\");\n       end,\n     viewLineSpacing: 20,\n     viewFont: ROM_fontSystem9,\n     text: \"child2\",\n     viewQuitScript:\n       func()\n       begin\n           print(\"\\tchild2 viewQuitScript\");\n           'postQuit;\t// want postQuitScript called\n       end,\n     viewPostQuitScript:\n       func()\n       begin\n       \tprint(\"\\tchild2 viewPostQuitScript\");\n       end,\n     viewClickScript:\n       func(unit)\n       begin\n       \tprint(\"\\tchild2 viewClickScript (returns 'skip)\");\n       \t'skip;\n       end,\n     debug: \"child2\",\n     viewClass: 81\n    };\nAddStepForm(MainView, child2);\n\ngrandchild21 :=\n    {viewFlags: 513,\n     viewFormat: 337,\n     viewBounds: {left: 32, top: 24, right: 104, bottom: 48},\n     viewSetupFormScript:\n       func()\n       begin\n           print(\"\\t\\tgrandchild21 viewSetupFormScript\");\n       end,\n     viewSetupChildrenScript:\n       func()\n       begin\n           print(\"\\t\\tgrandchild21 viewSetupChildrenScript\");\n       end,\n     viewSetupDoneScript:\n       func()\n       begin\n           print(\"\\t\\tgrandchild21 viewSetupDoneScript\");\n       end,\n     viewDrawScript:\n       func()\n       begin\n           print(\"\\t\\tgrandchild21 viewDrawScript\");\n       end,\n     viewLineSpacing: 20,\n     viewFont: ROM_fontSystem9,\n     text: \"grandchild21\"\n     ,\n     viewQuitScript:\n       func()\n       begin\n           print(\"\\t\\tgrandchild21 viewQuitScript\");\n           'postQuit;\t// want postQuitScript called\n       end,\n     viewPostQuitScript:\n       func()\n       begin\n       \tprint(\"\\t\\tgrandchild21 viewPostQuitScript\");\n       end,\n     viewClickScript:\n       func(unit)\n       begin\n       \tprint(\"\\t\\tgrandchild21 viewClickScript (returns 'skip)\");\n       \t'skip;\n       end,\n     debug: \"grandchild21\",\n     viewClass: 81\n    };\nAddStepForm(child2, grandchild21);\n\n\nconstant |layout_ViewScripts.t| := MainView;\n// End of file ViewScripts.t",
+   "shared": true,
+   "chars": 6225
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "ViewScripts-3.sea.hqx",
+   "size": 38533,
+   "role": "archive",
+   "download": "unna/apple/development/Examples/SampleCodeMac/ViewScripts-3.sea.hqx"
+  },
+  {
+   "file": "ViewScripts-3.sea.hqx/ViewScripts-3/ViewScripts",
+   "size": 432,
+   "role": "other"
+  },
+  {
+   "file": "ViewScripts-3.sea.hqx/ViewScripts-3/README.ViewScripts",
+   "size": 1085,
+   "role": "other"
+  },
+  {
+   "file": "ViewScripts-3.sea.hqx/ViewScripts-3/ViewScripts.t",
+   "size": 8063,
+   "role": "other"
+  },
+  {
+   "file": "ViewScripts-3.sea.hqx/ViewScripts-3/ViewScripts.text",
+   "size": 6257,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "ViewScripts-3.sea.hqx/ViewScripts-3/ViewScripts.pkg",
+   "size": 14812,
+   "role": "package",
+   "download": "unpacked/a8e885233548/ViewScripts.pkg"
+  }
+ ],
+ "notPackages": []
+}

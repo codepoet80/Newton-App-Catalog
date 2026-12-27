@@ -1,0 +1,34 @@
+{
+ "id": "internet-chatbuddy1-6",
+ "docs": [
+  {
+   "file": "readme.txt",
+   "kind": "text",
+   "text": "ChatBuddy\n\nwritten by: Robert Bruce & Michael Krzyzekcopyright 1996-98 Tactile Systems, Inc.About\n\nChatBuddy is an IRC client for Newton 2.x systems only. 120 and betterCheck the web page for the latest version: http://rainbow.rmi.net/~rbruce/tactile/chatBuddy.htmlVersion Notes\n\n1.60 01/16/97\tFixed a number of problems with DCC. It's working for us now, please report any problems1.59 01/14/97\tFixed PING problem, improved console content, added ***Unknown Command error message1.58 01/13/97\tFixed problems using /cping and /topic <channel>1.57 01/06/97\tMinor changes and improvements. IdentD problem corrected.1.56 12/05/97\tLots of minor bugs fixed (thanks Scott and Steve). Added the star minimize, and /clear command.1.55 11/25/97\tBan List is now shown, fixed dup problem in userlist. Other minor issues.1.54 11/21/97\t/quit and /away now utilize more than one word. /whois fixed. Mode problem KILL message fixed1.53 09/30/97\tFixed occasional error on first launch of 1.521.52 09/25/97\tFixed problems with /nick changes not working right.1.51 09/23/97\tSmall fixes. Improved the OP and DeOp messages. Pass unhandled mode changes now. /ban /unban /op and /deop work 1.5 09/18/97\tLots of nice fixes. Keyboard support.d21 07/14/97\tFixed Channel join 48803 stupid bug. Corrected expiration problemd20 07/10/97\tConsole open on connect crash fixed.d19 07/03/97\tWrong password problem. Multiple checks problem.d18 05/29/97\tFixed Commands: /List /Quit and /whois nick nick, and a few other things I forgetd17 05/16/97\tBetter about box. DCC Support altered (not fixed yet). Parental Controls fixedd16 05/13/97\tFixed kDebug problem (ack d15 was stillborn)d15 05/13/97\tServer mode settings (annoying server noise problem). Command over run.Features\n\nResizable WindowsMultiple channel and multiple server connectionsOperates on Messagepad 130, 2000 and eMate 300DCC SupportParental controlsConnection listEmoticon and acronym popupsFull Keyboard supportServers\n\nWe currently recommend..\tServer: irc.idt.net\tChannel: #Newton\tServer: irc.escapenet.org\tChannel: #NewtonOther networks...\tEFnet:\nirc.efnet.net  \tDALnet:   irc.dal.net\tUndernet: irc.undernet.org\tCost\n\nChatBuddy costs $30 US. It will run for 14 days and then expire, unless it's paid for.You can register your copy by calling Tactile Systems at 303-841-1114 or ordering onlinehttp://rainbow.rmi.net/~rbruce/tactile/chatBuddy.html or faxing your order information to 303 804 5968 (fax)FAQ---Frequently asked questions in no particular order.Q) HWR stinks in a busy channel why's that?A) The newton is busy getting data from the server at the same time you're trying to write. You might try using an external keyboard, or the on screen one.Q) I don't like the size of the chatBuddy windows.A) There is a drag hanger at the bottom left corner of the window. You can use that to adjust the size of the windows.Q) I got a channel list and my newton got disconnectedA) Servers are a bit stupid, and will send you too many channels, and time you out. Add filters to reduce the number of channels you're getting back from the server.Q) DCC? What's that.A) DCC is Direct-Client-Connection, it allows to machines to have a chat or send a file in their own separate connection. There are problems with ChatBuddy's DCC file transfer right now.Q) Hey, I left a channel and my newton locked up. What gives?A) ChatBuddy can potentially use lots of memory, don't get too many channels open. And try using /quit to disconnect. Upgrade to a 2100. :) The newton runs out of c++ memory and locks.Q) IdentD, wass that?A) IdentD is a service your newton can provide to servers to confirm your identity. It's left over from Unix days where the servers could check with the unix machine to make sure that the user was who they said they are. These days it's less conclusive but some servers still require it.There is a preference you can turn on our off if you need it.Q) Sorry a problem has occurred?A) Please send errors like this to us at info@tactile.comQ) ChatBuddy sounds don't work.A) Did you install the sound package which comes with chatBuddy? Set the sounds in the prefs.Q) Where can I get the latest ChatBuddy?A) <http://www.tactile.com>Q) What's with the / menu?A) You can send messages to the server instead of the channel with irc. The menu makes this easier. There are other /commands you can learn while you're on IRC. Some may not work, if they're something some other client supports. Email us if you think we've missed something, it's quite possible.Q) The A menu is missing the Abbreviation I always use. Can I edit it.A) Not yet, send us your abrev, if we like it...Q) My mom doesn't have a newton, but she want's to be able to chat with me at school. Can we use IRC on her computer?A) Undernet has a list of clients for different platforms at this address. <http://clients.undernet.org/>Friends of ChatBuddy\n\nTactile Systems and Rob Bruce would like to thank...\tJim Schram @ Newton Systems Group for the Text File based FSM\tand the following folks for their help tracking down bugs...\tIan Clements\tJeff Greenberg\tTim G. Foley\tJennifer L. Hunt\tRuss Matthews\tJames Schaub\tMichael W. Smith\tJeremy Wyld\tMichael Larson\tTJ Welby\tSteve Mane\tJake Bordens",
+   "chars": 5196
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "chatbddy.pkg",
+   "size": 252092,
+   "role": "package",
+   "download": "unna/internet/ChatBuddy1.6/chatbddy.pkg"
+  },
+  {
+   "file": "readme.txt",
+   "size": 5251,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/internet/ChatBuddy1.6/readme.txt"
+  },
+  {
+   "file": "sounds.pkg",
+   "size": 21648,
+   "role": "package",
+   "download": "unna/internet/ChatBuddy1.6/sounds.pkg"
+  }
+ ],
+ "notPackages": []
+}

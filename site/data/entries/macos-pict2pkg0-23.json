@@ -1,0 +1,104 @@
+{
+ "id": "macos-pict2pkg0-23",
+ "docs": [
+  {
+   "file": "Pict2Pkg.0.23.sit/Pict2Pkg.0.23/readme(in English)",
+   "kind": "text",
+   "text": "===============================\n           -----  Pict2Pkg Ver 0.23 ------\n           ===============================\n        Copyright(C) 1995-96 by  Nobuo Kawaguchi\n           kawaguti@nuie.nagoya-u.ac.jp\n\nPict2Pkg is an easy to use application that converts a PICT file (or any\nimage from the Clipboard) into a Newton package. The created package can\nthen be installed on any Newton PDA. The resulting packages work in both\nthe Newton 1.x or 2.0 operating systems.\n\nJust drag & drop a PICT file onto the Pict2Pkg application or launch the\nprogram and paste an image from the Clipboard. You will get a black &\nwhite window the size of a MessagePad 120 screen. Select \"Create\nPackage...\" from \"File\" menu (or type command-s) to build a package file.\n\nYou will be presented with a dialog which prompts you for the \"Package\nName\" and \"Signature\" for your package.\n\n   \"Package Name\" is the label that will appear in the Extras drawer.\n\n   \"Signature\" is the second part of the name that will appear when you\nchoose to remove the package from your Newton PDA.\n\nYou may keep the default \"Signature\" as \"p2p023\", however please note\nthat packages need to have a unique \"Package Name\"/\"Signature\"\ncombination in order to be installed at the same time. Click \"OK\" to\nproceed.\n\nFinally, you will get the standard \"Save File\" dialog. Click \"Save\" to\ncomplete the build process.\n\nYou can now transfer your PICT package to your Newton PDA by using your\nfavorite package installer.\n\nThat's all! :-)\n\nThe enclosed \"Finder.pkg\" is really a joke package. If you produce\namusing packages, please email me a copy-- I would greatly appreciate it.\n\nOur collection of humorous Pict2Pkg creations are available from:\n\n  <http://www.inagaki.nuie.nagoya-u.ac.jp/newton/Jokes/index-e.html>\n\nWARNING:\nPict2Pkg is still Beta software. NOBUO KAWAGUCHI CAN NOT TAKE ANY\nRESPONSIBILITY FOR ANY DAMAGE CAUSED BY PICT2PKG. USE AT YOUR OWN RISK!\n\n\nDISTRIBUTION\n   Pict2Pkg is FREE!!.  You may freely distribute this software personally\n   if you keep this archive as original.\n   If you want to put this software on BBS, ftp site, disks,\n   CD-ROM or other public space, please contact to the author\n   (E-mail: kawaguti@nuie.nagoya-u.ac.jp)\n   before the distribution.\n\nP.S.\nOnce you get your image into your Newton a great way to manipulate it is\nwith LandWare's NewtPaint(tm). Details can be found on their web site:\nwww.landware.com or via email: info@landware.com.\n\nIf you have any comments, bug reports, please send them via email.\nPict2Pkg is free, but I am willing to accept donations. :-)\n\nEnjoy Newton Life!\n\n02/09/96\n\nNobuo Kawaguchi\nNagoya Univ. Info. Eng.\nFuro-cho, Chikusa-ku\nNagoya, 464-01 Japan\nkawaguti@nuie.nagoya-u.ac.jp\n Japan Newton Information (in English) is available via:\n<http://www.inagaki.nuie.nagoya-u.ac.jp/newton/index.e.html>\n\nversion history\n-------------------\n96/02/09 version 0.23\n   Now 2.0 savvy Rotate Screen and Backdrop\n   Special thanks to Yosuke \"Basuke\" Suzuki.\n   and Ken Landau.\n\n95/11/29 version 0.22\n   Changed the menuitem \"Save as Package\" to \"Create Package...\"\n   Corrected a spelling error in the Edit menu.\n   Enlarged the About box so as to correctly display all text.\n   Revised English version ReadMe file\n\n95/11/16 version 0.21\n\t\tHandling color PICT via dithering.\n\n95/10/27 version 0.20\n\t\tFirst international distribution.",
+   "chars": 3350
+  },
+  {
+   "file": "Pict2Pkg.0.23.sit/Pict2Pkg.0.23/ReadMe(in Japanese)",
+   "kind": "text",
+   "text": "----   Pict2Pkg   ----\n            Version 0.23\n             README.DOC\nCopyright(C) 1995-96 By Nobuo Kawaguchi\n              96/02/09\n\n\n1. ÇÕÇ∂ÇﬂÇ…\n\näFÇ≥ÇÒÇ±ÇÒÇ…ÇøÇÕÅBâÕå˚Åóñºå√âÆëÂäwÇ≈Ç∑ÅB\n\n Pict2Pkg Ver0.23 ÇÇ®ìÕÇØÇµÇ‹Ç∑ÅB\n\nPict2Pkg ÇÕÅ@Ç†Ç»ÇΩÇÃçDÇ´Ç»PICTÉtÉ@ÉCÉãÇ\nNewtonÇÃè„Ç≈å©ÇÈÇ±Ç∆Çâ¬î\\Ç…Ç∑ÇÈÉ\\ÉtÉgÉEÉFÉAÇ≈Ç∑ÅB\nVer 0.21 Ç©ÇÁÇÕÅAäFólÇÃÇ≤óvñ]ÇÃÉJÉâÅ[ PICT Ç ÉfÉBÉUÉäÉìÉO\nï\\é¶Ç∑ÇÈÇÊÇ§Ç…Ç»ÇËÇ‹ÇµÇΩÅB\nÇ‹ÇΩÅAVer 0.23 Ç≈ÇÕ OS 2.0 Ç…ëŒâûÇµÇƒÅAâ°å¸Ç´ï\\é¶Ç‡â¬î\\Ç…\nÇ»ÇËÇ‹ÇµÇΩÅBÅiï\\é¶ÇÕàÍïîÇÃÇ›Ç…Ç»Ç¡ÇƒÇµÇ‹Ç¢Ç‹Ç∑Ç™ÅAÅAÅj\nìKêÿÇ»ÉAÉhÉoÉCÉXÇÇ¢ÇΩÇæÇ¢ÇΩê¨ìcólÅAóÈñÿ(Basuke)ólÅA\nÇ†ÇËÇ™Ç∆Ç§Ç≤Ç¥Ç¢Ç‹ÇµÇΩÅB\n\nÇ‹ÇΩÅAHyperCard ÇégÇ¡ÇƒÅAPICT ÉtÉ@ÉCÉãÇï“èWÇ∑ÇÈÉ\\ÉtÉgÉEÉFÉA\n\"ÉjÉÖÅ[ÉgÉìçÏã∆ÉJÅ[Éh\"Çì¸íJólÇ™çÏÇ¡ÇƒÇ≠ÇÍÇ‹ÇµÇΩÅB\nftp://jupiter.inagaki.nuie.nagoya-u.ac.jp\n\t/newton/pub/mac/nwt-sagyou-card.sit.hqx\nÇ…íuÇ©ÇπÇƒÇ¢ÇΩÇæÇ¢ÇƒÇ¢Ç‹Ç∑ÅBÇ†ÇËÇ™Ç∆Ç§Ç≤Ç¥Ç¢Ç‹ÇµÇΩÅB\n\nPict2Pkg ÇÕÅuòaÇ‘Ç›ÅvÇ≈égÇÌÇÍÇΩãZèpÇâûópÇµÇƒÅAçÏê¨Ç≥ÇÍÇΩ\nÉ\\ÉtÉgÉEÉFÉAÇ≈Ç∑ÅBç°å„ÇÃòaÇ‘Ç›ÉtÉ@É~ÉäÅ[Ç…Ç≤ä˙ë“Ç≠ÇæÇ≥Ç¢.\n\nÅñÅñÅ@íçà”Å@ÅñÅñ\nÅ@Å@Ç±ÇÃ Pict2Pkg ÇÃìÆçÏÇ…ÇÊÇ¡Çƒê∂Ç∂ÇΩÇ¢Ç©Ç»ÇÈè·äQÇ‡\nÅ@Å@âÕå˚ÇÕàÍêÿÇÃê”îCÇÇ∆ÇÍÇ‹ÇπÇÒÅB\n\nÉoÉOèÓïÒÇ‚ÅAâ¸ëPÇÃóvñ]Ç»Ç«Ç…Ç¬Ç¢ÇƒÇÕìKãX\n   kawaguti@nuie.nagoya-u.ac.jp\nÇ‹Ç≈Ç®ëóÇËÇ≠ÇæÇ≥Ç¢ÅBä¥ëzÇ‡ëóÇ¡Çƒí∏ÇØÇÈÇ∆Ç†ÇËÇ™ÇΩÇ¢Ç≈Ç∑ÅB\nÇ®ë“ÇøÇµÇƒÇ®ÇËÇ‹Ç∑ÅB\n\n2. òAóçéñçÄ\n    Pict2Pkg ÇégÇ¡ÇƒçÏê¨ÇµÇΩñ îíÇ¢ ÉpÉbÉPÅ[ÉWÇèWÇﬂÇƒÇ¢Ç‹Ç∑ÅB\n    <http://www.inagaki.nuie.nagoya-u.ac.jp/newton/Jokes/P2Pjokes/>\nÇéQè∆ÇµÇƒÇ≠ÇæÇ≥Ç¢ÅBçÏé“Ç‹Ç≈íºê⁄ÉÅÅ[ÉãÇ≈âûïÂÇµÇƒÇ¢ÇΩÇæÇØÇÈÇ∆çKÇ¢Ç≈Ç∑ÅB\n   ÉAÉhÉåÉXÇÕÅ@kawaguti@nuie.nagoya-u.ac.jp\n   Ç≈Ç∑ÅB\n\n3. égópï˚ñ@\n\négÇ¢ï˚ÇÕÇ∆Ç¡ÇƒÇ‡ä»íPÇ≈Ç∑ÅBà»ëOÇ…ÅuòaÇ‘Ç›ÅvÇégÇ¡ÇΩÇ±Ç∆ÇÃ\nÇ†ÇÈï˚Ç»ÇÁÅAÇŸÇ∆ÇÒÇ«ñ‚ëËÇ†ÇËÇ‹ÇπÇÒÅB\n\n  a. ópà”Ç∑ÇÈÇ‡ÇÃ\n        1. Macintosh\n        2. Macintosh Ç©ÇÁ Newton Ç÷ÉpÉbÉPÅ[ÉWÇëóÇÈ\n           É\\ÉtÉgÉEÉFÉA\n              Newton Connection Kit\n              PDA Package Downloader\n              Newton Package Installer\n            ìô\n        3. Pict2Pkg\n        4. Newton Ç≈å©ÇΩÇ¢ PICT ÉtÉ@ÉCÉã\n\n  b. PICT ÉtÉ@ÉCÉãÇ Pict2Pkg Ç… Drag & Drop ÇµÇƒÇ≠ÇæÇ≥Ç¢ÅB\n  Å@Å@ÇŸÇÁÅAPICTÇ™ÅiîíçïÇ…Ç»Ç¡ÇøÇ·Ç§ÇØÇ«ÅjNewtonÇÃëÂÇ´Ç≥Ç…ï\\é¶Ç≥ÇÍÇΩ\n  Å@Å@Ç≈ÇµÇÂÅHÉTÉCÉYÇÕ 240x320 Ç≈Ç∑ÅB\n  Å@Å@ÇªÇÃëºÇ…Ç‡ÅA\n        1. Cut & Paste Ç≈í£ÇËçûÇﬁ\n        2. Open ÉÅÉjÉÖÅ[Ç©ÇÁ PICT ÉtÉ@ÉCÉãÇäJÇ≠\n      Ç™Ç≈Ç´Ç‹Ç∑ÇÃÇ≈ÅAÇ®ééÇµÇ≠ÇæÇ≥Ç¢ÅB\n      Ç§Ç‹Ç≠Ç‚ÇÈÇ…ÇÕÇøÇÂÇ¡Ç∆ÉRÉcÇ™ïKóvÇæÇØÇ«ÅAÇ™ÇÒÇŒÇ¡ÇƒÇÀÅB\n      ì¸íJólÇÃ\"ÉjÉÖÅ[ÉgÉìçÏã∆ÉJÅ[Éh\"ÇégÇ§Ç∆ï÷óòÇ≈Ç∑ÅB\n\n  c. File -> Create Package Ç≈ï€ë∂ÇµÇƒÇ≠ÇæÇ≥Ç¢ÅB\n  Å@Å@Ç±ÇÃÇ∆Ç´éwíËÇ∑ÇÈÇÃÇÕÅA\n       1. Package Name : Newton ÇÃ Extras è„Ç≈å©Ç¶ÇÈñºëO\n       2. Signature    : Newton ÇÃ Remove Package Ç≈í«â¡ÇµÇƒèoÇÈñºëO\n        Å@Å@Å@Signature  ÇÕÇ∆ÇËÇ†Ç¶Ç∏\"p2p023\"Ç…ÇµÇƒÇ®Ç¢ÇƒÇ≠ÇæÇ≥Ç¢ÅB\n        Å@Å@Å@ó«Ç¢Ç±Ç∆Ç™Ç†ÇÈÇ©Ç‡ÇµÇÍÇ‹ÇπÇÒÅB:-)\n      Ç≈ÅAOK Ç∑ÇÈÇ∆ÉtÉ@ÉCÉãÉ_ÉCÉAÉçÉOÇ™èoÇÈÇÃÇ≈ÅAï€ë∂ÇµÇƒÇ≠ÇæÇ≥Ç¢ÅB\n\n  d. Ç≈Ç´ÇΩÉpÉbÉPÅ[ÉWÇNewton Ç…ì]ëóÇµÇƒÇ≠ÇæÇ≥Ç¢ÅB\n\n  e. Newton ÇÃ Extras Ç≈Package ÇëIë & é¿çsÇµÇƒÇ≠ÇæÇ≥Ç¢ÅB\n\n  f. ÇŸÇÁÅAPICT Ç™ï\\é¶Ç≥ÇÍÇΩÇ≈ÇµÇÂÅHÅ@\n     èIÇÌÇÈÇ…ÇÕÅ@âEâ∫ÇÃ close box ÇÉ^ÉbÉvÇµÇƒÇ≠ÇæÇ≥Ç¢ÅB\n\n     ÅñÅñíçà”ÅñÅñ\n     Å@ÉOÉåÅ[ÉXÉPÅ[ÉãÇÃ PICT Çï\\é¶Ç≥ÇπÇÈÇ∆ Newton ÇÃâÊñ Ç™Ç¢Ç´Ç»ÇË\n     Å@ê^Ç¡îíÇ…Ç»ÇÈÇ±Ç∆Ç™Ç†ÇËÇ‹Ç∑ÅBÇ±ÇÍÇÕÉoÉOÇ≈ÇÕÇ†ÇËÇ‹ÇπÇÒÅB\n     Å@NewtonÇÃâtèªÇÕÉOÉåÅ[ÉXÉPÅ[ÉãÇÃï\\é¶Ç™ãÍéËÇ»ÇÃÇ≈Ç∑ÅBçQÇƒÇ∏Ç…\n     Å@ÉRÉìÉgÉâÉXÉgÇí≤êÆÇµÇƒÇ≠ÇæÇ≥Ç¢ÅB\n     Å@(OMP,MP100Ç≈ÇÕExtras ÇÇQâÒÉ^ÉbÉvÇµÇƒâ∫ÇÃÉoÅ[ÇâEÇ…ìÆÇ©Ç∑)\n\n  Ç®äyÇµÇ›Ç≠ÇæÇ≥Ç¢ÅB\n  Ç®Ç‹ÇØÇ≈ÅAPict2Pkg Ç≈çÏÇ¡ÇΩ Fake FinderÇÃ pkg ÇÇ¬ÇØÇ‹Ç∑ÅB :-)\n\n4. îzïzèåè,ëº\n\nîzïzèåèÇñæãLÇµÇƒÇ®Ç´Ç‹Ç∑ÅB\n\nA. \"Pict2Pkg\",\"òaÇ‘Ç›ÉtÉ@É~Éä\" ÇÕÉtÉäÅ[É\\ÉtÉgÇ≈Ç∑ÅB\n        (å‰äÒïtÇÕâ∫ãLÇÃèZèäÇ≈ëÂÇ¢Ç…éÛÇØïtÇØÇƒÇ‹Ç∑ÅBÉrÅ[ÉãåîÇ™Ç¢Ç¢Ç»Ç†:-)\nB. å¬êlÇÃä‘ÇÃîzïzÇÕé©óRÇ…çsÇ»Ç¡Çƒâ∫Ç≥Ç¢ÅB\n        (ÉtÉ@ÉCÉãç\\ê¨ÇÕïœçXÇµÇ»Ç¢Ç≈â∫Ç≥Ç¢Åj\nC. ftpÉTÉCÉgÅAÉpÉ\\ÉRÉìí êMÅABBSÇ»Ç«ÇÃïsì¡íËëΩêîÇÃï˚Ç™ÉAÉNÉZÉXÇ∑ÇÈèÍèä\nÅ@Å@Ç…íuÇ≠èÍçáÇ‚éGéèÇÃïtò^Ç»Ç«Ç…é˚ò^Ç∑ÇÈèÍçáÇÕéñëOÇ…âÕå˚Ç‹Ç≈òAóçÇµÇƒâ∫\nÅ@Å@Ç≥Ç¢ÅB\n\n\"Pict2Pkg\"ÇégÇ¡ÇƒçÏê¨ÇµÇΩ\"PICTÉpÉbÉPÅ[ÉW\"ÇÕÉpÉbÉPÅ[ÉWçÏê¨é“Ç™íòçÏå†Ç\néùÇøÇ‹Ç∑ÅBé©óRÇ…îzïzÇµÇƒÇ≠ÇæÇ≥Ç¢ÅB\nÅiîzïzéûÇ…ÇÕPict2PkgÇÃÉoÅ[ÉWÉáÉìÇñæãLÇµÇƒÇ®Ç¢ÇƒÇ≠ÇæÇ≥Ç¢Åj\näyÇµÇ¢ÉpÉbÉPÅ[ÉWÇ™Ç≈Ç´ÇÈÇ∆ó«Ç¢Ç≈Ç∑ÇÀÅB\nó«Ç¢Ç‡ÇÃÇ™Ç≈Ç´ÇΩÇÁñlÇ…Ç‡ímÇÁÇπÇƒÇ≠ÇæÇ≥Ç¢ÇÀÅB\n\n5. åªç›Ç‹Ç≈Ç…ÇÌÇ©Ç¡ÇƒÇ¢ÇÈñ‚ëËì_ÅAâ¸ó«ó\\íËéñçÄ\n\nÇ∑Ç≈Ç…ÇÌÇ©Ç¡ÇƒÇ¢ÇÈñ‚ëËÅiédólÇ≈Ç∑:-ÅjÇãìÇ∞ÇƒÇ®Ç´Ç‹Ç∑ÅB\n\n    a. ï°êîÉtÉ@ÉCÉãÇÃÅ@Drag&Drop Ç…ëŒâûÇµÇƒÇ¢Ç»Ç¢ÅB\n    b. âÊñ ÇÃäOÇ…Window ÇèoÇ∑Ç∆PICT Ç™ïˆÇÍÇÈÅB\n    c. ÉAÉvÉäÉPÅ[ÉVÉáÉìÇ™óßÇøè„Ç™Ç¡ÇΩå„ÇÃDrag&DropÇ…ëŒâûÇµÇƒÇ¢Ç»Ç¢ÅB\n\nâ¸ó«ó\\íËéñçÄÇÕÅA\n\n    a. ï°êî,îCà”ÇÃÉTÉCÉYÇÃPICTÉtÉ@ÉCÉãÇì]ëóâ¬î\\Ç…Ç∑ÇÈ\n    b. âπê∫Ç‡ì]ëóâ¬î\\Ç…Ç∑ÇÈ\n    c. pkg ÉTÉCÉYÇÇÊÇËè¨Ç≥Ç≠Ç∑ÇÈ\n\nìôÇ™Ç†ÇËÇ‹Ç∑ÅB\n\nOS 2.0 Ç≈ÇÕÅ@Landware é–<http://www.landware.com/> ÇÃ NewtPaint\nÇégÇ§Ç±Ç∆Ç…ÇÊÇËÅANewton è„Ç≈ BitMap Çï“èWÇµÇΩÇËÅA Note Ç…Paste\nÇ∑ÇÈÇ±Ç∆Ç™â¬î\\Ç≈Ç∑ÅB\n\n\n6. ÅñÅñÅñÅñ Ç®ÇÌÇËÇ… ÅñÅñÅñÅñ\n\nÇ‹Ç∏ÅAMacè„ÇÃÉvÉçÉOÉâÉ~ÉìÉOçÏê¨Ç…ëÂÇ¢Ç»ÇÈéxâáÇÇ¢ÇΩÇæÇ¢ÇΩëÂãvï€éÅ\nÇ…ä¥é”ÇµÇΩÇ¢Ç∆évÇ¢Ç‹Ç∑ÅBÇ‹ÇΩÅAInternet Newton-ml ÇÃäFólÅA\nNewton Japan ÇÃäFólÅANiftyFMACPRO, FENOTE, FJAMEP, SMACLIFE ÇÃäFól\nÇ†ÇËÇ™Ç∆Ç§Ç≤Ç¥Ç¢Ç‹ÇµÇΩÅB\n\nç°å„Ç∆Ç‡âûâáÇµÇƒÇ≠ÇæÇ≥Ç¢ÇÀÅB\n\nïΩê¨ÇWîNÇQåéÇXì˙\n\n                âÕå˚ êMïv\nÅßÇSÇUÇSÅ|ÇOÇP\nñºå√âÆésêÁéÌãÊïsòVí¨\nñºå√âÆëÂäwçHäwïîèÓïÒçHäwâ» àÓä_å§ãÜé∫\nTEL (052)789-3630\nFAX (052)789-3800\nE-mail: kawaguti@nuie.nagoya-u.ac.jp\nNifty : GGD01351@niftyserve.or.jp\neWorld: Kawaguchi@eWorld.com\n<http://www.inagaki.nuie.nagoya-u.ac.jp/newton>\n\n\n--- Pict2Pkg Version History ---\n  96/02/09:  Version 0.23 îzïz\n  \tóÈñÿ(Basuke)ólÇÃÉAÉhÉoÉCÉXÇ…ÇÊÇË OS 2.0 savvy Ç…Ç»ÇËÇ‹ÇµÇΩÅB\n  \tÇ‹ÇΩÅALandware é–ÇÃ Ken LandauólÇ…âpåÍî≈ÇÃ Readme ÇìYçÌÇµÇƒ\n  \tí∏Ç´Ç‹ÇµÇΩÅB\n\n  95/11/16:  Version 0.21 îzïz\n  \tê¨ìcólÇÃÉAÉhÉoÉCÉXÇ…ÇÊÇËÅAÉJÉâÅ[PICT Ç Dither ï\\é¶Ç∑ÇÈ\n  \tÇ±Ç∆Ç™â¬î\\Ç…Ç»Ç¡ÇΩÅB\n\n  95/10/27:  Version 0.20 îzïz\n  \tÉRÅ[ÉhèCê≥Ç»ÇµÅB BNDL ÉäÉ\\Å[ÉXÇPICT ÇÃÇ›éÛÇØÇ¬ÇØÇÈ\n  \tÇÊÇ§Ç…ïœçX\n\n  95/10/09:  Version 0.20 Å@ÉxÅ[É^îzïz\n       Ç∆ÇËÇ†Ç¶Ç∏ÅAëÂÇ´Ç»ÉoÉOÇÕÇ∆Ç¡ÇΩÅBÇ¢ÇÎÇ¢ÇÎÇ»ïsãÔçáÇ™\n       Ç†ÇÈÇØÇ«ÅAÇ∆ÇËÇ†Ç¶Ç∏åˆäJÅI\n\n  95/10/07:  Version 0.10Å@çÏê¨ÇévÇ¢óßÇ¡ÇƒÇ©ÇÁ24éûä‘Ç≈äÆê¨ÅB\n       ìÆçÏïsà¿íËÅBÇ‹Ç†ÅAÇ±ÇÒÇ»Ç‡ÇÒÇæÅB",
+   "chars": 5814
+  },
+  {
+   "file": "Pict2Pkg.0.23.sit/Pict2Pkg.0.23/PICTpalette0.80/readme(in English)",
+   "kind": "text",
+   "text": "===================================\n           -----  PICTpalette ver 0.80  -----\n           ===================================\n        Copyright(C) 1996 by  Nobuo Kawaguchi\n              kawaguti@nuie.nagoya-u.ac.jp\n\n    PICTpalette is friend App of Pict2Pkg 0.23.\n  You should use Pict2Pkg 0.23 to utilize PICTpalette.\n\nPICTpalette is kind of browser application of Pict Packages.\nAll Pict2Pkg created packages which has signature 'p2p023'\ncan be easily viewed and browse via PICTpalette.\n(You must use signature 'p2p023' in Signature Field)\n\nPICTpalette also has a feature for automatic demonstration\nor animation.\n\nThis App works in both the Newton 1.x or 2.0 operating systems.\n\nOperation:\n  1. Tap \"PICT palette\" icon from ExtrasDrawer.\n\t\"Looking for PICTs ..\" slip will appear.\n\n  2. Then you got PICTpalette the main display.\n     All PICTs are sorted by their name.\n    You may\n      A. Tap on any PICT. You will get the full screen PICT.\n           Tap again. Then you will back to the main display.\n      B. Select \"2\",\"3\",\"4\",\"5\",\"6\" buttons to set\n         the number of PICTs for each column.\n      C. Tap right upper filing button.\n         \"All PICTs\" means all \"p2p023\" packages are shown.\n          You can select prefixs from filing button.\n          \"Prefix\" means the name before numerical(symbol)\n           string. (0-9,-,;,:,=)\n            For example, if you have PICTs named\n\t      \"welcome01\",\"welcome02\",\"hello-0\",\"hello-1\"\n            You will get prefix \"welcome\" and \"hello\".\n            Each group shows the PICTs which begin with the\n\t     prefix.\n\n      D. \"Action\" button makes popup which contains\n             Sequence       : Each Tap, next PICT is displaed in\n                               sorted order.\n                               After all PICTs are shown,\n                               back to main display\n             Auto FullSpeed : Every 100msec, PICTs are shown.\n                                Loop infinitely. Tap to Stop.\n             Auto 0.5sec    : Every 0.5 sec. Same as above.\n             Auto 1sec      : Every 1 sec. Same as above.\n              and so on...\n          These features are best for demonstration of Newton\n           or Newton related products.\n\n      E. Scroll \"Up\" or \"Down\" by Up,Down arrow.\n\n      F. Overview button is same as \"6\" button.\n\nOur collection of humorous Pict2Pkg creations are available from:\n  <http://www.inagaki.nuie.nagoya-u.ac.jp/newton/Jokes/index-e.html>\n\nIf you provide good PICT package via Pict2Pkg, please inform us.\n\nDISCLAIMER:\nNOBUO KAWAGUCHI CAN NOT TAKE ANY\nRESPONSIBILITY FOR ANY DAMAGE CAUSED BY PICTpalette.\nUSE AT YOUR OWN RISK!\n\nDISTRIBUTION\n   PICTpalette0.80 is FREE!!.\n   You may freely distribute this software personally\n   if you keep this archive as original.\n   If you want to put this software on BBS, ftp site, disks,\n   CD-ROM or other public space, please contact to the author\n   (E-mail: kawaguti@nuie.nagoya-u.ac.jp)\n   before the distribution.\n\n\nIf you have any comments, bug reports, please send them via email.\nPICTpalette is free, but I am willing to accept donations. :-)\n\nEnjoy Newton Life!\n\n02/09/96\n\nNobuo Kawaguchi\nNagoya Univ. Info. Eng.\nFuro-cho, Chikusa-ku\nNagoya, 464-01 Japan\nkawaguti@nuie.nagoya-u.ac.jp\n Japan Newton Information (in English) is available via:\n<http://www.inagaki.nuie.nagoya-u.ac.jp/newton/index.e.html>\n\nversion history\n-------------------\n02/09/96 version 0.80\n   Initial distribution version.",
+   "chars": 3462
+  },
+  {
+   "file": "Pict2Pkg.0.23.sit/Pict2Pkg.0.23/PICTpalette0.80/ReadMe(in Japanese)",
+   "kind": "text",
+   "text": "===================================\n          -----  PICTpalette ver 0.80  ------\n          ===================================\n       Copyright(C) 1996 by  Nobuo Kawaguchi\n             kawaguti@nuie.nagoya-u.ac.jp\n\n        PICTpalette ÇÕ Pict2Pkg 0.23 ÇÃÇ®óFíBÇ≈Ç∑ÅB\n       àÍèèÇ…égÇ¡ÇƒÇ†Ç∞ÇÈÇ∆ÅAñ{ìñÇÃî\\óÕÇî≠äˆÇµÇ‹Ç∑ÅB\n\n1. ÇÕÇ∂ÇﬂÇ…\näFÇ≥ÇÒÇ±ÇÒÇ…ÇøÇÕÅBâÕå˚Ç≈Ç∑ÅBç°âÒÇÕ Pict2Pkg ÇÃÇ®óFíBÅA\nPICTpalette Çè–âÓÇµÇ‹Ç∑ÅBÇ∫Ç–äàópÇµÇƒÇ≠ÇæÇ≥Ç¢ÅB\nPICTpalette ÇÕ Pict2Pkg Ç≈çÏê¨Ç≥ÇÍÇΩ PICT ÉpÉbÉPÅ[ÉWÇÃ\nÉuÉâÉEÉUÉ\\ÉtÉgÇ≈Ç∑ÅBÇªÇÍÇ…â¡Ç¶ÅAÉfÉÇÇ‚ÉAÉjÉÅÅ[ÉVÉáÉìÇ\nÇ∑ÇÈã@î\\Ç‡éùÇ¡ÇƒÇ¢Ç‹Ç∑ÅB\n\nÇΩÇæÇµÅAPICTpalette Ç™îFéØÇ∑ÇÈ PICT ÉpÉbÉPÅ[ÉWÇÕ\nPict2Pkg Ç≈çÏê¨Ç≥ÇÍÅA Signature Ç™ 'p2p023' ÅiÉfÉtÉHÉãÉg)\nÇ…Ç»Ç¡ÇƒÇ¢ÇÈÇ‡ÇÃÇÃÇ›Ç≈Ç∑ÅBÇ®ä‘à·Ç¢ÇÃÇ»Ç¢ÇÊÇ§Ç…Ç®ãCÇïtÇØ\nâ∫Ç≥Ç¢ÅB\n\nPICTpalette ÇÕ Newton OS 1.x , 2.0 Ç≈ã§Ç…ìÆçÏÇµÇ‹Ç∑ÅB\n\n2. ëÄçÏï˚ñ@\n  1. Ç‹Ç∏ÅAPICTpalette icon Ç Newton Ç…ÉCÉìÉXÉgÅ[ÉãÇµÇƒ\n     Ç≠ÇæÇ≥Ç¢ÅBÇªÇÍÇ©ÇÁÅAPict2Pkg Ç≈çÏê¨ÇµÇΩ PICT ÉpÉbÉPÅ[ÉW\n     Ç‡Ç¢Ç≠Ç¬Ç©àÍèèÇ…ÉCÉìÉXÉgÅ[ÉãÇµÇƒÇ†Ç∞ÇƒÇ≠ÇæÇ≥Ç¢ÇÀÅB\n  2. ExtrasDrawer ÅiÇ‡ÇµÇ≠ÇÕÇ®çDÇ´Ç»ÉâÉìÉ`ÉÉÅ[)Ç©ÇÁ\n     PICTpalette Çé¿çsÇµÇƒÇ≠ÇæÇ≥Ç¢ÅB\n\t\"Looking for PICTs ..\"Ç∆èoÇƒÅAÇ∑ÇÆÇ…ÉÅÉCÉìâÊñ Ç™\n     ï\\é¶Ç≥ÇÍÇ‹Ç∑ÅB\n\n  3  ÉÅÉCÉìâÊñ Ç≈ÇÕólÅXÇ»ëÄçÏÇ™â¬î\\Ç≈Ç∑ÅB\n     ï\\é¶Ç≥ÇÍÇƒÇ¢ÇÈ PICT ÇÕ abc èáÇ…É\\Å[ÉgÇ≥ÇÍÇƒÇ¢Ç‹Ç∑ÅB\n     Ç±ÇÃâÊñ Ç≈â¬î\\Ç»Ç±Ç∆ÇÕÅA\n\n      A. ÉTÉÄÉlÉCÉãèÛë‘Ç≈ï\\é¶Ç≥ÇÍÇƒÇ¢ÇÈ PICT ÇÉ^ÉbÉvÇµÇƒ\n         Ç›Ç‹ÇµÇÂÇ§ÅBëSâÊñ Ç≈ï\\é¶Ç≥ÇÍÇ‹Ç∑ÇÀÅB\n\n      B. \"2\",\"3\",\"4\",\"5\",\"6\"É{É^ÉìÇÕÅAÇªÇÍÇºÇÍÅAàÍçsÇ…\n         Ç«ÇÍÇæÇØÇÃ PICT Çï\\é¶Ç∑ÇÈÇ©ÇåàÇﬂÇÈÉ{É^ÉìÇ≈Ç∑ÅB\n      C. âEè„ÇÃÉsÉbÉJÅ[ÇégÇ§Ç∆ÅAPICT ÇéÌï Ç≈ÇÌÇØÇÈÇ±Ç∆Ç™\n          Ç≈Ç´Ç‹Ç∑ÅB\n         \"All PICTs\" ÇÕÇ∑Ç◊ÇƒÇÃ \"p2p023\"ÇÃSignature ÇéùÇ¬\n         PICT ÉpÉbÉPÅ[ÉWÇï\\é¶ÇµÇ‹Ç∑ÅB\n         ÇªÇÃëºÇÃÉâÉxÉãÇÕÅAÉpÉbÉPÅ[ÉWñºÇ©ÇÁ êîéöÇ∆ãLçÜÇèúÇ¢ÇΩ\n         ïîï™Ç…Ç»Ç¡ÇƒÇ¢Ç‹Ç∑ÅB\n           ÇΩÇ∆Ç¶ÇŒÅAâ∫ÇÃÇÊÇ§Ç»ñºëOÇÃ PICT Ç™ÉCÉìÉXÉgÅ[ÉãÇ≥ÇÍÇƒ\n           Ç¢ÇÈÇ∆Ç∑ÇÈÇ∆ÅA\n\t      \"welcome01\",\"welcome02\",\"hello-0\",\"hello-1\"\n             \"welcome\" Ç∆ \"hello\" Ç™ï\\é¶Ç≥ÇÍÅAÇªÇÍÇºÇÍÇëIëÇ∑ÇÈÇ∆\n           ÇªÇÃ ÉâÉxÉãÇ≈énÇ‹ÇÈ PICT ÉOÉãÅ[ÉvÇ™ï\\é¶Ç≥ÇÍÇ‹Ç∑ÅBÇ±ÇÍÇ\n           óòópÇµÇƒÅAPICT Çï™ÇØÇÈÇ±Ç∆Ç™Ç≈Ç´Ç‹Ç∑ÅB\n\n      D. \"Action\" É{É^ÉìÇÕÉfÉÇÇ‚ÉAÉjÉÅÅ[ÉVÉáÉìÇâ¬î\\Ç…ÇµÇ‹Ç∑ÅB\n             Sequence       : ñàâÒÇÃÉ^ÉbÉvÇ≈ÅA PICTÇ™èáÇ…ï\\é¶\n                              Ç≥ÇÍÇ‹Ç∑ÅBëSïîÇÃ PICT Çï\\é¶Ç∑ÇÈÇ∆\n                              èIóπÇµÇ‹Ç∑ÅB\n             Auto FullSpeed : 100msec Ç≤Ç∆Ç… PICT Çï\\é¶ÇµÇ‹Ç∑ÅB\n                                É^ÉbÉvÇ∑ÇÈÇ∆èIóπÇµÇ‹Ç∑ÅB\n             Auto 0.5sec    : 0.5 ïbÇ≤Ç∆Ç≈Ç∑ÅB\n              à»â∫ìØólÅB\n\n          Ç±ÇÍÇÁÇÃã@î\\ÇÕÅANewton ÇÃÉfÉÇÇ…ç≈ìKÇ≈Ç∑ÅB\n\n      E. Up,Down É{É^ÉìÇégÇ¶ÇŒÅAÉXÉNÉçÅ[ÉãÉAÉbÉvÅAÉ_ÉEÉìÇ‡ÇµÇ‹Ç∑ÅB\n\n      F. Overview É{É^ÉìÇÕ \"6\" É{É^ÉìÇ∆ìØÇ∂ìÆçÏÇÇµÇ‹Ç∑ÅB\n\n3. îıçl\n\nPict2Pkg Ç≈Ç¬Ç≠Ç¡ÇΩñ îíÇ¢ÉpÉbÉPÅ[ÉWÇÕà»â∫Ç≈ìWé¶ÇµÇƒÇ¢Ç‹Ç∑ÅB\nå‰óóÇ≠ÇæÇ≥Ç¢ÅB\n  <http://www.inagaki.nuie.nagoya-u.ac.jp/newton/Jokes/>\n\nÇ®Ç‡ÇµÇÎÇ¢Ç‡ÇÃÇ™Ç†Ç¡ÇΩÇÁÅAÇ∫Ç–çÏé“Ç‹Ç≈òAóçÇµÇƒÇ≠ÇæÇ≥Ç¢ÇÀÅB\n\n4. íçà”\n\nPICTpalette ÇÕè\\ï™ÉeÉXÉgÇ≥ÇÍÇΩÉ\\ÉtÉgÉEÉFÉAÇ≈Ç∑Ç™ÅA\nâÕå˚ÇÕ PICTpalatte ÇégÇ¡ÇΩÇ±Ç∆Ç…ÇÊÇÈîÌäQÅAëπäQÅAåÃè·ìôÇÃ\nàÍêÿÇÃê”îCÇÕïâÇ¶Ç‹ÇπÇÒÅBå‰é©ï™ÇÃê”îCÇ≈Ç®äyÇµÇ›â∫Ç≥Ç¢ÅB\n\n5. îzïzèåè\n\n   PICTpalette0.80 ÇÕ ÉtÉäÅ[É\\ÉtÉgÇ≈Ç∑ÅB\n   å¬êlìIÇ»îzïzÇÕÅAÉIÉäÉWÉiÉãÇ»ÉpÉbÉPÅ[ÉWÇÃÇ‹Ç‹ÅAå‰é©óRÇ…Ç«Ç§ÇºÅB\n   Ç‡ÇµÅAPICTpalette Ç ÉpÉ\\ÉRÉìí êMÅABBS, ftp ÉTÉCÉgÅA ïtò^disk,\n   CD-ROM ,è§ópêªïiìôÇ…ä‹ÇﬂÇƒîzïzÇ»Ç≥ÇËÇΩÇ¢Ç∆Ç´ÇÕÅAéñëOÇ…çÏé“Ç…\n   òAóçÇµÇƒÇ≠ÇæÇ≥Ç¢ÅB\n   E-mail: kawaguti@nuie.nagoya-u.ac.jp\n    NIFTY : GGD01351@niftyserve.or.jp\n\n6. ÇªÇÃëº\n\nPICTpalette Ç…ä÷Ç∑ÇÈÅAÇ¢Ç©Ç»ÇÈÉRÉÅÉìÉgÅAÉoÉOÉåÉ|Å[ÉgÅAóvñ]ÅAä¥ëz\nìôÇ™Ç†ÇËÇ‹ÇµÇΩÇÁÅAê•îÒ ÉÅÅ[ÉãÇ≈ëóÇ¡Çƒâ∫Ç≥Ç¢ÅB\nPICTpalette ÇÕ ÅñÉ^É_ÅñÇ≈Ç∑Ç™ÅAçÏé“ÇÕÇ¢Ç¬Ç≈Ç‡å‰äÒïtÇÕÇ®éÛÇØÇµÇƒÇ¢\nÇ‹Ç∑ÅBÉrÅ[ÉãåîÇ™Ç¢Ç¢Ç»Ç†ÅB :-)\n\nÇ≈ÇÕÅANewton Life ÇÇ®äyÇµÇ›Ç≠ÇæÇ≥Ç¢ÅB\n\nïΩê¨ÇWîNÇQåéÇXì˙\n\nâÕå˚ êMïv\nñºå√âÆëÂäwçHäwïîèÓïÒçHäwâ»\nñºå√âÆésêÁéÌãÊïsòVí¨\n\nNobuo Kawaguchi\nNagoya Univ. Info. Eng.\nFuro-cho, Chikusa-ku\nNagoya, 464-01 Japan\nkawaguti@nuie.nagoya-u.ac.jp\n Japan Newton Information (in English) is available via:\n<http://www.inagaki.nuie.nagoya-u.ac.jp/newton/index.e.html>\n\nversion history\n-------------------\n02/09/96 version 0.80\n   Initial distribution version.\n   ç≈èâÇÃîzïzÅBåãç\\Ç»äÆê¨ìxÇæÇ∆évÇ§ÇØÇ«ÅAÇ«Ç§Ç©Ç»ÅB",
+   "chars": 4142
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Pict2Pkg.0.23.sit",
+   "size": 49408,
+   "role": "archive",
+   "download": "unna/macos/Pict2Pkg0.23/Pict2Pkg.0.23.sit"
+  },
+  {
+   "file": "Pict2Pkg.0.23.sit/Pict2Pkg.0.23/readme(in English)",
+   "size": 3391,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Pict2Pkg.0.23.sit/Pict2Pkg.0.23/Pict2Pkg 0.23",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "Pict2Pkg.0.23.sit/Pict2Pkg.0.23/ReadMe(in Japanese)",
+   "size": 5906,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Pict2Pkg.0.23.sit/Pict2Pkg.0.23/PICTpalette0.80/readme(in English)",
+   "size": 3486,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Pict2Pkg.0.23.sit/Pict2Pkg.0.23/PICTpalette0.80/welcome.pkg",
+   "size": 14280,
+   "role": "package",
+   "download": "unpacked/1eb284936f8d/welcome.pkg"
+  },
+  {
+   "file": "Pict2Pkg.0.23.sit/Pict2Pkg.0.23/PICTpalette0.80/ReadMe(in Japanese)",
+   "size": 4161,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Pict2Pkg.0.23.sit/Pict2Pkg.0.23/PICTpalette0.80/PICTpalette0.80.pkg",
+   "size": 19052,
+   "role": "package",
+   "download": "unpacked/c98bdb849412/PICTpalette0.80.pkg"
+  },
+  {
+   "file": "Pict2Pkg.0.23.sit/Pict2Pkg.0.23/PICTpalette0.80/runner PICTs/runner2.pkg",
+   "size": 14296,
+   "role": "package",
+   "download": "unpacked/ca41d6823bd8/runner2.pkg"
+  },
+  {
+   "file": "Pict2Pkg.0.23.sit/Pict2Pkg.0.23/PICTpalette0.80/runner PICTs/runner3.pkg",
+   "size": 14296,
+   "role": "package",
+   "download": "unpacked/f6f99a88506d/runner3.pkg"
+  },
+  {
+   "file": "Pict2Pkg.0.23.sit/Pict2Pkg.0.23/PICTpalette0.80/runner PICTs/runner1.pkg",
+   "size": 14296,
+   "role": "package",
+   "download": "unpacked/2ddb9c322b11/runner1.pkg"
+  },
+  {
+   "file": "Pict2Pkg.0.23.sit/Pict2Pkg.0.23/PICTpalette0.80/runner PICTs/runner4.pkg",
+   "size": 14296,
+   "role": "package",
+   "download": "unpacked/dfd7a054c2a2/runner4.pkg"
+  }
+ ],
+ "notPackages": []
+}

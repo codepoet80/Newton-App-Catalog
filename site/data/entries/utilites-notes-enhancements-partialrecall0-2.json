@@ -1,0 +1,251 @@
+{
+ "id": "utilites-notes-enhancements-partialrecall0-2",
+ "docs": [
+  {
+   "file": "About Partial Recall/partialrecall.html",
+   "kind": "html",
+   "text": "Partial Recall 0.2\nPartial Recall is another stationary for Note application. This softwaregives almost the same capability as the original note stationary, plusvery simple and handy search function, which helps you organize information.\nWith Partial Recall, you can quickly integrate information spread everywherein Note application. You can look up record associated with keywords. Thisfeature helps build your personal knowledge base, dictionary and thesaurus,preformatted template, and much more.\nWhile writing in Partial Recall, you would have less need finding informationthrough Find assistant, and less frustration going back and forth betweennotes.\nPartial Recall requires Newton OS 2.0 or higher.\n\n\nWhat's New in Partial Recall 0.2 since the last release 0.1b1\nPrint and Fax functions are now available.\nPartial text search in titles when failed exact matching.\nChange the date&time format of \"time?\" keyword.\nRecall untitled notes using their creation date&time.\nAllow user to write custom function in NewtonScript.\nFix problem when overviewing empty recall notes.\n\nContents\n\t•\tGetting Started\n\t◦\tHow It Works\n\t◦\tLook Up Information With Keyword\n\t◦\tContent Search With Keywords\n\t•\tReserved Words\n\t•\tUser Function\n\t•\tPreferences\n\t•\tExamples\n\t•\tSpecial Note\nAppendix\n\t•\tScripting in Partial Recall\n\nGetting Started\nWhen you install Partial Recall package, a new stationary named \"Recall\"is automatically added to Note application. Partial Recall stationary shouldworks just like original \"Note\" stationary. To take advantageof Partial Recall, you must first create a new Recall note from New button.\n\n\nHow It Works\nIn a Recall note, you can do two additional things by a simple gesture:\nLook up information in another note with a keyword.\nFind a note which contains specified keywords.\nLook Up Information With Keyword\nWhen you look up information, you specify a keyword in the note, justmaking a gesture as if striking through the words. Partial Recall thengoes find a note which has the exact same keyword in the title. If thereis one found, Partial Recall will pull out the content (text information)of the note, and replace the original keyword with it.\nNOTE: Ink Text is not properly handledin this version of Partial Recall.\n\nWhen you select words wrapped around, draw a line like connecting thefirst word and the last word of the selection (the pen track will select\"handy search function\" in this example). If there is no matchfound, Partial Recall will not do anything.\n\nIf the target note is created by Outline or Checklist stationary, PartialRecall shows a popup list, where you can select an item you look for (inthis example, it shows a few Japanese translations of the word \"organize\").\n\nVersion 0.2: When Partial Recallcannot find a titile which matches the keyword, it will try to find titleswhich contain the keyword, and present a list of candidates. This featurecan be turned off in the preference view.\nContent Search With Keywords\nFirst, select the words you want to find. You can select words in morethan one paragraph. Make a gesture like drawing a line from outside ofthe selection into any of the hilighted words. Partial Recall then searchesin the contents of all notes and shows a popup list of titles whose contentscontain all of the words. Note that the list includes the current notetoo.\n\nWhen you select an item, it will replace the words you pointed out.If you do not point any of the paragraphs, the selected item will be insertedin a new place and the original words will remain unchanged.\nVersion 0.2: Newly created note,checklist, or outline does not have a title string unless you enter oneby yourself. Notes application shows creation date as a title instead forsuch notes. When Partial Recall finds those \"untitled\" notes,it shows them by their creation date and time. This information is moreprecise than the usual \"Fri 8/15\" format.\n\nYou simply choose a data&time item from the popup list, and thenpull the contents of the target note by striking through the data&time.\n\nReserved Words\nPartial Recall reserved some words for special functions. These functionswill be invoked either when you strike through the words or when the searchresult matches any of the words.\nphone?\ndate?\nnumber?\nAll those words are used to call respective software keyboard on thescreen. You can then type characters directly into that place.\n\ntime?\nInserts the current time and date.\n\nVersion 0.2: The data&time formatis chainged to keep consistency with other features. The version 0.2 showsdate&time in \"MM/DD/YY HH:MM\", or maybe in other format accordingto the locale setting.\nname?\nShows the name picker so that you can pick up a person's name.\n\n\nUser Function --Version 0.2\nPartial Recall lets you write your own functions in Recall notes usingNewtonScript. This option is for the one with brave heart. Those functionsmay be light stuff, sich as financial calculation, mathematical expression,or whatever. A single gesture calls a function, along with informationyou want to have the function to process.\nLet's make a small program to observe scrinting feature in Partial Recall.If you are not familier with scripting, no problem, just follow the instructionbelow. You will learn NewtonScript little by little. Eventually you willbe able to write more complex tasks.\nBefore beginning to write a script, you must turn on \"Enable scripting\"option in the preference view. You now find\"Compile\" command appears in Action menu.\n\nNow, let's type some script in the note. Please make sure that the scriptis not devided into individual paragraphs. Partial Recall only see thefirst paragraph.\n\nOnce you finish your script, select \"Compile\" command fromAction menu. Partial Recall compiles the script to make it executable,and embed the code in the note data. When you make any syntax error inyour script, you will get an error message.\nRecall note with user function is shown in a plain (no lines) note likeshown in the above figure. The note view is updated at the next time Newtonredraws the screen.\nLastly, you have to name your function in the title field of the note.Please note that the function namemust be a single word.\n\nYou now can call the script by Recall gesture. To call your script,type the script name followed by one or more parameters. Those parameterswill be passed to the script. See \"Scriptingin Partial Recall\" for more detail.\n\nAs you may notice from the above example, youhave to give at least one parameter to the function, evenif your script does not take any. By this way, Partial Recall can differentiatea function call from usual Recall gesture.\nFor more information about user function, please refer to \"Scriptingin Partial Recall\" section.\n\nPreferences\nYou can access Partial Recall preferences from Action button. The currentversion provides a few options that affect to Partial Recall behavior.\n\n\"Retain original words\"\nWhen this option is set, Partial Recall will not remove the search wordsas it inserts the result.\n\"Don't show candidates\" --Version 0.2\nWhen this option is set, Partial Recall will search only title whichis exact match with specified keyword.\n\"Enable Scripting\" --Version 0.2\nWhen this option is set, \"Compile\" command appears in Actionmenu. This command lets you compile script in Recall note into executablefunction.\nSee \"Scripting in Partial Recall\"section for more detail about scripting in Partial Recall.\n\nExamples\nHere are a couple of examples which show how you can utilize PartialRecall.\nKnowledge Base\nAssuming that you have the following records in the notes.\n\nYou can navigate your database, tracking one keyword to another, untilyou find the final record.\n\nBusiness Template\nAssuming that you have the following data in the notes.\n\nIn this example, you pick up the template you want. And fill in thefeilds with predefined options.\n\n\nSpecial Note\nPartial Recall 0.2 is a freeware. Although I would appreciate your contributionas it greatly helps me move for further development, even if it is a nicepostcard. You may freely distribute the software as long as you attachthis document. It would be also nice if you send a notice when you postthis software on a public server.\nThere is no warranty to Partial Recall 0.2, therefore you are to usethe software at your own risk. Your feedback would be much appreciated.Please send the author an email or postcard to register your name in \"PartialRecall Friends\" list. Registered users will be notified when the futureversion is released.\nChange History\n8/18/97 The first version 0.1b1 released for evaluation.\n9/18/97 Version 0.2 released.\n\n\nAuthor\nYoshio Hirose\n1-6-5-702 Towa, Adachi-ku, Tokyo 120 Japan\nInternet: hirose1@apple.com\n\nSWEET&MILD Homepage\nhttp://www.t3.rim.or.jp/~hirose1/",
+   "chars": 8720
+  },
+  {
+   "file": "About Partial Recall/samplescripts.html",
+   "kind": "html",
+   "text": "Scripting in Partial Recall\nTaking a couple of sample scripts, you will learn about scripting featurein Partial Recall as well as its limitation compared with other programingtools.\nYou can write your own function in a Recall note, using NewtonScript,and call it from another Recall note by a single gesture. When you makea Recall gesture, you can pass one or more parameters to the function,by striking through them along with the function name.\nParital Recall intends to provide user an option to implement user specificcalculation, search method, or data manipulation. It is not to give anenvironment to write application, which is much more complicated task fornon-programmer.\nUnlike Newton Tool Kit or any other programming tools, Partial Recalldoes not offer any framework, macro, pre-processor or those kind of things.There is no graphical user interface builder either. However, this doesnot mean that you are heavily restricted writing NewtonScript program.With a little practice, you may create a view which offers user interfacelike other application. You will see a sample which shows the possibility.\nFor basic structure of NewtonScript, please refer to \"NewtonScriptReference\". And for detail about NewtonScript programming languagealong with reference of system services, see \"Newton Programmer'sGuide\". Both documents are provided Apple Computer, Inc.\n\nPassing Parameters\nYou can write a function so that it takes parameters from user and manipulatethem. When you call a function from a Recall note, you write the functionname followed by one or more parameters. For example:\n\t•\tsum 123 456 789\nWhen you strike through \"sum\" to \"789\", PartialRecall calls a function named \"sum\" with a series of parameters(123, 456, and 789).\nNOTE: When you call a function,you have to give at least one parameter, whether the function takes itor not. If no parameter is given, Partial Recall would assume that youintend to do usual Recall action, and pull the function script into thecurrent note.\nYour function receives the parameters through a variable named \"args\",which is an array of strings. Each string in args correspondsto each parameters you pass. In the above example, the args inthe function sum shows:\n\t•\t[\"123\", \"456\", \"789\"]\nNow, the sum function might be written like this:\n\t•\tresult := 0;foreach item in args do result := result + StringToNumber(item);return result;\nNOTE: All parameters are passedin string format. If you need to manipulate them differently, you haveto convert them properly. In the above example, we use StringToNumber()global function to convert a string representing a number to a real number.\n\nReturn Value\nWhen execution of a function reached to the end, a value of the lastexpression in the script is returned as a result of Recall action. Youmay return a value explicitly in a return statement.\nThe return value is converted to a string before it is actually putback into the note. Numbers, strings, characters, and symbols are convertedto their natural form, but the other data types like frames, arrays, andbooleans are converted to an empty string.\nNOTE: In case a function returnsnil, Partial Recall will leave the original text, and put anythingin the note.\nIf you want to return an array or frame of values, you need to flattenthem into a string at the end of function. The following example collectsthe name and size of the installed packages, and then stuffs elements inthe result array into a string.\n\t•\tpackages := foreach item in GetPackages() collect        item.title && \"(\" & NumberStr(Real(item.size)) & \")\" & \"\\n\";return Stringer(packages);\nLet's name the script \"package\" and try Recall the followingline:\n\t•\tpackage list\n\nLimitation and Workaround\nCreating Views\nAs mentioned earlier, there is no graphical user interface builder providedin Parital Recall. So, it is not easy to write a function which shows aview on the screen. However with a little practice, you can write sucha script. Here is a sample script which creates a simple sticky note view:\n\t•\tmain := {  viewBounds: {left: 0, top: 0, right: 200, bottom: 106},   viewJustify: 80,   _proto: @180 };memo := {   viewBounds: {left: 8, top: 8, right: 192, bottom: 88},   viewFlags: 33553921,   viewFormat: 12545,   viewLineSpacing: 20,   viewClass: 81 };DeclareChild(main, memo, 'memo);newSticky := BuildContext(main); newSticky :Open();return nil;\nIn this example, we have to specify literal values for viewJustify,viewFlags, viewFormat, and viewClass. BecausePartial Recal does not offer pre-defined constants that are used to specifythose values. The viewClass 81, for example, represents clParagraphView.For more about those slots and the constant values, please refer to \"NewtonProgrammer's Guide\".\nThe main view is based on protoFloatNGo proto, whichis represented by a value @180. This is a special expression torefer to prototype frames or other objects in Newton OS. You can find thosevalues in \"Newton 2.0 Defs\" file which comes with Newton Toolkit.\nDeclareChild() is a special function that Partial Recall providesfor you. It helps you structure a view with children views. If you createa child view which belongs to another view, you must call this functionto declare the relationship:\n\t•\tDeclareChild(<parent view>, <child view>, <child view symbol>);\nThe above example does not take any parameter, but you still need togive one when you call. If you name the function \"sticky\", youcan call it like this way:\n\t•\tsticky open\nStructured Programming\nAlthough Partial Recall scripting function is not designed for buildinga large structured program, you may still need to write shared scriptsor subroutines within your script. You can easily achieve this using NewtonScript'sframe objects.\nThe next example shows how to create a frame that provides a set offunctions that can be shared inside the script. The frame named accessNameshas two functions namely person() and phone(). Person()takes an array of keywords, and finds a person record from Names soup.Phone() takes a person record, and returns the phone number. Whenyou call this script along with a person's name, it returns his/her phonenumber.\n\t•\taccessNames := {  person: func(keys)    begin      soup := GetUnionSoupAlways(\"Names\");      cursor := soup:query({words:keys});      return cursor:entry();    end,  phone: func(person)    begin      if person.phones[0] = nil then return \"no phone\";      return person.phones[0];    end,};person := accessNames:person(args);if person = nil then return \"no such a person\";return accessNames:phone(person);\nHere is another example, which shows more complicated frame model. Thecalculator frame object owns a stack and its accessor methodspush(), pop(), and next(). The calculatorworks like a stack machine, taking an expression in postfix notation (forexample, the postfix notation for an expression \"1 * 2 + 3\"is \"1 2 * 3 +\"). Each element or token of an expressionis passed through next() function. When a calculation complete,you can find the result on the top of the stack.\n\t•\tcalculator := {  stack: Array(80, nil),  offset: 0,  lookup: nil,  push: func(data)    begin      stack[offset] := data;      offset := offset + 1;    end,  pop: func()    begin      offset := offset - 1;      return stack[offset];    end,  next: func(token)    begin      if (temp := StringToNumber(token)) then        :push(temp);      else        (lookup := operators.(Intern(token))) and :lookup();    end,  operators: {    |+|: func() :push(:pop() + :pop()),    |-|: func() :push(-1 * (:pop() - :pop())),    |*|: func() :push(:pop() * :pop()),    |/|: func() :push(1 / (:pop() / :pop())),  },};foreach token in args do calculator:next(token);return calculator:pop();\nAssuming you name the function \"calc\", you can call it like:\n\t•\tcalc 12 34 + 56 78 90 / - *\nThe fuction would give you 2536.13333333333 as a result of the expression(12 + 34) * (56 - 78 / 90).\nNOTE: There is no error handlerimplemented in the example. For use in real world, you must be carefulabout checking data types in every places.\nFew Words About Inheritance\nAs you noticed in the last example, there is another frame operatorsembeded in calculator frame. This frame defines a set of functionsfor each operator (+, -, *, and /).When the next() function encounters an operator, it sets the functionobject to lookup slot. In this way, each operator function caninherit the stack accessor methods.\nYou may come out a smarter way to propagate frame values to anotherusing the NewtonScript inheritance mechanism. For more information aboutframe and inheritance, please refer to \"NewtonScript Reference\".",
+   "chars": 8588
+  }
+ ],
+ "images": [
+  {
+   "file": "About Partial Recall/paritalrecall9.gif",
+   "src": "media/eb73e2004637/paritalrecall9.gif"
+  },
+  {
+   "file": "About Partial Recall/partialrecall1.gif",
+   "src": "media/0e2fb33800c4/partialrecall1.gif"
+  },
+  {
+   "file": "About Partial Recall/partialrecall10.gif",
+   "src": "media/0732839cf003/partialrecall10.gif"
+  },
+  {
+   "file": "About Partial Recall/partialrecall11.gif",
+   "src": "media/c48108eab8c1/partialrecall11.gif"
+  },
+  {
+   "file": "About Partial Recall/partialrecall12.gif",
+   "src": "media/8571da5ffe74/partialrecall12.gif"
+  },
+  {
+   "file": "About Partial Recall/partialrecall13.gif",
+   "src": "media/2b4e1550e221/partialrecall13.gif"
+  },
+  {
+   "file": "About Partial Recall/partialrecall14.gif",
+   "src": "media/b3b00168ba0a/partialrecall14.gif"
+  },
+  {
+   "file": "About Partial Recall/partialrecall15.gif",
+   "src": "media/0b05081d367e/partialrecall15.gif"
+  },
+  {
+   "file": "About Partial Recall/partialrecall16.gif",
+   "src": "media/82854c2072d2/partialrecall16.gif"
+  },
+  {
+   "file": "About Partial Recall/partialrecall17.gif",
+   "src": "media/2ac9fb1bd8e9/partialrecall17.gif"
+  },
+  {
+   "file": "About Partial Recall/partialrecall18.gif",
+   "src": "media/d0d1ed51dda6/partialrecall18.gif"
+  },
+  {
+   "file": "About Partial Recall/partialrecall2.gif",
+   "src": "media/815e0a8bf7e9/partialrecall2.gif"
+  },
+  {
+   "file": "About Partial Recall/partialrecall3.gif",
+   "src": "media/67e046bed07b/partialrecall3.gif"
+  },
+  {
+   "file": "About Partial Recall/partialrecall4.gif",
+   "src": "media/094e37949b7e/partialrecall4.gif"
+  },
+  {
+   "file": "About Partial Recall/partialrecall5.gif",
+   "src": "media/0c9d41adf434/partialrecall5.gif"
+  },
+  {
+   "file": "About Partial Recall/partialrecall6.gif",
+   "src": "media/4c3d678c243d/partialrecall6.gif"
+  },
+  {
+   "file": "About Partial Recall/partialrecall7.gif",
+   "src": "media/075662c72da4/partialrecall7.gif"
+  },
+  {
+   "file": "About Partial Recall/partialrecall8.gif",
+   "src": "media/30f41b7ada77/partialrecall8.gif"
+  },
+  {
+   "file": "About Partial Recall/partialrecall9.gif",
+   "src": "media/a1f3ff1e1165/partialrecall9.gif"
+  }
+ ],
+ "files": [
+  {
+   "file": "Partial Recall 0.2.pkg",
+   "size": 15352,
+   "role": "package",
+   "download": "unna/utilites/notes_enhancements/PartialRecall0.2/Partial Recall 0.2.pkg"
+  },
+  {
+   "file": "About Partial Recall/paritalrecall9.gif",
+   "size": 779,
+   "role": "image",
+   "src": "media/eb73e2004637/paritalrecall9.gif",
+   "download": "unna/utilites/notes_enhancements/PartialRecall0.2/About Partial Recall/paritalrecall9.gif"
+  },
+  {
+   "file": "About Partial Recall/partialrecall.html",
+   "size": 12403,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/utilites/notes_enhancements/PartialRecall0.2/About Partial Recall/partialrecall.html"
+  },
+  {
+   "file": "About Partial Recall/partialrecall1.gif",
+   "size": 2203,
+   "role": "image",
+   "src": "media/0e2fb33800c4/partialrecall1.gif",
+   "download": "unna/utilites/notes_enhancements/PartialRecall0.2/About Partial Recall/partialrecall1.gif"
+  },
+  {
+   "file": "About Partial Recall/partialrecall10.gif",
+   "size": 8134,
+   "role": "image",
+   "src": "media/0732839cf003/partialrecall10.gif",
+   "download": "unna/utilites/notes_enhancements/PartialRecall0.2/About Partial Recall/partialrecall10.gif"
+  },
+  {
+   "file": "About Partial Recall/partialrecall11.gif",
+   "size": 3996,
+   "role": "image",
+   "src": "media/c48108eab8c1/partialrecall11.gif",
+   "download": "unna/utilites/notes_enhancements/PartialRecall0.2/About Partial Recall/partialrecall11.gif"
+  },
+  {
+   "file": "About Partial Recall/partialrecall12.gif",
+   "size": 11839,
+   "role": "image",
+   "src": "media/8571da5ffe74/partialrecall12.gif",
+   "download": "unna/utilites/notes_enhancements/PartialRecall0.2/About Partial Recall/partialrecall12.gif"
+  },
+  {
+   "file": "About Partial Recall/partialrecall13.gif",
+   "size": 2128,
+   "role": "image",
+   "src": "media/2b4e1550e221/partialrecall13.gif",
+   "download": "unna/utilites/notes_enhancements/PartialRecall0.2/About Partial Recall/partialrecall13.gif"
+  },
+  {
+   "file": "About Partial Recall/partialrecall14.gif",
+   "size": 1267,
+   "role": "image",
+   "src": "media/b3b00168ba0a/partialrecall14.gif",
+   "download": "unna/utilites/notes_enhancements/PartialRecall0.2/About Partial Recall/partialrecall14.gif"
+  },
+  {
+   "file": "About Partial Recall/partialrecall15.gif",
+   "size": 1456,
+   "role": "image",
+   "src": "media/0b05081d367e/partialrecall15.gif",
+   "download": "unna/utilites/notes_enhancements/PartialRecall0.2/About Partial Recall/partialrecall15.gif"
+  },
+  {
+   "file": "About Partial Recall/partialrecall16.gif",
+   "size": 1993,
+   "role": "image",
+   "src": "media/82854c2072d2/partialrecall16.gif",
+   "download": "unna/utilites/notes_enhancements/PartialRecall0.2/About Partial Recall/partialrecall16.gif"
+  },
+  {
+   "file": "About Partial Recall/partialrecall17.gif",
+   "size": 1144,
+   "role": "image",
+   "src": "media/2ac9fb1bd8e9/partialrecall17.gif",
+   "download": "unna/utilites/notes_enhancements/PartialRecall0.2/About Partial Recall/partialrecall17.gif"
+  },
+  {
+   "file": "About Partial Recall/partialrecall18.gif",
+   "size": 1107,
+   "role": "image",
+   "src": "media/d0d1ed51dda6/partialrecall18.gif",
+   "download": "unna/utilites/notes_enhancements/PartialRecall0.2/About Partial Recall/partialrecall18.gif"
+  },
+  {
+   "file": "About Partial Recall/partialrecall2.gif",
+   "size": 3228,
+   "role": "image",
+   "src": "media/815e0a8bf7e9/partialrecall2.gif",
+   "download": "unna/utilites/notes_enhancements/PartialRecall0.2/About Partial Recall/partialrecall2.gif"
+  },
+  {
+   "file": "About Partial Recall/partialrecall3.gif",
+   "size": 2806,
+   "role": "image",
+   "src": "media/67e046bed07b/partialrecall3.gif",
+   "download": "unna/utilites/notes_enhancements/PartialRecall0.2/About Partial Recall/partialrecall3.gif"
+  },
+  {
+   "file": "About Partial Recall/partialrecall4.gif",
+   "size": 1594,
+   "role": "image",
+   "src": "media/094e37949b7e/partialrecall4.gif",
+   "download": "unna/utilites/notes_enhancements/PartialRecall0.2/About Partial Recall/partialrecall4.gif"
+  },
+  {
+   "file": "About Partial Recall/partialrecall5.gif",
+   "size": 2655,
+   "role": "image",
+   "src": "media/0c9d41adf434/partialrecall5.gif",
+   "download": "unna/utilites/notes_enhancements/PartialRecall0.2/About Partial Recall/partialrecall5.gif"
+  },
+  {
+   "file": "About Partial Recall/partialrecall6.gif",
+   "size": 3596,
+   "role": "image",
+   "src": "media/4c3d678c243d/partialrecall6.gif",
+   "download": "unna/utilites/notes_enhancements/PartialRecall0.2/About Partial Recall/partialrecall6.gif"
+  },
+  {
+   "file": "About Partial Recall/partialrecall7.gif",
+   "size": 1556,
+   "role": "image",
+   "src": "media/075662c72da4/partialrecall7.gif",
+   "download": "unna/utilites/notes_enhancements/PartialRecall0.2/About Partial Recall/partialrecall7.gif"
+  },
+  {
+   "file": "About Partial Recall/partialrecall8.gif",
+   "size": 2559,
+   "role": "image",
+   "src": "media/30f41b7ada77/partialrecall8.gif",
+   "download": "unna/utilites/notes_enhancements/PartialRecall0.2/About Partial Recall/partialrecall8.gif"
+  },
+  {
+   "file": "About Partial Recall/partialrecall9.gif",
+   "size": 4059,
+   "role": "image",
+   "src": "media/a1f3ff1e1165/partialrecall9.gif",
+   "download": "unna/utilites/notes_enhancements/PartialRecall0.2/About Partial Recall/partialrecall9.gif"
+  },
+  {
+   "file": "About Partial Recall/samplescripts.html",
+   "size": 10169,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/utilites/notes_enhancements/PartialRecall0.2/About Partial Recall/samplescripts.html"
+  }
+ ],
+ "notPackages": []
+}

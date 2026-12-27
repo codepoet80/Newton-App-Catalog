@@ -1,0 +1,33 @@
+{
+ "id": "internet-email-enotes2-0d1",
+ "docs": [
+  {
+   "file": "enotes-2-dev-release-1.sit.hqx/eNotes 2 dev release 1/readme.txt",
+   "kind": "text",
+   "text": "28 September 1996\n\nENOTES 2.0 DEVELOPMENT RELEASE 1\n\nWELCOME TO ENOTES 2.0d1\n\nThis is a preview development release of eNotes, and as such, is not yet complete or ready for serious testing. It is being made freely available to give a preview of what is to become the smallest memory footprint, simplest and most powerful email system for Newton OS2. We strongly discourage you from using it as your main email software. We recommend you continue to use eNotes 1.6. Further releases with additional features will be made available soon.\n\neNotes 2.0 is specifically designed for Newton devices running version 2.0 of the operating system and the Internet Enabler software. At this stage, we only recommend the MP130 for running NIE and therefore eNotes.\n\nFEEDBACK\n\nFor this release we are not seeking extensive bug reports - we already know about most of them, and eNotes' current lack of error information doesn't give us much to go on if you do find a new one.\n\nWhat we would like is feedback on the user interface, or any other general thoughts or ideas so that we can improve it to meet your needs before the final release.\n\nWHAT DOES ENOTES 2.0 DEVELOPMENT RELEASE 1 DO?\n\neNotes allows you to connect to your server by PPP or SLIP (using Apple's Newton Internet Enabler) and both send and receive messages. enotes 2.0 can successfully receive messages up to the size of your available storage space at speeds up to 28.8 Kbps - we encourage you test with big messages.\n\nINSTALLING AND SETTING UP ENOTES 2.0\n\nenotes 2.0 comes as a single package, which you can install on your Newton using Apple's Newton Package Installer for Windows or Macintosh.\n\nAll configuration for enotes 2.0 is done using the \"eNotes Services\" app in the \"Setup\" folder of the extras drawer. You can then connect to your internet service provider from here, or connect from the in/out box.\n\nA NOTE FOR USERS OF ENOTES 1.6\n\nenotes 2.0 and eNotes 1.6 can be safely installed and used on the same Newton, so you don't need to remove eNotes 1.6 if you want to try enotes 2.0.\n\nWHAT'S MISSING FROM THIS DEVELOPMENT RELEASE?\n\nThe following is a list of things that are not complete in this release, but will appear in the next few releases.\n\n- Message filtering. Code to filter mail based on message size, sender, recipient, subject and a variety of other things is currently in the works.\n\n- Interactive on line browsing In future releases, you will be able to connect to your server, download information on available messages and then select the messages you wish to download in full.\n\n- Forwarding and copying to the Notes App\n\n- Viewing of very large messages.At the moment, very large messages are received but eNotes will only display the first 4 Kb.\n\n- Error and cancel handling. Very few errors are currently handled correctly, and the same goes for the Stop button. Most of the time the Newton will just stop what it's doing and sit there. After that you have to open the back panel and hit the reset button. This code will definitely be there in the next release!\n\n- Status notification is limited. In particular, the bar showing progress when receiving messages is only updated at the end of each message\n\n- Documentation. This readme file is only part of a comprehensive set of documentation.\n\n- Connection via UNIX shell. This version works only with Apple's Newton Internet Enabler. Future versions will allow serial connection, as eNotes 1.6 did.\n\n- MIME message handling\n\n- Intelligent text wrapping. The code from eNotes 1.6 which intelligently rewrapped text to fit the Newton screen has not yet been incorporated\n\n- Addressing a message through a specific service. The addressing slip allows you so specify that a message be sent via a particular service, but at the moment any message will be sent by the first available service.\n\n\nSend any comments to: enotes@pobox.com http://www.pobox.com/~enotes",
+   "chars": 3890
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "enotes-2-dev-release-1.sit.hqx",
+   "size": 82026,
+   "role": "archive",
+   "download": "unna/internet/email/ENotes2.0d1/enotes-2-dev-release-1.sit.hqx"
+  },
+  {
+   "file": "enotes-2-dev-release-1.sit.hqx/eNotes 2 dev release 1/readme.txt",
+   "size": 3896,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "enotes-2-dev-release-1.sit.hqx/eNotes 2 dev release 1/enote2d1.pkg",
+   "size": 138072,
+   "role": "package",
+   "download": "unpacked/b46098fba996/enote2d1.pkg"
+  }
+ ],
+ "notPackages": []
+}

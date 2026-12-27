@@ -1,0 +1,73 @@
+{
+ "id": "utilites-alarms-clocks-timers-alarmpak1-4-2",
+ "docs": [
+  {
+   "file": "Comments about AlarmPak 1.4.2",
+   "kind": "text",
+   "text": "AlarmPak 1.4.2 - Ever notice how ineffectual the Newton's alarm function is? Ever miss an appointment because your Newton beeped when you were in the hallway, you didn't hear it, and then your Newton fell asleep? If this is a problem, AlarmPak may be the answer. AlarmPak captures the Reminder messages from the Dates application and handles these message much better than the Newton does. AlarmPak lets you set the volume, beep, and frequency of alarms. AlarmPak also remembers an unlimited number of reminder messages, so you don't have to.",
+   "chars": 542
+  },
+  {
+   "file": "Readme.txt",
+   "kind": "text",
+   "text": "AlarmPak™© 1995 Atomic Software.  All rights reserved.Ever notice how ineffectual the Newton's alarm function is?  Ever miss an appointment because your Newton beeped when you were in the hallway, you didn't hear it, and then your Newton fell asleep? If this is a problem, AlarmPak may be the answer.AlarmPak captures the Reminder messages from the Dates application and handles these message much better than the Newton does.  AlarmPak lets you set the volume, beep, and frequency of alarms.  AlarmPak also remembers an unlimited number of reminder messages, so you don't have to.WARNING\n\nWhen you install AlarmPak for the first time, a new data file (called a “soup” in Newton terminology) will be added to your internal store.  This soup will use about 4K of internal storage space.  You should never remove this soup, according to Apple Computer, Inc. developer's notes on the alarm functions used by the Newton.  This soup is used by AlarmPak to store “snoozed” reminders.If you have installed Alarmist, NotePak, AlarmPak, or any other alarm-related program on your Newton, this soup has already been added to your internal store and you need not concern yourself.  Once the soup has been installed by one program, all alarm-related programs can use it and it does not get installed multiple times.Installation\n\nInstall the package manual.pkg first.  Read the manual and determine if AlarmPak is for you.If you want to install AlarmPak, install the package AlarmPak.pkg.  Follow the directions in the manual.Technical support\n\nAtomic Software-AppleLink: allan.marcus-eWorld/NewtonMail: allan.m-CompuServe: 74774,1415-InterNet: atomic.software@pobox.com-Voice: 505-672-0370Change history:\n\nVersion 1.4>\tAdded Auto Snooze option.>\tAlarmPak should now be compatible with the Original MessagePads.Version 1.31>\tAdded Auto Alarm in Dates option.Version 1.2>\tAdded “Gradually Increase Volume preference.Version 1.12>\tFixed a bug when loading AlarmPak.Version 1.1>\tAdded API for other programs to use AlarmPak.>\tShould work with German 120.Version 1.01>\tShould work with the French OS.",
+   "chars": 2083
+  },
+  {
+   "file": "AP_Order.txt",
+   "kind": "text",
+   "text": "AlarmPak™ Registration Form\n\nIf you like the program and wish to own a license to use it, please send us this registration form and your payment.  Atomic Software448 Bryce StreetLos Alamos, NM  87544Your Name\n\nAddress\n\nCity\n\nState\n\n\nZip\n\n  Country\n\nComputer Preference:  [ ] Mac\n[ ] Windowse-mail Service\n\ne-mail address\n\n Quantity of Licenses (one per Newton)\tx  $15.00\nPrice per License ($15 US/each)\n\n Subtotal\n\n New Mexico Gross Receipts Tax ($0.94/ea) - NM residents only.\n\n Total Enclosed\tI have read, understand, and agree with the ATMOIC SOFTWARE LICENSE AGREEMENT (signature is required):Signature:\n\n\nDate:",
+   "chars": 615
+  },
+  {
+   "file": "API.DOC",
+   "kind": "word",
+   "text": "AlarmPak API\n\nWe all know how deficient the built in alarms function is.  AlarmPak fixes many of these short-comings.  You can integrate AlarmPak into your application very easily!\n\nBasically, AlarmPak captures the text sent to the Notify() function.  If you use the basic alarm syntax and you rely on a basic Notify event for the alarm, then you program will work with AlarmPak 1.1 (soon to be released).\n\nTo benefit from AlarmPak, you just have to register your app in an array maintained at the root level.   The code to do this resides in your Project Data and is very easy.  Here’s an example:\n\nInstallScript := func(pf) begin\n// Make sure the Alarm registration array is there\nif not hasslot(getroot(),'AlarmRegistration) then\n\tgetroot().AlarmRegistration:=EnsureInternal([]);\n\n// AlarmPak register's the Dates Application like this\nAddArraySlot(getroot().AlarmRegistration,\n    {Phrase: \"Gedankenstütze\", AppSymbol: kAppSymbol});  // \"reminder\" in German\nAddArraySlot(getroot().AlarmRegistration,\n    {Phrase: \"Rappel\", AppSymbol: kAppSymbol});  // \"reminder\" in french\nAddArraySlot(getroot().AlarmRegistration,\n   {Phrase: \"Reminder\", AppSymbol: kAppSymbol});\n\n// kAppSymbol is a constant that you've previously defined\n\n/*  substitute any word or phrase for \"Reminder\" that your app uses in the first line of the alarm text for example, if you title the alarm \"NotePak Alert:\", then you would substitute \"NotePak Alert\" for reminder.  You could also just use \"Alert\", AlarmPak looks for the word or phrase in the array in the title of the alarm.\n*/\nend;\n\n\nRemoveScript := func(pf) begin\n// Unregister the phrases that we installed in the install script\n   local pos;\n   pos := ArrayPos(getroot().AlarmRegistration, kAppSymbol, 0, func(i, e) i = e.AppSymbol);\n   while pos do begin\n        ArrayRemoveCount(getroot().AlarmRegistration, pos, 1);\n           pos := ArrayPos(getroot().AlarmRegistration, kAppSymbol, 0, func(i, e) i = e.AppSymbol);\n   end;\nend;\n----------------------  end ----------------------\n\nYou register any word or phrase in the getroot().AlarmRegistration array.  When you call the alarm API, you pass any text you want into the function, as long as the second element of the thrid parameter contains the word or phrase you registered.  When the alarm is activated, AlarmPak will display your alert, not the basic notify dialog.  AlarmPak lets the user set the sound, volume and repeat interval of the alert, as well as be able to snooze the alert! A much better solution than just one beep!\n\nAlarmPak automatically registers the word “Reminder” in English, French and German, so if you want to use the word “Reminder” in your alarm you do not need to register it!\n\nHere’s an example of an alarm that would automatically trigger AlarmPak.  If you use this syntax, then you do not need to register your word or phrase:\n\ncall kAddAlarmFunc with (\"app:sig\", time()+10,\n  [kNotifyAlert,\"My Reminder\",\"Call Mom about dad’s birthday!\"],nil,nil)\n\nYou could put whatever you want where the above code reads “My Reminder,” as long as you either use the word “Reminder” or you register the word or phrase you will use.  It’s that simple!\n\nHere’s the best part: there’s no royalty for this!  You may include a notice of compatibility in any and all marketing materials!  You can even make arrangements to license AlarmPak from Atomic Software for a very reasonable fee.\n\nI hope this makes sense to you.  If not, please send me an eMail or call.\n\nAllan Marcus\nAtomic Software\n\nallan@apple.com (no affiliation with Aple Computer, Inc.)\nAppleLink: allan.marcus\neWorld: allan.m\nCIS: 74774,1415\n505-672-0370\nÄ/Ä$(`\n¶ÊÑ]w\nÊÑU6‡gg\nÊÑ~%ê\nÊÑU2∏\nÊÑt|^\n.˜ÚÌË„ËÌÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚÚﬁÚÚÚÚÚÚÚÚÚÚŸÚÚÚË‘ËÌËÌÚÚÚËÌËœË ËËËËËËËËË\nV&p&r(’(ö(÷(ø(û)\n2\n2j2á9Ÿ9€:~;œ<\n<s<t<Ä<˙>m~Ù\n@ˇÏˇÓ\n-:StyleWriter II\nGeneva\n\tHelvetica¿",
+   "chars": 3811
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "API.DOC",
+   "size": 5632,
+   "role": "document",
+   "kind": "word",
+   "download": "unna/utilites/alarms-clocks-timers/AlarmPak1.4.2/API.DOC"
+  },
+  {
+   "file": "AP_Order.txt",
+   "size": 946,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/alarms-clocks-timers/AlarmPak1.4.2/AP_Order.txt"
+  },
+  {
+   "file": "AlarmPak.pkg",
+   "size": 49752,
+   "role": "package",
+   "download": "unna/utilites/alarms-clocks-timers/AlarmPak1.4.2/AlarmPak.pkg"
+  },
+  {
+   "file": "Comments about AlarmPak 1.4.2",
+   "size": 543,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/alarms-clocks-timers/AlarmPak1.4.2/Comments about AlarmPak 1.4.2"
+  },
+  {
+   "file": "Manual.pkg",
+   "size": 59144,
+   "role": "package",
+   "download": "unna/utilites/alarms-clocks-timers/AlarmPak1.4.2/Manual.pkg"
+  },
+  {
+   "file": "Readme.txt",
+   "size": 2127,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/alarms-clocks-timers/AlarmPak1.4.2/Readme.txt"
+  }
+ ],
+ "notPackages": []
+}

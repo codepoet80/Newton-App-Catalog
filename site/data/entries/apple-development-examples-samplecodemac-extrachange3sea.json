@@ -1,0 +1,54 @@
+{
+ "id": "apple-development-examples-samplecodemac-extrachange3sea",
+ "docs": [
+  {
+   "file": "Extra Change-3.sea.hqx/Extra Change-3/ExtraChange.text",
+   "kind": "text",
+   "text": "// Text of project ExtraChange written on 11/21/95 at 1:40 PM\n// Beginning of file ExtraChange.t\n\n// Before Script for \"_view000\"\n// Copyright ©1995 Apple Computer, Inc.  All rights reserved.\n\n\n_view000 :=\n    {viewFlags: 5,\n     viewFormat: nil,\n     viewBounds: {left: 0, top: 0, right: 0, bottom: 0},\n     viewSetupDoneScript:\n       func()\n       begin\n\n         //change our extras info to the other state\n         call kSetExtrasInfoFunc with (kAppSymbol, if stateOne then {icon: two, text: \"Two\"} else {icon: one, text: \"Hup\"});\n         stateOne := NOT stateOne;\n\n         //this sample has no UI apart from the icon in the extras drawer, so quit\n         AddDeferredAction(func() GetRoot().(kAppSymbol):Close(),[]);\n\n       end,\n     stateOne: true,\n     one: GetPictAsBits(\"one\", 1),\n     two: GetPictAsBits(\"two\", 1),\n     viewClass: 74\n    };\n\n\nconstant |layout_ExtraChange.t| := _view000;\n// End of file ExtraChange.t",
+   "shared": true,
+   "chars": 930
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Extra Change-3.sea.hqx",
+   "size": 37112,
+   "role": "archive",
+   "download": "unna/apple/development/Examples/SampleCodeMac/Extra Change-3.sea.hqx"
+  },
+  {
+   "file": "Extra Change-3.sea.hqx/Extra Change-3/README.Extra Change",
+   "size": 1324,
+   "role": "other"
+  },
+  {
+   "file": "Extra Change-3.sea.hqx/Extra Change-3/ExtraChange.rsrc",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "Extra Change-3.sea.hqx/Extra Change-3/ExtraChange.t",
+   "size": 2218,
+   "role": "other"
+  },
+  {
+   "file": "Extra Change-3.sea.hqx/Extra Change-3/ExtraChange",
+   "size": 856,
+   "role": "other"
+  },
+  {
+   "file": "Extra Change-3.sea.hqx/Extra Change-3/ExtraChange.pkg",
+   "size": 6112,
+   "role": "package",
+   "download": "unpacked/78296530ee98/ExtraChange.pkg"
+  },
+  {
+   "file": "Extra Change-3.sea.hqx/Extra Change-3/ExtraChange.text",
+   "size": 955,
+   "role": "document",
+   "kind": "text"
+  }
+ ],
+ "notPackages": []
+}

@@ -1,0 +1,34 @@
+{
+ "id": "applications-robopicture",
+ "docs": [
+  {
+   "file": "Readme.txt",
+   "kind": "text",
+   "text": "RoboPicture\n\n-What?-\n\n\tThis program connects to any Tibet/Sierra Imaging compatible camera and allows to take photos from the newton.  You can also use ANY remote control to make the camera shoot.\n\tThis program needs RoboPic.pkg to work.\n\tIt will tell you also how many photos are left in the camera.\n-Who?-\n\tIs has only been tested with a UMP2000 and a sanyo VPC-X350 camera.\n\tShould work with any 2.0 Newton.\n\n-How?-\n\n\tInstall RoboPic.pkg first, RoboPicture.pkg won't install if it's not present.\n\n\tThe camera must have the lenses opened, my camera allows to take photos in recording mode or play mode, yours may vary.\n\tPut the camera in whatever mode you prefer before connecting it to the newton.  Flash on/off, picture quality, etc...\n\n\tOnce the camera and the newton are connected, launch the program and push the  \"Take a picture now\" button.\n\n\tYou can also check the \"Allow Infrared Control\" box and, pointing at your newton's IR port, push any button of any IR capable device. You can use a tv remote, a mobile phone, a palm, etc.  Great for family photos!\n\n\n-Bugs and ToDo-\n\n\tThe InfraRed port of your newton could not recevive any IR signal after a reset.  To fix this, you need to try to beam a note or something and stop it after a few seconds.  It should work now.\n\n\tI plan to make it take photos periodically on a configurable time basis.  You want to see how a plant grows?  :)\n\n\tI would like to make the process of taking a photo, download it and send it via email automatically.\n\n\tMaybe a NPDS plug-in... Your newton as a Web Cam Server!\n\n\nPlease send me any not too obvious bug you find.  Also anything you would like to see inplemented in the program.\n\nThis couldn't have been done without Ken Whitcom.   Thanks Ken.\n\nEnjoy!\n\nDaniel Padilla\t\t08/dic/2001\n\ndaniel.padilla@wanadoo.es",
+   "chars": 1800
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Readme.txt",
+   "size": 1806,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/RoboPicture/Readme.txt"
+  },
+  {
+   "file": "RoboPicture.pkg",
+   "size": 10688,
+   "role": "package",
+   "download": "unna/applications/RoboPicture/RoboPicture.pkg"
+  },
+  {
+   "file": "Robopic.pkg",
+   "size": 88680,
+   "role": "package",
+   "download": "unna/applications/RoboPicture/Robopic.pkg"
+  }
+ ],
+ "notPackages": []
+}

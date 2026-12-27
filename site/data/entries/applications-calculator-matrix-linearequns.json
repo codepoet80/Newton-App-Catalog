@@ -1,0 +1,28 @@
+{
+ "id": "applications-calculator-matrix-linearequns",
+ "docs": [
+  {
+   "file": "Matrix.txt",
+   "kind": "text",
+   "text": "Lunar Matrix BetaCopyright Lunar Engineering 1994-1995.All Rights Reserved.\nAuthor: As hish Mishra\nThis application is freeware.  This document must be included in distribution with the package.\nThe full commercial version will soon be available with MagiCalc.\nContact Lunar Engineering at the address below for more details.\nThomas Y. Rhee\nLunar Engineering235 Riverview AvenueSuite 3LCliffside Park, NJ 07010How to use Matrix:\nMatrix will allow you to solve upto 6 unknowns in the form of linear equations.\nFor example, Matrix lets you solve:3x+4y=104x+7y=14To solve this set of equations, you would first switch to a 2x2 matrix (using the Matrix Size drop-down).Next, tap on the cell A1, and enter 3Tap on cell A2 and enter 4Tap on cell A and 10Tap on cell B1 and enter 4Tap on cell B2 and enter 7Tap on cell B and enter 14Pressing solve will produce your results.\nResults will be displayed in cells next to the 10 and 14.To view the results in better accuracy, simply tap on the cell.\nYour answers will be:x=2.8 and y=0.4Matrix allows you to use single-line NewtonScript expressions directly in your cells.\nThus, if you had an equation like:\n(3+5/9)x + tan(2) = 10You would simply enter it into the cells.  Matrix will calculate the result.ie. Tap on A1, and enter 3+5/9 and press the close box.  Matrix will put the correct result (3.555..) into the cell.   Similarily, you can enter tan(2) into cell A2, and Matrix will put -2.18504 into the cell (radians).Disclaimer: (By using this product, you are agreeing to the following).NS currently has a number of known bugs when dealing with numerics.  Lunar Engineering accepts no responsibility for use or inability to use this product due to those problems.  In no case will Lunar Engineering be liable for any use of this product.",
+   "chars": 1784
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Matrix.pkg",
+   "size": 33588,
+   "role": "package",
+   "download": "unna/applications/calculator/Matrix-LinearEquns/Matrix.pkg"
+  },
+  {
+   "file": "Matrix.txt",
+   "size": 1771,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/calculator/Matrix-LinearEquns/Matrix.txt"
+  }
+ ],
+ "notPackages": []
+}

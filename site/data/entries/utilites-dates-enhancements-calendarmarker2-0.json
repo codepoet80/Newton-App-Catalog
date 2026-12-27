@@ -1,0 +1,47 @@
+{
+ "id": "utilites-dates-enhancements-calendarmarker2-0",
+ "docs": [
+  {
+   "file": "ReadMe.txt",
+   "kind": "text",
+   "text": "Calendar Marker Version 2.0, Oct 4th, 1995A utility for the Newton Dates Application\n\nNOTE!!! ==> $10 Shareware <== NOTE!!(but free to registered 1.x users - thanks for paying!)New In Version 2.0:* Must be installed on internal store (*NOT* on a card) to  avoid the grip of death.* Faster operation! The full display now is computed in  under 2 seconds, less depending on what options you enable.   This is due to the use of NTK 1.5 and selective displays.* User configurable: Prefs app can configure CM to  display week numbers, meetings,  repeating meetings, day notes, repeating day notes, and  either Boxed or Underlined day notes.  * Works with older (1.05 and 1.11) Newton software to display  dates correctly in non-US locals. If the display of days is  incorrect, select \"Weeks start on Monday\" in the prefs app.* Prefs app can be removed from Newton once preference are  selected.  * Only works with current Newtons running OS 1.3x, 1.11, 1.05,  etc. We'll see what happens when 2.0 comes out!  Do you ever wish you could tell when you have meetings and anniversaries (day notes), just by glancing at the small calendar displayed in the upper right corner of the Dates display? You know, just like those $50 pocket organizers that put boxes around anniversary dates, and little marks at the top or bottom of a day with a meeting in the morning or afternoon?\nCalendar Marker does just that! Every time you open the\nDates application, it swiftly checks for any and all daynotes and meetings in the current month. It also does this check when you change or make a new appointment, or select a new day to view. It then draws a box around any day with a day note, and places a small line to the left of any day with a meeting. A line is drawn near the top of a day with one or more morning meetings, while a line is drawn near the bottom for one or more afternoon meetings.\nYou can now see just how over-committed you are in a month!\nWhat about Week numbers? Calendar Marker displays those to the left of the month. It counts the first week in a year with more than 3 days as week1. If the first week in a year has 3 or fewer days in it,it is numbered the same a the last week of the previous year.\nIf the last week in a year has fewer than 4 days in it, it is numbered 1. Those are the rules.\n\nAbout the packages: Calendar Marker (CalMarkr.pkg) is an AutoPart, so it does not show up in your extras drawer. It uses almost no Heap at all(meaning you won't get \"out of memory\" messages because ofit!). It's very inexpensive!\nCalendar Marker Prefs (CMPrefs.pkg) is a regular application that will show up in your extras drawer. You use it to enable/disable the various CM options:* Show Week Numbers: If checked, week numbers are displayed* Weeks Start on Monday: If checked, draws all marks correctly\tfor Dates apps that display the first day of the week as\tMonday (ie, European Dates) - Most times, CM will detect\tthis with the current (1.3x) operating system. If it\tdoesn't for your Newton, just check this box!* Show Meetings: Master on/off switch to show repeating and\tnon-repeating meetings\t* Non-Repeating: Enable/Display non-repeating meetings\t* Repeating: Enable/Display repeating meetings (slower)* Show Day Notes: Master on/off switch to show repeating and\tnon-repeating Day Notes\t* Non-Repeating: Enable/Display non-repeating Day Notes\t* Repeating: Enable/Display repeating Day Notes (slower)\t* Draw Box: If checked, a box is drawn for Day Notes, \t\totherwise the date is underlined (I like underlined!)\n\nInstalling Calendar Marker: If you currently have an old version of CM installed, remove it before installing this version.\nUse your favorite package installer to install CalMarkr.pkgand CMPrefs.pkg on your Newton. It will work when installed ona card, but it will cause the \"grip of death\". I had to make this change because it would use too much heap otherwise. Once you have your pref set the way you like them, you can remove the CMPrefs.pkg package.\nCalendar Marker will work with other calendar packages (such as Action Names & Agenda) if you install it AFTER those packages.\nIf you delete AN&A, you should reset your Newton so CM can start working again. If you have AN&A installed on a card, put CM on the card AFTER AN&A. This is a limitation of the Newtonoperating system and an inherent danger in patching existing applications.\n\nPaying for Calendar Marker:\nSend a Check in US funds for $10 to:\nJohn Schettino 97 Jewett Street Pepperell, MA 01463Comments, questions, feature requests,etc.: email js12@gte.com\n\n\nVisit my homepage for the latest info on Calendar Marker, andmy other projects!\nOLD ADDRESS (until end of 1995)  http://metro.turnpike.net/J/jschettino/index.html NEW ADDRESS  http://users.aol.com/PDCJohnS/index.html\n\nWhat's New in 1.2Week numbers. They're even computed correctly if you'rein Europe. I've also speeded up CM a bit. When you select a different day in the same month, CM just re-displays the previously computed marks.\nWhat's New in 1.1 (bugs! gahhh!) :Corrected a bug that caused problems for people with Calendar Marker (CM) and Action Names and Agenda (AN&A)installed.\nThis is a problem, since both packages try to patch the same part of the Dates application. While I cannotfix AN&A, what I can do is make sure that CM will work if you install it AFTER AN&A. If you delete AN&A, you should reset your Newton so CM can start working again. If you have AN&A installed on a card, put CM on the card AFTERAN&A. This is a limitation of the Newton operating system and an inherent danger in patching existing applications.\nCorrected a bug that prevented Calendar Marker from correctly calculating the date when the Newton is notin a US locale (thanks to Nils Segerdahl for reporting this bug and pointing out the specific problem!). Corrected a bug that caused the wrong days to be hilightedif you happen to not start your months on Sunday (thanks to Michael Schmidl reporting this bug.) Our friends in Europe should like this version better!",
+   "chars": 5995
+  },
+  {
+   "file": "Prefs.MSW",
+   "kind": "word",
+   "text": "»ˇˇˇˇ\n\nˇˇˇˇ\nÒ\t™U™U™U™U0ˇˇˇˇ\nˆˇ\n˜ˇ\n¯Ÿ±„ü8‡ˆ\n¯Ÿ±∂ÃmÄˆ\n˘±∂Ã}‡ˆ\n·ç±∂Ã``ˆ\n¡ç±≥á=¿ˆ\n3åq∑Åå∆\n1å9∂¡åÃ\nÿ\n∂¡åÿ\n8xˆ¡áò\nsE¨Ê∂sFm9Á4Áéq¿˛\n≈¨7º€«œlÕΩ∂ÿ€˝\n|œ±ˆÿ˚¿˛\nÜ€\n∂€\n`Ã1Üÿ¿¿˛\nÛŸÌû{\n<«∞ˆŒ{Ä˛\nd‘Tc$U.Î2˜õ\n�’’¡T”¨U))K õ\n€R’¡T÷°M))z\n\nR‘@ˆ„(M))B\nmƒ’a@ˆs¤Dé.:0õ\nTc$Ä9•Ã8U3Žd@÷\nXÑ§UJR\n�T÷°€‘Ð„¤UJRr€÷\nˆ„(@’P„¤IJR‘ö\nmÄàs•á\t–C$I2Nqˆ\nd’©ŒëŽ`\n¶p$Œ1ùq¿˛\n<�’’¢ªRJR€\n<Ç©Kπ)HIJ@˛\n€R’¢«ÞJR@\nÇiH)Èy…J@˛\niH%\tBIJ@˛\nmƒ’aBIÎ*NÀ\nmÇ&H$Ó9≈I¿˛\n<ƒ’”„”¤û\n‚ž—œ”¤û\nP”$”¤û\nmÇN„úTú˚\n\"*g1Ä\n¶p$Œ1ùq¿˛\n<�’’¢\n<Ç©Kπ)HIJ@˛\nÇiH)Èy…J@˛\nR‘B$ˆ&’@€\niH%\tBIJ@˛\nmƒ’aCÃˆ\"a;\nmÇ&H$Ó9≈I¿˛\n<ƒ’”„”¤û\n‚ž—œ”¤û\nP”$”¤û\nmÇN„úTú˚\n2I&D˚\n\tQ…(˚\n$H°)(˚\nmÉƒ8°∆D˚\nˇ¿ˇ˚˛ˇ\n€m∂÷\n€m∂◊Òˇ\n˘¯$ü¿\nò÷€m∂\nÉèÙ˘è\n÷€m∂\nçèÓyD\nÕ∂€f\nÕ∂€f\nˇ¿ˇ˚˛ˇ\n‡?ˇˇ¯\n\tT))@\n\nLÈ/\n8¢`†˛\n\n\n\ttitlePage\n&p&r(’(ö)\n3\"3#3$3%3&3'8ﬂ8‡8·8‚8„8‰8Â8Ê8Á8Ë8È8Í8Î8Ï8Ì9q9r9s9t9u9v9w9x9y9z:°\n(ˇ·ˇ‚\n-:LaserJet IIISi\nGillSansÄ",
+   "chars": 804
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "CMPrefs.pkg",
+   "size": 8216,
+   "role": "package",
+   "download": "unna/utilites/dates_enhancements/CalendarMarker2.0/CMPrefs.pkg"
+  },
+  {
+   "file": "CalMarkr.pkg",
+   "size": 42692,
+   "role": "package",
+   "download": "unna/utilites/dates_enhancements/CalendarMarker2.0/CalMarkr.pkg"
+  },
+  {
+   "file": "Prefs.MSW",
+   "size": 7168,
+   "role": "document",
+   "kind": "word",
+   "download": "unna/utilites/dates_enhancements/CalendarMarker2.0/Prefs.MSW"
+  },
+  {
+   "file": "ReadMe.txt",
+   "size": 6197,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/dates_enhancements/CalendarMarker2.0/ReadMe.txt"
+  }
+ ],
+ "notPackages": []
+}

@@ -1,0 +1,679 @@
+{
+ "id": "applications-newtonworks",
+ "docs": [
+  {
+   "file": "QFEX31/readme.txt",
+   "kind": "text",
+   "text": "QFExchange 3.1  Release Notes 5/9/97\n\nCopyright 1996-7, PelicanWare, Inc. All Rights Reserved.Changes from 3.0\n\n1.  Fixed Column width resizing problem of spreadsheets created in Microsoft Excel for Windows.2.  Fixed \"Receive Spreadsheet\" problem specific to Microsoft Excel97. Feedback and Comments\n\nPlease send feedback and comments to:support@pelicanware.comPhone: 503-221-1148Fax: 503-221-8709PelicanWare, Inc.550 SW Park Ave.Suite 270Portland, OR  97205Microsoft Excel is a trademark of Microsoft corporation.",
+   "chars": 514
+  },
+  {
+   "file": "qfexchange31/readme.txt",
+   "kind": "text",
+   "text": "QFExchange 3.1  Release Notes 5/9/97\n\nCopyright 1996-7, PelicanWare, Inc. All Rights Reserved.Changes from 3.0\n\n1.  Fixed Column width resizing problem of spreadsheets created in Microsoft Excel for Windows.2.  Fixed \"Receive Spreadsheet\" problem specific to Microsoft Excel97. Feedback and Comments\n\nPlease send feedback and comments to:support@pelicanware.comPhone: 503-221-1148Fax: 503-221-8709PelicanWare, Inc.550 SW Park Ave.Suite 270Portland, OR  97205Microsoft Excel is a trademark of Microsoft corporation.",
+   "chars": 514
+  },
+  {
+   "file": "qfw101/readme.txt",
+   "kind": "text",
+   "text": "QFWorks 1.0.1 Release Notes\n7/22/97\n\nCopyright 1996-7, PelicanWare, Inc. All Rights Reserved.\n\nPlease note that this release is an upgrade version.  It will not install to the Newton if a prior version of QFWorks has never been used on that Newton.\n\nChanges from QF Works 1.0\n=========================\n\nIncreased bottom margin on printed pages.\n\nFind before/on/after dates now works properly.\n\nScrubbing label cells while label locking is enabled is now prevented.\n\nNegative numbers in 0,000 format are now displayed correctly.\n\nImproved recalculation performance with new recalc algorithim.\n\nAdded new VLookupR and HLookupR functions which support inexact matches. For example:\n\t=VLookupR(3.5,A9:E11,2,true)\n\t=HLookupR(2,A1:B9,2,false)\n\tThe VLookupR and HLookupR functions work exactly as in Excel. The old VLookup and HLookup functions are still usable, as always.\n\nAdded eAnd and eOr (\"Excel And\" and \"Excel Or\" functions) to complement the eIf (\"Excel If\") function. For example:\n\t:eAnd(A1<2,A3>6)\n\t:eOr(A1=5,A3>10)\n\t:eIf(:eAnd(A1<3,A2>8),3,5)\n\nAdded optimization to improve scrolling speed in large worksheets.\n\nAdded RND function (\"round\") to allow rounding to a specific number of digits. For example:\n\t=RND(4.5555666,2)\n\n\nFeedback and Comments\n=====================\n\nPlease send feedback and comments to:\n\nInternet: support@pelicanware.com\n\nPhone: 503-221-1148\nFax: 503-221-8709\n\nUS Mail:\n\nPelicanWare, Inc.\n550 SW Park Ave.\nSuite 270\nPortland, OR  97205",
+   "chars": 1462
+  },
+  {
+   "file": "QFWorks1.1.2/read me",
+   "kind": "text",
+   "text": "QFWorks 1.1.2 Release Notes\n4/2/2001\n\nCopyright 1996-2001, PelicanWare, Inc. All Rights Reserved.\n\nPlease note that this release is an upgrade version.  A prior version of QF Works must have been installed and run or this version will not install.\n\nThe \"QFNewtWorks:donv\" icon will need to be deleted from the extensions folder in the extras drawer before installing this upgrade.\n\nCompatibility Warning\n=====================\n\nQuickFigure Works 1.1.2 shares a data format with QF Works 1.1.1 which is slightly different from that used by prior versions. If you install QuickFigure Works 1.1.2, it will be able to read worksheets created by version 1.0.x. However,  QuickFigure Works 1.0.x will not be able to read worksheets created or modified by QuickFigure Works 1.1.2.\n\nNote that this also applies to worksheets which are beamed from a Newton running QuickFigure Works 1.1.1 to Newtons running prior versions.\n\nChanges from QF Works 1.1.1\n==========================\n\nBug Fixes\n---------\n\n1. Fixed Y2K bug where dates in format mm/dd/yy were interpreted incorrectly.\n\n2. Buttons now resize properly in formula list editor after undo.\n\n3. Fixed a bug with selections beyond column Z (selecting from lower left to upper right or vice versa).\n\n4. Selections are no longer lost when scrolling so that the selection is off screen.\n\n5. Pressing the \"Home\" button in the Jump To Cell slip with label locking on now works.\n\n\nChanges from QF Works 1.0.1\n===========================\n\nNew features\n------------\n\nCell Borders.\n\nHide Gridlines.\n\nScrollbar feedback slip.\n\nResizeable input line.\n\n\"Set Column Width\" now operates on multiple columns.\n\nTapping on a cell when the caret is in the input slip (and you are not editing a formula) enters the data in the input line and switches the focus.\n\nPrint Selected Cells.\n\nMany performance optimizations.\n\nMixed text and numbers can now be entered without using a leading apostrophe. For instance, you can now enter \"1997 earnings\" in a cell, rather than having to enter \"'1997 earnings\".\n\nWhen entering data in percentage format (i.e. \"45%\"), the number of decimal places to display is now automatically detected from the value entered, rather than always being set to 2.\n\n\nBug Fixes\n---------\n\nUpdated pi constant to be 3.14159265358979.\n\nDecimal numbers in formulas no longer need to be preceded with a \"0\" (for example, \"=.65*D5\" is now valid).\n\nSelection slip can now be used to select cells from bottom to top and right to left.\n\nLabel locking now stays enabled after closing/reopening worksheet.\n\nSelecting from lower-left to top-right and top-right to lower-left now works.\n\nProtection state is now saved when QF is closed.\n\nNumber and Date formatting are no longer heap-dependent (you can now format large areas of the worksheet). Keep in mind that if you do format large areas of the worksheet, you will end up using significantly more storage space than you would by only formatting the cells you actually use.\n\nMaxRange() function now works properly when the largest number in a range is negative.\n\nVar() function now ignores empty cells, rather than treating them as \"0\".\n\n\nChanges from QF Works 1.0\n=========================\n\nIncreased bottom margin on printed pages.\n\nFind before/on/after dates now works properly.\n\nScrubbing label cells while label locking is enabled is now prevented.\n\nNegative numbers in 0,000 format are now displayed correctly.\n\nImproved recalculation performance with new recalc algorithm.\n\nAdded new VLookupR and HLookupR functions which support inexact matches. For example:\n\t=VLookupR(3.5,A9:E11,2,true)\n\t=HLookupR(2,A1:B9,2,false)\n\tThe VLookupR and HLookupR functions work exactly as in Excel. The old VLookup and HLookup functions are still usable, as always.\n\nAdded eAnd and eOr (\"Excel And\" and \"Excel Or\" functions) to complement the eIf (\"Excel If\") function. For example:\n\t:eAnd(A1<2,A3>6)\n\t:eOr(A1=5,A3>10)\n\t:eIf(:eAnd(A1<3,A2>8),3,5)\n\nAdded optimization to improve scrolling speed in large worksheets.\n\nAdded RND function (\"round\") to allow rounding to a specific number of digits. For example:\n\t=RND(4.5555666,2)\n\nKnown Bugs and Discrepancies ============================\n\n1. When multiplying large integers within a formula, Works will return the wrong\nresult if the answer is greater than 536,870,912, due to an overflow situation.\nThis will not happen to real numbers, so if a work around is needed, add a decimal\npoint and zero to the number you are multiplying to make it a real number.\n\nValues in cells are always treated as real numbers, so this is only an issue in a\nformula. For instance, the following formula:\n\n=123456789*10 would result in an incorrect result. However, =123456789.0*10 would\ngive the proper result.\n\nIf the value 123456789 were entered into cell C2 and then =C2*10 were entered into\nanother cell, the value would be correct (since values in cells are always treated\nas real numbers).\n\n\nFeedback and Comments\n=====================\n\nPlease send feedback and comments to:\n\nInternet: support@pelicanware.com\n\nUS Mail:\n\nPelicanWare, Inc.\n610 SW Broadway\nSuite 606\nPortland, OR  97204",
+   "chars": 5097
+  },
+  {
+   "file": "QFWorks1.1.2/README.TXT",
+   "kind": "text",
+   "text": "QFWorks 1.1.2 Release Notes\n4/2/2001\n\nCopyright 1996-2001, PelicanWare, Inc. All Rights Reserved.\n\nPlease note that this release is an upgrade version.  A prior version of QF Works must have been installed and run or this version will not install.\n\nThe \"QFNewtWorks:donv\" icon will need to be deleted from the extensions folder in the extras drawer before installing this upgrade.\n\nCompatibility Warning\n=====================\n\nQuickFigure Works 1.1.2 shares a data format with QF Works 1.1.1 which is slightly different from that used by prior versions. If you install QuickFigure Works 1.1.2, it will be able to read worksheets created by version 1.0.x. However,  QuickFigure Works 1.0.x will not be able to read worksheets created or modified by QuickFigure Works 1.1.2.\n\nNote that this also applies to worksheets which are beamed from a Newton running QuickFigure Works 1.1.1 to Newtons running prior versions.\n\nChanges from QF Works 1.1.1\n==========================\n\nBug Fixes\n---------\n\n1. Fixed Y2K bug where dates in format mm/dd/yy were interpreted incorrectly.\n\n2. Buttons now resize properly in formula list editor after undo.\n\n3. Fixed a bug with selections beyond column Z (selecting from lower left to upper right or vice versa).\n\n4. Selections are no longer lost when scrolling so that the selection is off screen.\n\n5. Pressing the \"Home\" button in the Jump To Cell slip with label locking on now works.\n\n\nChanges from QF Works 1.0.1\n===========================\n\nNew features\n------------\n\nCell Borders.\n\nHide Gridlines.\n\nScrollbar feedback slip.\n\nResizeable input line.\n\n\"Set Column Width\" now operates on multiple columns.\n\nTapping on a cell when the caret is in the input slip (and you are not editing a formula) enters the data in the input line and switches the focus.\n\nPrint Selected Cells.\n\nMany performance optimizations.\n\nMixed text and numbers can now be entered without using a leading apostrophe. For instance, you can now enter \"1997 earnings\" in a cell, rather than having to enter \"'1997 earnings\".\n\nWhen entering data in percentage format (i.e. \"45%\"), the number of decimal places to display is now automatically detected from the value entered, rather than always being set to 2.\n\n\nBug Fixes\n---------\n\nUpdated pi constant to be 3.14159265358979.\n\nDecimal numbers in formulas no longer need to be preceded with a \"0\" (for example, \"=.65*D5\" is now valid).\n\nSelection slip can now be used to select cells from bottom to top and right to left.\n\nLabel locking now stays enabled after closing/reopening worksheet.\n\nSelecting from lower-left to top-right and top-right to lower-left now works.\n\nProtection state is now saved when QF is closed.\n\nNumber and Date formatting are no longer heap-dependent (you can now format large areas of the worksheet). Keep in mind that if you do format large areas of the worksheet, you will end up using significantly more storage space than you would by only formatting the cells you actually use.\n\nMaxRange() function now works properly when the largest number in a range is negative.\n\nVar() function now ignores empty cells, rather than treating them as \"0\".\n\n\nChanges from QF Works 1.0\n=========================\n\nIncreased bottom margin on printed pages.\n\nFind before/on/after dates now works properly.\n\nScrubbing label cells while label locking is enabled is now prevented.\n\nNegative numbers in 0,000 format are now displayed correctly.\n\nImproved recalculation performance with new recalc algorithm.\n\nAdded new VLookupR and HLookupR functions which support inexact matches. For example:\n\t=VLookupR(3.5,A9:E11,2,true)\n\t=HLookupR(2,A1:B9,2,false)\n\tThe VLookupR and HLookupR functions work exactly as in Excel. The old VLookup and HLookup functions are still usable, as always.\n\nAdded eAnd and eOr (\"Excel And\" and \"Excel Or\" functions) to complement the eIf (\"Excel If\") function. For example:\n\t:eAnd(A1<2,A3>6)\n\t:eOr(A1=5,A3>10)\n\t:eIf(:eAnd(A1<3,A2>8),3,5)\n\nAdded optimization to improve scrolling speed in large worksheets.\n\nAdded RND function (\"round\") to allow rounding to a specific number of digits. For example:\n\t=RND(4.5555666,2)\n\nKnown Bugs and Discrepancies ============================\n\n1. When multiplying large integers within a formula, Works will return the wrong\nresult if the answer is greater than 536,870,912, due to an overflow situation.\nThis will not happen to real numbers, so if a work around is needed, add a decimal\npoint and zero to the number you are multiplying to make it a real number.\n\nValues in cells are always treated as real numbers, so this is only an issue in a\nformula. For instance, the following formula:\n\n=123456789*10 would result in an incorrect result. However, =123456789.0*10 would\ngive the proper result.\n\nIf the value 123456789 were entered into cell C2 and then =C2*10 were entered into\nanother cell, the value would be correct (since values in cells are always treated\nas real numbers).\n\n\nFeedback and Comments\n=====================\n\nPlease send feedback and comments to:\n\nInternet: support@pelicanware.com\n\nUS Mail:\n\nPelicanWare, Inc.\n610 SW Broadway\nSuite 606\nPortland, OR  97204",
+   "chars": 5097
+  },
+  {
+   "file": "qfworks101/readme.txt",
+   "kind": "text",
+   "text": "QuickFigure Works 1.0 Release Notes\n1/13/96\n==========================\n\nCopyright 1997, PelicanWare, Inc. All Rights Reserved.\n\n\nInstallation ========\n\nQuickFigure Works requires the Newton Works application to be installed to\noperate.\n\nQuickFigure Exchange requires Excel 5.0 or subsequent version.\n\nOn Macintosh computers, the files \"Apple Modem Tool\" and \"AppleTalk ADSP Tool\"\nmust be in the Extensions folder in the System Folder in order for QuickFigure\nExchange to operate. If you have installed Newton Connection Utility or Newton\nBackup Utility, these files should already be in the appropriate folder.\n\nCompatibility =============\n\nQuickFigure Works 1.0 is not compatible with worksheets created by QuickFigure\nPro, the stand-alone spreadsheet applicaton also made by PelicanWare. However,\ncells from a worksheet created by QuickFigure Works can be copied and pasted into\na QuickFigure Pro worksheet, and vice-versa.\n\nQuickFigure Works 1.0 has been tested on Apple eMate 300s and MessagePad 2000s\nrunning Newton 2.1. It is *not* compatible with Newton 1.x or 2.0.\n\n\nKnown Bugs and Discrepancies ============================\n\n1. When multiplying large integers within a formula, Works will return the wrong\nresult if the answer is greater than 536,870,912, due to an overflow situation.\nThis will not happen to real numbers, so if a work around is needed, add a decimal\npoint and zero to the number you are multiplying to make it a real number.\n\nValues in cells are always treated as real numbers, so this is only an issue in a\nformula. For instance, the following formula:\n\n=123456789*10 would result in an incorrect result. However, =123456789.0*10 would\ngive the proper result.\n\nIf the value 123456789 were entered into cell C2 and then =C2*10 were entered into\nanother cell, the value would be correct (since values in cells are always treated\nas real numbers).\n\n\nDocumentation errata =============\n\nSeveral changes were made to the QuickFigure Works documentation following its\nfirst printing. The following errata applies to the manual with the November 1996\nrevision date on its title page.\n\n1. Page 1 mentions the Classroom Connect application for data transfers. This\nshould be called Classroom Exchange. Classroom Exchange may not be compatible\nwith QuickFigure Works. QuickFigure Exchange may be used if this is the case.\n\n2. Page 9 states that items displayed in the overview are sorted alphabetically.\nThis is incorrect, they are sorted in the order that they were created.\n\n3. The syntax of the following functions listed on page 27 has been changed:\nLog(x) should read Ln(x), Log10(x) should read Log(x).\n\n4. Page 35 states that a chart that is dragged into another application will be\nreduced to 75% of its normal size. This functionality was changed. Now you must\nreduce the size of the chart manually by tapping Show and then selecting a size.\nThe chart will not fit into most other applications at Full size, so make it\nsmaller before dragging it out of QChart.\n\n\nComments and Feedback =====================\n\nPlease send any comments and/or feedback to:\n\nInternet:\t\tsupport@pelicanware.com\nCompuServe:\t\t70540,2422\nWebsite:\t\thttp://www.pelicanware.com\n\nPhone:\t(503) 221-1148\nFax:\t(503) 221-8709\n\nUS Mail:\n\nPelicanWare, Inc.\n550 SW Park Ave\nSuite 270\nPortland, OR  97205",
+   "chars": 3295
+  },
+  {
+   "file": "spellworks/readme.txt",
+   "kind": "text",
+   "text": "=========================================================================\nSpellWorks v1.0 Read Me\n\nFoundation Systems and Adam Tow\nLast Update: February 16, 1998\n\nCopyright (c) 1997-1998. Foundation Systems. All Rights Reserved.\n=========================================================================\n\n\nAbout SpellWorks\n=========================================================================\nSpellWorks is an enhancement to the NewtWorks word processing application for\nthe Newton. SpellWorks has an interactive spell checker that notifies you of\nmisspelled words as you type. In addition, SpellWorks has an auto-expansion\nfeature that lets you enter text in only a few keystrokes.\n\nSpellWorks is made free by Foundation Systems for the entire Newton\ncommunity.\n\n\nSpellWorks Features\n=========================================================================\no Mark Misspelled Words: Misspelled words are marked automatically.\no Replace text as you type: Create word expansions.\no Smart quotes: Convert quotes to smart quotes.\n\n\nWhat's in this package?\n=========================================================================\nIncluded in this package are the following files:\n\no readme.txt: The file you are reading now.\no SpellWorks 1.0.pkg: The SpellWorks 1.0 package.\no SpellWorks 1.0 Manual.pdf: The SpellWorks Manual in PDF format.\n\nNOTE: To view the SpellWorks and NewtonID documentation, you will need\nto install Adobe Acrobat for your PC. Please visit the Adobe website\nfor more information on Acrobat: http://www.adobe.com/acrobat\n\n\nPricing and Availability\n=========================================================================\nSpellWorks is FREE.\n\nYou can always find the latest version of SpellWorks from the\nFoundation Systems website: http://www.tow.com/\n\n\nContacting Foundation Systems\n=========================================================================\nFoundation Systems is committed to creating synergy within the\nNewton community. Its products are dedicated to those who become\nsuccessful by helping other people become successful.\n\nIf you have any questions and comments regarding SpellWorks, or any\nother product by Foundation Systems, please contact us at:\n\n\tInternet:\tsupport@tow.com\n\n\tWWW:\t\thttp://www.tow.com/\n\n\tMail:\t\tFoundation Systems\n\t\t\t\tPO Box 2330\n\t\t\t\tStanford, CA 94309-2330\n\t\t\t\tUSA",
+   "chars": 2327
+  },
+  {
+   "file": "qfworks101/UpdateQFWorksto1.0/QFW101/readme.txt",
+   "kind": "text",
+   "text": "QFWorks 1.0.1 Release Notes\n7/22/97\n\nCopyright 1996-7, PelicanWare, Inc. All Rights Reserved.\n\nPlease note that this release is an upgrade version.  It will not install to the Newton if a prior version of QFWorks has never been used on that Newton.\n\nChanges from QF Works 1.0\n=========================\n\nIncreased bottom margin on printed pages.\n\nFind before/on/after dates now works properly.\n\nScrubbing label cells while label locking is enabled is now prevented.\n\nNegative numbers in 0,000 format are now displayed correctly.\n\nImproved recalculation performance with new recalc algorithim.\n\nAdded new VLookupR and HLookupR functions which support inexact matches. For example:\n\t=VLookupR(3.5,A9:E11,2,true)\n\t=HLookupR(2,A1:B9,2,false)\n\tThe VLookupR and HLookupR functions work exactly as in Excel. The old VLookup and HLookup functions are still usable, as always.\n\nAdded eAnd and eOr (\"Excel And\" and \"Excel Or\" functions) to complement the eIf (\"Excel If\") function. For example:\n\t:eAnd(A1<2,A3>6)\n\t:eOr(A1=5,A3>10)\n\t:eIf(:eAnd(A1<3,A2>8),3,5)\n\nAdded optimization to improve scrolling speed in large worksheets.\n\nAdded RND function (\"round\") to allow rounding to a specific number of digits. For example:\n\t=RND(4.5555666,2)\n\n\nFeedback and Comments\n=====================\n\nPlease send feedback and comments to:\n\nInternet: support@pelicanware.com\n\nPhone: 503-221-1148\nFax: 503-221-8709\n\nUS Mail:\n\nPelicanWare, Inc.\n550 SW Park Ave.\nSuite 270\nPortland, OR  97205",
+   "chars": 1462
+  },
+  {
+   "file": "qfworks101/UpdateQFWorksto1.0/qfw101.sit/QFW101/read me",
+   "kind": "text",
+   "text": "QFWorks 1.0.1 Release Notes\n7/22/97\n\nCopyright 1996-7, PelicanWare, Inc. All Rights Reserved.\n\nPlease note that this release is an upgrade version.  It will not install to the Newton if a prior version of QFWorks has never been used on that Newton.\n\nChanges from QF Works 1.0\n=========================\n\nIncreased bottom margin on printed pages.\n\nFind before/on/after dates now works properly.\n\nScrubbing label cells while label locking is enabled is now prevented.\n\nNegative numbers in 0,000 format are now displayed correctly.\n\nImproved recalculation performance with new recalc algorithim.\n\nAdded new VLookupR and HLookupR functions which support inexact matches. For example:\n\t=VLookupR(3.5,A9:E11,2,true)\n\t=HLookupR(2,A1:B9,2,false)\n\tThe VLookupR and HLookupR functions work exactly as in Excel. The old VLookup and HLookup functions are still usable, as always.\n\nAdded eAnd and eOr (\"Excel And\" and \"Excel Or\" functions) to complement the eIf (\"Excel If\") function. For example:\n\t:eAnd(A1<2,A3>6)\n\t:eOr(A1=5,A3>10)\n\t:eIf(:eAnd(A1<3,A2>8),3,5)\n\nAdded optimization to improve scrolling speed in large worksheets.\n\nAdded RND function (\"round\") to allow rounding to a specific number of digits. For example:\n\t=RND(4.5555666,2)\n\n\nFeedback and Comments\n=====================\n\nPlease send feedback and comments to:\n\nInternet: support@pelicanware.com\n\nPhone: 503-221-1148\nFax: 503-221-8709\n\nUS Mail:\n\nPelicanWare, Inc.\n550 SW Park Ave.\nSuite 270\nPortland, OR  97205",
+   "chars": 1462
+  },
+  {
+   "file": "qfworks101/UpdateQFWorksto1.0/qfw101.sit/QFW101/README.TXT",
+   "kind": "text",
+   "text": "QFWorks 1.0.1 Release Notes\n7/22/97\n\nCopyright 1996-7, PelicanWare, Inc. All Rights Reserved.\n\nPlease note that this release is an upgrade version.  It will not install to the Newton if a prior version of QFWorks has never been used on that Newton.\n\nChanges from QF Works 1.0\n=========================\n\nIncreased bottom margin on printed pages.\n\nFind before/on/after dates now works properly.\n\nScrubbing label cells while label locking is enabled is now prevented.\n\nNegative numbers in 0,000 format are now displayed correctly.\n\nImproved recalculation performance with new recalc algorithim.\n\nAdded new VLookupR and HLookupR functions which support inexact matches. For example:\n\t=VLookupR(3.5,A9:E11,2,true)\n\t=HLookupR(2,A1:B9,2,false)\n\tThe VLookupR and HLookupR functions work exactly as in Excel. The old VLookup and HLookup functions are still usable, as always.\n\nAdded eAnd and eOr (\"Excel And\" and \"Excel Or\" functions) to complement the eIf (\"Excel If\") function. For example:\n\t:eAnd(A1<2,A3>6)\n\t:eOr(A1=5,A3>10)\n\t:eIf(:eAnd(A1<3,A2>8),3,5)\n\nAdded optimization to improve scrolling speed in large worksheets.\n\nAdded RND function (\"round\") to allow rounding to a specific number of digits. For example:\n\t=RND(4.5555666,2)\n\n\nFeedback and Comments\n=====================\n\nPlease send feedback and comments to:\n\nInternet: support@pelicanware.com\n\nPhone: 503-221-1148\nFax: 503-221-8709\n\nUS Mail:\n\nPelicanWare, Inc.\n550 SW Park Ave.\nSuite 270\nPortland, OR  97205",
+   "chars": 1462
+  },
+  {
+   "file": "qfworks101/UpdateQFWorksto1.0/qfw101_sit.hqx/QFW101/read me",
+   "kind": "text",
+   "text": "QFWorks 1.0.1 Release Notes\n7/22/97\n\nCopyright 1996-7, PelicanWare, Inc. All Rights Reserved.\n\nPlease note that this release is an upgrade version.  It will not install to the Newton if a prior version of QFWorks has never been used on that Newton.\n\nChanges from QF Works 1.0\n=========================\n\nIncreased bottom margin on printed pages.\n\nFind before/on/after dates now works properly.\n\nScrubbing label cells while label locking is enabled is now prevented.\n\nNegative numbers in 0,000 format are now displayed correctly.\n\nImproved recalculation performance with new recalc algorithim.\n\nAdded new VLookupR and HLookupR functions which support inexact matches. For example:\n\t=VLookupR(3.5,A9:E11,2,true)\n\t=HLookupR(2,A1:B9,2,false)\n\tThe VLookupR and HLookupR functions work exactly as in Excel. The old VLookup and HLookup functions are still usable, as always.\n\nAdded eAnd and eOr (\"Excel And\" and \"Excel Or\" functions) to complement the eIf (\"Excel If\") function. For example:\n\t:eAnd(A1<2,A3>6)\n\t:eOr(A1=5,A3>10)\n\t:eIf(:eAnd(A1<3,A2>8),3,5)\n\nAdded optimization to improve scrolling speed in large worksheets.\n\nAdded RND function (\"round\") to allow rounding to a specific number of digits. For example:\n\t=RND(4.5555666,2)\n\n\nFeedback and Comments\n=====================\n\nPlease send feedback and comments to:\n\nInternet: support@pelicanware.com\n\nPhone: 503-221-1148\nFax: 503-221-8709\n\nUS Mail:\n\nPelicanWare, Inc.\n550 SW Park Ave.\nSuite 270\nPortland, OR  97205",
+   "chars": 1462
+  },
+  {
+   "file": "qfworks101/UpdateQFWorksto1.0/qfw101_sit.hqx/QFW101/README.TXT",
+   "kind": "text",
+   "text": "QFWorks 1.0.1 Release Notes\n7/22/97\n\nCopyright 1996-7, PelicanWare, Inc. All Rights Reserved.\n\nPlease note that this release is an upgrade version.  It will not install to the Newton if a prior version of QFWorks has never been used on that Newton.\n\nChanges from QF Works 1.0\n=========================\n\nIncreased bottom margin on printed pages.\n\nFind before/on/after dates now works properly.\n\nScrubbing label cells while label locking is enabled is now prevented.\n\nNegative numbers in 0,000 format are now displayed correctly.\n\nImproved recalculation performance with new recalc algorithim.\n\nAdded new VLookupR and HLookupR functions which support inexact matches. For example:\n\t=VLookupR(3.5,A9:E11,2,true)\n\t=HLookupR(2,A1:B9,2,false)\n\tThe VLookupR and HLookupR functions work exactly as in Excel. The old VLookup and HLookup functions are still usable, as always.\n\nAdded eAnd and eOr (\"Excel And\" and \"Excel Or\" functions) to complement the eIf (\"Excel If\") function. For example:\n\t:eAnd(A1<2,A3>6)\n\t:eOr(A1=5,A3>10)\n\t:eIf(:eAnd(A1<3,A2>8),3,5)\n\nAdded optimization to improve scrolling speed in large worksheets.\n\nAdded RND function (\"round\") to allow rounding to a specific number of digits. For example:\n\t=RND(4.5555666,2)\n\n\nFeedback and Comments\n=====================\n\nPlease send feedback and comments to:\n\nInternet: support@pelicanware.com\n\nPhone: 503-221-1148\nFax: 503-221-8709\n\nUS Mail:\n\nPelicanWare, Inc.\n550 SW Park Ave.\nSuite 270\nPortland, OR  97205",
+   "chars": 1462
+  },
+  {
+   "file": "hwrworks/hwrworks.txt",
+   "kind": "text",
+   "text": "HWRWorks v1.3\n\ncopyright 1996 Stand Alone, Inc.NOTE: This software is for Newton 2.1 Newtons ONLY.* What's it do?\n\n\tHWRWorks adds Handwriting Recognition to the NewtWorks word processorapplication, and enables the Caret menu. That's it!NOTE: The word processor portion of Newt Works does not support Hand Writing Recognition out of the box. Thus, the utility of HWRWorks.Note 2: Thanks to G2 for the name!HWRWorks is FREE.\t\t* What's in this archive?\n\n\tThere are two Newton software packages and two text files inthis archive. They are:\t* HWRWorks.txt\tdocument you're now reading. 'Nuff said.\t* HWRWorks.pkg\tsoftware package you'll install on your Newton.\t* SAStuff.txt\tA list of all Stand Alone products.* Installing HWRWorks\n\n\tFirst off, you must get the HWRWorks software package onto yourNewton. You can do this using the Newton Connection Utility (for Mac orWindows), the Newton Package Downloader, or the Newton BackupUtility. See the documentaion with each of these for moreinformation on installing packages with them.* Using HWRWorks\n\n\tJust install HWRWorks on a Newton with Newt Works already installed on it. Currently, only the MessagePad 2000 and eMate 300 support theNewt Works application. Now, go into Newt Works and start writing!* Contacting us\n\n\tIf you have any questions regarding HWRWorks, or any other Stand Alone Newton application, please don't hesitate to contact us:\tEmail:\t\tinternet: \tinfo@standalone.com (<-- preferred)\t\tAOL: \t\tStd Alone\t\tCompuServe:\t76342,3057\t\t\tPhone:\t\tVoice: \t\t(773) 477-2492\t\tFax:\t\t(773) 477-2579\t\t\tRegular Mail:\t\tStand Alone\t\t3171 N. Hudson, Suite 1\t\tChicago, IL, 60657, USA\tWorld Wide Web:\t\thttp://www.standalone.com/newton\t\t* Version History\n\n1.3\t\t7 Jun 1997\tUpdated gestures and recognition.1.11\t 7 Apr 1997\tFixed a problem editing the first character in a document1.1\t\t29 Mar 1997\tAdded support for Caret, and ability to install after\nNewtWorks, or if NewtWorks is frozen.\n1.01\t23 Mar 1997\tUpdate to fix install order.1.0\t\t20 Jan 1997\tFirst public release.",
+   "chars": 2009
+  },
+  {
+   "file": "worksbetter128/sastuff.txt",
+   "kind": "text",
+   "text": "Stand Alone offers the following software for the Newton MessagePad and\ncompatible products:\n\n[note: prices subject to change]\n____________________________________________________________________________\n******** For Newton 2.0 Only *********\nAlarmed and Dangerous:  Alarmed and Dangerous is a set of enhancements\n\tfor the Alarm and Notify features of the Newton.  It allows you to\n\tignore certain messages, iconify notifications into a blinking\n\tstar at the top of the screen, and more.\n\tShareware, $15.\n\nAppMan: AppMan places a small button in the lower left, lower right, upper\n\tleft, or upper right corner of the screen. Tapping on this button will\n\tpopup a list of all currently running applications. You can select one,\n\tand it will be brought to the front of all the other applications. In\n\taddition to running applications, Notes, Card, and Connection are also\n\tin the list.\n\tShareware, $15.\n\nArcade Pack, vol. 1: Includes Birds with Lances, Frogs vs. Cars, Missile\n\tCommAnt, and Rocks in Space...hours of arcade enjoyment in the palm of\n\tyour hand!\n\tCommercial, $34.95.\n\nBackdrop Plus: Replaces the NotePad as the built in backdrop application on\n\tthe Newton, saving as much as 10k in heap, and offering quick access to\n\tmany applications.\n\tShareware, $25.\n\nBackgammon: Backgammon is a Newton implementation of the classic board game.\n\tYou can play against the computer or a human opponent.   Version 2.0\n\tfeatures a new improved computer opponent and full game statisics.\n\tShareware, $25\n\nBirds with Lances:\tTake your mount on an armored bird and arm yourself with\n\ta powerful lance, then go out to fight the evil birds of the north! You can\n\tjoust with varying levels of enemy skill.\n\tShareware, $15.\n\nBoxer: Arcade style boxing on the Newton! Animated action game.\n\tShareware, $20.\n\nButton Bar Plus:  Gives you full command over the Button Bar of your MessagePad\n\t2000, allowing small icons, multiple icon sets, access to system functions,\n\tdifferent button bar widths, and more.\n\tShareware, $25\n\nCard Creator:  Create your own card styles for the Names File.\n\tShareware, $15.\n\nClipper 2.0: Drag and drop text clippings, share clipboards with KeyMan and\n \tScrapbook, and edit clippings in the Clipper Clip Editor.\n \tShareware, $15.\n\nDateMan:  The complete Datebook manager for Newton. DateMan let's you arrange\n\tyour schedule around the way you work, rather than the other way around.\n\tIt offers drag-and-drop creation of new items from almost anywhere on the\n\tNewton, full integration with all built in Newton apps, and a fully\n\tintegrated agenda display.\n\tCommercial, $54.95.\n\nFax Cover Creator: Fax Cover Creator allows you to create customize fax cover\n\tsheets, right on your Newton. You can lay out text, shapes, lines, fields\n\t(information filled in from the current fax), and pictures. You are\n\tpresented with a scaled down image of the full page upon which you can\n\tdrag out the desired items. After building your cover sheet, you can beam\n\tit to another Newton running Fax Cover Creator. You can create as many\n\tdifferent cover sheets as you like, and they will all be available in the\n\tcover sheet selection of the fax slip.\n\tCommercial, $34.95.\n\nFont Pack: Font Pack adds an additional 12 fonts to your Newton, and enhances\n\tthe built-in style palette, adding new styles and sizes.\n\tShareware, $20\n\nFont Pack II:  6 more postscript fonts for your Newton, plus additional\n\tstyles and sizes.\n\tShareware, $15\n\nFrogs Vs. Cars:\tSimilar to the old Frogger arcade game, in Frogs vs. Cars you\n\ttake the role of a small frog trying to cross a busy street and swiftly\n\tflowing river. Move fast or you're road pizza!\n\tShareware, $15.\n\nGraph Paper 2.0: Graph Paper allows you to create ruled notes from the built\n\tin NotePad application. You can set the spacing of the lines, or even create\n\tnotes with no lines at all.\n\tShareware, $10.\n\nHeap Saver:  Removes unnecessary objects from memory, giving you up to 20K\n\tof extra heap.\n\tShareware, $19.95\n\nKeyMan 2.0: Modifies the built in keyboards (adding quick drag and drop\n\tcopying, and a multi-function calculator with memory to the default\n\ttypewriter and numeric keypads, respectively) and adds a fifth keyboard\n\tfor enhanced speed (specially designed for typing with just a pen or\n\tsingle finger). Shareware, $20.\n\nMailing Labels:  Allows you to print mailing labels right from your Names\n\tfile.  Supports several label standards, and allows you to specify\n\tsizes for your own labels.\n\tShareware, $10.\n\nMissile CommAnt: Protect your anthills from deadly pesticides, descending\n\tspiders, and killer bees.  Features three skill levels of excitement.\n\tShareware, $10.\n\nNoteMan 2.0: Quick an easy access to the NotePad from any Newton\n \tapplication. Now includes 4 placement settings and built-in preferences.\n\tShareware, $10.\n\nNotePad Converter: Allows you to convert one type of note (Note, Checklist,\n\tOutline, or Graph Paper) to another, and back.\n\tShareware, $10.\n\nOrder Form: If you're in retail, you may look longingly at your Newton as you\n\ttake down orders on paper. Fret no more! Order Form allows you to record\n\torders directly on your Newton. You create a custom list of all your\n\tproducts, and choose a customer's purchases from a popup list. All of a\n\tcustomer's information can be recorded right on the form, along with\n\tcredit card or check information. Product lists can be beamed from one\n\tNewton to another. Order Form can handle taxed and non-taxed items, with\n\ttwo levels of taxation. It can also deal with discounts (fixed and\n\tpercentage based) and shipping costs (ditto.) When you print out an order,\n\tyou can print it as either an invoice, packing slip, or price quote.\n\tCommercial, $35.95\n\nPackage Organizer:  Package Organizer makes it easy for you to keep track of,\n\tmanipulate, and manage your software packages. Moving packages becomes\n\tas easy as dragging from your internal memory to your card, and it's easy\n\t(and fast) to work with large groups of packages at once.\n\tShareware, $15\n\nPackage Popup: Quickly popup a list of all installed packages, and launch\n\tany with a tap (automatically thawing and re-freezing them if they're\n\tfrozen.) Also rotate the screen from the NotePad, and restart or put\n\tthe Newton to sleep.\n\tShareware, $15.\n\nPerson <-> Co.: Allows you to change name cards from person to company, a\n\tcapability the built in Names file lacks.\n\tFree.\n\nProtektor: Lets you password protect applications to prevent unwanted access\n\tto sensitive data.\n\tCommercial, $29.95.\n\nRocks In Space: You're the sole surviving space ship from your squadron of\n\tasteroid destroyers. It's now up to you to clear the massive asteroid field\n\tthat you find yourself immersed in. Be careful, as some odd shaped asteroids\n\thave been spotted!\n\tShareware, $15.\n\nSolitaire:  Five classic solitaire games for the Newton:  Klondike, Pyramid,\n\tBristol, Eight Off, and Poker Square.\n\tShareware, $15\n\nSpeed: Somewhat toned down from it's 1.x incarnation, Speed 2.0 introduces\n\ta new quick access method, as well as maintaining all the old methods.\n\tShareware, $15.\n\nSpellMan:  Spell Checking software for the MessagePad 2000\n\tShareware, $15\n\nSuper Caps: Transforms text from all caps or mixed caps to properly\n\tcapitalized text, useful for those who write in all caps.\n\tShareware, $10.\n\nStand Alone, Inc.'s Freeze Utilities: A package of enhancements for the new\n\tfreezing functionality built into Newton 2.0. It does the following:\n\t- Turns on package freezing\n\t- Grays frozen icons (turns them gray, rather than making them snowflakes.)\n\t- Allows you to launch a frozen application by tapping on it's icon, rather\n\t\tthan first tapping to thaw it, then tapping again to launch it.\n\t- Fixes a bug in the OS, where frozen packages are refiled into their\n\t\toriginal (pre-frozen) folder upon thawing.\n\tFree.\n\nStand Alone, Inc.'s Trash Utilities: Allows you to control the animation that\n\thappens when you delete an item. Some people have grown tired of the\n\tcrumple-toss effect that normally occurs, so this allows you to eliminate that.\n\tFree.\n\nStationery Construction Kit: Allows you to use powerful tool palettes to create\n\tyour own stationery items for the NotePad.  This stationery will show up as\n\ta choice when you create new notes, and supports beaming, mailing, faxing, and\n\tprinting.\n\tCommercial, $39.95\n\nStationery Pack: Stationery Pack is a collection of seven pieces of NotePad\n\tstationery. These are: Blank Note, Graph Paper, Location Note, Phone\n\tMessage, Prioritized Note, Shopping List, and Time Card. You can install\n\tthese as individual packages, allowing you to only use the ones you need.\n\tThey all behave like the built in note types (note, outline, and\n\tchecklist,) allowing printing, faxing, beaming, and emailing.\n\tCommercial, $34.95.\n\nSuper Names:  Several enhancements for the names file, including more comprehensive\n\tsearching, the ability to tag names and create custom filters, a small\n\tview of your names for quicker access, and the ability the customize your\n\toverview and change the fonts.\n\tShareware, $34.95\n\nSuper NotePad:\tAdds a navigation bar to your NotePad to make getting around from\n\tnote to note quicker. Also lets you password protect folders, encrypt notes, and\n\tset up custom filters.\n\tShareware, $29.95.\n\nVitamin A:  Vitamin A allows you to create and edit popup menus.  You can edit\n\tthe caret menu, as well as create a popup menu in each corner of the Newton\n\tscreen and one under the text of each of the silk-screen buttons.  From the\n\tmenus you can call up keyboards, paste text items, launch applications,\n\tcontrol system functions, and much more.\n\tCommercial, $44.95\n\nWorks Better:  Provides a dozen tools to enhance the functionality of the built-in\n\tword processor of the MessagePad 2000 and eMate.  Features include headers and\n\tfooters, style definitions, notepad importing, word count, handwriting recognition,\n\tlandscape printing, and more.\n\tShareware, $29.95\n\nBundled Software:\n\nBackDrop Plus / Package Popup:  $30.00\nProtektor / Control Panel:  $34.95\nStationery Construction Kit / Super NotePad:  $59.95\nStationery Construction Kit / Super NotePad / Stationery pack:  $79.95\n\n******** For both Newton 2.0 and Newton 1.x *********\n\nSuper Sorter 1.1: a fast, usable list manager for Newton! Keep an unlimited\n\tamount of lists, each with an unlimited number of items and (you guessed\n\tit) an unlimited amount of information associated with each item.\n\tShareware, $20.\n\nWake Up Week: Wake Up Week is, at heart, a replacement for the built in overview\n\tin the calendar application. However, it can be configured to appear in other\n\tplaces besides just the calendar, and is much more powerful than the built in\n\toverview. Basically, when you open Wake Up Week you are presented with a list\n\tof all upcoming Meetings, Day Notes, and To Do's over a particular period.\n\tInitially this is one week (just like the overview in the calendar) but it is\n\teasy to change this to view either a longer or shorter period of time. You can\n\talso file to dos and date items in your folders, and view only a particular\n\tfolder's contents.\n\tShareware, $30\n\nEl'barqs: El'barqs is a crossword letter game for the newton. It allows you\n\tto place various letter tiles on the board to create words. You can\n\tplay against up to three other human or Newton players.\n\tShareware, $20\n\nPeriodic Table: Adds a new entry to the formulas app with a periodic table.\n\tClicking on an element brings up the data (such as atomic weight and volume)\n\tof it. Also, molecular weights of compounds can be found.\n\tShareware, $10\n\nNotePopper:\tplaces a button in your statusBar that will pop up a list of notes\n\tto which selected text can be appended.\n\tShareware, $5\n\nQuickyBlackjack: 21 for the Newton. Free! Go play a game.\n\tFree\n\nScroll Menus: Scroll menus will allow any menu with too many items to fit on screen\n\tto scroll. If there are more items after the items shown, tapping on the down\n\tarrow will show the next screenful, and tapping the up arrow will show the\n\tprevious screen. The most common use for this is the card app in the extras\n\tdrawer. Now, if there are more than 23 packages installed on your newton, you\n\tcan get to all of them to delete those you no longer want.\n\tShareware, $10\n\nScore Pad: lets you keep score in two player games.\n\tFree\n\nSpeed: Speed is a collection of improvements to the built in names file. The\n \tmain one is a modification to the filing system that speeds it up by as\n \tmuch as 1000%. It also allows emails address to be viewed in the card\n \tview, and provides several methods of quickly accessing the names file.\n \tSpeed also speeds up the Note Pad by a similar amount.\n \tShareware, $25\n\nJumble: a word search game. Jumble will create puzzles with words hidden\n\twithin. There are preset word lists, or you can create completely\n\trandom puzzles.\n\tShareware, $15\n\n******** For Newton 1.x Only *********\n\nConstants: Places a new entry in your formulas app that allows access to a\n\tvariety of physical constants.\n\tFree\n\nDrop To Do: An enhancement to the standard To Do list on the Newton, Drop To Do\n\tallows you to jot down To Do items in the note pad and drag and drop them\n\tonto a small button, adding them to the To Do list. It also lets you set\n\tpriorities on various To Do items (from 1 to 100) and can alert you when\n\tyou have an upcoming To Do.\n\tShareware, $15\n\nKeyMan: Adds a row of keys to the normal keyboard (select all, cut, copy,\n\tpaste, open Grafitti, front-delete,) a calculator display to the numeric\n\tkeypad (for small calculations,) and a month view to the date keypad (to\n\tpaste a selected day into the current text view.)\n\tShareware, $15\n\nClipper: Clipper places a button in the status bar of the notepad, or a floating,\n\tdraggable button anywhere on the newton screen. You can select text and drag\n\tit onto the button to 'clip' it. Tapping on the button will bring up a list of\n\tall such clippings. Selecting one will paste it after the current insertion\n\tpoint.\n\tShareware, $15\n\nNote Man:\tPlaces a small button in the upper left of your screen that will\n\tclose the note pad, or, if another app is in front of it, will bring the\n\tnote pad to the front.\n\tShareware, $10\n\nGraph Paper: Places a button in the notepad that will make the notepad look\n\tlike a sheet of graphpaper (note: does *not* show up on printing or faxing.)\n\tFree\n\nUser Picker: Allows you to store multiple configurations (handwriting\n\trecognition, name, address, etc.,) in the same newton, and switch between\n\tthem.\n\tShareware, $15\n\nKwoter: A simple applet that will put up a humorous or insightful quote when you\n\tturn on your newton or awaken it from sleep. It can be configured to wait for\n\ta specific length of time before showing, using the prefs.\n\tFree\n\nWhat Error: Gives more information when an error message pops up.\n\t Shareware, $10\n\nNames To All Overview: Sets the name file to open to all names in the overview\n\tmode at startup, so that names app opens faster.\n\tFree\n\nIn Box Expander: Allows mail and beamed items to be received on the card or\n\tinternal store. Also makes in and out boxes, connection, and card slips\n\tdraggable.\n\tFree\n\nLibrarian: Saves your place in books and bookmarks you make through hard\n\trestarts. Also allows you to use the power switch as a 'next page' button.\n\tShareware, $15\n\nNameSelector: Pops up a window in which a single character can be entered.\n\tAfter writing that letter, it opens the name file and moves to the name which\n\tstarts with the letter written.\n\tShareware, $10\n\nStore Keeper: Changes the default store whenever you're in Names or Dates so\n\tthat information entered there always ends up on the internal store.\n\t Shareware, $10\n\nCapitalizor: Allows you to change the case of an entire note to all upper or\n\tlower case, or capitalize all words in a note.\n\tFree\n\nHourly Chime: Allows you to make the newton chime periodically, on the hour or\n\tat some other interval.\n\tFree\n\nNo Lines:\tRemoves the lines from the Note Pad application.\n\tFree\n\nBig Notes: Lets you have notes in the note pad up to 32k in size (the standard\n\tlimit is 4k.) Completely transparent, just keep writing.\n\tShareware, $10\n\nMore Folders: More Folders is a utility to improve the accessibilty of the\n\tfiling on the Newton, as well as to allow for more filing categories.\n\tWhen you want to file an item, you tap on the folder icon, and a pop up\n\tlist pops up. The current folder has a check mark next to it, and you can\n\tfile an item simply by tapping on the new folder. To edit your folders,\n\tyou tap on the \"Edit Folders\" item (the last one on the list.) Included\n\tin the package is Scroll Menus, so that if you want more than 19 folders\n\tyou can view them all on screen.\n\tShareware, $15\n\nPackFix: PackFix is a small autopart (no extras drawer icon) which will check\n\teach installed store (on a message pad these are the internal RAM and a\n\tsingle PCMCIA memory card, if installed) for bad package data. If such bad\n\tdata exists, if could be causing -10401 errors when your newton starts up or\n\tthe storage card is inserted. PackFix will remove this bad data and report\n\tto you it's findings.\n\tFree",
+   "chars": 17036
+  },
+  {
+   "file": "worksbetter128/worksbetter.txt",
+   "kind": "text",
+   "text": "Works Better\nAn Enhancement for Newton Works\nTable of Contents\n\n1\tWelcome and Registration\n\n1.1\t\tAbout Works Better\n1.2\t\tSystem Requirements\n1.3\t\tRegistering Works Better\n1.4\t\tContacting Stand Alone, Inc.\n1.4.1\t\tEmail\n1.4.2\t\tPhone\n1.4.3\t\tRegular Mail\n1.4.4\t\tWorld Wide Web\n1.5\tReporting Bugs\n1.6\tVersion History\n\n2\tInstallation\n\n3\tFormat Enhancements\n\n3.1\t\tColumns\n3.2\t\tDefine Styles\n3.3\t\tHeaders and Footers\n3.4\t\tPage Numbers\n3.5\t\tSpecial Printing Instructions\n\n4\tFont Menu Enhancements\n\n4.1\t\tInstant Style\n4.2\t\tCharacter\n\n5\tTools Menu Enhancements\n\n5.1\t\tGo To Page\n5.2\t\tImport Notes\n5.3\t\tImport Email\n5.4\t\tKey Caps\n5.5\t\tWord Count\n5.6\t\tHandwriting Settings\n\n6\tPreferences\n\n6.1\t\tThe i Button\n6.2\t\tPreferences\n6.2.1\t\tHandwriting Recognition\n6.2.2\t\tFormat Menu Preferences\n6.2.3\t\tShow Lines in Paper\n6.2.4\t\tTools Menu Preferences\n\n1\tWelcome and Registration\n\n1.1\tAbout Works Better\n\nWelcome to Works Better, an enhancement for Newton Works. It adds many\nnew features to the Newton’s basic word processor, including\nheaders/footers, columns,  and complete style options. It also includes\na handwriting recognition feature, so you can write or type text into\nNewton Works. This manual goes through each of the enhanced features,\nand is not intended to cover every aspect of Newton Works, and only\ndiscusses the enhancements included with Works Better. If you have any\nquestions about the basic functions of the word processing application,\nplease refer to the manual that came with Newton Works. To use Works\nBetter, just open Newton Works as you normally would, and Works Better\nautomatically activates to enhance the basic Newton Works features.\n\nIncluded in this archive are the following packages:\n\n•Works Better.pkg\nThis is the software package that you need to install\non your Newton\n\n•Works Better.pdf\nThis is the users’ manual for Works Better.\n\n•Works Better.txt\nThis is a text only format of the users’ manual. If at\nall possible, use the pdf version of the manual as\nit has layout and graphics that cannot be included\nin the text version. The pdf version of the manual is\nviewed using Adobe® Acrobat Reader®. This\ncan be obtained free of charge at www.adobe.com.\n\n•SAStuff.txt\nA list of all of the software available from Stand Alone\nInc.\n\n•SA reg.pkg\nIf there isn’t a registration option under the  button,\ninstall this package to register your software.\n\n1.2\tSystem Requirements\n\nWorks Better requires Newton OS 2.1, and a Message Pad 2000 or an\neMate. It also requres Newton Works to be installed on the machine. If\nNewton Works is frozen, Works Better will not run. However, you can keep\nNewton Works frozen until you want to use it.\n\n1.3\tRegistering Works Better\n\nThe Works Better Demo will work for a 30 day trial period. At the end of\nthe 30 Days, it will stop working. To avert this tragedy, you will need\nto get in touch with Stand Alone to register your software. You can\nregister with us by several different methods.\n\nYou will need to include the following information, no matter how you\nchoose to register. Most importantly, you need to include your name\nEXACTLY as it is entered in your Newton, including spaces. We use this\nto generate your password, so it must be precise. You will need to\nspecify which programs you wish to register, and include payment for\neach of them. We accept Visa, Mastercard, and American Express. If you\nare using normal mail, you can send us a check as well. Make sure to\ninclude your card number, the expiration date, and what type of card you\nare using. You also need to give us a way to get in touch with you.\nEmail is the preferred way, followed by your address and phone number.\nAn Email address is not strictly necessary, but it will result in much\nfaster service.\n\nFor instant gratification, register by phone, and pay using Visa or\nMastercard. To do so, call (773) 477-2492 and we will give you a\npassword right over the phone.\n\nAlternatively, you can send us a check to the address below.\n\nYou can also Email us one of several ways. The application has a\nRegister section under the  button. Tap on that to open up a\nregistration slip. If you fill out that slip, and have an Email client\non your Newton, it will automatically Email us and we will send you a\nregistration code. You could also just Email us the relevant information\nfrom your Newton or a desktop machine, and we’ll send you a code. If you\nare registering through Compuserve, use, GO SWREG.\n\nOnce you register, you will receive a password from us. You can install\nthis password one of two ways. There is an option to Enter Password\nunder the  menu. Tap on it to bring up a screen that has a space to\nenter the password. Alternatively, just install the SA Register package\nenclosed in the Works Better archive. Select “Works Better” from the\npop-up menu at the top, and enter the password. You should get a message\nconfirming the password. Afterwards, you may remove the SAS Register\napplication from you Newton.\n\n1.4\tContacting Stand Alone Inc.\n\nThere are several ways to get in touch with us here at Stand Alone, Inc.\n Email is the preferred form of communication, but whatever works for\nyou is fine. If you have any questions, comments, suggestions or\ncompliments, please don't hesitate to contact us through any of the\nmethods listed below.\n\n1.4.1\tBusiness Hours\nStand Alone is open from 9 AM to 9 PM Monday to\nFriday, and 10 AM to 4 PM Saturday and Sunday.\nThese times are CST and GMT -5.\n\n1.4.2\tEmail:\ninternet: \t\tinfo@standalone.com\nAOL: \t\tStd Alone\nCompuServe:\t76342,3057\n\n1.4.3\tPhone:\nVoice: \t\t(773) 477-2492\nFax:\t\t(773) 477-2579\n\n1.4.4\tRegular Mail:\nStand Alone 3171 N. Hudson, Suite 1\nChicago, IL,60657\nUSA\n\n1.4.5\tWorld Wide Web: http://www.standalone.com\n\n1.5\tReporting Bugs\n\nIf you find a bug in our software, it would be helpful if you reported\nthe bug to us. To report a bug, please Email us with Bug Report Request\nin the subject line.In the Email, include the following\ninformation:\n\n•What type of Newton you are using (i.e. MP 2000)\n•The version number of the system software (i.e. Newton OS 2.1)\n•The software name and version number (i.e. Works Better 1.03)\n•The error number\n•A brief description of how we can recreate the error\n•Your name and Email address so we can contact you when the bug is fixed\n\nWhen reporting bugs, it is best to Email us, rather than calling, so\nthat the programers have a written record of the information they need\nto solve the problem. As soon as we receive your Email, the programer\nwill examine the problem, and fix it.. Because our programers are busy\ncreating software, it can take a while for them to reply, but they will\nrelease a new version of the software that fixes the bug as soon as they\ncan.\n\n1.6\tVersion History\n\nVersion\t\tDate\t\t\tNotes\n\n1.2\t\t\tJune 7, 1997\t\tMinor bug fixes, expanded prefs\n1.0\t\t\tApril 26,1997\t\tFirst public release\n\n2\tInstallation\n\nThe first thing that you need to do to get your software up and running\nis to install it on your Newton. To do this, you need to have Newton\nBackup Utility, or Newton Connection Utilites, set up to talk to your\nNewton. If you have problems with this part of the installation, pleast\ncontact  consult the documentation that came with your Newton. Once\nNewton Backup Utility is set up, just follow the steps listed below to\nfor each of the packages you wish to install.\n\n1. Open the Newton Backup Utility, or Newton Connection Utilties on\nyour Desktop machine.\n\n2. On your Newton, go to the Extras Drawer and tap the Connection icon .\n\n3. Once the Newton Backup Utility has loaded on your desktop machine,\nmake sure your cables are connected and tap the  button on your Newton.\n\n4. For each of the packages you wish to install, do the following:\n\n•Tap the Install Package button in the Newton Backup Utility\n\n•Go to the folder where your packages are, and select the desired\npackage.\n\n•Click on the “Install” button\n\n\n3\tFormat Enhancements Works Better has a number of enhancements for\nNewton Works. The enhancements are separated by menu, and are explained\nin the following chapters.\n\nThe Format menu is the first menu to be examined. Works Better adds\ncolumns, header and footers, includes page number in the paper, and can\ndefine styles for the entire paper.\n\n\n3.1\tColumns\nThe Columns screen lets you format a document to include\nup to four columns. By tapping the Number of Columns line, you can have\nbetween one and four columns. If you wish the paper to be formatted\nnormally, set the columns choice to one. The next line controls how much\nspace is placed between the columns. When using columns in a paper, it\nis important to realize that the columns will not be visible on the\nscreen, but will take effect when the document is printed. The only way\nto see how the document will look when using columns is to use the\nPreview option before printing. Also, before using the Preview function,\nmake sure that the format is set to Formatted Paper. When printing a\ndocument, it is also necessary to set the format settings to Formatted\nPaper. Please refer to Section 3.5 for more information on printing.\n\n3.2\tDefine Styles\nYou can define the style of text for the entire\npaper using Define Styles. If you have a set way that you prefer the\nfonts, margins, tabs, etc., you just need to create a style using Define\nStyles, and select the style whenever you open a new document. When\nDefine Styles is tapped, a screen appears with a list of previously\ndefined styles. To choose an old style, just tap on the style name.\nStyles can be removed from the list by selecting the style to be removed\nand tapping the Remove button.\n\nTo define a new style, tap the Define New Style button. A new window\nappears where you define the style.\n\n\n3.3\tHeaders and Footers\nThis function lets you set a section of text to be printed at the top or\nbottom of the pages of the document. The pickers at the top determine\nthe font type, size, and face. It also gives you the option of showing\nor not showing the text, and if you want the information on all the\npagers, or just after a certain page. The Insert Item button at the\nbottom lets you insert information, such as the current date, time, page\nnumbers, or total number of pages.\n\nIf you use the Insert Item button to add information to a header or\nfooter, a section of text appears in the header or footer screen. Do not\nchange this text, or the added information will not appear correctly.\n\n3.4\tPage Numbers\nYou can include page number are included in a\ndocument in two ways. The first way is  through a header or footer as\ndescribed in Section 3.3. Alternatively, you can use the Page Numbers\nchoice in the Format menu. Page Numbers sets the font, face, and size,\nas well as the number’s position on the page. It will also flip the\nnumbers for facing pages, so, for example, a document with left and\nright pages can always have the page number in the lower outside corner.\nThe screen on the right arranges the number on the page. Place the small\nshaded box where you wish the page number to appear.\n\n3.5\tSpecial Printing Instructions\nTo print a document using headers,\nfooters, page numbers, or columns, you need to set the Format option on\nthe Print screen to Formatted Paper. If you set it to Formatted Paper,\nthe Preview button will show you how your paper will look after being\nprinted.\n\n4\tFont Menu Enhancements\n\nWorks Better gives a number of new choices in the Fonts menu. It\nincludes a new font, new font sizes, and subscripts and superscripts.\nYou can also access any of your defined styles through the Font menu.\n\n4.1\tInstant Style\nYou can quickly create a new style through the\nInstant Style screen. It has fewer options than the Define Styles menu,\nbut it is faster to use. The Instant style is based on the style at the\ncurrent position of the caret.\n\n4.2\tCharacter\nCharacter lets you quickly format a block of text. To\nuse it, select the text that you wish to format, and then choose\nCharacter. The Character Settings screen then appears, where you can\nformat the text.\n\n5\tTools Menu Enhancements\n\nWhen you bring up the Tools menu, there are\nseveral new choices. These include Go to Page, Import Notes, Key Caps,\nand Word Count.\n\n5.1\tGo to Page\nGo to Page lets you jump from page to page within a\ndocument. Just write in the number of the page that you wish to view and\ntap Go.\n\n5.2\tImport Notes\nYou can import notes from the NotePad into the Works\nprogram. To move notes into the Works program, select the note you wish\nto import from the left screen and drag it onto the screen to the right.\nWhen you have all the notes that you want to import dragged onto the\nright screen, tap Import. You may select whether or not to delete the\nnotes that you are importing from the NotePad. Lastly, you can rearrange\nthe notes in the import window. Notes are imported into Works in the\norder they are listed.\n\n5.3\tImport Email\nThis function is essentially the same as Import\nNotes. It uses a similar screen, except that it imports Email rather\nthan notes. Follow the directions for Import Notes when using this\nfeature.\n\n5.4\tKey Caps\nThe key caps feature gives you quick access to the more\nunusual characters of a keyboard. It shows you what will be entered with\na key stroke if Option or Shift (or both) are held down. It is also a\nfully functioning keyboard, and anything you type will appear on the\nscreen at the text caret. The Bold Characters box makes the font on the\nkeyboard Bold, so it is easier to read.\n\n5.5\tWord Count\nSelecting Word Count automatically performs a count\nfor the current document. It counts characters, words, paragraphs, and\npages.\n\n5.6\tHandwriting Settings\nThe Handwriting Setting access the internal\nhandwriting preferences screen of the Newton OS.\n\n6\tPreferences\n\n6.1\tThe i button\n\nAccessing the i menu is slightly different than usual. If you tap the\nbutton on the main screen you will see the following menu.\n\nWorks Better Preferences is the only option that allows you to reach the\nPreferences section of Works Better. However, any of the  buttons found\nin the Works Better sub-menus directly address the Works Better\nPreferences. The sub-menus that have the Works Better  button are:\nColumns, Define Styles, Headers & Footers, Page Numbers, Go to Page, Key\nCaps, and Import Notes.\n\nThe  menu gives you access to About, Preferences, and Enter Password.\nAbout gives you information on how to contact us, as well as a brief\ndescription of Works Better.\n\n6.2\tPreferences\nThe Preferences Menu lets you customize Works Better\n\n\n6.2.1\tHandwriting Recognition\nChecking the Enable Handwriting\nRecognition box lets you enter text into Newton Works with handwriting\nas well as by keyboard.\n\n6.2.2\tFormat Menu Preferences.\nThe next four preferences let you set\nwhat options are shown in the Format menu. This way, you only need to\ninclude the options that you use, and can leave out any features that\nyou don’t want.\n\n6.2.3\tShow Lines in Paper\nChecking Show lines in paper put lines in\nthe background of the Works Better document. These lines look identical\nto lines found in the NotePad.\n\n6.2.4\tTools Menu Preferences\nChecking any of the boxes in the section\nlabeled “Show these tools in the ‘Tools’ picker” includes the options in\nthe Tools picker.",
+   "chars": 15143
+  },
+  {
+   "file": "worksmerge/worksmerge.txt",
+   "kind": "text",
+   "text": "Works: Merge\nMail Merging for the Newton OS\n\nTable of Contents\n1\tWelcome and Registration\n1.1\t\tAbout Works: Merge\n1.2\t\tSystem Requirements\n1.3\t\tRegistering Works: Merge\n1.4\t\tContacting Stand Alone Inc.\n1.4.1\t\tBusiness Hours\n1.4.2\t\tEmail\n1.4.3\t\tPhone\n1.4.4\t\tRegular Mail\n1.4.5\t\tWorld Wide Web\n1.5\t\tReporting Bugs\n1.6\t\tVersion History\n\n2\tInstallation\n\n3\t\tUsing Works: Merge\n3.1\t\tCreating Your Document\n3.1.1\t\tStandard Text\n3.1.2\t\tPersonalized Text\n3.1.3\t\tImportant Information About Inserted Options\n3.1.4\t\tA Document Ready for Merging\n3.2\t\tCreating The list of Recipients\n3.3 \tPrinting the List\n\n1\tWelcome and Registration\n\n1.1\tAbout Works: Merge\nWelcome to Works: Merge, an enhancement that adds mail\nmerging to NewtWorks. Mail merges make it easy to create bulk mailings, form\nletters, and more!\n\nIncluded in this archive are the following packages:\n\n•WorksMerge.pkg\nThis is the software package that you need to install on\nyour Newton\n\n•WorksMerge.pdf\nThis is the users’ manual for Works: Merge.\n\n•Works: Merge.txt\nThis is a text only format of the users’ manual. If at all\npossible, use the pdf version of the manual as it has layout\nand graphics that cannot be included in the text version.\nThe pdf version of the manual is viewed using Adobe®\nAcrobat Reader®. This can be obtained free of charge at\nwww.adobe.com.\n\n•SAStuff.txt\nA list of all of the software available from Stand Alone Inc.\n\n•SA reg.pkg\nIf there isn’t a registration option under the  button, install this\npackage to register your software.\n\n1.2\tSystem Requirements\nWorks: Merge requires Newton OS 2.1, and a Message Pad\n2000, Message Pad 2100, or eMate.\n\n1.3\tRegistering Works: Merge\nThe Works: Merge Demo will work for a 30 day\ntrial period. At the end of the 30 Days, it will stop working. To avert this\ntragedy, you will need to get in touch with Stand Alone to register your\nsoftware. You can register with us by several different methods.\n\nYou will need to include the following information, no matter how you choose to\nregister. Most importantly, you need to include your name EXACTLY as it is\nentered in your Newton, including spaces. We use this to generate your password,\nso it must be precise. You will need to specify which programs you wish to\nregister, and include payment for each of them. We accept Visa, Mastercard, and\nAmerican Express. If you are using normal mail, you can send us a check as well.\nMake sure to include your card number, the expiration date, and what type of card\nyou are using. You also need to give us a way to get in touch with you. Email is\nthe preferred way, followed by your address and phone number. An Email address is\nnot strictly necessary, but it will result in much faster service.\n\nFor instant gratification, register by phone, and pay using Visa or Mastercard.\nTo do so, call (773) 477-2492 and we will give you a password right over the\nphone.\n\nAlternatively, you can send us a check to the address below.\n\nYou can also Email us one of several ways. The application has a Register section\nunder the  button. Tap on that to open up a registration slip. If you fill out\nthat slip, and have an Email client on your Newton, it will automatically Email\nus and we will send you a registration code. You could also just Email us the\nrelevant information from your Newton or a desktop machine, and we’ll send you a\ncode. If you are registering through Compuserve, use, GO SWREG.\n\nOnce you register, you will receive a password from us. You can install this\npassword one of two ways. There is an option to Enter Password under the  menu.\nTap on it to bring up a screen that has a space to enter the password.\nAlternatively, just install the SA Register package enclosed in the Works: Merge\narchive. Select “Works: Merge” from the pop-up menu at the top, and enter the\npassword. You should get a message confirming the password. Afterwards, you may\nremove the SAS Register application from you Newton.\n\n1.4\tContacting Stand Alone Inc. There are several ways to get in touch with us\nhere at Stand Alone, Inc.  Email is the preferred form of communication, but\nwhatever works for you is fine. If you have any questions, comments, suggestions\nor compliments, please don't hesitate to contact us through any of the methods\nlisted below.\n\n1.4.1\tBusiness Hours\nStand Alone is open from 9 AM to 9 PM Monday to Friday,\nand 10 AM to 4 PM Saturday and Sunday. These times are CST and GMT -5.\n\n1.4.2\tEmail:\ninternet: \tinfo@standalone.com\nAOL: \t\tStd Alone\nCompuServe:\t76342,3057\n\n1.4.3\tPhone:\nVoice: \t\t(773) 477-2492\nFax:\t\t(773) 477-2579\n\n1.4.4\tRegular Mail:\nStand Alone 3171 N. Hudson, Suite 1\nChicago, IL 60657\nUSA\n\n1.4.5\tWorld Wide Web:\nhttp://www.standalone.com\n\n1.5\tReporting Bugs If you find a bug in our software, it would be helpful if\nyou reported the bug to us. To report a bug, please Email us with Bug Report\nRequest in the subject line.\n\nIn the Email, include the following information:\n\n•What type of Newton you are using (i.e. MP 2000)\n•The version number of the system software (i.e. Newton OS 2.1)\n•The software name and version number (i.e. Works: Merge 1.03)\n•The error number\n•A brief description of how we can recreate the error\n•Your name and Email address so we can contact you when the bug is fixed\n\nWhen reporting bugs, it is best to Email us, rather than calling, so that the\nprogramers have a written record of the information they need to solve the\nproblem. As soon as we receive your Email, the programer will examine the\nproblem, and fix it.. Because our programers are busy creating software, it can\ntake a while for them to reply, but they will release a new version of the\nsoftware that fixes the bug as soon as they can.\n\n1.6\tVersion History\n\nVersion\t\tDate\t\t\t\tNotes\n1.0\t\t\tJanuary 5, 1998\t\tFirst public release\n\n2\tInstallation\nThe first thing that you need to do to get your software up and\nrunning is to install it on your Newton. To do this, you need to have Newton\nBackup Utility, or Newton Connection Utilities, set up to talk to your Newton. If\nyou have problems with this part of the installation, please contact  consult the\ndocumentation that came with your Newton. Once Newton Backup Utility is set up,\njust follow the steps listed below to for each of the packages you wish to\ninstall.\n\n1. Open the Newton Backup Utility , or Newton Connection Utilities  on your\nDesktop machine.\n\n2. On your Newton, go to the Extras Drawer  and tap the Connection icon .\n\n3. Once the Newton Backup Utility has loaded on your desktop machine, make sure\nyour cables are connected and tap the  button on your Newton.\n\n4. For each of the packages you wish to install, do the following:\n\n• Tap the Install Package button in the Newton Backup Utility\n\n• Go to the folder where your packages are, and select the desired package.\n\n• Click on the “Install” button\n\n3\tUsing Works: Merge Works: Merge gives you an\neasy way to do mail merges on your Newton. You can use it for bulk mailings, form\nletters, and more. It gives you a selection of choices that draw information from\nyour Names file to personalize each document in the mail merge.\n\n3.1\tCreating Your Document\nThe first thing that you need to do to use Works: Merge is create a document in NewtWorks.\n\n3.1.1\tStandard Text\nWhen preparing a document for a mail merge, there are two\nseparate parts. The first part is the section of the document where the text is\nthe same for every letter. This section is just like normal text in NewtWorks.\n\n3.1.2\tPersonalized Text\nThe second part of a Works: Merge document is the\nsection that is personalized for each letter. This part is created using the\nWorks: Merge toolbars, which are found by tapping the Tools Button in NewtWorks.\n\nThe Works: Merge toolbar gives you a list of choices for personalized information\nin a floating window. The large version of the Toolbar gives you a list of\nbuttons. Use the scroll arrows at the bottom of the floating window to scroll\nthrough the list of options.\n\nThe switch to the left of the scroll arrows shrinks the window to its small size.\nIn the small version of the Toolbar, tap the Insert button for a list of all\navailable options. To insert an option, select it from the picker.\n\nAny options selected from either Toolbar will be placed at the text cursor. Make\nsure to include any punctuation, such as commas or spaces, between the inserted\noptions.\n\n3.1.3\t Important Information\nAbout Inserted Options All inserted options have\ndouble brackets {{ }} around them. These brackets must be in place for Works:\nMerge to perform a mail merge. Do not remove these brackets.\n\n3.1.4\tA Document Ready for Merging\nThe following document is ready for merging.\n\n\n3.2\tCreating The list of Recipients\nOnce a document it ready to be merged, you\nneed to create the list of recipients. To create the list, go to the Tools button\nin NewtWorks, and select Merge Names.\nMerge Names brings up your Names file. To include a person in the mail merge,\ncheck off the box next to their name.\n\n3.3 \tPrinting the List\nThe last step of using Works: Merge is to print out you\nmerged document. Works: Merge supports printing and faxing, but not email. Select\nPrint Document under the Action menu to print. The standard printing slip\nappears, but you have a new selection in the Format picker. To print the merged\ndocument, select Mail Merged Paper from the Format picker.\n\nOnce you’ve selected the Mail Merged Paper format, you can preview what will be\nprinted by tapping the Preview button. The preview shows you how each letter will\nlook with the information inserted. Tap the Next button at the bottom of the\nscreen to search through all the letters in the mail merge.\n\nWhen you’re satisfied with how the letters look, close the preview window, and\ntap the Print button on the printing slip to finish printing.\n\nTo Fax a merged document, select Fax under the Action Menu. Set the Format to\nMail Merged Paper, and finish you fax as normal. All of the personalized letters\nin the mail merge are sent to the recipient of the fax.",
+   "chars": 9959
+  },
+  {
+   "file": "qfworks101/UpdateQFWorksto1.0/QFW101/read_me.txt",
+   "kind": "text",
+   "text": "QFWorks 1.0.1 Release Notes7/22/97Copyright 1996-7, PelicanWare, Inc. All Rights Reserved.Please note that this release is an upgrade version.  It will not install to the Newton if a prior version of QFWorks has never been used on that Newton.Changes from QF Works 1.0\n\nIncreased bottom margin on printed pages.Find before/on/after dates now works properly.Scrubbing label cells while label locking is enabled is now prevented.Negative numbers in 0,000 format are now displayed correctly.Improved recalculation performance with new recalc algorithim.Added new VLookupR and HLookupR functions which support inexact matches. For example:\t=VLookupR(3.5,A9:E11,2,true)\t=HLookupR(2,A1:B9,2,false)\tThe VLookupR and HLookupR functions work exactly as in Excel. The old VLookup and HLookup functions are still usable, as always.Added eAnd and eOr (\"Excel And\" and \"Excel Or\" functions) to complement the eIf (\"Excel If\") function. For example: \t:eAnd(A1<2,A3>6)\t:eOr(A1=5,A3>10)\t:eIf(:eAnd(A1<3,A2>8),3,5)Added optimization to improve scrolling speed in large worksheets.Added RND function (\"round\") to allow rounding to a specific number of digits. For example:\t=RND(4.5555666,2)Feedback and Comments\n\nPlease send feedback and comments to:Internet: support@pelicanware.comPhone: 503-221-1148Fax: 503-221-8709US Mail:PelicanWare, Inc.550 SW Park Ave.Suite 270Portland, OR  97205",
+   "chars": 1370
+  },
+  {
+   "file": "nw-grapc.pdf",
+   "kind": "pdf",
+   "text": "",
+   "download": "unna/applications/NewtonWorks/nw-grapc.pdf",
+   "chars": 29482,
+   "preview": "1\n\nIntroduction\nThe Newton Works graphing calculator program lets you perform calculations and\ndisplay the results in a graph or table. You can copy and paste the calculations or\ngraph into other programs using Newton Works commands. To learn about Newton\nWorks, see the chapters on Newton Works in the Apple eMate 300 User’s Manual.\nCreating a new document for calculations\nTo create a new document in which to do calculations, do the following from inside\nNewton Works:\n\n1\n\nTap New.\n\n2\n\nIn the list that appears, tap Calculations.\nA blank document and a title slip appear.\n\n1\n\n\n3\n\nIf desired, type "
+  },
+  {
+   "file": "NW-WordPro.pdf",
+   "kind": "pdf",
+   "text": "",
+   "download": "unna/applications/NewtonWorks/NW-WordPro.pdf",
+   "chars": 31900,
+   "preview": "1\n\nGetting Started\nThis chapter tells you how to get started using the Newton Works word processor\nwith your Newton device and the Newton Keyboard.\nAbout Newton Works and the word processor\nNewton Works is an integrated application for the Newton operating system. One of\nits applications is a word processor. The word processor can be used to take notes,\nwrite reports, and create other types of text-based documents. The items you create\nin the Newton Works word processor are called papers.\nTo enter text and other characters in a paper, you must type on the Newton Keyboard.\nImportant The Newton "
+  },
+  {
+   "file": "nw-grapcalcman.pdf.sit/NW-GrapCalcMan.pdf",
+   "kind": "pdf",
+   "text": "",
+   "download": "unpacked/bf1743a599ab/NW-GrapCalcMan.pdf",
+   "chars": 29482,
+   "preview": "1\n\nIntroduction\nThe Newton Works graphing calculator program lets you perform calculations and\ndisplay the results in a graph or table. You can copy and paste the calculations or\ngraph into other programs using Newton Works commands. To learn about Newton\nWorks, see the chapters on Newton Works in the Apple eMate 300 User’s Manual.\nCreating a new document for calculations\nTo create a new document in which to do calculations, do the following from inside\nNewton Works:\n\n1\n\nTap New.\n\n2\n\nIn the list that appears, tap Calculations.\nA blank document and a title slip appear.\n\n1\n\n\n3\n\nIf desired, type "
+  },
+  {
+   "file": "qfworks101/qfworks.pdf",
+   "kind": "pdf",
+   "text": "",
+   "download": "unna/applications/NewtonWorks/qfworks101/qfworks.pdf",
+   "chars": 78801,
+   "preview": "QUICK FIGURE\nWORKS\n™\n\nVersion 1.0\nUSER'S MANUAL\n\nPELICANWARE, INC.\n\n\nCopyright 1996 PelicanWare, Inc.\nAll rights reserved.\n\nQuickFigure Works Version 1.0\nManual Revision: August 1997\n\nQuickFigure is a trademark of PelicanWare, Inc.\nApple, the Apple Logo and Newton are trademarks of Apple Computer Inc., registered in\nthe United States and other countries.\nMessagePad and eMate are trademarks of Apple Computer Inc.\nMicrosoft is a registered trademark and Windows is a trademark of Microsoft Corporation.\n\n\nContents\nChapter 1\nIntroduction\nAbout this User’s Manual ...................................."
+  },
+  {
+   "file": "spellworks/splwrk10.pdf",
+   "kind": "pdf",
+   "text": "",
+   "download": "unna/applications/NewtonWorks/spellworks/splwrk10.pdf",
+   "chars": 13187,
+   "preview": "U’ G\n\nSW\n .\n\n\nF S\n© 1997-1998 Foundation Systems. All Rights Reserved.\nPO Box 2330\nStanford, CA 94309-2330\nhttp://www.tow.com/\nEvery effort has been made to ensure that the information presented in this manual is accurate. Foundation Systems\nis not responsible for printing or clerical errors.\nApple, Newton, MessagePad, eMate, the Light bulb logo, and Macintosh are registered trademarks of Apple\nComputer, Inc., registered in the U.S. and other countries.\nMicrosoft is a trademark, and Windows is a registered trademark of Microsoft Corp.\nMention of third-pa"
+  },
+  {
+   "file": "worksbetter128/worksbetter.pdf",
+   "kind": "pdf",
+   "text": "",
+   "download": "unna/applications/NewtonWorks/worksbetter128/worksbetter.pdf",
+   "chars": 21440,
+   "preview": "Works Better\nAn Enhancement for Newton Works\n\n\nTable of Contents\n1\n\nWelcome and Registration .......................... 1\n\n1.1\n1.2\n1.3\n1.4\n1.4.1\n1.4.2\n1.4.3\n1.4.4\n1.5\n1.6\n\nAbout Works Better................................................................................................................ 1\nSystem Requirements ............................................................................................................. 2\nRegistering Works Better ....................................................................................................... 2\nContacting Stand Alone, Inc. ..."
+  },
+  {
+   "file": "worksmerge/worksmerge.pdf",
+   "kind": "pdf",
+   "text": "",
+   "download": "unna/applications/NewtonWorks/worksmerge/worksmerge.pdf",
+   "chars": 13107,
+   "preview": "Works: Merge\nMail Merging for the Newton OS\n\n\nTable of Contents\n1\n\nWelcome and Registration .......................... 1\n\n1.1\n1.2\n1.3\n1.4\n1.4.1\n1.4.2\n1.4.3\n1.4.4\n1.4.5\n1.5\n1.6\n\nAbout Works: Merge .............................................................................................................. 1\nSystem Requirements ............................................................................................................. 1\nRegistering Works: Merge ..................................................................................................... 1\nContacting Stand Alone Inc. .."
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "NewtDraw.pkg.sit",
+   "size": 62912,
+   "role": "archive",
+   "download": "unna/applications/NewtonWorks/NewtDraw.pkg.sit"
+  },
+  {
+   "file": "nw-grapcalcman.pdf.sit",
+   "size": 272359,
+   "role": "archive",
+   "download": "unna/applications/NewtonWorks/nw-grapcalcman.pdf.sit"
+  },
+  {
+   "file": "NW-WordPro.pdf",
+   "size": 283368,
+   "download": "unna/applications/NewtonWorks/NW-WordPro.pdf",
+   "role": "document",
+   "kind": "pdf"
+  },
+  {
+   "file": "NewtDraw.pkg.sit/NewtDraw.pkg",
+   "size": 170980,
+   "role": "package",
+   "download": "unpacked/37429a189b0f/NewtDraw.pkg"
+  },
+  {
+   "file": "QF Works_1_1_1.pkg",
+   "size": 254952,
+   "role": "package",
+   "download": "unna/applications/NewtonWorks/QF Works_1_1_1.pkg"
+  },
+  {
+   "file": "newtdraw.pkg",
+   "size": 170980,
+   "role": "package",
+   "download": "unna/applications/NewtonWorks/newtdraw.pkg"
+  },
+  {
+   "file": "newtwork.pkg",
+   "size": 115184,
+   "role": "package",
+   "download": "unna/applications/NewtonWorks/newtwork.pkg"
+  },
+  {
+   "file": "nw-grapc.pdf",
+   "size": 338615,
+   "download": "unna/applications/NewtonWorks/nw-grapc.pdf",
+   "role": "document",
+   "kind": "pdf"
+  },
+  {
+   "file": "nw-grapcalcman.pdf.sit/NW-GrapCalcMan.pdf",
+   "size": 338615,
+   "download": "unpacked/bf1743a599ab/NW-GrapCalcMan.pdf",
+   "role": "document",
+   "kind": "pdf"
+  },
+  {
+   "file": "wcalc.pkg",
+   "size": 202088,
+   "role": "package",
+   "download": "unna/applications/NewtonWorks/wcalc.pkg"
+  },
+  {
+   "file": "QFEX31/INSTALL.XLA",
+   "size": 36352,
+   "role": "other",
+   "download": "unna/applications/NewtonWorks/QFEX31/INSTALL.XLA"
+  },
+  {
+   "file": "QFEX31/readme.txt",
+   "size": 582,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/NewtonWorks/QFEX31/readme.txt"
+  },
+  {
+   "file": "QFEX31/FILES/CDIL16.DLL",
+   "size": 28304,
+   "role": "other",
+   "download": "unna/applications/NewtonWorks/QFEX31/FILES/CDIL16.DLL"
+  },
+  {
+   "file": "QFEX31/FILES/CDIL32.DLL",
+   "size": 53760,
+   "role": "other",
+   "download": "unna/applications/NewtonWorks/QFEX31/FILES/CDIL32.DLL"
+  },
+  {
+   "file": "QFEX31/FILES/HANDLE.DLL",
+   "size": 3328,
+   "role": "other",
+   "download": "unna/applications/NewtonWorks/QFEX31/FILES/HANDLE.DLL"
+  },
+  {
+   "file": "QFEX31/FILES/HANDLE32.DLL",
+   "size": 15360,
+   "role": "other",
+   "download": "unna/applications/NewtonWorks/QFEX31/FILES/HANDLE32.DLL"
+  },
+  {
+   "file": "QFEX31/FILES/MNP.DLL",
+   "size": 31680,
+   "role": "other",
+   "download": "unna/applications/NewtonWorks/QFEX31/FILES/MNP.DLL"
+  },
+  {
+   "file": "QFEX31/FILES/MNP32.DLL",
+   "size": 62464,
+   "role": "other",
+   "download": "unna/applications/NewtonWorks/QFEX31/FILES/MNP32.DLL"
+  },
+  {
+   "file": "QFEX31/FILES/QFX.XLA",
+   "size": 248320,
+   "role": "other",
+   "download": "unna/applications/NewtonWorks/QFEX31/FILES/QFX.XLA"
+  },
+  {
+   "file": "QFWorks1.1.2/QF Works 1.1.2.pkg",
+   "size": 255216,
+   "role": "package",
+   "download": "unna/applications/NewtonWorks/QFWorks1.1.2/QF Works 1.1.2.pkg"
+  },
+  {
+   "file": "QFWorks1.1.2/README.TXT",
+   "size": 5255,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/NewtonWorks/QFWorks1.1.2/README.TXT"
+  },
+  {
+   "file": "QFWorks1.1.2/read me",
+   "size": 5111,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/NewtonWorks/QFWorks1.1.2/read me"
+  },
+  {
+   "file": "hwrworks/hwrworks.pkg",
+   "size": 10372,
+   "role": "package",
+   "download": "unna/applications/NewtonWorks/hwrworks/hwrworks.pkg"
+  },
+  {
+   "file": "hwrworks/hwrworks.txt",
+   "size": 2486,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/NewtonWorks/hwrworks/hwrworks.txt"
+  },
+  {
+   "file": "hwrworks/icon",
+   "size": 0,
+   "role": "other",
+   "download": "unna/applications/NewtonWorks/hwrworks/icon"
+  },
+  {
+   "file": "qfexchange31/install.xla",
+   "size": 36352,
+   "role": "other",
+   "download": "unna/applications/NewtonWorks/qfexchange31/install.xla"
+  },
+  {
+   "file": "qfexchange31/readme.txt",
+   "size": 582,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/NewtonWorks/qfexchange31/readme.txt"
+  },
+  {
+   "file": "qfexchange31/FILES/cdil16.dll",
+   "size": 28304,
+   "role": "other",
+   "download": "unna/applications/NewtonWorks/qfexchange31/FILES/cdil16.dll"
+  },
+  {
+   "file": "qfexchange31/FILES/cdil32.dll",
+   "size": 53760,
+   "role": "other",
+   "download": "unna/applications/NewtonWorks/qfexchange31/FILES/cdil32.dll"
+  },
+  {
+   "file": "qfexchange31/FILES/handle.dll",
+   "size": 3328,
+   "role": "other",
+   "download": "unna/applications/NewtonWorks/qfexchange31/FILES/handle.dll"
+  },
+  {
+   "file": "qfexchange31/FILES/handle32.dll",
+   "size": 15360,
+   "role": "other",
+   "download": "unna/applications/NewtonWorks/qfexchange31/FILES/handle32.dll"
+  },
+  {
+   "file": "qfexchange31/FILES/mnp.dll",
+   "size": 31680,
+   "role": "other",
+   "download": "unna/applications/NewtonWorks/qfexchange31/FILES/mnp.dll"
+  },
+  {
+   "file": "qfexchange31/FILES/mnp32.dll",
+   "size": 62464,
+   "role": "other",
+   "download": "unna/applications/NewtonWorks/qfexchange31/FILES/mnp32.dll"
+  },
+  {
+   "file": "qfexchange31/FILES/qfx.xla",
+   "size": 248320,
+   "role": "other",
+   "download": "unna/applications/NewtonWorks/qfexchange31/FILES/qfx.xla"
+  },
+  {
+   "file": "qfw101/qf_works.pkg",
+   "size": 244452,
+   "role": "package",
+   "download": "unna/applications/NewtonWorks/qfw101/qf_works.pkg"
+  },
+  {
+   "file": "qfw101/qfworks1.pkg",
+   "size": 238960,
+   "role": "package",
+   "download": "unna/applications/NewtonWorks/qfw101/qfworks1.pkg"
+  },
+  {
+   "file": "qfw101/readme.txt",
+   "size": 1465,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/NewtonWorks/qfw101/readme.txt"
+  },
+  {
+   "file": "qfw101/qfworks/calc.pkg",
+   "size": 1816,
+   "role": "package",
+   "download": "unna/applications/NewtonWorks/qfw101/qfworks/calc.pkg"
+  },
+  {
+   "file": "qfw101/qfworks/qfexch3.pkg",
+   "size": 50664,
+   "role": "package",
+   "download": "unna/applications/NewtonWorks/qfw101/qfworks/qfexch3.pkg"
+  },
+  {
+   "file": "qfw101/qfworks/qsort.pkg",
+   "size": 9472,
+   "role": "package",
+   "download": "unna/applications/NewtonWorks/qfw101/qfworks/qsort.pkg"
+  },
+  {
+   "file": "qfw101/qfworks/quad.pkg",
+   "size": 8080,
+   "role": "package",
+   "download": "unna/applications/NewtonWorks/qfw101/qfworks/quad.pkg"
+  },
+  {
+   "file": "qfw101/qfworks/solver.pkg",
+   "size": 7628,
+   "role": "package",
+   "download": "unna/applications/NewtonWorks/qfw101/qfworks/solver.pkg"
+  },
+  {
+   "file": "qfworks/Qfexch3.pkg",
+   "size": 50664,
+   "role": "package",
+   "download": "unna/applications/NewtonWorks/qfworks/Qfexch3.pkg"
+  },
+  {
+   "file": "qfworks/calc.pkg",
+   "size": 1816,
+   "role": "package",
+   "download": "unna/applications/NewtonWorks/qfworks/calc.pkg"
+  },
+  {
+   "file": "qfworks/qsort.pkg",
+   "size": 9472,
+   "role": "package",
+   "download": "unna/applications/NewtonWorks/qfworks/qsort.pkg"
+  },
+  {
+   "file": "qfworks/quad.pkg",
+   "size": 8080,
+   "role": "package",
+   "download": "unna/applications/NewtonWorks/qfworks/quad.pkg"
+  },
+  {
+   "file": "qfworks/solver.pkg",
+   "size": 7628,
+   "role": "package",
+   "download": "unna/applications/NewtonWorks/qfworks/solver.pkg"
+  },
+  {
+   "file": "qfworks101/finder.dat",
+   "size": 184,
+   "role": "other",
+   "download": "unna/applications/NewtonWorks/qfworks101/finder.dat"
+  },
+  {
+   "file": "qfworks101/qfexch3.pkg",
+   "size": 50664,
+   "role": "package",
+   "download": "unna/applications/NewtonWorks/qfworks101/qfexch3.pkg"
+  },
+  {
+   "file": "qfworks101/qfworks.pdf",
+   "size": 254367,
+   "download": "unna/applications/NewtonWorks/qfworks101/qfworks.pdf",
+   "role": "document",
+   "kind": "pdf"
+  },
+  {
+   "file": "qfworks101/qfworks1.pkg",
+   "size": 238960,
+   "role": "package",
+   "download": "unna/applications/NewtonWorks/qfworks101/qfworks1.pkg"
+  },
+  {
+   "file": "qfworks101/readme.txt",
+   "size": 3307,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/NewtonWorks/qfworks101/readme.txt"
+  },
+  {
+   "file": "qfworks101/Scroller/Scroller.pkg",
+   "size": 3372,
+   "role": "package",
+   "download": "unna/applications/NewtonWorks/qfworks101/Scroller/Scroller.pkg"
+  },
+  {
+   "file": "qfworks101/UpdateQFWorksto1.0/qfw101.sit",
+   "size": 107003,
+   "role": "archive",
+   "download": "unna/applications/NewtonWorks/qfworks101/UpdateQFWorksto1.0/qfw101.sit"
+  },
+  {
+   "file": "qfworks101/UpdateQFWorksto1.0/qfw101_sit.hqx",
+   "size": 145436,
+   "role": "archive",
+   "download": "unna/applications/NewtonWorks/qfworks101/UpdateQFWorksto1.0/qfw101_sit.hqx"
+  },
+  {
+   "file": "qfworks101/UpdateQFWorksto1.0/qfw101.sit/QFW101/read me",
+   "size": 1465,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "qfworks101/UpdateQFWorksto1.0/qfw101.sit/QFW101/QF Works 1.0.1.pkg",
+   "size": 244452,
+   "role": "package",
+   "download": "unpacked/48576956f42a/QF Works 1.0.1.pkg"
+  },
+  {
+   "file": "qfworks101/UpdateQFWorksto1.0/qfw101.sit/QFW101/README.TXT",
+   "size": 1518,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "qfworks101/UpdateQFWorksto1.0/qfw101_sit.hqx/QFW101/read me",
+   "size": 1465,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "qfworks101/UpdateQFWorksto1.0/qfw101_sit.hqx/QFW101/QF Works 1.0.1.pkg",
+   "size": 244452,
+   "role": "package",
+   "download": "unpacked/48576956f42a/QF Works 1.0.1.pkg"
+  },
+  {
+   "file": "qfworks101/UpdateQFWorksto1.0/qfw101_sit.hqx/QFW101/README.TXT",
+   "size": 1518,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "qfworks101/UpdateQFWorksto1.0/QFW101/qf_works.pkg",
+   "size": 244452,
+   "role": "package",
+   "download": "unna/applications/NewtonWorks/qfworks101/UpdateQFWorksto1.0/QFW101/qf_works.pkg"
+  },
+  {
+   "file": "qfworks101/UpdateQFWorksto1.0/QFW101/read_me.txt",
+   "size": 1412,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/NewtonWorks/qfworks101/UpdateQFWorksto1.0/QFW101/read_me.txt"
+  },
+  {
+   "file": "qfworks101/UpdateQFWorksto1.0/QFW101/readme.txt",
+   "size": 1465,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/NewtonWorks/qfworks101/UpdateQFWorksto1.0/QFW101/readme.txt"
+  },
+  {
+   "file": "spellworks/readme.txt",
+   "size": 2332,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/NewtonWorks/spellworks/readme.txt"
+  },
+  {
+   "file": "spellworks/splwrk10.pdf",
+   "size": 71606,
+   "download": "unna/applications/NewtonWorks/spellworks/splwrk10.pdf",
+   "role": "document",
+   "kind": "pdf"
+  },
+  {
+   "file": "spellworks/splwrk10.pkg",
+   "size": 37872,
+   "role": "package",
+   "download": "unna/applications/NewtonWorks/spellworks/splwrk10.pkg"
+  },
+  {
+   "file": "stamps/NEStamps.pkg",
+   "size": 51720,
+   "role": "package",
+   "download": "unna/applications/NewtonWorks/stamps/NEStamps.pkg"
+  },
+  {
+   "file": "stamps/SPStamps1.pkg",
+   "size": 34764,
+   "role": "package",
+   "download": "unna/applications/NewtonWorks/stamps/SPStamps1.pkg"
+  },
+  {
+   "file": "stamps/SPStamps2.pkg",
+   "size": 27908,
+   "role": "package",
+   "download": "unna/applications/NewtonWorks/stamps/SPStamps2.pkg"
+  },
+  {
+   "file": "stamps/simpsons.pkg",
+   "size": 62644,
+   "role": "package",
+   "download": "unna/applications/NewtonWorks/stamps/simpsons.pkg"
+  },
+  {
+   "file": "stamps/star_trek.pkg",
+   "size": 73996,
+   "role": "package",
+   "download": "unna/applications/NewtonWorks/stamps/star_trek.pkg"
+  },
+  {
+   "file": "stamps/star_trek2.pkg",
+   "size": 40096,
+   "role": "package",
+   "download": "unna/applications/NewtonWorks/stamps/star_trek2.pkg"
+  },
+  {
+   "file": "stamps/starwars.pkg",
+   "size": 41988,
+   "role": "package",
+   "download": "unna/applications/NewtonWorks/stamps/starwars.pkg"
+  },
+  {
+   "file": "worksbetter128/sa reg.pkg",
+   "size": 24484,
+   "role": "package",
+   "download": "unna/applications/NewtonWorks/worksbetter128/sa reg.pkg"
+  },
+  {
+   "file": "worksbetter128/sastuff.txt",
+   "size": 17203,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/NewtonWorks/worksbetter128/sastuff.txt"
+  },
+  {
+   "file": "worksbetter128/works better v1_28.pkg",
+   "size": 134384,
+   "role": "package",
+   "download": "unna/applications/NewtonWorks/worksbetter128/works better v1_28.pkg"
+  },
+  {
+   "file": "worksbetter128/worksbetter.pdf",
+   "size": 94122,
+   "download": "unna/applications/NewtonWorks/worksbetter128/worksbetter.pdf",
+   "role": "document",
+   "kind": "pdf"
+  },
+  {
+   "file": "worksbetter128/worksbetter.txt",
+   "size": 15222,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/NewtonWorks/worksbetter128/worksbetter.txt"
+  },
+  {
+   "file": "worksmerge/works merge.pkg",
+   "size": 67492,
+   "role": "package",
+   "download": "unna/applications/NewtonWorks/worksmerge/works merge.pkg"
+  },
+  {
+   "file": "worksmerge/worksmerge.pdf",
+   "size": 58062,
+   "download": "unna/applications/NewtonWorks/worksmerge/worksmerge.pdf",
+   "role": "document",
+   "kind": "pdf"
+  },
+  {
+   "file": "worksmerge/worksmerge.txt",
+   "size": 10020,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/NewtonWorks/worksmerge/worksmerge.txt"
+  }
+ ],
+ "notPackages": []
+}

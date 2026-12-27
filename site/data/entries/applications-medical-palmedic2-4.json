@@ -1,0 +1,88 @@
+{
+ "id": "applications-medical-palmedic2-4",
+ "docs": [
+  {
+   "file": "Read.Me",
+   "kind": "text",
+   "text": "Palmedic®\tv 2.4\nA  complete patient management solution for the Newton MessagePad and related devices\nby J. Rick Adams, M.D. and JRAd consulting, Inc.\n\n\nOverview\n========\n\nAs a medical student, I began to realize the power and utility that the Newton PDAs could have on the wards- I could hold all the pertinent information regarding my patients right there in my hand.  Their medications and medication allergies, their lab reports (stretching back as far as I wanted them), an up-to-date problem list, all the procedures that they had received, and any notes I had written about them- from long H&Ps to short scribbles.  This device also had the ability to manage a to do list for these patients to keep me organized, on track, and looking good in front of my medical peers.  The only shortcoming was the medically related Newton software available at the time.  The two that even came close to my standards were remarkably overpriced.  On a student's budget (and even a Resident's salary, I realized), there was no way I could afford one of them.  What if they did not meet my needs?  What if they were buggy?  I'd be out a whole lot of money with no tool to satisfy me.  Thus, the dream of Palmedic was born- \"if you want something done right, do it yourself\" has been the motto behind the package ever since.  Palmedic has grown from a simple desire to be organized on rounds as a medical student to a package that rivals the expensive solutions on the market today.\n\nWith the release of Palmedic v 2.x, the program has become an invaluable resource in producing and maintaining a patient's medical record. The program is written specifically for the Newton 2.x Operating System, thus taking advantage of its many advances, including speed, ease of use and increased functionality. Version 2.x uses plug-ins for data entry and reporting. This makes Palmedic the most versatile medical information manager on the market. The user may load only the modules they need, be it medications, problems, and patient allergies or patient billing, note creation via templates and macros. Users may also have custom modules created for them or may create their own. Palmedic is distributed with a standard set of plug-ins that make it a complete patient management solution, but new modules are being created all the time. There is no longer the need to model the way you manage your patient information after a particular program. Use Palmedic to enter and report on a patient's data using your own methods.\n\nAnother great advance in Palmedic 2.0 is its integration with your Newton MessagePad's other programs. Palmedic integrates with the Names application, Dates application, medical reference books (like Lexi-Comp drug reference from K2 consultants), note writing utilities (notably Transcriptionist from Tactile Systems), and with the capability of plug-ins, Palmedic has the ability to communicate with any other program on your Newton- those that exist now, and those that are yet to come.\n\n\nRequirements\n============\n\nPalmedic v 2.x requires a Newton hand-held computer or related device running NOS 2.0 or greater. Users with earlier versions of the NOS may download Palmedic v 1.11 from the home page of JRAd consulting at <http://www.jrad.com>.\n\n\nInstallation\n============\n\n------------------   ------------------   ------------------\nNote for updaters: Users of Palmedic 2.x versions before 2.4 should install the updater.pkg onto their Newtons before installing anything else. This package will update several existing items on the Newton, and then delete itself from the Newton's memory. The PData.pkg and Palmedic.pkg can then be loaded onto the Newton device. There is no need to re-install items with the Installer package if this step is taken. It is always smart to then reboot the Newton to assure that everything is \"registered\" in the Newton correctly. There may be some plug-ins installed on your computer that write to the Palmedic program itself (segment note is one). If Palmedic is reloaded without these plug-ins being reloaded, the program may not work as expected.\n------------------   ------------------   ------------------\n\nThe Palmedic distribution comes with several separate, loadable packages.\n\nThe package labeled \"PInstall.pkg\" is the Palmedic Installer and should\nbe loaded first onto the Newton device. Running this package will give\nyou the opportunity to prepare your Newton for the use of Palmedic. The\ninstaller allows you to install a set of demonstration patient data, a\nmedication database for use within Palmedic, and/or a set of note templates for use within Palmedic. The installer that is packaged with the billables plug-in set allows for the installation of billing codes for use within Palmedic. These items are not necessary to install, and some will take significant store space on your Newton device. It is essential, however, to install the Preferences, and Data Soup items that the installer offers. Palmedic will not run without them. Once the desired items have been installed using the Palmedic Installer, this package may be removed from your Newton device.\n\nNOTE: Installation of large amounts of information (e.g., the medications soup and the code soups) can take a long time (15 minutes on my MP2000). Be patient!\n\nSecond, the package labeled \"PData.pkg\" should be loaded onto your\nNewton device. It contains the standard set of plug-ins for Palmedic.\n\nThird, load \"Palmedic.pkg\" onto your Newton device. This is the package\nthat will show up as \"Palmedic\" in your Extras drawer. Now you're all set to enjoy a much more efficient means of managing your patient data.\n\n\nProgram Use\n===========\n\nPlease see the full documentation which can be found at <http://www.jrad.com/>.\n\n\nPalmedic Distribution\n=====================\n\nThe following items are distributed in the Palmedic package:\n\nPalmedic.pkg - the Palmedic program\nPInstall.pkg - program that installs necessary data for Palmedic\nPData.pkg - the data for the plug-in set\nupdater.pkg - updates pre-2.3 copies of Palmedic\nRead.Me - The file you are reading.\n\nAny redistribution of the package must contain all of the above in the same form in which they were originally distributed.\n\n\nDemo notice\n===========\n\nPalmedic is released as a demo version allowing 5 patients to be entered into the data soup. On receipt of payment, a password that will unlock the program will be sent to you.  JRAd consulting and Kagi Services have come to an agreement on payment procedures. Visit either web site at <http://www.jrad.com> or <http://www.kagi.com> for further details on paying via phone, fax, email, or the World Wide Web.\n\n\nHistory\n=======\n\nv 2.4 (4/25/99)\n\nv 2.31 (7/16/98)\n\nv 2.3 (7/11/98)\n\nv 2.2 (2/28/98)\n\n• See the History as part of Palmedic's documentation at <http://www.jrad.com>.\n\n\nv2.0 (8/18/97)\n\n• first public release\n\n\nHow To Contact the Author\n=========================\n\nby email:\tjrad@jrad.com\n\non the WWW:\thttp://www.jrad.com\n\nby fax:\t(616) 349-0991\n\n\nPalmedic is registered in the U.S. Patent and Trademark Office\n© 1997-99 JRAd consulting, Inc. All rights reserved. 21 April 1999.",
+   "chars": 7111
+  },
+  {
+   "file": "Palmedic2.sit/Palmedic 2.4 ƒ/Read.Me",
+   "kind": "text",
+   "text": "Palmedic®\tv 2.4\nA  complete patient management solution for the Newton MessagePad and related devices\nby J. Rick Adams, M.D. and JRAd consulting, Inc.\n\n\nOverview\n========\n\nAs a medical student, I began to realize the power and utility that the Newton PDAs could have on the wards- I could hold all the pertinent information regarding my patients right there in my hand.  Their medications and medication allergies, their lab reports (stretching back as far as I wanted them), an up-to-date problem list, all the procedures that they had received, and any notes I had written about them- from long H&Ps to short scribbles.  This device also had the ability to manage a to do list for these patients to keep me organized, on track, and looking good in front of my medical peers.  The only shortcoming was the medically related Newton software available at the time.  The two that even came close to my standards were remarkably overpriced.  On a student's budget (and even a Resident's salary, I realized), there was no way I could afford one of them.  What if they did not meet my needs?  What if they were buggy?  I'd be out a whole lot of money with no tool to satisfy me.  Thus, the dream of Palmedic was born- \"if you want something done right, do it yourself\" has been the motto behind the package ever since.  Palmedic has grown from a simple desire to be organized on rounds as a medical student to a package that rivals the expensive solutions on the market today.\n\nWith the release of Palmedic v 2.x, the program has become an invaluable resource in producing and maintaining a patient's medical record. The program is written specifically for the Newton 2.x Operating System, thus taking advantage of its many advances, including speed, ease of use and increased functionality. Version 2.x uses plug-ins for data entry and reporting. This makes Palmedic the most versatile medical information manager on the market. The user may load only the modules they need, be it medications, problems, and patient allergies or patient billing, note creation via templates and macros. Users may also have custom modules created for them or may create their own. Palmedic is distributed with a standard set of plug-ins that make it a complete patient management solution, but new modules are being created all the time. There is no longer the need to model the way you manage your patient information after a particular program. Use Palmedic to enter and report on a patient's data using your own methods.\n\nAnother great advance in Palmedic 2.0 is its integration with your Newton MessagePad's other programs. Palmedic integrates with the Names application, Dates application, medical reference books (like Lexi-Comp drug reference from K2 consultants), note writing utilities (notably Transcriptionist from Tactile Systems), and with the capability of plug-ins, Palmedic has the ability to communicate with any other program on your Newton- those that exist now, and those that are yet to come.\n\n\nRequirements\n============\n\nPalmedic v 2.x requires a Newton hand-held computer or related device running NOS 2.0 or greater. Users with earlier versions of the NOS may download Palmedic v 1.11 from the home page of JRAd consulting at <http://www.jrad.com>.\n\n\nInstallation\n============\n\n------------------   ------------------   ------------------\nNote for updaters: Users of Palmedic 2.x versions before 2.4 should install the updater.pkg onto their Newtons before installing anything else. This package will update several existing items on the Newton, and then delete itself from the Newton's memory. The PData.pkg and Palmedic.pkg can then be loaded onto the Newton device. There is no need to re-install items with the Installer package if this step is taken. It is always smart to then reboot the Newton to assure that everything is \"registered\" in the Newton correctly. There may be some plug-ins installed on your computer that write to the Palmedic program itself (segment note is one). If Palmedic is reloaded without these plug-ins being reloaded, the program may not work as expected.\n------------------   ------------------   ------------------\n\nThe Palmedic distribution comes with several separate, loadable packages.\n\nThe package labeled \"PInstall.pkg\" is the Palmedic Installer and should\nbe loaded first onto the Newton device. Running this package will give\nyou the opportunity to prepare your Newton for the use of Palmedic. The\ninstaller allows you to install a set of demonstration patient data, a\nmedication database for use within Palmedic, and/or a set of note templates for use within Palmedic. The installer that is packaged with the billables plug-in set allows for the installation of billing codes for use within Palmedic. These items are not necessary to install, and some will take significant store space on your Newton device. It is essential, however, to install the Preferences, and Data Soup items that the installer offers. Palmedic will not run without them. Once the desired items have been installed using the Palmedic Installer, this package may be removed from your Newton device.\n\nNOTE: Installation of large amounts of information (e.g., the medications soup and the code soups) can take a long time (15 minutes on my MP2000). Be patient!\n\nSecond, the package labeled \"PData.pkg\" should be loaded onto your\nNewton device. It contains the standard set of plug-ins for Palmedic.\n\nThird, load \"Palmedic.pkg\" onto your Newton device. This is the package\nthat will show up as \"Palmedic\" in your Extras drawer. Now you're all set to enjoy a much more efficient means of managing your patient data.\n\n\nProgram Use\n===========\n\nPlease see the full documentation which can be found at <http://www.jrad.com/>.\n\n\nPalmedic Distribution\n=====================\n\nThe following items are distributed in the Palmedic package:\n\nPalmedic.pkg - the Palmedic program\nPInstall.pkg - program that installs necessary data for Palmedic\nPData.pkg - the data for the plug-in set\nupdater.pkg - updates pre-2.3 copies of Palmedic\nRead.Me - The file you are reading.\n\nAny redistribution of the package must contain all of the above in the same form in which they were originally distributed.\n\n\nDemo notice\n===========\n\nPalmedic is released as a demo version allowing 5 patients to be entered into the data soup. On receipt of payment, a password that will unlock the program will be sent to you.  JRAd consulting and Kagi Services have come to an agreement on payment procedures. Visit either web site at <http://www.jrad.com> or <http://www.kagi.com> for further details on paying via phone, fax, email, or the World Wide Web.\n\n\nHistory\n=======\n\nv 2.4 (4/25/99)\n\nv 2.31 (7/16/98)\n\nv 2.3 (7/11/98)\n\nv 2.2 (2/28/98)\n\n• See the History as part of Palmedic's documentation at <http://www.jrad.com>.\n\n\nv2.0 (8/18/97)\n\n• first public release\n\n\nHow To Contact the Author\n=========================\n\nby email:\tjrad@jrad.com\n\non the WWW:\thttp://www.jrad.com\n\nby fax:\t(616) 349-0991\n\n\nPalmedic is registered in the U.S. Patent and Trademark Office\n© 1997-99 JRAd consulting, Inc. All rights reserved. 21 April 1999.",
+   "chars": 7111
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Palmedic2.sit",
+   "size": 180712,
+   "role": "archive",
+   "download": "unna/applications/medical/Palmedic2.4/Palmedic2.sit"
+  },
+  {
+   "file": "Palmedic.pkg",
+   "size": 160052,
+   "role": "package",
+   "download": "unna/applications/medical/Palmedic2.4/Palmedic.pkg"
+  },
+  {
+   "file": "Palmedic2.sit/Palmedic 2.4 ƒ/pData.pkg",
+   "size": 137776,
+   "role": "package",
+   "download": "unpacked/3241061ab1d4/pData.pkg"
+  },
+  {
+   "file": "Palmedic2.sit/Palmedic 2.4 ƒ/Read.Me",
+   "size": 7114,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Palmedic2.sit/Palmedic 2.4 ƒ/updater.pkg",
+   "size": 51460,
+   "role": "package",
+   "download": "unpacked/e6a638963dfe/updater.pkg"
+  },
+  {
+   "file": "Palmedic2.sit/Palmedic 2.4 ƒ/Palmedic.pkg",
+   "size": 160052,
+   "role": "package",
+   "download": "unpacked/58b52117501a/Palmedic.pkg"
+  },
+  {
+   "file": "Palmedic2.sit/Palmedic 2.4 ƒ/pInstall.pkg",
+   "size": 203944,
+   "role": "package",
+   "download": "unpacked/aec3ce8ef187/pInstall.pkg"
+  },
+  {
+   "file": "Read.Me",
+   "size": 7114,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/medical/Palmedic2.4/Read.Me"
+  },
+  {
+   "file": "pData.pkg",
+   "size": 137776,
+   "role": "package",
+   "download": "unna/applications/medical/Palmedic2.4/pData.pkg"
+  },
+  {
+   "file": "pInstall.pkg",
+   "size": 203944,
+   "role": "package",
+   "download": "unna/applications/medical/Palmedic2.4/pInstall.pkg"
+  },
+  {
+   "file": "updater.pkg",
+   "size": 51460,
+   "role": "package",
+   "download": "unna/applications/medical/Palmedic2.4/updater.pkg"
+  }
+ ],
+ "notPackages": []
+}

@@ -1,0 +1,65 @@
+{
+ "id": "development-source-kidscard",
+ "docs": [
+  {
+   "file": "kidscard.sit.hqx/KidsCard/Read Me",
+   "kind": "text",
+   "text": "KidsCard - An Example Newton Application\n\nThis is a simple Newton application that does a bit of view animation uses\ndownloaded sounds.\n\nThis was done mostly as an exercise in how fast I could bang out something\nthat would impress my kids.  Hopefully, it will also help a few budding\nNewton programmers a bit.\n\nHave fun.\n\nDouglas K. Olson\nInternet: dolson@mv.us.adobe.com\nAppleLink: ADOBE.DOLSON\nCompuserve: 76711,613\nAmerica Online: ADOBE DOUG",
+   "chars": 444
+  },
+  {
+   "file": "kidscard.sit.hqx/KidsCard/Project Data",
+   "kind": "text",
+   "text": "func getSound(rsrcName, is11kHz)   // apologies to Tom Hedges\n    begin\n        local snd := {\n        sndFrameType: 'simpleSound,\n        samplingRate: 22026.0,\n        dataType: 1,\n        compressionType: 0};\n\n        if is11kHz then\n            begin\n                snd.samples := GetSndAsSamplesRate11KHz(rsrcName);\n                snd.samplingRate := 11013.0\n            end\n        else\n            begin\n                snd.samples := GetSndAsSamples(rsrcName);\n                snd.samplingRate := 22026.0\n            end;\n\n       return  snd\n    end;\n\nrf := OpenResFileX(\"::newton apps:helloworld:hello.rsrc\");\n\npatrickSound := getSound(\"Patrick\", TRUE);\nchrisSound := getSound(\"Christopher\", TRUE);\nkaitSound := getSound(\"Kaitlyn\", TRUE);\n\nCloseResFileX(rf);",
+   "chars": 769
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "kidscard.sit.hqx",
+   "size": 119084,
+   "role": "archive",
+   "download": "unna/development/source/KidsCard/kidscard.sit.hqx"
+  },
+  {
+   "file": "kidscard.sit.hqx/KidsCard/Main.t",
+   "size": 3943,
+   "role": "other"
+  },
+  {
+   "file": "kidscard.sit.hqx/KidsCard/Help.t",
+   "size": 1785,
+   "role": "other"
+  },
+  {
+   "file": "kidscard.sit.hqx/KidsCard/KidsCard",
+   "size": 51592,
+   "role": "package",
+   "download": "unpacked/b39e1db4259e/KidsCard.pkg"
+  },
+  {
+   "file": "kidscard.sit.hqx/KidsCard/Read Me",
+   "size": 445,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "kidscard.sit.hqx/KidsCard/Kids.rsrc",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "kidscard.sit.hqx/KidsCard/Project Data",
+   "size": 771,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "kidscard.sit.hqx/KidsCard/KidsCard.π",
+   "size": 700,
+   "role": "other"
+  }
+ ],
+ "notPackages": []
+}

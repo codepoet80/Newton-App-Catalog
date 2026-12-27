@@ -1,0 +1,60 @@
+{
+ "id": "drivers-other-pocketreader",
+ "docs": [
+  {
+   "file": "preader.sit.hqx/PocketReader1.0/readme.txt",
+   "kind": "text",
+   "text": "Instroduction\n-------------\nPReader.pkg is a Newton package that allows the Newton Messagepad to download data from a Siemens Pocket Reader OCR pen.\nPReader has been tested on a MessagePad 2100 (MP2k) in portrait and landscape modes. It should run on any Newton running NewtonOS 2.0 or 2.1\n\nInstallation\n------------\n1. Install the runtime.pkg if you do not already have it on your Newton.\n2. Install the PReader.pkg\n3. Use the Mac cable included with your Pocket Reader to connect to the serial port on your Newton. You need to use the Newton Interconnect Adapter (dongle) on a MP2k or MP2100.\n\nUse\n---\nLaunch PReader on your Newton. You will see four buttons above the edit area, and two pickers below the edit area. The newton keyboard will automatically open; you can close it if necessary.\nThe Load and Stop! buttons start and stop the transfer of data from the Pocket Reader to the Newton. The Pocket Reader must be connected and turned on before pressing Load. The Clear button erases the data from the edit area on the Newton, but does not erase any data from the Pocket Reader. The Save button saves the text from the edit area to either the Notepad or the Clipboard, depending on the setting of the Destination picker. The Separator Picker allows you to insert spaces, tabs, newlines, or nothing between scans.\nThe routing button at the bottom of the screen can be used to fax or print the data from the PReader screen; the other routing options do not work.\nTo save storage on your Newton, use the Clear button to erase the text before exiting.\n\nSupport\n-------\nPlease send suggestions and bug reports regarding the Newton PReader software to Eric M. Schneck, Inc. (eschneck@mindspring.com). Please visit www.pocketreader.com for all other Pocket Reader suggestions and questions.\n\nWarranty\n--------\nThis software comes without any warranty of any kind. Use at your own risk to your Newton and Pocket Reader. Always back up your Newton before installing any new software.\n\nLegalese\n---------\nPocket Reader and PReader are trademarks of Siemens, AG\n\nThe PReader software for Newton is Copyright (c) 2000 by Eric M. Schneck, Inc. and is released under the GNU Public License\n\n\nVersion History\n---------------\n0.7  4/04/00 First Beta Release\n0.8  4/08/00 Remove some buttons\n0.9  4/14/00 Fix runtime bug\n1.0  4/15/00 Add error handling",
+   "chars": 2343
+  }
+ ],
+ "images": [
+  {
+   "file": "preader.sit.hqx/PocketReader1.0/preader.gif",
+   "src": "media/8b35a5f166a0/preader.gif"
+  }
+ ],
+ "files": [
+  {
+   "file": "preader.sit.hqx",
+   "size": 121550,
+   "role": "archive",
+   "download": "unna/drivers/other/PocketReader/preader.sit.hqx"
+  },
+  {
+   "file": "preader.sit.hqx/PocketReader1.0/Icon\r",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "preader.sit.hqx/PocketReader1.0/Runtime.pkg",
+   "size": 130388,
+   "role": "package",
+   "download": "unpacked/c9754d9657b1/Runtime.pkg"
+  },
+  {
+   "file": "preader.sit.hqx/PocketReader1.0/preader.gif",
+   "size": 8005,
+   "role": "image",
+   "src": "media/8b35a5f166a0/preader.gif"
+  },
+  {
+   "file": "preader.sit.hqx/PocketReader1.0/PReader.pkg",
+   "size": 49636,
+   "role": "package",
+   "download": "unpacked/1b26062c72cc/PReader.pkg"
+  },
+  {
+   "file": "preader.sit.hqx/PocketReader1.0/PReader.NSBasic",
+   "size": 9235,
+   "role": "other"
+  },
+  {
+   "file": "preader.sit.hqx/PocketReader1.0/readme.txt",
+   "size": 2385,
+   "role": "document",
+   "kind": "text"
+  }
+ ],
+ "notPackages": []
+}

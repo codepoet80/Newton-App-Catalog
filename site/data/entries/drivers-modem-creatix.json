@@ -1,0 +1,28 @@
+{
+ "id": "drivers-modem-creatix",
+ "docs": [
+  {
+   "file": "read_me.txt",
+   "kind": "text",
+   "text": "July 1998Derived this driver from the ModemSetup-2 Sample-Code which comes with the Newton Developer CD.-> Creatix LC 144 VF Data Fax Voice (from http://www.creatix.de) !Works with Fax/Data connects over the 'serial' external port, supports FaxClass1 & 2. Use on NOS 2.x only ! It was only tested on a MP2100 via the Interconnect port, and worked well.One ceveat:In Germany only, the redial lock feature could not be disabled via the AT%TCB command :( !So redials are only made after 30 Sek. since the last unsuccessful dial attempt ! This modem uses a Rockwell chipset !If you experience problems or have questions send a short mail:marcus.schneider@uni-essen.deEnjoy,Marcus (Newton User Group Duesseldorf)Note: You use this software at your own risk, I shall not be liable for any damages incurred !P.S.: I was unable so far to establish a fax-poll call with my MP 2100 and this modem, no matter what settings I chose, Newton wouldn't want to collect :(!I believe this a bug in NewtonOS !",
+   "chars": 990
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "creatix_.pkg",
+   "size": 4892,
+   "role": "package",
+   "download": "unna/drivers/modem/Creatix/creatix_.pkg"
+  },
+  {
+   "file": "read_me.txt",
+   "size": 990,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/drivers/modem/Creatix/read_me.txt"
+  }
+ ],
+ "notPackages": []
+}

@@ -1,0 +1,41 @@
+{
+ "id": "drivers-ethernet-tdk-ethernet",
+ "docs": [
+  {
+   "file": "tdklan1e.txt",
+   "kind": "text",
+   "text": "====== TDK Ethernet driver ======\n\n\n[Description]\n\nThis software is the device driver which allows the following\nEthernet card to be used under Newton Internet Enabler(NIE) v2.0\nenvironment.\n\n\n[Required Environment]\n\n- \"Newton\" hardware which OS 2.1 is bulit in.\n  (MP2000/MP2100/eMate300)\n\n- Newton Internet Enabler 2.0\n\n\n[Supported Cards]\n\n<cards which have already been tested and work fine>\n  - TDK     LAK-CD021/CD021AX/CD021BX\n  - RATOC   REX-R280\n  - Fujitsu FMV-J182, FMV-J182A\n\n** Caution **\nThis driver cannot recognize the cards other than listed ones.\n\n\n[Installation]\n\n(1)Install NIE 2.0\n\nDon't forget to install Ethernet support modules included NIE.\nI recommend that you will install all modules included.\n\n(2)Install this driver\n\n** Note **\nI recommend that you will install them to ** Internal memory **.\n\n\n[Developing Environment]\n\n<host>\n- Apple Macintosh PowerBook G3/233MHz\n- Newton Lantern DDK\n\n<target>\n- Apple eMate300 + TDK LAK-CD021BX\n- Apple MessagePad 2100 + TDK LAK-CD021BX\n\n\n[Applications used for test]\n\n<AppleTalk>\n- Newton Connection Utility\n\n<TCP/IP>\n- Newt Scape 2.0 (unregisted)\n- i-mail 1.06\n  (Internet mailer applet)\n\n\n[Copyright and Distributing]\n\n- Copyright of this driver is held by \"Hiroshi Noguchi\".\n\n- I have no liability for any troubles which cause by using\n  this driver (troubles are system crash, loss of data and so on).\n  You should use this driver at your own risk.\n\n- This driver is no fee software.\n  So, I will refuse any fee and donation.\n\n- I don't allow re-distribution on public network sites\n  other than my web page.\n\n- I allow re-distribution at individual level file exchange.\n  \"Beaming\" is not forbidden, but please distribute with\n  original contents, as possible.\n\n\n[history]\n\n07/27/1999  ver 1,  1st distribution\n07/29/1999  modified this text\n08/02/1999  ver 1.1, checked with REX-R280\n09/14/1999  ver 1.2, checked with FMV-J182/J182A\n10/19/1999  ver 1.3, deleted unsupported cards from list\n\n\nAuthor:\n  Hiroshi Noguchi\n  E-mail: noguchi@npost1.netspace.or.jp\n\n\n--- document end.",
+   "chars": 2050
+  },
+  {
+   "file": "tdklan1j.txt",
+   "kind": "text",
+   "text": "====== TDK Ethernet driver ======\n\n\n[Description]\n\n‚±‚Ìƒ\\ƒtƒg‚Í�CNewton OS 2.1 + Newton Internet Enabler(NIE) 2.0‚ÌŠÂ‹«\n‚É‚¨‚¢‚Ä�CŒã�q‚·‚éLAN PCƒJ�[ƒh‚ÅEthernet’Ê�M‹@”\\‚ðŽg‚¦‚é‚æ‚¤‚É\n‚·‚éƒhƒ‰ƒCƒoƒ\\ƒtƒg‚Å‚·�D\n\n\n[•K—v‚ÈŠÂ‹«]\n\n- Newton OS 2.1‘Î‰žƒ}ƒVƒ“ (MP2000/MP2100/eMate300)\n- Newton Internet Enabler 2.0\n\n\n[‘Î‰ž‚·‚éLANƒJ�[ƒh]\n\n<ƒeƒXƒg�Ï‚Ý>\n  - TDK     LAK-CD021/CD021AX/CD021BX\n  - RATOC   REX-R280\n  - Fujitsu FMV-J182/J182A\n\n\n�¦ –{ƒhƒ‰ƒCƒo‚Í�ã‚É‹“‚°‚½LANƒJ�[ƒhˆÈŠO‚ðŽ¯•Ê‚µ‚Ü‚¹‚ñ�D\n\n\n[Žg‚¢•û]\n\n(1)NIE 2.0‚ðƒCƒ“ƒXƒg�[ƒ‹‚µ‚Ü‚·\n\n‚±‚Ì‚Æ‚«�C NIE‚ÉŠÜ‚Ü‚ê‚éEthernetƒTƒ|�[ƒgƒ‚ƒWƒ…�[ƒ‹‚à–Y‚ê‚¸‚É\nƒCƒ“ƒXƒg�[ƒ‹‚µ‚Ä‰º‚³‚¢�D\nŠî–{“I‚É‚Íƒtƒ‹ƒZƒbƒg‚ðƒCƒ“ƒXƒg�[ƒ‹‚³‚ê‚é‚±‚Æ‚ð‚¨Š©‚ß‚µ‚Ü‚·�D\n(‚Ç‚ê‚ª•s—v‚È‚Ì‚©—Ç‚­•ª‚©‚Á‚Ä‚Ü‚¹‚ñ�DƒXƒ~ƒ}ƒZƒ“)\n\n(2)–{ƒhƒ‰ƒCƒo‚ðƒCƒ“ƒXƒg�[ƒ‹‚µ‚Ü‚·\n\n‚È‚¨�CNIE�E–{ƒhƒ‰ƒCƒo‚Æ‚à�C‚Å‚«‚é‚©‚¬‚è“à‘ ƒ�ƒ‚ƒŠ‚ÖƒCƒ“ƒXƒg�[ƒ‹‚·‚é\n‚±‚Æ‚ð‚¨Š©‚ß‚µ‚Ü‚·�D(ƒ�ƒ‚ƒŠƒJ�[ƒh�ã‚É‚ ‚Á‚Ä‚à“®‚«‚Ü‚·‚ª)\n\n\n[ŠJ”­ŠÂ‹«]\n\n<host>\n- Apple Macintosh PowerBook G3/233MHz\n- Newton Lantern DDK\n\n<target>\n- Apple eMate300 + TDK LAK-CD021BX\n- Apple MessagePad 2100 + TDK LAK-CD021BX\n\n\n[“®�ìŠm”F]\n\n<AppleTalk>\n- Newton Connection Utility\n\n<TCP/IP>\n- Newt Scape 2.0 (unregisted)\n- i-mail 1.06\n\n\n[’˜�ìŒ �E”z•z�ðŒ�]\n\n- ‚±‚Ìƒ\\ƒtƒg‚Ì’˜�ìŒ ‚Í�C\"–ìŒû �G\"‚ª•ÛŽ�‚µ‚Ä‚¢‚Ü‚·�D\n\n- ƒeƒXƒg‚Í‚µ‚Ä‚¢‚Ü‚·‚ª�C•K‚¸‚µ‚à“®�ì‚ð•Û�Ø‚·‚é‚à‚Ì‚Å‚Í‚ ‚è‚Ü‚¹‚ñ�D\n  ‚à‚µ�C‚±‚Ìƒ\\ƒtƒg‚ðŽg—p‚µ‚½‚±‚Æ‚É‚æ‚è�C‰½‚ç‚©‚Ì‘¹ŠQ‚ª�¶‚¶‚½�ê�‡\n  ‚Å‚à�C‚»‚ê‚ð•Û�á‚Í‚¢‚½‚µ‚Ü‚¹‚ñ�D\n\n- –{ƒ\\ƒtƒg‚ÍƒtƒŠ�[ƒEƒFƒA‚Æ‚µ‚ÄŒöŠJ‚µ‚Ü‚·�D\n  ƒtƒŠ�[ƒEƒFƒA‚Å‚ ‚é‚±‚Æ‚ð‹­‚­Šó–]‚µ‚Ä‚¢‚Ü‚·‚Ì‚Å�Cˆê�Ø‚Ì•ñ�V�EŠñ•t\n  ‚ÍŒä‰“—¶‚³‚¹‚Ä’¸‚«‚Ü‚·�D\n\n- ŒÂ�lŠÔ‚Å‚Ì”z•z‚Í‹–‰Â‚µ‚Ü‚·�D\n  ƒr�[ƒ€‚É‚æ‚éŽó‚¯“n‚µ‚à‹ÖŽ~‚Í‚µ‚Ü‚¹‚ñ‚ª�C‚Å‚«‚é‚¾‚¯�CŒ³‚Ì”z•zŒ`Ž®\n  ‚ð•Ï�X‚µ‚È‚¢‚ÅŽó‚¯“n‚µ‚·‚é‚æ‚¤“w‚ß‚Ä‰º‚³‚¢�D\n\n- •s“Á’è‘½�”‚ª“üŽè‚Å‚«‚é�ê�Š‚Å‚Ì”z•z‚Í�C’˜�ìŽÒ–{�l‚ª‚±‚ê‚ð�s‚¤�ê�‡\n  ˆÈŠO‚Íˆê�Ø‹–‰Â‚¢‚½‚µ‚Ü‚¹‚ñ�D\n\n\n[history]\n\n07/27/1999  ver 1,  1st distribution\n07/29/1999  modified this text\n08/02/1999  ver 1.1, checked with REX-R280\n09/14/1999  ver 1.2, checked with FMV-J182/J182A\n10/19/1999  ver 1.3, deleted unsupported cards from list\n\n\nAuthor:\n  Hiroshi Noguchi (–ìŒû �G)\n  E-mail: noguchi@npost1.netspace.or.jp\n\n\n--- document end.",
+   "chars": 2112
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "TDKEthernet.pkg",
+   "size": 9548,
+   "role": "package",
+   "download": "unna/drivers/ethernet/tdk-ethernet/TDKEthernet.pkg"
+  },
+  {
+   "file": "tdklan1e.txt",
+   "size": 2060,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/drivers/ethernet/tdk-ethernet/tdklan1e.txt"
+  },
+  {
+   "file": "tdklan1j.txt",
+   "size": 2121,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/drivers/ethernet/tdk-ethernet/tdklan1j.txt"
+  }
+ ],
+ "notPackages": []
+}

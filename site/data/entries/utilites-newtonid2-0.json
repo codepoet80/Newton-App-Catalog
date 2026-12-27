@@ -1,0 +1,45 @@
+{
+ "id": "utilites-newtonid2-0",
+ "docs": [
+  {
+   "file": "NEWTONID.TXT",
+   "kind": "text",
+   "text": "=========================================================================\nNewtonID 2.0 for NOS 2.x\n\nFoundation Systems and Adam Tow\nLast Update: January 1, 1998\n\nCopyright (c) 1997-1998 Foundation Systems. All Rights Reserved\n=========================================================================\n\n\nWhat is NewtonID?\n=========================================================================\nNewtonID is a free application for the Newton user and developer\ncommunity that simplifies and standardizes software registration.\nIt has the following features:\n\n\t1) Universal Owner Name\n\t2) Displays the Newton's Hardware Serial Number\n\t3) Repository for software registration codes\n\nThird-party applications that key their registration codes based\non an owner card sometimes run into problems on Newtons with\nmultiple owner cards.\n\nNewtonID eliminates this problem by creating a Universal Owner\nName for handling software registration. In addition, NewtonID\ndisplays a Newton's hardware serial number. Applications that are\nNewtonID-Aware can base their software registration schemes in\nthree ways:\n\n\t1) NewtonID Owner Name\n\t2) Hardware Serial Number\n\t3) Both (1) and (2)\n\nFor more information on NewtonID, please refer to the\nNewtonID User's Guide.\n\n\nWhat's new in NewtonID 2.0?\n=========================================================================\nThe following are features added to NewtonID since version 1.8:\n\n\to Redesigned User Interface (UI)\n\to NewtonID Documentation available in Adobe Acrobat PDF format.\n\to Revised NewtonID API Documentation.\n\n\nWhat's in this package?\n=========================================================================\nIncluded in this package are the following files:\n\no newtonid.txt: Readme file for NewtonID.\no NewtonID 2.0.pkg: The NewtonID 2.0 package.\no NewtonID 2.0 Manual.pdf: The NewtonID Manual in PDF format.\n\nNOTE: To view the NewtonID documentation, you will need to install Adobe\nAcrobat for your PC. Please visit the Adobe website for more information\non Acrobat: http://www.adobe.com/acrobat\n\n\nInstallation and Usage\n=========================================================================\nPlease refer to the NewtonID User's Guide included in this archive\nfor instructions on installing and using NewtonID.\n\n\nDeveloper API\n=========================================================================\nThe Public API for NewtonID is available in the NewtonID User's Guide.\nThere is also a NewtonID Developer's Kit available from Foundation\nSystems. Please visit their website at: http://www.tow.com/ for more\ninformation on making your applications NewtonID-Aware.\n\n\nPricing and availability\n=========================================================================\nNewtonID is free for use by the Newton community, developers and users.\n\nYou can always get the latest version of NewtonID from the\nFoundation Systems website:\n\n\thttp://www.tow.com/downloads/downloads.html\n\n\nContacting Foundation Systems\n=========================================================================\nFoundation Systems is committed to creating synergy within the\nNewton community. Its products are dedicated to those who become\nsuccessful by helping other people become successful.\n\nIf you have any questions and comments regarding NewtonID, or any\nother product by Foundation Systems, please contact us at:\n\n\tInternet:\tsupport@tow.com\n\n\tWWW:\t\thttp://www.tow.com/\n\n\tMail:\t\tFoundation Systems\n\t\t\t\tPO Box 2330\n\t\t\t\tStanford, CA 94309-2330\n\t\t\t\tUSA",
+   "shared": true,
+   "chars": 3468
+  },
+  {
+   "file": "NID20.PDF",
+   "kind": "pdf",
+   "text": "",
+   "download": "unna/utilites/NewtonID2.0/NID20.PDF",
+   "shared": true,
+   "chars": 20063,
+   "preview": "U’ G\n\nNID\n .\n\n\nF S\n© 1997-1998 Foundation Systems. All Rights Reserved.\nPO Box 2330\nStanford, CA 94309-2330\nhttp://www.tow.com/\nEvery effort has been made to ensure that the information presented in this manual is accurate. Foundation Systems\nis not responsible for printing or clerical errors.\nApple, Newton, MessagePad, eMate, the Light bulb logo, and Macintosh are registered trademarks of Apple\nComputer, Inc., registered in the U.S. and other countries.\nMicrosoft is a trademark, and Windows is a registered trademark of Microsoft Corp.\nMention of third-part"
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "NEWTONID.TXT",
+   "size": 3474,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/NewtonID2.0/NEWTONID.TXT"
+  },
+  {
+   "file": "NID20.PDF",
+   "size": 86794,
+   "download": "unna/utilites/NewtonID2.0/NID20.PDF",
+   "role": "document",
+   "kind": "pdf"
+  },
+  {
+   "file": "NID20.PKG",
+   "size": 27268,
+   "role": "package",
+   "download": "unna/utilites/NewtonID2.0/NID20.PKG"
+  }
+ ],
+ "notPackages": []
+}

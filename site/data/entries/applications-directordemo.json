@@ -1,0 +1,28 @@
+{
+ "id": "applications-directordemo",
+ "docs": [
+  {
+   "file": "readme.txt",
+   "kind": "text",
+   "text": "Here's the readme contents for Director:\n\nDirector™ 2.1\nby Bob Patin\nSummit Productions\n1405 Cedarway Lane\nNashville, TN 37211\nEmail: bpatin@edge.net\nWeb: http://edge.edge.net/~bpatin/newton.html\n\n• WHAT IT DOES\nDirector is a utility for entering and displaying directions for a\njourney from one point to another. When taking directions to a\ndestination across town, for example, you can use a popup menu and\neditable text to make jotting down directions a simple process.\n\nThe directions are then shown in 36-point type on your Newton, so that\nyou can glance at the screen while making your way to your destination.\n\nDirector works in either portrait or landscape mode.\n\n• HOW TO USE\nThere are two scrolling list fields and two sets of buttons in\nDirector. The buttons next to each field affect that respective field.\n\n• CREATING A NEW DESTINATION\nDirector can store an unlimited number of \"Destinations\"; each\ndestination can have any number of \"Direction Steps\".\n\nTap NEW to create a new destination. In the dialog that appears, enter\nthe name of the new destination.\n\nYou can now start entering Direction Steps using the popup menu at the\nbottom of the screen. When you get the text as you want it, click the\nADD button.\n\n• VIEWING DIRECTIONS\nClick the DIRECT ME button to display your directions one step at a\ntime. Each step in the journey will be displayed in 36-point type on\nyour Newton screen; when you’re ready for the next step in the journey,\nclick the large NEXT button (which is large enough to click with your\nfinger), and the next step is displayed. There is also a PREVIOUS\nbutton in case you wish to see the previous step in your directions.\n\n• ADDING DIRECTION STEPS\nTo add direction steps to a Destination, use the popup menu at the\nbottom of the screen. Each time you make a selection from the menu, the\ntext you select is added to the entry line.\n\nTo erase the entry line, click the ERASE button.\n\nTo EDIT an existing Direction Step, click once on the desired step in\nthe list, then click the EDIT button. Edit the step and then click ADD.\nThe step will be updated to reflect your edit.\n\n• EDITING THE POPUP MENU\n\nTo edit the popup menu, choose “Edit the menu...” from the bottom of\nthe popup.\n\nIn the scrolling list that appears, tap once on the menu item that you\nwish to edit.\n\nClick EDIT. In the next window, enter the new menu text that you want.\nClick OK.\n\nWhen you’re through editing the menu, click DONE.\n\nYour edits are saved in the Newton in the same file with your\nDirections, and loaded automatically.\n\n• OTHER BUTTONS\n\nDELETE -- Tap this button to delete either a DESTINATION or a step in\nyour Directions List.\n\nEDIT -- Use this button to edit a step in your directions list. The\nstep will be put into the editable field, where you can edit it; click\nthe ADD button, and the edited text will replace the existing one.\n\nCLEAR -- Clears all steps for the current Destination (the one that is\nloaded or which has just been created).\n\n->NOTE-- Saves your current directions in a Notes entry.\n\n• REQUIREMENTS\nNewton MP2000\n\n• ABOUT THE PROGRAMMING\nDirector was written using George Henne's wonderful NS Basic\nenvironment. For more information on NS Basic, visit their web site at\n<http://www.nsbasic.com>.\n\n• SEND ALL COMMENTS TO\nBob Patin at the above address. Comments and suggestions are welcome!\n\n• VERSION HISTORY\n\n1.0 First release\n\n2.0 Changed layout to include 2 scrolling fields, multiple\ndestinations, new buttons\n\n2.1 Modified popup menu to add text to entry field rather than replace\nit\n       Added ERASE button for entry field\n\t\t\tMade the popup menu editable, with 30 different menu items",
+   "chars": 3633
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "DirectorDemo.pkg",
+   "size": 294244,
+   "role": "package",
+   "download": "unna/applications/DirectorDemo/DirectorDemo.pkg"
+  },
+  {
+   "file": "readme.txt",
+   "size": 3663,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/DirectorDemo/readme.txt"
+  }
+ ],
+ "notPackages": []
+}

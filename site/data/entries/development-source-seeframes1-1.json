@@ -1,0 +1,46 @@
+{
+ "id": "development-source-seeframes1-1",
+ "docs": [
+  {
+   "file": "Read Me",
+   "kind": "text",
+   "text": "SeeFrames is a utility for Newton™ developpers. It allows to watch most of the objects and navigate into the memory of your Newton™.\n\n\n \n\n\n\t\t\t\t\t\t\tWhen you start SeeFrames from the extrasDrawer, it closes it and then shows you the slots list of the 'viewfrontmost frame called \"Front view\" in the top left labelPicker (it may be useful when debugging an application, especially if you have an ExtraButton of ScrollEx© attached to SeeFrames).\n\n\t\t\t\t\t\t\tTo see the content of a frame or an array (ex: _proto, CodeBlock or viewChildren), tap on it and the slots list of it will be shown. You may repeat this until there no more frame or array on the list.\n\n\t\t\t\t\t\t\tThe top right labelPicker show you the tree of access to the displayed frame or array starting from the root of the top left label picker.\n\n\t\t\t\t\t\t\tThe Status button \"Up\" let you go back one level of the tree.\n\n\t\t\t\t\t\t\tThe differents roots are:\n\t\t\t\t\t\t\t- Front View = getView('viewfrontmost)\n\t\t\t\t\t\t\t- Globals = getGlobals()\n\t\t\t\t\t\t\t- Root = getRoot()\n\t\t\t\t\t\t\t- Packages = getPackages()\n\t\t\t\t\t\t\t- Stores = getStores()\n\t\t\t\t\t\t\t- Soups = getUnionSoup()\n\t\t\t\t\t\t\t- Rom = from @0 to @369\n\t\t\t\t\t\t\t- Locale = getLocale()\n\n\t\t\t\t\t\t\tYou may add others in BaseFrame.LabelCommands of the protoLabelPicker:BaseFrame of the main layout with the associated code in BaseFrame.textChanged.\n\n\t\t\t\t\t\t\tA special action is done for soups: the protoTable:SoupsList is opened to list soups by name and let you choose one to see its entries.\n\n\n \n\n\n\t\t\t\t\t\t\tDistribution is allowed under the following conditions:\n- You may distribute copies of this software to others developpers as long as this text is included with.\n- Distribution with or as part of any commercial product is prohibited, unless I give the permission to do so.\n\n\n \n\n\n\t\t\t\t\t\t\tThis software is provided with No warranties expressed or implied. I do not warrant this software to be free from errors, and you use it at your own risk.\n\n\n \n\n\t\t\t\t\t\t\tThere is no problem using NTK 1.0b6 but I know there is one using the version 1.0b7 to build the package: the SeeSlost view does not appear on the screen of the messagePad. If anybody have time to find why?\n\n\n \n\n\n\t\t\t\t\t\t\tAs this program is a freeware you have nothing to do to keep it except to download it into your dear Newton.\n\n\t\t\t\t\t\t\tI give the full source code you may examine, but be careful if you want take part of it as sample, it's one of my firsts programs with NTK and Object-Oriented Programming.\n\n\t\t\t\t\t\t\tIf you have comment or request, you may send them to:\n\n \n\n\n\t\t\t\t\t\t\tHere is my E-Mail: DURAND.TEXTE@AppleLink.Apple.com\n\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\tHave fun…\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tLudovic.",
+   "chars": 2642
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Read Me",
+   "size": 2674,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/development/source/SeeFrames1.1/Read Me"
+  },
+  {
+   "file": "SeeFrames/Project Data",
+   "size": 0,
+   "role": "other",
+   "download": "unna/development/source/SeeFrames1.1/SeeFrames/Project Data"
+  },
+  {
+   "file": "SeeFrames/SeeSlot.i",
+   "size": 0,
+   "role": "other",
+   "download": "unna/development/source/SeeFrames1.1/SeeFrames/SeeSlot.i"
+  },
+  {
+   "file": "SeeFrames/SeeSlots.t",
+   "size": 15953,
+   "role": "other",
+   "download": "unna/development/source/SeeFrames1.1/SeeFrames/SeeSlots.t"
+  },
+  {
+   "file": "SeeFrames/SlotLabelInputLine",
+   "size": 5840,
+   "role": "other",
+   "download": "unna/development/source/SeeFrames1.1/SeeFrames/SlotLabelInputLine"
+  }
+ ],
+ "notPackages": []
+}

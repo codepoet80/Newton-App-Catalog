@@ -1,0 +1,6 @@
+{
+ "_about": "Copy to config.json (gitignored) and fill in. tools/upload.py reads it. container_url: the Blob container. sas: a SAS token for that container with Read, Add, Create, Write and List (no Delete). public_host: the plain-HTTP address the container is served at (a Newton can't speak modern TLS), which becomes site/config.json's packageHost.",
+ "container_url": "https://ACCOUNT.blob.core.windows.net/CONTAINER",
+ "sas": "sv=...&ss=b&srt=co&sp=racwl&se=...&sig=...",
+ "public_host": "http://newtonstorage.example.org/CONTAINER"
+}

@@ -1,0 +1,78 @@
+{
+ "id": "utilites-notes-enhancements-newpage2-5",
+ "docs": [
+  {
+   "file": "newPage.README",
+   "kind": "text",
+   "text": "Announcing newPage v2.5!!!  Many thanks to the many people who've sent\nme email with feedback and suggestions!  v2.5 addresses about 95% of\nthese requests:\n\n  o  Auto-install\n     newPage will persist even after system restarts!\n\t There are 2 versions of newPage v2.5 shipped with this .sit:\n\t   one is auto-install (which allows for real-time install/removal)\n\t   one is an auto-part (which takes up no slot in the extras drawer)\n\n  o  uses default store\n     (if that's what's checked for your FlashCard)\n\n  o  uses default folder\n\n  o  uses correct height\n\t for the data in the (previously) last note.\n\n\nAnd special thanks to Ron Flax (ron@afsg.apple.com) and\nJason Leigh (jleigh@eecs.uic.edu) for taking the time to\nimplement their excellent suggestions.\n\nThat's it for now.  If you've any further feedback and/or requests,\nplease feel free to email me at keith@cognisense.com...\n\nEnjoy!\n\n\n\t\t\t\t\t\t\t\t\t\t\tKeith\n\t\t\t\t\t\t\t\t\t\t\tkeith@cognisense.com\n\n\n   ===      ===      ===      ===      ===      ===      ===      ===\n\nHere's the .README from the original app\n(sometimes called newPage, sometimes called newNote):\n\n   ===      ===      ===      ===      ===      ===      ===      ===\n\nHere's a mini-app (called newPage) which I wrote to help\nmy Newton keep up with my note-taking sessions.\n\nMy Newton was beginning to frustrate me in that handwriting recognition\nis far too slow to keep up with conversation.  Ok, so I switched to\ndigital ink.  Problem there was that once your digital ink note gets to\nabout 2 or 3 screen sizes, it takes a long time for the Newton to accept\nit so that you can scroll down to the next empty screen.  (Also, if you\nget too long - like 4 or 5 pages - the note will be too long and the\nNewton will not accept it.)  Finally, the the gesture for creating a new\npage is often mis-interpreted as a word, causing even longer delays!!!\n\nSo, being a child of the 'gottaHaveaCoolGizmo' generation, I decided to\nwrite newPage instead of scraping my Newt.\n\nnewPage installs a button onto the Notes app's status bar which quickly\ncreates a new page and scrolls you down one screen so that you're ready\nto keep on takin' notes.\n\nSounds like a bogus little application, but believe me, it's really\nimproved the Newton's ability to keep up with my note-taking speed...\n\nThe app is free-ware, and I want to thank XXXXXXXX for his posting which\npointed me to KeyboardChicken (I would have never guessed that one) - and\nto Stephen Dohrmann on AOL for posting End n' Back which proved to me that\nyou COULD hack the Notes app...\n\nAny questions or comments:  keith@cognisense.com\n\n\t\t\t\t\t\t\t\t\t\t\t\t\tKeith",
+   "chars": 2608
+  },
+  {
+   "file": "newPage AutoInstall/Project Data",
+   "kind": "text",
+   "text": "// Basic constants needed by our app\nDefConst('kAppName, \"newPage\");\nDefConst('kAppSymbol, '|newPage:cognisense|);\nDefConst('kIconFile, Home & \"newPage.rsrc\");\n\n\n// Define the button and it's functionality\nrefNum := OpenResFileX(kIconFile);\nDefConst('kpartData, {\n    _proto: protoPictureButton,\n    idTag: kAppSymbol,\n    viewBounds: {top: 2, left: 8, right: 22, bottom: 15},\n    viewJustify: vjCenterH + vjCenterV + vjSiblingRightH,\n    buttonClickScript: func()\n        begin\n\t\t\tlocal t:= GetUnionSoup(\"Notes\");\n\t\t\tlocal lastItem := GetRoot().paperroll.lastItem;\n            local myHeight:= 40;\n            local myData:=[];\n            if not (lastItem.data) then\n\t\t\t\tlastItem.height := myHeight;\n            else\n\t\t\t\tbegin\n\t\t\t\t\tif (Length(lastItem.data) > 0) then\n\t\t\t\t\t\tbegin\n\t\t\t\t\t\t\tlocal lastDataItem := lastItem.data[Length(lastItem.data)-1];\n\t\t\t\t\t\t\tlocal noteType := lastDataItem.viewStationery;\n\n\t\t\t\t\t\t\tif (noteType exists AND noteType = 'para) then\n\t\t\t\t\t\t\t\tlastItem.height := lastDataItem.viewBounds.bottom + 30;\n\t\t\t\t\t\tend;\n\t\t\t\tend;\n            local myEntry:={viewStationery: 'paperRoll,\n                            height: lastItem.height,\n                            data: myData,\n                            timeStamp:time(),\n                            modTime:time()};\n            local myLabel:=GetRoot().paperroll.lastItem.labels;\n\t\t\tif (myLabel exists AND myLabel <> nil) then\n\t\t\t\tmyEntry.labels := myLabel;\n            t:AddToDefaultStore(myEntry);\n            broadcastSoupChange(\"Notes\");\n            GetRoot().paperroll:viewScrollDownScript();\n        end,\n    icon: GetPictAsBits(\"newPageIcon\", nil),\n});\nCloseResFileX(refNum);\n\n\nInstallScript := func(partFrame)\nbegin\n\tlocal statusBar := GetRoot().KeyboardChicken:Parent();\n\n\tif (NOT HasSlot(statusBar, 'stepChildren)) then\n\t\tstatusBar.(EnsureInternal('stepChildren)) := Clone(statusBar.viewChildren);\n\n\tlocal tTemplate := EnsureInternal({_proto: nil, tag: kAppSymbol});\n\ttTemplate._proto := kpartData;\n\n\tAddArraySlot(statusBar.stepChildren, tTemplate);\n\n\tif (Visible(statusBar)) then\n\t\tstatusBar:RedoChildren();\nend;\n\nRemoveScript := func(removeFrame)\nbegin\n\tlocal statusBar := GetRoot().KeyboardChicken:Parent();\n\n\tif (NOT HasSlot(statusBar, 'stepChildren)) then\n\t\treturn;\n\n\tforeach stepChild in statusBar.stepChildren do\n\tbegin\n\t\tif HasSlot(stepChild, 'tag) then\n\t\t\tif (stepChild.tag = kAppSymbol) then\n\t\t\tbegin\n\t\t\t\tlocal tCompareFunction := func(sTag, stepChildFrame)\n\t\t\t\t\t\t\t\t\t\t\t\tif (stepChildFrame.tag = sTag) then TRUE;\n\t\t\t\tlocal tPos := ArrayPos(statusBar.stepChildren, kAppSymbol, 0, tCompareFunction);\n\t\t\t\tif (tPos) then\n\t\t\t\t\tRemoveSlot(statusBar.stepchildren, tPos);\n\n\t\t\t\tbreak;\n\t\t\tend;\n\tend;\n\n\tif Visible(statusBar) then\n\t\tstatusBar:RedoChildren();\nend;\n\n\n\"magic llama\"",
+   "chars": 2756
+  },
+  {
+   "file": "newPage AutoPart/Project Data",
+   "kind": "text",
+   "text": "// Basic constants needed by our app\nDefConst('kAppName, \"newPage\");\nDefConst('kAppSymbol, '|newPage:cognisense|);\nDefConst('kIconFile, Home & \"newPage.rsrc\");\n\n\n// Define the button and it's functionality\nrefNum := OpenResFileX(kIconFile);\nDefConst('kpartData, {\n    _proto: protoPictureButton,\n    idTag: kAppSymbol,\n    viewBounds: {top: 2, left: 8, right: 22, bottom: 15},\n    viewJustify: vjCenterH + vjCenterV + vjSiblingRightH,\n    buttonClickScript: func()\n        begin\n\t\t\tlocal t:= GetUnionSoup(\"Notes\");\n\t\t\tlocal lastItem := GetRoot().paperroll.lastItem;\n            local myHeight:= 40;\n            local myData:=[];\n            if not (lastItem.data) then\n\t\t\t\tlastItem.height := myHeight;\n            else\n\t\t\t\tbegin\n\t\t\t\t\tif (Length(lastItem.data) > 0) then\n\t\t\t\t\t\tbegin\n\t\t\t\t\t\t\tlocal lastDataItem := lastItem.data[Length(lastItem.data)-1];\n\t\t\t\t\t\t\tlocal noteType := lastDataItem.viewStationery;\n\n\t\t\t\t\t\t\tif (noteType exists AND noteType = 'para) then\n\t\t\t\t\t\t\t\tlastItem.height := lastDataItem.viewBounds.bottom + 30;\n\t\t\t\t\t\tend;\n\t\t\t\tend;\n            local myEntry:={viewStationery: 'paperRoll,\n                            height: lastItem.height,\n                            data: myData,\n                            timeStamp:time(),\n                            modTime:time()};\n            local myLabel:=GetRoot().paperroll.lastItem.labels;\n\t\t\tif (myLabel exists AND myLabel <> nil) then\n\t\t\t\tmyEntry.labels := myLabel;\n            t:AddToDefaultStore(myEntry);\n            broadcastSoupChange(\"Notes\");\n            GetRoot().paperroll:viewScrollDownScript();\n        end,\n    icon: GetPictAsBits(\"newPageIcon\", nil),\n});\nCloseResFileX(refNum);\n\n\nInstallScript := func(partFrame, removeFrame)\nbegin\n\tlocal statusBar := GetRoot().KeyboardChicken:Parent();\n\n\tif (NOT HasSlot(statusBar, 'stepChildren)) then\n\t\tstatusBar.(EnsureInternal('stepChildren)) := Clone(statusBar.viewChildren);\n\n\tlocal tTemplate := EnsureInternal({_proto: nil, tag: kAppSymbol});\n\ttTemplate._proto := kpartData;\n\n\tAddArraySlot(statusBar.stepChildren, tTemplate);\n\n\tif (Visible(statusBar)) then\n\t\tstatusBar:RedoChildren();\nend;\n\nRemoveScript := func(removeFrame)\nbegin\n\tlocal statusBar := GetRoot().KeyboardChicken:Parent();\n\n\tif (NOT HasSlot(statusBar, 'stepChildren)) then\n\t\treturn;\n\n\tforeach stepChild in statusBar.stepChildren do\n\tbegin\n\t\tif HasSlot(stepChild, 'tag) then\n\t\t\tif (stepChild.tag = kAppSymbol) then\n\t\t\tbegin\n\t\t\t\tlocal tCompareFunction := func(sTag, stepChildFrame)\n\t\t\t\t\t\t\t\t\t\t\t\tif (stepChildFrame.tag = sTag) then TRUE;\n\t\t\t\tlocal tPos := ArrayPos(statusBar.stepChildren, kAppSymbol, 0, tCompareFunction);\n\t\t\t\tif (tPos) then\n\t\t\t\t\tRemoveSlot(statusBar.stepchildren, tPos);\n\n\t\t\t\tbreak;\n\t\t\tend;\n\tend;\n\n\tif Visible(statusBar) then\n\t\tstatusBar:RedoChildren();\nend;\n\n\n\"magic llama\"",
+   "chars": 2769
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "newPage.README",
+   "size": 2644,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/notes_enhancements/NewPage2.5/newPage.README"
+  },
+  {
+   "file": "newPage AutoInstall/Project Data",
+   "size": 2800,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/notes_enhancements/NewPage2.5/newPage AutoInstall/Project Data"
+  },
+  {
+   "file": "newPage AutoInstall/info.t",
+   "size": 845,
+   "role": "other",
+   "download": "unna/utilites/notes_enhancements/NewPage2.5/newPage AutoInstall/info.t"
+  },
+  {
+   "file": "newPage AutoInstall/newPage.layout",
+   "size": 6577,
+   "role": "other",
+   "download": "unna/utilites/notes_enhancements/NewPage2.5/newPage AutoInstall/newPage.layout"
+  },
+  {
+   "file": "newPage AutoInstall/newPage.rsrc",
+   "size": 0,
+   "role": "other",
+   "download": "unna/utilites/notes_enhancements/NewPage2.5/newPage AutoInstall/newPage.rsrc"
+  },
+  {
+   "file": "newPage AutoPart/Project Data",
+   "size": 2813,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/notes_enhancements/NewPage2.5/newPage AutoPart/Project Data"
+  },
+  {
+   "file": "newPage AutoPart/newPage.layout",
+   "size": 188,
+   "role": "other",
+   "download": "unna/utilites/notes_enhancements/NewPage2.5/newPage AutoPart/newPage.layout"
+  },
+  {
+   "file": "newPage AutoPart/newPage.rsrc",
+   "size": 0,
+   "role": "other",
+   "download": "unna/utilites/notes_enhancements/NewPage2.5/newPage AutoPart/newPage.rsrc"
+  }
+ ],
+ "notPackages": []
+}

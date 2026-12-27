@@ -1,0 +1,34 @@
+{
+ "id": "games-nbattleship2-5",
+ "docs": [
+  {
+   "file": "readme.txt",
+   "kind": "text",
+   "text": "nBattleship 2.5Last Update: March 9, 1998Copyright 1995-1998 Foundation Systems and Adam Tow\n\nAbout nBattleship\n\nnBattleship brings the classic game of sink or be sunk to yourNewton! The object is to sink your opponent's ships she sinks yours.With nBattleship for the Newton, you can take on computer opponentsranging from easy to downright vicious. Or, you may bump headsagainst human opponents, using either one or two Newtons.In nBattleship, you hide your ships -- carrier (length 5), Battleship (4),cruiser (3), submarine (3), and destroyer (2) -- on a 10x10 grid. Afteryour opponent does the same, you alternate turns trying to destroy eachothers ships. The first person who sinks all of her opponent'sships wins.nBattleship is FREE for use by the entire Newton community!nBattleship Features\n\n  o FREE.  o IR-Enabled. Never again is your Newton an island for games!\nPlay against a friend anytime, anywhere! Great way to break the\nice at user group meetings, to pass the time during meetings and\nclasses, or to impress your friends!  o Multiple Computer AI's. Ranging from easy to hard, these AI's keep\nthe challenge fresh and exciting!  o Two-Player support. Share one Newton or use two and an IR connection!  o Landscape and portrait screen orientation support!  o On-Line Help. Leave the manual at home!System Requirements\n\nnBattleship requires Newton OS 2.x and 45K of storage space.Installing nBattleship\n\nnBattleship is installed like any Newton package, using the NewtonBackup Utility (NBU), the Newton Connection Utilities (NCU), orany third-party package downloading utility.When installed, nBattleship's icon will appear in your ExtrasDrawer in the Unfiled Icons folder.Starting a Game\n\nThere are several preferences you can configure in nBattleship. Many ofthem depend on the number of players in the game.1) One player:   o Difficulty. Choose the difficulty of your computer opponent.   o Go First. Choose whether you want to attack first or let your\nopponent attack first.   o Turn Speed. Choose the delay between turns.   2) Two players:   o Comm. Choose whether you are playing nBattleship with one Newton or two.   o Go First (2 Newtons only). When connected to the remote Newton, selecting\n'yes' means your Newton will connect. Selecting 'no' means your Newton will\nlisten and accept a remote connection. When playing an IR game, make sure\none person has selected 'yes' and the other 'no'.   o Turn Speed (1 Newton only). Choose the delay before switching to\nthe other player's turn.   3) All Games   o Notify when ships are sunk. If check, nBattleship will play a sound\nto notify you when you or the opponent has sunk a ship.\nDeploying Your Fleet\n\nWhen you have finished configuring the game, tap on the 'Play' button located on the status bar.The game view will now appear, with ships on the left or topmost grid.These are your ships. You may move your ships anywhere on the grid so aslong as they do not overlap one another.1) To move a ship, simply drag you ship around the map.2) To rotate a ship, simply tap on the ship you wish to rotate. If the ship   does not rotate, it is probably due to the fact that a ship cannot   be rotated or moved beyond the map borders.When you are satisfied with your ship positions, tap the 'Deploy' buttonto start playing the game.Playing the Game\n\nThe enemy map now appears. Depending on the status of the 'Go First' pref,either you or your opponent will attack first. To attack, simply tapon a blank, white square on the opponent's map. If you hit a ship,an explosion sound will result and the square will turn black,else you will hear a whoosh sound while the square turns grey. If youhave checked the 'Notify when ships are sunk' checkbox, a beep will ringeverytime a ship is sunk.You and your opponent alternate turns attacking. Whoever destroys heropponent's ships first wins.If you wish to play another game, tap on the Info button and select'New Game' to bring up the new game dialog box.Getting Help\n\nYou may, at any time, select the Help option under the Info button.A screen will appear containing a popup picker. Choose the topicyou are interested in for helpful hints and suggestions on how to playand configure nBattleship.Known Problems\n\n1) IR communications can sometimes pose problems. Since the Newton hardware   currently does not support full-duplex IR connections, nBattleship has   to simulate such connections; therefore, by sending and   receiving rapidly (i.e. tapping the screens at a very fast rate), you   and your opponent may confuse the IR hardware into dropping the connection.   Follow these rules to achieve the most stable IR connection:\no Be sure to keep the Newtons under a meter (3 feet) apart. The closer\nthey are the more reliable the connection will be.\no Make sure that there is nothing blocking the IR ports of each Newton.\no Be sure to wait until the send icon (the icon for\nbeaming) before you attempt to attack your opponent.Pricing and Availability\n\nnBattleship is free. You can always find the latest version ofnBattleship at Foundation System's website: http://www.tow.com/Contacting Foundation Systems\n\nFoundation Systems is committed to creating synergy within theNewton community. Its products are dedicated to those who becomesuccessful by helping other people become successful.If you have any questions and comments regarding nBattleship, or anyother product by Foundation Systems, please contact us at:\tInternet:\tsupport@tow.com\tWWW:\t\thttp://www.tow.com/\t\tMail:\t\tFoundation Systems\nPO Box 2330\nStanford, CA 94309-2330\nUSA",
+   "chars": 5538
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Battleship2.5.pkg",
+   "size": 65476,
+   "role": "package",
+   "download": "unna/games/nBattleship2.5/Battleship2.5.pkg"
+  },
+  {
+   "file": "nbship25.pkg",
+   "size": 65476,
+   "role": "package",
+   "download": "unna/games/nBattleship2.5/nbship25.pkg"
+  },
+  {
+   "file": "readme.txt",
+   "size": 6535,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/games/nBattleship2.5/readme.txt"
+  }
+ ],
+ "notPackages": []
+}

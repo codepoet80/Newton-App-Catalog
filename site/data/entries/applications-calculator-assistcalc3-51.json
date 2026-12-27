@@ -1,0 +1,39 @@
+{
+ "id": "applications-calculator-assistcalc3-51",
+ "docs": [
+  {
+   "file": "assistcalc-3.51.sit.hqx/AsstCalc/README.txt",
+   "kind": "text",
+   "text": "AssistCalcª Version 3.5.1\n\nAbout\n-----\n I wrote the first version AssistCalc because many people\nexpect the functionality of AssistCalc to be built into the Newton.\nAssistCalc allows the user to write out (not tap, tap, tap) your\nexpression into the Notepad, tap Assist and AssistCalc will calculate\nan answer for you.\n\nVersion 2 came about because using Intelligent Assist was just too\nslow. So, I created an expression field for you to enter your\nexpression into and a formula popup with many of the NewtonScript math\nfunctions in it.\n\nVersion 3.0 the first programmable Newton calculator is here. I split\nup the formula popup in to trig() and misc(), and I created a third\nmenu called my() that is user configurable. You can save over 20\nformulas! The number of formulas is unlimited if you install a program\nsuch as my ScrollingDoPopup.pkg which allows the popups to scroll if\nlonger than the length of the screen.\n\nVersion 3.1 - minor screw up on my part in 3.0. I now save the\nexpression so the next time you enter AssistCalc the your last\nexpression will still be there. This is useful if you are working with\nthe same formula a lot.\n\nVersion 3.5 - it's been a while since an upgrade, so I've added a couple\nextra features. There is a 'o' in the upper left corner that will iconize\nAssistCalc. There is a 'C' clear button. You can switch between decimal\n'd' notation and floating point 'e' notation. You can set the number of\ndecimals to show. There are a couple extra buttons for ':=', ';', and\nreturn. I've also added Register support.\n\nVersion 3.5.1 - fixed Assist parsing so white space isn't stripped\nout.\n\nShareware\n---------\n\nSend $10.00 to the address below.\n\nCompuserve members have can register online\nGO: SWREG and look for ID:3156.\n\n\nWho\n---\n\n\tHardy Macia\n\tP.O. Box 8276\n\tEssex VT 05451\n\t(802) 372-9512\n\n\temail :  hardy@catamount.com\n  \turl: <http://www.catamount.com>\n\nOther Software by Me\n--------------------\n\nPocketMoney - personal financial manager. keeps track of savings,\nchecking, credit card and loan accounts.\n\nMPG - track fuel economy by keeping a history of fillups, track trips,\ntrack maintenance of your vehicles.\n\nAnd a lot more see my web site",
+   "chars": 2178
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "assistcalc-3.51.sit.hqx",
+   "size": 40138,
+   "role": "archive",
+   "download": "unna/applications/calculator/AssistCalc3.51/assistcalc-3.51.sit.hqx"
+  },
+  {
+   "file": "assistcalc-3.51.sit.hqx/AsstCalc/AsstCalc.pkg",
+   "size": 26600,
+   "role": "package",
+   "download": "unpacked/6ea456612fe4/AsstCalc.pkg"
+  },
+  {
+   "file": "assistcalc-3.51.sit.hqx/AsstCalc/ACMan.pkg",
+   "size": 55784,
+   "role": "package",
+   "download": "unpacked/9bd78cb8ce06/ACMan.pkg"
+  },
+  {
+   "file": "assistcalc-3.51.sit.hqx/AsstCalc/README.txt",
+   "size": 2256,
+   "role": "document",
+   "kind": "text"
+  }
+ ],
+ "notPackages": []
+}

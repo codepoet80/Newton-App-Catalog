@@ -1,0 +1,131 @@
+{
+ "id": "apple-development-examples-endpoints-asyncserial",
+ "docs": [
+  {
+   "file": "Async Serial.sea/Async Serial/Async Serial Solution/constants",
+   "kind": "text",
+   "text": "constant kMessage_Disconnected := \"Ready to connect…\";\nconstant kMessage_Listening := \"Waiting for connection...\";\nconstant kMessage_Connecting := \"Connecting...\";\nconstant kMessage_Connected := \"Connected, awaiting disconnect...\";\nconstant kMessage_Disconnecting := \"Disconnecting, please wait...\";\nconstant kMessage_NoPhoneNumber := \"Please specify a phone number to dial.\";\nconstant kMessage_ConnectFailed := \"Connection not established; no response.\";\nconstant kMessage_ConnectECFailed := \"A reliable connection could not be established.\";\nconstant kMessage_BufferOverrun := \"The communications data buffer was overrun and has been reset.\";\nconstant kMessage_LostConnection := \"The connection seems to have dropped.\";\nconstant kMessage_ModemNotResponding := \"The modem is not responding.\";\nconstant kMessage_ModemPhoneLineBusy := \"The line is busy.\";\nconstant kMessage_ModemLineNoAnswer := \"There was no answer.\";\nconstant kMessage_ModemNoDialtone := \"There is no dialtone.\";\nconstant kMessage_ModemNotFound := \"There does not appear to be a modem attached to this unit.\";\nconstant kMessage_Timeout := \"The connection seems to have timed out.\";\nconstant kMessage_PortInUse := \"Another application seems to be using the communications port.\";",
+   "chars": 1245
+  },
+  {
+   "file": "Async Serial.sea/Async Serial/Async Serial Solution/ShortFile",
+   "kind": "text",
+   "text": "Just some text to download to see the contents of one line of a file",
+   "chars": 68
+  },
+  {
+   "file": "AsyncSerial.sea/Async Serial/Async Serial Solution/constants",
+   "kind": "text",
+   "text": "constant kMessage_Disconnected := \"Ready to connect…\";\nconstant kMessage_Listening := \"Waiting for connection...\";\nconstant kMessage_Connecting := \"Connecting...\";\nconstant kMessage_Connected := \"Connected, awaiting disconnect...\";\nconstant kMessage_Disconnecting := \"Disconnecting, please wait...\";\nconstant kMessage_NoPhoneNumber := \"Please specify a phone number to dial.\";\nconstant kMessage_ConnectFailed := \"Connection not established; no response.\";\nconstant kMessage_ConnectECFailed := \"A reliable connection could not be established.\";\nconstant kMessage_BufferOverrun := \"The communications data buffer was overrun and has been reset.\";\nconstant kMessage_LostConnection := \"The connection seems to have dropped.\";\nconstant kMessage_ModemNotResponding := \"The modem is not responding.\";\nconstant kMessage_ModemPhoneLineBusy := \"The line is busy.\";\nconstant kMessage_ModemLineNoAnswer := \"There was no answer.\";\nconstant kMessage_ModemNoDialtone := \"There is no dialtone.\";\nconstant kMessage_ModemNotFound := \"There does not appear to be a modem attached to this unit.\";\nconstant kMessage_Timeout := \"The connection seems to have timed out.\";\nconstant kMessage_PortInUse := \"Another application seems to be using the communications port.\";",
+   "chars": 1245
+  },
+  {
+   "file": "AsyncSerial.sea/Async Serial/Async Serial Solution/ShortFile",
+   "kind": "text",
+   "text": "Just some text to download to see the contents of one line of a file",
+   "chars": 68
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Async Serial.sea",
+   "size": 21747,
+   "role": "archive",
+   "download": "unna/apple/development/Examples/Endpoints/Async Serial.sea"
+  },
+  {
+   "file": "AsyncSerial.sea",
+   "size": 21747,
+   "role": "archive",
+   "download": "unna/apple/development/Examples/Endpoints/AsyncSerial.sea"
+  },
+  {
+   "file": "Async Serial.sea/Async Serial/Async Serial Solution/ShortFile",
+   "size": 69,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Async Serial.sea/Async Serial/Async Serial Solution/Async Serial.pkg",
+   "size": 22088,
+   "role": "package",
+   "download": "unpacked/9861b9a112dd/Async Serial.pkg"
+  },
+  {
+   "file": "Async Serial.sea/Async Serial/Async Serial Solution/constants",
+   "size": 1246,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Async Serial.sea/Async Serial/Async Serial Solution/debugProto",
+   "size": 6412,
+   "role": "other"
+  },
+  {
+   "file": "Async Serial.sea/Async Serial/Async Serial Solution/Comms.rsrc",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "Async Serial.sea/Async Serial/Async Serial Solution/Async Serial",
+   "size": 926,
+   "role": "other"
+  },
+  {
+   "file": "Async Serial.sea/Async Serial/Async Serial Solution/MAC modem",
+   "size": 1865,
+   "role": "other"
+  },
+  {
+   "file": "Async Serial.sea/Async Serial/Async Serial Solution/Main",
+   "size": 20374,
+   "role": "other"
+  },
+  {
+   "file": "AsyncSerial.sea/Async Serial/Async Serial Solution/ShortFile",
+   "size": 69,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "AsyncSerial.sea/Async Serial/Async Serial Solution/Async Serial.pkg",
+   "size": 22088,
+   "role": "package",
+   "download": "unpacked/9861b9a112dd/Async Serial.pkg"
+  },
+  {
+   "file": "AsyncSerial.sea/Async Serial/Async Serial Solution/constants",
+   "size": 1246,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "AsyncSerial.sea/Async Serial/Async Serial Solution/debugProto",
+   "size": 6412,
+   "role": "other"
+  },
+  {
+   "file": "AsyncSerial.sea/Async Serial/Async Serial Solution/Comms.rsrc",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "AsyncSerial.sea/Async Serial/Async Serial Solution/Async Serial",
+   "size": 926,
+   "role": "other"
+  },
+  {
+   "file": "AsyncSerial.sea/Async Serial/Async Serial Solution/MAC modem",
+   "size": 1865,
+   "role": "other"
+  },
+  {
+   "file": "AsyncSerial.sea/Async Serial/Async Serial Solution/Main",
+   "size": 20374,
+   "role": "other"
+  }
+ ],
+ "notPackages": []
+}

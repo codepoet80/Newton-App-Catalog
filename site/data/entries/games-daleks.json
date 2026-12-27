@@ -1,0 +1,34 @@
+{
+ "id": "games-daleks",
+ "docs": [
+  {
+   "file": "Daleks.txt",
+   "kind": "text",
+   "text": "Copyright © 1994 Michael S. Engber. All rights reserved.\n\nDaleks v1.0\nAnother fine product from Avarice Software\n\nThis is a version of the game of Daleks for the Newton.  It was inspired\nby the original Macintosh version of Daleks (by Johan Strandberg) and\nits numerous successors.\n\nDaleks is freeware. Share it freely. Please include this documentation if\nyou redistribute it.\n\nSend comments & bugs to:\n\nMichael S. Engber\n 3486 Golden State Drive\n Santa Clara, CA  95051\n•InterNet: engber@newton.apple.com\n•from CompuServe: >INTERNET:engber@newton.apple.com\n•AppleLink: engber\n\n\nµDaleks\n\nMicro Daleks is identical to the standard Daleks except it does not\ncontain the digitized sounds, which account for about half the size.\nInstead, µDaleks uses sounds already in the Newton ROM.\n\n\nTerse Summary of the Rules:\n\nThe goal of the game is to survive as long as possible.  Each turn, the\nDaleks mindlessly converge on you. Colliding Daleks are destroyed\nforming a trash pile which destroys other Daleks that run into it.\n\n\nYour Options:\n\n- Move to any adjacent square or stand still.  Do this by tapping on the\nscreen in the direction you wish to move (tap on you, to stand still).\nNewton Intelligence prevents you from making a move that will result in\nyour death.\n\n- Use a sonic screwdriver to kill all the Daleks adjacent to you.  You\nreceive one sonic screwdriver per round and you accumulate unused ones.\n\n- Teleport to a random spot on the board. You may teleport as often as\nyou want, but it is risky. If you teleport next to a Dalek, you die.\n\n- Make a last stand. This means electing to stay in the same spot until\nthe round is resolved one way or the other.\n\n\nTips\n\n- Undo is implemented, but you can't undo a teleport.\n\n- If you press down in one direction long enough (> 1/2 sec) then you\nenter a mode in which the human will follow the pen while it's down.\nThis is useful for covering large distances, especially during end game\nplay.\n\n\nVersion History\n\n1.0b1 - first public release\n\n1.0\n - reduce delay between tapping and directional arrows appearing\n - dumb moves not allowed (& sounds to distinguish good from bad)\n - auto-click mode\n - status bar (& info button moved there)\n - score moved above the field to the left & round indicator added\n - µDaleks version",
+   "chars": 2275
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Daleks.txt",
+   "size": 2278,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/games/Daleks/Daleks.txt"
+  },
+  {
+   "file": "Daleks1.pkg",
+   "size": 100780,
+   "role": "package",
+   "download": "unna/games/Daleks/Daleks1.pkg"
+  },
+  {
+   "file": "MDaleks1.pkg",
+   "size": 51860,
+   "role": "package",
+   "download": "unna/games/Daleks/MDaleks1.pkg"
+  }
+ ],
+ "notPackages": []
+}

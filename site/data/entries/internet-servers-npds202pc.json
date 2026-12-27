@@ -1,0 +1,1095 @@
+{
+ "id": "internet-servers-npds202pc",
+ "docs": [
+  {
+   "file": "readme.html",
+   "kind": "html",
+   "text": "NewtonOS™ Personal Data Sharing\nVersion 2.02\nPublic Release!! Yeah!!!!\nThis is the public release version of NPDS 2.0. New in this release are numerous bug fixes, a new HTML engine and support for cascading style sheets. The source code for NPDS is also now publicly avaialable at http://www.life.uiuc.edu/~mwvaugh/lightyear/source.html\nNPDS Manual (Local) | NPDS Manual (Online)\nPackage List\n\t•\tnHTTPd.pkg nHTTPd\n\t•\tNoteServ.pkg Notepad Server\n\t•\tCardServ.pkg Cardfile Server\n\t•\tDateServ.pkg Datebook Server\n\t•\tPager.pkg Web*Pager\n\t◦\turlCop urlCop (Internet Config for Newton)\n\t•\tConfig.pkg NPDS Setup\n\t•\tTrackerMe.pkg NPDS Tracker Client\n\t•\tCodeEditor.pkg NPDS Script Editor\n\t◦\tScripts.pkg Sample Scripts\n\t•\tpGIFServer: GIF Server\n\t◦\tGIFMaker: System extension\n\t•\tWipe.pkg Troubleshooting Program\nLightyear Media Home Page\n\"Keep Serving and Smiling\"",
+   "chars": 851
+  },
+  {
+   "file": "docs202/english/introduce.html",
+   "kind": "html",
+   "text": "Introducing.. NewtonOS Personal Data Sharing\nRelease Date: April 20, 1999\nWhat is NewtonOS Personal Data Sharing?\nNPDS is as much a concept as anything else. When the Newton was conceived and then sold a fundamental tenet of its design was its portability. Yet, never during the course of its short and brilliant lifetime was it actually PORTABLE.\nYou could connect to any desktop.. as long as NCU or NBU or Xport was installed.\nYou could print out information.. if you had a compatible printer.\nYou could let others see your schedule.. if they had a fax to send it to.. or a Newton of their own.\nEtcetera, Ad Nauseum, Ad infinitum...\n\nNPDS was designed to address some of these shortcomings and also as a proof of concept that PDAs should have HTTP servers embedded in them as a means of communicating with the outside world.\nSo, to answer the original question: \"What is Newton Personal Data Sharing?\"\nNewtonOS Personal Data Sharing is a suite of software for the Newton that allows you to transparently share Notes, Calendar Entries, and Cardfile entries with clients on the WWW. It's a battery powered webserver that sports features often reserved for \"big iron\" servers.. scriptability, security, dymamic content generation, instant messenging, etc..\nWhy Do I Want To Use It?\n\t•\tYou're frequently away from your Newton and still want access to all your vital information (NPDS lets you do this.)\n\t•\tAll your friends have Pilots and WinCE machines.. and you want to make them green (This will.)\n\t•\tYou've wanted a web site for a long time but never had a place to put one (Why not carry it in your briefcase?)\n\t•\tYou're an übergeek on the bleeding edge of technology and you love to try cool software. (Hint: this qualifies as cool software.)\nWhat Do I Need To Run It?\n\t1\tNewtonOS 2.x on a MP130 or better (MP2x00 recommended), running NIE 1.1 or later.\n\t2\tUp to 32K Heap if you're running it hard.\n\t3\tA static IP is suggested but not at all required since the advent of the NPDS Tracker.\n\t4\tApproximately 256 K of either* Internal or Card RAM for all the NPDS Components and Soups.\n*Keep all components of NPDS on the same store if possible.",
+   "chars": 2146
+  },
+  {
+   "file": "NotepadServer2.03.sit/Notepad Server 2.03/Read Me",
+   "kind": "text",
+   "text": "READ ME: NotePad server\n\nChange History:\n14/06/2000 2.03 [Paul Guyot]\n\tHTML code is said to be faster when lowercase. Some more changes to be more XML friendly. (would be useful if we implement a WAP server).\n\tAdded the e-mail field in the whiteboard form, so that posters would leave more often their address.\n\tA function in the functions file seemed unused. I commented it out.\n\tI also set the Use Compression flag. (hey, I don't have gigs on my Newton).\n\n12/04/1999 2.02 [Matt Vaughn]",
+   "chars": 487
+  },
+  {
+   "file": "NPDSTraqClient2.02.sit/NPDSTraq Client 2.02/Read Me",
+   "kind": "text",
+   "text": "READ ME: NPDS Tracker Client\n\nNPDS Tracker Client Is a \"Seriously Hacked Version\" of the Thumb project released with the NIE 1.1 Developer Goodies.\n\nIt can probably be done more elegantly than it's done here but I don't have any desire to rework the code.  If you want to, be my guest.  I'd be thrilled to have a Tracker Client that wasn't almost as big as the HTTP server.\n\nChange History:\n14/06/2000 2.02 [Paul Guyot]\n\tAdded support for a custom IP, so that the user can use NPDS thru an IP masquerading gateway. To change the IP, just put whatever you like in the Public IP field. To get the Newton IP, put <Ask nHTTPd> in the field (this option is offered in the popup, as well as the Newton IP if NPDS is connected).\n\tFaster compression is a useless flag, to take more space on the MP. I disabled it.\n\n12/04/1999 2.01 [Matt Vaughn]",
+   "chars": 836
+  },
+  {
+   "file": "docs202/english/advanced.html",
+   "kind": "html",
+   "text": "Advanced NPDS Topics:\nUsing HTML With Notepad Server\nIntroduction:\nNPDS is designed to generate and serve Web content without your having any knowledge of HTML or Newtonscript, but it's also able to act as a much more traditional HTTP server in that if Notes you store in your selected WWW folder are written in strict HTML* they'll be served as \"files\" without any significant changes in their formatting or content.\n* NPDS automatically detects whether a page is HTML or plaintext by looking for the presence of any of the following tags: <HTML>, <HEAD>, <BODY>, <FRAMESET>. You can, of course, fool the parser with a phony tag, but why would you want to do that?\nNaming:\nAlthough your Notes may indeed be HTML files, they don't have to be named according to traditional file-naming protocols since NoteServ doesn't usually use the file name to retrieve a given Note. (Appendix: The NPDS Pseudo-Filename System covers how NPDS handles files and folders)\nExample:\nIf you have a note about your train collection and it's written in HTML because you need a nicely formatted table of all the types of engines you have, you can name the Note \"My Train Collection\" and that's perfectly OK. Its URL when displayed in the list of Notes will be something like /html/123456$007.nsd where \"123456$007.nsd\" is a special identifier NPDS uses to retrieve your particular Note.\nNow, there's a neat trick you can do here... the Note is actually a container for a HTML object. What this means is that you write out your HTML page, give it a title between the <TITLE></TITLE> tags, then turn around and give the Note that contains it another title, quite likely the same one you put in the HTML.\nIf you want to logically link these two titles, put the following Server Side Include (SSI) <NOTE_TITLE> in between the <TITLE> tags in the HTML. When the page is served, the Note title will be substituted into the space between TITLE tags.\nIn our \"My Train Collection\" example: A note containing the HTML document is made. In the HEAD of the HTML doc is this code: <TITLE><NOTE_TITLE></TITLE>. The Note is titled \"My Trains Collection.\" Now when the page is served, the name of the Note is substituted in place of the Server Side Include: <TITLE>My Train Collection</TITLE>\nServer Side Includes: NPDS Extensions to HTML\nAs you've seen with the previous example, serving Pages and Data from your Newton doesn't have to be a static experience. You can create living, dynamic documents by writing into your notes variables called Server Side Includes (SSI). These variables are detected when a Note is served and substituted with specific data. You can put in variables for things as mundane as your name and email address to things a bit cooler like your daily schedule! You can also use SSI to access the NPDS formatting preferences. In later sections, you'll even find that you can write Newtonscripts to create your own custom SSI.\nHere, grouped by type, are the Server Side Includes currently supported in NPDS and the data they represent.\nTo use any of these extensions to standard HTML, enclose them in < > like so <CUSTOM_TAG>\nUser Data | Content Variables | Preferences | Paths\nUser Environment Variables\nUSR_POST: Postal Zone\nUSR_REGION: Current State/Province\nTIME: Current Date/Time\nUSR_TELE: Default Telephone\nEMAIL: Current Default Email Address as mailto: hyperlink\nUSR_CITY: Current City\nUSR_NAME: Name of Current Owner\nUSR_ADDR: Current Street Address\n\n\nNPDS Content Variables\nNOTE_LIST: List of Notes Filed in your selected WWW folder\nPOST_LIST: List of Notes posted via the WWW\nNOTE_POST: Insert a link to /html/postnote.html where you can post Notes to your Newton from a browser.\n*This obsoletes functionality of the old Whiteboard plugin and its SSI tag \"POST\"\nNAME_SEARCH: Inserts a form for searching the Names database.\nAGENDA_DAY: Inserts a table containing the day's Events, Meetings, ToDos.\nNOTE_SEARCH: Inserts a form for searching the Notepad and returning a ranked list of hits.\nNOTE_TABLE: Table view of Notes sorted in ascending order by creation date\nPOST_TABLE: Table view of WWW-posted Notes sorted in ascending order by creation date\nEVERY_TABLE: Table view of Both WWW-posted and Your Notes sorted in ascending order by creation date\nEVERY_LIST: List of Both WWW-posted and Your Notes\n\n\nNPDS-Wide Preference Variables\nDEF_FONT: Font face defined as default\nDEF_SIZE: Default Font Size\n\nDEF_COLR: Background color\nHI_COLR: Preferred Background Highlight color\nMOTD: Admin's Message of the day to his/her visitors\nHOME: Inserts a hyperlink to the page defined by admin as the \"Home\" page.\nINSULT: This is a special treat for you, Thou artless, beef-witted hedge pig.\nCOUNTER: Hit Counter\n\nContent Path Variables\nNOTEPAD: Returns a link to NoteServ's /html/index.html\nCALENDAR: Returns a link to DateServ's /dates/index.html\nCARDFILE: Returns a link to the CardFile Server default page /cards/index.html\nPAGER: Returns a link to WebPager's form-based paging interface (/pager/index.html)\nCFG: Returns a link to the NPDS Administrator page\n\n \nReal World Example: You've written some pages in HTML and you want want the email address that associates with your current owner card available on each page. Since you have 5 email addresses, this could be a problem, except that you know about the <EMAIL> tag. Insert it where you want your email address to go and the address will always be that of the current owner of the Newton.\nWriting You Own Custom Server Side Includes:\nVersion 2.0 of NPDS contains the Simple Scripting Architecture which allows you to write Newtonscripts that return substantial chunks of text and can be inlined into any NPDS Content by assigning then their own Server Side Includes. For more details and some examples, see the manual section on the \"Simple Scripting Architecture\".\nMaking Your Own Default Page for Notepad Server:\nWhen a client accesses the /html/ directory, NoteServ (actually most HTTP servers do) serves a built-in file called \"index.html\". You can easily over-ride the \"index.html\" that NoteServ delivers, though. Here's how.\n\t1\tCreate a note and give it the title \"index.html\". Make sure it's filed in your selected WWW directory. You can also open NoteServ and tap the \"index.html\" button to create a template version of the built-in index page in your web service folder which you can then modify to your hearts content.\n\t2\tUse standard HTML 4.0 and any Server Side Includes you wish to create a properly formatted and syntactically-correct home page.\n\t3\tKeep in mind that most of the formatting will be done when the NPDS Style Sheet is applied to your page so don't go crazy with FONT tags and such.\n\t4\tAny time you change the folder that NoteServ looks in to find pages to serve, you need to re-file this custom note or the built-in index.html file will be served instead",
+   "chars": 6832
+  },
+  {
+   "file": "docs202/english/anhttpd.html",
+   "kind": "html",
+   "text": "Advanced nHTTPd Options:\nThe Cache Manager:\nAlthough still in its developmental stages, the NPDS Cache manager (available from nHTTPd's Info Button as well as anywhere you see a spyglass icon) allows you to browse the NPDS cache to see what's in there and delete things you think should be gone.\nBefore you randomly delete, know that nHTTPd already manages the cache by deleting expired entries every time it shuts down.\nThe Cache Manager is fairly simple in function now. The name of the entry, its creator, date of creation, and any miscellaneous developer included data is displayed on the left and a preview is displayed on the right.\nYou can move forward and back through the cache using the arrows and delete entries using the trash button. Close the Cache Browser by tapping its close box.\n\nAdministering Your Server:\nNPDS Setup:\nNPDS Setup sports a new multi-panel interface similar to that found on desktop applications. The main areas for configuration are as follows.\n\t1\tContent\nControl such aspects as Font, Color, MIME-type, Style Sheet\n\t2\tAdmin\nVarious Administrative functions: default path and such...\n\t3\tSecurity\nSet passwords, HTTP Port, etc.\n\t4\tLog\nConfigure NPDS' Access Logging function\nApply Button: If NPDS is running and you need to change configuration settings, press this button after editing the preferences to apply the changes you've made to NPDS without restarting the server! \nContent\nColor- Back: The background color preferred for pages served by NPDS\nColor- Hilite: A second color preferred for highlighting things like table cells, etc.\nFont Face: Default font for pages served by NPDS. You can choose from several other commonly installed fonts as well.\nFont Size: Default font size (relative). Span is from 1 (smallest) to 7 (largest)\nMIME: This popup allows you to select different MIME character sets to facilitate display of non-American ASCII characters\n\nInsert Style Sheet: Inserts NPDS' Cascading Style Sheet into the header of all NPDS HTML documents.\nEdit CSS: Opens an editor where you can edit the Cascading Style Sheet used by NPDS to format its HTML documents.\nAdmin\nDefault Path: The URL Path defined as \"HOME\"\nThis is where users willbe directed when they request http://your.newton.net/\nEdit MOTD: You can provide a Message of the Day for your visitors here.\nZero Counter Set your Hit Counter to Zero. Useful if you want to log hits by the day.\nConnection-Show NIE Connect Slip: Select this to show a NIE Slip Each time you start your Server.\nLatency: Since all content generated by NPDS is dynamic, we guess at how long it's going to take to transmit a document to a WWW client.\nThis number represents milliseconds of latency after commencing transmission of TCP/IP data before the connection is destroyed. If you have a fast machine and a good connection you can likely set this to around 500.\nIf you start getting a lot of partial pages sent, bump it upwards about 50 msec at a time.\n\nSecurity\nPasswords- Admin: Administrator password for stuff like remote shutdown and log access.\nPasswords- Client: Client password for stuff like note, date, and contact posting. Not yet implemented.\nRandom: For both admin and client, NPDS can create a password at server startup and notify you of it with a Dialog box. For the truly paranoid...\nPort: The TCP port on which NPDS listens for connections. Standard is 80 but firewalls and stuff can require you to use other numbers.\nRemote Admin: If this is unchecked, no remote access to /cfg/ is allowed.\nAllow SSI in Posted Content: A potential problem exists in NoteServ in that if someone were to post a malicious note with a truckload of SSI's, he could take down the server.\nIf this is unchecked then SSI in Notes less than 1 day old posted from the web are not evaluated.\nThis allows YOU time to look at the newly posted data and see if anyone has posted like 50 <AGENDA_DAY> tags.\nNot yet implemented.\nLog\nKeep a Log of HTTP Requests: Obvious.\n# Requests: Requests are recorded by host IP address. As new requests come in from a host, they are recorded. This value sets the maxmimum number of requests recorded per host. When max # is reached, the record rolls over and starts removing the oldest from memory.\nExpire Log Entries: How long (Minutes) do you want to keep log entries before they are purged. The NPDS Logging scheme is designed to give a log of recent transactions but by turning this value up you can stretch this out to 8 hours of logging.\nNewton Clicks on HTTP Request: Do you want a pleasant tapping sound to notify you of incoming connections?\nResolve IP Addresses to Hostnames: An expensive luxury... When a new IP accesses your Newton, you can set this to look up its DNS entry. This gives a more human readable value in the logfiles but costs up to 3 seconds of activity.\n\nRemote Administration:\nConnect to your server's /cfg/ directory and a default page will be served where you will be presented two options:\n\t1\tNPDS Log\n\t2\tNPDS Shutdown\nInvoke either function by entering the current Administrator password in the Password text field and hitting 'Return'.\nNPDS Log will take entries logged according to your Logging preferences and generate a tab-delimited log file. Currently, only sorting by host is supported though other sortings are planned.\nNPDS Shutdown will shut down your NPDS server from the remote location your accessing from, whether it be your desktop computer or a terminal halfway across the state. No option for restarting at a future time is planned so be sure you want to shut NPDS down when you do so!",
+   "chars": 5545
+  },
+  {
+   "file": "docs202/english/banner.html",
+   "kind": "text",
+   "text": "<HTML><!--This file created 2/14/99 5:19 PM by Claris Home Page version 3.0--><HEAD>   <TITLE>banner</TITLE>   <META NAME=GENERATOR CONTENT=\"Claris Home Page 3.0\"></HEAD><BODY BGCOLOR=\"#000000\"><P><IMG SRC=\"../images/sdifftext.gif\" WIDTH=157 HEIGHT=27 ALIGN=left><IMG SRC=\"../images/newtonos.gif\" WIDTH=158 HEIGHT=31 ALIGN=right></BODY></HTML>",
+   "chars": 343
+  },
+  {
+   "file": "docs202/english/basic.html",
+   "kind": "html",
+   "text": "Basic Instructions:\nInstallation:\n\t•\tFirst, use your package installer of choice to install nHTTPd but do not install the other components yet.\n\t•\tClose your desktop connection, open the Extras drawer, then tap the the nHTTPd Icon to open it. This performs some initialization functions required for the rest of the NPDS System to function.\n\t•\tNow use your package installer to load your choice of these plugins and extensions.\nPackage\nFunction\nRequired\nNoteServ\nMakes the Notepad Available on the WWW\nYES\nDateServ\nMakes your Calendar Available on the WWW\nRECOMMENDED\nCardServ\nMakes your Names File Available on the WWW\nRECOMMENDED\nTracker Client\nEnables you to sign on to a Tracker when online\nOPTIONAL\nWeb*Pager\nRecieve Instant messages from Visitors to your Newton (urlCop is required with Web*Pager)\nRECOMMENDED\nNPDS Setup\nConfiguration options for the NPDS Suite\nYES\nScript Editor\nWrite and edit custom Server-Side Scripts for NPDS\nOPTIONAL\nGIFServer\nServe Screenshots off of your Newton\nOPTIONAL\nGIFMaker\nExtension needed for GIFServer\nOPTIONAL\nurlCop\nExtension needed for Web*Pager to reply to Web*Pages\nYES*\nScripts\nExample embedded NPDS Scripts for your pages\nOPTIONAL\nServing Your First Web Page:\n\nStarting Up\n\t1\tI assume you will be using NoteServ to serve HTML Pages. We need to configure that plugin before we start up NPDS.\n\t1\tDecide upon one folder in your Notepad that you want to use to hold the Notes you'll make available on the WWW. You can change it later.\n\t2\tMake sure there's at least one text-only note filed in that folder.\n\t3\tOpen NoteServ and use the folder picker to select the desired folder. (By default, it's set to \"Personal\")\n\t2\tOpen nHTTPd and establish a connection to the WWW by tapping the Start button (A) When the connection is established, your server's IP address will show up in the area marked \"Not Assigned\" in the illustration on the right (D). The status indicator (B) will change from \"IDLE\" to \"INIT\", pause while the other parts of the server start up, then proceed to \"RDY\". You'll also notice the Start button has been replaced by a Stop button.\n\t3\tYou're now ready to access your Newton WWW server from a web browser. In a browser of your choice, go to http://insert.server.ip.here/ and you'll see the default page for Notepad Server. Somewhere in there, you'll see a link to the note that's filed in the WWW folder of the Notepad. Go ahead and click on it and see the that contents of that note appear in your browser. You have just served a web page off of your Newton!!!!\n\t4\tBefore doing much more with NPDS, I suggest you read the short chapters on Notepad Server, DateServ, and so on, so that you can begin to tap the full capability of your handheld WWW Server but for now, you are completely and totally ONLINE!\nShutting Down\nTo shut down your server, tap the Stop button (A). A slip will come up telling yout that the server is disconnecting.\nIf it doesn't go away in 30 seconds, then the connection actually has been dropped: the operating system just forgot to tell the slip about it (Bug Alert) You may go ahead and close the slip by tapping its close-box.\nOther nHTTPd User Interface Items:\nHit Counter (C): Offers a display of the total number of files served since the last install of nHTTPd.\nInfo Button (E): Under this button you can find the Cache Manager, as well as the Standard \"About\", \"Help\", and \"Prefs\" entries.\nPlugin Menu (F): Pop-up access to the Prefs/Application screen of all installed Plugins. When it is first tapped, there will be a short delay while the names of all plugins are collected. Don't Panic.\nNotify Star: (Not shown in screenshot) Tap the star and nHTTPd will minimize to a small blinking star at the top of your Newton screen.\nRecent Hosts: If Access Logging and DNS Lookup are turned on, tapping the Status Indicator (B) will give you a popup list of the last ten unique clients to visit your server since you started it up.\nRemoving NPDS:\nOK. So things didn't work out and you want this thing off of your Newton. Let me tell you how to make sure ALL the data from the NPDS installation is gone.\n\t1\tRemove all the packages.\n\t2\tIn your storage folder in the Extensions drawer, select NPDS Cache and Delete all the items. This, as you can guess, will remove all your GIFs, cached HTML bits, and other large stored data structures.\n\t3\tNext, tap NPDS Scripts and NPDS Log in the Storage drawer and Delete those items. Those are CGI scripts and Log entries, respectively.\n\t4\tTo be complete, use a prefs-cleaner like *Standalone's Prefs Cleaner to remove these entries from your Prefs soup.\n\t◦\tnHTTPd:ALLPEN\n\t◦\tpHTML:MAVON\n\t◦\tpDATES:MAVON\n\t◦\tpCARDS:MAVON\n\t◦\tHTTPConfig:MAVON\n\t◦\tpGIFS:MAVON\n\t◦\tpPAGER:MAVON\n\t◦\tNPDS:MAVON\n*Standalone Software: http://www.standalone.com/",
+   "chars": 4761
+  },
+  {
+   "file": "docs202/english/cardserver.html",
+   "kind": "html",
+   "text": "CardFile Server\nPath: accessible via /cards/index.html\nSSI: <CARDS>\nSample Output: CardServ Default Page | CardServ Search Result\nCardServ allows users to search the Names (Cardfile) database, receive a ranked list of entries matching your search terms, then view any of those entries in one of two ways:\n\t•\tAs a formatted HTML Page\n\t•\tAs a Versit vCard for import into a vCard-capable Address Book such as that which ships with Netscape Communicator 3.x and higher.\nYou can access CardServ via the inserting the URL path /cards/index.html or by embedding its SSI, or you can have the actual search form embedded in a note by using the SSI tag <NAME_SEARCH>.\nConfiguring CardServ\nShow Notes: Since many of us store provate information in the Notes of our Name cards, un-check the \"Show Notes\" box to keep this information hidden. It is set to TRUE by default until you change it the first time.\nActive: NPDS Plugins are dynamically loadable/unloadable. If you wish to turn on or off service of Names data, open CardServ and de-check this box. To turn Names back on, re-check it. You no longer need to freeze most NPDS plugins to de-activate them.\nFAQ for CardServ\nQ: I don't use Netscape Communicator. How can I utilize the wonderful vCard standard?\nA: Well, some programs support importing of vCard data from a text file. You may choose to download a person's vCard to disk then import it manually. Other than that, I don't know. I wrote CardServ for my own use.\nQ: Can I use CardServ as a sync tool with a Pilot or my desktop computer?\nA: In its current state, no. Future development may head that way here in Lightyear Land or someone may decide to implement it on their own. One-way transmission of massive amounts Cards data is more likely to come soon than two-way syncing. For example, early experiemental builds of CardServ had an LDAP server built in as the query system for the Card file which supported transfer of the whole Cardfile as an LDAP database.\nQ: How can I prevent access to my Names data from outside my intranet, LAN, etc?\nA: At present you cannot. However, though NPDS 2.0 has barely shipped, the next version of NPDS will support basic password protection and IP range restriction for enhanced security of you sensitive data.\nQ: Can I post to the Cardfile from the Web?\nA: Not yet. I decided to wait for better security before implementing this feature in a publicly available package. MY Newton allows posting via the web ;-) so it's on it's way.",
+   "chars": 2473
+  },
+  {
+   "file": "docs202/english/contact.html",
+   "kind": "html",
+   "text": "Contact Information\nFile a Bug Report\nMail me at matvon@kagi.comwith bugs and snafus. Please include such information as platform,method of internet connectivity, language of your Newton, etc andalso if possibe, a BugTrap log.\nRead The Latest Bug Report\nhttp://bushlab4.life.uiuc.edu/bugreport20.html",
+   "chars": 300
+  },
+  {
+   "file": "docs202/english/credits.html",
+   "kind": "html",
+   "text": "Credits\nNewtonOS Personal Data Sharing is dedicated to my loving wife,Allison\nCouldn't Have Done It Without:\nMom and Dad V.\nMom and Dad A.\nJon and Liss L.\nTodd (Don't Tease Me About NT) W.\nSis V.\nDaisy Cat and Lilly Cat\nBrian Ogilvie\n(for working on NPDS plugz)\nSteve Weyer\n(for making Newtscape)\nRay Rischpater\n(for coming up with the first nHTTPd)\nBrent \"Full Time\" D.\nCraig \"Debug\" M.\nJohn \"Destruction Testing\" O.\nJohn S.\nJean-Louis \"One More Feature\" V.\nMarcus S.\nDoug L. and the rest of MSPUG",
+   "chars": 498
+  },
+  {
+   "file": "docs202/english/dateserver.html",
+   "kind": "html",
+   "text": "Datebook Server\nPath: accessible via /dates/index.html\nSSI: <DATES>\nSample Output: DateServ Default Page\nDateServ makes items in your Dates database available over the WWW in a number of formats. To do this, it reads directly from the Dates soup, so any 3rd party applications that alter or extend the Dates application may cause you problems. However, there are no reports of major conflict so forge ahead!\nDateServ supports two modes of access:\n\t1\tA direct path to your day's and week's agenda\n\t2\tA forms-based query that returns any range of dates up to 31 days in length.\nThe paths to the day and week view are, respectively, /dates/day.html and /dates/week.html The reason these items are pre-specified is to allow DateServ to pre-cache them when NPDS starts up. This minimizes time required for a request for these items to be served.\nUsing Direct Path Access:\nExample: You want to link to your weekly agenda from a page in your Notepad. You'd insert this HTML code\n<A HREF=\"/dates/week.html\">Weekly Agenda</A>\nsomewhere in that note.\nA Special SSI Tag:\nSpeaking of embedding things, you can also directly embed the Daily Agenda (as a table) by using the <AGENDA_DAY> Server Side Include under Notepad Server. When the note containing this tag is served up, a table containing the day's agenda will be inserted into the note's HTML.\nConfiguring DateServ:\n\t1\tWeek Length: The week overview returned by DateServ is configurable. Open DateServ in the Extras Drawer and you'll see that you can select which day of the week is the \"First\" day of the week view and you can set the length of the week returned as well. I like to set it to a 6 day week starting on Monday so that my day off (Sunday) is hidden from view.\n\t2\tEvent Classes: Although my schedule is an open book, you may prefer NOT to show Events, Meetings, or ToDo's. You may select each class of Calendar entry for WWW display by tapping in the appropriate checkboxes. Note that turning off any Calendar event class turns off ALL instances of that class. There is no support for filtering by priority, folder, store, etc at present.\n\t3\tMeeting Length: Since some people's meetings are indefinite in length, you may choose to NOT show the end time for meetings by de-selecting Show Duration under the Show Meetings checkbox.\n\t4\tUse Javascript: You'll notice that when you click on a meeting or event, you get a nice little pop-up windoid with the pertinent information for that event. If, due to personal preference or security restrictions you do not wish to use this function, de-select this box.\nClicking on links to your Datebook entries will then simply open new browser windows without use of Javascript.\n\t5\tUse Pre-Caching: On a MP130 or a fast Newt with a lot of events, you may want to pre-create the day and week overview and store them in the cache after they are accessed so that they are accessible more readily. These files usually take up about 1 and 4 K respectively and are removed when they expire (usually 30 minutes to an hour).\n\t6\tActive: NPDS Plugins are dynamically loadable/unloadable. If you wish to turn on or off service of Dates data, open DateServ and de-check this box. To turn Dates back on, re-check it. You no longer need to freeze most NPDS plugins to de-activate them.\nFAQ for DateServ:\nQ: I just added a meeting to this week's schedule and it hasn't shown up yet. Why?\nA: The daily and weekly overview are cached files. Your new event will show up in an hour or so after the cached version of day.html or week.html has expired.\nQ: How can I prevent access to my Dates data from outside my intranet, LAN, etc?\nA: At present you cannot. However, though NPDS 2.0 has barely shipped, the next version of NPDS will support basic password protection and IP range restriction for enhanced security of you sensitive data.\nQ: Can I post to the Datebok from the Web?\nA: Not yet. I decided to wait for better security before implementing this feature in a publicly available package. MY Newton allows posting via the web ;-)\nQ: Can I change the format of DateServ's output?\nA: No, but if you're enterprising you can hack the source any way you want. The HTML templates and constructor scripts are well delimited and fairly modular.\nQ: Do you have any support for MoreInfo?\nA: No. I can't do it without reverse engineering the MoreInfo software which is not legal. Silverware is welcome to add support to the DateServ source for its product.",
+   "chars": 4428
+  },
+  {
+   "file": "docs202/english/default2.html",
+   "kind": "html",
+   "text": "<HTML><HEAD><TITLE><USR_NAME>'sNewton</TITLE></HEAD>\n<BODY BGCOLOR = <DEF_COLR>>\n<FONT FACE = <DEF_FACE>SIZE = <DEF_SIZE>>\n<P><TABLE WIDTH = \"100%\" BORDER=0><TR><TDBGCOLOR=<HI_COLR>COLSPAN=2>NewtonOS Personal Data Sharing</TD></TR>\n<TR><TD><P>This NewtonBelongs To: <USR_NAME><BR>\nMy Email: <EMAIL><BR>\nPager:<PAGER></P>\n<P>Today'sAgenda:<BR><AGENDA_DAY></P>\n<P>Browse The Rest of My<CALENDAR></P>\n</TD><TD><P>Here's My NewtonNotepad: <NOTE_LIST></P>\n<P>And Here Are Notes Submitted via theWWW: <POST_LIST></P>\n</TD></TR><TR><TD COLSPAN=2>\n<P>Search Through My NamesFile<BR><NAME_SEARCH></P>\n</TD></TR></TABLE>\n<P>This is Page# <COUNTER>served so far by thisserver.</P>\n<P>It's <TIME>here in<USR_CITY>,<USR_REGION></P>\n<P> And in case you were wondering,these pages are brought to you by <BR><CREDITS>\n</P>\n</BODY></HTML>\nServer Side Includes Are HighlightedThusly.",
+   "chars": 865
+  },
+  {
+   "file": "docs202/english/donation.html",
+   "kind": "html",
+   "text": "Support Future NPDS Development\nNPDS Is freeware and is released under terms of the Gnu Public License. It has been a real pleasure to develop, implement, and release it to the Newton community.\nHowever, the fact that it's free doesn't prevent me from asking that if you have enjoyed or used Newton Personal Data Sharing, please consider a small donation to help me in my development efforts. I am sorely lacking in hardware and networking equipment and could easily address these deficits with donations from only a small portion of my users. If you can find a few bucks, I'd really appreciate it :-)\nDonations to NPDS Development are not tax-deductable.\nNPDS has no protection or disabling scheme. It is fully functional regardless of whether you register and you are completely welcomed and encouraged to use it even if you choose not to Register.\nSo, What kinda dough am I asking? I have settled on Basic and Super-Generous Tiers as follows:\nBasic Thank-You:\nPersons donating the $7.00 minimum for a single-user \"license\" will recieve an electronic copy of the NPDS Cookbook, an unofficial guide to unlocking the hidden potential of NPDS. In the Cookbook, I cover such topics as NPDS Scripts, useful NPDS API functions, novel uses of NPDS, and so on. NPDS Cookbook also contains the fully annotated source to Newton Personal Data Sharing to allow some major hacking..\nSuper-Generous Thank-You:\nThose donating $15.00 (by ordering the Manual and Disks) will recieve a printed copy of the NPDS Manual and the NPDS Cookbook as well as all NPDS Components on a floppy disk.\nMacintosh Users:\nProceed Here For Instructions On Registering Using the Register Program bundled with NPDS\nOther Platforms:\n\"Register\" via Kagi's Online service at\nhttp://order.kagi.com/?S7U\nContact Me:\nIf you have any questions or if you want to help out some other way, email me at matvon@kagi.com. I'd love to hear from you!",
+   "chars": 1900
+  },
+  {
+   "file": "docs202/english/gifmake.html",
+   "kind": "html",
+   "text": "GIFMaker\nThis is the Read Me file for GIFMaker written by its author,Brian Ogilvie.\n\n\nGIFMakeris a Newton extension that allows you to create GIF images of all orpart of the Newton screen. By using GIFServe you can make yourNewton-based web page unique! Once you are serving GIFs from yourNewton, you can save the GIFs in your desktop browser using the usualSave Image command.\nWith GIFMaker, you can set the foreground and background colors bytapping on the GIFMaker icon in the Extensions folder of the ExtrasDrawer. A set of sliders for Red, Green, and Blue for each offoreground and background are provided. The default is black imageson a white background.\nTo use GIFServer with Newton Personal DataSharing, just access:\nhttp://your.newtons.ip.addr/screen/anyname.gif\nThe GIF format is owned by Compuserve while the LZW compressionused in GIFs is patented by Unisys Corp. Toad Hollow Software Co.acknowledges the great generosity of these firms in making the GIFformat and the LZW compression available royalty free for freewareprograms such as GIFMaker.\nIf you are a Newton programmer and are interested in writingprograms that use GIFMaker, please contact Toad Hollow at the addressbelow. All programs using GIFMaker must be freeware.\nToad Hollow's other Newton applications are also available on ourweb page including the Holidays series, Jewish Holidays (1996-2001),TMap (a map of the Boston Subway), Freedom Trail (a guide to Boston'shistoric walking trail), and The Elements of Style, a re-publishingof the 1918 edition of William Strunk's little black book of grammar,with full hypertext links!\nBrian K. Ogilvie\nToad Hollow Software Co.\ntoadhollow@pobox.com\nhttp://www.pobox.com/~toadhollow/",
+   "chars": 1703
+  },
+  {
+   "file": "docs202/english/history.html",
+   "kind": "html",
+   "text": "History of NPDS\nNPDS originally started out as the demo application nHTTPd and wasauthored as an article in the March1997 develop magazine by RayRischpater*. nHTTPd was very limited but when I read the article Isaw great potential for it so I began to code and experiment.\nQuite soon (early July) I had a version of nHTTPd and one plugin(Notepad Server) that could serve simple Notes as web pages and thatsoftware was released to the delight of many Newton users.\nNext came NPDS 1.51, a beefed up version of Notepad Server thatbegan to hint at things to come.. Dates service, posting Notes fromthe Web, etc. PenComputing wrote a small blurb about NPDS 1.51.\nAfter many cycles of development and the contributions of manytesters and users, NPDS 2.0 has emerged as the definitive handheldweb server featured in a short piece in the March 1999 issue ofWiReD magazine (p150). We have certainly come a long way..\n*Ray prefers to not answer questions aboutnHTTPd. He's bound by some Intellectual Property claims from doingso. I, on the other hand, will be glad to talk with you all youwish.",
+   "chars": 1084
+  },
+  {
+   "file": "docs202/english/index.html",
+   "kind": "text",
+   "text": "<HTML><HEAD>   <TITLE>NPDS Manual</TITLE></HEAD><FRAMESET ROWS=\"36,50%\" FRAMEBORDER=1><NOFRAMES><BODY BGCOLOR=\"#FFFFFF\"><P>This entire page will be displayed in browsers that do not supportframes. Edit in this mode to customize this page fornon-frame-supporting browsers. For browsers that do support frames,design your page in the Edit Frames mode.</BODY></NOFRAMES>   <FRAME SRC=\"banner.html\" NAME=banner NORESIZE SCROLLING=no MARGINWIDTH=0 MARGINHEIGHT=0 FRAMEBORDER=0>   <FRAMESET COLS=\"33%,60%\" FRAMEBORDER=1>\n<FRAME SRC=\"toc.html\" NAME=contents NORESIZE MARGINWIDTH=4 MARGINHEIGHT=4 FRAMEBORDER=1>\n<FRAME SRC=\"introduce.html\" NAME=textarea MARGINWIDTH=4 MARGINHEIGHT=4 FRAMEBORDER=1>   </FRAMESET></FRAMESET></HTML>",
+   "chars": 721
+  },
+  {
+   "file": "docs202/english/legal.html",
+   "kind": "html",
+   "text": "Legal Miscellania\nWhile I'm not too jazzed about all this legal stuff, it has to be in here to keep everybody happy, safe, and legal.\nLightyear Media:\nNPDS refers to nHTTPd, NoteServ, DateServ, Web*Pager, CardServ, Tracker Client, Script Editor, NPDS Setup,\nLightyear Media provides this software free of charge but is happy to accept donations for it.\nYou may redistribute all components of NPDS as you wish as long as the entire manual is included. You may not charge for this software, but you may charge distrbution fees if it is distributed on fixed media.\nYou may use this software in for-profit ventures without further licensing but you are encouraged to compensate the authors in a manner proportional to the value you derive from it.\nSupport is provided at the discretion of the authors. No liability for lost data or damaged hardware resulting from installation of this software is held by Lightyear Media or the authors. Adopters are encouraged to back up important data before installing NPDS.\nTrademark Ownership:\nNewton, eMate, NewtonOS are trademarks of Apple Computer and are used at its discretion.\nNewtonOS Personal Data Sharing (NPDS), NoteServ, CardServ, DateServ, BitGrabber, and Web*Pager are trademarks of Matthew Vaughn. All NPDS icons are trademarks of Lightyear Media and may not be used without permission.\nnHTTPd is derived from Gnu Public License source code and is not trademarked.\nGnu Public License:\nCore functionality of NPDS is based on code derived from GPL-protected sources. Aspects of licensing of NPDS not specified in the statement of Lightyear Media may be covered by GPL.\n(The Gnu Public License is included as an appendix)",
+   "chars": 1666
+  },
+  {
+   "file": "docs202/english/manual.html",
+   "kind": "html",
+   "text": "",
+   "chars": 57609,
+   "textDownload": "unpacked/a6f8460f2264/manual.txt",
+   "textSize": 57695,
+   "preview": "Introducing.. NewtonOS Personal Data Sharing\nWhat is NewtonOS Personal Data Sharing?\nNPDS is as much a concept as anything else. When the Newton was conceived and then sold a fundamental tenet of its design was its portability. Yet, never during the course of its short and brilliant lifetime was it actually PORTABLE.\nYou could connect to any desktop.. as long as NCU or NBU or Xport was installed.\nYou could print out information.. if you had a compatible printer.\nYou could let others see your schedule.. if they had a fax to send it to.. or a Newton of their own.\nEtcetera, Ad Nauseum, Ad infinit"
+  },
+  {
+   "file": "docs202/english/naming.html",
+   "kind": "html",
+   "text": "The NPDS Pseudo-Filename System\nHow To Be a Card-Based Computer in a Disk-Based World\nThe Web is very much organized around the idea of \"files\" and\"paths\" and \"directories\" yet the Newton has no concept of thesethings. All storage on a Newton is in a single meta-store and dividedinto smaller units called soups. Soups are composed of entries. TheNewton paradigm is much more fluid and adaptive than the fixeddirectory sructure of standard CLI -type filesystems but since we'retrying to emulate the latter, some conventions have been established.\nNewton Data is accessed via directories like in a standardfilesystem, but NPDS uses the folder name (/dates/, /html/, etc) todetermine which plugin to use to create data for service to the WWW.No physical information is encoded in the directory name.\nThusly: All NPDS Directories are one level deep. In other words,by default, all items in the /dates/ directory are the same level inthe tree. There's no support for additional layers in the emulatedfilesystem and developers are welcome to use any subdirectory schemethey wish to implement.\nNPDS paths look like: \"/html/224567867$967.xxx\"\nWhat is encoded here is:\n|NPDSPluginPath|/|NewtonStoreSignature|$|SoupEntryUniqueID|optionaldata|.|extension|\nThis path, combining the directory, store, soup entry ID, andextension allow NPDS plugins to return the requested item just likeit was being served off a big ol' Hard Disk.",
+   "chars": 1418
+  },
+  {
+   "file": "docs202/english/new.html",
+   "kind": "html",
+   "text": "What's New?\nRevision Date: April 20, 1999\nnHTTPd\n\t1\tBugs Fixed:\n\t1\tScrewy Logging behavior fixed\n\t2\tLimit on size of Script-generated text removed. Now limited only by free RAM!\n\t3\tFixed Browser detection algos to be actually useful.\n\t4\tJavascript is only inserted if it's needed.\n\t5\tSERVER_NAME now returns server IP address to scripts\n\t6\tFixed Screen Rotation Bug\n\t7\tBrought HTTP Header transmission syntax into RFC20068 compliance\n\t8\tVarious oversights in error-trapping addressed\n\t2\tFeatures Added:\n\t1\tRevised HTML engine uses HTML 4.0 and Style Sheets\n\t2\tAdded Support for most CGI Environment variables in Scripting Architecture\n\t3\tCleaned up API interface and added some more direct access to facilitate\n\t4\tAdded \"Apply\" function to NPDS Config to allow changing of settings without shutting down the server.\nNotepad Server (NoteServ)\n\t1\tBugs fixed:\n\t1\tMay have fixed the reluctance of NoteServ to let you change the index.html file while the server is active\n\t2\tFixed a bug where Carriage Return - Linefeeds in the text of a note would shut down the HTTP connection\n\t2\tFeatures Added:\n\t1\tPublicly announced the admin-post method of adding Notes by administrator\n\t2\tHTML 4.0/CSS Support\nDatebook Server (DateServ)\n\t1\tBugs Fixed:\n\t1\tNone\n\t2\tFeatures Added:\n\t1\tHTML 4.0/CSS Support\nCardFile Server (CardServ)\n\t1\tBugs Fixed\n\t1\tErrors in vCard and HTML Formatting of non-person entries addressed\n\t2\tFeatures Added:\n\t1\tHTML 4.0/CSS Support\nWeb*Pager\n\t1\tBugs Fixed:\n\t1\tAdded support for Nethopper 2.x and its lame forms implementation\n\t2\tFeatures Added:\n\t1\tVisual confirmation of messages sent by administrators of NPDS Trackers\n\t2\tHTML 4.0/CSS Support\nNPDS Tracker\n\t1\tBugs Fixed:\n\t1\tNone\n\t2\tFeatures Added:\n\t1\tAdded support for auto-configuration packages to allow instant configuration for a given tracker\n\t2\tData fields now have memory of past values\n\t3\tHTML 4.0/CSS Support",
+   "chars": 1878
+  },
+  {
+   "file": "docs202/english/noteserv.html",
+   "kind": "html",
+   "text": "Using Notepad Server\n\nIntroduction:\nNoteServ is simple extension with a lot of power behind it. Any note you write and file in a specially selected folder will be made available on the WWW when nHTTPd is active. These Notes can be\n\t•\tregular old plaintext notes\n\t•\tchecklists,\n\t•\tor outllines.\nand NoteServ will dish them up just the same, turning them from Notes to Web pages behind the scenes. You don't have to do a thing!\nYou're not limited to boring old notes, either. You can also serve up fancy hybrid HTML/text notes, straight HTML notes, or run CGI scripts from within your Notes. Information on how to do these tasks is in the \"Advanced\" Chapter.\nHowever, let me STRESS once again that you don't need to mess with the advanced stuff at all to make NoteServ and NPDS work for YOU. It's designed to be simple for the casual user but powerful for the super-user.\nWe've established that making Notes available to WWW visitors is as simple as writing down some text in a Note and filing that Note in the folder you have selected to be your WWW directory. There's no length limit on these notes other than the length imposed by the Newton Operating System.\nLet's discuss some special features of NoteServ you can use to GREATLY enhance the content of your served Notes that don't require any work on your part.\nPosting Notes Via A Web Browser\nNoteServ contains two services for submitting notes remotely via a WWW browser. Users can post to the directory designated as the WWW service directory. These are special notes and will be designated via an internal mechanism as being client posted. You, the administrator, can post notes using a separate service. You can post to any folder on your Newton (allowing you to send data to your Newt that's NOT available on the Web). You'll need to know your admin password and be able to limit your Notes to around 2048 bytes but other than that you're set. So how do these work?\nClient Posting\nIf you point the browser to http://your.newton.com/html/postnote.html you'll get the Whiteboard for Public Users screen which contains a form for submitting Name, Title, and Note Text. One can easily embed this URL with the text \"Whiteboard\" by inserting the Server Side Include <NOTE_POST> where you want a link to the Public Whiteboard.\nAdmin Posting\nThere is no SSI for this path (though you could write one..). To get to it, point to /html/admin-post.html Once there, enter the title and text of the note, choose a folder, and enter your admin password. Your note will be posted into that folder.\nLiveLinks:\nWithin note, any properly formatted URL will automatically be turned into a clickable link. For example, if you write http://www.apple.com/ in a Note, it will be displayed on the client's web browser as http://www.apple.com/ The same is true for gopher, ftp, mailto:, and even hotline addresses. This is great for making lists of hyperlinks, etc for later viewing or sharing.\nAppearance Options:\nYou can apply preferences to the way NPDS formats your Notes. In the Appearance Panel of NPDS Setup program, you'll find several variables that you can set. You can specify\n\t•\tdefault font face,\n\t•\tfont size,\n\t•\tbackground color\n\t•\t\"highlight color\"\nIn addition, to facilitate display of non-American ASCII characters you may wish to specify a MIME character set.\nVariables:\nQuickly, NoteServ supports a range of special variables called Server Side Includes. Basically, they're stand-ins for common things like your Name, City, etc as well as for specialized functions like a Search Form for your Notepad that are replaced an instant before a page containing them is sent to a WWW Client. We'll talk about these in later sections of the Manual but I thought I'd introduce them to you early on since they are a core NPDS concept.",
+   "chars": 3777
+  },
+  {
+   "file": "docs202/english/register.html",
+   "kind": "html",
+   "text": "The Register Program\nSaying \"Thank-You\" is fairly simple. Open the Register programthat accompanies My Program. Enter your name, your email address, andrequest either the Single-User license or Request a License plusManual and Disks.\nSave or Copy or Print the data from the Register program and sendthe data and payment to Kagi. More specifics on the Register programto follow. Kagi handles my payment processing.\nIf paying with Credit Card or First Virtual, you can email or faxthe data to Kagi. Their email address is sales@kagi.com and their faxnumber is +1 510 652-6589. You can either Copy the data from Registerand paste into the body of an email message or you can Save the datato a file and you can attach that file to an email message. There isno need to compress the data file, it's already pretty small. If youhave a fax modem, just Print the data to the Kagi fax number.\nPayments sent via email are processed within 3 to 4 days. You willreceive an email acknowledgement when it is processed. Payments sentvia fax take up to 10 days and if you provide a correct internetemail address you will receive an email acknowledgement.\nIf you are paying with Cash or USD Check you should print the datausing the Register application and send it to the address shown onthe form, which is:\nKagi 1442-A\nWalnut Street #392-S7U\nBerkeley, California 94709-1405\nUSA\nYou can donate using a wide variety of cash from differentcountries but at present if you donate via check, it must be a checkdrawn in US Dollars. Kagi cannot accept checks in other currencies,the conversion rate for non-USD checks is around USD 15 per check andthat is just not practical. If you have a purchasing department, youcan enter all the data into the Register program and then selectInvoice as your donation method. Print three copies of the form andsend it to your accounts payable people. You might want to highlightthe line that mentions that they must include a copy of the form withtheir donation. Kagi can not invoice your company, you need to act onmy behalf and generate the invoice and handle all the paperwork onyour end. Please do not fax or email payment forms that indicateCash, Check or Invoice as the donation method. As far as we know,there is still no technology to transfer physical objects via fax oremail and without the payment, the form cannot be processed.Donations sent via postal mail take time to reach Kagi and then up to10 days for processing.\nAgain, if you include a correct email address, you will hearfrom Kagi when the form is processed.\nIf you do not have an email address, please enter your completepostal address and please remember, we do not know what country youlive in so please enter that into the postal address also.",
+   "chars": 2730
+  },
+  {
+   "file": "docs202/english/scripting.html",
+   "kind": "html",
+   "text": "NPDS Simple Scripting Architecture\n\nIntroduction\nDuring development of NPDS 2.0, I recieved a constant stream of requests for custom Server Side Includes. However, since every SSI added means additional parsing time, I couldn't very well add in lots of neat (but often of dubious usefulness) items like temperature, Longitude & Latitude, owner's Birthday, and so on, since not everyone would use them.\nMy answer to providing custom SSI is the NPDS Simple Scripting Architecture.\nI've added the ability to link text-based scripts to user-defined HTML extensions. These scripts can return text values (most common) and/or can execute actions on the host machine. All that is required is a minimum of Newtonscript knowledge and the ability to follow the example scripts packaged with Script Editor.\n\nScript Editor\nOn the right is a screenshot of your interface to NPDS Scripting, the Script Editor. The UI elements are as follows:\n\t•\tScript Info: Tapping in the light gray box will opena slip where you can define script name, its SSI, and whether the script is active\n\t•\tScript Length: A visual cue to show you how close to the limit of 4096 bytes your script text is.\n\t•\tNumber (on the far right): Count of scripts in the Script Soup\n\t•\tDog-ear Fold (Bottom Left): Flip through your scripts. Gray-ish is forward, white is backward.\n\t•\tShiny Script: Create a new template script\n\t•\tTrash Can: Delete current script (not reversible)\n\t•\tEvaluate: Invokes the actual compiler in nHTTPd and returns either the text value or any error message your script generates. It also reports how many ticks your script takes to execute.\n\t•\tKeyboard: Pops open a keyboard to type with.\n\t•\tClose Box: Quit Script Editor\n\t•\tScrolling: You can scroll up and down in a given script. The overview button returns to the top of the page.\nWriting Scripts\nA NPDS Script is cast as a standard Newtonscript function that returns some value. Since most of what NPDS is used for is text-based, most NPDS Scripts should return Text. In this example, we're going to retrieve the version of NewtonOS in use on this Newton.\n1. Open Script Editor and tap the \"New Script\" Button.\n2. Enter the Following Text (Note that some of it is already written for you on the Notepad)\nfunc(nullvar)\nbegin\nlocal theOutput:= \"NewtonOS ROM Version:\" && Gestalt(0x1000003).ROMversionstring;\nreturn theOutput;\nend\n3. Tap on the \"Script Info\" Box and enter a Name and SSI for this script. If you wish it to be available to NPDS right away, tap the \"Script Is Active\" checkbox. You may activate and inactivate scripts at will simply by changing the value of this checkbox. For purpose of explaining how to use this script, I am going to assume you gave it the SSI value \"VERSION\".\n4. Let's try this function out. Tap the \"Evaluate\" button. You'll get a window that should give you either the text output of your function (or a cryptic error message and the Newtonscript Error Code).\n5. To use this function in your WWW content, place the \"HTML\" code <VERSION> wherever you wish to return the value of this script. When that page is served, you'll see that the text that was returned when you evaluated the script is subsituted in place of the <VERSION> tag. To turn off this script, open it under the script editor, tap the information line, and un-check the \"Script is Active\" box.\nYour Example Worked. What Do I Need to Know to Write My Own SSI?\nDummy Variable\nLook at the head of the script: \"func(nullvar)\". The nullvar is a dummy variable that is required by NPDS's Compiler. You can change its name, but the fact remains that a NPDS Script must accept ONE and ONLY ONE argument. You cannot pass your own arguments to your script. (There is a way around this that I'll mention later)\nScript Length\nThere is a limit on the length of NPDS Scripts to encourage you to write FAST and efficient code and currently that limit is 4096 Bytes.\nCompiler Variables\n4096 Bytes isn't a lot, especially in light of the fact that in order to command, for instance, nHTTPd, you usually need lengthy code like\nGetRoot().|nHTPd:ALLPEN|\nIn anticipation of this, and also to save some typing, the NPDS Compiler supports symbols that stand for specific expressions.\nCompiler Variable\nActual Value\n|NPDS|\nGetRoot().|nHTTPd:ALLPEN|\n|NoteServ|\nGetRoot().|pHTML:MAVON|\n|DateServ|\nGetRoot().|pDATES:MAVON|\n|CardServ|\nGetRoot().|pCARDS:MAVON|\nCGI Environment Variables\nIf you've ever programmed in Perl, you'll recognize the names of these variables. These are the standard names for specific values that pertain to HTTP transactions on your server. To use these, place them in your script in the same context as you would a string. For instance, if you wanted to create a fully qualified URL to your server's DateServ, you could use the SERVER_NAME and SERVER_PORT variables like so:\n\"http://SERVER_NAME:SERVER_PORT/dates\"\nNotice that the variables aren't treated in any special manner. They will be substituted in at script-compile time with appropriate values.\nEnvironment Variable\nString Returned\nSERVER_SOFTWARE\nnHTTPd/2.02 (Newton)\nSERVER_NAME\nIP Address of Server\nSERVER_PROTOCOL\nHTTP/1.0\nGATEWAY_INTERFACE\nCGI/1.0 (NPDS_SSA)\nSERVER_PORT\nCurrent Server Port\nREMOTE_ADDR\nClient IP Address\nREMOTE_HOST\nClient DNS (If Resolved*)\nHTTP_USER_AGENT\nClient Browser\nSCRIPT_NAME\nName of the currently executing script\nScript Execution Time\nWhen you Evaluate a script, also present in the results window will be a count of Ticks required for compiling and execution of your code. Script Editor will complain if your code takes longer than 360 Ticks (6 Seconds) to Execute.\nWhile there is no limit on the size of function you create, keep in mind that when a NPDS Script is invoked, it is parsed, compiled, and evaluated on the fly during service of the page that invokes it. A script that takes 360 Ticks to run will add 6 seconds to the 1-4 seconds its takes NPDS to serve a page for a total of up to 10 seconds. Many browsers will time out at 10 seconds and close their connections. Hence the suggestion of keeping your scripts short and sweet...\nIf you want real POWER, learn the NPDS API and write your own custom plugins. With my user proto and documentation you can create a simple NPDS plugin in an afternoon, with the limiting step being your ability to write your own data generation functions.\nLimit on Output Size\nThere is no longer a limit on output size. You're limited only by the free heap on your Newton. I'd suggest not generating more than about 2000 bytes, though. \nFAQ\nQ: How many Scripts should I keep active at a given time?\nA: Well, when a script is \"Active\", NPDS output is scanned for the presence of the SSI assigned to that scripts. This takes a couple of ticks per SSI. Not until an instance of the SSI is found is the script actually evaluated. However, since we're trying to keep things fast, I'd suggest no more than 10-12 User scripts active at any given time.\nQ: How do I access the name of the file being requested?\nA: During HTTP Request, nHTTPd fills a slot in its base frame called CURRENT_HTTP_REQUEST with the following data frame:\n{ip: user's IP address (string),\npath: the directory and filename requested (string),\ntime: HTTP formatted time of the request,\nrequest: the path and filename of the request,\ndns: the DNS value of the user's IP (if defined),\nagent: the browser the client is using}\nTo access these items, use the following code:\n|NPDS|.CURRENT_HTTP_REQUEST.slot\nQ: What is that \"Script Returns a Static Value\" option?\nA: NPDS keeps its speed despite the additional features I keep adding by doing a lot of pre-processing and cacheing. Some of NPDS' own SSI are evaluated at Startup and are held in memory throughout the lifetime of the session.\nThis option within the Scripting Architecture will be similar in function, but is not yet implemented. If you have scripts that will return a static value (say, the Latitude and Longitude of your City), you can check this option and when support for pre-evaluation is included in NPDS, your scripts will run much faster since they can be pre-compiled and evaluated when the server starts up.\nQ: I hit Evaluate and get an exception.. I am sure my code is OK. and all I did was try to do something using NPDS..\nA: It's good policy to keep nHTTPd open (but minimized) when you're writing scripts. You'll get better results without having to do some sneaky stuff to fool the system into thinking its open. See if this helps..\nQ: Can I use these scripts as real CGIs (Programs that can be accessed directly by a HTTP request)?\nA: Not yet. Some issues remain with getting this up and going in an easy to use and secure manner. But it's a definite goal. For now, you can define a pretty complicated SSI tag and use it as the total content of a note. Remember that you can generate a pretty large and complex chunk of text from one of these SSIs.",
+   "chars": 8856
+  },
+  {
+   "file": "docs202/english/stylesheet.html",
+   "kind": "html",
+   "text": "The NPDS Cascading Style Sheet\nNew in this version of NPDS is a revamped HTML engine that generates nearly perfect HTML 4.0 code. A new paradigm in presentation of web content is to send the information separate from the formatting. This allows immense flexibility on the part of the author, the server, and the browser in the way content is presented.\nAll the font and style information has been stripped from the HTML created by NPDS. This data is now expected to be contained in a Cascading Style Sheet, which is a declaration of how the various elements of a page should be rendered. A definitive reference on style sheets can be found at the W3 web site but I'll briefly describe what this means to you in the rest of this section.\nA Basic Style Sheet\nA typical style sheet looks something like this:\n<STYLE TYPE=\"text/css\">\n<!--\nBODY {\nBACKGROUND-COLOR: #ffffff;\nFONT-FAMILY: Chicago, sans-serif;\nFONT-SIZE: MEDIUM}\nEM { FONT-STYLE: italic }\nH1 { FONT-SIZE: X-LARGE,\nBACKGROUND-COLOR: #66cc99,\nFONT-FAMILY: Charcoal }\nH2 { FONT-SIZE: LARGE }\nSTRONG { FONT-WEIGHT: bold }\nTD.HILITE { BACKGROUND-COLOR: #dddddd }\nCODE { FONT-FAMILY: Courier, monospace }\n-->\n</STYLE>\nYou can have this data inline within the web page or it can be imported as a separate file. If you view the source of a NPDS web page, you'll see our style sheet up in the HEADer region of the source. This style sheet is inserted into all HTML generated by NPDS (if this function is turned on).\nThe power of this approach, you may be able to see is that all instances of say, H1, will have a large font, a background color of light green, and be rendered in the font face \"Charcoal\". Note also the TD.HILITE element: this is a special class of the TD element that has a colored background. I actually use this element to highlight the elements in DateServ.\nNPDS extends this power by using the formatting Server Side Includes in its default style sheet. This way, the style sheet can be re-written by either hand-coding it or more easily, by interacting with the NPDS Setup application.\nEditing or Configuring Use of the Style Sheet\nUnder the Content tab of the nHTTPd Preference application, you'll find two controls for the Style Sheet. You can turn Style Sheets on or off if you wish and you can also open a window in which you can edit the style sheet used by NPDS.\nThe Style Sheet Editor\nThe CSS editor is a floating window that you can scroll around in. Three buttons adorn the bottom of the window:\n\t1\tDefault: Restore the Style Sheet to the built-in default\n\t2\tRevert: Erase all changes you have made since the last time you saved the Style Sheet\n\t3\tSave: Finalize Changes you've made to the Style Sheet.\nIf you are editing the style sheet with NPDS still running, make sure to tap the Apply button in the main NPDS Setup application in order to load the new style sheet into NPDS' memory.\nBrowser Support for Cascading Style Sheets\nIronically, our NPDS servers are more compliant with W3 standards than are a siginificant fraction of desktop or handheld WWW browsers. Versions of Navigator before 4.x can't understand them and the implementation under MSIE 3.x was buggy and inconsistent. Mileage may vary with other browsers. Therefore, NPDS detects whether a user is visiting with a CSS-enabled browser and will NOT transmit the CSS data if the browser is too old to understand it.\nAs of this version of NPDS, MSIE 4.x, 5.x, and Mozilla 4.x are considered CSS-enabled and are sent the data. If you use another browser that is truly CSS compliant, please email me the User Agent field for it and I'll add it to the list of enabled browsers.\nLinks to Style Sheet Information and Tutorials",
+   "chars": 3668
+  },
+  {
+   "file": "docs202/english/toc.html",
+   "kind": "html",
+   "text": "•\tIntroduction\n\t◦\tWhat is NPDS?\n\t◦\tWhy Use NPDS?\n\t◦\tWhat Do I Need To Run NPDS?\n\t•\tBasic Instructions\n\t◦\tInstalling the NPDS Suite\n\t◦\tServing Your First WWW Page\n\t◦\tDe-installing NPDS\n\t•\tExploring the Plugins\n\t◦\tNotepad Server\n\t◦\tDatebook Server\n\t◦\tCardfile Server\n\t◦\tWeb*Pager\n\t◦\tNPDS Tracker Client\n\t◦\tGIFServer\n\t•\tAdvanced Topics\n\t◦\tUsing HTML with the Notepad\n\t▪\tServing HTML Pages\n\t▪\tUsing Server-Side Includes\n\t▪\tTable of SSI\n\t▪\tWriting Your Own SSI\n\t▪\tMaking your own default page\n\t◦\tSimple Scripting Architecture\n\t▪\tIntroduction\n\t▪\tScript Editor\n\t▪\tWriting Scripts\n\t▪\tFAQ\n\t◦\tThe Cache Manager\n\t◦\tAdministering your Server\n\t▪\tUsing NPDS Setup\n\t▪\tRemote Functions\n\t•\tTroubleshooting\n\t◦\tNPDS Wiper\n\t◦\tOnline Resources\n\t•\tSupport Your Favorite Newton Developer\n\t◦\tSaying \"Thank-You\"\n\t▪\tBasic\n\t▪\tSuper-Thanks\n\t•\tWhat's New in NPDS 2.02\n\t◦\tnHTTPd\n\t◦\tNotepad Server\n\t◦\tDatebook Server\n\t◦\tCardfile Server\n\t◦\tWebPager\n\t◦\tNPDS Tracker\n\t•\tContact Information\n\t◦\tFile a Bug Report\n\t•\tLegallania\n\t◦\tLightyear Media\n\t◦\tTrademark Ownership\n\t◦\tGnu Public License\n\t•\tCredits\n\t•\tAppendices\n\t◦\tNPDS Naming Conventions\n\t◦\tHistory of NPDS",
+   "chars": 1125
+  },
+  {
+   "file": "docs202/english/tracker.html",
+   "kind": "html",
+   "text": "NPDS Tracker Client\nIntroduction\n\nWhatif you had a Newton WWW Server and nobody came? I mean, maybe theywould want to, but how are they going to know your IP address?\nWe have a solution. When you go online, your Newton can nowregister with a tracker. People who want to find Newtons onlinesimply visit the tracker and they'll find a link to your Newton ifits still active.\nNPDS Tracker consists of two applications that communicate witheach other.. Tracker Client (which is a NPDS plugin) and TrackerServer which is a MacOS CGI/daemon hybrid.\nWhen NPDS starts up, Tracker Client is activated by the NPDSarchitecture and told to register. It sends, using a specialprotocol, information needed to find your Newton on the net as wellas a description of your Server. The Tracker Server records thisinformation for later use. Your NPDS continues to start up and that'sit, from your Newton's end of things.\nOn the other end of things, Tracker Server is busy. People whowant a hyperlinked list of Newton servers are accessing it with theirWWW browsers while it is also constantly monitoring the status ofeach Newton that has registered with it. If a set period elapseswhere Tracker Server can't connect to your Newt and retrieve aspecial page (served by Tracker Client), it is removed from the listof active Newton servers. The ususal period for this expiration is 45minutes to one hour and a Newton is usually given 3 chances torespond before being removed.\nInstallation\nUse you favorite package installer to load Tracker Client onto thesame store as all the other NPDS components. If you wish, install aNPDS Tracker Configuration package to pre-set all the prefs for you.Once Tracker Client is configured, it functions automatically onserver startup.\nConfiguration\n\nManuallysetting up Tracker Client is also easy:\n\t•\tTap on its icon and enter the IP (or DNS name, but IP is STRONGLY preferred) of the Tracker Server you're going to be using.\n\t•\tIn the next line, enter the Tracker Newton port number supplied to you with the tracker's IP address. Make sure to get this right!\n\t◦\tA list of active Tracker Server can be found at\nhttp://bushlab4.life.uiuc.edu/trackers.html\n\t•\tWrite in a description of your Newton server (up to 45 characters).\n\t•\tEnter the path to the tracker CGI on the Tracker Server.\n\t•\tEnter the HTTP port of the Tracker Server. It's usually 80.\n\t•\tFinally, tap on the Save Prefs button. (DON'T FORGET!)\nYou'll notice you also have a checkbox called \"Register With ATracker\". If this box is unchecked when NPDS starts up, TrackerClient will NOT log into its specified Tracker Server.\nYou can easily remove yourself from a Tracker (after an expirationperiod has elapsed) by de-selecting this checkbox. Conversely, if youare running your server and decide after starting it up that you DOwant to be on the tracker, turn this on and tap the \"UP\" icon at thebottom of the window to manually transmit your data to the TrackerServer.\nThe Slash-Circle icon is for cancelling a connection that seems tohave gone awry. I have never needed to use it but it's still there incase of emergency.\nTesting\nOnce you're ready to go, open up nHTTPd and start it up as usual.The status line will progress from IDLE to INIT andpause for a bit. A NIE status dialog will pop open twice (that'sTracker doing its job), then the status line will read READYand you'll be all set. To verify that your server has registered,point your browser tohttp://your.newton.net/traq/and you'll see a page pointing you to the tracker. Click the link andsee what develops: if all went well, your Newton is listed happily onthe tracker!\nVerification by Tracker Server:\n\nConnected\nAfter a few minutes (15-30 minutes), Tracker Server will come by and ask for a special response from the /traq/ directory. If its request is fulfilled, your Newton's lease on life at the tracker will be renewed for one expiration cycle.\nYou'll know this has happened because the status icon of nHTTPd will change from the standard Connected icon to the Tracked icon.\nThis verification will continue until your Newton no longer responds to requests from the Tracker Server.\n\nTracked\nTroubleshooting\nNo major problems have been reported. If you're on a long time,NPDS can tend to slow down, or if you have a very active server. Ineither of these cases, you may find yourself wrongly removed from theTracker. To get back online, just open the Tracker client and tap theUP icon.\nRunning Your Own Tracker\nThe Tracker server is a CGI that runs under any MacOS Web Serverthat supports the standard Mac CGI model (Personal Web Sharing,WebSTAR, NetPresenz, etc). It'll run on a 68K but due to some minorglitches, it's not supported on that platform. If you're interested,email me at matvon@kagi.com andperhaps we can get you set up.",
+   "chars": 4775
+  },
+  {
+   "file": "docs202/english/troubleshooting.html",
+   "kind": "html",
+   "text": "Troubleshooting NPDS 2.0\nThe Brute-Force Approach\nNPDS Wiper\n\n\nOne of the most common bugs in NPDS is corrupt or incompatible preferences for any of the installed components. This is due in part to the complexity of inter-module communication and in part to my relative inexperience with the NewtonOS. When confusion strikes, the best thing to do is Nuke the prefs entries. Since there are a LOT of installed prefs, I wrote NPDS Wiper to batch-erase all NPDS preferences.\nTo use NPDS Wiper, tap its icon, then choose \"Clear\". After a second, you'll be given the option to Reset. You should do allow the Newton to do so. (Choose 'Yes')\nWARNING: If you erase the prefs but do not allow the Newton to reboot itself, NPDS will fail horribly if you try to start it up. It REQUIRES its preferences and they won't be re-initialized until all the packages are re-activated by a restart.\nSoup Cleaning\nSometimes, the soups that hold NPDS bits and pieces get messed up. Shut everything down and open your Storage folder in the Extras Drawer. You can tap on these two script and delete their entries: NPDS Cache and NPDS Log\nMore Subtle Approaches\nPlease refer to this section in the Online Version of the Manual so that you can keep abreast of any new techniques for troubleshooting and optimizing NPDS Performance.\nRead The Latest Bug Report\nhttp://bushlab4.life.uiuc.edu/bugreport20.html",
+   "chars": 1379
+  },
+  {
+   "file": "docs202/english/webpager.html",
+   "kind": "html",
+   "text": "WebPager\nPath: accessible via the path /pager/\nSSI: <PAGER>\nWeb*Pager brings AOL and ICQ style instant messenging to the Newton. Visitors to your NPDS server can send you a \"Page\" which will pop up in this pager-type applet on your Newton.\nThe backlight will flash, a tone will sound, and then, if you have Macintalk installed, the message will be SPOKEN OUT LOUD!!!\nYou can also respond to some pages sent from other Newtons.\nInterface:\nIn the screenshot on the right, the buttons along the bottom of the \"Pager\" are info, Delete, Back, Forward, Save, Reply, Close.\nYou can also scroll up and down in a Page as well as select and copy Page text to the Clipboard.\nTwo Way Paging\nNote the Newt Button next to the Save icon in the screenshot. This button appears when the sender of the page is using a Newton Browser.\nThe assumption is that he/she is also running NPDS. If you tap the Newt Button, your browser will launch and access the sender's copy of Web*Pager via NPDS. Voila, you can reply to the message from your browser. I know this is a hack, but it's the best I can do for freeware! I am working on pager clients for MacOS and (maybe) Win32 and information on these will become available later.\nurlCop: Don't forget to install urlCop or two-way paging won't work. For those of you who don't know, urlCop is somewhat like Internet Config for the Mac. It provides a system-level URL handler.\nConfiguring Web*Pager\nThe option to speak or not speak is controlled by an entry you'll find under Web*Pager's info button since some of you will not want a chatty Newton...",
+   "chars": 1572
+  },
+  {
+   "file": "docs202/example/cardsearch.html",
+   "kind": "html",
+   "text": "Results Of Your Search For\n\"Matt Vaughn\"\n**********\nMatthew Vaughn\nvCard\nHTML\n**********\nMatt Vaughn\nvCard\nHTML\n*****-----\nGarry Vaughn\nvCard\nHTML\n*****-----\nPamela Vaughn\nvCard\nHTML\n*****-----\nMegan Vaughn\nvCard\nHTML\n*****-----\nJosh Vaughn\nvCard\nHTML\n*****-----\nAllison Vaughn\nvCard\nHTML\n*****-----\nCarlos O'Kelly's\nvCard\nHTML\n*****-----\nAllison Vaughn\nvCard\nHTML\n| Return Home |\nServed By: NewtonOS Personal Data Sharing 1.6",
+   "chars": 426
+  },
+  {
+   "file": "docs202/example/cardserv.html",
+   "kind": "html",
+   "text": "Welcome to Cardfile Server\nFrom this page you can search this Newton's database of names, addresses, phone numbers, and emails.\nIf your browser supports Versit vCards, you can import Contacts returned by your searches directly into your address book. Otherwise, you may display the Address Book entries in a browser window.\nSearch My Contacts Database:\n\nEnter Search Terms Separated By Spaces.\nExample: John Bucktown Deli\n\n|Return Home|\nServed By: NewtonOS Personal Data Sharing 1.6",
+   "chars": 482
+  },
+  {
+   "file": "docs202/example/dateserv.html",
+   "kind": "html",
+   "text": "Matthew Vaughn's Newton Calendar\nMain\nToday\nThis Week\nSearch By Date\nReturn Home\n\nWelcome to Datebook Server for the NewtonOS.\nPlease select one of the options provided above to get started.\nOption Guide\n\t•\tMain: This Page\n\t•\tToday: View Today's Calendar\n\t•\tThis Week: Overview of the Entire Week\n\t•\tSearch By Date: Return a Specific Range of Dates\n\t•\tReturn Home: Go to the Main Page",
+   "chars": 384
+  },
+  {
+   "file": "docs202/example/notesearch.html",
+   "kind": "html",
+   "text": "Results Of Your Search For\n\"Newton eMate Vaughn\"\n\n\t1\t********** I sure wish I had an Emate...\n\t2\t******---- Can I Pay You For NPDS?\n\t3\t***------- About Me\n\t4\t***------- About Personal Data Sharing\n\t5\t***------- What Do I Use To Develop NPDS?\n\t6\t***------- List\n\t7\t***------- An Offer You Can't Refuse...\n\t8\t***------- Test Post from MSIE 4.01\n| Return Home |\nServed By: NewtonOS Personal Data Sharing 1.6",
+   "chars": 404
+  },
+  {
+   "file": "docs202/example/noteserv.html",
+   "kind": "html",
+   "text": "NewtonOS Personal Data Sharing\nThis Newton Belongs To: Matthew Vaughn\n\nMy Email: mwvaugh@uiuc.edu\nPager:Web*Pager\nToday's Agenda:\n\nSat, Dec 26\n\nMeetings:\n\t•\nEvents:\n\t•\tAli: Day Shift\nTo Do:\n\t•\nBrowse The Rest of My Datebook\nHere's My Newton Notepad:\n\t•\tAbout Me\n\t•\tAbout Lightyear\n\t•\tAbout Personal Data Sharing\n\t•\tFavorite Links\n\t•\tCan I Pay You For NPDS?\n\t•\tWhat Do I Use To Develop NPDS?\n\t•\tList\n\t•\tNote: Sat 12/26\n\nAnd Here Are Notes Submitted Via the WWW:\n\t1\tI sure wish I had an Emate...\n\t2\tAn Offer You Can't Refuse...\n\t3\tTest Post from MSIE 4.01\n\nSubmit a Note Using: Whiteboard\nSearch My Notepad:\n\n\nSearch Through My Names File:\nEnter Search Terms Separated By Spaces.\nExample: John Bucktown Deli\n\n\nThis is Page # 42 served so far by this server.\nIt's 12/26/98 9:09 pm here in Decatur, IL\nInsult of the Minute: \"Thou artless, milk-livered codpiece\"",
+   "chars": 857
+  },
+  {
+   "file": "NotepadServer2.03.sit/Notepad Server 2.03/CompletionScript",
+   "kind": "text",
+   "text": "DefConst('kReturnCompScript,\nfunc()\nbegin\nreturn {\n_parent: nil,\nCompletionScript: func(inEp, inData, inErr)\nbegin\n\nlocal theOut:= GetRoot().|pHTML:MAVON|:fProcessInput(inData);\n\nlocal dataSize:= StrLen(theOut) + 1;\nlocal myHeader:=GetRoot().|nHTTPd:ALLPEN|:fMakeHTTPHeader(headerParams:={length: dataSize});\n\nif kdebugon then print(myHeader & theOut);\n\nlocal compScript:= func(inEp, inOpt, inErr)\n\tbegin\n\t\tinEp:Close();\n\tend;\n\nlocal oSpc:= {async: TRUE, CompletionScript: compScript};\n\ninEp:Output(myHeader & theOut & unicodeLF , nil, oSpc);\n\n//inEp:Close();\n\nend}\n\nend);",
+   "chars": 572
+  },
+  {
+   "file": "NotepadServer2.03.sit/Notepad Server 2.03/Constants",
+   "kind": "text",
+   "text": "/*\n © 1998-9 Matthew Vaughn\n All Rights Reserved.\n matvon@kagi.com\n\n This program is free software; you can redistribute it and/or\n modify it under the terms of the GNU General Public License\n as published by the Free Software Foundation; either\n version 2 of the License, or (at your option) any later\n version.\n\n This program is distributed in the hope that it will be useful,\n but WITHOUT ANY WARRANTY; without even the implied warranty of\n MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the\n GNU General Public License for more details.\n You should have received a copy of the GNU General Public\n License along with this program; if not, write to the Free\n Software Foundation, Inc., 675 Mass Ave, Cambridge, MA 02139,\n USA.\n\n*/\n\n// [PG] all html code goes downcase, since it will be faster, because of compression.\n// besides, we want to prepare to XML, don't we?\n// Some other HTML changes (including the table width bug), to be more XML firendly.\n\n//Date and time defs\nDefConst('kHour, 60);\nDefConst('kDay, (kHour * 24));\nDefConst('kWeek, (kDay * 7));\nDefConst('kDayMinusOne, 1439);\n\n//Error Messages\nDefConst('kNoteServError, \"<h1>Invalid Request or Result</h1>\");\nDefConst('kStoreError, \"<h1>Cannot Access That Store</h1>\");\nDefConst('kNoAccessError, \"<h1>You Are Not Authorized To Access This File Or The Server Has Been Instructed Not To Let You Have It.</h1>\");\nDefConst('kNotFoundError, \"<h1>The Attempt To Locate That File Has Failed</h1>\");\nDefConst('kNoTextError, \"<h1>Error: Posted Notes May Not Be Empty</h1>\");\n\nDefConst('kDummyBadPassword, \"<h1>Erm, Invalid Password Supplied</h1><p class=\\\"banner\\\">Hint: It's not my birthday or mother's name..</p>\");\n\n//Store Signature : Filename Delimiter\nDefConst('kStoreFileDelim, \"$\");\n\n//Here is the template for the Default index.html file\nDefConst('kNoteServDefault,\nfunc()\nbegin\nlocal theOut:= GetRoot().|nHTTPd:ALLPEN|:fMakeTemplateHead(\"NPDS Home\") &\n\"<p align=\\\"center\\\">\n<table border=\\\"0\\\" cellspacing=\\\"0\\\" cellpadding=\\\"4\\\">\n<tr><td class=\\\"hilite\\\" align=\\\"center\\\" colspan=\\\"2\\\">\n<h1>NewtonOS Personal Data Sharing</h1></td></tr>\n<tr><td valign=\\\"top\\\" width=\\\"50%\\\">\n<h2>This Newton Belongs To:</h2>\n<p><USR_NAME><br>Email: <EMAIL><br>Pager: <PAGER>\n<h2>Browse My <CALENDAR>.</h2>\n<h2>Search My Names Database:</h2><NAME_SEARCH></td>\n<td valign=\\\"top\\\" width=\\\"50%\\\">\n<h2>Notes in my Notepad:</h2><NOTE_LIST>\n<h2>Notes Posted Via the WWW:</h2><POST_LIST>\n<h2>Post a Note Using: <NOTE_POST></h2>\n<h2>Search My Notepad:</h2><NOTE_SEARCH></td></tr>\n</table>\n<p align=\\\"center\\\">This server is registered on this <TRAQ>\n<p align=\\\"center\\\">You're Reading Page #<COUNTER> Served By This Newton.\n<p align=\\\"center\\\">It's <TIME> Here in <USR_CITY>, <USR_REGION>.\n<p align=\\\"center\\\">MOTD: <MOTD>\" &\nGetRoot().|nHTTPd:ALLPEN|:fMakeTemplateFoot();\n\nreturn theOut;\nend);\n\n//The body of a client note posting form\nDefConst('kPostNote,\nfunc()\nreturn \"<h1>Posting To The Notepad</h1>\n<form action=\\\"/html/cltpst.ns\\\" method=\\\"get\\\">\n<table border=\\\"0\\\" cellspacing=\\\"0\\\">\n<tr><td colspan=\\\"2\\\">\nFill in the following fields and press Submit to post a note to this Newton's WWW folder.\n</td></tr><tr><td>\n<h2>Your Name:</h2>\n</td><td>\n<h2>Your E-mail:</h2>\n</td></tr><tr><td>\n<input type=\\\"text\\\" name=\\\"user\\\" value=\\\"\\\" size=\\\"15\\\">\n</td><td>\n<input type=\\\"text\\\" name=\\\"email\\\" value=\\\"\\\" size=\\\"25\\\">\n</td></tr><tr><td colspan=\\\"2\\\">\n<h2>The Title Of This Note:</h2>\n</td></tr><tr><td colspan=\\\"2\\\">\n<input type=\\\"text\\\" name=title value=\\\"\\\" size=48></p>\n</td></tr><tr><td colspan=\\\"2\\\">\n<h2>The Body of This Note:</h2>\n</td></tr><tr><td colspan=\\\"2\\\">\n<textarea name=\\\"text\\\" rows=\\\"24\\\" cols=\\\"48\\\"></textarea>\n</td></tr><tr><td colspan=\\\"2\\\">\n<input type=\\\"submit\\\" name=\\\"Submit\\\" value=\\\"Submit\\\"><input type=\\\"reset\\\" value=\\\"Reset\\\">\n</td></tr></table>\n</form><HOME></p>\";\n);\n\n//The body of an admin posting form\nDefConst('kAdminPost,\nfunc()\nreturn \"<h1>Posting To The Notepad</h1>\n<form ACTION=\\\"/html/admpst.ns\\\" method=\\\"get\\\">\n<table border=\\\"0\\\" cellspacing=\\\"0\\\">\n<tr><td>\nFill in these fields and enter your Administrator password to remotely create a note on your Newton</p>\n</td></tr><tr><td>\n<h2>Title of the New Note:</h2>\n</td></tr><tr><td>\n<input type=\\\"text\\\" name=\\\"title\\\" value=\\\"\\\" size=\\\"48\\\">\n</td></tr><tr><td>\n<h2>Text of the New Note:</h2>\n</td></tr><tr><td>\n<p><textarea name=\\\"text\\\" rows=\\\"24\\\" cols=\\\"48\\\"></textarea></p>\n</td></tr><tr><td>\n<h2>Folder to file it in:</h2>\n</td></tr><tr><td>\"\n& GetRoot().|pHTML:MAVON|:FoldersToForm()\n&\n\"</td></tr><tr><td>\n<b>Administrator Password:</b> <input name=\\\"pass\\\" type=\\\"password\\\">\n</td></tr><tr><td>\n<input type=submit name=\\\"Submit\\\" value=\\\"Submit\\\"><inout type=\\\"reset\\\" VALUE=\\\"Reset\\\">\n</td></tr></table>\n</p></form>\n<p><HOME></p>\";\n);\n\n//The search form\nDefConst('kReturnSearchForm,\nfunc()\nbegin\nreturn \"<form action=\\\"/html/search.ns\\\" method=\\\"get\\\">\n<p><input type=\\\"text\\\" name=\\\"s_words\\\" value=\\\"\\\" size=\\\"28\\\" maxlength=\\\"48\\\">\n<p><input type=\\\"submit\\\" name=\\\"Submit\\\" value=\\\"Search\\\"><input type=\\\"reset\\\" value=\\\"Reset\\\"></form>\";\nend);\n\n//Function that returns a post form for either admin or client\nDefConst('kPostDefault,\nfunc(postfn)\nbegin\n\tlocal theOut:=\"\";\n\n\tlocal headr:= GetRoot().|nHTTPD:ALLPEN|:fMakeTemplateHead(\"Submit a Note\");\n\t//Don't Cache the Post Form.  This prevents it from being reloaded on a \"Back\" command\n\theadr:= GetRoot().|nHTTPd:ALLPEN|:fNoCache(headr);\n\n\ttheOut:= headr\n\t\t& postfn\n\t\t& GetRoot().|nHTTPD:ALLPEN|:fMakeTemplateFoot();\n\treturn theOut;\nend);\n\n//Replies based on whether it was an admin or client posting\nDefConst('kBeenSent,\nfunc(theName, admin)\nbegin\nlocal theBod:= \"\";\n\nif not admin then\nbegin\n\ttheBod:= theName && \"Your Note Has Been Accepted. Thank You.\";\n\ttheTitle:= \"Success!\";\nend;\nelse\nbegin\n\ttheBod:= \"The note was successfully created.\";\n\ttheTitle:= \"Note Was Created\";\nend;\n\nlocal headr:= GetRoot().|nHTTPd:ALLPEN|:fMakeTemplateHead(theTitle);\n//headr:= GetRoot().|nHTTPd:ALLPEN|:fNoCache(headr);\n\nreturn headr\n\t\t& \"<h1>NPDS 2.0 Whiteboard</h1><p class=\\\"banner\\\">\"\n\t\t& theBod & \"</p><p><HOME></p>\"\n\t\t& GetRoot().|nHTTPd:ALLPEN|:fMakeTemplateFoot();\nend);",
+   "chars": 6178
+  },
+  {
+   "file": "NotepadServer2.03.sit/Notepad Server 2.03/Functions",
+   "kind": "text",
+   "text": "/*\n © 1998-9 Matthew Vaughn\n All Rights Reserved.\n matvon@kagi.com\n\n This program is free software; you can redistribute it and/or\n modify it under the terms of the GNU General Public License\n as published by the Free Software Foundation; either\n version 2 of the License, or (at your option) any later\n version.\n\n This program is distributed in the hope that it will be useful,\n but WITHOUT ANY WARRANTY; without even the implied warranty of\n MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the\n GNU General Public License for more details.\n You should have received a copy of the GNU General Public\n License along with this program; if not, write to the Free\n Software Foundation, Inc., 675 Mass Ave, Cambridge, MA 02139,\n USA.\n\n*/\n\n//Return the symbol with an error check to return Personal if can't find what's selected\nDefConst('kGetSymbol,\nfunc()\nbegin\n\tlocal folderSym:= GetSlot(GetAppPrefs(kAppSymbol,NIL), 'symb);\n\tif not folderSym then folderSym:= 'Personal;\n\treturn folderSym;\nend);\n\n//Builds HTML from a regular note\nDefConst('kTextNote, func(theData)\nbegin\nif kDebugOn then print(\"Building Page from Note Paras\");\n\nlocal genHTML, isHTML;\n\ntry\n\nforeach para in theData do\n\tbegin\n\t\tgenHTML:= genHTML & Clone(para.text);\n\tend;\n\nif GetRoot().|nHTTPd:ALLPEN|:fIsStrictHTML(genHTML) then isHTML:= TRUE;\n\nif not isHTML then genHTML:= GetRoot().|nHTTPd:ALLPEN|:fAddHyperlinks(genHTML);\n\ngenHTML:= GetRoot().|nHTTPd:ALLPEN|:fFormatOrCompress(genHTML, isHTML);\n\nonexception |evt.ex| do\n\tbegin\n\t\tgenHTML:= \"<EM>File Contains No Data.</EM>\";\n\tend;\n\nreturn genHTML;\nend);\n\n//Builds HTML from a List/Outline class note\nDefConst('kListNote,\nfunc(theData)\nbegin\nlocal theOut:= \"\";\nlocal tag:= \"UL\";\nlocal idt:= 0;\nlocal temptext:= \"\";\nlocal mtgisdone;\nlocal mtgclass:= \"CLASS = CHECKED\";\n\ntry\n\n//Make List\nforeach item in theData do\n\tbegin\n\tif item.level > idt then theOut:= theOut & \"<\" & tag & \">\";\n\tif item.level < idt then for lj:= 1 to (idt - item.level) do theOut:= theOut & \"</\" & tag & \">\";\n\n\t//Catch each topic and consider as a separate block of text for formatting\n\ttemptext:= GetRoot().|nHTTPd:ALLPEN|:fAddHyperlinks(item.text);\n\ttemptext:= GetRoot().|nHTTPd:ALLPEN|:fFormatOrCompress(temptext, NIL);\n\n\t//for checklists, get mtgdone slot and embolden accordingly\n\tif HasSlot(item, 'mtgdone) then\n\tbegin\n\t\tmtgisdone:= GetSlot(item, 'mtgdone);\n\t\tif not mtgisdone then mtgclass := \"CLASS = UNCHECKED\";\n\tend;\n\n\ttheOut:= theOut & \"<LI\" && mtgclass && \">\" & temptext;\n\tidt:= item.level;\n\tend;\n\n//Balance List Tags\nrepeat\n\ttheOut:= theOut & \"</\" & tag & \">\";\n\tidt:= idt - 1;\nuntil idt < 0;\n\nonexception |evt.ex| do\n\tbegin\n\t\ttheOut:= \"<I>Error Processing File</I>\";\n\tend;\n\nreturn theOut;\nend);\n\n// Wow. This function does not seem to be used anymore. Let's comment it to check.\n\n/*\n\nDefConst('kMakeNote,\nfunc(inData)\nbegin\nlocal findMoreFolders, findRegFolder, newNoteLabel;\n\n\ttry\n\n\tnewNoteLabel:= call kGetSymbol with ();\n\n\t//Pull data from inData's form frame\n\tlocal noteTitle, noteText, notePoster, notePEmail;\n\tif inData.form.title then noteTitle:= inData.form.title;\n\t\telse noteTitle:= \"Untitled Note\" && DateNTime(time());\n\n\tif inData.form.text then noteText:= inData.form.text;\n\tif inData.form.user then notePoster:= inData.form.user;\n\tif inData.form.email then notePEmail:= inData.form.email;\n\n\t//Clean up URL path %escapes\n\tnoteTitle:= GetRoot().|nHTTPd:ALLPEN|:fFilterPercentEscapesPlus(noteTitle);\n\tnoteText:= GetRoot().|nHTTPd:ALLPEN|:fFilterPercentEscapesPlus(noteText);\n\tnotePoster:= GetRoot().|nHTTPd:ALLPEN|:fFilterPercentEscapesPlus(notePoster);\n\tnotePEmail:= GetRoot().|nHTTPd:ALLPEN|:fFilterPercentEscapesPlus(notePEmail);\n\n\t//Add attribution line\n\tif notePoster then\n\t\tnoteText:= noteText & \"\\nPosted\" && DateNTime(Time()) && \"By\" && notePoster;\n\t\t// [PG]: what happens to html code in these notes?\n\t\tif notePEmail then\n\t\t\tnoteText := noteText && \"(\" & notePEmail & \")\";\n\telse\n\t\tnotePoster:= \"Mystery User\";\n\n\t//Let's make the note!\n\tlocal notes:= GetRoot().paperroll;\n\tlocal theNote:= notes:MakeTextNote (\"\", nil);\n\n\ttheNote.title:= noteTitle;\n\ttheNote.labels:= newNoteLabel;\n\ttheNote.class:= 'paperroll;\n\n\ttheNote.creator:= kAppSymbol;\n\n\ttheNote.data:= [{viewStationery:'para,\n\tviewBounds: {top:0, left: 0, right: 240, bottom: 240},\n\ttext: noteText}];\n\n\ttheNote.data[0].styles:= [StrLen(theNote.data[0].text), 10240];\n\tnotes:NewNote(theNote, true, nil);\n\n\treturn call kBeenSent with (notePoster, NIL);\n\tonexception |evt.ex| do\n\t\tbegin\n\t\t\treturn kNoteServError;\n\t\tend;\n\nend\n);\n\n*/\n\n//Encodes a Note Reference as a NPDS filename embedded in an anchor tag\nDefConst('kMakeLink,\nfunc(noteref)\nbegin\n\tlocal title, filename;\n\n\ttitle:= GetSlot(noteref, 'title);\n\tif not Strfilled(title) then\n\t\ttitle:= \"Note:\" && ShortDate(noteref.timestamp);\n\n\tfilename:= NumberStr(EntryStore(noteref).signature) & kStoreFileDelim & NumberStr(noteref._uniqueID) & \".nsd\";\n\n\treturn \"<a href=\\\"/html/\" & filename & \"\\\">\" & title & \"</a>\";\n\nend);\n\n\n//Array of notes => HTML List\nDefConst('kArrayToUnorderedList,\nfunc(inArray)\nbegin\n\tlocal list:= \"<ul>\";\n\n\tforeach item in inArray do\n\tbegin\n\t\tlist:= StrConcat(list, \"<li>\" & call kMakeLink with (item));\n\t\tEntryUndoChanges(item);\n\tend;\n\n\tlist:= StrConcat(list, \"</ul>\");\n\n\treturn list;\nend);\n\n//Array of Notes => HTML Table\nDefConst('kArrayToTable,\nfunc(inArray)\nbegin\n\tlocal table:= \"<table border=\\\"1\\\" cellpadding=\\\"4\\\"><tr class=\\\"hilite\\\"><th>Title</th><th>Created</th><th>Modifed</th><th>Size</th></tr>\";\n\n\tforeach item in inArray do\n\tbegin\n\t\ttable:= StrConcat(table, \"<tr><td>\" & call kMakeLink with (item) & \"</td><td>\" & ShortDate(item.timestamp) & \"</td><td>\");\n\t\ttable:= StrConcat(table, ShortDate(item._modtime) & \"</td><td>\" & NumberStr(EntryTextSize(item)) & \"</td></tr>\");\n\n\t\tEntryUndoChanges(item);\n\tend;\n\n\ttable:= StrConcat(table, \"</table>\");\n\n\treturn table;\n\nend);",
+   "chars": 5837
+  },
+  {
+   "file": "NotepadServer2.03.sit/Notepad Server 2.03/Install:Remove NoteServ",
+   "kind": "text",
+   "text": "/*\n © 1998-9 Matthew Vaughn\n All Rights Reserved.\n matvon@kagi.com\n\n This program is free software; you can redistribute it and/or\n modify it under the terms of the GNU General Public License\n as published by the Free Software Foundation; either\n version 2 of the License, or (at your option) any later\n version.\n\n This program is distributed in the hope that it will be useful,\n but WITHOUT ANY WARRANTY; without even the implied warranty of\n MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the\n GNU General Public License for more details.\n You should have received a copy of the GNU General Public\n License along with this program; if not, write to the Free\n Software Foundation, Inc., 675 Mass Ave, Cambridge, MA 02139,\n USA.\n\n*/\n\nSetPartFrameSlot('labels, '_extensions);\n\nInstallScript:=func(partFrame)\nbegin\n\nIf HasSlot(GetRoot(), '|nHTTPd:ALLPEN|) then\nbegin\nlocal kVers:= 2.01;\nlocal dFrame:={ssi_tag: \"<NOTEPAD>\",\n\t\t\t\tlink_text: \"Newton Notepad\",\n\t\t\t\tversion: kVers,\n\t\t\t\texpire: 5040,\n\t\t\t\tsymb: 'personal,\n\t\t\t\tcache: TRUE,\n\t\t\t\tsys_index: \"\",\n\t\t\t\tusecache: TRUE,\n\t\t\t\tinst:time()};\nlocal initPrefs:= GetRoot().|nHTTPd:ALLPEN|:fVerifyPluginPrefs(kAppSymbol, dFrame);\nend;\nelse\nGetRoot():Notify(3, kAppName, \"I can't find the package 'nHTTPd' which is required for my installation.\");\n\n//register with NPDS' Dynamic Translator Registry\nlocal pref:= GetAppPrefs('|NPDS:MAVON|, {registry:[]});\nlocal entry:= {symb: kAppSymbol, active: TRUE};\n\nif not LSearch(pref.registry, kAppSymbol, 0, '|=|, 'symb) then\nbegin\n\tAddArraySlot(pref.registry, entry);\n\tEntryChange(pref);\n\tpref:= NIL;\nend;\n\nIf HasSlot(GetRoot(), '|nHTTPd:ALLPEN|) then\n\tif GetSlot(GetRoot().|nHTTPd:ALLPEN|, 'viewCObject) then\n\tbegin\n\tAddDelayedSend(GetRoot().|nHTTPD:ALLPEN|, 'SendActivate, NIL, 5000);\n\tend;\n\nif kDebugOn then print(kAppName && \"was installed.\");\n\nend;\n\n\nRemoveScript:=func(partFrame)\nbegin\n\n\t//Remove Entry from Registry soup?\n\tlocal pref:= GetAppPrefs('|NPDS:MAVON|, {registry:[]});\n\tslot:= LSearch(pref.registry, kAppSymbol, 0, '|=|, 'symb);\n\tif slot then ArrayRemoveCount(pref.registry, slot, 1);\n\tEntryChange(pref);\n\n  \tif HasSlot(GetRoot(),'|nHTTPd:ALLPEN|) and GetRoot().|nHTTPd:ALLPEN|.fTranslatorRegistry then\n \tbegin\n\n \t/*It's important to unregister or nHTTPd will throw up all over when someone tries to access\n \t\ta non-existent plugin!\n \t*/\n \t\tGetRoot().|nHTTPd:ALLPEN|:UnRegTranslators(kAppSymbol);\n \tend\n end;",
+   "chars": 2418
+  },
+  {
+   "file": "NotepadServer2.03.sit/Notepad Server 2.03/InsultGen.txt",
+   "kind": "text",
+   "text": "/*\n © 1998-9 Matthew Vaughn\n All Rights Reserved.\n matvon@kagi.com\n\n This program is free software; you can redistribute it and/or\n modify it under the terms of the GNU General Public License\n as published by the Free Software Foundation; either\n version 2 of the License, or (at your option) any later\n version.\n\n This program is distributed in the hope that it will be useful,\n but WITHOUT ANY WARRANTY; without even the implied warranty of\n MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the\n GNU General Public License for more details.\n You should have received a copy of the GNU General Public\n License along with this program; if not, write to the Free\n Software Foundation, Inc., 675 Mass Ave, Cambridge, MA 02139,\n USA.\n\n*/\n\nDefConst('kAdj, [\n\"artless\",\n\"bawdy\",\n\"beslubbering\",\n\"bootless\",\n\"churlish\",\n\"cockered\",\n\"clouted\",\n\"craven\",\n\"currish\",\n\"dankish\",\n\"dissembling\",\n\"droning\",\n\"errant\",\n\"fawning\",\n\"fobbing\",\n\"froward\",\n\"frothy\",\n\"gleeking\",\n\"goatish\",\n\"gorbellied\",\n\"impertinent\",\n\"infectious\",\n\"jarring\",\n\"loggerheaded\",\n\"lumpish\",\n\"mammering\",\n\"mangled\",\n\"mewling\",\n\"paunchy\",\n\"pribbling\",\n\"puking\",\n\"puny\",\n\"qualling\",\n\"rank\",\n\"reeky\",\n\"roguish\",\n\"ruttish\",\n\"saucy\",\n\"spleeny\",\n\"spongy\",\n\"surly\",\n\"tottering\",\n\"unmuzzled\",\n\"vain\",\n\"venomed\",\n\"villainous\",\n\"warped\",\n\"wayward\",\n\"weedy\",\n\"yeasty\",\n]);\n\nDefConst('kDash, [\n\"base-court\",\n\"bat-fowling\",\n\"beef-witted\",\n\"beetle-headed\",\n\"boil-brained\",\n\"clapper-clawed\",\n\"clay-brained\",\n\"common-kissing\",\n\"crook-pated\",\n\"dismal-dreaming\",\n\"dizzy-eyed\",\n\"doghearted\",\n\"dread-bolted\",\n\"earth-vexing\",\n\"elf-skinned\",\n\"fat-kidneyed\",\n\"fen-sucked\",\n\"flap-mouthed\",\n\"fly-bitten\",\n\"folly-fallen\",\n\"fool-born\",\n\"full-gorged\",\n\"guts-griping\",\n\"half-faced\",\n\"hasty-witted\",\n\"hedge-born\",\n\"hell-hated\",\n\"idle-headed\",\n\"ill-breeding\",\n\"ill-nurtured\",\n\"knotty-pated\",\n\"milk-livered\",\n\"motley-minded\",\n\"onion-eyed\",\n\"plume-plucked\",\n\"pottle-deep\",\n\"pox-marked\",\n\"reeling-ripe\",\n\"rough-hewn\",\n\"rude-growing\",\n\"rump-fed\",\n\"shard-borne\",\n\"sheep-biting\",\n\"spur-galled\",\n\"swag-bellied\",\n\"tardy-gaited\",\n\"tickle-brained\",\n\"toad-spotted\",\n\"unchin-snouted\",\n\"weather-bitten\",\n]);\n\nDefConst('kNoun, [\n\"apple-john\",\n\"baggage\",\n\"barnacle\",\n\"bladder\",\n\"boar-pig\",\n\"bugbear\",\n\"bum-bailey\",\n\"canker-blossom\",\n\"clack-dish\",\n\"clotpole\",\n\"coxcomb\",\n\"codpiece\",\n\"death-token\",\n\"dewberry\",\n\"flap-dragon\",\n\"flax-wench\",\n\"flirt-gill\",\n\"foot-licker\",\n\"fustilarian\",\n\"giglet\",\n\"gudgeon\",\n\"haggard\",\n\"harpy\",\n\"hedge-pig\",\n\"horn-beast\",\n\"hugger-mugger\",\n\"joithead\",\n\"lewdster\",\n\"lout\",\n\"maggot-pie\",\n\"malt-worm\",\n\"mammet\",\n\"measle\",\n\"minnow\",\n\"miscreant\",\n\"moldwarp\",\n\"mumble-news\",\n\"nut-hook\",\n\"pigeon-egg\",\n\"pignut\",\n\"puttock\",\n\"pumpion\",\n\"ratsbane\",\n\"scut\",\n\"skainsmate\",\n\"strumpet\",\n\"varlot\",\n\"vassal\",\n\"whey-face\",\n\"wagtail\",\n]);\n\n\nDefConst('kInsultMe, func()\nbegin\nlocal theInsult:= \"Thou\" && kAdj[Random(0, (Length(kAdj)-1))] & \",\" &&\nkDash[Random(0, (Length(kDash)-1))] &&\nkNoun[Random(0, (Length(kNoun)-1))];\nreturn theInsult;\nend);",
+   "chars": 2976
+  },
+  {
+   "file": "NPDSTraqClient2.02.sit/NPDSTraq Client 2.02/Install:Remove",
+   "kind": "text",
+   "text": "DefConst('kVers, 2.02);\n\nInstallScript:=func(partFrame)\nbegin\n\nIf HasSlot(GetRoot(), '|nHTTPd:ALLPEN|) then\nbegin\nlocal dFrame:={ssi_tag: \"<TRAQ>\",\n\t\t\t\tlink_text: \"NPDS Tracker\",\n\t\t\t\tversion: kVers,\n\t\t\t\tinst: time(),\n\t\t\t\tserver: \"130.126.50.66\",\n\t\t\t\tdescrip: GetUserConfig('name) & \"'s Newton\",\n\t\t\t\tport: 2110,\n\t\t\t\tsport: 80,\n\t\t\t\tpath: \"tracker.cgi\",\n// [PG] Default is to use granted IP.\n\t\t\t\tIP: \"<Ask nHTTPd>\"};\n\n//AddMemoryItemUnique('|server:Traq:MAVON|, dFrame.server, func(str1, str2) return StrEqual(str1, str2));\n\nlocal initPrefs:= GetRoot().|nHTTPd:ALLPEN|:fVerifyPluginPrefs(kAppSymbol, dFrame);\nend;\nelse\nGetRoot():Notify(3, kAppName, \"I can't find the package 'nHTTPd' which is required for my installation.\");\n\n\nlocal pref:= GetAppPrefs('|NPDS:MAVON|, {registry:[]});\nlocal entry:= {symb: kAppSymbol, active: TRUE};\n\nif not LSearch(pref.registry, kAppSymbol, 0, '|=|, 'symb) then\nbegin\n\tAddArraySlot(pref.registry, entry);\n\tEntryChange(pref);\nend;\n\nIf HasSlot(GetRoot(), '|nHTTPd:ALLPEN|) then\n\tif GetSlot(GetRoot().|nHTTPd:ALLPEN|, 'viewCObject) then\n\tbegin\n\t\tAddDelayedSend(GetRoot().|nHTTPD:ALLPEN|, 'SendActivate, NIL, 5000);\n\tend;\n\nend;\n\nDeletionScript:=func()\nbegin\n\nGetMemorySlot('|server:Traq:MAVON|, 'remove);\nGetMemorySlot('|IP:Traq:MAVON|, 'remove);\t// [PG] add the IP pref.\nGetMemorySlot('|port:Traq:MAVON|, 'remove);\nGetMemorySlot('|sport:Traq:MAVON|, 'remove);\nGetMemorySlot('|path:Traq:MAVON|, 'remove);\n\nend;\n\nRemoveScript:=func(partFrame)\nbegin\n\t//Remove Entry from Registry soup?\n\tlocal pref:= GetAppPrefs('|NPDS:MAVON|, {registry:[]});\n\tslot:= LSearch(pref.registry, kAppSymbol, 0, '|=|, 'symb);\n\tif slot then ArrayRemoveCount(pref.registry, slot, 1);\n\tEntryChange(pref);\n\n  \tif HasSlot(GetRoot(),'|nHTTPd:ALLPEN|) and GetRoot().|nHTTPd:ALLPEN|.fTranslatorRegistry then\n \tbegin\n\n \t/*It's important to unregister or nHTTPd will throw up all over when someone tries to access\n \t\ta non-existent plugin!\n \t*/\n \t\tGetRoot().|nHTTPd:ALLPEN|:UnRegTranslators(kAppSymbol);\n \tend\n end;",
+   "chars": 2007
+  },
+  {
+   "file": "NPDSTraqClient2.02.sit/NPDSTraq Client 2.02/kReturnCompScript",
+   "kind": "text",
+   "text": "DefConst('kReturnCompScript,\nfunc()\nbegin\nreturn {\n_parent: nil,\nCompletionScript: func(inEp, inData, inErr)\nbegin\n\nlocal theOut;\ntheOut:= GetRoot().|Traq:MAVON|:fProcessinput(inData);\n\nlocal myHeader:=GetRoot().|nHTTPd:ALLPEN|:fMakeHTTPHeader(theOut.header);\n\nlocal compScript:= func(inEp, inOpt, inErr)\n\tbegin\n\t\tinEp:Close();\n\tend;\n\nlocal oSpc:= {async: TRUE, CompletionScript: compScript};\ninEp:Output(myHeader & theOut.text & unicodeLF , nil, oSpc);\nend,\n \t\t\t}\n\nend);\n\nDefConst('kCompareScript,\nfunc(str1, str2)\n\treturn StrEqual(str1, str2));",
+   "chars": 546
+  }
+ ],
+ "images": [
+  {
+   "file": "docs202/images/dogbert.gif",
+   "src": "media/9104865b3842/dogbert.gif"
+  },
+  {
+   "file": "docs202/images/english.gif",
+   "src": "media/ea589f2d5c80/english.gif"
+  },
+  {
+   "file": "docs202/images/german.gif",
+   "src": "media/4b8cdd097d23/german.gif"
+  },
+  {
+   "file": "docs202/images/messagepad2000_icon.gif",
+   "src": "media/54c51b0beec8/messagepad2000_icon.gif"
+  },
+  {
+   "file": "docs202/images/newtonos.gif",
+   "src": "media/e5c81a11f34e/newtonos.gif"
+  },
+  {
+   "file": "docs202/images/npdslogo.jpg",
+   "src": "media/a4fca6ef0559/npdslogo.jpg"
+  },
+  {
+   "file": "docs202/images/sdiff2.gif",
+   "src": "media/6220045b9b29/sdiff2.gif"
+  },
+  {
+   "file": "docs202/images/sdifftext.gif",
+   "src": "media/73af56488527/sdifftext.gif"
+  },
+  {
+   "file": "docs202/images/sdifsml.gif",
+   "src": "media/dc141d0b9192/sdifsml.gif"
+  },
+  {
+   "file": "docs202/images/shots/EditorIcon.GIF",
+   "src": "media/82a80d175e52/EditorIcon.GIF"
+  },
+  {
+   "file": "docs202/images/shots/cacheman.gif",
+   "src": "media/7a3f20910989/cacheman.gif"
+  },
+  {
+   "file": "docs202/images/shots/cardserv.gif",
+   "src": "media/763a06179b3b/cardserv.gif"
+  },
+  {
+   "file": "docs202/images/shots/connected.GIF",
+   "src": "media/ef1c3398f6c5/connected.GIF"
+  },
+  {
+   "file": "docs202/images/shots/dateserv.gif",
+   "src": "media/f1557969dc1a/dateserv.gif"
+  },
+  {
+   "file": "docs202/images/shots/editor.gif",
+   "src": "media/27e96043af6a/editor.gif"
+  },
+  {
+   "file": "docs202/images/shots/gif1.gif",
+   "src": "media/7b7671afaa19/gif1.gif"
+  },
+  {
+   "file": "docs202/images/shots/gif2.gif",
+   "src": "media/b9c5e04aa1d9/gif2.gif"
+  },
+  {
+   "file": "docs202/images/shots/gif3.gif",
+   "src": "media/d27f4abdc27d/gif3.gif"
+  },
+  {
+   "file": "docs202/images/shots/gif4.gif",
+   "src": "media/7ea8698d5208/gif4.gif"
+  },
+  {
+   "file": "docs202/images/shots/gifmkr.gif",
+   "src": "media/25ed7dd68e69/gifmkr.gif"
+  },
+  {
+   "file": "docs202/images/shots/grabr.gif",
+   "src": "media/5ed9db0072a7/grabr.gif"
+  },
+  {
+   "file": "docs202/images/shots/newconfig.GIF",
+   "src": "media/c583a974ce8d/newconfig.GIF"
+  },
+  {
+   "file": "docs202/images/shots/newpager.gif",
+   "src": "media/a871306c8f03/newpager.gif"
+  },
+  {
+   "file": "docs202/images/shots/newtbutt.gif",
+   "src": "media/8fc64fa25fd0/newtbutt.gif"
+  },
+  {
+   "file": "docs202/images/shots/nhttpd.gif",
+   "src": "media/fa0600d5e4a3/nhttpd.gif"
+  },
+  {
+   "file": "docs202/images/shots/nhttpd2.gif",
+   "src": "media/5568c577ccd0/nhttpd2.gif"
+  },
+  {
+   "file": "docs202/images/shots/noteserv.gif",
+   "src": "media/bff886592a65/noteserv.gif"
+  },
+  {
+   "file": "docs202/images/shots/pager.gif",
+   "src": "media/86f534af352f/pager.gif"
+  },
+  {
+   "file": "docs202/images/shots/pager2.gif",
+   "src": "media/9404c915db43/pager2.gif"
+  },
+  {
+   "file": "docs202/images/shots/setup.gif",
+   "src": "media/c7aa00c17eb9/setup.gif"
+  },
+  {
+   "file": "docs202/images/shots/setup2.gif",
+   "src": "media/2fbc4dc81296/setup2.gif"
+  },
+  {
+   "file": "docs202/images/shots/tracked.gif",
+   "src": "media/b16c1fd7f654/tracked.gif"
+  },
+  {
+   "file": "docs202/images/shots/tracker.gif",
+   "src": "media/8d488bb777d1/tracker.gif"
+  },
+  {
+   "file": "docs202/images/shots/tracker2.gif",
+   "src": "media/5e825b528bc3/tracker2.gif"
+  },
+  {
+   "file": "docs202/images/shots/wiper.gif",
+   "src": "media/6541cf7eef0c/wiper.gif"
+  }
+ ],
+ "files": [
+  {
+   "file": "NPDSTraqClient2.02.sit",
+   "size": 54560,
+   "role": "archive",
+   "download": "unna/internet/servers/npds202pc/NPDSTraqClient2.02.sit"
+  },
+  {
+   "file": "NotepadServer2.03.sit",
+   "size": 34485,
+   "role": "archive",
+   "download": "unna/internet/servers/npds202pc/NotepadServer2.03.sit"
+  },
+  {
+   "file": "NPDSTraqClient2.02.sit/NPDSTraq Client 2.02/Main.t",
+   "size": 23291,
+   "role": "other"
+  },
+  {
+   "file": "NPDSTraqClient2.02.sit/NPDSTraq Client 2.02/TrackMe",
+   "size": 2394,
+   "role": "other"
+  },
+  {
+   "file": "NPDSTraqClient2.02.sit/NPDSTraq Client 2.02/Thumb.rsrc",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "NPDSTraqClient2.02.sit/NPDSTraq Client 2.02/Install:Remove",
+   "size": 2025,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "NPDSTraqClient2.02.sit/NPDSTraq Client 2.02/Icon\r",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "NPDSTraqClient2.02.sit/NPDSTraq Client 2.02/Read Me",
+   "size": 838,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "NPDSTraqClient2.02.sit/NPDSTraq Client 2.02/protoEvent",
+   "size": 1647,
+   "role": "other"
+  },
+  {
+   "file": "NPDSTraqClient2.02.sit/NPDSTraq Client 2.02/ThumbFSM",
+   "size": 48589,
+   "role": "other"
+  },
+  {
+   "file": "NPDSTraqClient2.02.sit/NPDSTraq Client 2.02/ThumbResults.t",
+   "size": 1439,
+   "role": "other"
+  },
+  {
+   "file": "NPDSTraqClient2.02.sit/NPDSTraq Client 2.02/kReturnCompScript",
+   "size": 546,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "NPDSTraqClient2.02.sit/NPDSTraq Client 2.02/TrackMe.pkg",
+   "size": 67604,
+   "role": "package",
+   "download": "unpacked/b7b84cb0d432/TrackMe.pkg"
+  },
+  {
+   "file": "NPDSTraqClient2.02.sit/NPDSTraq Client 2.02/protoState",
+   "size": 1651,
+   "role": "other"
+  },
+  {
+   "file": "NPDSTraqClient2.02.sit/NPDSTraq Client 2.02/protoFSM",
+   "size": 45956,
+   "role": "other"
+  },
+  {
+   "file": "NotepadServer2.03.sit/Notepad Server 2.03/InsultGen.txt",
+   "size": 2987,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "NotepadServer2.03.sit/Notepad Server 2.03/Main Layout",
+   "size": 45777,
+   "role": "other"
+  },
+  {
+   "file": "NotepadServer2.03.sit/Notepad Server 2.03/Icon\r",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "NotepadServer2.03.sit/Notepad Server 2.03/Resources.rsrc",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "NotepadServer2.03.sit/Notepad Server 2.03/Constants",
+   "size": 6197,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "NotepadServer2.03.sit/Notepad Server 2.03/Read Me",
+   "size": 488,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "NotepadServer2.03.sit/Notepad Server 2.03/NoteServ.pkg",
+   "size": 36056,
+   "role": "package",
+   "download": "unpacked/7873b4f1d354/NoteServ.pkg"
+  },
+  {
+   "file": "NotepadServer2.03.sit/Notepad Server 2.03/Functions",
+   "size": 5876,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "NotepadServer2.03.sit/Notepad Server 2.03/Install:Remove NoteServ",
+   "size": 2442,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "NotepadServer2.03.sit/Notepad Server 2.03/CompletionScript",
+   "size": 575,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "NotepadServer2.03.sit/Notepad Server 2.03/NoteServ",
+   "size": 1834,
+   "role": "other"
+  },
+  {
+   "file": "readme.html",
+   "size": 2071,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/internet/servers/npds202pc/readme.html"
+  },
+  {
+   "file": "XtraStuf.mac/Icon",
+   "size": 3709,
+   "role": "other",
+   "download": "unna/internet/servers/npds202pc/XtraStuf.mac/Icon"
+  },
+  {
+   "file": "docs202/english/advanced.html",
+   "size": 11880,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/internet/servers/npds202pc/docs202/english/advanced.html"
+  },
+  {
+   "file": "docs202/english/anhttpd.html",
+   "size": 8649,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/internet/servers/npds202pc/docs202/english/anhttpd.html"
+  },
+  {
+   "file": "docs202/english/banner.html",
+   "size": 343,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/internet/servers/npds202pc/docs202/english/banner.html"
+  },
+  {
+   "file": "docs202/english/basic.html",
+   "size": 10155,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/internet/servers/npds202pc/docs202/english/basic.html"
+  },
+  {
+   "file": "docs202/english/cardserver.html",
+   "size": 3139,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/internet/servers/npds202pc/docs202/english/cardserver.html"
+  },
+  {
+   "file": "docs202/english/contact.html",
+   "size": 556,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/internet/servers/npds202pc/docs202/english/contact.html"
+  },
+  {
+   "file": "docs202/english/credits.html",
+   "size": 1105,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/internet/servers/npds202pc/docs202/english/credits.html"
+  },
+  {
+   "file": "docs202/english/dateserver.html",
+   "size": 5331,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/internet/servers/npds202pc/docs202/english/dateserver.html"
+  },
+  {
+   "file": "docs202/english/default2.html",
+   "size": 3619,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/internet/servers/npds202pc/docs202/english/default2.html"
+  },
+  {
+   "file": "docs202/english/donation.html",
+   "size": 2332,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/internet/servers/npds202pc/docs202/english/donation.html"
+  },
+  {
+   "file": "docs202/english/gifmake.html",
+   "size": 2133,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/internet/servers/npds202pc/docs202/english/gifmake.html"
+  },
+  {
+   "file": "docs202/english/history.html",
+   "size": 1547,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/internet/servers/npds202pc/docs202/english/history.html"
+  },
+  {
+   "file": "docs202/english/index.html",
+   "size": 731,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/internet/servers/npds202pc/docs202/english/index.html"
+  },
+  {
+   "file": "docs202/english/introduce.html",
+   "size": 2851,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/internet/servers/npds202pc/docs202/english/introduce.html"
+  },
+  {
+   "file": "docs202/english/legal.html",
+   "size": 1867,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/internet/servers/npds202pc/docs202/english/legal.html"
+  },
+  {
+   "file": "docs202/english/manual.html",
+   "size": 83748,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/internet/servers/npds202pc/docs202/english/manual.html"
+  },
+  {
+   "file": "docs202/english/naming.html",
+   "size": 1594,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/internet/servers/npds202pc/docs202/english/naming.html"
+  },
+  {
+   "file": "docs202/english/new.html",
+   "size": 3207,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/internet/servers/npds202pc/docs202/english/new.html"
+  },
+  {
+   "file": "docs202/english/noteserv.html",
+   "size": 4560,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/internet/servers/npds202pc/docs202/english/noteserv.html"
+  },
+  {
+   "file": "docs202/english/register.html",
+   "size": 3023,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/internet/servers/npds202pc/docs202/english/register.html"
+  },
+  {
+   "file": "docs202/english/scripting.html",
+   "size": 12786,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/internet/servers/npds202pc/docs202/english/scripting.html"
+  },
+  {
+   "file": "docs202/english/stylesheet.html",
+   "size": 5142,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/internet/servers/npds202pc/docs202/english/stylesheet.html"
+  },
+  {
+   "file": "docs202/english/toc.html",
+   "size": 4280,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/internet/servers/npds202pc/docs202/english/toc.html"
+  },
+  {
+   "file": "docs202/english/tracker.html",
+   "size": 6036,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/internet/servers/npds202pc/docs202/english/tracker.html"
+  },
+  {
+   "file": "docs202/english/troubleshooting.html",
+   "size": 1886,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/internet/servers/npds202pc/docs202/english/troubleshooting.html"
+  },
+  {
+   "file": "docs202/english/webpager.html",
+   "size": 2048,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/internet/servers/npds202pc/docs202/english/webpager.html"
+  },
+  {
+   "file": "docs202/example/cardsearch.html",
+   "size": 2442,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/internet/servers/npds202pc/docs202/example/cardsearch.html"
+  },
+  {
+   "file": "docs202/example/cardserv.html",
+   "size": 1302,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/internet/servers/npds202pc/docs202/example/cardserv.html"
+  },
+  {
+   "file": "docs202/example/dateserv.html",
+   "size": 1213,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/internet/servers/npds202pc/docs202/example/dateserv.html"
+  },
+  {
+   "file": "docs202/example/notesearch.html",
+   "size": 1517,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/internet/servers/npds202pc/docs202/example/notesearch.html"
+  },
+  {
+   "file": "docs202/example/noteserv.html",
+   "size": 2319,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/internet/servers/npds202pc/docs202/example/noteserv.html"
+  },
+  {
+   "file": "docs202/images/dogbert.gif",
+   "size": 2237,
+   "role": "image",
+   "src": "media/9104865b3842/dogbert.gif",
+   "download": "unna/internet/servers/npds202pc/docs202/images/dogbert.gif"
+  },
+  {
+   "file": "docs202/images/english.gif",
+   "size": 883,
+   "role": "image",
+   "src": "media/ea589f2d5c80/english.gif",
+   "download": "unna/internet/servers/npds202pc/docs202/images/english.gif"
+  },
+  {
+   "file": "docs202/images/german.gif",
+   "size": 881,
+   "role": "image",
+   "src": "media/4b8cdd097d23/german.gif",
+   "download": "unna/internet/servers/npds202pc/docs202/images/german.gif"
+  },
+  {
+   "file": "docs202/images/messagepad2000_icon.gif",
+   "size": 407,
+   "role": "image",
+   "src": "media/54c51b0beec8/messagepad2000_icon.gif",
+   "download": "unna/internet/servers/npds202pc/docs202/images/messagepad2000_icon.gif"
+  },
+  {
+   "file": "docs202/images/newtonos.gif",
+   "size": 1724,
+   "role": "image",
+   "src": "media/e5c81a11f34e/newtonos.gif",
+   "download": "unna/internet/servers/npds202pc/docs202/images/newtonos.gif"
+  },
+  {
+   "file": "docs202/images/npdslogo.jpg",
+   "size": 5843,
+   "role": "image",
+   "src": "media/a4fca6ef0559/npdslogo.jpg",
+   "download": "unna/internet/servers/npds202pc/docs202/images/npdslogo.jpg"
+  },
+  {
+   "file": "docs202/images/sdiff2.gif",
+   "size": 3135,
+   "role": "image",
+   "src": "media/6220045b9b29/sdiff2.gif",
+   "download": "unna/internet/servers/npds202pc/docs202/images/sdiff2.gif"
+  },
+  {
+   "file": "docs202/images/sdifftext.gif",
+   "size": 1468,
+   "role": "image",
+   "src": "media/73af56488527/sdifftext.gif",
+   "download": "unna/internet/servers/npds202pc/docs202/images/sdifftext.gif"
+  },
+  {
+   "file": "docs202/images/sdifsml.gif",
+   "size": 2719,
+   "role": "image",
+   "src": "media/dc141d0b9192/sdifsml.gif",
+   "download": "unna/internet/servers/npds202pc/docs202/images/sdifsml.gif"
+  },
+  {
+   "file": "docs202/images/shots/EditorIcon.GIF",
+   "size": 554,
+   "role": "image",
+   "src": "media/82a80d175e52/EditorIcon.GIF",
+   "download": "unna/internet/servers/npds202pc/docs202/images/shots/EditorIcon.GIF"
+  },
+  {
+   "file": "docs202/images/shots/cacheman.gif",
+   "size": 1969,
+   "role": "image",
+   "src": "media/7a3f20910989/cacheman.gif",
+   "download": "unna/internet/servers/npds202pc/docs202/images/shots/cacheman.gif"
+  },
+  {
+   "file": "docs202/images/shots/cardserv.gif",
+   "size": 463,
+   "role": "image",
+   "src": "media/763a06179b3b/cardserv.gif",
+   "download": "unna/internet/servers/npds202pc/docs202/images/shots/cardserv.gif"
+  },
+  {
+   "file": "docs202/images/shots/connected.GIF",
+   "size": 155,
+   "role": "image",
+   "src": "media/ef1c3398f6c5/connected.GIF",
+   "download": "unna/internet/servers/npds202pc/docs202/images/shots/connected.GIF"
+  },
+  {
+   "file": "docs202/images/shots/dateserv.gif",
+   "size": 602,
+   "role": "image",
+   "src": "media/f1557969dc1a/dateserv.gif",
+   "download": "unna/internet/servers/npds202pc/docs202/images/shots/dateserv.gif"
+  },
+  {
+   "file": "docs202/images/shots/editor.gif",
+   "size": 3024,
+   "role": "image",
+   "src": "media/27e96043af6a/editor.gif",
+   "download": "unna/internet/servers/npds202pc/docs202/images/shots/editor.gif"
+  },
+  {
+   "file": "docs202/images/shots/gif1.gif",
+   "size": 1945,
+   "role": "image",
+   "src": "media/7b7671afaa19/gif1.gif",
+   "download": "unna/internet/servers/npds202pc/docs202/images/shots/gif1.gif"
+  },
+  {
+   "file": "docs202/images/shots/gif2.gif",
+   "size": 2018,
+   "role": "image",
+   "src": "media/b9c5e04aa1d9/gif2.gif",
+   "download": "unna/internet/servers/npds202pc/docs202/images/shots/gif2.gif"
+  },
+  {
+   "file": "docs202/images/shots/gif3.gif",
+   "size": 2216,
+   "role": "image",
+   "src": "media/d27f4abdc27d/gif3.gif",
+   "download": "unna/internet/servers/npds202pc/docs202/images/shots/gif3.gif"
+  },
+  {
+   "file": "docs202/images/shots/gif4.gif",
+   "size": 2576,
+   "role": "image",
+   "src": "media/7ea8698d5208/gif4.gif",
+   "download": "unna/internet/servers/npds202pc/docs202/images/shots/gif4.gif"
+  },
+  {
+   "file": "docs202/images/shots/gifmkr.gif",
+   "size": 465,
+   "role": "image",
+   "src": "media/25ed7dd68e69/gifmkr.gif",
+   "download": "unna/internet/servers/npds202pc/docs202/images/shots/gifmkr.gif"
+  },
+  {
+   "file": "docs202/images/shots/grabr.gif",
+   "size": 548,
+   "role": "image",
+   "src": "media/5ed9db0072a7/grabr.gif",
+   "download": "unna/internet/servers/npds202pc/docs202/images/shots/grabr.gif"
+  },
+  {
+   "file": "docs202/images/shots/newconfig.GIF",
+   "size": 2624,
+   "role": "image",
+   "src": "media/c583a974ce8d/newconfig.GIF",
+   "download": "unna/internet/servers/npds202pc/docs202/images/shots/newconfig.GIF"
+  },
+  {
+   "file": "docs202/images/shots/newpager.gif",
+   "size": 2451,
+   "role": "image",
+   "src": "media/a871306c8f03/newpager.gif",
+   "download": "unna/internet/servers/npds202pc/docs202/images/shots/newpager.gif"
+  },
+  {
+   "file": "docs202/images/shots/newtbutt.gif",
+   "size": 91,
+   "role": "image",
+   "src": "media/8fc64fa25fd0/newtbutt.gif",
+   "download": "unna/internet/servers/npds202pc/docs202/images/shots/newtbutt.gif"
+  },
+  {
+   "file": "docs202/images/shots/nhttpd.gif",
+   "size": 497,
+   "role": "image",
+   "src": "media/fa0600d5e4a3/nhttpd.gif",
+   "download": "unna/internet/servers/npds202pc/docs202/images/shots/nhttpd.gif"
+  },
+  {
+   "file": "docs202/images/shots/nhttpd2.gif",
+   "size": 1815,
+   "role": "image",
+   "src": "media/5568c577ccd0/nhttpd2.gif",
+   "download": "unna/internet/servers/npds202pc/docs202/images/shots/nhttpd2.gif"
+  },
+  {
+   "file": "docs202/images/shots/noteserv.gif",
+   "size": 536,
+   "role": "image",
+   "src": "media/bff886592a65/noteserv.gif",
+   "download": "unna/internet/servers/npds202pc/docs202/images/shots/noteserv.gif"
+  },
+  {
+   "file": "docs202/images/shots/pager.gif",
+   "size": 568,
+   "role": "image",
+   "src": "media/86f534af352f/pager.gif",
+   "download": "unna/internet/servers/npds202pc/docs202/images/shots/pager.gif"
+  },
+  {
+   "file": "docs202/images/shots/pager2.gif",
+   "size": 2016,
+   "role": "image",
+   "src": "media/9404c915db43/pager2.gif",
+   "download": "unna/internet/servers/npds202pc/docs202/images/shots/pager2.gif"
+  },
+  {
+   "file": "docs202/images/shots/setup.gif",
+   "size": 523,
+   "role": "image",
+   "src": "media/c7aa00c17eb9/setup.gif",
+   "download": "unna/internet/servers/npds202pc/docs202/images/shots/setup.gif"
+  },
+  {
+   "file": "docs202/images/shots/setup2.gif",
+   "size": 2441,
+   "role": "image",
+   "src": "media/2fbc4dc81296/setup2.gif",
+   "download": "unna/internet/servers/npds202pc/docs202/images/shots/setup2.gif"
+  },
+  {
+   "file": "docs202/images/shots/tracked.gif",
+   "size": 153,
+   "role": "image",
+   "src": "media/b16c1fd7f654/tracked.gif",
+   "download": "unna/internet/servers/npds202pc/docs202/images/shots/tracked.gif"
+  },
+  {
+   "file": "docs202/images/shots/tracker.gif",
+   "size": 589,
+   "role": "image",
+   "src": "media/8d488bb777d1/tracker.gif",
+   "download": "unna/internet/servers/npds202pc/docs202/images/shots/tracker.gif"
+  },
+  {
+   "file": "docs202/images/shots/tracker2.gif",
+   "size": 2872,
+   "role": "image",
+   "src": "media/5e825b528bc3/tracker2.gif",
+   "download": "unna/internet/servers/npds202pc/docs202/images/shots/tracker2.gif"
+  },
+  {
+   "file": "docs202/images/shots/wiper.gif",
+   "size": 491,
+   "role": "image",
+   "src": "media/6541cf7eef0c/wiper.gif",
+   "download": "unna/internet/servers/npds202pc/docs202/images/shots/wiper.gif"
+  },
+  {
+   "file": "package/CardServ.pkg",
+   "size": 21824,
+   "role": "package",
+   "download": "unna/internet/servers/npds202pc/package/CardServ.pkg"
+  },
+  {
+   "file": "package/Code Editor.pkg",
+   "size": 14688,
+   "role": "package",
+   "download": "unna/internet/servers/npds202pc/package/Code Editor.pkg"
+  },
+  {
+   "file": "package/Config.pkg",
+   "size": 36228,
+   "role": "package",
+   "download": "unna/internet/servers/npds202pc/package/Config.pkg"
+  },
+  {
+   "file": "package/DateServ.pkg",
+   "size": 27536,
+   "role": "package",
+   "download": "unna/internet/servers/npds202pc/package/DateServ.pkg"
+  },
+  {
+   "file": "package/GIFMaker.pkg",
+   "size": 18160,
+   "role": "package",
+   "download": "unna/internet/servers/npds202pc/package/GIFMaker.pkg"
+  },
+  {
+   "file": "package/NoteServ.pkg",
+   "size": 34728,
+   "role": "package",
+   "download": "unna/internet/servers/npds202pc/package/NoteServ.pkg"
+  },
+  {
+   "file": "package/Pager.pkg",
+   "size": 24544,
+   "role": "package",
+   "download": "unna/internet/servers/npds202pc/package/Pager.pkg"
+  },
+  {
+   "file": "package/Scripts.pkg",
+   "size": 3468,
+   "role": "package",
+   "download": "unna/internet/servers/npds202pc/package/Scripts.pkg"
+  },
+  {
+   "file": "package/TrackMe.pkg",
+   "size": 66652,
+   "role": "package",
+   "download": "unna/internet/servers/npds202pc/package/TrackMe.pkg"
+  },
+  {
+   "file": "package/Wipe.pkg",
+   "size": 4520,
+   "role": "package",
+   "download": "unna/internet/servers/npds202pc/package/Wipe.pkg"
+  },
+  {
+   "file": "package/nHTTPd.pkg",
+   "size": 63460,
+   "role": "package",
+   "download": "unna/internet/servers/npds202pc/package/nHTTPd.pkg"
+  },
+  {
+   "file": "package/pGIFServer.pkg",
+   "size": 3192,
+   "role": "package",
+   "download": "unna/internet/servers/npds202pc/package/pGIFServer.pkg"
+  },
+  {
+   "file": "package/urlCop.pkg",
+   "size": 10632,
+   "role": "package",
+   "download": "unna/internet/servers/npds202pc/package/urlCop.pkg"
+  }
+ ],
+ "notPackages": []
+}

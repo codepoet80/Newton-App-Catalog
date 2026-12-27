@@ -1,0 +1,28 @@
+{
+ "id": "utilites-beaming-nokianames",
+ "docs": [
+  {
+   "file": "ReadMe.txt",
+   "kind": "text",
+   "text": "Nokia Names\n\nReceive Vcards from Nokia Phones via IR port.\nSave them in Names Application.\nThis program has been tested only with nokia models: - 8810 - 8850If you can make it work with some other model,  please, let me know.\nThe use is very simple.\nWhen you launch the program,  it starts receiving data.  I think that the less buttons you have to touch, the faster it is.\nOn the phone,  when you have a name entry on display,  push -options- then -send via IR-.It will last a few seconds.  The Newton will beep when it¥s done. And show you what has been received.  Now you can save it and receive again, or disconnect.\nThe names are always saved as ¥person. If somebody wants to be able to change this,  sugestions are welcome.\nThe only problem I¥ve seen is that, rigth after a soft Reset, the newton is not able to received anything but another newton¥s beam.  To Bypass this, start beaming a note and stop it.  The program will work then.\nIf you find any other bug please email me at:dpadill@clientes.unicaja.es",
+   "chars": 1015
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "NokiaNam.pkg",
+   "size": 14848,
+   "role": "package",
+   "download": "unna/utilites/beaming/NokiaNames/NokiaNam.pkg"
+  },
+  {
+   "file": "ReadMe.txt",
+   "size": 1017,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/beaming/NokiaNames/ReadMe.txt"
+  }
+ ],
+ "notPackages": []
+}

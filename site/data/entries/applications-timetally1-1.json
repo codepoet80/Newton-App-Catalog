@@ -1,0 +1,56 @@
+{
+ "id": "applications-timetally1-1",
+ "docs": [
+  {
+   "file": "ReadMe.txt",
+   "kind": "text",
+   "text": "To read the documentation you need Adobe Acrobat™ reader availableat the following URL:http://www.adobe.com/Software/Acrobat/To get this file onto your windows box, you'll need a utility likeunmacit available at the following URL (and probably others):ftp://ftp.csusm.edu/pub/winworld/compress/unmacit.zipTimeTally!\n\nA Newton application that sums up times from your Newton\"Dates\" calendar.  Written by Tony Copping  Signature Software Ltd.  tonyc@internode.net  http://www.internode.net/~tonycWhy use TimeTally!\n\n1) If you got into consulting so that you wouldn't be punching   a clock, rest assured that this thing uses NO TIMERS!2) If you find the dates application acceptable for entering   your consulting time info (I used to track times on a note pad   before I got the Newton, and using the dates app is pretty close   to the same method). TimeTally will only tally up the info   which matches the pattern you describe.3) If you hate adding up time (let's see...8:00 to 10:00...that's   two hours...plus...).4) If you like having memory for other stuff (this uses just 25k).Release History\n\n1.1  Feb 11 '96\t\tUpgrade release\t\t- Restructured client records (now stored in soup).\nSorry, but this upgrade will hose your client list.\nFuture updates will not.\t\t- Client records now store the tally information, so the\ninvoicing period for each client is maintained. I also\nuse this feature to keep phantom clients for tallying\ndaily info for each client.\t\t- \"Start Date:\" header is now a popup allowing you to select\neither start date or end date. Thanks to Kirk Keller\nfor the idea.\t\t- there is a lock button on days allowing you to select\nyour durations using any combination of start date,\nend date, and duration.\t\t- the tally has been made more efficient using query flags.\nMuch faster for those of you who like to keep a lot of\nold date soup lying around.\t\t- REVISED DOCUMENTATION!1.02 Jan 04 '96\t\tBug fix - NOT RELEASED\t\t- Fixed problem with Newton 2.0. As I don't have Newton 2.0\nroms yet, I have not been able to make it compatible with\nlandscape mode (no crashes, just won't work).1.01 Oct 31 '95\t\tBug fix realease.\n- Fixed problem which would cause an error alert if there\t\twas any digital ink in the calendar.1.0  Oct 26 '95\t\tInitial ReleaseHow does it work?\n\n  You define a simple pattern which TimeTally looks for  at the beginning of each entry in your Newton calendar. If  it finds a match, it will add the duration of that entry.  So to use it, you define a project code format unique to  a client (saved in your preferences) which may match a number  of individual project codes. You pick a starting day, and a  duration, in number of days, and Tally!Example:\n\n\nI enter a pattern of \"K???\" in my preferences. I record all work  done for client K in the dates application as project codes like  \"K001\", \"K163\" etc. followed optionally by a description of the  work performed. To ease input, I've added the particular project  codes I use into the user dictionary. At the end of a pay period,  I open TimeTally, select the start date and duration of the pay  period, click \"Tally!\" and I'm ready to make up an invoice.\nI know it would be nice to automatically print or fax an  invoice and so on, but my invoices have a company logo and  stuff on them (plus don't forget reason #4 above). You mac  users might want to have a look at the future enhancements  section below. :-)SHAREWARE\n\nPlease feel free to redistribute this software on the condition thatall files in the package (ReadMe, License, and TimeTally.pkg) areincluded.Use freely for up to 30 days. If you use it, please send $5.00,your name address and email address (Canadian funds are fine,but hey, US$ are good these days, too)to:Signature Software Ltd.91 Margate Place N.E.Calgary, AlbertaT2A 3E4CanadaCanadian residents please add $.35 for the G$T. :-(Registered users who give me their email address will receive (by email)a version of TimeTally that allows you to enter multiple patterns fortracking time allocated to multiple clients. Select from a pop-up anddo the tally. Also, that standard shareware guilt-trip dialog won't keepbothering you.Registered users are also entitled to free updates to all future sharewarereleases of TimeTally! Future Enhancements:\n\n  A Macintosh \"attachable\" application which receives data from  the Newton and executes your own custom AppleScripts which take  the data and plug it into your favorite scriptable Mac application.  A better method of defining time codes. I think I should be able  to let you enter a list of project codes for each client, and attach  that list as a recognition dictionary to the dates application, thus  using some \"Newton Intelligence\" to produce desired behavior.  Initial testing has proven this task to be non-trivial.  Selection by dragging a range in a calendar. This will need to  be implemented in such a way as to allow large selection ranges  which cross month boundaries.  Other enhancements as described by you users out there (payment  of the shareware fee is a good incentive).Thank You\n\nThanks for taking the time to look at TimeTally!Enjoy!",
+   "chars": 5106
+  },
+  {
+   "file": "License.txt",
+   "kind": "text",
+   "text": "TimeTally! Signature Software Ltd. Software License:PLEASE READ THIS SOFTWARE LICENSE AGREEMENT \"LICENSE\" CAREFULLY BEFOREUSING THE SOFTWARE. BY USING THE SOFTWARE, YOU ARE AGREEING TO BE BOUNDBY THE TERMS OF THIS LICENSE. IF YOU DO NOT AGREE TO THE TERMS OF THISLICENSE, PROMPTLY DESTROY ALL COPIES OF THE SOFTWARE.1. License. The software accompanying this License whether on disk,in read only memory, or on any other media (the “Signature Software”)is licensed, not sold, to you by Signature Software Ltd. (“SSL”).SSL retains title to the Signature Software. The Signature Softwarein this package and any copies which this License authorizes you tomake are subject to this License.2. Permitted Uses and Restrictions. This License allows you to installand use the Signature Software on one Newton device and use it for 30days. Failure to pay the shareware fee within this time periodconstitutes termination of this license. Upon receipt of the sharewarefee by SSL, this license agreement will be replaced by a similar licensefor an enhanced version of the Signature Software with no time limit.3. Disclaimer Of Warranty. You expressly acknowledge and agree thatuse of the Signature Software is at your sole risk. The SignatureSoftware is provided “AS IS” and without warranty of any kind andSSL EXPRESSLY DISCLAIMS ALL WARRANTIES, EXPRESS OR IMPLIED,INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITYAND FITNESS FOR A PARTICULAR PURPOSE. SSL DOES NOT WARRANT THAT THEFUNCTIONS CONTAINED IN THE SIGNATURE SOFTWARE WILL MEET YOUR REQUIREMENTS,OR THAT THE OPERATION OF THE SIGNATURE SOFTWARE WILL BE UNINTERRUPTED ORERROR-FREE, OR THAT DEFECTS IN THE SIGNATURE SOFTWARE WILL BE CORRECTED.FURTHERMORE, SSL DOES NOT WARRANT OR MAKE ANY REPRESENTATIONS REGARDINGTHE USE OR THE RESULTS OF THE USE OF THE SIGNATURE SOFTWARE OR IN TERMSOF THEIR CORRECTNESS, ACCURACY, RELIABILITY, OR OTHERWISE. SHOULD THESIGNATURE SOFTWARE PROVE DEFECTIVE, YOU (AND NOT SSL) ASSUME THE ENTIRECOST OF ALL NECESSARY SERVICING, REPAIR OR CORRECTION. THE LICENSE FEESFOR THE SIGNATURE SOFTWARE REFLECT THIS ALLOCATION OF RISK. SOMEJURISDICTIONS DO NOT ALLOW THE EXCLUSION OF IMPLIED WARRANTIES, SOTHE ABOVE EXCLUSION MAY NOT APPLY TO YOU.4. Limitation Of Liability. UNDER NO CIRCUMSTANCES INCLUDING NEGLIGENCE,SHALL SSL BE LIABLE FOR ANY INCIDENTAL, SPECIAL OR CONSEQUENTIAL DAMAGESTHAT RESULT FROM THE USE OR INABILITY TO USE THE SIGNATURE SOFTWARE, EVENIF SSL HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. In no eventshall SSL's total liability to you for all damages, losses, and causesof action exceed the amount paid for this License.7. Controlling Law and Severability. This License shall be governed by thelaws of Canada and the Province of Alberta. If for any reason a courtof competent jurisdiction finds any provision, or portion thereof,to be unenforceable, the remainder of this License shall continue infull force and effect.8. Complete Agreement. This License constitutes the entire agreementbetween the parties with respect to the use of the Signature Softwareand supersedes all prior or contemporaneous understandings regardingsuch subject matter. No amendment to or modification of this Licensewill be binding unless in writing and signed by SSL.",
+   "chars": 3265
+  },
+  {
+   "file": "Doc.pdf",
+   "kind": "pdf",
+   "text": "",
+   "download": "unna/applications/TimeTally1.1/Doc.pdf",
+   "chars": 8595,
+   "preview": "Time Tally!\nA Newton application that sums up times from your Newton \"Dates\" calendar.\nWritten by Tony Copping\nSignature Software Ltd.\ntonyc@internode.net\n\nhttp:/www.internode.net/~tonyc\n\nHow does it work?\nTo use TimeTally, you must keep track of time spent on various projects in your\nNewton \"Dates\" application. To configure TimeTally, you define a simple pattern which\nTimeTally looks for at the beginning of each entry in your Newton calendar. When you\nperform a tally, the application searches for entries matching the specified pattern and,\nfor each matching entry, it will add the duration.\nEx"
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Doc.pdf",
+   "size": 41779,
+   "download": "unna/applications/TimeTally1.1/Doc.pdf",
+   "role": "document",
+   "kind": "pdf"
+  },
+  {
+   "file": "License.txt",
+   "size": 3265,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/TimeTally1.1/License.txt"
+  },
+  {
+   "file": "ReadMe.txt",
+   "size": 5244,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/TimeTally1.1/ReadMe.txt"
+  },
+  {
+   "file": "TimeTally.pkg",
+   "size": 26756,
+   "role": "package",
+   "download": "unna/applications/TimeTally1.1/TimeTally.pkg"
+  }
+ ],
+ "notPackages": []
+}

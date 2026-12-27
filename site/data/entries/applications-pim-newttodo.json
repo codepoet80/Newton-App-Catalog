@@ -1,0 +1,85 @@
+{
+ "id": "applications-pim-newttodo",
+ "docs": [
+  {
+   "file": "readme.txt",
+   "kind": "text",
+   "text": "=========================================================================\nnewtToDo v1.04 beta 2 Read Me\n\nFoundation Systems and Adam Tow\nLast Update: June 1, 1998\n\nCopyright (c) 1997-1998. Foundation Systems. All Rights Reserved.\n=========================================================================\n\n\nAbout newtToDo\n=========================================================================\nnewtToDo is a full-featured to-do list application designed to\nhelp you manage lists of tasks more efficiently. Powerful\nfeatures such as alarmed reminders, repeating tasks, additional\npriorities, sorting, and a customizable interface help you easily\ntake control of your tasks.\n\n\nWhat's new in version 1.04 beta 2?\n=========================================================================\no Full screen pref removed. newtToDo now opens to the full screen of the\n  Newton.\no Dividers in the overview are more intelligent.\no Updated reminder code.\no Updated Preferences screen.\no Updated About screen.\no Adding printing capabilities. Printing of lists of tasks will be\n  added in the final release version.\no Scroll arrows added to overview.\n\n\nWhat's new in version 1.04 beta 1?\n=========================================================================\no Added support to roll past tasks to the current day.\no newtToDo no longer removes repeat information when the user\n  changes the due date of a repeating task.\no Changed the alert that appears when the user changes the due\n  date of a repeating task.\no Added icons in the overview to show the presence of notes and subtasks.\no Removed code to automatically create a new topic when viewing subtasks.\no Setting a reminder now creates a reminderTime.\no When newtToDo is the backdrop app or full screen, we remove the border.\no Added default priority picker to prefs.\no Fixed a bug that caused a -48110 error on startup.\no Fixed a bug that caused reminders to not work.\n\n\nWhat's new in version 1.01?\n=========================================================================\n o Fixed a bug causing newtToDo to error on MessagePad 120s and 130s on\n   startup.\n\n\nWhat's in this package?\n=========================================================================\nIncluded in this package are the following files:\n\no readme.txt: The file you are reading now.\no newtToDo 1.04b1.pkg: The newtToDo 1.01 package.\no newtToDo Utilities 1.0.pkg: The newtToDo Utilities 1.0 package.\no newtToDo Manual.pdf: The newtToDo Manual in PDF format.\n\nNewtonID 2.0\n------------\n  o newtonid.txt: Readme file for NewtonID.\n  o NewtonID 2.0.pkg: The NewtonID 2.0 package.\n  o NewtonID 2.0 Manual.pdf: The NewtonID Manual in PDF format.\n\n\nNOTE: To view the newtToDo and NewtonID documentation, you will need\nto install Adobe Acrobat for your PC. Please visit the Adobe website\nfor more information on Acrobat: http://www.adobe.com/acrobat\n\n\nPricing and Availability\n=========================================================================\nThis version of newtToDo is a 30-day demonstration copy. The\ncomplete, unlocked version of newtToDo costs $19.95. There are a\nvariety of ways to purchase newtToDo:\n\n  1) Order newtToDo quickly and securely with your credit card\n     through KAGI for US$20:\n\n     https://order.kagi.com/?X1&S\n\n  2) Send check or cash for $19.95 to Foundation Systems:\n\n\t Foundation Systems\n \t Attn: newtToDo Registration\n\t PO Box 2330\n\t Stanford, CA 94309-2330\n\t USA\n\nYou can always find the latest version of newtToDo from the\nFoundation Systems website: http://www.tow.com/\n\n\nRegistering newtToDo\n=========================================================================\nUpon receipt of payment, Foundation Systems will send you the\nregistration code necessary to turn the demo version into a fully\nfunctional one.\n\n1\tOpen newtToDo.\n2\tTap the Information button.\n3\tIn the list that appears, tap Register.\n4\tInput the registration code provided by Foundation Systems.\n5\tTap Register.\n\nBe sure to provide us with your NewtonID Owner Name in order for us\nto generate your personal registration code. If you have not created\nyour NewtonID Owner Name, install the NewtonID package.\n\n\nContacting Foundation Systems\n=========================================================================\nFoundation Systems is committed to creating synergy within the\nNewton community. Its products are dedicated to those who become\nsuccessful by helping other people become successful.\n\nIf you have any questions and comments regarding newtToDo, or any\nother product by Foundation Systems, please contact us at:\n\n\tInternet:\tsupport@tow.com\n\n\tWWW:\t\thttp://www.tow.com/\n\n\tMail:\t\tFoundation Systems\n\t\t\t\tPO Box 2330\n\t\t\t\tStanford, CA 94309-2330\n\t\t\t\tUSA",
+   "chars": 4668
+  },
+  {
+   "file": "ntd10.pdf",
+   "kind": "pdf",
+   "text": "",
+   "download": "unna/applications/pim/NewtToDo/ntd10.pdf",
+   "chars": 40947,
+   "preview": "U’ G\n\nTD\n .\n\n\nF S\n© 1997-1998 Foundation Systems. All Rights Reserved.\nPO Box 2330\nStanford, CA 94309-2330\nhttp://www.tow.com/\nEvery effort has been made to ensure that the information presented in this manual is accurate. Foundation Systems\nis not responsible for printing or clerical errors.\nApple, Newton, MessagePad, eMate, the Light bulb logo, and Macintosh are registered trademarks of Apple\nComputer, Inc., registered in the U.S. and other countries.\nMicrosoft is a trademark, and Windows is a registered trademark of Microsoft Corp.\nMention of third-part"
+  },
+  {
+   "file": "newtonid/newtonid.txt",
+   "kind": "text",
+   "text": "=========================================================================\nNewtonID 2.0 for NOS 2.x\n\nFoundation Systems and Adam Tow\nLast Update: January 1, 1998\n\nCopyright (c) 1997-1998 Foundation Systems. All Rights Reserved\n=========================================================================\n\n\nWhat is NewtonID?\n=========================================================================\nNewtonID is a free application for the Newton user and developer\ncommunity that simplifies and standardizes software registration.\nIt has the following features:\n\n\t1) Universal Owner Name\n\t2) Displays the Newton's Hardware Serial Number\n\t3) Repository for software registration codes\n\nThird-party applications that key their registration codes based\non an owner card sometimes run into problems on Newtons with\nmultiple owner cards.\n\nNewtonID eliminates this problem by creating a Universal Owner\nName for handling software registration. In addition, NewtonID\ndisplays a Newton's hardware serial number. Applications that are\nNewtonID-Aware can base their software registration schemes in\nthree ways:\n\n\t1) NewtonID Owner Name\n\t2) Hardware Serial Number\n\t3) Both (1) and (2)\n\nFor more information on NewtonID, please refer to the\nNewtonID User's Guide.\n\n\nWhat's new in NewtonID 2.0?\n=========================================================================\nThe following are features added to NewtonID since version 1.8:\n\n\to Redesigned User Interface (UI)\n\to NewtonID Documentation available in Adobe Acrobat PDF format.\n\to Revised NewtonID API Documentation.\n\n\nWhat's in this package?\n=========================================================================\nIncluded in this package are the following files:\n\no newtonid.txt: Readme file for NewtonID.\no NewtonID 2.0.pkg: The NewtonID 2.0 package.\no NewtonID 2.0 Manual.pdf: The NewtonID Manual in PDF format.\n\nNOTE: To view the NewtonID documentation, you will need to install Adobe\nAcrobat for your PC. Please visit the Adobe website for more information\non Acrobat: http://www.adobe.com/acrobat\n\n\nInstallation and Usage\n=========================================================================\nPlease refer to the NewtonID User's Guide included in this archive\nfor instructions on installing and using NewtonID.\n\n\nDeveloper API\n=========================================================================\nThe Public API for NewtonID is available in the NewtonID User's Guide.\nThere is also a NewtonID Developer's Kit available from Foundation\nSystems. Please visit their website at: http://www.tow.com/ for more\ninformation on making your applications NewtonID-Aware.\n\n\nPricing and availability\n=========================================================================\nNewtonID is free for use by the Newton community, developers and users.\n\nYou can always get the latest version of NewtonID from the\nFoundation Systems website:\n\n\thttp://www.tow.com/downloads/downloads.html\n\n\nContacting Foundation Systems\n=========================================================================\nFoundation Systems is committed to creating synergy within the\nNewton community. Its products are dedicated to those who become\nsuccessful by helping other people become successful.\n\nIf you have any questions and comments regarding NewtonID, or any\nother product by Foundation Systems, please contact us at:\n\n\tInternet:\tsupport@tow.com\n\n\tWWW:\t\thttp://www.tow.com/\n\n\tMail:\t\tFoundation Systems\n\t\t\t\tPO Box 2330\n\t\t\t\tStanford, CA 94309-2330\n\t\t\t\tUSA",
+   "shared": true,
+   "chars": 3468
+  },
+  {
+   "file": "newtonid/nid20.pdf",
+   "kind": "pdf",
+   "text": "",
+   "download": "unna/applications/pim/NewtToDo/newtonid/nid20.pdf",
+   "shared": true,
+   "chars": 20063,
+   "preview": "U’ G\n\nNID\n .\n\n\nF S\n© 1997-1998 Foundation Systems. All Rights Reserved.\nPO Box 2330\nStanford, CA 94309-2330\nhttp://www.tow.com/\nEvery effort has been made to ensure that the information presented in this manual is accurate. Foundation Systems\nis not responsible for printing or clerical errors.\nApple, Newton, MessagePad, eMate, the Light bulb logo, and Macintosh are registered trademarks of Apple\nComputer, Inc., registered in the U.S. and other countries.\nMicrosoft is a trademark, and Windows is a registered trademark of Microsoft Corp.\nMention of third-part"
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "ntd10.pdf",
+   "size": 159298,
+   "download": "unna/applications/pim/NewtToDo/ntd10.pdf",
+   "role": "document",
+   "kind": "pdf"
+  },
+  {
+   "file": "ntd104b2.pkg",
+   "size": 127836,
+   "role": "package",
+   "download": "unna/applications/pim/NewtToDo/ntd104b2.pkg"
+  },
+  {
+   "file": "ntdutils.pkg",
+   "size": 6976,
+   "role": "package",
+   "download": "unna/applications/pim/NewtToDo/ntdutils.pkg"
+  },
+  {
+   "file": "readme.txt",
+   "size": 4684,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/pim/NewtToDo/readme.txt"
+  },
+  {
+   "file": "newtonid/newtonid.txt",
+   "size": 3474,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/pim/NewtToDo/newtonid/newtonid.txt"
+  },
+  {
+   "file": "newtonid/nid20.pdf",
+   "size": 86794,
+   "download": "unna/applications/pim/NewtToDo/newtonid/nid20.pdf",
+   "role": "document",
+   "kind": "pdf"
+  },
+  {
+   "file": "newtonid/nid20.pkg",
+   "size": 27268,
+   "role": "package",
+   "download": "unna/applications/pim/NewtToDo/newtonid/nid20.pkg"
+  }
+ ],
+ "notPackages": []
+}

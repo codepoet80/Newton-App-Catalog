@@ -1,0 +1,95 @@
+{
+ "id": "applications-pointpro",
+ "docs": [
+  {
+   "file": "pointpro/readme.txt",
+   "kind": "text",
+   "text": "PointPro 1.0 Release Notes- 12/2/97\n===================================\n\nCopyright 1997, PelicanWare, Inc.\nAll Rights Reserved.\n\n\nInstallation\n============\n\nPointPro includes a limited version of X-Port, from LandWare, for downloading color images. If you already have a copy of X-Port 2.0, you must still use the X-Port Lite Newton package which is provided (future full versions of X-Port will include the color bitmap import capability).\n\nWindows 3.0/3.1 Users: The version of X-Port included with PointPro is for Windows 95/NT only. Please contact PelicanWare for a Windows 3.0/3.1 version of X-Port.\n\nPointPro Viewer: The PointPro Viewer is available for download from our web page, at http://www.pelicanware.com.\n\n\nCompatibility\n=============\n\nPointPro is only compatible with Newton devices using Newton Operating System 2.1 or subsequent. It has been tested on Apple MessagePad 2000, 2100, and eMate 300 devices. It is *not* compatible with MessagePad 120 or 130 devices.\n\nPointPro has only been tested with EZShow EZ2VGA and EZ2TV PCMCIA video adaptors. We believe it will probably work with other video adapters, provided that you have the correct driver, but we can't make any guarantees.\n\nNote: The EZShow video cards are very sensitive to static electricity. Touching the extended portion of the card while it is in operation can cause the Newton device to reset.\n\n\nKnown Bugs and Discrepancies\n============================\n\n1. In some cases, closing and re-opening PointPro may cause objects to revert to their previous positions.\n\n2. When PointPro is in overview and the last document viewed was stored in internal memory, the overview may not update properly if a memory card is ejected.\n\n3. If PointPro has never been opened, the first image downloaded through X-Port may be lost. Subsequent downloads will work properly, and if PointPro has been opened prior to downloading images, all images will be downloaded properly.\n\nComments and Feedback\n=====================\n\nPlease send any comments and/or feedback to:\n\nInternet:\t\tsupport@pelicanware.com\nCompuServe:\t\t70540,2422\nWebsite:\t\thttp://www.pelicanware.com\n\nPhone:\t(503) 221-1148\nFax:\t(503) 224-0582\n\nUS Mail:\n\nPelicanWare, Inc.\n550 SW Park Ave\nSuite 270\nPortland, OR  97205",
+   "chars": 2245
+  },
+  {
+   "file": "pointpro/ezshow/readme.txt",
+   "kind": "text",
+   "text": "Welcome to the EZShow Newton Driver.\nRelease 1.01\n11/1/97\n\n\nContent:\n-------\n\nThis driver supports the EZShow range of VGA, Composite and S-Video PC Card display products in the following Apple Newton Products;  eMate 300, MP 2000 & MP 2100.\n\nThis distribution contains the following files:\n\n    EZShowCard.pkg             \t - The basic driver for eMate & MP products\n                                                using EZShow PCMCIA products\n    Readme                             - This file.\n\n\nInstallation:\n-----------\n\n** VERY IMPORTANT **\nIf you have used previous releases of EZShow drivers you should be sure that they are removed from your system - including the previous Mimic demo app.\n\nHaving removed all previous EZShow driver packages, load 'EZShowCard.pkg' into your Newton using NCU or Newton Package Installer and insert your EZShow card. You will see a card 'slip' appear showing the name of the product and some product specific details. You will also see a control panel appear at the top of the screen, just to the right of the time & date.\n\nYour Newton is now ready to display images via your attached display device (VGA, TV, S-Video or composite as appropriate). As installed, you can use your new EZShow card to display a realtime copy of the Newton screen. You can turn on the screen display by tapping the left-most button on the newly displayed control panel. Tap this button again to stop the screen display. The center button pauses the screen display whilst leaving the most recent image visible. The rightmost button can be used to drag the control panel into a more convienient location as desired.\n\nNote: You should have the latest system patches installed for your unit. For the MP2000 the latested patch is 717145 and for the eMate 300 it is 737041. (Look in Extras:[i]:Memory Info to confirm your ROM version number). The driver works on the MP2100 as shipped.\n\n\nHow to run EZPresenter\n---------------------\n\nAfter plug the card into a slot, EZShow windows pops up automatically.  Close it and open EXtra Box to click EZPresenter Icon.   Control panel will be disappeared and EZPresenter screen with Slide/Note/Icon shows up and PowerPoint slide show up on hte external screen (TV or VGA).\n\n\nHow to import the existing PowerPoint slides from Windows PowerPoint97\n-------------------------------------------------------------------\n\nYou need another application, which to be isntalled on Windows 95.  You may ask us to email the file.  Prepare email address for PC access.\n\n\nWhat Next:\n---------\n\nNow that you have an EZShow VGA PC Card and a Newton Driver you should check\nout our web-site, <http://www.ezshow.com>, to find the latest Newton applications utilizing the card. EZPresenter, available from the web site, allows you to download and display PowerPoint® presentations directly from your Message Pad or eMate.\n\nThe driver implements the standard VGA interface defined by Apple, Inc. for the\nsupport of external VGA devices. A number of utilities use this interface for the\nreproduction of graphics via external VGA.\n\nEZPresenter Mac version  is under plan and will let you know on our Web/News when it is available and by that time you may download file from our Web/Download.\n\n\nSupport & Information:\n--------------------\n\nFor further information or assistance you should contact:\n<support@ezshow.com>\n\nWhen contacting EZShow support you should have ready:\n        The driver release number you are using (available by tapping the EZShow Card Icon).\n        The Newton device name and ROM version number (Extras:[i]:Memory Info)\n         A full description of the problem.\n\nThank you for choosing EZShow.\n\nEZShow Systems Inc\n3713 E. 1st Ave\nBurnaby V5C 3V6\nCanada\n\nVoice: 604-299-2033\nFax: 604-299-5118\n<http://www.ezshow.com>\n\n\nKnown Bugs & Limitations:\n------------------------\n\nRelease specific:\n\nThis release fixes a bug  that sometimes caused the system to not recognise the card (with error -10059) on re-insertion of the card after a low battery condition.\n\nTapping the pause button immediatly after tapping the display button in the control panel may result in a wierd display. Untap the pause, stop and re-start the display. Hit pause only after the initial display is visible.\n\nWhen using the composite signal, turning off the display and re-enabling before the card has powered down can result in screen shifting or color test pattern. When using composite, wait until the card has powered down before re-using.\n\nInserting a card whilst the card slip is displayed dosn't update the card slip.\n\n\nTwo card support:\n\nAlthough the use of two EZShow cards in the MP2000 is not fully supported at this time, it is possible to use two EZShow cards. This enables similtaneous display on two screens (say EZPresenter on one and the Newton screen on the other). Two card usage currently has the following known bugs;\n\nWhen the second card is inserted, its control panel overlays the first. You can move the panels to convienient locations, though there is no way, in this release, to determine which panel controls which card.   But you would know which one is which when you move the panel.\n\n\nGeneral:\n\nDo not use the driver from a PC storage card. Attempting to do so results in an error. The driver >MUST< be installed on internal flash.\n\nSwitching off the screen display via the control panel dosn't immediatly turn off the screen. Power is removed some 30 seconds after the request has been made.\n\nLow battery can cause your system to reset when the card is enabled. Make sure you use your adapter when running the card with low batteries.\n\nWhen removing the card, the Newton may indicate that the card should be re-inserted. Re-insert the card and then remove it again. You should not be prompted the second time. Make sure you have the latest patch loaded.\n-----------------------------------------------------End",
+   "chars": 5870
+  }
+ ],
+ "images": [
+  {
+   "file": "xp_aw203/windows/palette.bmp",
+   "src": "media/7accb824cced/palette.png"
+  }
+ ],
+ "files": [
+  {
+   "file": "pointpro manual",
+   "size": 767343,
+   "role": "other",
+   "download": "unna/applications/Pointpro/pointpro manual"
+  },
+  {
+   "file": "pointpro/pointpro.pkg",
+   "size": 571312,
+   "role": "package",
+   "download": "unna/applications/Pointpro/pointpro/pointpro.pkg"
+  },
+  {
+   "file": "pointpro/readme.txt",
+   "size": 2253,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/Pointpro/pointpro/readme.txt"
+  },
+  {
+   "file": "pointpro/ezshow/ezshow.pkg",
+   "size": 27152,
+   "role": "package",
+   "download": "unna/applications/Pointpro/pointpro/ezshow/ezshow.pkg"
+  },
+  {
+   "file": "pointpro/ezshow/readme.txt",
+   "size": 5875,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/Pointpro/pointpro/ezshow/readme.txt"
+  },
+  {
+   "file": "xp_aw203/newton/xp_aw203.pkg",
+   "size": 173840,
+   "role": "package",
+   "download": "unna/applications/Pointpro/xp_aw203/newton/xp_aw203.pkg"
+  },
+  {
+   "file": "xp_aw203/windows/cdil32.dll",
+   "size": 53760,
+   "role": "other",
+   "download": "unna/applications/Pointpro/xp_aw203/windows/cdil32.dll"
+  },
+  {
+   "file": "xp_aw203/windows/mnp32.dll",
+   "size": 62464,
+   "role": "other",
+   "download": "unna/applications/Pointpro/xp_aw203/windows/mnp32.dll"
+  },
+  {
+   "file": "xp_aw203/windows/palette.bmp",
+   "size": 225078,
+   "role": "image",
+   "src": "media/7accb824cced/palette.png",
+   "download": "unna/applications/Pointpro/xp_aw203/windows/palette.bmp"
+  },
+  {
+   "file": "xp_aw203/windows/xp_aw203.exe",
+   "size": 238080,
+   "role": "other",
+   "download": "unna/applications/Pointpro/xp_aw203/windows/xp_aw203.exe"
+  },
+  {
+   "file": "xp_aw203/windows/xport.cfg",
+   "size": 10,
+   "role": "other",
+   "download": "unna/applications/Pointpro/xp_aw203/windows/xport.cfg"
+  }
+ ],
+ "notPackages": []
+}

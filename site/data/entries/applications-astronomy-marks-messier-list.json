@@ -1,0 +1,34 @@
+{
+ "id": "applications-astronomy-marks-messier-list",
+ "docs": [
+  {
+   "file": "Mark's Messier Read Me.txt",
+   "kind": "text",
+   "text": "This Excel file contains various information on the 110 objects (star clusters, nebulae,  and galaxies) which the French 18th century astronomer, Charles Messier, included in his famous catalog as an aid for comet hunters. The data is useful for amateur astronomers to help locate, identify and catalog the deep-sky objects.  The file can be imported into the Newton Name File and can be sorted by Messier Number or by Season Best Observed (and constellation). To import the file:\nRun Newton Connection and Open (or Synchronize) the current Newton information.\nDouble-click on the Name File and select Import from the File Menu.\nChoose 'Excel 4.0 (Name File)' and enter 'Mark's Messier File'After the file is imported, choose 'Synchronize' from the Connection box. The file contains the following fields:\nLast\t- Messier Number and Name (Use to List by Name)\nTitle\t- NGC Number\nCompany\t- Season and Constellation (Use to List by Season)\nAddress\t- Chart(s) in Uranometria 2000 which contain the object\nAddress\n2\t- Chart(s) in Sky Atlas 2000 City\t- Type of Object (Asterism, Globular Cluster, Open Cluster, etc.)State\t- Size of object Zip Code\t- Visual magnitude of object Country\t- Constellation and season best observed E-Mail\t- Smallest telescope aperture required to observe objectPhone\n1\t- Right Ascension and Declination of objectPhone\n2\t- Distance in light years\nPhone3 - Messier Marathon Position\tPhone\n4\t- Observed? (Set Phone Type to Other to indicate that the object has been observed)\nBirthday\t- Observation dateFolder\t- Messier\nList By\t- Company (Messier Number) or Last Name (Season and Constellation)\nNotes - Description\nI list the objects that I haven't observed by Season (Company) and the ones that I have observed by Messier Number (Last Name). This is an easy way to keep track of the ones that I need to observe.\nThe following sources were used: SAC Database, The Cambridge Deep-Sky Album, SEDS Messier Site, and Matt Cheselka for the Marathon List.\nPlease send any corrections or suggestions to:mmehall@metheus.comMark Me hall, 19752 SW 57th Ave., Tualatin, OR 97062 Version 1.0 September 1995",
+   "chars": 2112
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Mark's Messier File.xls",
+   "size": 63144,
+   "role": "other",
+   "download": "unna/applications/astronomy/Marks-Messier-list/Mark's Messier File.xls"
+  },
+  {
+   "file": "Mark's Messier Read Me.txt",
+   "size": 2089,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/astronomy/Marks-Messier-list/Mark's Messier Read Me.txt"
+  },
+  {
+   "file": "Messier List.pkg",
+   "size": 73656,
+   "role": "package",
+   "download": "unna/applications/astronomy/Marks-Messier-list/Messier List.pkg"
+  }
+ ],
+ "notPackages": []
+}

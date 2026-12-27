@@ -1,0 +1,28 @@
+{
+ "id": "drivers-irda-backtalkobexdemo",
+ "docs": [
+  {
+   "file": "README.txt",
+   "kind": "text",
+   "text": "/*BackTalk ObEx Demo by Smart Dog Software\n\nThis module provides demonstration functionality similar to theBackTalk ObEx Stack and BackTalk ObEx Transport.It allows the Newton to receive data from IrDA IrOBEX-compatibledevices, including the HP CapShare 910 and the Palm family of devices;however, this demonstration module cannot send data, and cannot translatethe data received into Newton internal formats.To send data, and to allow for data conversion, please install andregister the BackTalk ObEx Stack (US$40), the BackTalk InterChangetranslation harness (free), the BackTalk ObEx Transport (free), andwhatever desired InterChange Converter modules you desire.\n\nFreeware.  No registration necessary.  (But for full IrDA IrOBEX-compatiblefunctionality, you'll need to install and register the BackTalk ObEx Stack.After that product is registered, this one can be deleted.)Documentation\n\nSee\thttp://www.smartdogsw.com/for updates and pointers to documentation.Known Bugs and Future Features\n\nNone; unsupported software.Version history\n\n1.0, 1/21/2000 - First public releaseContact info\n\nSend all questions, requests, and bug reports to smartdog@smartdogsw.com.*/",
+   "chars": 1166
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "ObEx Demo.pkg",
+   "size": 77748,
+   "role": "package",
+   "download": "unna/drivers/irda/BackTalkOBEXDemo/ObEx Demo.pkg"
+  },
+  {
+   "file": "README.txt",
+   "size": 1275,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/drivers/irda/BackTalkOBEXDemo/README.txt"
+  }
+ ],
+ "notPackages": []
+}

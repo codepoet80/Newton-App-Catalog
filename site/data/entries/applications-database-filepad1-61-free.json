@@ -1,0 +1,1200 @@
+{
+ "id": "applications-database-filepad1-61-free",
+ "docs": [
+  {
+   "file": "Manual.sit/Manual/appleevents/default.html",
+   "kind": "html",
+   "text": "Using FilePad Link and AppleEvents\nWith FilePad Link - Macintosh you can use AppleEvents to transfer cabinet data between FilePad and any application that supports AppleEvents. This section covers using FilePad Link with Claris FileMaker Pro.\nFor example, in the morning you can transfer your client list from FileMaker Pro to FilePad. Then during the day, look up data on your Newton. At the end of the day, transfer the data from FilePad back to FileMaker Pro.\nIn order to use AppleEvents, you must be using Macintosh System 7 or later.\nConnecting Newton to Your Macintosh\nAttach the connection cable to either the modem or printer port on your Macintosh. Connect the other end of the connection cable to your Newton communications port.\nBuilding a Script in FileMaker Pro\nFor details on building scripts, see the FileMaker Pro manuals. Prior to transferring information from FileMaker Pro, you must first build a script. To create a new script, first select ScriptMaker™ from the Scripts menu in FileMaker Pro. The Define Script window displays. Here, you can either build or edit a script. To build a script, first give the script a name, then click the Create button and the Script Definition window displays. Next build your script by double-clicking one of the \"Available Steps\" listed in the left scrollbox and the step appears in the script building scrollbox on the right. The Available Steps you'll use the most are Apple Events, Import Records and Export Records.\n\n\nWhen you build a script, you need to specify the Event Classes and Event ID which specify the step you want accomplished. Do this by clicking a script in the build script scrollbox (on the right of the Script Definition window). Then click the Specify button. The Specify Apple Event window displays. Select the following checkboxes: Bring target application to foreground and Wait for event completion before continuing.\n\n\nNext, click Other under the 'Send to\" poplist. The Specify Event window displays. Here, enter the Event Class and the Event ID. The table listed on the following pages specifies the Event Class and Event ID for each instruction.\n\n\nTable of Event Classes and Event ID for FilePad Link\nInstruction\nEvent Class\nEvent ID\nOpen FilePad Link\naevt\noapp\nConnect to Newton\nmisc\nconn\nDisconnect from Newton\nmisc\ndcon\nSet a format type\nmisc\ntfor\nSet a file\nmisc\ntfil\nSet a cabinet\nmisc\ntsou\nDownload a file\nmisc\ndnld\nUpload a file\nmisc\nupld\nBuild a format\nmisc\nbfor\nSet the communications port\nmisc\nspor\nUsing FilePad With AppleScript\nPrior to using FilePad with AppleScript, you must install AppleScript and (optionally) a Script Editor.\nScript Editor from Apple Computer allows you to write AppleScripts for FilePad Link - Macintosh.\nRecord scripts with Script Editor, and then simply click the Run button the next time you need to upload.\nAn AppleScript Example:\nTo upload the Students sample cabinet to a file titled \"Students.txt\", enter the following script into Script Editor:\n\ntell application \"FilePad Link\"\nactivate\nConnect\nSet File to \"Students.txt\"\nSet Cabinet to \"Students\"\nUpload\nDisconnect\nend tell\nTips for Uploading and Downloading Using FileMaker Pro and Script Editor\nBefore uploading, you must specify \"Set File to\" and \\\"Set Cabinet to\".\nBefore downloading, you need to include Set File, Set Cabinet, and Set Format.\n\n\nintroduction and installation | tutorial | cabinet view | template view | toolbar | data entry view | printing, faxing, mailing | beaming | filepad link - mac | filepad synchronicity | apple events | tips & techniques",
+   "chars": 3547
+  },
+  {
+   "file": "Manual.sit/Manual/beaming/default.html",
+   "kind": "html",
+   "text": "You can beam FilePad cabinets and data from one Newton to another. For example, if your company designs a standard cabinet template for all employees, you can easily beam the cabinet to each employee's Newton. To beam a cabinet, line up the two Newtons and follow the beaming instructions. The cabinet transfers via an infrared beam.\nBeaming - Preferences\nYou can change the way you send and receive data by setting options in your Newton's Beam Preferences. If you are using a Newton with the 2.0 operating system, open Beam preferences by tapping the i button in the In/Out box and choosing Beam Prefs from the list. If you are using a Newton with an operating system previous to 2.0, go to the Extras Drawer, tap the Preferences button, and select Beam from the list.\nTo learn more about your Newton's Beam preferences and how they might affect beaming FilePad data, refer to the documentation that came with your Newton.\nSetting Beam Options\nTo beam a cabinet, all entries in a cabinet, or a currently displayed cabinet entry, first display the cabinet's Data Entry View. After displaying the correct Data Entry View, tap the Action button in the upper-right corner of the screen and then tap Options. The Entry Options View displays.\n\n\nUnder Beam Options, select Cabinet, All Entries, or Current Entry.\n\n\t•\tSelect Cabinet if you plan to beam the cabinet. A cabinet's data is not beamed with the cabinet.\n\t•\tSelect All Entries if you plan to beam all of the cabinet's data.\n\t•\tSelect Current Entry if you plan to beam only a displayed entry.\nAfter making your selection, tap the X to close the Entry Options box.\nNote: Before beaming an entry or entries, make sure the receiving Newton has the corresponding cabinet.\nSending a Beam\nAim the sending Newton at the Newton receiving the beam. Make sure the Newtons are less than three feet apart and that the receiving Newton is ready to receive a beam.\nTap the Action button and tap Beam in the list that displays.\nThe beam slip displays a message: Looking for receiver...\n\n\nWhen the sending Newton establishes communication with the receiving Newton, a message displays: Confirming 1 of 1.\nWith the receiving Newton's confirmation, a message displays: Sending 1 of 1. A progress bar indicates the progress of the data transfer.\nNote: You can not beam a cabinet or cabinet entries from FilePad 1.5 to a Newton with an older version of FilePad.\nReceiving a Beam\nAim the receiving Newton at the Newton sending the beam. Make sure your Newtons are less than three feet apart.\nTo receive a beam from another Newton, go to the Extras Drawer and tap the In Box.\nTap Receive at the bottom of the In Box and choose Beam from the list.\n\n\nThe message Looking for sender... appears at the bottom of the In Box.\nThe message, Receiving..., displays at the bottom of the In Box and changes to Received when the beam is completed.\nThe FilePad cabinet or data is listed in the In Box. You must now choose to Put Away the item before you can use it with FilePad 1.5.\nBeaming Tips\nThe Newton stops trying to send a beam after two minutes. If the beam is not sent, a message informs you that the beam was not sent.\nTry to send the beam again, making sure that the following criteria are met:\n\n\t•\tAre the Newtons too far apart?\nMake sure the Newtons are less than three feet apart and the beam windows are lined up correctly.\n\t•\tAre the Newtons in direct sunlight?\nBright sunlight can interfere with the infrared beam.\n\t•\tIs the receiving Newton ready?\nThe In Box should be open to receive a beam, or the Beam preferences should be set to receive beams automatically.\n\n\nintroduction and installation | tutorial | cabinet view | template view | toolbar | data entry view | printing, faxing, mailing | beaming | filepad link - mac | filepad synchronicity | apple events | tips & techniques",
+   "chars": 3818
+  },
+  {
+   "file": "Manual.sit/Manual/cabinet_view/default.html",
+   "kind": "html",
+   "text": "Launching FilePad\nAfter you install FilePad (See Introduction and Installation for installation instructions), tap the Extras button to open the Extras drawer.\nIn the Extras drawer, locate the FilePad button and tap it. FilePad launches and the About View displays. The About View contains FilePad's version number and registration information. Close the About View by tapping the X.\n\n\nUsing the Cabinet View\nAfter closing the About View, the Cabinet View displays. This view displays all existing FilePad cabinets. For example, if you design a cabinet and title it \"Real Estate,\" a cabinet titled \\\"Real Estate\" displays in the Cabinet View.\nIf a cabinet s name is too long to be fully displayed in the Cabinet View, tap the title below the cabinet's icon to see the entire name.\nIf you have a large number of cabinets, tap the Newton's scroll arrows to the right of the Extras button to locate cabinets not shown.\nEditing a Cabinet\nIf you need to add or change a field in a cabinet, tap the Edit button, and then tap the cabinet. The cabinet's Template View displays. Here, make your changes.\nCreating a New Cabinet\nTo design a cabinet layout suitable for your needs, tap the New button and the Template View displays. Template View explains how to design new cabinets.\nUsing Preferences\nPreferences, found in the Routing Slip of the Cabinet View, displays two Launch options: Show About on Launch and Close Extras on Launch. If you check both options, the About Box displays and Newton's Extras Drawer closes.\nDeleting A Cabinet / Deleting All Cabinets\nYou can delete one cabinet or you can delete all your cabinets.\nTo delete one cabinet, first display the Cabinet View. Next, tap the Routing Slip and tap Delete Cabinet. A message prompts you to select a cabinet. After tapping the cabinet, a message asks for confirmation. You can either cancel or select OK. If you tap the OK button, the cabinet disappears. If you tap the Cancel button, you return the the Cabinet View.\nTo delete all cabinets, tap Delete All Cabinets from the Routing Slip. A message asks if you are sure. Tap the OK button to delete all cabinets or the Cancel button if you've changed your mind. If you tap the OK button, all cabinets disappear. Tapping the Cancel button returns you to the Cabinet View.\nCabinet Reports\nFor information about producing reports listing each FilePad cabinet's name, number of pages, and number of entries, see \"FilePad: Printing, Faxing & Mailing\".\n\n\nintroduction and installation | tutorial | cabinet view | template view | toolbar | data entry view | printing, faxing, mailing | beaming | filepad link - mac | filepad synchronicity | apple events | tips & techniques",
+   "chars": 2676
+  },
+  {
+   "file": "Manual.sit/Manual/data_entry_view/default.html",
+   "kind": "html",
+   "text": "You create file cabinets in the Template View, but you put them to use in the Data Entry View. To display the Data Entry View, tap a file cabinet in the Cabinet View.\n\n\nEntering Data in the File Cabinet\nTap the New button to display a new, blank record. Fill in your data and tap the Save button to save the record. Each time you tap Save, a separate record is saved. This is useful if you want to save a number of identical records.\nAfter saving your first record, tap New again to begin creating a second record.\nUse the Newton's universal scroll arrows above and below the Overview Dot to scroll through existing records. To modify an existing record, make your changes and tap the Mod button.\n\n\nCalculating Formulas\nAfter placing numbers in all fields used to calculate formulas, tap the Calc button. The result immediately appears in the cabinet's formula fields.\nFor information on setting up calculations, see Chapter 4: Template View.\nUsing AutoCalc On\nYou can bypass the Calc button and have all formulas calculated automatically by activating the AutoCalc On option.\nTo activate AutoCalc On, tap the Action button in the upper right corner in the Data Entry View. A poplist displays. Tap Options. The Entry Options View is displayed. Place a checkmark next to AutoCalc On by tapping the checkbox.\n\n\nUsing AutoLookUp On and AutoSave On\nIn the Entry Options View, the other two options, AutoLookUp On and AutoSave On, automatically perform LookUp and bar coding save functions when activated. To activate, place a checkmark next to each.\nCreating a Graph\nYou can create graphs from numeric fields and formulas. To display the Graph Setup View, first display the Data Entry View by tapping one of your cabinets.\nNext, tap the Graph button in the upper-left corner of the Data Entry View. The Graph Setup View displays. Here, select up to four fields you want displayed on your graph. When you tap a field, a diamond shows it's selected.\nYou can also choose from three different graph types for your graph: simple line, scatter, or combination. When you tap on a graph type a box displays around the one you select. The Fields button displays the selected fields in a list.\n\n\nUsing the Newton Bar Code Reader\nIf you activate the Use Bar Codes checkbox in the Template View's Layout Options, a Bar Code button displays next to the Calc button in the Data Entry View. This button allows text fields that have the Bar Code checkbox selected in their Text Field Editor to receive scanned information. Because bar codes often contain text and other characters, please make sure the text field's Data Type is set to Text.\nTo begin scanning bar codes, first tap the Bar Code button. The button flashes to indicate that scanning may begin. Tap the field receiving the bar code and then scan. Continue tapping fields and scanning until you finish. Tap the Bar Code button again to turn it off when you finish scanning.\nIf the Newton \"sleeps\" while you have the Bar Code button activated, tap the button off, wait a second, and tap the button back on again.\nNote: When tapping buttons on and off, give each tap a second or two to register.\n\n\nUsing Bar Code With AutoSave On\nIf AutoSave On is activated in the Data Entry View, the record is saved after each scan. AutoSave On is located in the Action menu under Options.\n\n\nWith AutoSave On, you can continue scanning without hitting the New button after each scan. A field with bar code information in it can be replaced by scanning again. To ensure the proper information from other fields is saved with a particular bar code, enter the data prior to the scan or enter your information later and tap the Mod button.\nNote: If AutoLookUp On and AutoSave On are both checked, you can save a scanned bar code and LookUp field information at the same time, since an AutoLookUp occurs before an AutoSave.\nUsing Bar Code Without AutoSave On\nEven if AutoSave On is not activated, you can still enter bar code information. However, you must tap the Save button to save your data correctly and to continue scanning.\nYou can erase bar code data in a field. Scan again and it is replaced. If you tap the New button, you have to tap the bar code field name again to activate it.\nUsing the View Button\nThe View button lets you choose to view by index or key fields. Tap the View button, then tap either index or the key field.\nViewing Data in the Browser View\nYou can browse through all your data with the Browser View. In the Data Entry View, tap the Overview Dot in the center of the arrows to display the Browser View. Next, tap one of the poplists to display a selection of all fields in the cabinets. Then select an entry to view by tapping it.\nChoose the fields you want displayed in the Browser View when creating fields in the Template View. Tap the Editor triangle in the upper-right corner of a text field. The Text Field Editor displays. Select the Key Field checkbox. Key fields appear in the View By: poplist of the Browser View.\nTo view by index, tap the View By: button and select Index.\n\n\nUsing the Find Button\nUse the Find button in the Browser View to retrieve individual items or specific groups of data.\nWhen you tap the Find button, the Find View displays. Here you can specify the data you need to locate. For example, to find all clients named Smith, write the word Smith next to Text.\nTap the Find button. All entries with the name Smith in the fields being searched display in the Browser View.\nNote: The word Text displays in the Find View if you have Index selected in the View By: poplist. However, if one of your key fields is selected, the name of that field appears here.\n\n\nUsing the Query Table\nThe Query Table is located in the Find View of the Browser View. The Query Table lets you enter specific criteria for complex data searches. To access the query, tap the Find button in the Browser View, then select the More Choices button in the Find View.\nThe Query View has two sections:\n\n\t1\tCriteria Entry - Here you can select a field, set a condition for the find to meet, and designate text or numbers to find in the field. All fields can be accessed through a poplist by tapping on the button listing a field name. The Query Builder button displays a poplist with the following conditions: <, >, <=, >=, =, <>, contains, and range.\nEnter the text you want to find in the space provided next to the buttons. Next, tap the Add to Query button and all the information displays in the Query Table.\n\n\t2\tQuery Table - The Query Table contains all criteria-entry information. Up and down arrows let you view lengthy information. Once all your desired criteria is added to the Query Table, tap the Find button in the lower- right corner. The word searching displays next to the Add to Query button. When the search ends, the number of found entries prints. To view the found information, return to the Browser View by tapping the X. To delete criteria entry information from the Query Table, tap it and it disappears. Tap the Fewer Choices button in the Query Table to return to the Find View.\n\n\nDeleting an Entry or Deleting All Entries\nYou can delete one cabinet record or all records in a cabinet. To do this, first display the Data Entry View and tap the Action button.\nTo delete the currently displayed record, tap Delete Entry. A message asks for confirmation. Tap the OK button or the Cancel button. If you tap OK, the record disappears.\nTo delete all records in the cabinet, tap Delete All Entries. A message asks for confirmation. Tap the OK button or the Cancel button. If you tap OK, all records in the cabinet disappear.\n\n\nintroduction and installation | tutorial | cabinet view | template view | toolbar | data entry view | printing, faxing, mailing | beaming | filepad link - mac | filepad synchronicity | apple events | tips & techniques",
+   "chars": 7810
+  },
+  {
+   "file": "Manual.sit/Manual/fplinkmac/default.html",
+   "kind": "html",
+   "text": "When you're away from the office, wouldn't it be handy to have data from your Macintosh with you? FilePad Link - Macintosh makes this possible. With FilePad Link, you can import and export information between FilePad and your Macintosh.\nIn the morning, use FilePad Link to transfer data from your Macintosh to FilePad. Then during the day, you can easily access client information, inventory numbers, or other vital data. At the end of the day, transfer information from FilePad back to your Macintosh.\nIf you have not installed FilePad Link - Macintosh yet, see Chapter 1: Introduction and Installation.\nConnecting a Newton to Your Macintosh\nConnect the Connection Cable to either the modem or printer port on your Macintosh. Attach the other end of the Connection Cable to your Newton's Communications Port.\nLaunching FilePad Link\nOn your Macintosh, find and double-click the FilePad Link-Macintosh icon to open the application. On your Newton, tap the FilePad Link button in the Extras Drawer.\n\n\nOn the Macintosh, choose Select Port from the Utilities menu. On the dialog box that displays, select Modem port, Printer port, or Printer-Modem port. Select Printer-Modem port only if you are using a PowerBook with a built-in modem.\n\n\nClick the Connect button on your computer. On your Newton, you can replace existing cabinet entries with new ones having the same name by selecting Overwrite existing cabinet entries. Tap your Newton's Options button, make sure Macintosh serial is selected, and tap Save. Then tap the Newton's Connect button. The progress areas on your Macintosh and Newton inform you when the connection is established, and the Connect button changes to a Disconnect button.\n\n\nFormatting Data for FilePad Link\nData being transferred into FilePad must be tab delimited. Any text editor that supports an ASCII file format should work. Enter your data using a tab to separate each field and a carriage return to separate each record. The following example sends data to a two field cabinet in FilePad.\nExample: dog <tab> cat <return&rt;\nThis sequence places dog and cat in separate fields in a FilePad cabinet entry. The <tab> tells FilePad Link to go to a new field. The <return&rt; tells FilePad Link to go to a new entry.\nBuilding a Format\nPrior to downloading information, you need to build a format for the receiving cabinet.\n\n\nChoose Build Format... under the Utilities menu. A window displays all available cabinets. Double-click the cabinet name where the format is to be built. When complete, the FilePad Link - Macintosh's Progress area displays the message, \"Successfully completed building the format...\" FilePad Link's message says, \"Data transfer complete.\" Tap the close box to close.\nDownloading With FilePad Link\nTo send information to a FilePad cabinet, click the Download button in Filepad Link -Macintosh. A window displays a list of available data files to send, a Destination button, and a File Format button. A destination file and file format must be selected for FilePad to accept the information. If they are not selected, the operation is cancelled when the Open button is selected.\n\n\nSelect a data file to send by highlighting it in the window. Next, click the Destination button.\nThe FilePad Cabinets window displays. Select a cabinet destination by highlighting it, and then click the Done button. You can also double-click the destination cabinet.\n\n\nAfter selecting a destination, click the File Format button to display the File Format window. Highlight a file format on the left and click the OK button. You can also double-click a file format to select it.\n\n\nFinally, click the Open button to begin the transfer. Check the progress area for messages on the status of the data sent. When completed, the Progress Box in Filepad Link - Macintosh should display \"Data transfer complete...\" FilePad Link's Progress Box should also say \"Data transfer complete...\"\nUploading With FilePad Link\nTo upload a file from your Newton to your Macintosh, click the Upload button on your computer. An Upload Preferences dialog box displays. Here, select a cabinet to upload and click OK. A Save As dialog box displays. Enter a name and select a destination for the file. Click the OK button. The Progress window informs you when the transfer finishes.\nYou can also replace an existing text file by checking the appropriate checkboxes when the Upload Preferences dialog box displays.\n\n\nUsing Show Format\nWhen you click the Utilities menu on your computer, you can select Show Format. The Format Display window displays with formats that have been built.\n\n\nDeleting a Format\nIn the Utilities menu, you can select Delete Format. A window displays. Select a format to delete by highlighting it. Then click the Delete button or double-click a format to delete it.\n\n\nWhat Is a Macro?\nA macro lets you download several files to one or more cabinets simultaneously.\nUsing the Macro Builder\nTo display your macros, first click the FilePad Link Macros button in FilePad Link's main window. The Macro Builder window is displayed with your macros in the Macro List.\nNotice the two sections in the Macro Builder. The upper section displays a list of all the macros you created. The lower section displays the contents of your macro after you highlight the macro name in the upper section.\n\n\nUsing Macro Builder's Add Buttons\nIn the upper half of the window, click the Add button to add a macro to the list. Type the name of the new macro and click OK. The new name displays in the Macro List. If you click Cancel or do not type a name, the operation cancels.\nYou can add the contents of the macro by highlighting the name in the upper half and clicking the Add button in the lower half of the Macro Builder window. The Macro Editor displays.\nUsing the Macro Editor\nThe Macro Editor is where you specify the contents of the macro you are creating.\nType the name of the cabinet to receive data in the Cabinet Name Field. Type the name of the text file that contains the data being transferred in the File Name Field, or click the Pick File button to display a list of saved files. Type the format in which the data is to be transferred in the Format Type Field, or click Pick Format to display the list of formats you have built.\nAfter you enter a cabinet name, file name, and format type, click OK to exit. The macro part will now be displayed in the lower half of the Macro Builder window.\nTo add another part to this macro, click the Add button in the lower half again and repeat the above steps.\nUsing Macro Builder's Remove Buttons\nIn the upper half of the window, you can remove a macro name by clicking the Remove button.\nIn the lower half of the window, you can remove information from within a macro by first highlighting the macro name in the upper half, then highlighting the part you want to delete. Click the Remove button in the lower half.\nUsing Macro Builder's Edit Buttons\nTo edit a macro name in the Macro List, highlight one of the macros by clicking it. Then click the Edit button in the upper half of the Macro Builder window. The Macro Editor displays. Here, edit the name and click the OK button.\n\n\nIn the lower half, you can edit parts of the macro by highlighting the Macro name in the upper section, then, highlight the specific part in the lower half by clicking it. Click the Edit button in the lower half of the Macro Builder window to display the Macro Editor. Here, edit the macro's contents.\nUsing the Run Button\nAfter creating a macro, highlight it in the upper section. Then, click the Run button. The files are downloaded from your Macintosh to your Newton according to the macro's specifications.\nQuitting FilePad Link\nTo quit FilePad Link, select Quit from the File menu. Your connection is terminated and the Newton's FilePad Link View closes.\nAvoid closing FilePad Link on your Newton while your computer is sending information. If this happens, your Newton freezes, and you need to tap the Newton's Restart button.\n\n\nintroduction and installation | tutorial | cabinet view | template view | toolbar | data entry view | printing, faxing, mailing | beaming | filepad link - mac | filepad synchronicity | apple events | tips & techniques",
+   "chars": 8193
+  },
+  {
+   "file": "Manual.sit/Manual/install/default.html",
+   "kind": "html",
+   "text": "Presenting FilePad, the flat-file database for Newton Personal Digital Assistants (PDAs). FilePad allows you to manage information on the go and transfer data to and from your personal computer.\nA filing cabinet button represents each database you create. Like a filing cabinet, FilePad stores a variety of files. Unlike the average office filing cabinet, FilePad fits in the palm of your hand. Vital information goes wherever you do.\nFilePad provides the tools you need to create even complex databases. For example, you can build separate databases to track sales contacts, travel expenses, and inventory levels.\nSince FilePad is portable, you can easily update your cabinets anytime, anywhere. All cabinet entries can then be printed and faxed.\nFilePad helps you with your cabinet system in the following ways:\nBuilding Cabinet Templates\nWith FilePad, you can create numberous layouts for cabinet management. For example, FilePad lets you add text fields, borders, radio buttons, checkboxes, paragraph fields, picture fields, and poplists.\nYou can also create formulas that add, subtract, divide, and multiply fields.\nData Entry\nData entry is easy with FilePad. Just use the Newton pen to enter records into FilePad.\nImporting / Exporting Data\nFilePad Link lets you import and export data between your computer and Newton. At the beginning of the day, transfer data from your computer to your newton. Then anytime during they day you can look up pertinent data. At the end of the day, transfer the data back to your computer. FilePad Synchronicity allows you to synchronize new data with a FileMaker Pro database on a Macintosh.\nGraphing Data\nCreate graphs with FilePad's Graph View. FilePad provides three different graph types to choose from -- simple line, scatter, or combination.\nTPS Bar Code Reader\nBar code scanning becomes mobile with FilePad. FilePad supports the TPS Bar Code Reader for the Newton.\nLookUp Fields\nFilePad's LookUp fields let you retrieve data from other databse cabinets.\nTransmitting FilePad Cabinets\nPrint, fax, mail, or beam FilePad cabinets and data to others.\nInstallation Instructions\nTo install all FilePad software on your Macintosh, double-click the 'Install FilePad 1.6' icon. A splash screen will appear; click OK to dismiss the splash screen. Select a folder if desired, and click the Install button. If you do not specify a folder for the installation, FilePad will be installed onto your startup disk.\nThe FilePad, FilePad Utils and FilePad Link packages all need to be downloaded to your Newton PDA. There are several different software applications from Apple Computer that can download Newton packages. The application you need depends on the operating system of your Newton PDA.\nWhat You Need to Install FilePad\nTo install the FilePad packages onto your Newton PDA running operating system 1.3, you need the Newton Connection Kit or Newton Package Installer. If you have a Newton PDA running operating system 2.0, you need the Newton Backup Utility or Newton Connection Utilities. It is also highly recommended that you use FilePad on a Flash RAM card.\nInstalling the Flash RAM Card\nFollow the instructions that came with the Flash RAM card. When installing the card, select the checkbox that indicates you plan to store new information on the card.\nInstalling FilePad onto your Macintosh\nTo install FilePad onto your Macintosh, double-click the 'Install FilePad 1.6' application. After the installation begins, follow the on-screen instructions to complete the installation.\nNote: FilePad Synchronicity will only install onto systems running Mac OS 8 or higher.\nInstalling FilePad onto your Newton\nIf your Newton is running operating system 1.3, use these steps with your newton Connection Kit or Newton Package Installer. If your Newton is running the 2.0 operating system, follow these steps with the Newton Backup Utility or Newton Connection Utilities.\nPlug the serial cable into the Newton, and connect it to either the Printer or Modem Port. Using the connection software, open the Preferences and choose the name of the port with the connection cable. From the File menu, choose to Open or Install a package. You are prompted to select a package to install. Locate and select FilePad. The computer displays the dialog box \"Installing. Open a Connection from your Newton.\"\nIf you are using an eMate, press the Dock button on your keyboard. If you are using a MessagePad, tap the Extras button. Then tap the Dock or Connect icon.\n\n\nA dialog box indicates the progress of the installation. If the installation is successful, the FilePad button displays in your Newton's Extras Drawer.\n\n\nRepeat the steps above to install FilePad Link and Utils from your Macintosh.\nIf the Installation is Unsuccessful\nIf your installation of FilePad, Utils or FilePad Link is unsuccessful, check the following:\n\n\t•\tIs the Connection Cable connected to the serial port selected in the Connection Kit software?\n\t•\tIf you have questions, send email to support@everchanging.com, or call HCC Technical Support at (800) 349-4344. HCC provides free telephone support for 30 days. After 30 days, please have your credit card ready. You will be billed $2 each minute, with a maximum charge of $25. HCC's tech support hours are 8 AM to 5 PM Central Standard Time. everchanging provides unlimited free technical support via email.\n\n\nintroduction and installation | tutorial | cabinet view | template view | toolbar | data entry view | printing, faxing, mailing | beaming | filepad link - mac | filepad synchronicity | apple events | tips & techniques",
+   "chars": 5574
+  },
+  {
+   "file": "Manual.sit/Manual/printing/default.html",
+   "kind": "html",
+   "text": "Printing, Faxing, and Mailing\nFrom the Cabinet View, you can print, fax, or mail Reports that show each FilePad cabinet's name, number of pages, and number of entries. From the Data Entry View, you can print, fax, or mail individual records or lists of records from the cabinet you are using.\nTo print a report showing the name, number of pages, and number of entries in each FilePad cabinet, first display the Cabinet View. To print an individual entry or list of entries from a cabinet, first display the cabinet's Data Entry View. Tap the Action button, and then tap Print to display the print slip.\nTap Printer to select a printer. If you are printing from the Data Entry View, tap Format and choose Entry-Portrait, Entry-Landscape, or List. Use Entry-Landscape to print up to three entries per page from a cabinet designed for a Newton rotated to sideways orientation.\nIf you select List, the List Print Format View displays. Select the fields you want included in the printout. Use the scroll arrows if necessary. If you tap Sort and select Index, the printout lists the cabinet's entries in their creation order. The cabinet's Key Fields also appear in the Sort list. Select one instead of selecting Index to produce an alphabetical list of entries using the selected Key Field.\nPrior to printing, preview the information you are printing by tapping the Preview button.\nTap the Print button and choose Now or Later. If you choose Now, the information is printed immediately. If you choose Later, the information is spooled to the Out Box. Open the Out Box, found in the Extras Drawer, and print the information when it's convenient. The documentation that came with your PDA has more information about the Out Box.\nNote: The process for printing, faxing, and mailing is slightly different on some older Newton PDAs. Refer to the documentation that came with your PDA if these instructions seem inexact.\nFaxing From FilePad\nTo fax from FilePad, first make sure the Newton Fax Modem is connected. Display the Cabinet View before faxing a report. Display the Data Entry View before faxing entries or lists. After displaying the correct view, tap the Action button in the upper-right corner and tap Fax. The fax slip displays. Tap Name and use the address book that displays to designate a recipient.\nIf you want a cover page, tap Cover Page and make a selection from the list. If you plan to dial the number manually and then transmit, select the Manually Connect checkbox.\nTap Format when faxing from the Data Entry View and choose whether you want to send the information in portrait, landscape, or list form.\nThe Preview button lets you preview the information being faxed.\nTap the Assist button to display the recipient's fax number. The slip that displays can also be used to add a prefix or credit card number to the fax.\nTap the Fax button and choose Now or Later. If you choose Now, the information is faxed immediately. If you choose Later, the information is spooled to the Out Box. Open the Out Box, found in the Extras Drawer, and fax the information when it's convenient.\nMailing From FilePad\nTo send and receive mail, you must have a Newton modem, the proper cables, an electronic mail account, and a Mail Starter Kit. With your Newton information, find either the kit or a booklet called Mail Registration Information. The booklet contains a postcard you can use to request the Mail Starter Kit.\nYou should connect the Newton modem as described in the Fax Modem Guide.\nOpen the view you want to mail. Tap the Action button in the upper-right corner and tap Mail. The mail slip displays. Tap To, Cc, or Bcc and use the address book that displays to designate the recipients of your mail.\nTap Format when mailing from the Data Entry View and choose whether you want to send the information in portrait, landscape, or list form.\nTo view the text only message, tap the Show Text button. Tap the Mail button and choose Now or Later to mail the entry or list. If you choose Later, the information is spooled to the Out Box. Open the Out Box, found in the Extras Drawer, and mail the information when it's convenient.\n\n\nintroduction and installation | tutorial | cabinet view | template view | toolbar | data entry view | printing, faxing, mailing | beaming | filepad link - mac | filepad synchronicity | apple events | tips & techniques",
+   "chars": 4349
+  },
+  {
+   "file": "Manual.sit/Manual/synchronicity/default.html",
+   "kind": "html",
+   "text": "FilePad Synchronicity provides synchronization from FilePad to FileMaker Pro on the Macintosh. Synchonization allows you to export a subset of FileMaker Pro records to your Newton, and update that subset of records from your Newton at a later time. Synchronicity adds new records to FileMaker Pro when they have been entered on the Newton, not transferred. This eliminates the duplicate record problem that frequently occurs with FileMaker Pro's Import feature.\nFilePad Synchronicity Requirements\nFilePad Synchronicity will only install on Macintoshes with Mac OS 8 or higher. FilePad Synchronicity needs to be in the same folder as FilePad Link - Macintosh. QuickTime must be installed for FilePad Synchronicity to operate properly.\nBefore synchronizing a cabinet with Synchronicity, you must have a format set up in FilePad Link-Macintosh for that cabinet. See the FilePad Link - Macintosh chapter for more information about building formats.\nAbout Key Fields\nA key field is a field which is unique among your records. No record should have the same key field value. This is the field that Synchronicity uses to figure out which record is which.\nFor example, if you were synchronizing a contact database, the key field may be the person's name.\nLaunching FilePad Synchronicity\nOn your Macintosh, find and double-click the FilePad Synchronicity 1.6 icon to open the application. On your newton, tap the FilePad Link button in the Extras Drawer.\nOn the Macintosh, type the name of the FilePad cabinet you wish to synchronize. Then click the Get Data button.\nOn the Newton, tap the Connect button.\nFilePad Link - Macintosh will jump to the foreground, and download all records from the selected cabinet. Then Synchronicity will return to the front. On the Macintosh, type the name of the FileMaker Pro database you wish to synchronize.\nNote: The FileMaker Pro database must be open to be recognized by Synchronicity.\nIf the FileMaker Pro database was found, FilePad Synchronicity will switch to the Key Field view. Choose the key field from the pop menu, and click the Choose button. Synchronicity should now switch to the Field Mapping view.\nThe first column of the Field Mapping table contains sample data from your FilePad cabinet. The second column contains the FileMaker Pro fields that the Newton data will be mapped to. For each field you wish to update in FileMaker Pro, highlight the correct row in the table, and choose the proper FileMaker Pro field from the Map To: pop menu.\nWhen you have mapped all of the fields that you wish to transfer, click the Go button.\nNote: The key field must be mapped for Synchronicity to work properly.\n\n\nA progress bar will appear to notify you that the synchronization is taking process.\n\n\nWhen the synchronization is complete, the following dialog will display:\n\n\nClick OK to dismiss the dialog and quit Synchronicity. If you do not wish to download information to the Newton, quit FilePad Link - Macintosh.\n\n\nintroduction and installation | tutorial | cabinet view | template view | toolbar | data entry view | printing, faxing, mailing | beaming | filepad link - mac | filepad synchronicity | apple events | tips & techniques",
+   "chars": 3172
+  },
+  {
+   "file": "Manual.sit/Manual/template_view/default.html",
+   "kind": "html",
+   "text": "The template view contains tools for creating and editing cabinet templates.\nCreating a Cabinet Template\nTo create a cabinet template, first display the Template View by tapping the New button in the Cabinet View. The Template View displays with the canvas area and the tool bar. Enter a name for the cabinet in the Cabinet Name field. FilePad alerts you if you try to create a cabinet with the same name as an existing soup on your Newton. If this happens, choose another name.\n\n\nBuilding Your Customized Template\n\n\nThe tool bar contains several tools which assist in customizing your cabinet with radio buttons, checkboxes, borders, and more. Just tap a tool, and then tap the canvas area of your view. The field displays. For example, if you tap the Text Field Tool (the second tool from the left that looks like a ruler) and then tap the canvas area of the Template View, a Text field displays.\n(For more information about the tool bar, see Chapter 5: The Tool Bar.)\nLayout Options\nIn the Template View, tap the Options button to display the Layout Options View. Here you can select the number of pages you want in your template by tapping on the Pages poplist.\nThe Size poplist, Show Grid, Snap To Grid, and Use Bar Codes checkboxes are also located in the Layout Options View.\n\n\nYou can display a grid by placing a checkmark in the Show Grid checkbox. The size of the grid depends on the size selected in the Size poplist. The Size poplist displays 10, 15, 20, 25, 30, 35, 40, 45, and 50. The higher the number, the bigger the grid boxes. Activate the Snap To Grid checkbox to align fields with the grid boxes.\nSnap To Grid is most effective when the Show Grid checkbox is also activated. After selecting both grid checkboxes, tap the X to close the Layout Options View. Next tap a field tool and tap the canvas area of the Template View. The field aligns in the top left corner of the grid you tap.\nNote: The grid does not display in the Data Entry View.\nActivate the bar code option in the Layout Options View by placing a checkmark in the checkbox.\nUsing the Editor Triangle\nThe Editor triangle in the upper-right corner of fields lets you title and customize fields. To display the Editor, tap the Editor triangle. The Text field, for example, displays the Text Field Editor. Here you can title your field; specify data type as Text, Numbers Only, or Telephone; set indent; and activate the Formula, Key Field, LookUp, Bar code, and Display Only options.\n\n\nChanging Field Names\nIf you change a field name in the Editor View, you must also change it in the Formula Editor if it appears as a variable in a formula.\nFor example, if the field name \"Quiz Score\" is part of a formula and you change \"Quiz Score\" to \"Test Score\" in the Editor View, then you must also change it in the Formula Editor. Otherwise, the following Formula Validation Error message appears when you try to save and close the Template View: \"The formula field has a formula containing an invalid field name: Quiz Score.\"\nThe column titles in the Browser and other poplists automatically show field name changes when you edit a field name.\nUsing the Formula Editor\nThe Formula Editor lets you create multiplication, addition, subtraction, and division formulas for use in your cabinet. Use the +, -, *, and / symbols to create basic formulas.\nThe Editor also supports IF statements. For example: IF |field name| > 0 THEN |field name| * 2\nNote: It is helpful to use keywords like AND, OR, IF, ELSE, THEN in CAPS to assist in formula creation.\nThe following symbols are useful for IF-Then statements: <, >, <=, >=, <>, and =. A semi-colon (;) separates multiple IF statements, variables, and other formulas.\nThe following example adds two fields and stores the sum in another field.\n\n\t1\tCreate three text fields.\n\t2\tTo use a field in a formula, first tap Data Type to display a poplist. Then tap Numbers Only. Do this to all three fields.\n\t3\tAfter tapping Numbers Only in the \"Answer\" field, select the Formula checkbox by tapping it.\n\t4\tNext, tap the Edit Formula button to define the \"Answer\" field's formula.\n\t5\tThe Formula Editor View opens. Tap the Fields button to display the Field Picker View. Here you select the fields that make up your formula. Tap your first field. It displays in the Formula Editor View.\n\t6\tPlace the cursor after the field name. Then tap the Keyboard button near the bottom of the Formula Editor View. When the keyboard displays, tap the plus sign (+). Always use the keyboard to place mathematical symbols in a formula.\n\t7\tPlace the cursor after the plus sign and tap the second field. The field displays next to the plus sign in the Formula Editor View.\n\t8\tWhen your formula is complete, tap the Save button. The Formula Editor View and the Field Picker View closes. Then tap the Save button in the Text Field Editor to save your formula. These two fields are prepared to be added by applying numbers to each field in the Data Entry View.\nNote: Only number fields can be designated as answer fields for your formula. However, both text fields and poplists can be included in the rest of the formula. Make sure the Data Type for all fields in a formula is designated as Numbers Only in the field editors.\nFormula Examples:\n\n\t•\t|field name| + |field name2|\nAdds field name and field name2.\n\t•\t|field name| - |field name2|\nSubtracts field name2 from field name.\n\t•\t|field name| * 2\nMultiplies field name by 2.\n\t•\t|field name| / 3\nDivides field name by 3.\n\t•\t(|field name| - 4) * |field name2|\nSubtracts 4 from the field name and multiplies the result by field name2.\n\t•\t-|field name| * 12\nMultiplies negative field name times 12.\n\t•\tx:=|field name|; |field name2| * x;\nSets variable x equal to field name and takes field name2 times variable x.\n\t•\tIF|field name| > 3 THEN ([omega]field name[omega]* 2) ELSE 0;\nIf the field name is greater than 3, then the field name is multiplied by 2. If not, then 0 is printed.\n\t•\tIF (|field name| > 2) AND (|field name2| < 4) THEN 100;\nIf field name is greater than 2 and field name2 is less than 4, then 100 is printed.\n\t•\tIF (|field name| < 2) THEN 5 ELSE IF (|field name| > 4) THEN 10;\nIf field name is less than 2, then 5 is printed. And if field name is greater than 4, then 10 is printed.\n\t•\tIF (|field name| = 0) THEN 10; IF (|field name2| >= 10 THEN 100;\nIf field name is equal to 0, then 10 is printed. If field name2 is equal or greater than 10, then 100 is printed.\n\t•\tx: = 3; IF (|field name| < x) THEN x := (|field name|); IF (|field name2|)< x THEN x:= (|field name2|) ELSE x;\nSets variable x equal to 3. If field name is less than variable x, then variable x is set equal to field name. If field name2 is less than variable x, then variable x is set equal to field name2. Otherwise, x is printed.\nUsing Fixed Indent\nThe Fixed Indent option assists in lining up fields. To activate Fixed Indent, place a checkmark next to it by tapping the checkbox. To the right of Fixed Indent is the default setting. You can change the default setting for long field names. For example, if a field name is too long, you can increase the default setting to 55 to see the entire field name. Then you may want to change the Fixed Indent to 55 in other fields of that template so they all line up.\nNote: If you do not activate the Fixed Indent, this setting automatically adjusts to the length of the field name.\n\n\nUsing the Key Field\nActivating the Key Field option places the name of the field in the View poplist in the Data Entry View and the View By: poplist in the Browser View. This lets you sort and view entries according to the contents of this field. You can make the following items Key Fields: text fields, radio buttons, poplists, checkboxes, and paragraphs. You cannot make static text, picture, or border fields into Key Fields. Activate Key Field by tapping its checkbox in the field editor. (For more information on key fields, see Chapter 6: Data Entry View.)\n\n\nUsing the LookUp Option\nActivate the LookUp option by placing a checkmark next to it. The LookUp option is found in the Text Field Editor of the Template View.\nIn the Data Entry View, you must highlight a name by tapping it. If the LookUp conditions are met, then the correct information is copied into the field.\nIf more than one field meets the correct conditions, the first match is used. The order of entry determines which field is first.\nIn addition, LookUp fields should be set to Text data type to operate correctly. Any LookUp field set to Numbers Only does not work.\nEdit LookUp\nWhen you place a checkmark in the LookUp checkbox, the Edit LookUp button displays. Tap the Edit LookUp button to display the LookUp field View.\nHere you can set up LookUp formulas. After setting up your formulas, tap the Save button to save them and the X to close the LookUp Field View.\n\n\nFilePad's Telephone\nAfter setting a text field's Data Type to Telephone in the Template View, write a phone number in the Data Entry View. Next, tap the Telephone Text field name and place your Newton against your phone's mouthpiece. Your phone receives the number audibly.\nUsing the TPS Bar Code Reader\nThe Bar Code Reader option lets you attach a Newton compatible bar coding pen to the communication port.\nTo use a field for bar code entry, first display the field's Text Field Editor in the Template View. Next place a checkmark in the Bar Code checkbox by tapping it. Tap the Save button to save and close the editor.\nAfter the Text Field Editor closes, tap the Options button and select the Use Bar Code checkbox. This checkbox must be selected if the template has any bar code fields.\nFilePad makes two distinct sounds to help you determine whether or not a scan is successful. The Newton Plink sound indicates a successful scan. The Newton Fun Beep sound indicates an unsuccessful scan.\nUse the TPS Bar Code Wand IS-400's default settings with FilePad.\n\t•\t9600 baud\n\t•\t1 Start bit\n\t•\t8 Data bits\n\t•\t1 Stop bit\n\t•\tNo parity\n\t•\tCarriage return after data transmission\n\t•\tCodebar start/stops transmitted\n\t•\tMagstripe suppressed\n\t•\tMagstripe stripe 2\n\t•\tXON/OFF disabled\nUsing Display Only\nTo create a field that cannot be modified in the Data Entry View, place a checkmark in the field editor's Display Only checkbox.\n\n\nintroduction and installation | tutorial | cabinet view | template view | toolbar | data entry view | printing, faxing, mailing | beaming | filepad link - mac | filepad synchronicity | apple events | tips & techniques",
+   "chars": 10442
+  },
+  {
+   "file": "Manual.sit/Manual/tnt/default.html",
+   "kind": "html",
+   "text": "Using the Undo Function\nThe Undo function at the bottom of the Newton PDA works with certain parts of FilePad.\n\n\t1\tField Editors - checkboxes and titles are affected.\n\t2\tLayout Options - checkmarks, size, and pages can be undone.\n\t3\tList Print Format Window - the sort list can be changed back.\n\t4\tCabinet Creation - the cabinet name can be undone.\n\t5\tData Entry View - fields, checkboxes, and radio buttons can be changed.\nIllegal Formula Examples\n\n\t1\t1. |field name| ** 1\nDo not use an extra multiplication sign.\n\t2\tIF |field name| < 6 |field name| * 2\nYou need THEN for an IF/THEN formula.\nLegal example:\nIF |field name| < 6 THEN |field name| * 2\n\t3\t|field name| |field name2|\nYou need to include a symbol such as +, /, - or * between the fields.\n\t4\tx = 8; x * |field name|\nPlace a colon after the x.\nLegal example: x:=8; x * |field name|\n\t5\tIF |field name| > 0 THEN 100 IF |field name| < 0 THEN 0\nYou need a semi-colon between the IF statements.\nLegal example:\nIF |field name| > 0 THEN 100; IF |field name| < 0 THEN 0\n\t6\tIF |field name| |field name2| = 0 THEN 100\nYou need AND/OR between fields.\nLegal example:\nIF |field name| AND field name2| = 0 THEN 100\nLegal example:\nIF |field name| OR |field name2| = 0 THEN 100\n\t7\tIF |field name| < 6 THEN 100; 50\nYou need to include ELSE. In the Data Entry View, a formula is legal if the field is greater than six. Entering a number less than six causes an error message to appear because ELSE has not been added. ELSE tells the formula what to do if the field is less than six.\nIf a Variable in a Formula Does Not Function Properly\nVariables may be used in the formulas under certain rules. For example, if you want the letter X to equal five, then the Editor accepts X:=5. The symbol := must be between the variable and the amount it contains. Variables can be used in IF statements and simple arithmetic formulas.\nIf You Receive a Formula Validation Error Message\nIf a field name is changed in the Editor, it also must be edited in a formula calculation. For example, if the field name Quiz Score is part of a formula and it is altered to Test Score, it must also be changed in the Formula Editor. If you don't change it and you attempt to save and close the view, a Formula Validation Error message displays with The formula field has a formula containing an invalid field name: Quiz Score.\nThe column titles in the Browser View and other poplists that show field names automatically update an edited field name.\nIf Your Formula Is Not Calculating Correctly\nFormulas calculate accurately when you have unique field names.\nIf the LookUp Option Is Not Operating\nThe LookUp Option should be set on Text data type in order for it to operate correctly. If your LookUp field is set on Numbers Only or Telephone, it will not work.\nAlso, while using the LookUp Option in the Data Entry View, you must tap on the name of the LookUp field or select AutoLookUp in Options for it to work correctly. When you tap a name, it becomes highlighted. If the LookUp conditions are met, the correct information is copied into the field.\nIf a LookUp field finds more than one field that meets the set criteria, it finds the first match depending upon the order of the entry. After the first field match is found, the LookUp prints that entry and stops.\nIf FilePad Functions Slowly\nIf FilePad seems to be operating slowly, you can speed up the program by turning off AutoLookup and AutoCalc. You can also speed up FilePad by making less key fields.\nIf You Experience Problems With Utilities\nUse Utilities only when FilePad is closed. If you use Utilities while in FilePad, you could experience problems.\nIf Snap To Grid Is Not Functioning\nSnap To Grid functions properly only when the Grid checkbox is selected.\nIf You Want to Type Instead of Write in Text Fields\nIf you want to type information into the text fields, tap twice on the field. If you have the data type set on Text, a text keyboard displays. If you have the data type set on Numbers Only, a numbers keyboard displays. If you have it set on Telephone, a telephone pad displays.\nIf You Receive a Message in the Out Box That Says \"Unable to Print\"\nWhen using the Bar Code option, make sure the Bar Code button in the Data Entry View is not flashing before you print or exit from FilePad. If the Bar Code button is flashing when you attempt to print, a message displays in the Out Box saying, \"Unable to Print.\" If you try to exit FilePad, another view displays saying, \\\"Shut off the Bar Code button.\"\nIf You Receive a Message Saying \"Check Your LookUp Editor\"\nWhen you change a field name, make sure to change it in the LookUp Field Editor. If you don't change the name, you receive a message saying, Check your LookUp Editor.\nAlso, the data type in a LookUp Field Editor must be set as Text. Numbers Only and Telephone can not be used as data types for LookUp Fields.\nIf You Have a Blank Record in Your FilePad Cabinet After Downloading\nWhen creating or editing text data to download to FilePad, avoid hitting the <return> or <enter> key at the end of your information. If you add a carriage return, a blank record displays in your FilePad cabinet after downloading.\nIf You Have the Newton Set to Sleep Automatically But It Does Not Sleep\nNewton can not go to sleep if FilePad Link for the Newton is active. Make sure you close FilePad Link.\nIf You Use Macros to Upload and Download Entries and the Process Fails\nText files need to be located in the same folder or directory as the FilePad Link application. Move the text files to the proper location.\nIf You Run a Script and the Execution Stops Without Explanation\nThe FilePad documentation that shipped with previous versions of FilePad gives the serial port names as modem and printer.\nThe correct names of the serial ports are Modem Port and Printer Port. These names should be used in FileMaker Pro scripts and AppleScript.\nIf a Cabinet Name Does Not Completely Appear in the Cabinet List View\nTap the title below the cabinet's button. The cabinet name displays in full.\nIf You Use an AppleScript to Download or Upload Data in FilePad Link and the Script Fails to Quit\nFilePad Link does not support the quit command in AppleScript. Simple choose Quit from the File menu.\nIf Other Problems Arise While Using FilePad Link\nApple Modem Tool version 1.5.1 or later and AppleTalk ADSP Tool version 1.0.1 or later must be in the Extensions folder for FilePad Link - Macintosh to work properly.\nTo eliminate bus errors and system errors when transferring cabinet data from FilePad Link - Macintosh, turn on 32-bit addressing in your Memory control panel. Power Macintoshes automatically use 32-bit addressing.\nWhen using a macro or other script to download a file on a Macintosh, the text file being downloaded must be in the same folder as the FilePad Link application. In Windows, the text file being downloaded must be in the same directory as the FilePad Link application.\nA screen saver application may interrupt a data upload. To avoid this interruption, set the screen saver to activate after a longer period of time or turn the screen saver off.\nYour Newton does not \"sleep\" when FilePad Link is active. Close FilePad Link on the Newton as soon as you finish using it if you have the Newton set to sleep automatically.\n\n\nintroduction and installation | tutorial | cabinet view | template view | toolbar | data entry view | printing, faxing, mailing | beaming | filepad link - mac | filepad synchronicity | apple events | tips & techniques",
+   "chars": 7484
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/default.html",
+   "kind": "html",
+   "text": "Identifying Tools in FilePad's Tool Bar\nThe tool bar, at the bottom of the Template View, supplies you with a set of tools for building your customized cabinet template.\n\n\nThis chapter identifies and explains the features of each tool starting with the selection tool.\n The Selection Tool\nThe Selection Tool is used for moving fields on the canvas area of the Template View. When the Selection Tool is active, tap on a field and drag it to the desired location.\nYou can also use the Selection Tool to resize fields. To resize a field, drag the square in the lower-right corner of the field.\n\n\n The Text Field Tool\nThe Text Field Tool lets you create text, telephone, and number fields for your cabinet template.\nTo use the Text Field Tool, tap the Text Field Tool, and then tap the canvas area of the Template View. A Text field displays. Use the Selection Tool to resize text fields by dragging the square in the lower-right corner. Poplists, picture fields, borders, and paragraph fields can also be resized this way.\nTo title and customize your text field, tap the Editor triangle. The Text Field Editor displays. Here, write the field's title, for example \"fax number.\" Next specify data type by tapping the Data Type poplist. Choose either text, numbers only, or telephone.\n\n\nActivate one of the Text Field Editor's options by tapping the corresponding checkbox.\n\n\t•\tFormula makes the contents of the field the answer of other fields.\n\t•\tFixed Indent assists in lining up fields.\n\t•\tKey Field displays the field in the Browser View found in the Data Entry View.\n\t•\tLookUp lets you copy information from a field in another cabinet and place it in the field you're working on. After selecting the LookUp checkbox, tap the Edit LookUp button to display the LookUp Field View. This view has three sections:\n\n\t1\tCabinets show the current cabinet name. A LookUp poplist lets you choose a cabinet from which you can search for information.\n\t2\tCondition displays two poplists. Here, choose fields to meet the IF and EQUALS conditions.\n\t3\tLookUp includes a poplist. Here, select a field to copy into the LookUp field you are creating.\n\t•\n\t•\tBar code programs the field to accept data from a TPS Bar Code Reader.\n\t•\tDisplay Only lets you edit the field only in the Template View. When you place a checkmark next to Display Only, you cannot alter this field in the Data Entry View.\nAfter choosing your options in the Text field Editor, tap the Save button to save your settings and close the Text Field Editor.\n The Radio Buttons Tool\nThe Radio Buttons Tool creates radio buttons in sets of two. Radio buttons give you one of two options, unlike checkboxes which let you make more than one selection.\nTo create radio buttons, tap the Radio Buttons Tool, then tap the canvas area of the Template View. A Radio Buttons field displays.\nTo title and personalize your radio buttons, tap the Editor triangle in the upper-right corner. The Radio Button Editor is displayed. Write in the title of your radio buttons on the lines titled Item 1 and Item 2. You can choose Key Field and Display Only by tapping the appropriate checkboxes.\nTap the Save button to save your data and close the Radio Button Editor.\n\n\n The Poplist Tool\nThe Poplist Tool creates a field with a poplist. A diamond to the left of the title indicates the field includes a poplist.\nTo create a poplist field, tap the Poplist Tool, then tap the canvas area of the Template View. A Poplist field displays.\n\n\nTo title and customize your poplist, tap the Editor triangle. The Poplist Editor will display. Here, write the title of the poplist.\nTap the Edit List button to display the List Editor View. Use this view to define the pop list's contents. Tap New to create a new list item. Any highlighted list item, including the new list item you create by tapping New, can be renamed by entering a name on the dotted line and tapping the Change button. To remove a list item, highlight the item by tapping it, and then tap Delete. Use the small up and down arrows to view list items not shown if the list has more than ten items.\nNext, specify data type by tapping the Data Type poplist. Choose Text, Numbers Only, or Telephone.\nYou can choose to activate the options Fixed Indent, Key Field and Display Only by tapping the appropriate checkboxes. Tap the Save button to save your data and close the Poplist Editor.\n The Checkbox Tool\nTo create a checkbox, tap the Checkbox Tool, then tap the canvas area of the Template View. A field titled New Check displays.\nTitle and customize your checkbox by tapping the Editor triangle. The Checkbox Editor displays. Here, title your checkbox. Activate Key Field or Display Only by tapping the appropriate checkboxes.\nWhen you're finished, tap the Save button to save your data and close the Checkbox Editor.\n\n\n The Static Text Tool\nThe Static Text Tool creates fields that cannot be edited in the Data Entry View, although you can edit them in the Template View.\nTo create a static text field, first tap the Static Text Tool. Next, tap the canvas area of the Template View. A static text field displays.\nTo customize the static text field, tap the Editor triangle to display the Static Text Editor. Here, title your field.\n\n\n\t•\tTap Font to display a poplist. You can choose a simple (sans serif) or fancy (serif) font by tapping one.\n\t•\tTap Style to display a poplist. Tap plain, bold, or underline.\n\t•\tTap Size. Then tap 9, 10, 12, 18, 24, 36, or 48 to choose a font size.\n\t•\tTap Format. Then tap opaque, transparent, or inverted.\n\n\nPlace the Static Text field on every page by selecting the Show on all pages checkbox.\nTap the Save button to save your data and close the Static Text Editor.\n The Picture Tool\nThe Picture Tool lets you create a field for sketching.\nTo create a Picture field, tap the Picture Tool, and then tap the canvas area of the Template View. A Picture field displays.\nTo title your picture field, tap the Editor triangle. Here, write the name of your Picture field. Select the Display Only checkbox if you do not want the Picture field to be editable in the Data Entry View. When you're finished, tap the Save button to close the Picture Field Editor.\n\n\n The Border Tool\nThe Border Tool lets you create a variety of borders to accent your fields. For example, you can place an opaque Static Text field on top of a light grey Border field.\nTo create a border, tap the Border Tool, then tap the canvas area of the Template View. A Border field displays.\nTap the Editor triangle to display the Border Editor. Choose from various frames, frame widths, roundness, shadows, or fills. Place the border on all pages by selecting the appropriate checkbox. Then tap the Save button to close the Border Editor.\n\n\n The Paragraph Tool\nThe Paragraph Tool makes a field with several lines to accommodate large amounts of text.\nTo create a Paragraph field, tap the Paragraph Tool, then tap the canvas area of the Template View. A Paragraph field displays.\nTo title and customize your Paragraph field, tap the Editor triangle in the upper-right corner of the Paragraph field. The Paragraph Editor displays. Here, write the title of the Paragraph field. You can also activate Key Field and Display Only by tapping the checkboxes.\nTap the Save button to save your format and close the Paragraph Editor.\n\n\n The Zap Tool\nTo delete a field, tap the Zap Tool, and then tap the field on the canvas area of the Template View. The field disappears in a cloud of smoke.\n\n\n The Align/Nudge/Page Tool\nWhen you tap the Align/Nudge/Page Tool, the tool displays on the canvas area of the Template View.\n\n\t1\tThe Align Tool lets you line up fields by their top, bottom, right, or left edges. To use the Align Tool, highlight the fields you want lined up by tapping on them. Then tap one of the four sets of lines.\n\n\n\t2\tThe Nudge Tool moves your fields up, down, left, or right. Highlight a field by tapping it. Then tap the arrow which points in the direction you wish to move your field.\n\t3\tThe Page button lets you move fields from one page to another. If you have a field on page 1 and you want to move it to page 3, highlight that field and tap the Page button. A poplist of pages displays. Tap 3 and your field disappears from page 1 and displays on page 3.  The Layered Tool\nUse the Layered Tool to move a field below another field to the front.\nTo use the Layered Tool, first tap on it, and then tap a field on the canvas area of the Template View. The field moves to the front of other fields.\n\n\nintroduction and installation | tutorial | cabinet view | template view | toolbar | data entry view | printing, faxing, mailing | beaming | filepad link - mac | filepad synchronicity | apple events | tips & techniques",
+   "chars": 8705
+  },
+  {
+   "file": "Manual.sit/Manual/tutorial/default.html",
+   "kind": "html",
+   "text": "Introduction\nThis chapter explains how to use the FilePad Utils application, open existing FilePad cabinets, and use a cabinet's fields.\nUsing the Utils Application\nUse the Utils application to install sample cabinets into FilePad or to remove all of FilePad's cabinets and data. If you are using FilePad, please close it before opening Utils. Utils works best when FilePad is closed.\nTo install FilePad's Tutorial cabinet, first tap your Newton's Extras button. Then tap the Utils button. The FilePad Utilities View displays. Tap the Create Data button to see the list of sample cabinets. Copy all sample cabinets into FilePad by tapping Add All Samples. Copy a single cabinet by tapping its name in the list. Use either of these methods to copy the Tutorial cabinet.\n\n\nA \"please wait...\" message displays during cabinet installation. When this message disappears close the FilePad Utilities View by tapping the X.\nNote: When you tap Remove Data, a warning displays. If you then tap OK, all FilePad cabinets and data are removed, including cabinets and data not created by FilePad Utils. Tap Cancel if you've decided not to remove all FilePad data.\nLaunching FilePad\nLaunch FilePad by tapping the FilePad icon in the Extras Drawer. After FilePad launches, close the About View by tapping the X. The Cabinet View displays.\nOpening the Tutorial Cabinet\nTap the Tutorial cabinet to open it.\n\n\nThe view that displays is called the Data Entry View. This is where you enter data into the Tutorial template.\nData Entry View\n\n\nThe fields in the Tutorial are described in the order they appear.\nStatic Text Field\nThe text at the top of the screen \"FilePad Tutorial\" is a Static Text field. You cannot edit static text fields in the Data Entry View, but you can edit them in the Template View. Use Static Text fields for titles, headings or labels.\n(For more information on the Static Text field, click the Tool Bar button to the left of this text.)\nText Field\nBelow the FilePad Tutorial heading are three fields for entering text, numbers, and telephone numbers.\nThe first Text field is useful for writing information such as names. Try out the Text field by writing information such as names. Try out the Text field by writing your name. If you handwriting is not recognized, tap twice on the word to display a list of choices. If your name does not display in the list, tap the Keyboard icon to display the keyboard. Here, type your name and tap the X.\nThe second Text field is used to enter numbers such as age, quantity, or year. Test the numbers Text field by entering your age. If the number you write is not recognized, tap twice on the number to display a poplist. If your age does not display in the poplist, tap the Keyboard button to display the keyboard. Here, type your age and tap the X.\n(For more information on the Text field, click the Tool Bar button to the left of this text.)\nRadio Buttons Field\nBelow the three text fields is a Radio Buttons field: \"Radio Button One' and \"Radio Button Two.\" Use Radio Buttons to track data that has only one of two possibilities. For example, you might create a Radio Buttons field to keep track of clients on a mailing list who want information sent to an alternative address.\nTo select a button, tap on one.\n(For more information on the Radio Buttons field, click the Tool Bar button to the left of this text.)\nCheckbox Field\nTo the right of the Radio Buttons field is the Checkbox field. You can use the Checkbox field to keep track of a variety of data.\nTest the Checkbox field by tapping on it. A checkmark appears in the checkbox.\n(For more information on the Checkbox field, click the Tool Bar button to the left of this text.)\nPoplist Field\nBelow the Radio Buttons field is the Poplist field. Try out the Poplist field by tapping on the diamond. A poplist with four items displays.\nTap one of the items, and it displays in the Poplist field.\n(For more information on the Poplist field, click the Tool Bar button to the left of this text.)\nPage Indicators\nUse the right and left arrows on the bottom of the view to change pages. For example, turn to page two of the Tutorial by tapping the right-pointing arrow. Tap the current page number and choose a page from the pop list that displays to move more than one page at a time.\nPicture Field\nThe second page of the Tutorial contains a Picture field. This field is useful for drawing sketches or diagrams.\nTest the Picture field by drawing a happy face in the canvas area of the Picture field.\n(For more information on the Picture field, click the Tool Bar button to the left of this text.)\nBorder Field\nSurrounding the Picture field is a Border field. The Border field can be used to accent any item in your cabinet.\nBorders can vary in size, thickness and shading.\n(For more information on the Border field, click the Tool Bar button to the left of this text.)\n\n\nParagraph Field\nThe third page of the Tutorial contains a Paragraph field. The Paragraph field looks similar to a piece of notebook paper.\nUse the Paragraph field for entering large amounts of text. To test the Paragraph field, write some notes on the lines.\n(For more information on the Paragraph field, click the Tool Bar button to the left of this text.)\n\n\nFormula Field\nThe fourth page of the Tutorial contains three text fields. The first two fields are numbers text fields. The third field is a numbers text field that contains a formula. This formula adds the first two numbers fields and places the sum in the third field.\nTry out the formula field by writing number 1 in the first field and number 2 in the second field. To calculate the formula, tap the Calc button. The number 3 displays in the Formula field.\n(For more information on the Formula field, click the Tool Bar button to the left of this text.)\n\n\nintroduction and installation | tutorial | cabinet view | template view | toolbar | data entry view | printing, faxing, mailing | beaming | filepad link - mac | filepad synchronicity | apple events | tips & techniques",
+   "chars": 6005
+  }
+ ],
+ "images": [
+  {
+   "file": "Manual.sit/Manual/tutorial/space.gif",
+   "src": "media/2daeaa8b5f19/space.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/tutorial/images/header.gif",
+   "src": "media/478cba4210a9/header.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/tutorial/images/tutorial_button.gif",
+   "src": "media/10ea11feeee5/tutorial_button.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/tutorial/images/field_types.gif",
+   "src": "media/00f1ef7b121a/field_types.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/tutorial/images/create_data.gif",
+   "src": "media/7ef8dcec3c9e/create_data.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/tutorial/images/formula_field.gif",
+   "src": "media/08071a2a9d2f/formula_field.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/tutorial/images/page_2.gif",
+   "src": "media/e08d018983f6/page_2.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/tutorial/images/page_3.gif",
+   "src": "media/41c3db10a0e0/page_3.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/install/space.gif",
+   "src": "media/2daeaa8b5f19/space.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/install/images/install1.gif",
+   "src": "media/6a67b71b36bd/install1.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/beaming/space.gif",
+   "src": "media/2daeaa8b5f19/space.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/beaming/images/header.gif",
+   "src": "media/0f37dd62908f/header.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/beaming/images/looking_for_receiver.gif",
+   "src": "media/0ce388efe1d5/looking_for_receiver.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/beaming/images/entry_options.gif",
+   "src": "media/fd303f71e7ab/entry_options.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/beaming/images/beam_illustration.gif",
+   "src": "media/80bbcd64dc51/beam_illustration.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/images/filepad_logo.gif",
+   "src": "media/436f9f77f762/filepad_logo.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/images/header.gif",
+   "src": "media/4a8240bcff94/header.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/images/extras1.gif",
+   "src": "media/9fc599422222/extras1.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/images/top_left.gif",
+   "src": "media/796b0a4cab93/top_left.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/images/logo_small.jpg",
+   "src": "media/f14ecf7e8173/logo_small.jpg"
+  },
+  {
+   "file": "Manual.sit/Manual/images/toolbar.gif",
+   "src": "media/8c9e97868282/toolbar.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/images/tools.gif",
+   "src": "media/2f747614d390/tools.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/images/background.gif",
+   "src": "media/d01ef7456b6d/background.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/printing/space.gif",
+   "src": "media/2daeaa8b5f19/space.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/printing/images/header.gif",
+   "src": "media/3672a975795b/header.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/space.gif",
+   "src": "media/2daeaa8b5f19/space.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/images/zap_picture.gif",
+   "src": "media/df9ec2e0361a/zap_picture.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/images/border_editor.gif",
+   "src": "media/21f6fc047fef/border_editor.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/images/paragraph_editor.gif",
+   "src": "media/2308cda79f18/paragraph_editor.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/images/selection_tool.gif",
+   "src": "media/71e1c2a6b020/selection_tool.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/images/header.gif",
+   "src": "media/5cbc9fc04e37/header.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/images/align_tool.gif",
+   "src": "media/3683d7ccec70/align_tool.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/images/static_text_editor.gif",
+   "src": "media/add8b63bacb6/static_text_editor.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/images/static_text_examples.gif",
+   "src": "media/448fec7dd7d1/static_text_examples.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/images/zap_tool.gif",
+   "src": "media/9a7d60176712/zap_tool.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/images/resize.gif",
+   "src": "media/ae92a305b0b3/resize.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/images/border_tool.gif",
+   "src": "media/0d01188d1150/border_tool.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/images/static_text_tool.gif",
+   "src": "media/04abbdc8927c/static_text_tool.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/images/checkbox_tool.gif",
+   "src": "media/b9b1d456e368/checkbox_tool.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/images/picture_field_editor.gif",
+   "src": "media/1e80db0c4598/picture_field_editor.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/images/text_field_editor.gif",
+   "src": "media/58ca38483065/text_field_editor.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/images/picture_tool.gif",
+   "src": "media/13576733a412/picture_tool.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/images/text_field_tool.gif",
+   "src": "media/8be1ac5ee2b0/text_field_tool.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/images/checkbox_editor.gif",
+   "src": "media/86b99edcb3de/checkbox_editor.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/images/paragraph_tool.gif",
+   "src": "media/59fa03111155/paragraph_tool.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/images/poplist_editor.gif",
+   "src": "media/b15d008e65c6/poplist_editor.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/images/radio_buttons_tool.gif",
+   "src": "media/321c28871251/radio_buttons_tool.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/images/layered_tool.gif",
+   "src": "media/31134e3f95fa/layered_tool.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/images/align_toolbar.gif",
+   "src": "media/ac51f12922dc/align_toolbar.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/images/poplist_tool.gif",
+   "src": "media/aface48d9645/poplist_tool.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/images/radio_button_editor.gif",
+   "src": "media/4ad68fee3101/radio_button_editor.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/template_view/space.gif",
+   "src": "media/2daeaa8b5f19/space.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/template_view/images/template_1.gif",
+   "src": "media/2d701b8f92d9/template_1.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/template_view/images/header.gif",
+   "src": "media/5dc09095efe0/header.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/template_view/images/layout_options.gif",
+   "src": "media/375034139318/layout_options.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/template_view/images/text_field_editor.gif",
+   "src": "media/aa3e76edf961/text_field_editor.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/template_view/images/fixed_indent.gif",
+   "src": "media/3dbbf030e3c6/fixed_indent.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/template_view/images/lookup.gif",
+   "src": "media/9a18a68692a3/lookup.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/template_view/images/overview_dot.gif",
+   "src": "media/163f759a1296/overview_dot.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/tnt/space.gif",
+   "src": "media/2daeaa8b5f19/space.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/tnt/images/header.gif",
+   "src": "media/2dd2c185e15d/header.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/data_entry_view/space.gif",
+   "src": "media/2daeaa8b5f19/space.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/data_entry_view/images/graph_views.gif",
+   "src": "media/a8d942112116/graph_views.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/data_entry_view/images/header.gif",
+   "src": "media/8fee379cb4bb/header.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/data_entry_view/images/find_slip.gif",
+   "src": "media/e7dab3021cea/find_slip.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/data_entry_view/images/query_builder_poplist.gif",
+   "src": "media/7eb059c2043a/query_builder_poplist.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/data_entry_view/images/field_poplists.gif",
+   "src": "media/bfab75f86b01/field_poplists.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/data_entry_view/images/mod-calc.gif",
+   "src": "media/ae1fe169a0ad/mod-calc.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/data_entry_view/images/entry_options.gif",
+   "src": "media/c953c6bf5d8e/entry_options.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/data_entry_view/images/tap_cabinet.gif",
+   "src": "media/768295b74312/tap_cabinet.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/data_entry_view/images/bar_code_button.gif",
+   "src": "media/9e18e42d0134/bar_code_button.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/cabinet_view/space.gif",
+   "src": "media/2daeaa8b5f19/space.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/cabinet_view/images/header.gif",
+   "src": "media/7710cd38627b/header.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/cabinet_view/images/about.gif",
+   "src": "media/64c82686afae/about.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/appleevents/space.gif",
+   "src": "media/2daeaa8b5f19/space.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/appleevents/images/header.gif",
+   "src": "media/697d364e2396/header.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/appleevents/images/script_definition_window.gif",
+   "src": "media/ca8406dd98d7/script_definition_window.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/appleevents/images/specify_apple_event.gif",
+   "src": "media/382f59836312/specify_apple_event.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/appleevents/images/event_class_type.gif",
+   "src": "media/b921e1d69b9f/event_class_type.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/fplinkmac/space.gif",
+   "src": "media/2daeaa8b5f19/space.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/fplinkmac/images/header.gif",
+   "src": "media/612ac007b972/header.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/fplinkmac/images/destination_cabinet.gif",
+   "src": "media/a00e9507f4e0/destination_cabinet.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/fplinkmac/images/upload_preferences.gif",
+   "src": "media/fb11527a1bc2/upload_preferences.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/fplinkmac/images/select_format.gif",
+   "src": "media/19ce3ed590bd/select_format.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/fplinkmac/images/cabinets.gif",
+   "src": "media/a1e090f9a3c7/cabinets.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/fplinkmac/images/delete_format.gif",
+   "src": "media/41be34af88b1/delete_format.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/fplinkmac/images/select_port.gif",
+   "src": "media/403bf9bec9c9/select_port.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/fplinkmac/images/macro_name.gif",
+   "src": "media/f4b4e98fb6f3/macro_name.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/fplinkmac/images/macro_builder.gif",
+   "src": "media/9cd94114a40b/macro_builder.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/fplinkmac/images/select_dl_file.gif",
+   "src": "media/0ed6d248217f/select_dl_file.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/fplinkmac/images/format_display.gif",
+   "src": "media/f9a4e5daa6a5/format_display.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/fplinkmac/images/connect.gif",
+   "src": "media/3dfd0c5aa41f/connect.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/synchronicity/space.gif",
+   "src": "media/2daeaa8b5f19/space.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/synchronicity/images/header.gif",
+   "src": "media/81341312e219/header.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/synchronicity/images/successful.gif",
+   "src": "media/290cca65cb37/successful.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/synchronicity/images/progress.gif",
+   "src": "media/99f7e64735a8/progress.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/synchronicity/images/field_mapping.gif",
+   "src": "media/5e519c5cf227/field_mapping.gif"
+  }
+ ],
+ "files": [
+  {
+   "file": "FilePadLink.sit",
+   "size": 572643,
+   "role": "archive",
+   "download": "unna/applications/database/FilePad1.61-FREE/FilePadLink.sit"
+  },
+  {
+   "file": "Manual.sit",
+   "size": 315668,
+   "role": "archive",
+   "download": "unna/applications/database/FilePad1.61-FREE/Manual.sit"
+  },
+  {
+   "file": "filepad_source.dmg.gz",
+   "size": 204589,
+   "role": "archive",
+   "download": "unna/applications/database/FilePad1.61-FREE/filepad_source.dmg.gz"
+  },
+  {
+   "file": "FilePad Utils.pkg",
+   "size": 84800,
+   "role": "package",
+   "download": "unna/applications/database/FilePad1.61-FREE/FilePad Utils.pkg"
+  },
+  {
+   "file": "FilePad.pkg",
+   "size": 271760,
+   "role": "package",
+   "download": "unna/applications/database/FilePad1.61-FREE/FilePad.pkg"
+  },
+  {
+   "file": "FilePadLink.sit/FilePad Link/.DS_Store",
+   "size": 6148,
+   "role": "other"
+  },
+  {
+   "file": "FilePadLink.sit/FilePad Link/Icon\r",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "FilePadLink.sit/FilePad Link/FilePad Synchronicity 1.6.1",
+   "size": 16697,
+   "role": "other"
+  },
+  {
+   "file": "FilePadLink.sit/FilePad Link/FilePad Link -Mac",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "FilePadLink.sit/FilePad Link/FilePad Link.pkg",
+   "size": 45820,
+   "role": "package",
+   "download": "unpacked/0df9f5b74b72/FilePad Link.pkg"
+  },
+  {
+   "file": "Manual.sit/Manual/.DS_Store",
+   "size": 6148,
+   "role": "other"
+  },
+  {
+   "file": "Manual.sit/Manual/Icon\r",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "Manual.sit/Manual/FilePad 1.6 Manual.html",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "Manual.sit/Manual/tutorial/default.html",
+   "size": 9755,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "Manual.sit/Manual/tutorial/space.gif",
+   "size": 43,
+   "role": "image",
+   "src": "media/2daeaa8b5f19/space.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/tutorial/images/header.gif",
+   "size": 641,
+   "role": "image",
+   "src": "media/478cba4210a9/header.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/tutorial/images/tutorial_button.gif",
+   "size": 7447,
+   "role": "image",
+   "src": "media/10ea11feeee5/tutorial_button.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/tutorial/images/field_types.gif",
+   "size": 8049,
+   "role": "image",
+   "src": "media/00f1ef7b121a/field_types.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/tutorial/images/create_data.gif",
+   "size": 3935,
+   "role": "image",
+   "src": "media/7ef8dcec3c9e/create_data.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/tutorial/images/formula_field.gif",
+   "size": 7269,
+   "role": "image",
+   "src": "media/08071a2a9d2f/formula_field.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/tutorial/images/page_2.gif",
+   "size": 7565,
+   "role": "image",
+   "src": "media/e08d018983f6/page_2.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/tutorial/images/page_3.gif",
+   "size": 6204,
+   "role": "image",
+   "src": "media/41c3db10a0e0/page_3.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/install/default.html",
+   "size": 8753,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "Manual.sit/Manual/install/space.gif",
+   "size": 43,
+   "role": "image",
+   "src": "media/2daeaa8b5f19/space.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/install/images/install1.gif",
+   "size": 1272,
+   "role": "image",
+   "src": "media/6a67b71b36bd/install1.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/beaming/default.html",
+   "size": 7236,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "Manual.sit/Manual/beaming/space.gif",
+   "size": 43,
+   "role": "image",
+   "src": "media/2daeaa8b5f19/space.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/beaming/images/header.gif",
+   "size": 685,
+   "role": "image",
+   "src": "media/0f37dd62908f/header.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/beaming/images/looking_for_receiver.gif",
+   "size": 747,
+   "role": "image",
+   "src": "media/0ce388efe1d5/looking_for_receiver.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/beaming/images/entry_options.gif",
+   "size": 1833,
+   "role": "image",
+   "src": "media/fd303f71e7ab/entry_options.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/beaming/images/beam_illustration.gif",
+   "size": 1227,
+   "role": "image",
+   "src": "media/80bbcd64dc51/beam_illustration.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/images/filepad_logo.gif",
+   "size": 1031,
+   "role": "image",
+   "src": "media/436f9f77f762/filepad_logo.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/images/header.gif",
+   "size": 1142,
+   "role": "image",
+   "src": "media/4a8240bcff94/header.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/images/extras1.gif",
+   "size": 3908,
+   "role": "image",
+   "src": "media/9fc599422222/extras1.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/images/top_left.gif",
+   "size": 135,
+   "role": "image",
+   "src": "media/796b0a4cab93/top_left.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/images/logo_small.jpg",
+   "size": 9638,
+   "role": "image",
+   "src": "media/f14ecf7e8173/logo_small.jpg"
+  },
+  {
+   "file": "Manual.sit/Manual/images/toolbar.gif",
+   "size": 9582,
+   "role": "image",
+   "src": "media/8c9e97868282/toolbar.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/images/tools.gif",
+   "size": 507,
+   "role": "image",
+   "src": "media/2f747614d390/tools.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/images/background.gif",
+   "size": 373,
+   "role": "image",
+   "src": "media/d01ef7456b6d/background.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/printing/default.html",
+   "size": 7384,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "Manual.sit/Manual/printing/space.gif",
+   "size": 43,
+   "role": "image",
+   "src": "media/2daeaa8b5f19/space.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/printing/images/header.gif",
+   "size": 1099,
+   "role": "image",
+   "src": "media/3672a975795b/header.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/default.html",
+   "size": 15729,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/space.gif",
+   "size": 43,
+   "role": "image",
+   "src": "media/2daeaa8b5f19/space.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/images/zap_picture.gif",
+   "size": 4206,
+   "role": "image",
+   "src": "media/df9ec2e0361a/zap_picture.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/images/border_editor.gif",
+   "size": 2741,
+   "role": "image",
+   "src": "media/21f6fc047fef/border_editor.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/images/paragraph_editor.gif",
+   "size": 2170,
+   "role": "image",
+   "src": "media/2308cda79f18/paragraph_editor.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/images/selection_tool.gif",
+   "size": 72,
+   "role": "image",
+   "src": "media/71e1c2a6b020/selection_tool.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/images/header.gif",
+   "size": 740,
+   "role": "image",
+   "src": "media/5cbc9fc04e37/header.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/images/align_tool.gif",
+   "size": 76,
+   "role": "image",
+   "src": "media/3683d7ccec70/align_tool.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/images/static_text_editor.gif",
+   "size": 2715,
+   "role": "image",
+   "src": "media/add8b63bacb6/static_text_editor.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/images/static_text_examples.gif",
+   "size": 2520,
+   "role": "image",
+   "src": "media/448fec7dd7d1/static_text_examples.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/images/zap_tool.gif",
+   "size": 88,
+   "role": "image",
+   "src": "media/9a7d60176712/zap_tool.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/images/resize.gif",
+   "size": 1072,
+   "role": "image",
+   "src": "media/ae92a305b0b3/resize.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/images/border_tool.gif",
+   "size": 83,
+   "role": "image",
+   "src": "media/0d01188d1150/border_tool.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/images/static_text_tool.gif",
+   "size": 81,
+   "role": "image",
+   "src": "media/04abbdc8927c/static_text_tool.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/images/checkbox_tool.gif",
+   "size": 86,
+   "role": "image",
+   "src": "media/b9b1d456e368/checkbox_tool.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/images/picture_field_editor.gif",
+   "size": 2303,
+   "role": "image",
+   "src": "media/1e80db0c4598/picture_field_editor.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/images/text_field_editor.gif",
+   "size": 2780,
+   "role": "image",
+   "src": "media/58ca38483065/text_field_editor.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/images/picture_tool.gif",
+   "size": 90,
+   "role": "image",
+   "src": "media/13576733a412/picture_tool.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/images/text_field_tool.gif",
+   "size": 83,
+   "role": "image",
+   "src": "media/8be1ac5ee2b0/text_field_tool.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/images/checkbox_editor.gif",
+   "size": 2128,
+   "role": "image",
+   "src": "media/86b99edcb3de/checkbox_editor.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/images/paragraph_tool.gif",
+   "size": 93,
+   "role": "image",
+   "src": "media/59fa03111155/paragraph_tool.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/images/poplist_editor.gif",
+   "size": 2691,
+   "role": "image",
+   "src": "media/b15d008e65c6/poplist_editor.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/images/radio_buttons_tool.gif",
+   "size": 89,
+   "role": "image",
+   "src": "media/321c28871251/radio_buttons_tool.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/images/layered_tool.gif",
+   "size": 92,
+   "role": "image",
+   "src": "media/31134e3f95fa/layered_tool.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/images/align_toolbar.gif",
+   "size": 791,
+   "role": "image",
+   "src": "media/ac51f12922dc/align_toolbar.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/images/poplist_tool.gif",
+   "size": 88,
+   "role": "image",
+   "src": "media/aface48d9645/poplist_tool.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/toolbar/images/radio_button_editor.gif",
+   "size": 2608,
+   "role": "image",
+   "src": "media/4ad68fee3101/radio_button_editor.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/template_view/default.html",
+   "size": 15019,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "Manual.sit/Manual/template_view/space.gif",
+   "size": 43,
+   "role": "image",
+   "src": "media/2daeaa8b5f19/space.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/template_view/images/template_1.gif",
+   "size": 3780,
+   "role": "image",
+   "src": "media/2d701b8f92d9/template_1.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/template_view/images/header.gif",
+   "size": 888,
+   "role": "image",
+   "src": "media/5dc09095efe0/header.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/template_view/images/layout_options.gif",
+   "size": 7859,
+   "role": "image",
+   "src": "media/375034139318/layout_options.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/template_view/images/text_field_editor.gif",
+   "size": 3299,
+   "role": "image",
+   "src": "media/aa3e76edf961/text_field_editor.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/template_view/images/fixed_indent.gif",
+   "size": 3124,
+   "role": "image",
+   "src": "media/3dbbf030e3c6/fixed_indent.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/template_view/images/lookup.gif",
+   "size": 4947,
+   "role": "image",
+   "src": "media/9a18a68692a3/lookup.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/template_view/images/overview_dot.gif",
+   "size": 4980,
+   "role": "image",
+   "src": "media/163f759a1296/overview_dot.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/tnt/default.html",
+   "size": 10773,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "Manual.sit/Manual/tnt/space.gif",
+   "size": 43,
+   "role": "image",
+   "src": "media/2daeaa8b5f19/space.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/tnt/images/header.gif",
+   "size": 931,
+   "role": "image",
+   "src": "media/2dd2c185e15d/header.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/data_entry_view/default.html",
+   "size": 12762,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "Manual.sit/Manual/data_entry_view/space.gif",
+   "size": 43,
+   "role": "image",
+   "src": "media/2daeaa8b5f19/space.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/data_entry_view/images/graph_views.gif",
+   "size": 7947,
+   "role": "image",
+   "src": "media/a8d942112116/graph_views.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/data_entry_view/images/header.gif",
+   "size": 860,
+   "role": "image",
+   "src": "media/8fee379cb4bb/header.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/data_entry_view/images/find_slip.gif",
+   "size": 863,
+   "role": "image",
+   "src": "media/e7dab3021cea/find_slip.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/data_entry_view/images/query_builder_poplist.gif",
+   "size": 3278,
+   "role": "image",
+   "src": "media/7eb059c2043a/query_builder_poplist.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/data_entry_view/images/field_poplists.gif",
+   "size": 5437,
+   "role": "image",
+   "src": "media/bfab75f86b01/field_poplists.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/data_entry_view/images/mod-calc.gif",
+   "size": 843,
+   "role": "image",
+   "src": "media/ae1fe169a0ad/mod-calc.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/data_entry_view/images/entry_options.gif",
+   "size": 3290,
+   "role": "image",
+   "src": "media/c953c6bf5d8e/entry_options.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/data_entry_view/images/tap_cabinet.gif",
+   "size": 7384,
+   "role": "image",
+   "src": "media/768295b74312/tap_cabinet.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/data_entry_view/images/bar_code_button.gif",
+   "size": 7205,
+   "role": "image",
+   "src": "media/9e18e42d0134/bar_code_button.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/cabinet_view/default.html",
+   "size": 5774,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "Manual.sit/Manual/cabinet_view/space.gif",
+   "size": 43,
+   "role": "image",
+   "src": "media/2daeaa8b5f19/space.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/cabinet_view/images/header.gif",
+   "size": 788,
+   "role": "image",
+   "src": "media/7710cd38627b/header.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/cabinet_view/images/about.gif",
+   "size": 4623,
+   "role": "image",
+   "src": "media/64c82686afae/about.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/appleevents/default.html",
+   "size": 7316,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "Manual.sit/Manual/appleevents/space.gif",
+   "size": 43,
+   "role": "image",
+   "src": "media/2daeaa8b5f19/space.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/appleevents/images/header.gif",
+   "size": 791,
+   "role": "image",
+   "src": "media/697d364e2396/header.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/appleevents/images/script_definition_window.gif",
+   "size": 9269,
+   "role": "image",
+   "src": "media/ca8406dd98d7/script_definition_window.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/appleevents/images/specify_apple_event.gif",
+   "size": 4661,
+   "role": "image",
+   "src": "media/382f59836312/specify_apple_event.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/appleevents/images/event_class_type.gif",
+   "size": 2188,
+   "role": "image",
+   "src": "media/b921e1d69b9f/event_class_type.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/fplinkmac/default.html",
+   "size": 13284,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "Manual.sit/Manual/fplinkmac/space.gif",
+   "size": 43,
+   "role": "image",
+   "src": "media/2daeaa8b5f19/space.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/fplinkmac/images/header.gif",
+   "size": 870,
+   "role": "image",
+   "src": "media/612ac007b972/header.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/fplinkmac/images/destination_cabinet.gif",
+   "size": 3404,
+   "role": "image",
+   "src": "media/a00e9507f4e0/destination_cabinet.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/fplinkmac/images/upload_preferences.gif",
+   "size": 4346,
+   "role": "image",
+   "src": "media/fb11527a1bc2/upload_preferences.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/fplinkmac/images/select_format.gif",
+   "size": 7234,
+   "role": "image",
+   "src": "media/19ce3ed590bd/select_format.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/fplinkmac/images/cabinets.gif",
+   "size": 2892,
+   "role": "image",
+   "src": "media/a1e090f9a3c7/cabinets.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/fplinkmac/images/delete_format.gif",
+   "size": 2593,
+   "role": "image",
+   "src": "media/41be34af88b1/delete_format.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/fplinkmac/images/select_port.gif",
+   "size": 1619,
+   "role": "image",
+   "src": "media/403bf9bec9c9/select_port.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/fplinkmac/images/macro_name.gif",
+   "size": 2331,
+   "role": "image",
+   "src": "media/f4b4e98fb6f3/macro_name.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/fplinkmac/images/macro_builder.gif",
+   "size": 5185,
+   "role": "image",
+   "src": "media/9cd94114a40b/macro_builder.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/fplinkmac/images/select_dl_file.gif",
+   "size": 4946,
+   "role": "image",
+   "src": "media/0ed6d248217f/select_dl_file.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/fplinkmac/images/format_display.gif",
+   "size": 7532,
+   "role": "image",
+   "src": "media/f9a4e5daa6a5/format_display.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/fplinkmac/images/connect.gif",
+   "size": 10899,
+   "role": "image",
+   "src": "media/3dfd0c5aa41f/connect.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/synchronicity/default.html",
+   "size": 6370,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "Manual.sit/Manual/synchronicity/space.gif",
+   "size": 43,
+   "role": "image",
+   "src": "media/2daeaa8b5f19/space.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/synchronicity/images/header.gif",
+   "size": 1045,
+   "role": "image",
+   "src": "media/81341312e219/header.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/synchronicity/images/successful.gif",
+   "size": 2599,
+   "role": "image",
+   "src": "media/290cca65cb37/successful.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/synchronicity/images/progress.gif",
+   "size": 1545,
+   "role": "image",
+   "src": "media/99f7e64735a8/progress.gif"
+  },
+  {
+   "file": "Manual.sit/Manual/synchronicity/images/field_mapping.gif",
+   "size": 9326,
+   "role": "image",
+   "src": "media/5e519c5cf227/field_mapping.gif"
+  },
+  {
+   "file": "filepad_source.dmg.gz/filepad_source.dmg",
+   "size": 219360,
+   "role": "other"
+  }
+ ],
+ "notPackages": []
+}

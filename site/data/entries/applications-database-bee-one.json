@@ -1,0 +1,1822 @@
+{
+ "id": "applications-database-bee-one",
+ "docs": [
+  {
+   "file": "Beeone_ReadMe.txt",
+   "kind": "text",
+   "text": "Date: Sat, 4 Aug 2001 14:00:02 -0500To: newtontalk@newtontalk.netFrom: \"C.W. Otto Sohn\" <oky@avalon.net>Subject: Bee-one Database - Registration codesPeter Schumacher of 4D Consulting replied! He's just great in responding to eMails. Here's what he wrote yesterday (in German) with my translation: At 1:23 AM +0200 8/4/01, TechSupport wrote: >Guten Abend,>kaufen geht nicht mehr. Versuchen Sie das hier: >Company: Software & Consulting>Key: 1-EUYSEKCICW-1017>User name: Peter Schumacher>user Key: 1-HOEMKEICIQ-ECIOWOCEWR-1018>Damit sollte es funktionieren.TRANSLATION:\t[You can't buy it (Bee-one) any longer. Try this one here: \tBee-one Hive (on the Mac):\tCompany: Software & Consulting\tKey: 1-EUYSEKCICW-1017\tBee-one (on the Newton):\tUser name: Peter Schumacher\tuser Key: 1-HOEMKEICIQ-ECIOWOCEWR-1018\tThat should do it.]\n\nToday he replied to my plea to publish these keys on NTLK: At 7:53 PM +0200 8/4/01, TechSupport wrote: >Guten Abend!>Von mir aus, aber es gibt keinen Support mehr dafür. Ich kann mir zwar vorstellen, dass es noch mit 4D v6.5.x funktioniert, bei v6.7 wird's aber kritisch. Dafür ist das Bee-one PlugIn schon etwas alt. >Falls es doch jemand mit v6.5/v6.7 versucht wäre ich an den Ergebnissen interessiert. :) >\n\n Begin Original Message\n\n>Und: darf ich diese Freischaltcodes auf der NewtonTalk Liste veröffentlichen, sodass auch andere Newton Benutzer in den Genuss dieser Database kommen?>\n\n End Original Message\n\n>Mit freundlichen Gruessen>4D-Consulting.com>Technischer Support>\n\n Web: http://www.4D-Consulting.com>Tel: 0800-43.46.367 = 0800-4D-Infos>Tel: +49-(0)-611-9406.850>Fax: 0800-43.46.637, Internl: +49-(0)-611-9406.744 TRANSLATION:\t[I have no objections (to posting the above keys), but \tthere is definitely no support whatsoever. I can imagine \tthat it still works with v. 6.5.x of 4D, but with v. 6.7 \tit's going to be \"iffy\". The Bee-one PlugIn is somewhat \tdated in that respect.\tIf anyone would like to try it with v. 6.5/6.7 I'd be \tinterested in the results.\t(...)]\n\nSo, if you want to give Bee-one a try, you can download it at: <http://www.4D-Consulting.com/beeone>.Some of the webpages are not linked and some graphics don't load, but you can download the documentation as a SIT archive and read all that's missing from there. NOTE: The connection app \"Bee-one Hive\" is MAC only, but Bee-one can be used (with limited functionality of course) as a standalone app on your Newton. NOTE 2: The NEW archives (08/03/2001) on the FTP site seem to be corrupted, but the older ones work perfectly fine. But I recommend just using the links on the Download page. They all work with the exception of \"B1 ImageField.pkg\". Please let Peter Schumacher know of your experience concerning connection with 4D v. 6.5/6.7; and anyone who uses it should send him a note, appreciating his efforts and generosity. His eMail is:<mailto:TechSupport2@4D-Consulting.com>. AGAIN: Remember, that there is _NO_ Tech Support for Bee-one. DO NOT bombard him with technical questions!!! If you have questions, read the documentation and post any remaining queries here on NTLK.",
+   "chars": 3088
+  },
+  {
+   "file": "Bee-one Extras.sit/Bee-one Extras/Read me",
+   "kind": "text",
+   "text": "- FieldStationeryExample.π\n\nThis project shows how to create and register field prototypes to use with Bee-one (from edit fields mode)\n\n\n- Bee-one Stationery.π\n\nThis project shows how to create and register viewes that can be used with Bee-one (from Show button)",
+   "chars": 262
+  },
+  {
+   "file": "Bee-one 2.1.3 DE.sit/Bee-one 2.1.3 DE/Sample DataBaseƒ/Read Me (B1 Sample Installer)",
+   "kind": "text",
+   "text": "Bee-one Sample Installer\n____________________\n\n\"Bee-one Sample Installer.pkg\" is a small package for \"Bee-one\" which installs a sample application developed around the 4th Dimension structure \"Customers\" that is supplied on the \"Bee-one\" disk.\n\nInstalling the package\n__________________\n\n\"Bee-one Sample Installer\" is installed like any other Newton package.\n\nInstalling the sample database \"Customers\"\n__________________________________\n\nThe \"Bee-one\" and \"Bee-one RunTime\" packages must be installed on the Newton for the  \"Bee-one Sample Installer\" to be able to install the sample database.\n\n- Tap \"Extras\" then \"B1 Sample Installer\"\n- Tap \"Install\"\n\nThe application will delete all developments carried out on the 4D structure \"Customers\" as well as the data that has been loaded for this structure, and then  installs a development example for this structure.\n\nUsing the sample database\n___________________\n\nThis sample database is an application developed with  \"Bee-one\" and can be used like any other \"Bee-one\" development.",
+   "chars": 1032
+  },
+  {
+   "file": "Bee-one 2.1.3 US.sit/Bee-one 2.1.3 US/Sample DataBaseƒ/Read Me (B1 Sample Installer)",
+   "kind": "text",
+   "text": "Bee-one Sample Installer\n____________________\n\n\"Bee-one Sample Installer.pkg\" is a small package for \"Bee-one\" which installs a sample application developed around the 4th Dimension structure \"Customers\" that is supplied on the \"Bee-one\" disk.\n\nInstalling the package\n__________________\n\n\"Bee-one Sample Installer\" is installed like any other Newton package.\n\nInstalling the sample database \"Customers\"\n__________________________________\n\nThe \"Bee-one\" and \"Bee-one RunTime\" packages must be installed on the Newton for the  \"Bee-one Sample Installer\" to be able to install the sample database.\n\n- Tap \"Extras\" then \"B1 Sample Installer\"\n- Tap \"Install\"\n\nThe application will delete all developments carried out on the 4D structure \"Customers\" as well as the data that has been loaded for this structure, and then  installs a development example for this structure.\n\nUsing the sample database\n___________________\n\nThis sample database is an application developed with  \"Bee-one\" and can be used like any other \"Bee-one\" development.",
+   "chars": 1032
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/more_about_.html",
+   "kind": "html",
+   "text": "Bee-one RunTime User's Guide\n\nBee-one RT user's guide home  |  <Previous  |  Next>\n\nMore about...\n\n\nNavigation and preferred views\n\t•\tChanging the selection: Show a file.\n\nTo display a new selection, your application uses the Preferred View for the file.\n\t•\n\t•\n\t•\tNavigating by links: The Link button in a field.\n\nTo display linked data, your application first tries to use the name of the current view, then, if there is no view with the same name for that data, the Preferred View for the file will be used.\n\t•\n\t•\n\t•\t New record\n\nYour application tries to use, in the following order, the view called New, the Preferred View for the file, or the All Info view.\nIntegrity checks\nIntegrity checks are only carried out on the fields present in the currently displayed view.\nExample: If a field that is defined as mandatory in the structure is empty, it will not be considered to be a record error if the field is not displayed in the current view.\nIf an error is detected in a record, all other records in the file will be locked until the error is corrected.\nRecalculating\nChanging a value in a field of the displayed view causes, after a delay of few seconds, the recalculation of all fields containing formulas, even those in embedded views.\nWarning icons\n When a record error is detected...\nAn item is added to the warning icon. Tap the icon and select the item to go to the record in error or to display the error message.\nNOTE: If an error is detected in a record, all other records in the file will be locked until the error is corrected.\nSynchronizing data\nData synchronization is based on the absolute numbers of the records.\nFor each file, in the order selected, the steps are the following, according to the settings chosen (see Data synchronization settings of the Bee-one manual):\n\t1\tNew records are uploaded and the numbers of the new records are reread.\n\t2\n\t3\n\t4\tModified records are uploaded.\n\t5\n\t6\n\t7\tRecords to be downloaded are selected.\n\t8\n\t9\n\t10\tRecords are downloaded to the Newton PDA.\nWARNING: Since data synchronization is based on the absolute numbers of the records (record numbers), if the desktop database has been compacted or repaired, the data on the Newton PDA must absolutely be deleted before synchronization.\nThere may be other cases where data must be deleted before synchronizing; in particular when an application has modified the absolute number of a record.\nFor more information, see Data synchronization settings of the Bee-one manual.\n\n\nBee-one RT user's guide home  |  <Previous  |  Next>",
+   "chars": 2531
+  },
+  {
+   "file": "Bee-one Extras.sit/Bee-one Extras/B1 Field Stationery Example/Read Me",
+   "kind": "text",
+   "text": "B1 Field Stationery Example\n______________________\n\nThis NTK project shows how to implement fieldDefs that you can use in your Bee-one applications.\n\nThe \"protoSliderFieldDef\" file defines a fieldDef for database field of type 'int (integer).\n\nThe \"protoSliderEditor\" file defines an option editor view for fields using the protoSliderFieldDef. It is declared into the protoSliderFieldDef (see slot editorView).\n\nHave fun!\n\nLudovic Durand-Texte <ldurandt@imaginet.fr>",
+   "chars": 467
+  },
+  {
+   "file": "Bee-one Extras.sit/Bee-one Extras/Bee-one Stationery Example/Read Me",
+   "kind": "text",
+   "text": "Bee-one Stationery Example\n______________________\n\nThis NTK project shows how to implement viewDefs that you can use in your Bee-one applications.\n\nThe \"ExamplePrintDef\" file defines a viewDef for the Customers database file that is declared with the type of 'printFormat. This install a printFormat for Customers.\n\nThe \"ExampleViewDef\" file defines a viewDef for the Customers database file that is declared with the type of 'viewer. It could be also declared as 'editor. This install a viewDef for Customers that can be shown with the Show button. This view can also be used as embeeded view into, for example, an order view you've defined with Bee-one.\n\nThe \"thePartData\" is generic and can be reused for other external developement.\n\nHave fun!\n\nLudovic Durand-Texte <ldurandt@imaginet.fr>",
+   "chars": 792
+  },
+  {
+   "file": "Bee-one_Freeware.txt",
+   "kind": "text",
+   "text": "Through the generosity of 4D and Peter Schumacher, Bee-one is now FREEWARE. Read the accompanying Bee-one_ReadMe.txt for instructions.",
+   "chars": 134
+  },
+  {
+   "file": "installing_beeone.html",
+   "kind": "html",
+   "text": "Installation - Installing Bee-one\n\t1\tThe contents of the folder Install in the System Folder must be installed in the Extensions folder inside the System Folder of your desktop computer.\n\t◦\tSelect the contents of the folder.\n\t◦\tDrag the selected items onto the System Folder of your desktop computer. These files will be automatically placed in the Extensions folder inside your System Folder. Do not install these items if your computer informs you that you have more recent versions of them already installed.\n\t2\tThe contents of the folder Install on the Newton must be installed onto the Newton PDA using the Newton Package Installer application\n\t◦\tConnect the Newton PDA to your computer, using a serial cable.\n\t◦\tSelect the contents of the folder Install on the Newton and drag it onto the Newton Package Installer icon.\n\t◦\tTap Extras, Connection, and then Connect.\n\t3\tPlace a copy of the Mac4DX folder in the same folder as the structure of your database (see the sample in the Sample Database folder) or, if your structure already has a Mac4DX folder, place a copy of the Bee-one 4DX file inside your Mac4DX folder.\n\nNOTE: Bee-one Mover must be installed on a card. It is recommended to install Bee-one Run-Time in the internal memory if you want to be able to print records without the memory card being present.The other modules may be installed on a card.\nUPDATE: Deactivate your applications with Bee-one, then download the new versions and then reactivate your applications.",
+   "chars": 1486
+  },
+  {
+   "file": "Bee-one 2.1.3 DE.sit/Bee-one 2.1.3 DE/Quick Start",
+   "kind": "text",
+   "text": "Quick Start with Bee-one\n_____________________\n\n1) Installation\n____________\n •  Do not work with the original Bee-one disk.  Make a copy of the disk onto your hard disk, by inserting the disk into your computer, and then dragging the disk's icon onto your hard disk's icon.  Eject the original Bee-one disk, and use the folder that is now on your hard disk for installation.\n\t•\tInstall the contents of the folder “Install in the System Folder” in the System Folder (Extensions).\n\t•\tInstall the contents of the folder “Install on the Newton” on the PDA (Newton Package Installer).\n\n2) Create your application\n______________________\n\t•\tOpen the “Customers” database on the desktop computer.\n\t•\tOpen “Bee-one Hive” on the  desktop computer, select the communication port, and click on “Listen”.\n\t•\tOpen “Bee-one” on the PDA and tap “Connect”.\n\t•\tWhen the connection is completed, rearrange the icons on the PDA if necessary.\n\t•\tOn the PDA, tap the Routing button and then tap “Activate”.  Bee-one  installs, quits and then opens your application.\n\n3) Using your application\n_____________________\n\t•\tTo load data on the PDA, tap the Routing button and tap “Connection” and then “Connect”.  Wait for the end of the communication.\n\n• You can navigate from one file to another using the Show button or the link buttons that are on the linked fields.\n• You can modify or add records.\n• To synchronize data, make sure that no records are open (locked) in the database on the desktop computer then tap Routing, and Connection, and then Connect.\n\n4) Creating views\n_______________\n\t•\tSelect a file with the “Show” button.\n\t•\tSelect a record.\n\t•\tTap  “New View” in the “View” button.\n\t•\tSelect a field from the list.\n\t•\tDraw the a diagonal line the size of the second field, then select the name of the field you wish to use from the list.\n\n\t•\tYou can change the presentation and the settings for the field, move it, change its size or position.\n\t\t- A double tap on a field sets it to be last in tab and calculation order.\n\t•\tTap the “View” button again and select “Use”.\n\t\tA field using Auto Label or List Only Label may be set to Read-only by your application, if necessary, to preserve the integrity of the data.\n\t\t- A file may be locked if it is set to Read Only, and a record is in error, during the minute following a synchronization, etc…\n\t• \tTap “Preferred” under the “View” button to make the current view the preferred view for the file.\n\n5) Changing the settings for your application\n____________________________________\n\t•\tTap “File Attributes” under the “View” button or close your  application and open Bee-one.\n\t•\tUnder Bee-one, tap “Show” than “Files”.\n\t•\tSelect the file you wish to use.\n\t•\tTap “Show” then “Use”.\n\t•\tYou can customize the file access settings, the default view, and the privileges for modification or deletion of the records.\n\t•\tTap “Show” the “Synchronization”.\n\t•\tYou can customize the file uploading settings for files created or modified, and the download settings for files from the desktop database.\n\t\t- Note: the application cannot delete records on the desktop database.\n\n\nNOTE\n____\nMake sure that no records are open (locked) on the desktop database before synchronizing.\n\n6) Installing the Sample Database\n___________________________\nAn example of a Bee-one development is given in the \"Sample Database ƒ\" folder which can be installed with the \"Bee-one Sample install.pkg\" package. See the  \"Read Me (B1 Sample installer)\"  document in the same folder for more information.",
+   "chars": 3507
+  },
+  {
+   "file": "Bee-one 2.1.3 FR.sit/Bee-one 2.1.3 FR/D士arrez rapidement",
+   "kind": "text",
+   "text": "Démarrez rapidement avec Bee-one\n___________________________\n\n1) Installation\n____________\n\t•\tInstallez le contenu du dossier “Installer dans Dossier Système” dans le Dossier Système (Extensions).\n\t•\tInstallez le contenu du dossier “Installer sur le Newton” sur le PDA (Newton Package Installer).\n\n2) Créez votre application\n_____________________\n\t•\tOuvrez la base de données  “Gestion Clients” sur l’ordinateur de bureau.\n\t•\tLancez “Bee-one Hive” sur l’ordinateur de bureau, choisissez le port et cliquez sur “Écouter”.\n\t•\tSur le PDA, lancez “Bee-one” et tapez “Connecter”.\n\t•\tSur le PDA, en fin de connexion, ré-arrangez les icones si besoin.\n\t•\tSur le PDA, tapez le bouton Action et choisissez “Activer”. Bee-one  installe, se ferme et ouvre votre application.\n\n3) Utilisez votre application\n_______________________\n\t•\tSur le PDA, pour charger les données, tapez le bouton Action et choisissez “Connexion”.  Attendez la fin de communication.\n\t•\tEssayez de naviguer d’un fichier à l’autre en utilisant le bouton Voir ou les boutons de lien apparaissant sur les rubrique liées.\n\t…\n\t•\tVous pouvez modifier ou ajouter des fiches.\n\t•\tPour synchroniser les données, vérifiez qu’aucune fiche n’est ouverte (verrouillée) sur la base de données du bureau puis tapez le bouton Action et “Connexion”, puis “Connecter”.\n\n4) Créez une vue\n_____________\n\t•\tChoisissez un fichier avec le bouton “Voir”.\n\t•\tChoisissez “Nouvelle” avec le bouton des “Vues”.\n\t•\tChoisissez un champ dans la liste.\n\t•\tDessinez la diagonale de l’aire désirée pour le second champ puis, dans la liste, le champ désiré.\n\n\t•\tChangez le modèle et les options du champ, déplacez le, changez sa taille et l’alignement.\n\t\t- Un double tap sur un champ le place au premier plan, soit en dernier dans l’ordre de tabulation et de calcul.\n\t•\tTapez le bouton des “Vues” à nouveau et choisissez “Utiliser”.\n\t\t- Un prototype de champ en lecture/écriture peut être forcé en lecture seule par l’accès au fichier.\n\t\t- Un fichier peut être verrouillé si son accès est spécifié en lecture seule, si une fiche est en erreur, pendant la minute qui suit une synchronisation, etc…\n\t• \tChoisir “Préférée” avec le bouton des “Vues” pour faire de cette vue la vue préférée du fichier.\n\n5) Changer les paramètres de votre application\n_____________________________________\n\t•\tChoisissez “Attributs du fichier” avec le bouton des “Vues” ou fermez votre application et ouvrez Bee-one.\n\t•\tDepuis Bee-one, tapez “Voir” puis “Fichiers”.\n\t•\tChoisissez le fichier désiré.\n\t•\tTapez “Voir” puis “Utilisation”.\n\t•\tPersonnalisez l’accès au fichier, l’utilisation de la vue par défaut, l’ajout, la modification ou la suppression de fiche.\n\t•\tTapez “Voir” puis “Synchronisation”.\n\t•\tPersonnalisez la remontée des fiches crées ou modifiées et la descente des fiches depuis la base de données du bureau.\n\t\t- Notez que l’application ne peut pas supprimer de fiche sur la base de données du bureau.\n\n\nNOTE\n____\nVérifier qu’aucune fiche n’est ouverte (verrouillée) sur la base de données du bureau avant de lancer une synchronisation.\n\n6) Installer l'exemple de développement\n_______________________________\nUn exemple de développement Bee-one est disponible dans le dossier \"Base Exempleƒ\" et s'installe avec le package \"Bee-one Sample Installer.pkg\". Reportez-vous au document \"Lisez-moi (B1 Sample Installer)\" dans le même dossier pour plus d'informations.",
+   "chars": 3377
+  },
+  {
+   "file": "Bee-one 2.1.3 US.sit/Bee-one 2.1.3 US/Quick Start",
+   "kind": "text",
+   "text": "Quick Start with Bee-one\n_____________________\n\n1) Installation\n____________\n •  Do not work with the original Bee-one disk.  Make a copy of the disk onto your hard disk, by inserting the disk into your computer, and then dragging the disk's icon onto your hard disk's icon.  Eject the original Bee-one disk, and use the folder that is now on your hard disk for installation.\n\t•\tInstall the contents of the folder “Install in the System Folder” in the System Folder (Extensions).\n\t•\tInstall the contents of the folder “Install on the Newton” on the PDA (Newton Package Installer).\n\n2) Create your application\n______________________\n\t•\tOpen the “Customers” database on the desktop computer.\n\t•\tOpen “Bee-one Hive” on the  desktop computer, select the communication port, and click on “Listen”.\n\t•\tOpen “Bee-one” on the PDA and tap “Connect”.\n\t•\tWhen the connection is completed, rearrange the icons on the PDA if necessary.\n\t•\tOn the PDA, tap the Routing button and then tap “Activate”.  Bee-one  installs, quits and then opens your application.\n\n3) Using your application\n_____________________\n\t•\tTo load data on the PDA, tap the Routing button and tap “Connection” and then “Connect”.  Wait for the end of the communication.\n\n• You can navigate from one file to another using the Show button or the link buttons that are on the linked fields.\n• You can modify or add records.\n• To synchronize data, make sure that no records are open (locked) in the database on the desktop computer then tap Routing, and Connection, and then Connect.\n\n4) Creating views\n_______________\n\t•\tSelect a file with the “Show” button.\n\t•\tSelect a record.\n\t•\tTap  “New View” in the “View” button.\n\t•\tSelect a field from the list.\n\t•\tDraw the a diagonal line the size of the second field, then select the name of the field you wish to use from the list.\n\n\t•\tYou can change the presentation and the settings for the field, move it, change its size or position.\n\t\t- A double tap on a field sets it to be last in tab and calculation order.\n\t•\tTap the “View” button again and select “Use”.\n\t\tA field using Auto Label or List Only Label may be set to Read-only by your application, if necessary, to preserve the integrity of the data.\n\t\t- A file may be locked if it is set to Read Only, and a record is in error, during the minute following a synchronization, etc…\n\t• \tTap “Preferred” under the “View” button to make the current view the preferred view for the file.\n\n5) Changing the settings for your application\n____________________________________\n\t•\tTap “File Attributes” under the “View” button or close your  application and open Bee-one.\n\t•\tUnder Bee-one, tap “Show” than “Files”.\n\t•\tSelect the file you wish to use.\n\t•\tTap “Show” then “Use”.\n\t•\tYou can customize the file access settings, the default view, and the privileges for modification or deletion of the records.\n\t•\tTap “Show” the “Synchronization”.\n\t•\tYou can customize the file uploading settings for files created or modified, and the download settings for files from the desktop database.\n\t\t- Note: the application cannot delete records on the desktop database.\n\n\nNOTE\n____\nMake sure that no records are open (locked) on the desktop database before synchronizing.\n\n6) Installing the Sample Database\n___________________________\nAn example of a Bee-one development is given in the \"Sample Database ƒ\" folder which can be installed with the \"Bee-one Sample install.pkg\" package. See the  \"Read Me (B1 Sample installer)\"  document in the same folder for more information.",
+   "chars": 3507
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_new_features.html",
+   "kind": "html",
+   "text": "Bee-one New Features\n\nBee-one New features  |  Next>\n\n\nWelcome to Bee-one New Features\nBack to Bee-one home page\n\t•\tVersion 1.x to 2.0\n\t•\tVersion 2.0.1 and 2.0.2\n\t•\tVersion 2.0.2 to 2.0.3\n\t•\tVersion 2.0.3 to 2.0.4\n\t•\tVersion 2.0.4 to 2.0.5 (Oct 97)\n\t•\tVersion 2.0.5 to 2.0.5a (Oct 17th 97)\n\t•\tVersion 2.0.5a to 2.1 (Nov 11th 97)\n\t•\tVersion 2.1 to 2.1.1 (Dec 17th 97)\n\t•\tVersion 2.1.1 to 2.1.2 (Mar 14th 98)\n\n\nBee-one New features  |  Next>",
+   "chars": 439
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_.html",
+   "kind": "html",
+   "text": "Bee-one RunTime User's Guide\n\nBee-one RT user's guide home  |  Next>\n\n\nWelcome to Bee-one RunTime User's Guide\nBack to Bee-one home page\n\t1\tOverview of Bee-one RunTime\n\t2\n\t◦\tA look at Bee-one Run-Time\n\t◦\n\t◦\tProgram architecture\n\t◦\n\t3\tInstallation\n\t4\n\t◦\tInstalling your Bee-one application\n\t◦\n\t◦\tFiles needed\n\t◦\n\t◦\tCopying to another Newton PDA\n\t◦\n\t5\tSynchronizing data\n\t6\n\t7\tNavigating\n\t8\n\t◦\tViewing files and records\n\t◦\n\t◦\tPrevious selections\n\t◦\n\t◦\tViewing linked data\n\t◦\n\t◦\tSorting records\n\t◦\n\t◦\tFinding data\n\t◦\n\t9\tCustomizing views\n\t10\n\t◦\tSetting up the Overview\n\t◦\n\t◦\tCreating views\n\t◦\n\t◦\tModifying views\n\t◦\n\t▪\tSwitching to modification mode\n\t▪\n\t▪\tAdding and deleting fields\n\t▪\n\t▪\tAdding embedded views\n\t▪\n\t▪\tAdding script buttons\n\t▪\n\t◦\tModifying fields\n\t◦\n\t▪\tMoving fields\n\t▪\n\t▪\tSetting tab and calculation order\n\t▪\n\t▪\tChanging field presentation\n\t▪\n\t▪\tChanging labels and formats\n\t▪\n\t▪\tApplying formulas\n\t▪\n\t◦\tSpecifying the preferred view for a file\n\t◦\n\t◦\tDeleting views\n\t◦\n\t11\tMore about...\n\t12\n\t◦\tNavigation and preferred views\n\t◦\n\t◦\tIntegrity checks\n\t◦\n\t◦\tRecalculating\n\t◦\n\t◦\tWarning icon\n\t◦\n\t◦\tSynchronizing data\n\t◦\n\t◦\tFormulas\n\t◦\n\t▪\tSimple formulas\n\t▪\n\t▪\tLink functions\n\t▪\n\t▪\tTesting field values\n\t▪\n\t▪\tSelecting when to apply\n\t▪\n\t▪\tTesting the event\n\t▪\n\t▪\tProgramming references\n\t▪\n\t13\tField types\n\t14\n\t15\tExternal development (NTK)\n\n\nBee-one RT user's guide home  |  Next>",
+   "chars": 1386
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_hom.html",
+   "kind": "html",
+   "text": "Bee-one User's Guide\n\nBee-one user's guide home page  |  Next>\n\n\nWelcome to Bee-one User's Guide\nBack to Bee-one home page\n\t•\tOverview of Bee-one\n\t•\n\t◦\tA look at Bee-One\n\t◦\n\t◦\tProgram architecture\n\t◦\n\t•\tInstallation\n\t•\n\t◦\tInstalling Bee-One\n\t◦\n\t◦\tFiles included with Bee-One\n\t◦\n\t•\tPreparing the structure: the interface with 4th Dimension\n\t•\n\t◦\t4D file attributes\n\t◦\n\t◦\t4D field definitions\n\t◦\n\t◦\t4D link (relation) definitions\n\t◦\n\t◦\tBee-one and 4D Server\n\t◦\n\t•\tLoading structures\n\t•\n\t•\tPreparing your application\n\t•\n\t◦\tStructure settings\n\t◦\n\t▪\tSelecting files\n\t▪\n\t▪\tLocking your application\n\t▪\n\t▪\tStoring data\n\t▪\n\t◦\tFile use settings\n\t◦\n\t▪\tRecord access\n\t▪\n\t▪\tRecord editing access\n\t▪\n\t◦\tData synchronization settings\n\t◦\n\t▪\tHow synchronization works\n\t▪\n\t▪\tUpload records settings\n\t▪\n\t▪\tDownload records settings\n\t▪\n\t•\tRouting structures\n\t•\n\t◦\tActivating or disactivating your application\n\t◦\n\t◦\tErasing data\n\t◦\n\t◦\tDeleting a structure\n\t◦\n\t•\tQuick reference\n\t•\n\t◦\tBasic structure view\n\t◦\n\t◦\tStructure settings view\n\t◦\n\t◦\tFile use settings view\n\t◦\n\t◦\tFile synchronization settings view\n\t◦\n\t•\tTroubleshooting\n\n\nBee-one user's guide home page  |  Next>",
+   "chars": 1148
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/doc_home_page.html",
+   "kind": "html",
+   "text": "1\tBee-one User's Guide\n\t2\n\t3\n\t4\tBee-one RunTime User's Guide\n\t5\n\t6\n\t7\tBee-one New Features\n\t8\n\t9\n\t10\twww.bee-one.com",
+   "chars": 116
+  },
+  {
+   "file": "Bee-one to NTK 1.0.sit/Bee-one to NTK 1.0/Bee-one To NTK Doc",
+   "kind": "text",
+   "text": "Bee-one to NTK (Version 1.0)\n____________\n\nBee-one to NTK is a software developement kit allowing to create a package in order to distribute Bee-one applications as any Newton application.\n\nThis kit is made of 2 packages:\nBee-one Extractor\nBee-one Installer\n\nBee-one Extractor is a Newton application that extracts from a Bee-one application, a script into the NTK inspector. This script, to include in a NTK project, allows to make a package that will install or update a Bee-one application on any Newton having the Bee-one RunTime extension installed.\n\nBee-one Installer is a package to include to the NTK project holding the source code extracted from your Bee-one application. It holds the needed function to install your Bee-one application on the Newton.\n\nThe NTK Project given as example with this kit is made of the Customers Bee-one application given as example with the full Bee-one version.\n\nHow it works\n___________\n\n1) Develop your Bee-one application\n2) Eventually make a \"definitely locked\" application using Bee-one Mover.\n3) Install Bee-one Extractor\n4) Connect the NTK inspector\n5) Open Bee-one Extractor, select the Bee-one application to extract and tap \"Extract\" to \"upload\" the code of the selected application into the NTK inspector window.\n6) Create a new NTK project with 2 files. The FIRST in order must be the \"Bee-one Installer.pkg\" the second is a text file (called ProjectData in our example) in which you past what Bee-one Extractor has just written into the inspector window.\n7) Compile the NTK project to obtain a package. NOTE that you need to set the project to the Newton 2.1 platform file (or later).\n\nWhen the package is downloaded into the Newton, it automatically installs the Bee-one application.\nIf the application already exists with a previous extracted version, it is replaced by the new version. The version number is made of the date and time when extracting the application with Bee-one Extractor.\n\nYou may create another project containing the package you've created and add a second text file holding the code of a second Bee-one application. You can do this with as many as needed Bee-one applications.\nFinally you obtain a package holding one part for each Bee-one application plus one part holding the Bee-one installer.\nNote that Bee-one installer might be not included in your(s) project(s) and be installed separately instead of to be included into the same package, but, for user convenient, it is better to make one package holding both.\n\nThe package you obtain can run only if Bee-one Runtime extension is installed.\n\nNote that you can also include the Bee-one Runtime (and the Bee-one Comm) package in your project to create a unique end user package holding all needed things to run.\n\n\nLudovic Durand-Texte\nmailto: ldurandt@imaginet.fr",
+   "chars": 2797
+  },
+  {
+   "file": "Bee-one 2.1.3 FR.sit/Bee-one 2.1.3 FR/Base Exempleﾄ/Lisez-moi (B1 Sample Installer)",
+   "kind": "text",
+   "text": "Bee-one Sample Installer\n____________________\n\n\"Bee-one Sample Installer.pkg\" est un petit package pour \"Bee-one\" permettant l'installation d'un exemple d'application développée autour de la structure 4e Dimension \"Gestion Clients\" fournie en exemple sur la disquette \"Bee-one\".\n\nInstallation du package\n__________________\n\n\"Bee-one Sample Installer\" s'installe comme tout package Newton.\n\nInstallation de l'exemple \"Gestion Clients\"\n__________________________________\n\nLes packages \"Bee-one\" et \"Bee-one RunTime\" doivent être installés sur le Newton pour que \"Bee-one Sample Installer\" puisse executer l'installation.\n\n- Tapez \"Extras\" puis \"B1 Sample Installer\"\n- Tapez \"Install\"\n\nL'application supprime tout developpement fait autour de la structure 4D \"Gestion Clients\" ainsi que les données chargées pour cette structure puis installe un exemple de développement pour cette structure.\n\nUtilisation de l'exemple\n___________________\n\nCet exemple est une application développée avec \"Bee-one\" et se comporte donc comme tout développement \"Bee-one\".",
+   "chars": 1050
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_new_features_files/version_1_x_to_2_0.html",
+   "kind": "html",
+   "text": "Bee-one New Features\n\nBee-one New features  |  <Previous  |  Next>\n\nVersion 1.x to 2.0 (Sept 97)\n\n\n\t•\tBee-one\n\t•\n\t•\n\t◦\tSuppress the limitation of around 50 fields per file.\n\t◦\n\t◦\n\t◦\tSuppress the limitation of the field list length.\n\t◦\n\t◦\n\t•\tBee-one RunTime\n\t•\n\t•\n\t◦\tNew and easier registration system.\n\t◦\n\t◦\n\t◦\tMay duplicate a view.\n\t◦\n\t◦\n\t◦\tMay create viewes not visible in the Show button (useful for embeeded and printable views).\n\t◦\n\t◦\n\t◦\tMay choose if a view might be printed or not.\n\t◦\n\t◦\n\t◦\tMay hide the \"link icon\" for fields having link(s).\n\t◦\n\t◦\n\t◦\tField having a formula may stay readWrite (useful to setup field for new record).\n\t◦\n\t◦\n\t◦\tHas String and Number computed fields.\n\t◦\n\t◦\n\t◦\tMay select the preferred view to use for new record regardless its name.\n\t◦\n\t◦\n\t◦\tHas 3 events that can be used/tested by field formulas (beforeDisplay, afterValueChange, beforeUpdate)\n\t◦\n\t◦\n\t◦\tRemembers the view in which an error is detected.\n\t◦\n\t◦\n\t•\tBee-one Comm\n\t•\n\t•\n\t◦\tZero date on 4thDimension is interpreted as null date by Bee-one.\n\n\nBee-one New features  |  <Previous  |  Next>",
+   "chars": 1085
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_new_features_files/version_2_0_1_and_2_0_2.html",
+   "kind": "html",
+   "text": "Bee-one New Features\n\nBee-one New features  |  <Previous  |  Next>\n\nVersion 2.0.1 and 2.0.2\n\n\nThese two versions fix some bugs of the version 2.0.\n\n\nBee-one New features  |  <Previous  |  Next>",
+   "chars": 193
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_new_features_files/version_2_0_2_to_2_0_3.html",
+   "kind": "html",
+   "text": "Bee-one New Features\n\nBee-one New features  |  <Previous  |  Next>\n\nVersion 2.0.2 to 2.0.3\n\n\n\t•\tBee-one\n\t•\n\t•\n\t◦\tRemove records not downloaded option is now available when Download no records option is selected. Means that the file is cleared at end of data synchronization.\n\t◦\n\t◦\n\t•\tBee-one RunTime\n\t•\n\t•\n\t◦\tFix some bugs when updating viewes at installation of your application.\n\t◦\n\t◦\n\t◦\tFix a bug with computed numbers loosing sometime their class, giving a wrong data synchronization result.\n\t◦\n\t◦\n\t•\tBee-one Comm\n\t•\n\t•\n\t◦\tSupports the Remove records not downloaded option with Download no records option selected.\n\n\nBee-one New features  |  <Previous  |  Next>",
+   "chars": 665
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_new_features_files/version_2_0_3_to_2_0_4.html",
+   "kind": "html",
+   "text": "Bee-one New Features\n\nBee-one New features  |  <Previous  |  Next>\n\nVersion 2.0.3 to 2.0.4\n\n\n\t•\tBee-one Hive\n\t•\n\t•\n\t◦\tA message indicates now if the Bee-one 4DX file is not installed into the Mac4DX folder at the database level.\n\t◦\n\t◦\n\t◦\tKeep trying to connect to 4D if database not present at startup.\n\t◦\n\t◦\n\t•\tBee-one RunTime\n\t•\n\t•\n\t◦\tFix a bug with int, longint or date fields having formula (1 was sometime added to the result).\n\n\nBee-one New features  |  <Previous  |  Next>",
+   "chars": 479
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_new_features_files/version_2_0_4_to_2_0_5_.html",
+   "kind": "html",
+   "text": "Bee-one New Features\n\nBee-one New features  |  <Previous  |  Next>\n\nVersion 2.0.4 to 2.0.5 (Oct 97)\n\n\n\t•\tBee-one Hive\n\t•\n\t•\n\t◦\tBetter connection using a Modem.\n\t◦\n\t◦\n\t•\tBee-one Comm\n\t•\n\t•\n\t◦\tAdd a step into the connection process to wait for the server ready.\n\t◦\n\t◦\n\t◦\tSupports additional slots in records when synchronizing data (especially for data which is not synchronized).\n\t◦\n\t◦\n\t•\tBee-one RunTime\n\t•\n\t•\n\t◦\tText fields may contain a cariage return.\n\n\nBee-one New features  |  <Previous  |  Next>",
+   "chars": 501
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_new_features_files/version_2_0_5_to_2_0_5a_.html",
+   "kind": "html",
+   "text": "Bee-one New Features\n\nBee-one New features  |  <Previous  |  Next>\n\nVersion 2.0.5 to 2.0.5a (Oct 17th 97)\n\n\n\t•\tBee-one RunTime\n\t•\n\t•\n\t◦\tThis release fixes a bug:\n\nUpdate may be forced with view holding computed string field, even if record is locked. So some records might be uploaded even if they were not modified by the user.\n\n\nBee-one New features  |  <Previous  |  Next>",
+   "chars": 375
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_new_features_files/version_2_0_5a_to_2_1_n.html",
+   "kind": "html",
+   "text": "Bee-one New Features\n\nBee-one New features  |  <Previous  |  Next>\n\nVersion 2.0.5a to 2.1 (Nov 11th 97)\n\n\n\t•\tBee-one RunTime\n\t•\n\t•\n\t◦\tFields having a link accept empty (nil) value if it is not mandatory. Previously, a value was needed for such field even if it was not mandatory.\n\t◦\n\t◦\n\t◦\tA computed field (of string or number type) has now access to the data. So data can be now assigned from a computed field formula.\n\nNote: To ensure the update of the modified data from a computed field, especially in an embeeded view, use the :StartFlush() method in your formula; ex:\nif eventIs.beforeUpdate then begin\nfmyFieldf:= aNewValue;\n:StartFlush();\nend;\n\t◦\n\t◦\n\t◦\tKeeps the history of the last 6 screens instead of 4.\n\t◦\n\t◦\n\t•\tBee-one Mover\n\t•\n\t•\n\t◦\tBug fix: Error may occur when installating large applications.\n\t◦\n\t◦\n\t◦\tBug fix: Error may occur when backuping an installed application.\n\t◦\n\t◦\n\t◦\tInstallation can be done with suppression of the formula source code. This saves some space (and heap) and the installed application cannot be modified anymore. To retrieve the modifiable application, just reinstall it without the option.\n\n\nBee-one New features  |  <Previous  |  Next>",
+   "chars": 1179
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_new_features_files/version_2_1_1_to_2_1_2_.html",
+   "kind": "html",
+   "text": "Bee-one New Features\n\nBee-one New features  |  <Previous\n\nVersion 2.1.1 to 2.1.2 (Mar 14th 98)\n\n\n\t•\tBee-one Hive\n\t•\n\t•\n\t◦\tB1_Select procedure or standard manual selection works with 4D Client/Server (B1_Connect procedure needed).\n\t◦\n\t◦\n\t•\tBee-one Comm\n\t•\n\t•\n\t◦\tMay use B1_Select or standard manual selection with 4D Client/Server.\n\t◦\n\t◦\n\t•\tBee-one RunTime\n\t•\n\t•\n\t◦\tNumeric fields has better number recognition\n Go to download page\n\n\nBee-one New features  |  <Previous",
+   "chars": 467
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_new_features_files/version_2_1_to_2_1_1_de.html",
+   "kind": "html",
+   "text": "Bee-one New Features\n\nBee-one New features  |  <Previous  |  Next>\n\nVersion 2.1 to 2.1.1 (Dec 17th 97)\n\n\n\t•\tBee-one Hive\n\t•\n\t•\n\t◦\tDisplays now the version number.\n\t◦\n\t◦\n\t◦\tDuring the synchronization: displays now the File name in process with the number of records transfered.\n\t◦\n\t◦\n\t◦\tRegistration: You can now hit <Return>, <Enter> or <Escape> and characters are in upper case.\n\t◦\n\t◦\n\t•\tBee-one Comm\n\t•\n\t•\n\t◦\tData synchronization uses now 4D transactions record per record.\n\t◦\n\t◦\n\t◦\tBug fix: Heap overflow could occur when downloading a large number of records in a file.\n\t◦\n\t◦\n\t◦\tImprovement (fiability and speed) of new records uploading, especially if transmission problem is encountered.\n\t◦\n\t◦\n\t◦\tData synchronization stops if there is less than 100K of free memory on the data store.\n\t◦\n\t◦\n\t•\tBee-one\n\t•\n\t•\n\t◦\tStatistics are shown in Ko instead of thousand of bytes.\n\t◦\n\t◦\n\t◦\tBug fix: Erasing data from Bee-one did not reset the interrupted synchronization data settings, so synchronization after a data erase may not download all records.\n\t◦\n\t◦\n\t◦\tChanging the type of a field does not erase anymore its eventual formula.\n\t◦\n\t◦\n\t•\tBee-one RunTime\n\t•\n\t•\n\t◦\tShow button: If a file holds only one record, Bee-one shows it using the preferred view instead of the overview.\n\t◦\n\t◦\n\t◦\tStatistics are shown in Ko instead of thousand of bytes and scroll arrows are added when the database contains a large number of files.\n\t◦\n\t◦\n\t◦\tBug fix: Creating/Duplicating custom view was not taking care of access/print flags when access was set alone.\n\n Download the Latest version\n\n\nBee-one New features  |  <Previous  |  Next>",
+   "chars": 1618
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/customizing_views.html",
+   "kind": "html",
+   "text": "Bee-one RunTime User's Guide\n\nBee-one RT user's guide home  |  <Previous  |  Next>\n\nCustomizing views\n\n\nSetting up the Overview\nYour application can only have one overview per file. However, this overview can be modified, and its layout can be changed.\n\n\t•\tTo change the contents of a column...\n\t•\n\t•\n\t1\t Tap the index.\n\t2\n\t3\n\t4\tSelect the field you wish to display in that column.\n\t5\n\t6\n\t•\tTo change the position of a column...\n\t•\n\t•\n\t◦\t Slide its index to the position you want.\n\t◦\n\t◦\n\t•\tTo add a column...\n\t•\n\t•\n\t◦\t Draw an index, or tap twice at the place where you want to add the column.\n\t◦\n\t◦\n\t•\tTo delete a column...\n\t•\n\t•\n\t◦\t Scrub out its index.\n\nCreating views\nYou can create as many views as you need for each file of your application.\nThe views you create will be shown in the bottom part of the Show button menu.\n\t1\tShow the file you wish to change.\n\t2\n\t3\n\t4\t Tap the View button.\n\t5\n\t6\n\t7\tTap New view.\n\t8\n\t9\n\t10\t Enter a name for your view and tap Create.\n\t11\n\t12\n\t13\tSelect the first field you wish to use.\n\t14\n\t15\n\t16\t To add another field, draw a diagonal line on the screen, the size of the field.\n\t17\n\t18\n\t19\tSelect the name of the field you wish to use.\n\nTo go back to Use mode...\n Tap the View button, and then tap Use.\n\n\nBee-one RT user's guide home  |  <Previous  |  Next>",
+   "chars": 1297
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/external_development.html",
+   "kind": "html",
+   "text": "Bee-one RunTime User's Guide\n\nBee-one RT user's guide home  |  <Previous\n\nExternal development (NTK)\n\n\nBee-one automatically recognizes file views developped under NTK, the Newton development tool. This function is provided by the Stationery function of the Newton operating system 2.0 .\nBee-one may also register different types of field presentations.\nPlease contact Ludovic Durand-Texte for more information.\n\n\nBee-one RT user's guide home  |  <Previous",
+   "chars": 456
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/field_type.html",
+   "kind": "html",
+   "text": "Bee-one RunTime User's Guide\n\nBee-one RT user's guide home  |  <Previous  |  Next>\n\nField type\n\n\nThe field types available on the Newton are different from those on your desktop database.\n\nField type equivalences between 4th Dimension and Bee-one\n4th Dimension\nBee-one Class\nBee-one Range\nAlpha\n'String\nsame as 4D\nText\n'String\n<=2000 characters\nReal\n'Real\n±1.8E±308 / 14 decimals\nInteger\n'Int\nsame as 4D\nLong Integer\n'Real\nsame as 4D\nDate\n'Int\n>= Jan 01 1904\nTime\n'Int\n0:00 to 23:59 in minutes\nBoolean\n'boolean\nsame as 4D\nPicture\nn/a\nn/a\nSubfile\nn/a\nn/a\n\n\nBee-one RT user's guide home  |  <Previous  |  Next>",
+   "chars": 608
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/finding_data.html",
+   "kind": "html",
+   "text": "Bee-one RunTime User's Guide\n\nBee-one RT user's guide home  |  <Previous  |  Next>\n\nFinding data\n\n\n To find text...\n\t1\tTap Find.\n\t2\n\t3\n\t4\tEnter the text you want to find.\n\t5\n\t6\n\t7\tTap the Find button.\n\n To find text in a file...\n\t1\tTap Find.\n\t2\n\t3\n\t4\tEnter the name of the file followed by the text you want to find.\n\t5\n\t6\n\t7\tTap the Find button.\n To find using a formula...\n\t1\tTap Find.\n\t2\n\t3\n\t4\tTap the Find field.\n\t5\n\t6\n\t7\tFrom the menu that is displayed, tap Other selection.\n\t8\n\t9\n\t10\tTap Select from, and select the file to find in.\n\t11\n\t12\n\t13\tEnter a formula which will return either true or false.\n\t14\n\t15\n\t16\tYou can use the two formula assistance buttons at the bottom of the window to help you write your formula. The Field button lets you choose which fields will be used in the formula; the ±<> button lets you select operators and some basic functions.\n\t17\n\t18\n\t19\tWhen you have finished writing your formula, close the window by tapping Ok, or cancel by tapping the close button.\n\t20\n\t21\n\t22\tThen tap the Find button, to find using your formula.\n To memorize a selection formula...\n\t1\tTap Find.\n\t2\n\t3\n\t4\tTap the Find field.\n\t5\n\t6\n\t7\tFrom the menu that is displayed, tap Other selection.\n\t8\n\t9\n\t10\tGive your selection a name.\n\t11\n\t12\n\t13\tSelect the file to find in.\n\t14\n\t15\n\t16\tEnter a formula, which will return either true or false.\n\t17\n\t18\n\t19\tTap the Routing button, and tap Add to the list\n\t20\n\t21\n\t22\tClose the window by tapping Ok, or cancel by tapping the close button (X). The find formula is added to the Find field menu.\n To modify a find formula...\n\t•\tIf nothing is found that matches your find formula, the find box will show the message: Not found in <your application>. Tap the Modify button, and you will be able to change your find formula.\nNOTE: For more information on formulas, see Formulas of this manual.\n\n\nBee-one RT user's guide home  |  <Previous  |  Next>",
+   "chars": 1896
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/formulas.html",
+   "kind": "html",
+   "text": "Bee-one RunTime User's Guide\n\nBee-one RT user's guide home  |  <Previous  |  Next>\n\nFormulas\n\n\nBee-one provides help in creating formulas through its formula assist buttons.\nThe result of a formula entered into a field, where a formula has been applied, is the value that the formula returns (or calculates last).\nSimple formulas\nBee-one allows you to enter formulas in NewtonScript, the Newton's programming language.\nYou do not need to know this language to enter simple formulas such as \"Quantity x Unit Price\". Bee-one helps you do this by providing formula assist buttons, for easy access to fields, operators, and link functions so you can quickly create simple formulas.\n\t•\tFields can be selected from the Field button.\n\t•\n\t•\n\t•\tOperators and relational operators can be selected from the \"±<>\" button.\n\t•\n\t•\n\t•\tLink functions can be selected from the Func button.\nLink functions\nBee-one provides four link functions which can be selected from the Func button on the Options screen of a field.\n\t•\tIf the file is linked from another file (a link from 1 to X)\n\t•\n\t•\n\t◦\tCountOnLink returns the number of linked records.\n\t◦\n\t◦\n\t◦\tSumOnLink returns the total of a field of the linked records.\n\t◦\n\t◦\n\t◦\tMinOnLink returns the minimum of the selected value of the linked records.\n\t◦\n\t◦\n\t◦\tMaxOnLink returns the maximum of the selected value of the linked records.\n\t◦\n\t◦\n\t•\tIf the file links to another file (a link from X to 1)\n\t•\n\t•\n\t◦\tGetFromLink returns the value of a field from a linked record.\n\t◦\n\t◦\n\t◦\tUpdateOnLink updates a value of a field on a linked record.\nTesting field values\nIt is sometimes necessary to test if a variable has been assigned a value, to prevent recalculation of a value.\nUse a formula such as:\nif field then field; else <Formula>\n(where <Formula> is the formula to be applied)\nHere is an example of a formula to attribute order numbers:\nIf number then return number, else if salesman ID entered then return the concantenation of the salesman number and the next order number taken from the record linked to the salesman; also update the incremental order number on the salesman's record.\nFormula:\n\nSelecting when to apply\nThere is only one formula per field, but it is possible to choose when to apply it.\nEdit the field options, enter your formula, tap the Apply button and select one or more events.\nYou may select\n\t•\tBefore display: the formula is applied each time data is displayed, it occurs...\n\t•\n\t•\n\t◦\twhen the data apears on the screen.\n\t◦\n\t◦\n\t◦\twhen the data is printed or faxed.\n\t◦\n\t◦\n\t◦\twhen the method \":RefreshScreen();\" is called from one of your formula (do not call this method at before display action time, see Testing action mode).\n\t◦\n\t◦\n\t•\tAfter value change: the formula is applied each time the user changes the value, it occurs...\n\t•\n\t•\n\t◦\twhen the user changes the field value.\n\t◦\n\t◦\n\t•\tBefore update: the formula is applied each time the data changes are saved, it occurs...\n\t•\n\t•\n\t◦\tafter few seconds of inactivity when data has been changed.\n\t◦\n\t◦\n\t◦\twhen the method \":Update()\" is called from one of your formula (do not call this method at before update time, see Testing action mode).\n\t◦\n\t◦\n\t◦\twhen a record is deleted BUT note that all data will be prior set to nil value.\n\nTesting the event\nIt is sometimes necessary to know which is the executing event. Bee-one provides variables which can be tested. See the following example:\nif eventis.beforeDisplay then begin\n   if not |aField| then begin\n     ...set some initial values here...\n     ...|aField| := aValue;...\n   end;\nend;\nif eventis.afterValueChange then begin\n   ...set some depending value here...\n   ...|aField| := aValue;...\n   ...and maybe refresh screen and force an update...\n   ...:DoDisplay(); :DoUpdate();...\nend;\nif eventis.beforeUpdate then begin\n   ...make some calculation here...\nend;\nreturn |theCurrentField|;\n\nProgramming references\nSyntax\nAction\nExample\n:=\nAssignation\na:=b;\n;\nStatement terminator\na:=b;c:=d;\nlocal\nLocal variable declaration\nlocal a; local b,c,d;\n+,-,*,/\nOperators\na:=b+c;\nand, or, not\nBoolean operators\nif a=0 and not b then...\nreturn\nExit from the formula and return a value\nreturn |aField|;\nif then\nTest block\nif a<>b then a:=b;\nif then else\nTest block\nif a<>b\n\nthen a:=b;\n\nelse b:=a+b;\nbegin end\nStatement block\nif a<>b then\n\nbegin\n\na:=b;c:=d;\n\nend;\n:DoDisplay()\nThe screen is refreshed according to the data; a before display event is sent to each field.\nif actionIs.afterValueChange then :DoDisplay();\n:DoUpdate()\nThe modified data is saved; a before update event is sent to each field.\nif not actionIs.beforeUpdate then :DoUpdate();\nactionIs.beforeDisplay\n\nactionIs.afterValueChange\n\nactionIs.beforeUpdate\nBoolean event variables that can be tested.\nif actionIs.afterValueChange or actionIs.beforeUpdate then...\n:ShowView(X)\nThe data is shown using the view X\n:ShowView('New);\n\n:ShowView(\"New\");\nbaseLine:Hide()\nThe field is hidden\nif not a then baseLine:Hide();\nbaseLine:Show();\nThe field is shown\nif not a\n\nthen baseLine:Hide();\n\nelse baseLine:Show();\n\n\nBee-one RT user's guide home  |  <Previous  |  Next>",
+   "chars": 5071
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/installation.html",
+   "kind": "html",
+   "text": "Bee-one RunTime User's Guide\n\nBee-one RT user's guide home  |  <Previous  |  Next>\n\nInstallation\n\n\nInstalling your Bee-one application\nYour application is installed by Bee-one.\nFor more information, see Installing Bee-one and Activating or disactivating your application of the Bee-one User's Guide.\nDuring installation, Bee-one sets up an Overview for each file and a default record view called All Info.\n\nFiles needed\nSee Needed files of the Bee-one User's Guide.\nYour application needs only Bee-one RunTime to run on its own.\nTo synchronize data with the desktop database, your application also needs Bee-one Comm, in addition to Bee-one RunTime.\n\nCopying to another Newton PDA\nTo copy your application on other Newton PDAs, you will need the Bee-one Mover application.\n\nFor more information, see the Bee-one Mover User's Guide.\n\n\nBee-one RT user's guide home  |  <Previous  |  Next>",
+   "chars": 886
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/modifying_fields.html",
+   "kind": "html",
+   "text": "Bee-one RunTime User's Guide\n\nBee-one RT user's guide home  |  <Previous  |  Next>\n\nModifying fields\n\n\nMoving fields\nTo move a field or change a field's size...\n\t•\t Tap the View button and tap Edit Fields, then\n\t•\n\t•\n\t◦\t To move a field, drag it with the pen\n\t◦\n\t◦\n\t◦\t To change a field's size, drag the lower right hand corner of the field.\n\nSetting tab and calculation order\nTo change the tab order...\n\t1\t Tap the View button and tap Edit Fields.\n\t2\n\t3\n\t4\t Tap twice on the field.\nThe field tapped is now the last in tab order, and the last to be calculated.\nChanging field presentation\nTo change the presentation of a field...\n\t1\t Tap the View button and tap Edit Fields.\n\t2\n\t3\n\t4\t Tap the presentation diamond.\n\t5\n\t6\n\t7\tTap the new presentation label.\n\t8\n\t9\n\t◦\tAuto Label\n\t◦\n\t◦\n\t◦\tRead-only Label\n\t◦\n\t◦\n\t◦\tList Only Label\n\t◦\n\t◦\n\t◦\t...\nEach field presentation choice represents one layout for that field.\nThe basic presentations for your application are:\n\t•\tAuto Label\n\t•\n\t•\n\t•\tRead-only Label\n\t•\n\t•\n\t•\tList Only Label\nThe Read-only Label presentation is identical to the Auto Label presentation, except it can never be modified by the user.\nThe List Only Label presentation can only be used with fields that are linked to records, and/or fields which contain a list of values. It is identical to the Auto Label presentation, but the only modification that can be made is a choice among the values in the list.\nA field using Auto Label or List only Label may be set to Read-only by your application, if neccessary, to preserve the integrity of the data.\nNOTE: The list of available presentations for each field depends on the extensions that are installed. (See External development).\nChanging labels and formats\nTo change the label or the format of a field...\n\t1\t Tap the View button and tap Edit Fields.\n\t2\n\t3\n\t4\t Tap the Presentation diamond.\n\t5\n\t6\n\t7\tTap Options.\n\t8\n\t9\n\t10\tEnter a new label, or tap Format.\nNOTE: A field containing a formula can not be modified by the user.\nApplying formulas\nTo apply a formula to a field...\n\t1\t Tap the View button and select Edit Fields.\n\t2\n\t3\n\t4\t Tap the Presentation diamond.\n\t5\n\t6\n\t7\tTap Options.\n\t8\n\t9\n\t10\tEnter a formula.\n\t11\n\t12\n\t13\tTap Apply\n\t14\n\t15\n\t16\tSelect when you want the formula to be executed\n\t17\n\t18\n\t19\tClose the window.\nThe formula must return a value which is the same type as the field containing the formula. If the result is a different type, it will be converted, but only if possible. (See Formulas)\nA calculation error will remove the value from the field.\nThe formula must be written according to NewtonScript except for field names; you must use the Fields button to enter field names.\n\nBee-one provides some basic functions which can be accessed from the Func button, if...\n\t•\tThe file is linked from another file (a link from 1 to X)\n\t•\n\t•\n\t◦\tCountOnLink counts the number of linked records.\n\t◦\n\t◦\n\t◦\tSumOnLink returns the total of the selected value of the linked records.\n\t◦\n\t◦\n\t◦\tMinOnLink returns the minimum of the selected value of the linked records.\n\t◦\n\t◦\n\t◦\tMaxOnLink returns the maximum of the selected value of the linked records.\n\t◦\n\t◦\n\t•\tThe file links to another file (a link from X to 1)\n\t•\n\t•\n\t◦\tGetFromLink reads a value from a linked record.\n\t◦\n\t◦\n\t◦\tUpdateOnLink updates the selected value on a linked record\nFor more information, see Link functions of this manual.\n\n\nBee-one RT user's guide home  |  <Previous  |  Next>",
+   "chars": 3413
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/modifying_views.html",
+   "kind": "html",
+   "text": "Bee-one RunTime User's Guide\n\nBee-one RT user's guide home  |  <Previous  |  Next>\n\nModifying views\n\n\nSwitching to modification mode\nTo modify the fields or the background of a view...\n\t1\tSelect a view from the Show button menu.\n\t2\n\t3\n\t4\t Tap the View button and tap Edit Fields or Edit Background.\nTo go back to Use mode...\n\t•\t From any of the modification modes, tap the View button, and then tap Use.\nAdding and deleting fields\nTo add a field...\n\t1\t Tap the View button and tap Edit Fields.\n\t2\n\t3\n\t4\t Draw a diagonal line on the screen, the size of the field.\n\t5\n\t6\n\t7\tSelect the field you wish to use in the menu that is displayed.\nTo delete a field...\n\t1\t Tap the View button and tap Edit Fields.\n\t2\n\t3\n\t4\t Scrub out the field to delete it.\n\nAdding embedded views\nYou can embed views from another file that is linked to the current file of your application.\nTo add an embedded view...\n\t1\t Tap the View button and tap Edit Fields.\n\t2\n\t3\n\t4\t Draw a diagonal line on the screen, the size of the field you wish to embed.\n\t5\n\t6\n\t7\tSelect the file that you wish to embed.\n\t8\n\t9\n\t10\t Tap the Presentation diamond.\n\t11\n\t12\n\t13\tTap the view you want to use for the embedded file.\n\nA link from X to 1 allows you to embed a custom view in the linked record.\nA link from 1 to X only allows you to embed an overview in the linked records. This overview can be modified. (See Setting up the Overview).\nAdding script buttons\nYou can also add Script Buttons to your view.\nTo add a button...\n\t1\t Tap the View button and tap Edit Fields.\n\t2\n\t3\n\t4\t Draw a diagonal line on the screen, the size of the button.\n\t5\n\t6\n\t7\tSelect Other, and then Script Button.\n\t8\n\t9\n\t10\t Tap the Presentation diamond, and then Options.\n\t11\n\t12\n\t13\tGive the button a label and a formula.\nThe formula must be written according to NewtonScript except for field names; you must use the Fields button to enter field names.\nYou may use the variable \"target\" to pass the whole record entry to an external script.\nHere is a script example that calls an NS BasicTM program passing the order number field as parameter:\nGetRoot().|BASIC:NSBASIC|:Chain(\"Check.bas\", forder Nof);\n\n\nBee-one RT user's guide home  |  <Previous  |  Next>",
+   "chars": 2186
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/navigating.html",
+   "kind": "html",
+   "text": "Bee-one RunTime User's Guide\n\nBee-one RT user's guide home  |  <Previous  |  Next>\n\nNavigating\n\n\nViewing files and records\nThe Show button\nThe Show button allows you to:\n\t•\tchange files.\n\t•\n\t•\n\t•\tchange the view of the current file (see Creating views).\n\nTo view a file...\n\t•\tTap the Show button.\n\t•\n\t•\n\t•\tSelect the file you wish to view.\n\nThe current selection is stored in memory as the previous selection, and your application displays an overview of all the records of the selected file.\n\nTo view a record...\n\t1\tTap the Show button.\n\t2\n\t3\n\t4\tSelect the file you wish to view.\n\t5\n\t6\n\t7\tTap the line with the record you wish to view. If a menu appears, tap Record.\n\nYour application will display a view of the selected record.\n\nPrevious selection\nWhen changing from one selection to another, such as when using the Show button, the current selection is summarized at the top of the screen, and the previous selection is stored in the memory and shown in a sub-header just below this summary, at the right of the screen.\nTap this sub-header to return to the previous selection.\nThis function allows you to toggle between two different environments.\n\nReturning to the previous selection:\nTo return to the previous selection after viewing a file or a record, tap this sub-header showing the previous selection.\nThis toggles between the current selection and the previous selection.\nViewing linked data\n\t•\t Viewing from the Overview\n\t•\n\t•\n\t◦\tIf the field that is tapped is linked to another file, a menu will offer the choice to view either the record for the selected line, or the linked data for this field.\n\t◦\n\t◦\n\t◦\tSelect the linked data that you wish to view.\n\t◦\n\t◦\n\t•\t   Viewing from a record\n\t•\n\t•\n\t◦\tIf a field is linked, a link button is shown.\n\t◦\n\t◦\n\t◦\tTap this button to view the linked data.\n\nUsing a link to access data makes the current record the current selection and shows the linked data.\n\t◦\n\t◦\n\t•\tReturning to the original record\n\n\n\t•\n\t•\n\t◦\tTo return to the originating record, after viewing the linked data, tap the sub-header showing the originating record (current selection zone)\nSorting records\n To change the sorting order for the records, tap the By button and select one of the indices proposed.\nThe index chosen will be the default sorting index for the file.\nNOTE: When the sorting order is changed, all records will be redisplayed.\n\n\nBee-one RT user's guide home  |  <Previous  |  Next>",
+   "chars": 2415
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/overview_of_bee-one_runt.html",
+   "kind": "html",
+   "text": "Bee-one RunTime User's Guide\n\nBee-one RT user's guide home  |  <Previous  |  Next>\n\nOverview of Bee-one RunTime\n\n\nA look at Bee-one Run-Time\n\nBee-one Run-Time is an application engine that is installed on your Newton PDA as an extension.\n\nThis extension allows you to use applications, that you install with Bee-one or with Bee-one Mover, which are based on the structure of a 4th Dimension® database.\n\nYour application allows you to synchronize, manage and navigate through your data using an interface that can be customized at any time.\n\nProgram architecture\nYour application runs under the Bee-one Run-Time extension.\nIt can synchronize its data with the data from the desktop database that was used to create it, through a link set up between 4th Dimension and the Newton PDA. This link is set up using the following modules:\n\n\nBee-one 4DX, an external module for 4th Dimension®, acts as the interface between 4th Dimension® and Bee-one Hive.\n\n\nThe Bee-one Hive application communicates between the desktop computer and Bee-one Comm on the Newton PDA.\n\n\nYour application, running under Bee-one RunTime, synchronizes its data through Bee-one Comm.\n\n\nBee-one RT user's guide home  |  <Previous  |  Next>",
+   "chars": 1206
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/specifying_the_preferred.html",
+   "kind": "html",
+   "text": "Bee-one RunTime User's Guide\n\nBee-one RT user's guide home  |  <Previous  |  Next>\n\nSpecifying the preferred view for a file\n\n\nTo choose the preferred view for a file...\n\t1\tDisplay the view you want to use.\n\t2\n\t3\n\t4\t Tap the View button and then tap Preferred View.\n\n\nThis view will be used when the file is changed by using the Show button or if Bee-one cannot find a view for the linked file with the same name as the current view.\nDeleting views\nTo delete a view...\n\t1\tDisplay the view you want to delete.\n\t2\n\t3\n\t4\t Tap the View button and then tap Delete.\n\t5\n\t6\n\t7\t Confirm the deletion by tapping Ok in the dialog that is displayed.\n\n\nBee-one RT user's guide home  |  <Previous  |  Next>",
+   "chars": 692
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/synchronizing_data.html",
+   "kind": "html",
+   "text": "Bee-one RunTime User's Guide\n\nBee-one RT user's guide home  |  <Previous  |  Next>\n\nSynchronizing data\n\n\nData is synchronized through a connection established between the Newton PDA and the desktop computer. This may be done through a serial connection, an external modem, or across an AppleTalk network.\n\t1\t On the desktop computer...\n\t2\n\t3\n\t1\tOpen your 4D database.\n\t2\n\t3\n\t4\tOpen Bee-one Hive.\n\t5\n\t6\n\t7\tSelect the communication tool and the connection port in the Communication menu.\n\t8\n\t9\n\t10\tSelect your database application in the Database menu.\n\t11\n\t12\n\t13\tTell Bee-one Hive to listen for a connection (click on the Listen button).\n\t14\n\t15\n\t4\t On the Newton PDA...\n\t5\n\t6\n\t1\tMake sure that the communication cable is connected.\n\t2\n\t3\n\t4\tOpen your application.\n\t5\n\t6\n\t7\tTap the Routing button and then Connection.\n\t8\n\t9\n\t10\tSelect the same communication tool and database application that was selected on the desktop computer.\n\t11\n\t12\n\t13\tTap Connect.\nYour application will then synchronize its data with the desktop database.\nDuring the transfer, both the communication module on the Newton PDA and Bee-one Hive on the desktop computer will display the status of the operation.\nWhen the transfer is completed, your application will display its screen with the updated data.\nIf the transfer is incomplete, start again at step 1.3.\n\n\nBee-one RT user's guide home  |  <Previous  |  Next>",
+   "chars": 1389
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/a_look_at_bee-one.html",
+   "kind": "html",
+   "text": "Bee-one User's Guide\n\nBee-one user's guide home page  |  <Previous  |  Next>\n\nOverview of Bee-one - A look at Bee-One\n\n\nBee-one is a program that allows you to use relational databases, developped under 4th Dimension®, on the Newton platform.\nTo create and use your application, you will:\n\n1 Load the structure of your 4D database onto the Newton PDA.\n\n2 Select the files needed for your application.\n\n3 Choose the synchronisation settings for these files.\n\n4 Activate your application according to these settings\n\nYou can then use your application which will be able to synchronize its data with that of the desktop database.\nYou will also be able to customize this application as you continue using it.\n\n   WARNING\nBee-one is comparable to a development tool and should be considered as such. All tests and changes should be tried out on files which are used specifically for this purpose, and not on files that are actually to be used.\n\n\nBee-one user's guide home page  |  <Previous  |  Next>",
+   "chars": 995
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/data_synchronization_set.html",
+   "kind": "html",
+   "text": "Bee-one User's Guide\n\nBee-one user's guide home page  |  <Previous  |  Next>\n\nPreparing your application - Data synchronization settings\n\n\nThe data synchronization settings allow you to indicate which records wil be created, updated, or deleted during the synchronization of data between your application and the desktop database.\nDuring synchronization, first the new records and modified records are sent to the desktop database and updated with priority given to the records coming from the Newton PDA. Then, the records that have been selected for loading are updated or added to the Newton PDA.\nNOTE: The coherence between the File Use settings and the Synchronization settings is left to the discretion of the user.\nHow synchronization works\n\t•\tData synchronization is based on the physical numbersof the records.\n\t•\n\t•\n\t•\tFor each file, in the order selected, the steps are the following\n\t•\n\t•\n\t1\tNew records are uploaded and the numbers of the new records are reread.\n\t2\n\t3\n\t4\tModified records are uploaded.\n\t5\n\t6\n\t7\tRecords to be downloaded are selected.\n\t8\n\t9\n\t10\tRecords are downloaded to the Newton PDA.\nWARNING\nSince data synchronization is based on the absolute numbers of the records (record numbers), if the desktop database has been compacted or repaired, the data on the Newton PDA must absolutely be deleted before synchronization.\nThere may be other cases where data must be deleted before synchronizing; in particular when an application has modified the absolute number of a record.\nUpload records settings\n\n\t1\tUnder Database, tap Show, then Database Files, then tap a file name to view it.\n\t2\n\t3\n\t4\tTap Show then Synchronization.\n\t5\n\t6\n\t◦\n\nIf this function has been authorized, a copy of each record created (since the last synchronization) is added to the desktop database.\n\t◦\n\t◦\n\t◦\n\nIf this function has been authorized, a copy of each record modified (since the last synchronization) is added to the desktop database.\nDownload records settings\n\nThe records selected in the desktop database are read, and then updated, or created, on the Newton PDA.\n\t•\n\t•\n\t•\n\t◦\tTap using search dialog to use the desktop database's search dialog.\n\t◦\n\t◦\n\t◦\tTap using procedure to use the global 4D procedure\n\n\"B1_Select (fileID;username)\".\n\nThis choice gives the 4th Dimension developper the possibility to use 4D procedures to make a customized selection from the data in the file chosen by the Newton PDA user. When the procedure is called, the selection will contain all of the records in the file. At the end of the procedure, the records will be automatically sorted by Bee-one.\n\nNOTE: The selection and sorting of files should not take more than 180 seconds to avoid having the communication procedure time out.\n\t◦\n\t◦\n\t•\n\nIf this option is selected, the records on the Newton PDA that are not part of the downloaded selection will be deleted.\n\n\nBee-one user's guide home page  |  <Previous  |  Next>",
+   "chars": 2913
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/file_use_settings.html",
+   "kind": "html",
+   "text": "Bee-one User's Guide\n\nBee-one user's guide home page  |  <Previous  |  Next>\n\nPreparing your application - File use settings\n\n\nRecord access\nTo change record access...\n\t1\tUnder Database, tap Show, then Database Files, then tap on a file name to view it.\n\t2\n\t3\n\t4\tTap Show, then tap File Use.\n\t5\n\t6\n\t7\n\nTap Access via.\n\nThe Show button of your application gives you access to all the records contained in a file. However, some files only need to be accessed by a link with a record from another file, such as the Order Items file which is linked to the Orders file, in the sample database.\n\nThis option lets you select...\n\t8\n\t9\n\t◦\tThe Show button: The file's name will be in the Show button's menu.\n\t◦\n\t◦\n\t◦\tLink only: The file can only be accessed through a link\n\t◦\n\t◦\n\t10\n\nTap All Info view\n\nWhen your application is activated, Bee-one creates a default view (a screen, or a layout) called All Info, which shows all the fields in the file.\n\nThis option lets you select...\n\t11\n\t12\n\t◦\tRead only to consult files, but not change them.\n\t◦\n\t◦\n\t◦\tRead-write to consult files, and be able to change them.\n\t◦\n\t◦\n\t◦\tNot used to use only customized views..\n\n\nBee-one user's guide home page  |  <Previous  |  Next>",
+   "chars": 1204
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/files_included_with_bee-.html",
+   "kind": "html",
+   "text": "Bee-one User's Guide\n\nBee-one user's guide home page  |  <Previous  |  Next>\n\nInstallation - Files included with Bee-one\n\n\nBee-one contains the following files:\n      Sample Database\n          Customer\n          Customer.data\n          B1 Sample InstallerMP2K.pkg\n          Read Me (B1 Sample Installer)\n          Mac4DX\n              Bee-one4DX\n      Bee-one Hive\n      Bee-one QuickStart\n      Install in the System Folder\n          Apple Modem Tool\n          Apple Talk ADSP Tool\n      Install on the Newton\n          Bee-one Comm.pkg\n          Bee-one Help.pkg\n          Bee-one RTHelp.pkg\n          Bee-one RunTime.pkg\n          Bee-one.pkg\n          Bee-one Mover.pkg\n      Newton Package Installer\n\n\t•\tThe Sample Database folder contains a sample 4 th Dimension® database .\n\t•\n\t•\n\t•\tThe Mac4DX folder contains Bee-one 4DX, an external module for 4 th Dimension®.\n\t•\n\t•\n\t•\tThe folder containing the structure of your database must contain a Mac4DX folder, inside of which there must be a copy of Bee-one 4DX.\n\t•\n\t•\n\t•\tThe B1 Sample InstallerMP2K.pkg is an application that allows the installation an example for the Customers database.\n\t•\n\t•\n\t•\tThe Bee-one Hive application is the module that acts as a communication link between the copy of your database on your desktop computer and the Newton PDA.\n\t•\n\t•\n\t•\tThe folder named Install in the System Folder contains two extensions which are communications tools. These files must be placed in the Extensions folder of the System Folder of your desktop computer. (If your Extensions folder already contains more recent versions of these extensions, do not install those supplied with Bee-one)\n\t•\n\t•\n\t•\tThe folder named Install on the Newton contains some packages, modules which must be installed on the Newton PDA :\n\t•\n\t•\n\t•\tBee-one.pkg is an application that manages structures. This application must be present to load a database and change its settings.\n\t•\n\t•\n\t•\tBee-one RunTime.pkg is the extension that is needed to run your application.\n\t•\n\t•\n\t•\tBee-one Comm.pkg is an extension used by both Bee-one and Bee-one RunTime which allows them to communicate with Bee-one Hive either to load structures or to synchronize data.\n\t•\n\t•\n\t•\tBee-one Help.pkg and Bee-one RTHelp.pkg are the optional on-screen help files for the Newton PDA for Bee-one and Bee-one RunTime.\n\t•\n\t•\n\t•\tBee-one Mover.pkg is an application that manages structure backup and restore on a card. It must be installed on a card\n\t•\n\t•\n\t•\tThe Newton Package Installer application is used to install the packages in the Install on the Newton folder from your desktop computer to the Newton PDA.\n\n\nBee-one user's guide home page  |  <Previous  |  Next>",
+   "chars": 2670
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/installing_bee-one.html",
+   "kind": "html",
+   "text": "Bee-one User's Guide\n\nBee-one user's guide home page  |  <Previous  |  Next>\n\nInstallation - Installing Bee-one\n\n\n\t1\tThe contents of the folder Install in the System Folder must be installed in the Extensions folder inside the System Folder of your desktop computer.\n\t2\n\t3\n\t◦\tSelect the contents of the folder.\n\t◦\n\t◦\n\t◦\tDrag the selected items onto the System Folder of your desktop computer. These files will be automatically placed in the Extensions folder inside your System Folder. Do not install these items if your computer informs you that you have more recent versions of them already installed.\n\t◦\n\t◦\n\t4\tThe contents of the folder Install on the Newton must be installed onto the Newton PDA using the Newton Package Installer application\n\t5\n\t6\n\t◦\tConnect the Newton PDA to your computer, using a serial cable.\n\t◦\n\t◦\n\t◦\tSelect the contents of the folder Install on the Newton and drag it onto the Newton Package Installer icon.\n\t◦\n\t◦\n\t◦\tTap Extras, Connection, and then Connect.\n\t◦\n\t◦\n\t7\tPlace a copy of the Mac4DX folder in the same folder as the structure of your database (see the sample in the Sample Database folder) or, if your structure already has a Mac4DX folder, place a copy of the Bee-one 4DX file inside your Mac4DX folder.\n\nNOTE: Bee-one Mover must be installed on a card. It is recommended to install Bee-one Run-Time in the internal memory if you want to be able to print records without the memory card being present.The other modules may be installed on a card.\nUPDATE: Deactivate your applications with Bee-one, then download the new versions and then reactivate your applications.\n\n\nBee-one user's guide home page  |  <Previous  |  Next>",
+   "chars": 1665
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/loading_structures.html",
+   "kind": "html",
+   "text": "Bee-one User's Guide\n\nBee-one user's guide home page  |  <Previous  |  Next>\n\nLoading structures\n\n\nStructures are loaded by connecting the Newton PDA to the desktop computer. This can be done with a serial connection, across an AppleTalk network, or with a modem.\n\t1\t On the Newton PDA...\n\t2\n\t3\n\t1\tMake sure that the communication cable is connected.\n\t2\n\t3\n\t4\tOpen Bee-one.\n\t5\n\t6\n\t7\tTap the Routing button and then Connection.\n\n\n\t8\n\t9\tSelect the same communication tool that was selected on the desktop computer.\n\t10\n\t11\n\t12\tTap Connect.\n\t13\n\t14\n\t4\t On the desktop computer...\n\t5\n\t6\n\t1\tOpen your 4D database.\n\t2\n\t3\n\t4\tOpen Bee-one Hive.\n\n\n\t5\n\t6\tSelect the communication tool and the connection port in the Communication menu.\n\t7\n\t8\n\t9\tSelect your database application in the Database menu.\n\t10\n\t11\n\t12\tTell Bee-one Hive to listen for a connection (click on the Listen button).\n\nBee-one will then load the structure of the database, which will be displayed when the transfer has been completed.\nDuring the transfer, the communication module on the Newton PDA, and Bee-one Hive on the desktop computer, will display the status of the operation. If the transfer is incomplete, tell Bee-one Hive to stop listening and start again at step 1.3.\nNOTE: If a structure is reloaded, none of the developments you have done on the Newton PDA will be affected. The views (screens or layouts) that you create on the Newton PDA are not erased. Changes made to field attributes or links will be updated in these views (from version 2.0 only).\n\n\nBee-one user's guide home page  |  <Previous  |  Next>",
+   "chars": 1583
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/preparing_the_structure.html",
+   "kind": "html",
+   "text": "Bee-one User's Guide\n\nBee-one user's guide home page  |  <Previous  |  Next>\n\nPreparing the structure\n\n\nThe interface with 4th Dimension\nThe structure of the database that Bee-one loads on the Newton PDA is based on how the files, the fields, and the links (relations) between fields have been defined. Layouts and procedures are not used.\nNOTE: Each database loaded on the Newton PDA must have a unique name.\n\n4D file attributes\nBee-one uses the following file attributes\n\t•\tInvisible File: An Invisible File cannot be used with the Newton.\n\t•\n\t•\n\t•\tRecord Access: Not used.\n\t•\n\t•\n\t•\tFile Definition Access: Not used.\nNOTE: Each file of the database must have a unique name, and no file names may be blank.\n\n4D field definitions\nBee-one uses the following field definitions:\n\t•\tType: All types, except Picture and Subfile, with the following restrictions\n\t•\n\t•\n\t◦\tText types are limited to 2000 characters.\n\t◦\n\t◦\n\t◦\tReal numbers are limited to ±1.8E±308 with 14 decimal places.\n\t◦\n\t◦\n\t◦\tTime types are limited to hours-minutes (seconds are dropped).\n\t◦\n\t◦\n\t•\tAttributes: Invisible, Mandatory, Indexed/Unique (with the exception of Booleans), and Choices (only the first level of Choices is used).\n\t•\n\t•\n\t•\tInvisible Fields: Invisible fields are not used on the Newton.\n\nBee-one does not use any other attributes.\nNOTE: Each field of the file must have a unique name, and no field names may be blank.\n\n4D link (relation) definitions\nBee-one uses the links (relations) established between two fields, and takes into account their direction.\nBee-one does not use any other attributes.\n\n\nBee-one user's guide home page  |  <Previous  |  Next>",
+   "chars": 1639
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/preparing_the_structure_.html",
+   "kind": "html",
+   "text": "Bee-one User's Guide\n\nBee-one user's guide home page  |  <Previous  |  Next>\n\nPreparing the structure\n\n\nBee-one and 4D Server (from version 2.1.2)\n\nBee-one uses a specific 4thD process to manipulate the records, especially for the selection of the records to download. Because of Bee-one special 4thD condition of use and because 4th D does not support yet non local processes from external, you need to implement a simple global procedure into your database: B1_Connect.\nThis procedure has no parameters and should call \"Bee_one Process\" procedure which is declared as external.\nB1_Connect procedure will be called inside a new process each time a Bee-one user connects his Newton to the database.\nThis allows Bee-one to create a regular process and also allows you to detect when a connection is established.\nWhen the connection is terminated, the \"Bee_one Process\" procedure terminates and you can detect that a user synchronization is done.\nExample of a \"B1_Process\" procedure:\nSomeoneIsConnecting()   `call my procedure: someone is connecting his Newton\nBee_one Process()   `call the Bee-one process to make the data synchronization\nSomeoneHasDisconnected()   `call my procedure: the connection is over\n\n\nBee-one user's guide home page  |  <Previous  |  Next>",
+   "chars": 1264
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/program_architecture.html",
+   "kind": "html",
+   "text": "Bee-one User's Guide\n\nBee-one user's guide home page  |  <Previous  |  Next>\n\nOverview of Bee-one - Program architecture\n\n\nTo function in this manner, the different programs of the Bee-one package create a link between 4th Dimension® and the Newton PDA. This link is created using the following modules:\n\n\nBee-one 4DX, an external module for 4th Dimension®, acts as the interface between 4th Dimension® and Bee-one Hive.\n\n\nThe Bee-one Hive application communicates between the desktop computer and Bee-one Comm on the Newton PDA\n\n\nBee-one, the Newton application, manages the structures of the database that are loaded with Bee-one Comm, and allows you to create your own local applications.\n\n\nBee-one Run-Time, a Newton extension, is the engine which is used by the applications you create with Bee-one.\n\n\nBee-one user's guide home page  |  <Previous  |  Next>",
+   "chars": 861
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/quick_reference.html",
+   "kind": "html",
+   "text": "Bee-one User's Guide\n\nBee-one user's guide home page  |  <Previous  |  Next>\n\nQuick reference\n\t•\tBasic structure view\n\t•\n\t•\n\t•\tStructure settings view\n\t•\n\t•\n\t•\tFile Use settings view\n\t•\n\t•\n\t•\tFile Synchronization view\n\n\nBasic structure view\n\n\nThis view allows you to see the files of the database and the links between them.The icons can be moved.\n\n\nTap an icon to see its Use screen, or Synchronize screen.\n\n\nDeselect Show links to turn off the display of links between the files.\n\n\nRouting: see Routing structures\n\nStructure settings view\n\n\nThis view allows you to select which database files will be used by your application.\n\nIt also allows you to choose an order for synchronizing.\n\nSee Structure settings\n\n\nTap a file to see its Use screen, or Synchronize screen.\n\n\nDeselect Selected only to display all the files of the database, even those which are not selected.\n\n\nRouting: see Routing structures\n\nFile Use settings view\n\n\nThis view allows you to...\n\n\nSpecify record access. See File use settings\n\nSpecify the default view. See File use settings\n\nSpecify the record editing access for this file. See Record editing access\n\n\nRouting: see Routing structures\n\nFile Synchronization view\n\n\nThis view allows you to choose how data will be synchronized with the desktop database. See Data synchronization settings\n\n\nRouting: see Routing structures\n\n\nBee-one user's guide home page  |  <Previous  |  Next>",
+   "chars": 1406
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/record_editing_access.html",
+   "kind": "html",
+   "text": "Bee-one User's Guide\n\nBee-one user's guide home page  |  <Previous  |  Next>\n\nPreparing your application - Record editing access\n\n\nTo change record editing access authorizations...\n\t1\tUnder Database, tap Show, then Database Files, then tap on a file name to view it.\n\t2\n\t3\n\t4\tTap Show, then tap Use\n\t5\n\t6\n\t7\n\t◦\n\nThis allows you to choose whether or not to authorize the creation of new records, or the duplication of records.\n\nIf new records are authorized, the file's name will appear in the New button menu of your application. The record number that is attributed when the record is created is temporary, and will be updated during synchronization, with the absolute record number assigned by the desktop database.\n\t◦\n\t◦\n\t◦\n\nThis allows you to choose whether or not the record can be modified.\n\nIf modification is not authorized, all fields in the file will be read only.\n\nTap added records to authorize modification for records that have been created since the last synchronization. In this case, the only records that can be modified are those which are on the Newton PDA, but not (yet) in the desktop database.\n\nNOTE: If new records are authorized and modification is not authorized, new records can only be modified as long as they are displayed, or if an integrity error is detected in the record.\n\t◦\n\t◦\n\t◦\n\nThis allows you to choose whether or not to authorize deletion of records.\n\nTap added records to authorize modification for records that have been created since the last synchronization. In this case, the only records that can be modified are those which are on the Newton PDA, but not (yet) in the desktop database.\n\nNOTE: The deletion of a record is not transferred to the desktop database.\n\nRecords in the desktop computer's database can in no way be deleted by your application.\n\n\nBee-one user's guide home page  |  <Previous  |  Next>",
+   "chars": 1855
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/routing_structures.html",
+   "kind": "html",
+   "text": "Bee-one User's Guide\n\nBee-one user's guide home page  |  <Previous  |  Next>\n\nRouting structures\n\n\n Tap the Action button to show a menu giving the possible routing actions for the element that is displayed.\nActivating or disactivating your application\nTo activate or disactivate your application...\n\t1\tUnder Bee-One, tap Show, and then Structure.\n\t2\n\t3\n\t4\t      Tap the Routing button.\n\t5\n\t6\n\t7\t      Tap Activate or Disactivate.\nWhen you activate your application, Bee-one creates and opens your application, according to the settings you have selected.\nAn icon for your application, with the name of the corresponding desktop database, is added to the Unfiled Icons folder in the Extras drawer.\nTo find out more about using your application, see the Bee-one Run-Time manual.\nWhen you disactivate your application, Bee-one removes the icon for your application from the Extras drawer. An icon for its data will remain in the Storage folder of the Extras drawer.\nErasing data\nTo erase the data from your application...\n\t1\tUnder Bee-One, tap Show, and then Structure.\n\t2\n\t3\n\t4\t      Tap the Routing button.\n\t5\n\t6\n\t7\t      Tap Erase data\nNOTE: The data from your application can also be erased from the Storage folder of the Extras drawer.\nDeleting a structure\nTo delete a structure...\n\t1\tUnder Bee-One, tap Show, and then Structure.\n\t2\n\t3\n\t4\t      Tap the Routing button.\n\t5\n\t6\n\t7\t      Tap Delete.\nWhen Bee-one deletes a structure, it deletes all the data used by a structure and the application that was using it. All of the icons, data, and any customizations that had been defined (views, selections...) are deleted from the Newton PDA.\n\n\nBee-one user's guide home page  |  <Previous  |  Next>",
+   "chars": 1697
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/structure_settings.html",
+   "kind": "html",
+   "text": "Bee-one User's Guide\n\nBee-one user's guide home page  |  <Previous  |  Next>\n\nPreparing your application - Structure settings\n\n\nBefore your application, which is linked to a structure, is activated, Bee-one allows you to select which files from the database will be included, and to decide how each one of them will be used and synchronized.\nSelecting files\nBee-one allows you to select which files will be used by your application, and to retain only those files selected.\nChanging the default selection...\n\t1\tTap Show, and then Structure.\n\t2\n\t3\n\t4\tTap Show, and then Settings.\n\t5\n\t6\n\t7\tCheck the files you wish to use.\nNOTE: The number next to each selected file is the order in which it will be used when you synchronize data between your application and the desktop database.\nLocking your application\nYour application can be customized as long as it is unlocked. You can lock your application when you have made all desired changes, and wish to freeze its screens.\nLocking or unlocking your application...\n\t1\tTap Show, and then Database.\n\t2\n\t3\n\t4\tTap Show, and then Settings.\n\t5\n\t6\n\t7\n\nTap Application locked\nTap yes to prevent any of the views of your application from being changed.\nStoring data\nThe data from your application can be stored in the internal memory, or on a storage card.\nTo choose where to store data...\n\t1\tTap Show, and then Database.\n\t2\n\t3\n\t4\tTap Show, and then Settings\n\t5\n\t6\n\t7\n\nTap Data storage\n\nSelect where you wish the data for your application to be stored.\nNOTE: The memory store cannot be changed if the data from your application is present. Erase this data, if necessary.\n\n\nBee-one user's guide home page  |  <Previous  |  Next>",
+   "chars": 1663
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/troubleshooting.html",
+   "kind": "html",
+   "text": "Bee-one User's Guide\n\nBee-one user's guide home page  |  <Previous\n\nTroubleshooting\n\n\n\t•\tBee-one cannot load my structure.\n\nDuring the connection, watch the messages that are displayed both by Bee-one Hive on the desktop computer, and by Bee-one on the Newton PDA. They may help you find the cause of the problem.\n\t•\n\t•\n\t◦\tOn the desktop computer, check..\n\t◦\n\t◦\n\t▪\tThe connection cables.\n\t▪\n\t▪\n\t▪\tThe connection port that is selected.\n\t▪\n\t▪\n\t▪\tThe desktop database that is selected.\n\t▪\n\t▪\n\t▪\tThe structure of your database (seePreparing the structure)\n\t▪\n\t▪\n\t▪\tThat one copy of the Bee-one 4DX module is in the Mac4DX folder, which is inside the same folder as your 4 th Dimension database (see Files included with Bee-one).\n\t▪\n\t▪\n\t◦\tBefore connecting, check...\n\t◦\n\t◦\n\t▪\tThat your database is open under the selected application.\n\t▪\n\t▪\n\t▪\tThat Bee-one Hive is waiting for a connection (click on the Listen button)\n\t▪\n\t▪\n\t◦\tIf the problem continues, and your structure has been partially loaded, delete the structure on the Newton PDA (Routing button, tap Delete), and try to synchronize again.\n\n\nBee-one user's guide home page  |  <Previous",
+   "chars": 1140
+  },
+  {
+   "file": "Bee-one Extras.sit/Bee-one Extras/B1 Field Stationery Example/installRemoveScripts",
+   "kind": "text",
+   "text": "constant kBeeOneRunTime := '|Bee-one RunTime:NDT|;\n\nSetPartFrameSlot('text,kAppName);\n\n//---------------------------\nInstallScript := func(partFrame, removeFrame)\n//---------------------------\nbegin\n\t// call in deferred to be sure taht Bee-one RunTime extension is installed\n\t//------------------------------------------------------------------------\n\tAddDeferredCall(func() partFrame.partData:InstallScript(),nil);\t// could return a remove frame that could be used in removeScript (see Bee-one Stationery Example)\n\nend;\n\n//---------------------------\nRemoveScript := func(removeFrame)\n//---------------------------\nbegin\n\t// GetRoot().(kBeeOneRunTime):UnregisterFieldDef(fieldClass,fieldType,fieldSymbol)\n\t//--------------------------------------------------------------------------------\n\t// UnregisterFieldDef takes 3 parameters\n\t// - the class of the fieldDef (possible values are: 'tableField or 'otherField)\n\t// - the type of the fieldDef (possible values are:\n\t//\t\t\t\t\t\t\tfor 'tableField class: 'string, 'text, 'boolean, 'real, 'int, 'longInt, 'date, 'time\n\t//\t\t\t\t\t\t\tfor 'otherField class: 'button or your type including your signature (ex: '|myType:SIG|)\n\t// - the symbol of the fieldDef, the unique symbol of the fieldDef within the type of the fieldDef\n\n\ttry GetRoot().(kBeeOneRunTime):UnRegisterFieldDef('tableField,'int, '|mySlider:SIG|);\n\tonexception |evt.ex| do nil;\n\nend;",
+   "chars": 1384
+  },
+  {
+   "file": "Bee-one Extras.sit/Bee-one Extras/Bee-one Stationery Example/autoInstallRemoveScripts",
+   "kind": "text",
+   "text": "// give a nice name to the part\n//-----------------------------\nSetPartFrameSlot('text,kAppName);\n\n// call the installScript from here\n//---------------------------------\nInstallScript := func(partFrame, removeFrame)\nbegin\n\n\tremoveFrame.(EnsureInternal('removeBeeOneData)):=partFrame.partData:InstallScript();\n\n\ttrue;\nend;\n\n\n// remove the registered views\n//----------------------------\nRemoveScript := func(removeFrame)\nbegin\n\n\tremoveFrame.removeBeeOneData:RemoveScript();\n\n\ttrue;\nend;",
+   "chars": 486
+  },
+  {
+   "file": "Bee-one to NTK 1.0.sit/Bee-one to NTK 1.0/B1 Installer Example/ProjectData",
+   "kind": "text",
+   "text": "",
+   "chars": 79985,
+   "textDownload": "unpacked/9ebf98e48b05/ProjectData.txt",
+   "textSize": 79986,
+   "preview": "// Database: Customers\n//=========================================================================\n// Extracted with Bee-one Extractor Version 1.0 ß US, date:20/12/97 19:03\n\n\tSetPartFrameSlot('text,kAppName);\n\tpartData:=Array(0,nil);\n\n\tAddArraySlot(partData, MakeBinaryFromHex(\"0206020708736F75704E616D650705656E7472790328070D737472696E672E6E6F68696E740062006100730065004400650073006300720069007000740069006F006E003A004E0044005400000613070B737570657253796D626F6C070C6E6F74417661696C61626C650705636C617373070D6461746153746F72654E616D6507096170704C6F636B65640709696E7374616C6C6564070973686F774C696E6B73"
+  }
+ ],
+ "images": [
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/icon_field.gif",
+   "src": "media/32d9e5e08958/icon_field.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_203.gif",
+   "src": "media/386a173fd30e/picture_203.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_212.gif",
+   "src": "media/b692dfe3b2b3/picture_212.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_29.gif",
+   "src": "media/3d5414b5eb92/picture_29.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_207.gif",
+   "src": "media/afd9f03e2e3b/picture_207.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_210.gif",
+   "src": "media/6dc1788abdf2/picture_210.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_101.gif",
+   "src": "media/e9a23628e35a/picture_101.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_59.gif",
+   "src": "media/f468153f07f4/picture_59.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/icon_diagonale.gif",
+   "src": "media/d8ea87917d23/icon_diagonale.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_116.gif",
+   "src": "media/e0677167fb2d/picture_116.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_98.gif",
+   "src": "media/098be0b6acad/picture_98.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_310.gif",
+   "src": "media/36926b56c52a/picture_310.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_1.gif",
+   "src": "media/d4dae24b677c/picture_1.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_312.gif",
+   "src": "media/c8b88750fcc0/picture_312.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_111.gif",
+   "src": "media/a0cf7a02b0e5/picture_111.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_242.gif",
+   "src": "media/76342c6b94d5/picture_242.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_243.gif",
+   "src": "media/702fd12801c8/picture_243.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_123.gif",
+   "src": "media/eca1d282ba6c/picture_123.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_47.gif",
+   "src": "media/7b47af0add83/picture_47.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_321.gif",
+   "src": "media/845df36fffa1/picture_321.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_52.gif",
+   "src": "media/f524ebe0ff80/picture_52.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_132.gif",
+   "src": "media/ee7af31cbe87/picture_132.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/button_editview.gif",
+   "src": "media/a0cf7a02b0e5/button_editview.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_80.gif",
+   "src": "media/95020e7f64f8/picture_80.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_41.gif",
+   "src": "media/028bf2efeb1c/picture_41.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_96.gif",
+   "src": "media/2bc299605e17/picture_96.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_83.gif",
+   "src": "media/44d9ed051a72/picture_83.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/icon_find.gif",
+   "src": "media/df5c405e60c5/icon_find.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_142.gif",
+   "src": "media/95508aa1eb16/picture_142.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_141.gif",
+   "src": "media/aa02b61b0ee0/picture_141.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_184.gif",
+   "src": "media/49caf8721428/picture_184.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_225.gif",
+   "src": "media/f57cabcb563b/picture_225.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_new_features_files/background.gif",
+   "src": "media/d2bfe147df27/background.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/default_files/new.gif",
+   "src": "media/83e82447830c/new.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/default_files/beeoneslogan.gif",
+   "src": "media/8f191a81d15e/beeoneslogan.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/default_files/beeoneface.gif",
+   "src": "media/ac3bef69266c/beeoneface.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/default_files/4D-online.gif",
+   "src": "media/e92bab7446fb/4D-online.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/default_files/link_19.gif",
+   "src": "media/a9dafb62ec68/link_19.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/default_files/background.gif",
+   "src": "media/d5a13ee8a743/background.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/picture_229.gif",
+   "src": "media/5d2917b873cf/picture_229.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/upload_modified_records_1.gif",
+   "src": "media/3fe36a93e710/upload_modified_records_1.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/icon_package.gif",
+   "src": "media/b87334ef0979/icon_package.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/modify_184.gif",
+   "src": "media/1a0075474d8b/modify_184.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/picture_148.gif",
+   "src": "media/bf12609b6d3e/picture_148.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/picture_164.gif",
+   "src": "media/a7fa388cac93/picture_164.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/icon_extension.gif",
+   "src": "media/02b1d3747b04/icon_extension.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/picture_211.gif",
+   "src": "media/68f70d2656e4/picture_211.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/picture_59.gif",
+   "src": "media/23115d35de0d/picture_59.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/picture_303.gif",
+   "src": "media/e39556e42896/picture_303.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/icon_folder.gif",
+   "src": "media/e2bf9b57ce5c/icon_folder.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/picture_117.gif",
+   "src": "media/b60df571609a/picture_117.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/picture_265.gif",
+   "src": "media/9149242cb26b/picture_265.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/icon_application.gif",
+   "src": "media/69c40c1eb5e7/icon_application.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/picture_264.gif",
+   "src": "media/19bdeeeeed12/picture_264.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/pict_newton.gif",
+   "src": "media/4fa438e15f96/pict_newton.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/picture_60.gif",
+   "src": "media/424b3784aab3/picture_60.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/picture_267.gif",
+   "src": "media/9b1694892fdc/picture_267.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/picture_256.gif",
+   "src": "media/19bdeeeeed12/picture_256.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/picture_257.gif",
+   "src": "media/acfc2cbb012d/picture_257.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/picture_282.gif",
+   "src": "media/8f99469cea4b/picture_282.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/pict_action.gif",
+   "src": "media/f554ea2977e2/pict_action.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/icon_document.gif",
+   "src": "media/7756fd23a60e/icon_document.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/upload_added_records_198.gif",
+   "src": "media/9701166985c3/upload_added_records_198.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/picture_132.gif",
+   "src": "media/237e3a14db53/picture_132.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/picture_285.gif",
+   "src": "media/766fd1323dfa/picture_285.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/picture_235.gif",
+   "src": "media/bbeae0fa2a7c/picture_235.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/delete_182.gif",
+   "src": "media/31e71d641001/delete_182.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/new_record_187.gif",
+   "src": "media/161d8ead9dcc/new_record_187.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/picture_195.gif",
+   "src": "media/ca9bab780b2e/picture_195.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/picture_169.gif",
+   "src": "media/6b8466359d45/picture_169.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/picture_155.gif",
+   "src": "media/2bb1130d9577/picture_155.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/picture_196.gif",
+   "src": "media/a2da9b8b63bb/picture_196.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/picture_223.gif",
+   "src": "media/6c280393e5a6/picture_223.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/picture_192.gif",
+   "src": "media/1a65b551412e/picture_192.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/pict_mac.gif",
+   "src": "media/893f4152bdb3/pict_mac.gif"
+  }
+ ],
+ "files": [
+  {
+   "file": "B1ImageField.pkg.sit",
+   "size": 7796,
+   "role": "archive",
+   "download": "unna/applications/database/Bee-One/B1ImageField.pkg.sit"
+  },
+  {
+   "file": "Bee-one 2.1.3 DE.sit",
+   "size": 552149,
+   "role": "archive",
+   "download": "unna/applications/database/Bee-One/Bee-one 2.1.3 DE.sit"
+  },
+  {
+   "file": "Bee-one 2.1.3 FR.sit",
+   "size": 528855,
+   "role": "archive",
+   "download": "unna/applications/database/Bee-One/Bee-one 2.1.3 FR.sit"
+  },
+  {
+   "file": "Bee-one 2.1.3 US.sit",
+   "size": 539974,
+   "role": "archive",
+   "download": "unna/applications/database/Bee-One/Bee-one 2.1.3 US.sit"
+  },
+  {
+   "file": "Bee-one Documentation.sit",
+   "size": 124859,
+   "role": "archive",
+   "download": "unna/applications/database/Bee-One/Bee-one Documentation.sit"
+  },
+  {
+   "file": "Bee-one Extras.sit",
+   "size": 31897,
+   "role": "archive",
+   "download": "unna/applications/database/Bee-One/Bee-one Extras.sit"
+  },
+  {
+   "file": "Bee-one to NTK 1.0.sit",
+   "size": 57150,
+   "role": "archive",
+   "download": "unna/applications/database/Bee-One/Bee-one to NTK 1.0.sit"
+  },
+  {
+   "file": "B1ImageField.pkg.sit/B1 ImageField.pkg",
+   "size": 16972,
+   "role": "package",
+   "download": "unpacked/bbaafdaf1a36/B1 ImageField.pkg"
+  },
+  {
+   "file": "Bee-one 2.1.3 DE.sit/Bee-one 2.1.3 DE/Newton Package Installer",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "Bee-one 2.1.3 DE.sit/Bee-one 2.1.3 DE/Icon\r",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "Bee-one 2.1.3 DE.sit/Bee-one 2.1.3 DE/Quick Start",
+   "size": 3507,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Bee-one 2.1.3 DE.sit/Bee-one 2.1.3 DE/Bee-one Hive",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "Bee-one 2.1.3 DE.sit/Bee-one 2.1.3 DE/Install into Newton/Bee-one RunTime.pkg",
+   "size": 308000,
+   "role": "package",
+   "download": "unpacked/71db186690bb/Bee-one RunTime.pkg"
+  },
+  {
+   "file": "Bee-one 2.1.3 DE.sit/Bee-one 2.1.3 DE/Install into Newton/Bee-one Help.pkg",
+   "size": 26224,
+   "role": "package",
+   "download": "unpacked/f188e3fc3f98/Bee-one Help.pkg"
+  },
+  {
+   "file": "Bee-one 2.1.3 DE.sit/Bee-one 2.1.3 DE/Install into Newton/Bee-one Mover.pkg",
+   "size": 73460,
+   "role": "package",
+   "download": "unpacked/1b4c42dae259/Bee-one Mover.pkg"
+  },
+  {
+   "file": "Bee-one 2.1.3 DE.sit/Bee-one 2.1.3 DE/Install into Newton/Bee-one Comm.pkg",
+   "size": 91576,
+   "role": "package",
+   "download": "unpacked/04be27fd44c0/Bee-one Comm.pkg"
+  },
+  {
+   "file": "Bee-one 2.1.3 DE.sit/Bee-one 2.1.3 DE/Install into Newton/Bee-one RTHelp.pkg",
+   "size": 40040,
+   "role": "package",
+   "download": "unpacked/74636ec0367f/Bee-one RTHelp.pkg"
+  },
+  {
+   "file": "Bee-one 2.1.3 DE.sit/Bee-one 2.1.3 DE/Install into Newton/Bee-one.pkg",
+   "size": 146636,
+   "role": "package",
+   "download": "unpacked/af036d1c3c0a/Bee-one.pkg"
+  },
+  {
+   "file": "Bee-one 2.1.3 DE.sit/Bee-one 2.1.3 DE/Sample DataBaseƒ/Customers",
+   "size": 48644,
+   "role": "other"
+  },
+  {
+   "file": "Bee-one 2.1.3 DE.sit/Bee-one 2.1.3 DE/Sample DataBaseƒ/B1 Sample InstallerMP2K.pkg",
+   "size": 180760,
+   "role": "package",
+   "download": "unpacked/a6e9c78c2c4d/B1 Sample InstallerMP2K.pkg"
+  },
+  {
+   "file": "Bee-one 2.1.3 DE.sit/Bee-one 2.1.3 DE/Sample DataBaseƒ/Customers.data",
+   "size": 246144,
+   "role": "other"
+  },
+  {
+   "file": "Bee-one 2.1.3 DE.sit/Bee-one 2.1.3 DE/Sample DataBaseƒ/Read Me (B1 Sample Installer)",
+   "size": 1033,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Bee-one 2.1.3 DE.sit/Bee-one 2.1.3 DE/Sample DataBaseƒ/Mac4DX/Bee-one 4DX",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "Bee-one 2.1.3 DE.sit/Bee-one 2.1.3 DE/Install into System Folder/AppleTalk ADSP Tool",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "Bee-one 2.1.3 DE.sit/Bee-one 2.1.3 DE/Install into System Folder/Apple Modem Tool",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "Bee-one 2.1.3 FR.sit/Bee-one 2.1.3 FR/Newton Package Installer",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "Bee-one 2.1.3 FR.sit/Bee-one 2.1.3 FR/Icon\r",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "Bee-one 2.1.3 FR.sit/Bee-one 2.1.3 FR/D士arrez rapidement",
+   "size": 3377,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Bee-one 2.1.3 FR.sit/Bee-one 2.1.3 FR/Bee-one Hive",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "Bee-one 2.1.3 FR.sit/Bee-one 2.1.3 FR/Installer dans Dossier Syst塾e/AppleTalk ADSP Tool",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "Bee-one 2.1.3 FR.sit/Bee-one 2.1.3 FR/Installer dans Dossier Syst塾e/Apple Modem Tool",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "Bee-one 2.1.3 FR.sit/Bee-one 2.1.3 FR/Base Exempleﾄ/Gestion Clients.data",
+   "size": 243584,
+   "role": "other"
+  },
+  {
+   "file": "Bee-one 2.1.3 FR.sit/Bee-one 2.1.3 FR/Base Exempleﾄ/Icon\r",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "Bee-one 2.1.3 FR.sit/Bee-one 2.1.3 FR/Base Exempleﾄ/Lisez-moi (B1 Sample Installer)",
+   "size": 1051,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Bee-one 2.1.3 FR.sit/Bee-one 2.1.3 FR/Base Exempleﾄ/Bee-one Sample Installer.pkg",
+   "size": 174148,
+   "role": "package",
+   "download": "unpacked/84836c6d59c3/Bee-one Sample Installer.pkg"
+  },
+  {
+   "file": "Bee-one 2.1.3 FR.sit/Bee-one 2.1.3 FR/Base Exempleﾄ/Gestion Clients",
+   "size": 41608,
+   "role": "other"
+  },
+  {
+   "file": "Bee-one 2.1.3 FR.sit/Bee-one 2.1.3 FR/Base Exempleﾄ/Mac4DX/Bee-one 4DX",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "Bee-one 2.1.3 FR.sit/Bee-one 2.1.3 FR/Installer sur le Newton/Bee-one RunTime.pkg",
+   "size": 307620,
+   "role": "package",
+   "download": "unpacked/13c29f483a19/Bee-one RunTime.pkg"
+  },
+  {
+   "file": "Bee-one 2.1.3 FR.sit/Bee-one 2.1.3 FR/Installer sur le Newton/Bee-one Help.pkg",
+   "size": 26348,
+   "role": "package",
+   "download": "unpacked/4976323c625e/Bee-one Help.pkg"
+  },
+  {
+   "file": "Bee-one 2.1.3 FR.sit/Bee-one 2.1.3 FR/Installer sur le Newton/Bee-one Mover.pkg",
+   "size": 73280,
+   "role": "package",
+   "download": "unpacked/8e2fb7c76e0b/Bee-one Mover.pkg"
+  },
+  {
+   "file": "Bee-one 2.1.3 FR.sit/Bee-one 2.1.3 FR/Installer sur le Newton/Bee-one Comm.pkg",
+   "size": 91948,
+   "role": "package",
+   "download": "unpacked/28c06b21c3a9/Bee-one Comm.pkg"
+  },
+  {
+   "file": "Bee-one 2.1.3 FR.sit/Bee-one 2.1.3 FR/Installer sur le Newton/Bee-one RTHelp.pkg",
+   "size": 38092,
+   "role": "package",
+   "download": "unpacked/3b9ec12eccc0/Bee-one RTHelp.pkg"
+  },
+  {
+   "file": "Bee-one 2.1.3 FR.sit/Bee-one 2.1.3 FR/Installer sur le Newton/Bee-one.pkg",
+   "size": 146508,
+   "role": "package",
+   "download": "unpacked/59384c95e9ef/Bee-one.pkg"
+  },
+  {
+   "file": "Bee-one 2.1.3 US.sit/Bee-one 2.1.3 US/Newton Package Installer",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "Bee-one 2.1.3 US.sit/Bee-one 2.1.3 US/Icon\r",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "Bee-one 2.1.3 US.sit/Bee-one 2.1.3 US/Quick Start",
+   "size": 3507,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Bee-one 2.1.3 US.sit/Bee-one 2.1.3 US/Bee-one Hive",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "Bee-one 2.1.3 US.sit/Bee-one 2.1.3 US/Install into Newton/Bee-one RunTime.pkg",
+   "size": 307076,
+   "role": "package",
+   "download": "unpacked/0f0df53798a6/Bee-one RunTime.pkg"
+  },
+  {
+   "file": "Bee-one 2.1.3 US.sit/Bee-one 2.1.3 US/Install into Newton/Bee-one Help.pkg",
+   "size": 26224,
+   "role": "package",
+   "download": "unpacked/f188e3fc3f98/Bee-one Help.pkg"
+  },
+  {
+   "file": "Bee-one 2.1.3 US.sit/Bee-one 2.1.3 US/Install into Newton/Bee-one Mover.pkg",
+   "size": 72736,
+   "role": "package",
+   "download": "unpacked/21bdb6290013/Bee-one Mover.pkg"
+  },
+  {
+   "file": "Bee-one 2.1.3 US.sit/Bee-one 2.1.3 US/Install into Newton/Bee-one Comm.pkg",
+   "size": 91360,
+   "role": "package",
+   "download": "unpacked/0f08c4c9e02e/Bee-one Comm.pkg"
+  },
+  {
+   "file": "Bee-one 2.1.3 US.sit/Bee-one 2.1.3 US/Install into Newton/Bee-one RTHelp.pkg",
+   "size": 40040,
+   "role": "package",
+   "download": "unpacked/74636ec0367f/Bee-one RTHelp.pkg"
+  },
+  {
+   "file": "Bee-one 2.1.3 US.sit/Bee-one 2.1.3 US/Install into Newton/Bee-one.pkg",
+   "size": 145948,
+   "role": "package",
+   "download": "unpacked/b5bb680916b0/Bee-one.pkg"
+  },
+  {
+   "file": "Bee-one 2.1.3 US.sit/Bee-one 2.1.3 US/Sample DataBaseƒ/Customers",
+   "size": 48644,
+   "role": "other"
+  },
+  {
+   "file": "Bee-one 2.1.3 US.sit/Bee-one 2.1.3 US/Sample DataBaseƒ/B1 Sample InstallerMP2K.pkg",
+   "size": 180696,
+   "role": "package",
+   "download": "unpacked/cf5f86cd19c7/B1 Sample InstallerMP2K.pkg"
+  },
+  {
+   "file": "Bee-one 2.1.3 US.sit/Bee-one 2.1.3 US/Sample DataBaseƒ/Customers.data",
+   "size": 248192,
+   "role": "other"
+  },
+  {
+   "file": "Bee-one 2.1.3 US.sit/Bee-one 2.1.3 US/Sample DataBaseƒ/Icon\r",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "Bee-one 2.1.3 US.sit/Bee-one 2.1.3 US/Sample DataBaseƒ/Read Me (B1 Sample Installer)",
+   "size": 1033,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Bee-one 2.1.3 US.sit/Bee-one 2.1.3 US/Sample DataBaseƒ/Mac4DX/Bee-one 4DX",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "Bee-one 2.1.3 US.sit/Bee-one 2.1.3 US/Install into System Folder/AppleTalk ADSP Tool",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "Bee-one 2.1.3 US.sit/Bee-one 2.1.3 US/Install into System Folder/Apple Modem Tool",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/doc_home_page.html",
+   "size": 982,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_hom.html",
+   "size": 6222,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_.html",
+   "size": 7701,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_new_features.html",
+   "size": 2143,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/icon_field.gif",
+   "size": 105,
+   "role": "image",
+   "src": "media/32d9e5e08958/icon_field.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/customizing_views.html",
+   "size": 3716,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_203.gif",
+   "size": 161,
+   "role": "image",
+   "src": "media/386a173fd30e/picture_203.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/navigating.html",
+   "size": 5432,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_212.gif",
+   "size": 85,
+   "role": "image",
+   "src": "media/b692dfe3b2b3/picture_212.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_29.gif",
+   "size": 110,
+   "role": "image",
+   "src": "media/3d5414b5eb92/picture_29.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_207.gif",
+   "size": 1026,
+   "role": "image",
+   "src": "media/afd9f03e2e3b/picture_207.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/more_about_.html",
+   "size": 4925,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/finding_data.html",
+   "size": 4463,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/external_development.html",
+   "size": 1478,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_210.gif",
+   "size": 116,
+   "role": "image",
+   "src": "media/6dc1788abdf2/picture_210.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/field_type.html",
+   "size": 3961,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_101.gif",
+   "size": 69,
+   "role": "image",
+   "src": "media/e9a23628e35a/picture_101.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/specifying_the_preferred.html",
+   "size": 2353,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_59.gif",
+   "size": 3034,
+   "role": "image",
+   "src": "media/f468153f07f4/picture_59.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/icon_diagonale.gif",
+   "size": 96,
+   "role": "image",
+   "src": "media/d8ea87917d23/icon_diagonale.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_116.gif",
+   "size": 1162,
+   "role": "image",
+   "src": "media/e0677167fb2d/picture_116.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_98.gif",
+   "size": 82,
+   "role": "image",
+   "src": "media/098be0b6acad/picture_98.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/modifying_views.html",
+   "size": 5661,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_310.gif",
+   "size": 82,
+   "role": "image",
+   "src": "media/36926b56c52a/picture_310.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_1.gif",
+   "size": 1626,
+   "role": "image",
+   "src": "media/d4dae24b677c/picture_1.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_312.gif",
+   "size": 74,
+   "role": "image",
+   "src": "media/c8b88750fcc0/picture_312.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_111.gif",
+   "size": 110,
+   "role": "image",
+   "src": "media/a0cf7a02b0e5/picture_111.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_242.gif",
+   "size": 142,
+   "role": "image",
+   "src": "media/76342c6b94d5/picture_242.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_243.gif",
+   "size": 89,
+   "role": "image",
+   "src": "media/702fd12801c8/picture_243.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_123.gif",
+   "size": 58,
+   "role": "image",
+   "src": "media/eca1d282ba6c/picture_123.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_47.gif",
+   "size": 86,
+   "role": "image",
+   "src": "media/7b47af0add83/picture_47.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_321.gif",
+   "size": 121,
+   "role": "image",
+   "src": "media/845df36fffa1/picture_321.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_52.gif",
+   "size": 1540,
+   "role": "image",
+   "src": "media/f524ebe0ff80/picture_52.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/synchronizing_data.html",
+   "size": 3112,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/modifying_fields.html",
+   "size": 7653,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_132.gif",
+   "size": 77,
+   "role": "image",
+   "src": "media/ee7af31cbe87/picture_132.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/button_editview.gif",
+   "size": 110,
+   "role": "image",
+   "src": "media/a0cf7a02b0e5/button_editview.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_80.gif",
+   "size": 104,
+   "role": "image",
+   "src": "media/95020e7f64f8/picture_80.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/formulas.html",
+   "size": 12025,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/overview_of_bee-one_runt.html",
+   "size": 3275,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_41.gif",
+   "size": 1493,
+   "role": "image",
+   "src": "media/028bf2efeb1c/picture_41.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_96.gif",
+   "size": 78,
+   "role": "image",
+   "src": "media/2bc299605e17/picture_96.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_83.gif",
+   "size": 372,
+   "role": "image",
+   "src": "media/44d9ed051a72/picture_83.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/icon_find.gif",
+   "size": 106,
+   "role": "image",
+   "src": "media/df5c405e60c5/icon_find.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_142.gif",
+   "size": 1702,
+   "role": "image",
+   "src": "media/95508aa1eb16/picture_142.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_141.gif",
+   "size": 81,
+   "role": "image",
+   "src": "media/aa02b61b0ee0/picture_141.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/installation.html",
+   "size": 2666,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_184.gif",
+   "size": 164,
+   "role": "image",
+   "src": "media/49caf8721428/picture_184.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_rt_user_s_guide_files/picture_225.gif",
+   "size": 119,
+   "role": "image",
+   "src": "media/f57cabcb563b/picture_225.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_new_features_files/version_1_x_to_2_0.html",
+   "size": 2363,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_new_features_files/version_2_0_4_to_2_0_5_.html",
+   "size": 1688,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_new_features_files/version_2_0_5_to_2_0_5a_.html",
+   "size": 1490,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_new_features_files/version_2_0_1_and_2_0_2.html",
+   "size": 1229,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_new_features_files/version_2_1_1_to_2_1_2_.html",
+   "size": 1717,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_new_features_files/version_2_0_3_to_2_0_4.html",
+   "size": 1582,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_new_features_files/version_2_1_to_2_1_1_de.html",
+   "size": 3132,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_new_features_files/version_2_0_2_to_2_0_3.html",
+   "size": 1813,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_new_features_files/version_2_0_5a_to_2_1_n.html",
+   "size": 2399,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_new_features_files/background.gif",
+   "size": 2059,
+   "role": "image",
+   "src": "media/d2bfe147df27/background.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/default_files/new.gif",
+   "size": 517,
+   "role": "image",
+   "src": "media/83e82447830c/new.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/default_files/beeoneslogan.gif",
+   "size": 4736,
+   "role": "image",
+   "src": "media/8f191a81d15e/beeoneslogan.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/default_files/beeoneface.gif",
+   "size": 1547,
+   "role": "image",
+   "src": "media/ac3bef69266c/beeoneface.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/default_files/4D-online.gif",
+   "size": 6709,
+   "role": "image",
+   "src": "media/e92bab7446fb/4D-online.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/default_files/link_19.gif",
+   "size": 4904,
+   "role": "image",
+   "src": "media/a9dafb62ec68/link_19.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/default_files/background.gif",
+   "size": 2013,
+   "role": "image",
+   "src": "media/d5a13ee8a743/background.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/data_synchronization_set.html",
+   "size": 5610,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/routing_structures.html",
+   "size": 4225,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/picture_229.gif",
+   "size": 88,
+   "role": "image",
+   "src": "media/5d2917b873cf/picture_229.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/upload_modified_records_1.gif",
+   "size": 209,
+   "role": "image",
+   "src": "media/3fe36a93e710/upload_modified_records_1.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/icon_package.gif",
+   "size": 77,
+   "role": "image",
+   "src": "media/b87334ef0979/icon_package.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/modify_184.gif",
+   "size": 173,
+   "role": "image",
+   "src": "media/1a0075474d8b/modify_184.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/picture_148.gif",
+   "size": 1025,
+   "role": "image",
+   "src": "media/bf12609b6d3e/picture_148.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/record_editing_access.html",
+   "size": 3613,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/preparing_the_structure_.html",
+   "size": 2800,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/picture_164.gif",
+   "size": 190,
+   "role": "image",
+   "src": "media/a7fa388cac93/picture_164.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/icon_extension.gif",
+   "size": 57,
+   "role": "image",
+   "src": "media/02b1d3747b04/icon_extension.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/picture_211.gif",
+   "size": 92,
+   "role": "image",
+   "src": "media/68f70d2656e4/picture_211.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/picture_59.gif",
+   "size": 3022,
+   "role": "image",
+   "src": "media/23115d35de0d/picture_59.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/picture_303.gif",
+   "size": 3756,
+   "role": "image",
+   "src": "media/e39556e42896/picture_303.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/loading_structures.html",
+   "size": 3486,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/icon_folder.gif",
+   "size": 64,
+   "role": "image",
+   "src": "media/e2bf9b57ce5c/icon_folder.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/picture_117.gif",
+   "size": 219,
+   "role": "image",
+   "src": "media/b60df571609a/picture_117.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/quick_reference.html",
+   "size": 5106,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/picture_265.gif",
+   "size": 3271,
+   "role": "image",
+   "src": "media/9149242cb26b/picture_265.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/icon_application.gif",
+   "size": 69,
+   "role": "image",
+   "src": "media/69c40c1eb5e7/icon_application.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/picture_264.gif",
+   "size": 816,
+   "role": "image",
+   "src": "media/19bdeeeeed12/picture_264.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/installing_bee-one.html",
+   "size": 3103,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/pict_newton.gif",
+   "size": 94,
+   "role": "image",
+   "src": "media/4fa438e15f96/pict_newton.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/picture_60.gif",
+   "size": 380,
+   "role": "image",
+   "src": "media/424b3784aab3/picture_60.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/picture_267.gif",
+   "size": 694,
+   "role": "image",
+   "src": "media/9b1694892fdc/picture_267.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/picture_256.gif",
+   "size": 816,
+   "role": "image",
+   "src": "media/19bdeeeeed12/picture_256.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/program_architecture.html",
+   "size": 2277,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/picture_257.gif",
+   "size": 688,
+   "role": "image",
+   "src": "media/acfc2cbb012d/picture_257.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/picture_282.gif",
+   "size": 3459,
+   "role": "image",
+   "src": "media/8f99469cea4b/picture_282.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/pict_action.gif",
+   "size": 111,
+   "role": "image",
+   "src": "media/f554ea2977e2/pict_action.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/icon_document.gif",
+   "size": 64,
+   "role": "image",
+   "src": "media/7756fd23a60e/icon_document.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/files_included_with_bee-.html",
+   "size": 6287,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/upload_added_records_198.gif",
+   "size": 196,
+   "role": "image",
+   "src": "media/9701166985c3/upload_added_records_198.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/picture_132.gif",
+   "size": 197,
+   "role": "image",
+   "src": "media/237e3a14db53/picture_132.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/troubleshooting.html",
+   "size": 2636,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/file_use_settings.html",
+   "size": 2982,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/picture_285.gif",
+   "size": 3337,
+   "role": "image",
+   "src": "media/766fd1323dfa/picture_285.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/picture_235.gif",
+   "size": 92,
+   "role": "image",
+   "src": "media/bbeae0fa2a7c/picture_235.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/delete_182.gif",
+   "size": 166,
+   "role": "image",
+   "src": "media/31e71d641001/delete_182.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/new_record_187.gif",
+   "size": 203,
+   "role": "image",
+   "src": "media/161d8ead9dcc/new_record_187.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/picture_195.gif",
+   "size": 192,
+   "role": "image",
+   "src": "media/ca9bab780b2e/picture_195.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/picture_169.gif",
+   "size": 178,
+   "role": "image",
+   "src": "media/6b8466359d45/picture_169.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/picture_155.gif",
+   "size": 1704,
+   "role": "image",
+   "src": "media/2bb1130d9577/picture_155.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/picture_196.gif",
+   "size": 185,
+   "role": "image",
+   "src": "media/a2da9b8b63bb/picture_196.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/picture_223.gif",
+   "size": 124,
+   "role": "image",
+   "src": "media/6c280393e5a6/picture_223.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/preparing_the_structure.html",
+   "size": 3712,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/a_look_at_bee-one.html",
+   "size": 2563,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/picture_192.gif",
+   "size": 245,
+   "role": "image",
+   "src": "media/1a65b551412e/picture_192.gif"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/structure_settings.html",
+   "size": 3820,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "Bee-one Documentation.sit/Bee-one Documentation/bee-one_user_s_guide_ho_files/pict_mac.gif",
+   "size": 118,
+   "role": "image",
+   "src": "media/893f4152bdb3/pict_mac.gif"
+  },
+  {
+   "file": "Bee-one Extras.sit/Bee-one Extras/Read me",
+   "size": 262,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Bee-one Extras.sit/Bee-one Extras/B1 Field Stationery Example/protoSliderEditor",
+   "size": 3046,
+   "role": "other"
+  },
+  {
+   "file": "Bee-one Extras.sit/Bee-one Extras/B1 Field Stationery Example/FieldStationeryExample.π.pkg",
+   "size": 5908,
+   "role": "package",
+   "download": "unpacked/6cf8fa2901a8/FieldStationeryExample._.pkg"
+  },
+  {
+   "file": "Bee-one Extras.sit/Bee-one Extras/B1 Field Stationery Example/Read Me",
+   "size": 467,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Bee-one Extras.sit/Bee-one Extras/B1 Field Stationery Example/installRemoveScripts",
+   "size": 1387,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Bee-one Extras.sit/Bee-one Extras/B1 Field Stationery Example/FieldStationeryExample.π",
+   "size": 1126,
+   "role": "other"
+  },
+  {
+   "file": "Bee-one Extras.sit/Bee-one Extras/B1 Field Stationery Example/protoSliderFieldDef",
+   "size": 10529,
+   "role": "other"
+  },
+  {
+   "file": "Bee-one Extras.sit/Bee-one Extras/B1 Field Stationery Example/partDataView",
+   "size": 1933,
+   "role": "other"
+  },
+  {
+   "file": "Bee-one Extras.sit/Bee-one Extras/Bee-one Stationery Example/autoInstallRemoveScripts",
+   "size": 491,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Bee-one Extras.sit/Bee-one Extras/Bee-one Stationery Example/ExamplePrintDef",
+   "size": 2868,
+   "role": "other"
+  },
+  {
+   "file": "Bee-one Extras.sit/Bee-one Extras/Bee-one Stationery Example/Read Me",
+   "size": 792,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Bee-one Extras.sit/Bee-one Extras/Bee-one Stationery Example/Bee-one Stationery.r",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "Bee-one Extras.sit/Bee-one Extras/Bee-one Stationery Example/thePartData",
+   "size": 2944,
+   "role": "other"
+  },
+  {
+   "file": "Bee-one Extras.sit/Bee-one Extras/Bee-one Stationery Example/Bee-one Stationery.π.pkg",
+   "size": 15772,
+   "role": "package",
+   "download": "unpacked/ee3bcae079f6/Bee-one Stationery._.pkg"
+  },
+  {
+   "file": "Bee-one Extras.sit/Bee-one Extras/Bee-one Stationery Example/ExampleViewDef",
+   "size": 5150,
+   "role": "other"
+  },
+  {
+   "file": "Bee-one Extras.sit/Bee-one Extras/Bee-one Stationery Example/Bee-one Stationery.π",
+   "size": 1384,
+   "role": "other"
+  },
+  {
+   "file": "Bee-one to NTK 1.0.sit/Bee-one to NTK 1.0/Bee-one To NTK Doc",
+   "size": 2797,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Bee-one to NTK 1.0.sit/Bee-one to NTK 1.0/Bee-one Extractor.pkg",
+   "size": 30708,
+   "role": "package",
+   "download": "unpacked/98161006a5c0/Bee-one Extractor.pkg"
+  },
+  {
+   "file": "Bee-one to NTK 1.0.sit/Bee-one to NTK 1.0/B1 Installer Example/B1 Installer Example",
+   "size": 546,
+   "role": "other"
+  },
+  {
+   "file": "Bee-one to NTK 1.0.sit/Bee-one to NTK 1.0/B1 Installer Example/ProjectData",
+   "size": 79987,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Bee-one to NTK 1.0.sit/Bee-one to NTK 1.0/B1 Installer Example/Bee-one Installer.pkg",
+   "size": 21696,
+   "role": "package",
+   "download": "unpacked/c92ad89241cf/Bee-one Installer.pkg"
+  },
+  {
+   "file": "Bee-one to NTK 1.0.sit/Bee-one to NTK 1.0/B1 Installer Example/B1 Installer Example.pkg",
+   "size": 61724,
+   "role": "package",
+   "download": "unpacked/5dc77508aeab/B1 Installer Example.pkg"
+  },
+  {
+   "file": "Bee-one_Freeware.txt",
+   "size": 135,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/database/Bee-One/Bee-one_Freeware.txt"
+  },
+  {
+   "file": "Beeone_ReadMe.txt",
+   "size": 3151,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/database/Bee-One/Beeone_ReadMe.txt"
+  },
+  {
+   "file": "installing_beeone.html",
+   "size": 3537,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/database/Bee-One/installing_beeone.html"
+  }
+ ],
+ "notPackages": []
+}

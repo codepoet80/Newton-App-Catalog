@@ -1,0 +1,28 @@
+{
+ "id": "drivers-modem-elsamicrolink144",
+ "docs": [
+  {
+   "file": "read_me.txt",
+   "kind": "text",
+   "text": "July 1998Derived this driver from the ModemSetup-2 Sample-Code which comes with the Newton Developer CD.-> ELSA Microlink 14.4 MC  !Works with Fax/Data connects over the 'serial' external port, supports FaxClass1 & 2. Use on NOS 2.x only !This driver was created by another Newser, undfortuantely I can not support it, as I do not own this Modem particulary common in Germany !If you experience problems or have questions send a short mail:marcus.schneider@uni-essen.deEnjoy,Marcus (Newton User Group Duesseldorf)",
+   "chars": 513
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "elsa_mic.pkg",
+   "size": 4676,
+   "role": "package",
+   "download": "unna/drivers/modem/ElsaMicrolink144/elsa_mic.pkg"
+  },
+  {
+   "file": "read_me.txt",
+   "size": 513,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/drivers/modem/ElsaMicrolink144/read_me.txt"
+  }
+ ],
+ "notPackages": []
+}

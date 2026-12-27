@@ -1,0 +1,28 @@
+{
+ "id": "utilites-commuter2-5",
+ "docs": [
+  {
+   "file": "AboutCommuter2.1.txt",
+   "kind": "text",
+   "text": "Commuter 2.5   by ben sharpe   Tired of going to the Time Zones app on your Newton when you commutebewteen two different area codes?Tired of not seeing your home town represented in your Newton?Tired of Newton not knowing your area code?Then Commuter is for you.Commuter not only allows you to quickly change your location in the world clock (Time Zones) application, but you can also add your own cities to Commuter.  Although these cities will not show up inthe Time Zones app, they will be used by the Dialing Assistant to figure out whether or not to dial long distance.The only limits to the number of cities you can add are screen space andmemory size.Commuter also uses Newton's Intelligent Assistant.  If you write \"Commute to San Francisco,\" select it and Tap Assist then Commuter will change your location to San Francisco.Other phrases you can use are: \"be in\", \"in\", \"Commute\", \"Commute to\"and \"Location\"If you write \"Where\", \"in\" or \"location\" and tap Assist, Commuter will tell you where your Newton thinks you are.Commuter is shareware.  If you like and use it, please register yourcopy by sending $7.95 (check or money order) along with questions, comments (good & bad) and/or fan mail to:ben sharpe520 Frederick St. #38San Francisco, CA 94117or electronically to:AOL: B SharpeThanks for trying Commuter and remember that without your support, shareware won't exist.\n\nChanges since 2.1o All preferences are stored as a separate entry in the \"System\" soup\tIn the past versions of commuter it stored it's preferences in the\tuserConfiguration entry in the system soup.  2.5 will remove those references\tif it finds them there and put them into it's own entry in the System soup.\to Added \"Deinstall\" button in the about box which completely removes Commuter  from your Newton.\nOtherwise Commuter leaves it's preferences in the system soup so that it\tworks when you remove and reinsert a RAM card that Commuter might be stored on.\tIf you try to remove commuter using the Remove Package popup in the memory\tpreferences, then the preferences entry in the system soup will be left there,\tsince Commuter can't tell the difference between that and a card being pulled\tout.  o Fixed a bug in the cities list when editing a city\n\nChanges since 2.0o Fixed bug where it was centering too low on the screen.o Improved GMT interfaceo Close box in main view wasn't tracking correctlyo Fixed bug caused by removing Commuter\n\nChanges since 1.0o Removed limit to the number of cities you could addo Allow people to add any city to the list",
+   "chars": 2535
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "AboutCommuter2.1.txt",
+   "size": 2547,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/Commuter2.5/AboutCommuter2.1.txt"
+  },
+  {
+   "file": "Commute.pkg",
+   "size": 37220,
+   "role": "package",
+   "download": "unna/utilites/Commuter2.5/Commute.pkg"
+  }
+ ],
+ "notPackages": []
+}

@@ -1,0 +1,33 @@
+{
+ "id": "applications-communications-dosterm",
+ "docs": [
+  {
+   "file": "dosterm.sit.hqx/DOSterm docs",
+   "kind": "text",
+   "text": "DOSterm\n\nA CTTY device for DOS machines, using a MessagePad.\n\nMS-DOS comes with a program called CTTY, which allows you to control a PC via the serial port. This Newton application is a terminal application that uses this feature.\n\nPlug the Newton into the serial port via a Null modem cable and enter the following commands into DOS,\n\nMODE COM1:1200,N,8,1\nCTTY COM1:\n\nthis will set up the serial port for 1200 baud and switch input and output throught it.\n\nThe Newton can then issue commands and display the results. Pure Novelty value. It does actually work and it is amazing to see a DOS directory listing in the Newton screen.\n\n \n\n\nLimits.\nNot every application uses DOS to for Input and Output so some / many things end up bypassing this application and require the original screen and keyboard, while some use the original screen and get input from the Newton. As I said this application has some usefulness but it is designed mainly for the Novelty value.\n\nConnect up a PC and hide it under a desk, people may be silly enough to think that you have a 500 Meg Hard drive in your Newton, may be not…\n\nFeatures\n•\tA text buffer stores all incoming text until it is cleared. This text can be exported to the NotePad and reused. Save copies of AUTOEXEC and CONFIG files for later use, faxing, printing, etc.\n\n•\tWide screen, 800 pixels wide and can be scrolled. If you use the Monaco font then the screen is 24 lines high, else it is 20 lines high.\n\n•\tUsing this may be faster than a keyboard for controlling disk operations.\n\n•\tIt's something that makes my A$1200 investment in the Newton Tool Kit seem worthwhile. (I believed the Hype).\n\nHint.\nClearing both the Text Buffer and the Screen makes this App work faster.\n\nSorry 'bouts.\nSorry 'bout the font that is used when you do export things to the NotePad.\n\n© 1995 Paul B Jones\nShareware $10, includes a disk of other shareware if you toss in a stamp.\n\nPaul B Jones\nP.O. box 208\nMoora 6510\nWestern Australia\n\nPbjones@eworld.com",
+   "chars": 1980
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "dosterm.sit.hqx",
+   "size": 34398,
+   "role": "archive",
+   "download": "unna/applications/communications/DOSTerm/dosterm.sit.hqx"
+  },
+  {
+   "file": "dosterm.sit.hqx/DOSterm docs",
+   "size": 2004,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "dosterm.sit.hqx/DOSterm.pkg",
+   "size": 45748,
+   "role": "package",
+   "download": "unpacked/b9d78a5ec605/DOSterm.pkg"
+  }
+ ],
+ "notPackages": []
+}

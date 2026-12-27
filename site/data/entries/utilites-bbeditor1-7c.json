@@ -1,0 +1,47 @@
+{
+ "id": "utilites-bbeditor1-7c",
+ "docs": [
+  {
+   "file": "BB Editor readme.txt",
+   "kind": "text",
+   "text": "BB Editor (for NOS 2.1 only)\n\nEven though I love the Newton's HWR, editing text and recognizing some punctuations are a bit troublesome. I then created PunctPad, but even though it's a great tool it still took up screen space. So here's BB Editor.\n\nHonoware\nSupport Newton Developers! BB Editor is honorware and costs $5.00 cash (U.S.).\nPlease send registration fee to:\nWay Wong\n5714 Clearsite Street\nTorrance, Ca 90505\n\nInstalling\nBB Editor comes with two packages. BB Editor.pkg is the main app, zBBEditor button.pkg is a button that resides on the bottom left corner of the Newton's button bar. You need to install both packages, preferably on the internal store.\n\nUse (Also see the \"What's new\" read me for the newest features)\nBB Editor is a palette of editing buttons and punctuation keys that overlays the MP2000/2100 soft button bar (BB Editor will not work on the MP130 or earlier). Since BB Editor covers the button bar, it takes up no writable screen space.\n\nBesides the standard keyboard keys, BB Editor has the following special editing/punctuation keys:\n- \"Word\" hilites a word. A series of taps in quick succession will add the previous word to the hilite.\n- \"All\" A single tap will hilite a paragraph,  a double-tap hilites the entire text.\n- \"NoSpace\" will remove all spaces from a hilited text.\n- \"Caps\" will capitalize or decapitalize the word(s) in a hilited text.\n- There are a set of up, down, back and forward caret positioning keys in an inverted \"T\" shape. These keys are framed.\n- The \" , {} and () keys will type a set of double quotes/parenthesis/brackets and position the caret between them.\n- s and 's keys are ones I personally always need for plurals and possesives!\n- BB Editor has its own \"Undo\" and scroll/overview buttons that works just like the Newton's builtin controls.\n- Below the Undo button is a \"P\" button. With each successive tap the changes from the main punctuation keyboard (P), to a numeric keyboard (N), then to a user-defined keyboard (U).\n- The user-defined keyboard holds up to 12 keys for your editing pleasure! To edit the user-defined keyboard (U), tap the \"i\" button then tap \"Prefs\". This will bring up the user-defined keys editor.\n- At the bottom left of BB Editor is an expand/shrink button to open and close BBeditor on the fly.\n\nBB Editor 1.5 features\n1) The Caps and the new Day buttons are now \"dual mode.\"\nBoth buttons can be have an action for tapping or pressing. For example, you might like to use the Day button to insert the current date most of the time. If you use the pop up date picker, it would take two taps to insert the date (one to pop it up and another press its close box, not to mention the pen travel). Set up the button this way: via the preferences set the Day Button to \"Tap - current date / Hold - picker\". This way it takes one tap to insert the date. But if you need the pop up date picker then just tap-hold the button and the date picker slip is displayed. Or maybe set it to \"Tap - picker / Hold - current date\". Play around with it and see which works best for you.\n\nIt's the same with the Caps button. You now have four capilization options to choose from: Caps/low, Title Case, lowercase, UPPERCASE. I like to assign my most used capitalization format to be activated with a tap. If you almost always use the Caps/low function, then set the Caps Button to \"Tap - Do Cmd, Hold - Pop up\" and \"Caps/low\". Now you can use one tap to do your most often used capitalization and tap-hold to get the pop up list of all four options!\n\n2) Cut/paste button added. This button has \"triple mode\" abilities: tap, tap/hold and tap/long hold. Each tap or press will have a sound associated to it to help identify the function. From BBE's preferences you can set these three different pen functions to any of the pop up functions: cut, copy, paste, paste copy, clear clipboard, or pop up the list.\n\n3) Txt button saves text clippings a pop up list. Just tap an item from the list and it will be inserted where the caret is.\nNote: The text clippings editor is the same as PunctPad's editor.\n\nTo create a new text or edit an existing one, tap the Cut button, tap \"Edit text\" an the Editor will open.\n\ta) To create new text:\n\t\t- tap - \"New\" (A new, empty slot is created). If your list is long scroll arrows will\n\t\t\tappear. Use the arrows to scroll to your new text slot (it will be hilited.)\n\t\t- Enter the text into the input area and press \"Replace\".\n\t\t- You can also add text without opening the editor by first hiliting the text\n\t\t\tthen tap the Cut button and select \"Add hilited text\".\n\t\t- Easy Add! Hilite the text clipping then tap and hold the Txt button. You will hear a\n\t\t\t\"plunk\" sound as the text is deposited into the list.\n\tb) To Delete an existing item in the list:\n\t\t- Tap the item in the list to hilite it. Its text will appear in the editing area.\n\t\t- Press \"Delete\"\n\tc) To edit an existing item:\n\t\t- Tap the item in the list to hilite it. Its text will appear in the editing area.\n\t\t- Make your changes and press \"Replace\"\n\t** Make sure you press \"Save\" after changing any item. Pressing the close\n\tbox does not save your changes.\n\n4) For the User Defined Keys you can now insert an \"invisible\" backspace. For example, let's say the * sign is the invisible backspace. If you create user defind key to be \"[]*\" then when the key is press you will get [] with the cursor positioned between the two brackets.\n\n5) Larger icons for main keys.\n\n6) BBE opens displaying the last keypad used (P, N, or U).\n\n7) Del button is now also dual mode: tap to delete one letter at a time, hold it down to delete all text in the view.\n\n8) The Day button can insert one of three date formats. See BBE's preferences.\n\n9) All features now work with NewtWorks (Caps, new Text clippings feature)\n\nCaveats:\n- Some Button Bar enhancing programs such as BB+ and BarKeep allow you to change the thickness of the BB. While BB Editor will adjust its dimensions to fit the modified BB, the narrow comfiguration will make the buttons/keys look quite scrunched up.\n- BBEditor has been quite happy with Gesture Launch by ICS on my Newton!\n\nAbout my programs:\nI have a lot of fun creating Newton utilities that are unique (and within my limited programming skills!). I first design them for my own personal use by enhancing the NOS so it could be a little more convenient to use. I really strive to include a few that features no other apps have and to me that's what makes them unique, useful and maybe a little fun.\n\nContacting me\nPlease feel free to send any comments, questions or problems:\nWay-Chung Wong\nfirstvln@earthlink.net\nVisit Byte-Size Software on the web at\nhttp://home.earthlink.net/~firstvln/bytesize.html",
+   "chars": 6683
+  },
+  {
+   "file": "What's new in v1.7c.txt",
+   "kind": "text",
+   "text": "BB Editor v1.7c\n\nWhat's New!\n\nForward Delete\nThe 'DEL' button in now divided in half - tapping on the left half deletes backwards (standard) while tapping on the right half deletes characters forward.\n\nThere are some buggy things with the forward delete, one of which is that it does not work in with the NewtWorks wordprocessor.\n\nI am not as active in Newton programming as before so fixes or updates will be less frequent. I was a bit too busy to figure out how to add another button for the forward delete so this is a quick and dirty solution!\n\n\nByte-Size Software\nhttp://members.earthlink.net/~firstvln/bytesize.html\nfirstvln@earthlinknet",
+   "chars": 643
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "BB Editor readme.txt",
+   "size": 6783,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/BBEditor1.7c/BB Editor readme.txt"
+  },
+  {
+   "file": "BB Editor.pkg",
+   "size": 68812,
+   "role": "package",
+   "download": "unna/utilites/BBEditor1.7c/BB Editor.pkg"
+  },
+  {
+   "file": "What's new in v1.7c.txt",
+   "size": 661,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/BBEditor1.7c/What's new in v1.7c.txt"
+  },
+  {
+   "file": "zBBEditor button.pkg",
+   "size": 7564,
+   "role": "package",
+   "download": "unna/utilites/BBEditor1.7c/zBBEditor button.pkg"
+  }
+ ],
+ "notPackages": []
+}

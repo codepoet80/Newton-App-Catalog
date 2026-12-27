@@ -1,0 +1,28 @@
+{
+ "id": "utilites-names-enhancements-namesfindbydate2-0",
+ "docs": [
+  {
+   "file": "ReadMe.txt",
+   "kind": "text",
+   "text": "Names Find By Date (NFBD) v2.0\n\nby Kris Noland\ncopyright 1995 Primordial Software and its Licensors\n\nEver try to find something in the Newton Names app by date? If you have, you've\ngotten an alert that tells you that Names doesn't support find by date. Well,\nNFBD puts an end to that nonsense.\n\nNFBD is an auto-part that adds code to the Names app that allows it to support\nthe 'Look for dates before' and 'Look for dates after', and on Newton 2.0 \"Look\nfor dates on\" requests in the find dialog. If you remove NFBD, or the card it is\non, it will remove the added code leaving the Names app as it was.\n\nNOTE: When NFBD is installed, it checks for the presence of cards with no\nmodification date, and adds one if necessary.\n\nNFBD is freeware, and is compatible with both Newton 1.x and 2.0 systems.\n\nEnjoy!\n\nVersion history:\n\nv1.0 7/21/95\nInitial release\n\nv1.01 7/26/95\nFixed -48210 error when NFBD runs into Names demo cards. These cards don't have a\n_modTime slot, and thus can't be searched by date. NFBD add a _modTime slot to\nthe demo cards, and puts the current time into that slot. (Thanks Eric!)\n\nv1.02 8/1/95\nFix for -48210 error extended to all entries in card soup.  When NFBD is\ninstalled, it checks all cards for a _modTime slot, and if not found, adds one\nwith the current time.  This scan can take some time (about 30 seconds for a card\nsoup with 1000 entries).\n\nv2.0 12/8/95\nAdded support for Newton 2.0 \"dates on\" find feature.\n\n-- Legal stuff --\n\nNewton, MessagePad, and Apple are registered trademarks of Apple Computer, Inc.\n\nNames Find By Date is freeware. NFBD can be distributed freely as long as this\nReadMe file accompanies it. You can't sell NFBD. Contact Primordial Software for\npermission if you wish to distribute NFBD as part of a freeware or shareware\nbundle.\n\nBy using this software, you understand and agree that it is provided \"as is\"\nwithout warranty of any kind. Primordial Software makes no warranties, either\nexpress or implied, including, but not limited to, implied warranties of\nmerchantability and fitness for a particular purpose, with respect to this\nsoftware.\n\nIn no event will Primordial Software be liable for damages, including any loss of\nprofits, lost savings, or other incidental or consequential damages arising out\nof use or inability to use this software.\n\nPrimordial Software\n38 Spring Park Avenue, #3\nBoston, MA 02130\n617 983-1369\nKris Noland - kris@entigran.com",
+   "chars": 2417
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "NFBD.pkg",
+   "size": 3972,
+   "role": "package",
+   "download": "unna/utilites/names_enhancements/NamesFindbyDate2.0/NFBD.pkg"
+  },
+  {
+   "file": "ReadMe.txt",
+   "size": 2419,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/names_enhancements/NamesFindbyDate2.0/ReadMe.txt"
+  }
+ ],
+ "notPackages": []
+}

@@ -1,0 +1,40 @@
+{
+ "id": "applications-shiftwork2",
+ "docs": [
+  {
+   "file": "MUSTread.txt",
+   "kind": "text",
+   "text": "ShiftWork is a program designed to keep track of your employment hours and calculate paychecks as you accumulate time on the job. While many people who own Newtons are salaried, many of us have jobs that pay by the hour. This program is for them. Many times, if you don’t keep track of your hours, and depend on the company to do it for you, they will (unfortunately) make mistakes and shortchange you. If you are keeping a log, you will be better able to prove what days you worked. Some people like to be able to calculate what their paycheck will be in advance. That way, you can see how many more hours you will have to work, in order to make a certain amount of money. This program does that as well.\nYou must load both the program as well as the Graphics package on your Newton. The Graphics package must be on the external store (Card). Both packages are necessary, because ShiftWork communicates with Graphics in order to function. Together, the packages take up about 125k when installed.\nBefore you can begin logging data, you must set the Preferences. Here you set the default shift length, to make it easier to log, as well as your hourly pay rate and tax rate. Once these are set, don’t go back to Prefs unless you really want to change them. This is because the way the program works, once at the Prefs screen, you must clear all Prefs and re-enter them, whether you actually want to change them or not. All number pickers (the things you tap to change pay rate, etc.) are done in hundredths, i.e. 18% is entered 1800, $6/hour is entered 600.After the Prefs have been set, you are free to enter your hours on the filing screen, view them in the log, and/or see how much you’ve earned so far. When you start a new pay period, clear the log by pressing “Clear Memory” on the filing screen. The log is cleared, and the program quits. You must restart the program to enter new data. I will be adding a workaround to this as well as random access to the screens in the next version.\nThis program is shareware and costs $10. It will work for 30 days and then quit, in order for you to try it out. After you register, you will be sent a non-demo version of the program, as well as being eligible for future improvements. To order, you must use snail mail, as I don’t have credit card access. Contact info:\nHorseHead Software603 Park De Ville PlaceColumbia, MO 65203e-mail: JS6004@aol.com",
+   "chars": 2394
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Graphics.pkg",
+   "size": 12832,
+   "role": "package",
+   "download": "unna/applications/ShiftWork2/Graphics.pkg"
+  },
+  {
+   "file": "MUSTread.txt",
+   "size": 2389,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/ShiftWork2/MUSTread.txt"
+  },
+  {
+   "file": "Runtime.pkg",
+   "size": 130388,
+   "role": "package",
+   "download": "unna/applications/ShiftWork2/Runtime.pkg"
+  },
+  {
+   "file": "ShiftWork2.pkg",
+   "size": 57740,
+   "role": "package",
+   "download": "unna/applications/ShiftWork2/ShiftWork2.pkg"
+  }
+ ],
+ "notPackages": []
+}

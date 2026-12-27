@@ -1,0 +1,62 @@
+{
+ "id": "apple-development-examples-samplecodemac-syncscroll1sea",
+ "docs": [
+  {
+   "file": "SyncScroll-1.sea.hqx/SyncScroll-1/Project Data",
+   "kind": "text",
+   "text": "// Copyright © 1994 Apple Computer, Inc. All rights reserved.\n\n// scroll direction constants\n\nconstant kScrollDown := 1;\nconstant kScrollUp := -1;",
+   "shared": true,
+   "chars": 146
+  },
+  {
+   "file": "SyncScroll-1.sea.hqx/SyncScroll-1/SyncScroll.text",
+   "kind": "text",
+   "text": "// Text of project SyncScroll written on 11/21/95 at 2:02 PM\n// Beginning of text file Project Data\n// Copyright © 1994 Apple Computer, Inc. All rights reserved.\n\n// scroll direction constants\n\nconstant kScrollDown := 1;\nconstant kScrollUp := -1;\n// End of text file Project Data\n// Beginning of file Scroll.t\n\n// Before Script for \"myapp\"\n// Copyright 1993-1994 Apple Computer, Inc. All rights reserved.\n\n\nmyapp :=\n    {title: \"SyncScroll\",\n     viewBounds: {left: -4, top: 2, right: 224, bottom: 326},\n     viewFormat: 83951953,\n     viewSetupFormScript:\n       func()\n       begin\n       constant kMaxWidth := 240;\n       constant kMaxHeight := 336;\n       local b := GetAppParams();\n\n\n       viewBounds := RelBounds(b.appAreaLeft, b.appAreaTop,\n       \t\tMin(b.appAreaWidth, kMaxWidth),\n       \t\tMin(b.appAreaHeight, kMaxHeight) );\n\n\n       end,\n     viewScrollDownScript:\n       func()\n       begin\n       \tscrollArray:DoScroll(kScrollDown) ;\n       end,\n     viewScrollUpScript:\n       func()\n       begin\n       \tscrollArray:DoScroll(kScrollUp) ;\n       end,\n     debug: \"myapp\",\n     _proto: @157\n    };\n\nscrollarray :=\n    {viewFlags: 33,\n     viewFormat: 336,\n     viewBounds: {left: 9, top: 73, right: 231, bottom: 247},\n     DoScroll:\n       func(UpOrDown)\n       begin\n       \t// you MUST have in index slot in the parent\n       \t// of the templates you are scrolling. That is\n       \t// the view that recieves the SyncScroll message\n\n       \t// make sure you pass this index\n       \t:SyncScroll(stepchildren, index, UpOrDown) ;\n       end,\n     index: 0,\n     debug: \"scrollarray\",\n     viewClass: 74\n    };\nAddStepForm(myapp, scrollarray);\nStepDeclare(myapp, scrollarray, 'scrollarray);\n\n_view000 :=\n    {viewFlags: 33,\n     viewFormat: 12625,\n     viewLineSpacing: 20,\n     viewFont: 18434,\n     viewBounds: {left: 0, top: 0, right: 215, bottom: 250},\n     viewJustify: 8192,\n     text:\n       \"This is the first item in the array. Now is the time for all good llamas to come to the aid of their party.\"\n     ,\n     height: 50,\n     viewClass: 81\n    };\nAddStepForm(scrollarray, _view000);\n\n// After Script for \"_view000\"\nthisView := _view000;\nthisview.height := thisview.viewBounds.bottom - thisview.viewBounds.top;\n// works for all justifications except vertical full justification!!!!\n// for full vertical justification the 'height' slot used by the :SyncScroll method will be different from the view height!!\n\n\n_view001 :=\n    {viewFlags: 33,\n     viewFormat: 12625,\n     viewLineSpacing: 20,\n     viewFont: 18434,\n     viewBounds: {left: 0, top: 0, right: 215, bottom: 39},\n     viewJustify: 8192,\n     text:\n       \"THIS IS THE SECOND ITEM IN THE ARRAY. NOW IS THE TIME FOR ALL GOOD LLAMAS TO COME TO THE AID OF THEIR PARTY.\"\n     ,\n     height: 50,\n     viewClass: 81\n    };\nAddStepForm(scrollarray, _view001);\n\n// After Script for \"_view001\"\nthisView := _view001;\nthisview.height := thisview.viewBounds.bottom - thisview.viewBounds.top;\n// works for all justifications except vertical full justification!!!!\n// for full vertical justification the 'height' slot used by the :SyncScroll method will be different from the view height!!\n\n\n_view002 :=\n    {viewFlags: 33,\n     viewFormat: 12625,\n     viewLineSpacing: 20,\n     viewFont: 18434,\n     viewBounds: {left: 0, top: 0, right: 215, bottom: 103},\n     viewJustify: 8192,\n     text:\n       \"This is the last item in the array. Now is the time for all good llamas to come to the aid of their party.Now is the time for all good llamas to come to the aid of their party.Now is the time for all good llamas to come to the aid of their party.Now is the time for all good llamas to come to the aid of their party.Now is the time for all good llamas to come to the aid of their party.Now is the time for all good llamas to come to the aid of their party.\"\n     ,\n     height: 50,\n     viewClass: 81\n    };\nAddStepForm(scrollarray, _view002);\n\n// After Script for \"_view002\"\nthisView := _view002;\nthisview.height := thisview.viewBounds.bottom - thisview.viewBounds.top;\n// works for all justifications except vertical full justification!!!!\n// for full vertical justification the 'height' slot used by the :SyncScroll method will be different from the view height!!\n\n\n_view003 :=\n    {text: \"Using an array of view templates:\",\n     viewBounds: {left: 8, top: 48, right: 208, bottom: 64},\n     _proto: @218\n    };\nAddStepForm(myapp, _view003);\n\n\nconstant |layout_Scroll.t| := myapp;\n// End of file Scroll.t",
+   "shared": true,
+   "chars": 4473
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "SyncScroll-1.sea.hqx",
+   "size": 37863,
+   "role": "archive",
+   "download": "unna/apple/development/Examples/SampleCodeMac/SyncScroll-1.sea.hqx"
+  },
+  {
+   "file": "SyncScroll-1.sea.hqx/SyncScroll-1/SyncScroll.pkg",
+   "size": 7148,
+   "role": "package",
+   "download": "unpacked/da1a4913c85a/SyncScroll.pkg"
+  },
+  {
+   "file": "SyncScroll-1.sea.hqx/SyncScroll-1/SyncScroll",
+   "size": 500,
+   "role": "other"
+  },
+  {
+   "file": "SyncScroll-1.sea.hqx/SyncScroll-1/Scroll.t",
+   "size": 6166,
+   "role": "other"
+  },
+  {
+   "file": "SyncScroll-1.sea.hqx/SyncScroll-1/README.SyncScroll",
+   "size": 819,
+   "role": "other"
+  },
+  {
+   "file": "SyncScroll-1.sea.hqx/SyncScroll-1/Project Data",
+   "size": 148,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "SyncScroll-1.sea.hqx/SyncScroll-1/SyncScroll.text",
+   "size": 4535,
+   "role": "document",
+   "kind": "text"
+  }
+ ],
+ "notPackages": []
+}

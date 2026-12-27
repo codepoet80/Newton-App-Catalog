@@ -1,0 +1,115 @@
+{
+ "id": "development-tools-viewframe1-3b",
+ "docs": [
+  {
+   "file": "README.TXT",
+   "kind": "text",
+   "text": "-=[ VIEWFRAME 1.3 BETA ]=-This document, and the accompanying software, are Copyright 1998 Jason Harper.  You may use this software free of charge.  You may redistribute it, subject to the following conditions:* The software and documentation must be distributed in complete, unmodifed form.* You must make all four ViewFrame releases available: both ViewFrame 1.3 Beta and ViewFrame 1.2, in both Mac and PC formats.  However, you may omit the files for one platform if it is reasonable to assume that only users of the other platform will receive your redistributed files.* No money may be charged for these files, other than normal connect time or media charges that apply equally to all files distributed via the same channel.\nViewFrame 1.3 was an update that was in beta testing at the time that Apple discontinued the Newton.  I no longer have any interest in finishing the update, so I'm releasing it in its current state for the benefit of the remaining active Newton programmers.  Please note that this software is incomplete, and is offerred AS-IS: in the normal course of events, it would not have been made available until considerably more refinement and testing had been done.  It is quite likely that you will experience crashes and hangs if you use this software.  If you are unwilling to accept this risk, then simply don't use the software!\nYou MUST have ViewFrame 1.2 (previously sold by Creative Digital, now freely available) for these files to be of any use to you.  Only the components that have actually changed since version 1.2 are included, and only the new and changed features in those components are documented here.\nThe included packages, other than the two in the ONLYFOR2.X folder, can be installed on any Newton (although you probably wouldn't want to install VF+INTERCEPT.PKG on a 1.x Newton, as its new features are all for 2.x devices).  In the ONLYFOR2.X folder, VF+DANTE.PKG works on any 2.x device, but VF+KEYS.PKG requires a 2.1 device (MessagePad 2000/2100 with keyboard, or an eMate).The documentation for ViewFrame 1.3, such as it is, can be read with Acrobat Reader.  Get it from http://www.adobe.com if you don't have a copy already.\nCHANGES1.PDF and CHANGES2.PDF document changes in the first and second beta releases, respectively.\nSTEPPER.PDF contains more detailed documentation on the operation of the new single-step debugging features.  Note that some of the problems and limitations mentioned in this file were fixed: anything mentioned in the two CHANGES files takes precedence over this one.\nPlease ignore any comments such as \"the next version will...\" or \"TODO:\" in the documentation, as these changes are almost certainly never going to happen.\nThere was one change made after the second beta release: a Soup Watcher feature was added to the VF+Dante Addition.  This command is always available, and will allow you to select a soup for which a soup change notification function will be installed.  You can choose to have this function display information about the soup change either to the Inspector, or in a modal dialog.  As I recall, the modal dialog option didn't work very well if multiple soup changes have been made.\nIf you have any questions about this software, please check my homepage at:\thttp://pobox.com/~Jason Harper to see if I've created a FAQ list, or write to me at:\tJason Harper@pobox.com You're welcome to send me any suggestions or bug reports, however I cannot guarantee that any such changes will ever be implemented.",
+   "chars": 3499
+  },
+  {
+   "file": "CHANGES1.PDF",
+   "kind": "pdf",
+   "text": "",
+   "download": "unna/development/tools/ViewFrame1.3b/CHANGES1.PDF",
+   "chars": 38624,
+   "preview": "-=[ VIEWFRAME 1.3ß2 ]=• ViewFrame is now based on a resizable floater proto provided by Rob Bruce and Michael Krzyzek of\nTactile Systems. The view can be resized by dragging any corner or side, except for the top center\nwhich is now the only place where you can drag the view itself.\n• The Eval button is now declared as the default button, so you can evaluate an expression just by\nhitting Return (hard or soft keyboard). However, this only works if the expression entry area is 1 line\nhigh: if it's expanded, Return simply inserts a carriage return. To execute a multi-line expression from\nthe keyb"
+  },
+  {
+   "file": "CHANGES2.PDF",
+   "kind": "pdf",
+   "text": "",
+   "download": "unna/development/tools/ViewFrame1.3b/CHANGES2.PDF",
+   "chars": 20159,
+   "preview": "-=[ VF+FUNCTION 1.2ß2 ]=• This update simply makes a few tweaks to the function lister so that it's more accurate. My test\nroutine (which decompiles and recompiles every built-in NewtonScript function) has been tried on a\nMP110, 120, and 2000, with only one failure each, all of which seem to be outside my control.\n• The previous version attempted to display small binary contants (such as patterns) inline using the\nMakeBinaryFromHex() compile-time function, rather than as external objects. This didn't work,\nand I later realized that it made my test routine unusable (since the function doesn't e"
+  },
+  {
+   "file": "STEPPER.PDF",
+   "kind": "pdf",
+   "text": "",
+   "download": "unna/development/tools/ViewFrame1.3b/STEPPER.PDF",
+   "chars": 47317,
+   "preview": "ViewFrame Single-Step Debugger\nßeta Documentation version 1 - 10/18/97\nNote to testers: this document was originally written over two years ago, during the Newton 2.0 beta\nperiod, when the single-stepper first became operational - just before Apple made fundamental\nchanges to how the NewtonScript interpreter works, flushing most of my work down the drain. I've\nupdated it to cover the resurrected form of the stepper, but it's likely that there are some\nanachronisms still left. If any part of this document doesn't seem to describe the stepper as it\ncurrently works, please let me know.\nDESCRIPTIO"
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "CHANGES1.PDF",
+   "size": 41732,
+   "download": "unna/development/tools/ViewFrame1.3b/CHANGES1.PDF",
+   "role": "document",
+   "kind": "pdf"
+  },
+  {
+   "file": "CHANGES2.PDF",
+   "size": 23157,
+   "download": "unna/development/tools/ViewFrame1.3b/CHANGES2.PDF",
+   "role": "document",
+   "kind": "pdf"
+  },
+  {
+   "file": "PROGKEYB.PKG",
+   "size": 12144,
+   "role": "package",
+   "download": "unna/development/tools/ViewFrame1.3b/PROGKEYB.PKG"
+  },
+  {
+   "file": "README.TXT",
+   "size": 3487,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/development/tools/ViewFrame1.3b/README.TXT"
+  },
+  {
+   "file": "STEPPER.PDF",
+   "size": 55643,
+   "download": "unna/development/tools/ViewFrame1.3b/STEPPER.PDF",
+   "role": "document",
+   "kind": "pdf"
+  },
+  {
+   "file": "VFEDITOR.PKG",
+   "size": 30536,
+   "role": "package",
+   "download": "unna/development/tools/ViewFrame1.3b/VFEDITOR.PKG"
+  },
+  {
+   "file": "VFFUNCTI.PKG",
+   "size": 43248,
+   "role": "package",
+   "download": "unna/development/tools/ViewFrame1.3b/VFFUNCTI.PKG"
+  },
+  {
+   "file": "VFGENERA.PKG",
+   "size": 29336,
+   "role": "package",
+   "download": "unna/development/tools/ViewFrame1.3b/VFGENERA.PKG"
+  },
+  {
+   "file": "VFINTERC.PKG",
+   "size": 109372,
+   "role": "package",
+   "download": "unna/development/tools/ViewFrame1.3b/VFINTERC.PKG"
+  },
+  {
+   "file": "VIEWFRAM.PKG",
+   "size": 138584,
+   "role": "package",
+   "download": "unna/development/tools/ViewFrame1.3b/VIEWFRAM.PKG"
+  },
+  {
+   "file": "ONLYFOR2/VFDANTE.PKG",
+   "size": 20204,
+   "role": "package",
+   "download": "unna/development/tools/ViewFrame1.3b/ONLYFOR2/VFDANTE.PKG"
+  },
+  {
+   "file": "ONLYFOR2/VFKEYS.PKG",
+   "size": 8420,
+   "role": "package",
+   "download": "unna/development/tools/ViewFrame1.3b/ONLYFOR2/VFKEYS.PKG"
+  }
+ ],
+ "notPackages": []
+}

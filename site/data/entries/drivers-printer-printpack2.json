@@ -1,0 +1,43 @@
+{
+ "id": "drivers-printer-printpack2",
+ "docs": [
+  {
+   "file": "readme.txt",
+   "kind": "text",
+   "text": "Newton Print Pack 2.0 ReadMe\n\nWhat's New in Version 2.0?\n\nNew Printer Drivers\nNewton Print Pack Version 2.0 includes two new printer drivers: Canon BJC and Epson Stylus.\n\nThe Canon BJC printer driver is compatible with Canon BJC series inkjet printers.\nThe Epson Stylus printer driver is compatible with Epson Stylus series inkjet printers.\nThe Canon BJ  driver has been renamed in version 2.0, to Canon BJ-10ex.\nThe drivers which are included in the Newton Print Pack 2.0 package are:\nEpson LQ\nEpson FX\nHP DeskJet\nHP LaserJet\nCanon BJ-10ex\nCanon BJC\nEpson Stylus\n\nPlease refer to the Newton Print Pack Compatibility List, for information on which\ndriver to use with your printer.\n\nNew Cable and Software Delivery Method Newton Print\n\nPack version 1.0 used a special serial to parallel converter cable with embedded software\nto automatically install the Newton Print Pack software on to a Newton MessagePad or eMate.\nNewton Print Pack version 2.0 uses a modified serial to parallel converter cable\nwhich does not have any embedded software. Installation of Newton Print Pack 2.0 software\nis performed via a Macintosh or Windows serial connection, using either the Newton Connection\nUtilities or Newton Backup Utility applications. Users who are obtaining Newton Print\nPack 2.0 as a software-only upgrade to Newton Print Pack 1.0 can use the same serial to\nparallel converter cable that was originally packaged with Newton Print Pack 1.0. The\nversion 1.0 cable will not over-write your installed version 2.0 software, when you\nconnect it to your Newton serial port. Customers who are obtaining Newton Print Pack 2.0\nas a full software and hardware package will possess the modified serial to parallel converter\ncable which does not contain embedded software.\n\nInstallation Instructions\n\n1) Insert the Macintosh or Windows Newton Print Pack 2.0 diskette into your Macintosh\nor Windows 95 / Windows NT computer.\n\n2) Use the Newton Connection Utilities or Newton Backup Utility applications (not included)\nto install the Newton Print Pack 2.0 installation package.\n\n3) If you are upgrading from Newton Print Pack 1.0, using Newton Connection Utilities\nor the Newton Backup Utility, you will be prompted with the warning: \"GDTPrintDriver\" has\nalready been installed on this Newton PDA. Do you wish to overwrite it?  Tap the Proceed button\nto continue.\nNOTE: If you are upgrading from Newton Print Pack 1.0, using Newton Package\nInstaller, you will receive an error message stating that \"GDTPrintDriver\" was already\ninstalled on the system, and that the new package could not be installed. In order to install\nNewton Print Pack 2.0 in this case, you must either:  a) Use Newton Connection Utilities or\nthe Newton Backup Utility to install the Newton Print Pack 2.0 package, rather than using\nNewton Package Installer, or  b) You must delete the existing \"GDTPrintDriver\" package from\nthe Extensions folder, prior to installing Newton Print Pack 2.0 with Newton Package Installer.\n\nKnown Problems\n\nPrinting graphic images from NetHopper results in the images being printed as black squares.\nThis is a known limitation of the Newton OS.\n\nPrinting from the Names or Notes app with a small font size may cause portions of the text\nnot to print.  This is a known limitation of the Newton OS.\n\n© 1998 Apple Computer, Inc, All rights reserved.\nApple, the Apple logo, eMate and Newton are trademarks of Apple Computer, Inc., registerd\nin the U.S. and other countries.",
+   "chars": 3453
+  },
+  {
+   "file": "printpack.pdf",
+   "kind": "pdf",
+   "text": "",
+   "download": "unna/drivers/printer/PrintPack2/printpack.pdf",
+   "chars": 19085,
+   "preview": "Using the Newton Print Pack\nThe Newton Print Pack allows you to connect your Newton\ndevice to a variety of printers that are configured to work\nwith MS-DOS and Windows-based computers. These printers\ninclude ink jet, laser, dot-matrix, and thermal printers.\nInstalling the Software on Your Newton\nDevice\n\nYou need to install the software from the Macintosh or PC\nfloppy disk on your Newton device before you can print\nfrom your Newton device on a parallel printer. To install the\nsoftware, you need to use connectivity software, such as the\nNewton Connection Utilities, that came with your Newton\ndev"
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "printpack.pdf",
+   "size": 73383,
+   "download": "unna/drivers/printer/PrintPack2/printpack.pdf",
+   "role": "document",
+   "kind": "pdf"
+  },
+  {
+   "file": "printpk2.pkg",
+   "size": 9996,
+   "role": "package",
+   "download": "unna/drivers/printer/PrintPack2/printpk2.pkg"
+  },
+  {
+   "file": "readme.txt",
+   "size": 3485,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/drivers/printer/PrintPack2/readme.txt"
+  }
+ ],
+ "notPackages": []
+}

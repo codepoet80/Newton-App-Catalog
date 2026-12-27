@@ -1,0 +1,28 @@
+{
+ "id": "drivers-ethernet-ne2kplus",
+ "docs": [
+  {
+   "file": "NE2KPlus-readme.txt",
+   "kind": "text",
+   "text": "The NE2KPlus driver is a generic NE2000 ethernet driver by Jochen Sch‰fer (js.josch@gmx.de).\n\nIt will recognize any NE2k compatible card with the ID of \"Ethernet card\".  This is\nspecifically for the Compex ReadyLink Enet-B ethernet card, and may include others\nthat use this ID.  If you'd like your card's ID to be added to this driver, let\nhim know.",
+   "chars": 350
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "NE2KPlus-readme.txt",
+   "size": 350,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/drivers/ethernet/ne2kplus/NE2KPlus-readme.txt"
+  },
+  {
+   "file": "NE2KPlus.pkg",
+   "size": 12184,
+   "role": "package",
+   "download": "unna/drivers/ethernet/ne2kplus/NE2KPlus.pkg"
+  }
+ ],
+ "notPackages": []
+}

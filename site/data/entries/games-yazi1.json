@@ -1,0 +1,242 @@
+{
+ "id": "games-yazi1",
+ "docs": [
+  {
+   "file": "readme.txt",
+   "kind": "text",
+   "text": "YAZI:  Yet Another Z-InterpreterWelcome to the exciting world of text adventures for the Apple Newton.\nNow you can use a cutting edge piece of technology to play games more than a decade old!\nPlease note that if you downloaded this from an FTP site or a BBS, it should be in a non-registered form.  Please read the \"How to Register\"later in this document for details on how it is crippled.\nWhat is YAZI?YAZI is a \"text adventure engine\" which takes \"datafiles\" as input and allows you to play them on the Newton.  Strictly speaking, YAZI doesn'tdo anything on it's own; it requires a games datafile to run.  Thedatafile contains all of the information about specific games.[For technoweenies: datafiles were implemented as programs for a virtualmachine - the zmachine.  By creating the zmachine for the Newton, all these games can be played.]Using YAZIYAZI is fairly straightforward to use.  After starting the applet, click on the [i] button to get a list of installed games.  Once you select a game, YAZI will immediately begin running.  When the prompt appears on the bottom of the screen (often \">\" or \"What do you want to do\"), youcan write in your command on the input area at the bottom of the screen.\nTap on the \"Return\" [<-] key to have the action run.\nIf text scrolls off the top of the screen, use the silkscreen arrows to scroll back and forward.  The bellybutton moves you to the last page of text.\nIf you want to save the game, tap on the [i] and \"Save Game\".  A window will pop up where you can enter the name you want to save the gameunder.  You can also delete old games.  In addition, the YAZI attempts to save the exact state of your game when you quit by saving each time you quit.  This game is automagically restored when you restart YAZI.To restore a saved game, tap on the [i] and \"Restore Game\".To start a different game, tap on the [i] and pick another game.  Note that this will also end the game you were playing.\nIf you wish to temporarily pause the game (for instance, to jot downnotes in the notepad), tap on the little lantern icon to minimize the game.  You will see a wee little lantern in the top middle of your screen.  Tap on the lantern to restore your game.  It can also be dragged around the screen so it isn't in the way.\nHeap Concerns\nThis game uses a LOT of heap when it is running.  This means that you might want to consider putting it on it's own card, or Freezing, or archiving other programs while it's running.  Running with more than 60kis advisable, which is tricky, but doable under 1.X Newton, fairly easy on a MP120 2.0 and trivial on a MP130, MP2000 or eMate.\nPreferencesCurrently the only preference for YAZI is what font to use.\nChanging the font of a game is straightforward - simply select the newfont from the prefs and the game will take several seconds to reflow thetext to this new screen size.  Note that you will lose much of yourscrollback - reflowing all of the text would be very time consuming.\nText Entry Short Cuts\nYAZI was started back on a set of MP100 running NOS 1.3.  This meant that a lot of time was spent creating text entry shortcuts to minimize the amount of writing the game requires.1.  Tapping on the compass rose will append of the directions to thetext in the input area.2.  Tapping on U N D X will append Up, Down, eNter, eXit.3.  Tapping on the little pictures will append Look, Get, Drop,Inventory, Open, Close and Examine.4.  Tapping on the diamond on the left of the text input area will popup a list of commonly used words.  Tapping on \"Edit List\" will allow youto edit and customize this list.5.  In the output window, hold down the stylus until it squeaks and highlight the text you want.  Drag that text to the input area.  This is the standard cut-and-paste routine on the newt.6.  If you tap on any word in the output window, that word will be appended to the text in the input area.  If you have a 2.0 unit, thetext will inserted at the caret.\nFinally, in most cases double tapping instead of single tapping will insert the word and automagically press the \"enter\" button.  In cases where that doesn't make sense (get, drop, open, close), it will append a useful default word, such as \"all\" or \"door\".  Also, try tapping anddoubletapping on the compass icon for more useful things.\nWhat Games Can I Play\nIn particular, games based on the Z-Machine (originally created by Infocom - now specified in public domain documents) that are version 3(V3) or earlier can be played.  This turns out to be dozens of games:\nBallyhoo, Cutthroat, Deadline, Enchanter, 4 in 1 sampler I & II,Hitchhiker's Guide to the Galaxy (Solid Gold is V5), Hollywood Hijinx,Infidel, Leather Goddess of Phoebes (Solid Gold is V5), Lurking Horror,Mini Zork I, Moon mist, Planetfall (Solid Gold is V5), Plundered Hearts,Seas talker, Sorcerer, Spell breaker, Starcross, Stationfall, Suspect,Suspended, Wishbringer (Solid Gold is V5), Witness, Zork I (Solid Goldis V5, so is German version), Zork II, Zork III\"Solid Gold is V5\" refers to the later versions of these games which were repackaged and given fancy hints menus.  You can usually find V3versions of these as well.\nHow do I get these games onto my Newton?\nIn order to load games onto the newton, you need to do a few things:0.  Get the game.1.  Find the correct datafile.2.  Convert the datafile into a Newton Package.3.  Load the Newton Package onto the Newton.0.  The easiest way to get the games is to contact Activision (who bough tout Infocom).  Their URL is http://www.activision.com.  They still sellad venture sets suitable for munging onto the newton.  Please don'tpirate this stuff.  If you have a copy on your newton, you should have the original disks at home.  George and I would rather not have phone calls from Activision threatening to sue us because of rampant Newton based piracy.1.  Datafiles are usually located in a directory called \"DATA\" on PCversions of games.  On Macs, datafiles are intermingled with other files.  The easiest way to determine which files are datafiles is to look at the size - most datafiles are fairly big: 90+ K.  In general,it's easiest to get the files from the PC version.2a.  To convert the datafiles to Newton Packages, use a program in this archive called \"ZStuff\", which is designed to do exactly that.  Using ZStuff is straightforward, simply run the program and give it the information it needs, mostly a name and a game.  The name you select will appear on the popup window.2b.  If you use the Unix or DOS version of ZStuff, it looks mostly the same, but is less GUI and more CLI.3.  You should now have a Newton Package file suitable for download.\nFire up your favourite Newton connection utility and download it.\nLimitations of the Unregistered Version\nYAZI is distributed in an unregistered [if you prefer, crippled] form.\nYou will always be able to save games, but those that are saved afterplaying more than 50 moves will not be able to be restored.  This means that while you will be able to start most games, and play them for awhile, it will be very hard to finish them, or enjoy them.  After registration, all of the saved games can be restored.\nIf all that sounds a bit confusing, it is.  Do yourself a favour and register YAZI.Registration To register this game, send a check for $25 to the following address,along with your email address.  Also include the exact spelling of your name on your newton.  If you don't have an email address, you can also register by using Kagi (see the other help information in the registerapplet for information).Scrawl (c/o Sarah Buta)86 Norfolk St., Apt 4Cambridge, MA02139 - 2652As soon as the check arrives, we'll fire some email off to you detailing your registration string.  If you don't (!!) have an email address, senda self-addressed stamped evelope and hope the mail system works (:Use the \"Register\" on the [i] button to enter your password.  In case of problems or bugs, send email to help@scawlsoft.com, and we'll do our best to answer within the constraints of school, work, and minimal social lives.\nWhy Should I Register [or: Where does my money go?]The obvious reason to register is so that you can play with a clear conscience and without any sort of save-related worries.  In addition,you'll be helping to support two fledglng Newton philes who have a whole slew of additional applets they want to write!  This is really our firstbig project, and we think it turned out pretty well.  Future ones may be even more exciting.\nIn addition, newton programming requires a significant upfrontinvestment we'd like to pay off.  The Newton Toolkit was over $500,including upgrades.  Once that is paid off, we need to upgradecomputers.  Much of the work for this was done on an LC III, which is so slow, housework can be done during compiles!  It's time to move to the PowerPC, Messagepad 2000s and so on!\nKnown Bugs:- after a screen rotation, changing the fonts can do weird things- changing font can screws things up on a 1.X unit.  open/close to fix- V3+ games will not work- heap and memory limitations.  Get a 130 or an MP2000 (:Other Bugs?\nIn case of problems or bugs, send email to help@scrawlsoft.com, or visithttp://www.scrawlsoft.com Credits:\nThis program was written by George Madrid and Sanjay Vakil betweenDecember 1994 and June 1996.  That's a long time.  Along the way, DavidFedor gave us much help, from with architectural issues with the Newton,to user interface tweaks and code pieces as well as for creating the mac/wincode.  We're indebted to him for offering us his time and expertise.\nEarly beta testers, (who kept losing games as we updated the code)included Ert Dredge, Julie Newharth, Sally Buta, Craig Fields, AdamDershowitz, Craig Fields and Ben Gottlieb.\nThis program made extensive use of the Specification of the ZMachinedetailed by Graham Nelson, as well as basing the program structure on Mark How ell's ZIP.No animals were hurt during the coding, except for some pet rats who were gently shooed away from Newtons.",
+   "chars": 9978
+  },
+  {
+   "file": "yazi-1.01.sit.hqx/YAZI v1.01/README.TXT",
+   "kind": "text",
+   "text": "YAZI:  Yet Another Z-Interpreter\n\nWelcome to the exciting world of text adventures for the Apple Newton.\nNow you can use a cutting edge piece of technology to play games more\nthan a decade old!\n\nPlease note that if you downloaded this from an FTP site or a BBS, it\nshould be in a non-registered form.  Please read the \"How to Register\"\nlater in this document for details on how it is crippled.\n\nWhat is YAZI?\n\nYAZI is a \"text adventure engine\" which takes \"datafiles\" as input and\nallows you to play them on the Newton.  Strictly speaking, YAZI doesn't\ndo anything on it's own; it requires a games datafile to run.  The\ndatafile contains all of the information about specific games.\n\n[For technoweenies: datafiles were implemented as programs for a virtual\nmachine - the zmachine.  By creating the zmachine for the Newton, all\nthese games can be played.]\n\nUsing YAZI\n\nYAZI is fairly straightforward to use.  After starting the applet, click\non the [i] button to get a list of installed games.  Once you select a\ngame, YAZI will immediately begin running.  When the prompt appears on\nthe bottom of the screen (often \">\" or \"What do you want to do\"), you\ncan write in your command on the input area at the bottom of the screen.\nTap on the \"Return\" [<-] key to have the action run.\n\nIf text scrolls off the top of the screen, use the silkscreen arrows to\nscroll back and forward.  The bellybutton moves you to the last page of\ntext.\n\nIf you want to save the game, tap on the [i] and \"Save Game\".  A window\nwill pop up where you can enter the name you want to save the game\nunder.  You can also delete old games.  In addition, the YAZI attempts\nto save the exact state of your game when you quit by saving each time\nyou quit.  This game is automagically restored when you restart YAZI.\n\nTo restore a saved game, tap on the [i] and \"Restore Game\".\n\nTo start a different game, tap on the [i] and pick another game.  Note\nthat this will also end the game you were playing.\n\nIf you wish to temporarily pause the game (for instance, to jot down\nnotes in the notepad), tap on the little lantern icon to minimize the\ngame.  You will see a wee little lantern in the top middle of your\nscreen.  Tap on the lantern to restore your game.  It can also be\ndragged around the screen so it isn't in the way.\n\n\nHeap Concerns\n\nThis game uses a LOT of heap when it is running.  This means that you\nmight want to consider putting it on it's own card, or Freezing, or\narchiving other programs while it's running.  Running with more than 60k\nis advisable, which is tricky, but doable under 1.X Newton, fairly easy\non a MP120 2.0 and trivial on a MP130, MP2000 or eMate.\n\n\nPreferences\n\nCurrently the only preference for YAZI is what font to use.\n\nChanging the font of a game is straightforward - simply select the new\nfont from the prefs and the game will take several seconds to reflow the\ntext to this new screen size.  Note that you will lose much of your\nscrollback - reflowing all of the text would be very time consuming.\n\n\nText Entry Short Cuts\n\nYAZI was started back on a set of MP100 running NOS 1.3.  This meant\nthat a lot of time was spent creating text entry shortcuts to minimize\nthe amount of writing the game requires.\n\n1.  Tapping on the compass rose will append of the directions to the\ntext in the input area.\n\n2.  Tapping on U N D X will append Up, Down, eNter, eXit.\n\n3.  Tapping on the little pictures will append Look, Get, Drop,\nInventory, Open, Close and Examine.\n\n4.  Tapping on the diamond on the left of the text input area will pop\nup a list of commonly used words.  Tapping on \"Edit List\" will allow you\nto edit and customize this list.\n\n5.  In the output window, hold down the stylus until it squeaks and\nhighlight the text you want.  Drag that text to the input area.  This is\nthe standard cut-and-paste routine on the newt.\n\n6.  If you tap on any word in the output window, that word will be\nappended to the text in the input area.  If you have a 2.0 unit, the\ntext will inserted at the caret.\n\nFinally, in most cases doubletapping instead of single tapping will\ninsert the word and automagically press the \"enter\" button.  In cases\nwhere that doesn't make sense (get, drop, open, close), it will append a\nuseful default word, such as \"all\" or \"door\".  Also, try tapping and\ndoubletapping on the compass icon for more useful things.\n\n\nWhat Games Can I Play\n\nIn particular, games based on the Z-Machine (originally created by\nInfocom - now specified in public domain documents) that are version 3\n(V3) or earlier can be played.  This turns out to be dozens of games:\n\nBallyhoo, Cutthroat, Deadline, Enchanter, 4 in 1 sampler I & II,\nHitchhiker's Guide to the Galaxy (Solid Gold is V5), Hollywood Hijinx,\nInfidel, Leather Goddess of Phoebes (Solid Gold is V5), Lurking Horror,\nMiniZork I, Moonmist, Planetfall (Solid Gold is V5), Plundered Hearts,\nSeastalker, Sorcerer, Spellbreaker, Starcross, Stationfall, Suspect,\nSuspended, Wishbringer (Solid Gold is V5), Witness, Zork I (Solid Gold\nis V5, so is German version), Zork II, Zork III\n\n\"Solid Gold is V5\" refers to the later versions of these games which\nwere repackaged and given fancy hints menus.  You can usually find V3\nversions of these as well.\n\n\nHow do I get these games onto my Newton?\n\nIn order to load games onto the newton, you need to do a few things:\n\n0.  Get the game.\n1.  Find the correct datafile.\n2.  Convert the datafile into a Newton Package.\n3.  Load the Newton Package onto the Newton.\n\n0.  The easiest way to get the games is to contact Activision (who bought\nout Infocom).  Their URL is http://www.activision.com.  They still sell\nadventure sets suitable for munging onto the newton.  Please don't\npirate this stuff.  If you have a copy on your newton, you should have\nthe original disks at home.  George and I would rather not have phone\ncalls from Activision threatening to sue us because of rampant Newton\nbased piracy.\n\n1.  Datafiles are usually located in a directory called \"DATA\" on PC\nversions of games.  On Macs, datafiles are intermingled with other\nfiles.  The easiest way to determine which files are datafiles is to\nlook at the size - most datafiles are fairly big: 90+ K.  In general,\nit's easiest to get the files from the PC version.\n\n2a.  To convert the datafiles to Newton Packages, use a program in this\narchive called \"ZStuff\", which is designed to do exactly that.  Using\nZStuff is straightforward, simply run the program and give it the\ninformation it needs, mostly a name and a game.  The name you select\nwill appear on the popup window.\n\n2b.  If you use the Unix or DOS version of ZStuff, it looks mostly the\nsame, but is less GUI and more CLI.\n\n3.  You should now have a Newton Package file suitable for download.\nFire up your favourite Newton connection utility and download it.\n\n\nLimitations of the Unregistered Version\n\nYAZI is distributed in an unregistered [if you prefer, crippled] form.\nYou will always be able to save games, but those that are saved after\nplaying more than 50 moves will not be able to be restored.  This means\nthat while you will be able to start most games, and play them for a\nwhile, it will be very hard to finish them, or enjoy them.  After\nregistration, all of the saved games can be restored.\n\nIf all that sounds a bit confusing, it is.  Do yourself a favour and\nregister YAZI.\n\n\nRegistration\n\nTo register this game, send a check for $25 to the following address,\nalong with your email address.  Also include the exact spelling of your\nname on your newton.  If you don't have an email address, you can also\nregister by using Kagi (see the other help information in the register\napplet for information).\n\nScrawl (c/o Sarah Buta)\n86 Norfolk St., Apt 4\nCambridge, MA\n02139 - 2652\n\nAs soon as the check arrives, we'll fire some email off to you detailing\nyour registration string.  If you don't (!!) have an email address, send\na self-addressed stamped evelope and hope the mail system works (:\n\nUse the \"Register\" on the [i] button to enter your password.  In case of\nproblems or bugs, send email to help@scawlsoft.com, and we'll do our best to\nanswer within the constraints of school, work, and minimal social lives.\n\n\nWhy Should I Register [or: Where does my money go?]\n\nThe obvious reason to register is so that you can play with a clear\nconscience and without any sort of save-related worries.  In addition,\nyou'll be helping to support two fledglng Newtonphiles who have a whole\nslew of additional applets they want to write!  This is really our first\nbig project, and we think it turned out pretty well.  Future ones may be\neven more exciting.\n\nIn addition, newton programming requires a significant upfront\ninvestment we'd like to pay off.  The Newton Toolkit was over $500,\nincluding upgrades.  Once that is paid off, we need to upgrade\ncomputers.  Much of the work for this was done on an LC III, which is so\nslow, housework can be done during compiles!  It's time to move to the\nPowerPC, Messagepad 2000s and so on!\n\nKnown Bugs:\n\n- after a screen rotation, changing the fonts can do weird things\n- changing font can screws things up on a 1.X unit.  open/close to fix\n- V3+ games will not work\n- heap and memory limitations.  Get a 130 or an MP2000 (:\n\n\nOther Bugs?\n\nIn case of problems or bugs, send email to help@scrawlsoft.com, or visit\nhttp://www.scrawlsoft.com\n\nCredits:\n\nThis program was written by George Madrid and Sanjay Vakil between\nDecember 1994 and June 1996.  That's a long time.  Along the way, David\nFedor gave us much help, from with architectural issues with the Newton,\nto user interface tweaks and code pieces as well as for creating the mac/win\ncode.  We're indebted to him for offering us his time and expertise.\n\nEarly beta testers, (who kept losing games as we updated the code)\nincluded Ert Dredge, Julie Newharth, Sally Buta, Craig Fields, Adam\nDershowitz, Craig Fields and Ben Gottlieb.\n\nThis program made extensive use of the Specification of the ZMachine\ndetailed by Graham Nelson, as well as basing the program structure on\nMark Howell's ZIP.\n\nNo animals were hurt during the coding, except for some pet rats who\nwere gently shooed away from Newtons.",
+   "chars": 10122
+  },
+  {
+   "file": "yazi-1_0.sit/YAZI v1.01/README.TXT",
+   "kind": "text",
+   "text": "YAZI:  Yet Another Z-Interpreter\n\nWelcome to the exciting world of text adventures for the Apple Newton.\nNow you can use a cutting edge piece of technology to play games more\nthan a decade old!\n\nPlease note that if you downloaded this from an FTP site or a BBS, it\nshould be in a non-registered form.  Please read the \"How to Register\"\nlater in this document for details on how it is crippled.\n\nWhat is YAZI?\n\nYAZI is a \"text adventure engine\" which takes \"datafiles\" as input and\nallows you to play them on the Newton.  Strictly speaking, YAZI doesn't\ndo anything on it's own; it requires a games datafile to run.  The\ndatafile contains all of the information about specific games.\n\n[For technoweenies: datafiles were implemented as programs for a virtual\nmachine - the zmachine.  By creating the zmachine for the Newton, all\nthese games can be played.]\n\nUsing YAZI\n\nYAZI is fairly straightforward to use.  After starting the applet, click\non the [i] button to get a list of installed games.  Once you select a\ngame, YAZI will immediately begin running.  When the prompt appears on\nthe bottom of the screen (often \">\" or \"What do you want to do\"), you\ncan write in your command on the input area at the bottom of the screen.\nTap on the \"Return\" [<-] key to have the action run.\n\nIf text scrolls off the top of the screen, use the silkscreen arrows to\nscroll back and forward.  The bellybutton moves you to the last page of\ntext.\n\nIf you want to save the game, tap on the [i] and \"Save Game\".  A window\nwill pop up where you can enter the name you want to save the game\nunder.  You can also delete old games.  In addition, the YAZI attempts\nto save the exact state of your game when you quit by saving each time\nyou quit.  This game is automagically restored when you restart YAZI.\n\nTo restore a saved game, tap on the [i] and \"Restore Game\".\n\nTo start a different game, tap on the [i] and pick another game.  Note\nthat this will also end the game you were playing.\n\nIf you wish to temporarily pause the game (for instance, to jot down\nnotes in the notepad), tap on the little lantern icon to minimize the\ngame.  You will see a wee little lantern in the top middle of your\nscreen.  Tap on the lantern to restore your game.  It can also be\ndragged around the screen so it isn't in the way.\n\n\nHeap Concerns\n\nThis game uses a LOT of heap when it is running.  This means that you\nmight want to consider putting it on it's own card, or Freezing, or\narchiving other programs while it's running.  Running with more than 60k\nis advisable, which is tricky, but doable under 1.X Newton, fairly easy\non a MP120 2.0 and trivial on a MP130, MP2000 or eMate.\n\n\nPreferences\n\nCurrently the only preference for YAZI is what font to use.\n\nChanging the font of a game is straightforward - simply select the new\nfont from the prefs and the game will take several seconds to reflow the\ntext to this new screen size.  Note that you will lose much of your\nscrollback - reflowing all of the text would be very time consuming.\n\n\nText Entry Short Cuts\n\nYAZI was started back on a set of MP100 running NOS 1.3.  This meant\nthat a lot of time was spent creating text entry shortcuts to minimize\nthe amount of writing the game requires.\n\n1.  Tapping on the compass rose will append of the directions to the\ntext in the input area.\n\n2.  Tapping on U N D X will append Up, Down, eNter, eXit.\n\n3.  Tapping on the little pictures will append Look, Get, Drop,\nInventory, Open, Close and Examine.\n\n4.  Tapping on the diamond on the left of the text input area will pop\nup a list of commonly used words.  Tapping on \"Edit List\" will allow you\nto edit and customize this list.\n\n5.  In the output window, hold down the stylus until it squeaks and\nhighlight the text you want.  Drag that text to the input area.  This is\nthe standard cut-and-paste routine on the newt.\n\n6.  If you tap on any word in the output window, that word will be\nappended to the text in the input area.  If you have a 2.0 unit, the\ntext will inserted at the caret.\n\nFinally, in most cases doubletapping instead of single tapping will\ninsert the word and automagically press the \"enter\" button.  In cases\nwhere that doesn't make sense (get, drop, open, close), it will append a\nuseful default word, such as \"all\" or \"door\".  Also, try tapping and\ndoubletapping on the compass icon for more useful things.\n\n\nWhat Games Can I Play\n\nIn particular, games based on the Z-Machine (originally created by\nInfocom - now specified in public domain documents) that are version 3\n(V3) or earlier can be played.  This turns out to be dozens of games:\n\nBallyhoo, Cutthroat, Deadline, Enchanter, 4 in 1 sampler I & II,\nHitchhiker's Guide to the Galaxy (Solid Gold is V5), Hollywood Hijinx,\nInfidel, Leather Goddess of Phoebes (Solid Gold is V5), Lurking Horror,\nMiniZork I, Moonmist, Planetfall (Solid Gold is V5), Plundered Hearts,\nSeastalker, Sorcerer, Spellbreaker, Starcross, Stationfall, Suspect,\nSuspended, Wishbringer (Solid Gold is V5), Witness, Zork I (Solid Gold\nis V5, so is German version), Zork II, Zork III\n\n\"Solid Gold is V5\" refers to the later versions of these games which\nwere repackaged and given fancy hints menus.  You can usually find V3\nversions of these as well.\n\n\nHow do I get these games onto my Newton?\n\nIn order to load games onto the newton, you need to do a few things:\n\n0.  Get the game.\n1.  Find the correct datafile.\n2.  Convert the datafile into a Newton Package.\n3.  Load the Newton Package onto the Newton.\n\n0.  The easiest way to get the games is to contact Activision (who bought\nout Infocom).  Their URL is http://www.activision.com.  They still sell\nadventure sets suitable for munging onto the newton.  Please don't\npirate this stuff.  If you have a copy on your newton, you should have\nthe original disks at home.  George and I would rather not have phone\ncalls from Activision threatening to sue us because of rampant Newton\nbased piracy.\n\n1.  Datafiles are usually located in a directory called \"DATA\" on PC\nversions of games.  On Macs, datafiles are intermingled with other\nfiles.  The easiest way to determine which files are datafiles is to\nlook at the size - most datafiles are fairly big: 90+ K.  In general,\nit's easiest to get the files from the PC version.\n\n2a.  To convert the datafiles to Newton Packages, use a program in this\narchive called \"ZStuff\", which is designed to do exactly that.  Using\nZStuff is straightforward, simply run the program and give it the\ninformation it needs, mostly a name and a game.  The name you select\nwill appear on the popup window.\n\n2b.  If you use the Unix or DOS version of ZStuff, it looks mostly the\nsame, but is less GUI and more CLI.\n\n3.  You should now have a Newton Package file suitable for download.\nFire up your favourite Newton connection utility and download it.\n\n\nLimitations of the Unregistered Version\n\nYAZI is distributed in an unregistered [if you prefer, crippled] form.\nYou will always be able to save games, but those that are saved after\nplaying more than 50 moves will not be able to be restored.  This means\nthat while you will be able to start most games, and play them for a\nwhile, it will be very hard to finish them, or enjoy them.  After\nregistration, all of the saved games can be restored.\n\nIf all that sounds a bit confusing, it is.  Do yourself a favour and\nregister YAZI.\n\n\nRegistration\n\nTo register this game, send a check for $25 to the following address,\nalong with your email address.  Also include the exact spelling of your\nname on your newton.  If you don't have an email address, you can also\nregister by using Kagi (see the other help information in the register\napplet for information).\n\nScrawl (c/o Sarah Buta)\n86 Norfolk St., Apt 4\nCambridge, MA\n02139 - 2652\n\nAs soon as the check arrives, we'll fire some email off to you detailing\nyour registration string.  If you don't (!!) have an email address, send\na self-addressed stamped evelope and hope the mail system works (:\n\nUse the \"Register\" on the [i] button to enter your password.  In case of\nproblems or bugs, send email to help@scawlsoft.com, and we'll do our best to\nanswer within the constraints of school, work, and minimal social lives.\n\n\nWhy Should I Register [or: Where does my money go?]\n\nThe obvious reason to register is so that you can play with a clear\nconscience and without any sort of save-related worries.  In addition,\nyou'll be helping to support two fledglng Newtonphiles who have a whole\nslew of additional applets they want to write!  This is really our first\nbig project, and we think it turned out pretty well.  Future ones may be\neven more exciting.\n\nIn addition, newton programming requires a significant upfront\ninvestment we'd like to pay off.  The Newton Toolkit was over $500,\nincluding upgrades.  Once that is paid off, we need to upgrade\ncomputers.  Much of the work for this was done on an LC III, which is so\nslow, housework can be done during compiles!  It's time to move to the\nPowerPC, Messagepad 2000s and so on!\n\nKnown Bugs:\n\n- after a screen rotation, changing the fonts can do weird things\n- changing font can screws things up on a 1.X unit.  open/close to fix\n- V3+ games will not work\n- heap and memory limitations.  Get a 130 or an MP2000 (:\n\n\nOther Bugs?\n\nIn case of problems or bugs, send email to help@scrawlsoft.com, or visit\nhttp://www.scrawlsoft.com\n\nCredits:\n\nThis program was written by George Madrid and Sanjay Vakil between\nDecember 1994 and June 1996.  That's a long time.  Along the way, David\nFedor gave us much help, from with architectural issues with the Newton,\nto user interface tweaks and code pieces as well as for creating the mac/win\ncode.  We're indebted to him for offering us his time and expertise.\n\nEarly beta testers, (who kept losing games as we updated the code)\nincluded Ert Dredge, Julie Newharth, Sally Buta, Craig Fields, Adam\nDershowitz, Craig Fields and Ben Gottlieb.\n\nThis program made extensive use of the Specification of the ZMachine\ndetailed by Graham Nelson, as well as basing the program structure on\nMark Howell's ZIP.\n\nNo animals were hurt during the coding, except for some pet rats who\nwere gently shooed away from Newtons.",
+   "chars": 10122
+  },
+  {
+   "file": "pr1.txt",
+   "kind": "text",
+   "text": "SCRAWL SOFTWARE RELEASES YAZI 1.01: Play Text Adventures on\nYour Newton!\nScrawl Software is pleased to announce the availability ofYAZI 1.01, now updated for Newton 2.1, and taking full advantage of the hardware keyboard and other 2.1enhancements.\nYAZI is a \"text adventure engine\" which takes \"datafiles\" as input and allows you to play them on the Newton.  Strictly speaking, YAZI doesn't do anything on it's own; it requiresa games datafile to run.  The datafile contains all of the information about specific games.\nWith YAZI installed on your Newton, you can play from dozens of games from the early 80's, including those listed below:\nBallyhoo, Cutthroat, Deadline, Enchanter, Hitchhiker's Guide to the Galaxy, Leather Goddess of Phoebes, Lurking Horror,Mini Zork I, Moon mist, Planetfall , Seas talker, Sorcerer,Spell breaker, Starcross, Wishbringer, Zork I, II and IIIYAZI requires a Newton Messagepad.  For reasonable playability, OS 2.X is recommended.  For flat out bliss, a MP2000 is recommended.\nAlso, note that a keyboard is NOT required for YAZI.  In fact, the authors never use one!  Between all of the interface elements that allow fast input (configurablepopup, tap-on-word, shortcut keys), it only gets in our way.\nTry YAZI keyboard-fee!\n\nFor more information, to register, or to download a copy ofYAZI, visit http://www.scrawlsoft.com, or send mail tohelp@scrawlsoft.com.",
+   "chars": 1391
+  },
+  {
+   "file": "what's_n.txt",
+   "kind": "text",
+   "text": "1.01- Better 2.1 keyboard support with default buttons- Return key on hardware kbd presses enter1.0- Blank Screen bug fixed0.9b5- Fixed problems with certain versions of Witness failing0.9b4- Fixed a  bug that caused games to save incorrectly if YAZI was started \"cold\"0.9b3- Slightly different save format saves even more space- Minor cursor bugs fixed- Ballyhoo's \"follow midget\" bug fixed- Edit popup cloning problem fixed- Restart games problems fixed0.9b2   Big Change:  New save file format reduces memory problems while saving/restoring.  This new format is transparent to the end user.  If you've been having problems with the saving, you can either erase the save files, or, simply restore and then resave those files.  New save files will take up much less room (3-4k each vs. 16-25k).  This will help the memory problems.- Allowed return key on keyboard to press the virtual return key in game- Only words longer than two characters are entered into the AGAIN slot- Using a new compressed save file format to minimize memory problems on save\n0.9b1\t- Initial Public Beta",
+   "chars": 1080
+  },
+  {
+   "file": "yazi-1.01.sit.hqx/YAZI v1.01/pr1.01",
+   "kind": "text",
+   "text": "SCRAWL SOFTWARE RELEASES YAZI 1.01: Play Text Adventures on\nYour Newton!\n\n\nScrawl Software is pleased to announce the availability of\nYAZI 1.01, now updated for Newton 2.1, and taking full\nadvantage of the hardware keyboard and other 2.1\nenhancements.\n\nYAZI is a \"text adventure engine\" which takes \"datafiles\" as\ninput and allows you to play them on the Newton.  Strictly\nspeaking, YAZI doesn't do anything on it's own; it requires\na games datafile to run.  The datafile contains all of the\ninformation about specific games.\n\nWith YAZI installed on your Newton, you can play from dozens\nof games from the early 80's, including those listed below:\n\nBallyhoo, Cutthroat, Deadline, Enchanter, Hitchhiker's Guide\nto the Galaxy, Leather Goddess of Phoebes, Lurking Horror,\nMiniZork I, Moonmist, Planetfall , Seastalker, Sorcerer,\nSpellbreaker, Starcross, Wishbringer, Zork I, II and III\n\nYAZI requires a Newton Messagepad.  For reasonable\nplayability, OS 2.X is recommended.  For flat out bliss, a\nMP2000 is recommended.\n\nAlso, note that a keyboard is NOT required for YAZI.  In\nfact, the authors never use one!  Between all of the\ninterface elements that allow fast input (configurable\npopup, tap-on-word, shortcut keys), it only gets in our way.\nTry YAZI keyboard-fee!\n\n------------\n\nFor more information, to register, or to download a copy of\nYAZI, visit http://www.scrawlsoft.com, or send mail to\nhelp@scrawlsoft.com.",
+   "chars": 1417
+  },
+  {
+   "file": "yazi-1.01.sit.hqx/YAZI v1.01/What's New",
+   "kind": "text",
+   "text": "1.01\n- Better 2.1 keyboard support with default buttons\n- Return key on hardware kbd presses enter\n\n1.0\n- Blank Screen bug fixed\n\n0.9b5\n- Fixed problems with certain versions of Witness failing\n\n0.9b4\n- Fixed a  bug that caused games to save incorrectly if YAZI was started \"cold\"\n\n\n0.9b3\n\n- Slightly different save format saves even more space\n- Minor cursor bugs fixed\n- Ballyhoo's \"follow midget\" bug fixed\n- Edit popup cloning problem fixed\n- Restart games problems fixed\n\n\n0.9b2\n\nBig Change:  New save file format reduces memory problems while saving/restoring.  This new format is transparent to the end user.  If you've been having problems with the saving, you can either erase the save files, or, simply restore and then resave those files.  New save files will take up much less room (3-4k each vs. 16-25k).  This will help the memory problems.\n\n- Allowed return key on keyboard to press the virtual return key in game\n- Only words longer than two characters are entered into the AGAIN slot\n- Using a new compressed save file format to minimize memory problems on save\n\n\n0.9b1\n- Initial Public Beta",
+   "chars": 1108
+  },
+  {
+   "file": "yazi-1_0.sit/YAZI v1.01/pr1.01",
+   "kind": "text",
+   "text": "SCRAWL SOFTWARE RELEASES YAZI 1.01: Play Text Adventures on\nYour Newton!\n\n\nScrawl Software is pleased to announce the availability of\nYAZI 1.01, now updated for Newton 2.1, and taking full\nadvantage of the hardware keyboard and other 2.1\nenhancements.\n\nYAZI is a \"text adventure engine\" which takes \"datafiles\" as\ninput and allows you to play them on the Newton.  Strictly\nspeaking, YAZI doesn't do anything on it's own; it requires\na games datafile to run.  The datafile contains all of the\ninformation about specific games.\n\nWith YAZI installed on your Newton, you can play from dozens\nof games from the early 80's, including those listed below:\n\nBallyhoo, Cutthroat, Deadline, Enchanter, Hitchhiker's Guide\nto the Galaxy, Leather Goddess of Phoebes, Lurking Horror,\nMiniZork I, Moonmist, Planetfall , Seastalker, Sorcerer,\nSpellbreaker, Starcross, Wishbringer, Zork I, II and III\n\nYAZI requires a Newton Messagepad.  For reasonable\nplayability, OS 2.X is recommended.  For flat out bliss, a\nMP2000 is recommended.\n\nAlso, note that a keyboard is NOT required for YAZI.  In\nfact, the authors never use one!  Between all of the\ninterface elements that allow fast input (configurable\npopup, tap-on-word, shortcut keys), it only gets in our way.\nTry YAZI keyboard-fee!\n\n------------\n\nFor more information, to register, or to download a copy of\nYAZI, visit http://www.scrawlsoft.com, or send mail to\nhelp@scrawlsoft.com.",
+   "chars": 1417
+  },
+  {
+   "file": "yazi-1_0.sit/YAZI v1.01/What's New",
+   "kind": "text",
+   "text": "1.01\n- Better 2.1 keyboard support with default buttons\n- Return key on hardware kbd presses enter\n\n1.0\n- Blank Screen bug fixed\n\n0.9b5\n- Fixed problems with certain versions of Witness failing\n\n0.9b4\n- Fixed a  bug that caused games to save incorrectly if YAZI was started \"cold\"\n\n\n0.9b3\n\n- Slightly different save format saves even more space\n- Minor cursor bugs fixed\n- Ballyhoo's \"follow midget\" bug fixed\n- Edit popup cloning problem fixed\n- Restart games problems fixed\n\n\n0.9b2\n\nBig Change:  New save file format reduces memory problems while saving/restoring.  This new format is transparent to the end user.  If you've been having problems with the saving, you can either erase the save files, or, simply restore and then resave those files.  New save files will take up much less room (3-4k each vs. 16-25k).  This will help the memory problems.\n\n- Allowed return key on keyboard to press the virtual return key in game\n- Only words longer than two characters are entered into the AGAIN slot\n- Using a new compressed save file format to minimize memory problems on save\n\n\n0.9b1\n- Initial Public Beta",
+   "chars": 1108
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "yazi-1.01.sit.hqx",
+   "size": 278290,
+   "role": "archive",
+   "download": "unna/games/YAZI1/yazi-1.01.sit.hqx"
+  },
+  {
+   "file": "yazi-1_0.sit",
+   "size": 204021,
+   "role": "archive",
+   "download": "unna/games/YAZI1/yazi-1_0.sit"
+  },
+  {
+   "file": "Zstuff.txt",
+   "size": 0,
+   "role": "other",
+   "download": "unna/games/YAZI1/Zstuff.txt"
+  },
+  {
+   "file": "minico.pkg",
+   "size": 32900,
+   "role": "package",
+   "download": "unna/games/YAZI1/minico.pkg"
+  },
+  {
+   "file": "minizork",
+   "size": 52216,
+   "role": "other",
+   "download": "unna/games/YAZI1/minizork"
+  },
+  {
+   "file": "minizork.pkg",
+   "size": 54376,
+   "role": "package",
+   "download": "unna/games/YAZI1/minizork.pkg"
+  },
+  {
+   "file": "pr1.txt",
+   "size": 1380,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/games/YAZI1/pr1.txt"
+  },
+  {
+   "file": "readme.txt",
+   "size": 9882,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/games/YAZI1/readme.txt"
+  },
+  {
+   "file": "what's_n.txt",
+   "size": 1090,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/games/YAZI1/what's_n.txt"
+  },
+  {
+   "file": "yazi-1.01.sit.hqx/YAZI v1.01/minizork.pkg",
+   "size": 54376,
+   "role": "package",
+   "download": "unpacked/8bb8cf70d806/minizork.pkg"
+  },
+  {
+   "file": "yazi-1.01.sit.hqx/YAZI v1.01/ZStuff",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "yazi-1.01.sit.hqx/YAZI v1.01/YAZI_1X.pkg",
+   "size": 139620,
+   "role": "package",
+   "download": "unpacked/bb92eacfd2ab/YAZI_1X.pkg"
+  },
+  {
+   "file": "yazi-1.01.sit.hqx/YAZI v1.01/YAZI_20.pkg",
+   "size": 112004,
+   "role": "package",
+   "download": "unpacked/7aa88fe47a8a/YAZI_20.pkg"
+  },
+  {
+   "file": "yazi-1.01.sit.hqx/YAZI v1.01/What's New",
+   "size": 1127,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "yazi-1.01.sit.hqx/YAZI v1.01/Minico.pkg",
+   "size": 32900,
+   "role": "package",
+   "download": "unpacked/c3d41e164258/Minico.pkg"
+  },
+  {
+   "file": "yazi-1.01.sit.hqx/YAZI v1.01/README.TXT",
+   "size": 10123,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "yazi-1.01.sit.hqx/YAZI v1.01/pr1.01",
+   "size": 1419,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "yazi-1.01.sit.hqx/YAZI v1.01/minizork",
+   "size": 52216,
+   "role": "other"
+  },
+  {
+   "file": "yazi-1_0.sit/YAZI v1.01/minizork.pkg",
+   "size": 54376,
+   "role": "package",
+   "download": "unpacked/8bb8cf70d806/minizork.pkg"
+  },
+  {
+   "file": "yazi-1_0.sit/YAZI v1.01/ZStuff",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "yazi-1_0.sit/YAZI v1.01/YAZI_1X.pkg",
+   "size": 139620,
+   "role": "package",
+   "download": "unpacked/bb92eacfd2ab/YAZI_1X.pkg"
+  },
+  {
+   "file": "yazi-1_0.sit/YAZI v1.01/YAZI_20.pkg",
+   "size": 112004,
+   "role": "package",
+   "download": "unpacked/7aa88fe47a8a/YAZI_20.pkg"
+  },
+  {
+   "file": "yazi-1_0.sit/YAZI v1.01/What's New",
+   "size": 1127,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "yazi-1_0.sit/YAZI v1.01/Minico.pkg",
+   "size": 32900,
+   "role": "package",
+   "download": "unpacked/c3d41e164258/Minico.pkg"
+  },
+  {
+   "file": "yazi-1_0.sit/YAZI v1.01/README.TXT",
+   "size": 10123,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "yazi-1_0.sit/YAZI v1.01/pr1.01",
+   "size": 1419,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "yazi-1_0.sit/YAZI v1.01/minizork",
+   "size": 52216,
+   "role": "other"
+  },
+  {
+   "file": "yazi_1x.pkg",
+   "size": 139620,
+   "role": "package",
+   "download": "unna/games/YAZI1/yazi_1x.pkg"
+  },
+  {
+   "file": "yazi_20.pkg",
+   "size": 112004,
+   "role": "package",
+   "download": "unna/games/YAZI1/yazi_20.pkg"
+  },
+  {
+   "file": "zstuff.exe",
+   "size": 20256,
+   "role": "other",
+   "download": "unna/games/YAZI1/zstuff.exe"
+  }
+ ],
+ "notPackages": []
+}

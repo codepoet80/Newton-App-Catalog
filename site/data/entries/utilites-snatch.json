@@ -1,0 +1,28 @@
+{
+ "id": "utilites-snatch",
+ "docs": [
+  {
+   "file": "snatch.txt",
+   "kind": "text",
+   "text": "Snatch!\n\nSnatch was developed because I grew tired of not having a icon editor\nthat ran on my Newton, at least one that produced soups that were\ncompatible with Newt(1) or VisualNewt(2).  I didn't have the technical\nknowledge to write a full icon editor, so I did the next best thing.  I\nwrote a program to Snatch (or beg, borrow, or steal) the icons right out\nof Icon Editor(3) by Standalone.\n\nThis program is mostly a hack to fill a gap, and it is my hope that\nsomeone will release a better icon editor for the Newton that is\ncompatible with Newt/VisualNewt.\n\nSnatch! is worthless without Icon Editor which is available with\nStandalone's FreezeMan.  (Great program, BTW.)  Be sure to go to\nStandalone's site and get it.\n\n\nNOTES:\n1. Newt was written by Steve Weyer.\n\tSee http://www.netaxs.com/~weyer/newton/releases.html\n2. VisualNewt was written by Serg Koren\n\tSee http://www.visualnewt.com\n3. Icon Editor was written by Ben Gottlieb\n\tSee http://www.standalone.com\n\t- Icon Editor is available by downloading FreezeMan.\n\nMACS:\nSnatch is delivered in package format only.  Sorry, I don't use a Mac so\nI can't (currently) deliver packages that are Mac-Correct.  For a resource\nfork fixer see packtype:\n    http://members.bellatlantic.net/~sweyer/newton/toolinfo.htm#PackType\n\n\nVERSIONS:\nBuild: 49353932\t\tFirst Release\n\nBugs/Nonfeatures!\n- No Grayscale Support (I only have a MP120 currently.)\n- On rare occasions the icon displayed will get out of sync with the copy\n  in memory, tapping the icon will refresh it.  Please note that Snatch!\n  will always save the latest version.\n\n\nBuild: 49436383\t\tSecond Release\n\nNEW!\n- Grayscale Support!\n\nKnown Bugs!\n- None.  Let me know if you find one.",
+   "chars": 1689
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "49436383.pkg",
+   "size": 8184,
+   "role": "package",
+   "download": "unna/utilites/Snatch/49436383.pkg"
+  },
+  {
+   "file": "snatch.txt",
+   "size": 1692,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/Snatch/snatch.txt"
+  }
+ ],
+ "notPackages": []
+}

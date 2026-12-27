@@ -1,0 +1,33 @@
+{
+ "id": "applications-lathe",
+ "docs": [
+  {
+   "file": "Lathe.sit/Lathe/Lathe.readme",
+   "kind": "text",
+   "text": "Lathe v0.9b\nby Steve Sprang\n<sprang@andrew.cmu.edu>\nhttp://www.andrew.cmu.edu/user/sprang/newtonsoft.html\n\nSeptember 15, 1997\n\n\nIntroduction\n============\n\nLathe is a simple 3D modeler for Newton OS devices. A template, specified in\n2D, is \"lathed\" to create a 3D wireframe model.\n\n\nNon-MP2K users\n==============\n\nLathe was developed on an MP2K and the performance on that device ranges from\ngreat to acceptable (depending on the model complexity). Unfortunately, I don't\nhave direct access to an older Newton but a friend who tested it for me\nindicated that it was somewhat slow on an MP120. For MP120 and MP130 users, your\nbest bet is to keep your models as simple as possible.\n\n\nUsage\n=====\n\n3D-View\n-------\nThe 3D-view is the main area of interest in Lathe. This is where the model\nis displayed. If you tap your stylus within this view and drag it around you\ncan rotate the model in real-time. On Newton devices which support grayscale,\nmodel segments which are further away will be drawn with successively lighter\nshades of gray.\n\nTemplate-View\n-------------\nThis view shows the 2D template that is revolved to generate the 3D wireframe.\nThe template is revolved about the top edge of the view.\n\nTools-View\n----------\nThe currently selected tool determines how your stylus will interact with the\npoints displayed in the Template-View.\n\nThe first tool is the \"move\" tool. This simply allows you to tap on a point\nin the template and drag it to a new location.\n\nThe second tool is the \"add\" tool. This tool allows you to add more points\nto the template. A new point is added by tapping on a line segment between\ntwo existing points, or tapping near one of the endpoints.\n\nThe third tool is the \"remove\" tool. This allows you to remove points in\nthe template by tapping on them.\n\nNote: Each modification to the template forces a regeneration of the model.\nIf your model is sufficiently complex, or your Newton is rather slow, this\nmay cause a large delay. In the future, I'll probably provide an option to\nturn off auto-updating.\n\nDetail Slider\n-------------\nThe detail slider allows you to specify how many times you want the template\nto be repeated within the 3D model. The more times the template is repeated\nthe better it will look, but the longer it will take to draw and rotate.\n\nArrange Popup\n-------------\nThe arrange popup-button allows you to automatically organize the points in\nthe template in specific ways. The currently available options are: Cone,\nCylinder, Sphere, Torus, and Glass.\n\nSelecting one of these options will rearrange the points to generate the\ncorresponding 3D object.\n\nNote: All of these options (except Glass) preserve the number of points in\nthe template.\n\nUndo\n----\nAll actions that change the template points: Move, Add, Remove, and Arrange,\ncan be undone by tapping the standard Newton \"Undo\" package.\n\n\nLicense and Distribution\n========================\n\nLathe is freeware, although I'd really appreciate hearing from you if you have\ngood things to say about it. Oh, and if you're feeling really generous, I won't\nturn away monetary donations. ;)\n\nPlease feel free to distribute Lathe in any way that you can. I only ask that\nyou don't make money off of it.\n\n\nContacting the Author\n=====================\n\nSend all your questions/comments/bugs to:\n\nemail:\t<sprang@andrew.cmu.edu> OR <ssprang@cs.cmu.edu>\n\nU.S. Mail:  Steve Sprang\n            141 State Route 603\n            Shiloh, OH 44878\n\nURL: http://www.andrew.cmu.edu/user/sprang",
+   "chars": 3470
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Lathe.sit",
+   "size": 14014,
+   "role": "archive",
+   "download": "unna/applications/Lathe/Lathe.sit"
+  },
+  {
+   "file": "Lathe.sit/Lathe/Lathe.readme",
+   "size": 3479,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Lathe.sit/Lathe/Lathe.pkg",
+   "size": 27928,
+   "role": "package",
+   "download": "unpacked/39e70b379674/Lathe.pkg"
+  }
+ ],
+ "notPackages": []
+}

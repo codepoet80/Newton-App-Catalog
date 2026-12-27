@@ -1,0 +1,33 @@
+{
+ "id": "applications-financial-exchange1-1",
+ "docs": [
+  {
+   "file": "exchange-1.1.sit.hqx/ExCHANGE-Importer/Readme.txt",
+   "kind": "text",
+   "text": "Special ExCHANGE downloading instructions\n-----------------------------------------------------\n-----------------------------------------------------\n\n\nThis is the non AppleTalk version of ExCHANGE and it now has the ability to download QIF (Quicken Interchange Format) and TDF (Tab Delimited Format) files from the desktop to PocketMoney.\n\nYou will need a terminal program to download data to PocketMoney because WildCat doesn't support downloading yet. If you are a Windows 3.1 or 95 user then you have Terminal included with Windows. If you are a Macintosh user then you will need to download one of the freely available terminal emulators if you do not already have one.\n\n\n-----------------------------------------------------\nSetting up the Terminal Emulator:\n-----------------------------------------------------\n\nIn a preference for the desktop terminal emulator you will need to set these preferences.\n\nBaud: 19200\nParity: None\nDataBits: 8\nStopBits: 1\n\n\n-----------------------------------------------------\nDownloading Data from your desktop to PocketMoney:\n-----------------------------------------------------\n\n1. Create the QIF or TDF export files from Quicken or another program\n2. Open up PocketMoney on the Newton and open ExCHANGE.\n3. In ExCHANGE:\n\ta. Set Format to what you will be importing\n\tb. Set Connection to \"Terminal Emulator\"\n\tc. Set Direction to \"Download\"\n\td. If the Format is QIF then you will need to set Account to the account you wish to import into.\n4. Tap Connect in ExCHANGE\n5. In the File or Transfer menu in the terminal emulator there should be a \"Send Text\" command. Choose this option. Select the file you created to import into PocketMoney.\n6. Just wait for ExCHANGE to stop receiving data. This is a bit tricky because ExCHANGE will not know when the terminal emulator is finished sending data. If the download count doesn't change for over a minute then it is safe to assume that the download is finished.\n\n\n-----------------------------------------------------\nTab Delimited Format\n-----------------------------------------------------\n\nThe order of the columns in the TDF is\n\ndate, account, category, payee,chknum, amount, cleared\n\nIf you are confused then try exporting some data and reimporting it into PocketMoney.\n\n\n-----------------------------------------------------\nQIF\n-----------------------------------------------------\n\nQuicken will export registers in QIF format.\n\n\n-----------------------------------------------------\nContact Information\n-----------------------------------------------------\n\nHardy Macia\nCatamount Software\nP.O. Box 8276\nEssex VT 05451, USA\n(802) 372-9512\n\nemail   :  PocketMoney@catamount.com\n\nURL:  http://www.catamount.com\n\n\n-----------------------------------------------------\nVersion History\n-----------------------------------------------------\n\n1.1 1/19/97\n\t* Added support for downloading QIF and TDF data from the desktop\n\n1.0 initial release",
+   "chars": 2929
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "exchange-1.1.sit.hqx",
+   "size": 19279,
+   "role": "archive",
+   "download": "unna/applications/financial/Exchange1.1/exchange-1.1.sit.hqx"
+  },
+  {
+   "file": "exchange-1.1.sit.hqx/ExCHANGE-Importer/ExCHANGE.pkg",
+   "size": 26660,
+   "role": "package",
+   "download": "unpacked/360b789a6a59/ExCHANGE.pkg"
+  },
+  {
+   "file": "exchange-1.1.sit.hqx/ExCHANGE-Importer/Readme.txt",
+   "size": 3014,
+   "role": "document",
+   "kind": "text"
+  }
+ ],
+ "notPackages": []
+}

@@ -1,0 +1,228 @@
+{
+ "id": "utilites-menus-tapbar",
+ "docs": [
+  {
+   "file": "plugin/readme.txt",
+   "kind": "text",
+   "text": "Plug-In modules for TapBar\nThank you for downloading \"Plug-In modules for TapBar\".Description17 plug-in modules for TapBar.\nBar\nButton\n:Button Bar On/OFFBattery\nButton :Battery capacityConnect\nButton\t:Connection WindowCalc Button\n:CalculatorExtras\nButton  :Extras List Button (Use this when you rotated)\nKeyboard\nButton:\nPopup Keyboard menuLaunch\nButton\t\t:Applet Launcher.   Current version is alpha version. Not bug free.  Setup window open very slowly,   and there is no progress window for user.\nLight\nButton\t\t\t:BackLight ON/OFF (Only MP130). Notes\nButton   :Open NotesPassword Button:\nPassword setting ON/OFF.Power\nButton   :To PowerOff by tapping, To Reboot by holding 3 secs.\nPref\nButton\n:Preference WindowRotate\nButton  :Rotate for MP2000 user.\nStyles\nButton  :Styles WindowSound\nButton   :Set sound volumeToolbox\nButton :Toolbox window open for NTK user.\nUnmount\nButton :Unmount Cards for MP2000 user.\nCaution!!! Modules are not bug free. Sorry.\nYou need to get Yosuke \"Basuke\" Suzuki's TapBar Program from his homepage.\nTapBar is freeware. e-mail:suzuki@voyagerco.comhttp://www.saryo.org/basuke/Tested MP120 [2.0(515299)-1]MP130 [2.0(526205)-1]MP2000 [2.1(526205)-1]DistributionThis program is freeware. It may be distributed freely as long as the program is unmodified and is accompanied by this README file.\nContactTomoyoshi Muraitmurai@mars.dtinet.or.jp(Comments, bug reports and suggestions are welcome.)",
+   "chars": 1417
+  },
+  {
+   "file": "plugin/history.txt",
+   "kind": "text",
+   "text": "Package Version History\n\nBarButton (Nov. 14 97) 0.20 Updated for ButtonToggleAction.\n\nBatteryButton(Nov. 14 97) 0.40 Updated for ButtonToggleAction.\n\nConnectButton(Nov. 14 97) 0.30 Updated for ButtonToggleAction.\n\nCalcButton\t(Nov. 14 97) 0.30 Updated for ButtonToggleAction.\n\nExtrasButton(Nov. 14 97) 0.30 Updated for ButtonToggleAction.\n\nKeyboardButton(Nov. 21 97) 0.10 First Build.\n\nLaunchButton(Nov. 14 97) 0.50 Updated for ButtonToggleAction.\n\nLightButton (Nov. 14 97) 0.40 Updated for ButtonToggleAction.\n\nNotesButton(Nov. 14 97) 0.30 Updated for ButtonToggleAction.\n\nPasswordButton(Nov. 14 97) 0.20 Updated for ButtonToggleAction.\n\nPowerButton(Nov. 14 97) 0.30 Updated for ButtonToggleAction.\n\nPrefButton(Nov. 14 97) 0.30 Updated for ButtonToggleAction.\n\nRotateButton(Nov. 14 97) 0.20 Updated for ButtonToggleAction.\n\nStylesButton(Nov. 14 97) 0.30 Updated for ButtonToggleAction.\n\nSoundButton(Nov. 14 97) 0.30 Updated for ButtonToggleAction.\n\nToolboxButton(Nov. 14 97) 0.20 Rewrite all source code.\n\nUnmountButton(Nov. 14 97) 0.20 Updated for ButtonToggleAction.\n\nArchive Version History---Version History(Aug. 28 96)0.1  - First release (Only LightButton Module)(Sept.03 96)0.2  - Added 4 modules.(Sept.14 96)0.3  - Added 2 modules.(SoundButton, BatteryButton)(Sept.25 96)0.31 - No release. Add 1 modules.(LightButton for German MP130)(Oct. 05 96)0.4  - Added 1 module.(LaunchButton)(Oct. 06 96)0.5  - Added 2 modules.(ToolboxButton, ExtrasButton) (Oct. 10 96)0.51 - Updated 2 modules.(BatteryButton,LanchButton)\nBatteryButton:add display battery volts.\nLanchButton:now restore saved parameters.\nNo release.(Oct. 10 96)0.6  - Added 1 module.(NoteButton)(Oct. 15 96)0.61 - Updated 1 module.(LightButton) Now display light status icon.(Oct. 17 96)0.62 - Updated 1 module.(LightButton) Bug fixed.(Oct. 19 96)0.7  - Added 1 module.(CalcButton)\nUpdated 1 module.(LaunchButton) Bug fixed.(Nov. 06 96)0.71 - Updated 1 module.(LaunchButton)\nSearch speed up. (15% faster)(Jan. 08 97)0.8  - Added 1 module.(Bookshelf)(Jan. 20 97)0.81 - Updated 1 module.(LaunchButton) Add others menu & Newton books(Jan. 22 97)0.82 - Updated 13 modules. I lost toolboxbutton source. :<(Apr. 23 97)0.83 - Bugfixed LanchButton, removed Bookshelves.(May. 05 97)0.90 - Added 2 modules.(Unmount,Password)(May. 16 97)1.00a - Added 2 modules.(BarButton,RotateButton)(May. 19 97)1.01a - Bug fixed.(Password)(May. 26 97)1.02a - Bug fixed.(BarButton) No public release.(Jun. 06 97)1.03a - Bug fixed.(PowerButton).(Nov. 14 97)1.10  - Updated for ButtonToggleAction(Nov. 21 97)1.20  - Added module. (Keyboardbutton).",
+   "chars": 2584
+  },
+  {
+   "file": "plugin/unmountb.txt",
+   "kind": "text",
+   "text": "Umnount button must be storeed in internal memory and also TapBarCore.If not so, error will occur.",
+   "chars": 98
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "tapbar_c.pkg",
+   "size": 27600,
+   "role": "package",
+   "download": "unna/utilites/menus/TapBar/tapbar_c.pkg"
+  },
+  {
+   "file": "tapbar_s.pkg",
+   "size": 57936,
+   "role": "package",
+   "download": "unna/utilites/menus/TapBar/tapbar_s.pkg"
+  },
+  {
+   "file": "plugin/barbutto.pkg",
+   "size": 6104,
+   "role": "package",
+   "download": "unna/utilites/menus/TapBar/plugin/barbutto.pkg"
+  },
+  {
+   "file": "plugin/batteryb.pkg",
+   "size": 5716,
+   "role": "package",
+   "download": "unna/utilites/menus/TapBar/plugin/batteryb.pkg"
+  },
+  {
+   "file": "plugin/calcbutt.pkg",
+   "size": 5356,
+   "role": "package",
+   "download": "unna/utilites/menus/TapBar/plugin/calcbutt.pkg"
+  },
+  {
+   "file": "plugin/callbut-1_1.pkg",
+   "size": 2576,
+   "role": "package",
+   "download": "unna/utilites/menus/TapBar/plugin/callbut-1_1.pkg"
+  },
+  {
+   "file": "plugin/connectb.pkg",
+   "size": 5372,
+   "role": "package",
+   "download": "unna/utilites/menus/TapBar/plugin/connectb.pkg"
+  },
+  {
+   "file": "plugin/extrasbu.pkg",
+   "size": 6492,
+   "role": "package",
+   "download": "unna/utilites/menus/TapBar/plugin/extrasbu.pkg"
+  },
+  {
+   "file": "plugin/history.txt",
+   "size": 3884,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/menus/TapBar/plugin/history.txt"
+  },
+  {
+   "file": "plugin/hypernew.pkg",
+   "size": 6964,
+   "role": "package",
+   "download": "unna/utilites/menus/TapBar/plugin/hypernew.pkg"
+  },
+  {
+   "file": "plugin/keyboard.pkg",
+   "size": 5772,
+   "role": "package",
+   "download": "unna/utilites/menus/TapBar/plugin/keyboard.pkg"
+  },
+  {
+   "file": "plugin/launchbu.pkg",
+   "size": 9916,
+   "role": "package",
+   "download": "unna/utilites/menus/TapBar/plugin/launchbu.pkg"
+  },
+  {
+   "file": "plugin/launcher.pkg",
+   "size": 13960,
+   "role": "package",
+   "download": "unna/utilites/menus/TapBar/plugin/launcher.pkg"
+  },
+  {
+   "file": "plugin/lightbul.pkg",
+   "size": 7284,
+   "role": "package",
+   "download": "unna/utilites/menus/TapBar/plugin/lightbul.pkg"
+  },
+  {
+   "file": "plugin/lightbut.pkg",
+   "size": 6188,
+   "role": "package",
+   "download": "unna/utilites/menus/TapBar/plugin/lightbut.pkg"
+  },
+  {
+   "file": "plugin/names_bu.pkg",
+   "size": 8416,
+   "role": "package",
+   "download": "unna/utilites/menus/TapBar/plugin/names_bu.pkg"
+  },
+  {
+   "file": "plugin/notebut-1_0.pkg",
+   "size": 2564,
+   "role": "package",
+   "download": "unna/utilites/menus/TapBar/plugin/notebut-1_0.pkg"
+  },
+  {
+   "file": "plugin/notesbut.pkg",
+   "size": 5360,
+   "role": "package",
+   "download": "unna/utilites/menus/TapBar/plugin/notesbut.pkg"
+  },
+  {
+   "file": "plugin/ownerinf.pkg",
+   "size": 9572,
+   "role": "package",
+   "download": "unna/utilites/menus/TapBar/plugin/ownerinf.pkg"
+  },
+  {
+   "file": "plugin/password.pkg",
+   "size": 6656,
+   "role": "package",
+   "download": "unna/utilites/menus/TapBar/plugin/password.pkg"
+  },
+  {
+   "file": "plugin/powerbut.pkg",
+   "size": 5384,
+   "role": "package",
+   "download": "unna/utilites/menus/TapBar/plugin/powerbut.pkg"
+  },
+  {
+   "file": "plugin/prefbutt.pkg",
+   "size": 5360,
+   "role": "package",
+   "download": "unna/utilites/menus/TapBar/plugin/prefbutt.pkg"
+  },
+  {
+   "file": "plugin/readme.txt",
+   "size": 1396,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/menus/TapBar/plugin/readme.txt"
+  },
+  {
+   "file": "plugin/rotate_b.pkg",
+   "size": 5800,
+   "role": "package",
+   "download": "unna/utilites/menus/TapBar/plugin/rotate_b.pkg"
+  },
+  {
+   "file": "plugin/rotatebu.pkg",
+   "size": 6604,
+   "role": "package",
+   "download": "unna/utilites/menus/TapBar/plugin/rotatebu.pkg"
+  },
+  {
+   "file": "plugin/soundbut.pkg",
+   "size": 5676,
+   "role": "package",
+   "download": "unna/utilites/menus/TapBar/plugin/soundbut.pkg"
+  },
+  {
+   "file": "plugin/store_bu.pkg",
+   "size": 6848,
+   "role": "package",
+   "download": "unna/utilites/menus/TapBar/plugin/store_bu.pkg"
+  },
+  {
+   "file": "plugin/stylesbu.pkg",
+   "size": 5372,
+   "role": "package",
+   "download": "unna/utilites/menus/TapBar/plugin/stylesbu.pkg"
+  },
+  {
+   "file": "plugin/tapbar_1.pkg",
+   "size": 68908,
+   "role": "package",
+   "download": "unna/utilites/menus/TapBar/plugin/tapbar_1.pkg"
+  },
+  {
+   "file": "plugin/toolboxb.pkg",
+   "size": 6712,
+   "role": "package",
+   "download": "unna/utilites/menus/TapBar/plugin/toolboxb.pkg"
+  },
+  {
+   "file": "plugin/unmountb.pkg",
+   "size": 5948,
+   "role": "package",
+   "download": "unna/utilites/menus/TapBar/plugin/unmountb.pkg"
+  },
+  {
+   "file": "plugin/unmountb.txt",
+   "size": 98,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/menus/TapBar/plugin/unmountb.txt"
+  },
+  {
+   "file": "plugin/volume_b.pkg",
+   "size": 7888,
+   "role": "package",
+   "download": "unna/utilites/menus/TapBar/plugin/volume_b.pkg"
+  }
+ ],
+ "notPackages": []
+}

@@ -1,0 +1,82 @@
+{
+ "id": "development-source-llamados",
+ "docs": [
+  {
+   "file": "LlamaDOS CE 2.10.hqx/LlamaDOS CE 2.10/ReadMe",
+   "kind": "text",
+   "text": "LlamaDos 1.12 : The first Post-Newton Command Line Interpreter:\n---------------------------------------------------------------\n\nWhat's new in 1.12:\n-----------------\nIf you're new to LlamaDOS, skip to the next heading.\n\n1. Improved screen management\n2. \"cd\\\" now supported\n3. Font now part of package. (Important: remove old Monaco font before downloading!)\n4. Spell checker no longer butts in\n5. Works properly on MessagePad 110\n6. Can be used with Figgles Typomatica (try this: it works great!)\n7. Proper disk init sound is now made on startup\n\nRelease Notes:\n-------------\nWhile the Newton is a tremendous design, it lacks a feature found on\nmost computers: a command line interface for system management.\nRather than invent a new interface for the Newton, LlamaDOS implements\nthe world’s most widely used interface, with well over 40 million users:\nDOS. The developers at RegSoft have done their best to make sure that\nthe quality and user friendliness of the DOS interface survived intact on\nthe Newton in their new product, LlamaDOS 1.12.\n\nWith LlamaDOS, a user can traverse directories, look at files and the\nstatus of their system using the same commands they have used for years\non PC’s. Of course, not all commands are implemented: just a subset that\nwill be used regularly. Any application can also be run directly from the\ncommand line.\n\nThe normal cost of the software is $195.00 US. However, a special\nlimited time competitive upgrade of just $19.95 is being offered. To\nqualify, please specify the Newton OS you are upgrading from. Revenues\nwill be used to produce enhanced versions of LlamaDOS. Look for the\nshareware copy on the networks, or order directly from:\n\n[redacted]\n\nIf you're on Compuserve, GO SWREG to register.\n\nIf you have a Visa or Mastercard handy, call 1 800 655-6398.\n\nCommands Supported:\n-------------------\n\nA:        The A drive is the card\nC:        The C drive is the internal store\nchdir\nchkdsk\ncls\ncd\ndir      No args supported yet: use cd to go to directory first.\ndate\nexit\nhelp\nmem\ntime\ntype      AUTOEXEC.BAT and CONFIG.SYS only\nver\nvol\n\nNone of these will in any way interfere with the normal operation\nyour Newton. You can also run any application from the command line\nby typing its name in.\n\nIf a command you need is not on the list, send in the name of the\ncommand with your registration fee.\n\nInstallation:\n--------------------\nSimple download LlamaDos to your Newton using the connection kit or other\ndownload utility.\n\nIf you previously ran LlamaDOS 1.06, you must delete the old Monaco package,\nby opening the Extras drawer, selecting Card, then Remove Software. Not doing\nthis could result in your Newton hanging in the download and requiring a reset.\n\nImplementation Notes:\n--------------------\n1. Directories: Packages on the Newton are normally suffixed with the name\n of the company that create the application. Files are suffixed with the\n company name and optionally the package name. These names are used to\nimplement the hierarchical file system that LlamaDOS uses.\n\n2. Dictionary: LlamaDOS loads the names of commonly used DOS commands\ninto your Newton's user dictionary. These names will remain until you do a\n reset. Certain words you may use in your commands may not be recognised\n at first by LlamaDOS: if you add them to your dictionary, they won't bother\n you again.\n\nWhy is LlamaDOS?\n-------------------\nLlamaDOS was originally developed as a showcase for the developers.\nAfter we got it done, we found ourselves actually using it, because it\nprovides a number of functions not otherwise available on the Newton.\nTry it out, you may find it similarly useful.\n\nIf you would like to contact us about your own development needs, you can\nreach us as follows:\n\n[redacted]\n\nLlamaDOS is named after the cuddly, doe-eyed mascot of the Newton\nDevelopment team. The use of RegSoft as a company name does not imply\nthat RegSoft or its employees or agents in any way endorse\neither party in the ongoing Ned verses Reg dispute.",
+   "chars": 3986
+  },
+  {
+   "file": "LlamaDOS CE 2.10.hqx/LlamaDOS CE 2.10/Project Data",
+   "kind": "text",
+   "text": "/******************************************************************************\n\nLlamaDOS CE\n\nVersion 2.1\n\nCopyright 1993-1998 LlamaSoft.\n\nNote: LlamaSoft does not take a position in the longstanding Ned vs. Reg debate.\n\nRevision History\n=================\n\n2.1 \tAdded MS-SC4342 compatibility code.\n\t\tTested with PowerPC-based Newton OS devices.\n\t\tTested with Umax devices, made minor compatibility fixes.\n\t\tAdded support for dual CPUs.\n\nKnown Bugs\n==========\n\n-- SMP is supported, although not fully taken advantage of.\n-- RDTW support doesn't work consistently.\n-- GHD fails occasionally, usually because of a bug in the TLA.\n-- Screen doesn't look quite right on Bic devices.\n\n******************************************************************************/\n\n\nconstant debug:=nil;\nconstant kRegistered:=nil;\n\n//constants not in ProjectData file yet\nconstant kNewtonScriptonWinCE:=0x0100004;\nconstant kUMAX_VoyagerPro:=0x0100008;\nconstant kFloppyProto:=@919;\nconstant kCDROMproto:=@1703;\n\nconstant kMemory:=100;\nconstant kVersion:=\"LS-DOS CE 2001 Version 2.10\";\n\ndefconst('keditWord,[\"CD\",\"CHARS\",\"CHKDSK\",\"CLS\",\"COPY\",\"DATE\",\"DIR\",\"EXIT\",\"HELP\",\"MEM\",\n\t\t\t\t\"REG\",\"DIR\",\"PROMPT\",\"TIME\",\"TYPE\",\"VER\",\"VOL\",\"CHDIR\"]);\n\ndefconst('CR,sPrintObject(chr(13)));\n\nopenResFile(\"resource.rsrc\");\ngDiskSound:=getSound11(\"DOS Boot\");",
+   "chars": 1319
+  },
+  {
+   "file": "LlamaDOS CE 2.10.hqx/LlamaDOS CE 2.10/Teaser",
+   "kind": "text",
+   "text": "LlamaDOS: The first Post-Newton Command Line Interpreter\n\nWhile the Newton is a tremendous design, it lacks one important feature:\na command line interface for system management. Rather than invent a\nnew interface for the Newton, LlamaDOS implements the world’s most\nwidely used interface, with well over 40 million users: DOS. The developers\nat RegSoft have done their best to make sure that the quality and user\nfriendliness of the DOS interface survived intact on the Newton in their\nnew product, LlamaDOS 1.06.\n\nWith LlamaDOS, a user can traverse directories, look at files and the\nstatus of their system using the same commands they have used for\nyears on PC’s. Of course, not all commands are implemented: just a\nsubset that will be used regularly. Any application can also be run directly\nfrom the command line.\n\nLlamaDOS is shareware: see the Library section to get your copy today!",
+   "chars": 890
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "LlamaDOS CE 2.10.hqx",
+   "size": 78281,
+   "role": "archive",
+   "download": "unna/development/source/LlamaDOS/LlamaDOS CE 2.10.hqx"
+  },
+  {
+   "file": "LlamaDOS CE 2.10.hqx/LlamaDOS CE 2.10/LllamaDos ScreenView",
+   "size": 49529,
+   "role": "other"
+  },
+  {
+   "file": "LlamaDOS CE 2.10.hqx/LlamaDOS CE 2.10/Monaco.rsrc",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "LlamaDOS CE 2.10.hqx/LlamaDOS CE 2.10/llamaDos.pkg",
+   "size": 46160,
+   "role": "package",
+   "download": "unpacked/3feae37ad3a7/llamaDos.pkg"
+  },
+  {
+   "file": "LlamaDOS CE 2.10.hqx/LlamaDOS CE 2.10/Release",
+   "size": 9585,
+   "role": "other"
+  },
+  {
+   "file": "LlamaDOS CE 2.10.hqx/LlamaDOS CE 2.10/ReadMe",
+   "size": 4007,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "LlamaDOS CE 2.10.hqx/LlamaDOS CE 2.10/Resource.rsrc",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "LlamaDOS CE 2.10.hqx/LlamaDOS CE 2.10/Project Data",
+   "size": 1324,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "LlamaDOS CE 2.10.hqx/LlamaDOS CE 2.10/Teaser",
+   "size": 906,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "LlamaDOS CE 2.10.hqx/LlamaDOS CE 2.10/llamaDos",
+   "size": 794,
+   "role": "other"
+  }
+ ],
+ "notPackages": []
+}

@@ -1,0 +1,89 @@
+{
+ "id": "macos-newtourage",
+ "docs": [
+  {
+   "file": "Newtourage04b1.sit/Newtourage04b1/Read Me",
+   "kind": "text",
+   "text": "Newtourage 0.4b1\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tdelcannsoft@yahoo.com\nDelCann Software\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\twww.zbzoom.net/~jdpizzo\n\n\nThank you for downloading  the latest beta of Newtourage. Newtourage will allow you to synchronize your Newton’s Names Application with Microsoft Entourage (part of Microsoft Office:mac 2001).\n\nNewtourage is now shareware ($25 USD). It will (or at least should) expire 30 days after you first use it. In the mean time, you have complete functionality. Registration instructions can be found in the applications About Box or Splash Screen.\n\nThanks to Thomas Tempelmann, Loren Finkelstein, Jakob Peterhänsel, Bob McKeever, Steven Lewis and Thomas Steinbrecher  for all their help and feedback. Special thanks to Ross Reyman for designing Newtourage's new  icon.\n\n----------------------------------\nFiles Enclosed in this Archive:\n- This Read Me\n- Newtourage 0.4b1\n- User's Guide.pdf\n- Phone Fixer\n\n----------------------------------\nSYSTEM REQUIREMENTS\nNewtourage uses embedded AppleScripts to communicate with Entourage. Therefore you must have enough free memory to run both Newtourage and Entourage simultaneously.\n\nMicrosoft Entourage (according to Microsoft)\n• Mac OS 8.1 (8.5 recommended)\n• Any PowerPC Processor (120 Mhz or higher recommended)\n• 32 MB Ram for systems prior to 9.0\n• 48 MB Ram for systems 9.0 and later\n\nNewtourage\n• Minimum 5MB Ram\n• 3 MB Hard Drive Space\n• AppleScript (Any version included with Mac OS 8.1 and beyond should do.)\n• PowerPC Processor\n\nYou also need one of these (in case you hadn’t figured that out already):\n• Newton MessagePad or Compatible Device\n• NOS 2.0 or higher.\n• An AppleTalk or Serial Connection to your Macintosh\n\n-IMPORTANT-\nREAD THE USER'S GUIDE. It’s not long and will help you avoid giving yourself a major headache!\n\n-IMPORTANT-\nBACKUP all Newton & Entourage Data BEFORE using this beta. While Newtourage does its best to prevent you from losing your data, this is beta level software. DelCann Software accepts no liability for any damage or loss that may result from using this software.\n\n----------------------------------\nChanges since 0.3b4\n•  Added IR connectivity option.\n   (Ethernet/Serial recommended for initialization. IR is *very* slow.)\n•  Better support for serial devices - especially USB<-> Serial adapters\n•  Now syncs the department, home url, work url & nickname fields with counterparts in Silverware's MoreInfo.\n    (It is highly recommended that MI users re-initialize in order  to take advantage of these fields.)\n•  Initialization is now faster, handling as many as 19 contacts/minute (up from 10).\n•  Now syncs  the names of up to 6 children - the max that Entourage allows.\n•  Verifies entries in the Newton Names' Soup contain all necessary slots before processing.\n•  Newtourage is now registerable shareware. For registered users, this beta will not expire.\n\nChanges since 0.3b3\n(Note: Barring any unforeseen problems – 03.b4 appears to be stable and consistent enough to be considered a final release for Names Syncing.)\n• Fixed a bug that caused Newtourage to crash when making a serial connection with Appletalk active\n• Added syncing support for up to 13 email addresses (13 is the max that Entourage can hold for any given contact).\n• A contact’s birthday and anniversary will now sync properly if the date lacks a year.\n• Initialization and Synchronization progress windows are now more informative… they include the name of the Newton store being written to/read from, the name of the company or person being processed, the total number of contacts in the que and the number that have been completed.\n• Newtourage now tracks which of the Newton’s stores (cards) had contacts on them during the last operation, warns if they are no longer available and presents the user with a series of options on how to proceed.\n• Fixed a bug where the country field in an address was not properly transferred from the Newton to Entourage.\n• Newtourage now properly handles two line addresses\n• Added an “Error Log” function that will record if Newtourage had problems reading/writing information in a contacts record. (Took out the sync log.)\n• Tweaked exception handling to deal with errors that would prevent an initialization from completing.\n\nChanges since 03.b2\n• Added a ‘Default Address” Option. Let’s users import Names (with addresses) from the Newton without having to manually specify if the first address on card is supposed to be the home or work address.\n• Added support for connecting via the printer port (in addition to the modem port and AppleTalk)\n• Set main application windows to open in upper left hand corner of the main screen. For some reason, on some systems, the application windows would open half off screen.\n• Removed leftover phone number processing to enhance compatibility with non-US numbers.\n• Added error handling to prevent Newtourage from crashing anything other than itself.\n• Error messages now indicate the error type and subroutine in which they occurred.\n• Fixed a bug that closed the main application window when a user cancelled a connection attempt. With the main window closed, there was no way to reattempt a connection without restarting the application.\n• Eliminated a bug that crashed Newtourage when there wasn’t a Names Soup on external stores.\n• Corrected problems when syncing records with email addresses\n• Corrected problems when syncing records with birthdays & anniversaries\n• Eliminated a bug that caused Entourage to overwrite Newton entries when their modification dates were the same.\n• Added a semi-complete text based “Sync Log”\n• A host of other minor tweaks & fixes.\n\nChanges since 0.3b1\n• Fixed a bug in the way Newtourage reads & writes pager numbers from the Newton that was causing a\n  crash.\n\nNewtourage 0.3b1\n• Initial Release\n\nJohn Del Pizzo\nDelCann Software",
+   "chars": 5936
+  },
+  {
+   "file": "Newtourage-UsersGuide.sit/Users Guide.pdf",
+   "kind": "pdf",
+   "text": "",
+   "download": "unpacked/f92ab376e1a5/Users Guide.pdf",
+   "chars": 29343,
+   "preview": "DelCann Software\n\nwww.zbzoom.net/~jdpizzo\n\nTable of Contents\nWELCOME TO NEWTOURAGE\nSome Important Reminders\nSystem Requirements\nVersion Histories\nUNDERSTANDING NEWTOURAGE\nWhat Contact Information is Synced\nHow Newtourage Works\nUSING NEWTOURAGE\nPreparing Your Data\nLaunching Newtourage\nGetting Set\nConnecting\nThe First Time: Initializing\nEveryday Use: Synchronizing\nKnown Issues\nFUTURE DEVELOPMENT PLANS\nCONTACT INFORMATION\nACKNOWLEDGEMENTS\nMISC NOTES\nUsing Custom Fields on the Newton\nUsing Affiliates on the Newton\nPalm Users\n\nMay 1, 2001\nCopyright 2001 DelCann Software & John Del Pizzo. All Rights"
+  },
+  {
+   "file": "Newtourage04b1.sit/Newtourage04b1/Users Guide.pdf",
+   "kind": "pdf",
+   "text": "",
+   "download": "unpacked/f92ab376e1a5/Users Guide.pdf",
+   "chars": 29343,
+   "preview": "DelCann Software\n\nwww.zbzoom.net/~jdpizzo\n\nTable of Contents\nWELCOME TO NEWTOURAGE\nSome Important Reminders\nSystem Requirements\nVersion Histories\nUNDERSTANDING NEWTOURAGE\nWhat Contact Information is Synced\nHow Newtourage Works\nUSING NEWTOURAGE\nPreparing Your Data\nLaunching Newtourage\nGetting Set\nConnecting\nThe First Time: Initializing\nEveryday Use: Synchronizing\nKnown Issues\nFUTURE DEVELOPMENT PLANS\nCONTACT INFORMATION\nACKNOWLEDGEMENTS\nMISC NOTES\nUsing Custom Fields on the Newton\nUsing Affiliates on the Newton\nPalm Users\n\nMay 1, 2001\nCopyright 2001 DelCann Software & John Del Pizzo. All Rights"
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Newtourage-UsersGuide.sit",
+   "size": 542729,
+   "role": "archive",
+   "download": "unna/macos/Newtourage/Newtourage-UsersGuide.sit"
+  },
+  {
+   "file": "Newtourage0.7b2Installer.sit",
+   "size": 4636437,
+   "role": "archive",
+   "download": "unna/macos/Newtourage/Newtourage0.7b2Installer.sit"
+  },
+  {
+   "file": "Newtourage04b1.sit",
+   "size": 1859228,
+   "role": "archive",
+   "download": "unna/macos/Newtourage/Newtourage04b1.sit"
+  },
+  {
+   "file": "Newtourage-UsersGuide.sit/Users Guide.pdf",
+   "size": 889243,
+   "download": "unpacked/f92ab376e1a5/Users Guide.pdf",
+   "role": "document",
+   "kind": "pdf"
+  },
+  {
+   "file": "Newtourage0.7b2Installer.sit/Newtourage 0.7b2 Installer",
+   "size": 4478638,
+   "role": "other"
+  },
+  {
+   "file": "Newtourage04b1.sit/Newtourage04b1/Icon\r",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "Newtourage04b1.sit/Newtourage04b1/Read Me",
+   "size": 5950,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Newtourage04b1.sit/Newtourage04b1/Newtourage 0.4b1",
+   "size": 1917834,
+   "role": "other"
+  },
+  {
+   "file": "Newtourage04b1.sit/Newtourage04b1/Users Guide.pdf",
+   "size": 889243,
+   "download": "unpacked/f92ab376e1a5/Users Guide.pdf",
+   "role": "document",
+   "kind": "pdf"
+  },
+  {
+   "file": "Newtourage04b1.sit/Newtourage04b1/Phone Fixer",
+   "size": 1161258,
+   "role": "other"
+  }
+ ],
+ "notPackages": []
+}

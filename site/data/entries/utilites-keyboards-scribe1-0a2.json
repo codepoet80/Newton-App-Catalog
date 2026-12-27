@@ -1,0 +1,34 @@
+{
+ "id": "utilites-keyboards-scribe1-0a2",
+ "docs": [
+  {
+   "file": "readme.txt",
+   "kind": "text",
+   "text": "Scribe 1.0a2 & MenuScribe 1.0a5   by FlaSheridn@Aol.Com Shareware $10 for the pair.\nThis is alpha software; there are known bugs, but none seems to be critical.\nMenuScribe puts a very small icon on your screen, with a pop-up menu of six texts which it can type.  To configure these texts, you also need Scribe, which is a large configurable keyboard; Scribe can also type your name, address, and other things.\nScribe\nScribe’s top rows of small keys contains punctuation, a delete key, arrow keys, an About button (‘?’), and a ‘◊’ key to transfer you to MenuScribe.\nThe middle rows of medium-sized keys will type your name, address, email address, phone numbers, Apple’s enhancement phone number,* the last number and last fax number your Newton dialed, my address, the date, and the time.\nThe six large keys are configurable.  To configure one of them, press the ‘Configure’ key, then the key you want to configure.  The top field is the title of the key, the bottom field is the text it will type.  You can write in these field, type in them with either Apple’s keyboard or mine, or drag text in from somewhere else.\nScribe will remember the texts you define permanently; if you should ever want to delete the texts, press ‘Configure’, then ‘Delete’.  Be careful, I haven’t yet implemented Undo for this.\nMenuScribe\nYou can also have your texts typed from MenuScribe, which (unlike Scribe) is small enough that you can leave it open all the time.  Click on the triangle to pop up a menu of your texts, or select ‘Configure…’ to switch to Scribe.  If you’re short on space, you can remove Scribe and keep MenuScribe once you’ve finished configuring.  Contrariwise, you can keep Scribe without MenuScribe.  In the alpha versions, if one of the two is installed but not the other, trying to transfer to the one that isn’t there will give a harmless but ugly error message.\n\n1-800-Newton9 is the number your Newton’s modem should call to download the latest version of the operating system.  The current version is 1.04; 1.05 is in the new Newtons and should be available soon for the rest of us.  Having the In Box download enhancements is a good idea, but it forgets the last number you dialed when something goes wrong and you have to try again.\nA general note on Newton typing:  You should first click where you want the text to go.  If you don’t, your Newton will sometimes let you type into the void.  This is true even of the built-in keyboard, but is even more annoying with Scribe and MenuScribe.\nNote to developers:  The text macros are stored in the System soup in a self-explanatory format with tag \"UserTextMacros:FlaSheridn\".  It’s fine to use or change the array of text macros, or to make it longer, but shortening it may cause problems.  So far I only store strings, but eventually I might want to store scripts.  Following Apple’s sample code, I create the soup entry on the internal store if it doesn’t exist; but initially I look for it in a union soup.",
+   "chars": 2970
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "MenuScribe 1.0a5.pkg",
+   "size": 7736,
+   "role": "package",
+   "download": "unna/utilites/keyboards/Scribe1.0a2/MenuScribe 1.0a5.pkg"
+  },
+  {
+   "file": "Scribe 1.0a2.pkg",
+   "size": 18704,
+   "role": "package",
+   "download": "unna/utilites/keyboards/Scribe1.0a2/Scribe 1.0a2.pkg"
+  },
+  {
+   "file": "readme.txt",
+   "size": 3044,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/keyboards/Scribe1.0a2/readme.txt"
+  }
+ ],
+ "notPackages": []
+}

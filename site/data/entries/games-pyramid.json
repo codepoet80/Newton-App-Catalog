@@ -1,0 +1,74 @@
+{
+ "id": "games-pyramid",
+ "docs": [
+  {
+   "file": "Pyramid-src.sit.hqx/Pyramid/ProjectData",
+   "kind": "text",
+   "text": "OpenResFile(HOME&\"Pyramid.rsrc\");\nDefConst('BmCards, GetPictAsBits(\"Cards\", nil));\nDefConst('BmMask, GetPictAsBits(\"Mask\", nil));\nDefConst('BmStack, GetPictAsBits(\"Stack\", nil));\n\nCloseResFile();\n\nconstant kMaxCard := 52;\nconstant kDefScore := 7+6+5+4+3+2+1;\n\nconstant kCardHeight := 39;\nconstant kCardWidth := 25;\nconstant kInner := 5;\n\nconstant kMaxRow := 7;\nconstant kMaxCol := 7;\n\nconstant kCardInfo := '{\n\tactive : true,\n\tposition : nil,\n\tsel : nil,\n\tnumber : 0,\n\tpict : nil,\n};\n\nconstant kOnFld := 0; //card is on the battle field\nconstant kOnDeck := 1; //card is on the deck",
+   "chars": 581
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Pyramid-src.sit.hqx",
+   "size": 42245,
+   "role": "archive",
+   "download": "unna/games/Pyramid/Pyramid-src.sit.hqx"
+  },
+  {
+   "file": "Pyramid-src.sit.hqx/Pyramid/carddesign",
+   "size": 8192,
+   "role": "other"
+  },
+  {
+   "file": "Pyramid-src.sit.hqx/Pyramid/main.t",
+   "size": 19479,
+   "role": "other"
+  },
+  {
+   "file": "Pyramid-src.sit.hqx/Pyramid/aboutDT",
+   "size": 1466,
+   "role": "other"
+  },
+  {
+   "file": "Pyramid-src.sit.hqx/Pyramid/ProjectData",
+   "size": 581,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Pyramid-src.sit.hqx/Pyramid/Pyramid",
+   "size": 1138,
+   "role": "other"
+  },
+  {
+   "file": "Pyramid-src.sit.hqx/Pyramid/congra.t",
+   "size": 1007,
+   "role": "other"
+  },
+  {
+   "file": "Pyramid-src.sit.hqx/Pyramid/cards",
+   "size": 14148,
+   "role": "other"
+  },
+  {
+   "file": "Pyramid-src.sit.hqx/Pyramid/Pyramid.pkg",
+   "size": 24456,
+   "role": "package",
+   "download": "unpacked/d7eb5b4bd3b9/Pyramid.pkg"
+  },
+  {
+   "file": "Pyramid-src.sit.hqx/Pyramid/Pyramid.rsrc",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "Pyramid.pkg",
+   "size": 24456,
+   "role": "package",
+   "download": "unna/games/Pyramid/Pyramid.pkg"
+  }
+ ],
+ "notPackages": []
+}

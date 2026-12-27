@@ -1,0 +1,197 @@
+{
+ "id": "applications-pim-timetrax1-1c",
+ "docs": [
+  {
+   "file": "README.TXT",
+   "kind": "text",
+   "text": "=== TimeTrax 1.1 final release ===\n\nThis archive includes 3 Newton Packages:\n\nTimeTrax.pkg\tThe actual TimePlaner version 1.1\nPrinting.pkg\tThe print-facility for TimeTrax (optional)\nApexten.pkg\tAn Extension for AlarmPak 2.1, which makes\n\t\tthis package really usable. See Alarmpak.txt.\n\nIf you have TimeTrax already installed, please remove it before\ndownloading the new verison. If you have already installed one\nof the beta versions of TimeTrax 1.1, please remove the package\n\"TTPrinting\" as well. It is located in the Extensions folder\nof the ExtrasDrawer.\nIf TimeTrax is your Background Application, please set the notepad\nas BG-App and delete TimeTrax before installing the new packages!\n\nYou will not loose any data by removing the packages from your\nNewton.\n\nThe new packages need about the following amount of storage on\nthe Newton:\n\nTimeTrax.pkg\t160 kB\nPrinting.pkg\t25  kB\nApexten.pkg\t5   kB\n\nEnsure that at least this amount of memory is free (plus some\nextra while installation).\n\nIf you have not yet registered, TimeTrax will work for about 30\ndays until it will stop doing what you want from it. Then you have\nto register the Software. See the manual how to do this.\n\nIf you already have a key for TimeTarx, you don't have to worry.\nVerify that your key still works by just opening the about window\nwhere you find the text \"Registered\" besides the close button.\n\nHave much fun with TimeTrax.",
+   "chars": 1402
+  },
+  {
+   "file": "TT11c_e.zip/TTRAX11E/README.TXT",
+   "kind": "text",
+   "text": "=== TimeTrax 1.1 final release ===\n\nThis archive includes 3 Newton Packages:\n\nTimeTrax.pkg\tThe actual TimePlaner version 1.1\nPrinting.pkg\tThe print-facility for TimeTrax (optional)\nApexten.pkg\tAn Extension for AlarmPak 2.1, which makes\n\t\tthis package really usable. See Alarmpak.txt.\n\nIf you have TimeTrax already installed, please remove it before\ndownloading the new verison. If you have already installed one\nof the beta versions of TimeTrax 1.1, please remove the package\n\"TTPrinting\" as well. It is located in the Extensions folder\nof the ExtrasDrawer.\nIf TimeTrax is your Background Application, please set the notepad\nas BG-App and delete TimeTrax before installing the new packages!\n\nYou will not loose any data by removing the packages from your\nNewton.\n\nThe new packages need about the following amount of storage on\nthe Newton:\n\nTimeTrax.pkg\t160 kB\nPrinting.pkg\t25  kB\nApexten.pkg\t5   kB\n\nEnsure that at least this amount of memory is free (plus some\nextra while installation).\n\nIf you have not yet registered, TimeTrax will work for about 30\ndays until it will stop doing what you want from it. Then you have\nto register the Software. See the manual how to do this.\n\nIf you already have a key for TimeTarx, you don't have to worry.\nVerify that your key still works by just opening the about window\nwhere you find the text \"Registered\" besides the close button.\n\nHave much fun with TimeTrax.",
+   "chars": 1402
+  },
+  {
+   "file": "ALARMPAK.TXT",
+   "kind": "text",
+   "text": "Alarm Pak Extension for AlarmPak 2.01\n\n\nWhat are the features of AlarmPak?\n\nIt enhances the persistent alarm concept of the newton and gives you\nmany ways of configuring it:\n\n1) You can configure how many seconds should be between several rings.\n\n2) You can configure how often a sound is played at every ring.\n\n3) Possibility to configure auto-snooze. If the Newton falls asleep\n   it awakes after a configurable amount of time to start giving\n   alarms again. This is normally done until the batteries are empty\n   or the user dismisses the alarm.\n\n4) Option \"Gradually increase volume\". The first ring is silent and then\n   the volume is increased with every further ring.\n\n5) It stacks alarms, so that you can see all alrams you have not yet\n   dismissed in a list.\n\n6) The alarm window also has a manual snooze button.\n\n7) It contains 2 Soundpaks with some good alarm sounds (Church bells is\nmy favourit)\n\nThe tool is almost perfect, but just almost.\n\n1) The Newton switches off after 1 minute. If you have configured\n   gradually increase volume with an acceptable distance between the\n   rings (30secs-1minute), the Newton stops at a whisper volume and snoozes.\n\n2) If you configure auto-snooze and you are not at home when an alarm goes off,\n   your Newton will ring (with sleep intervals) until you switch it off (when\n   you are home again) or the batteries are dead.\n\n3) A mistake in the gradually increase routine has a wrap araound. When AlarmPak\n   reaches maximum volume, the next volume is silent again.\n\n4) If you have not dismissed an alarm and the newton awakens at 3am to\n   shift its todos, AlarmPak continues to ring at that time -- nice feature\n   which your wife will love...\n\nI have made an extension package which will fix the points mentioned above:\n\nto 1) You can now configure how often the newton should ring until\n      it switches off the first time!\n\nto 2) You can configure how many auto-snooze cycles should be made until\n      the newton falls asleep without snoozing.\n\nto 3) The overrund was removed. If AlarmPak reaches full volume it\n      keeps this.\n\nto 4) I have integrated a silent time between 2:50am and  3:20am. In this\n      time no rings are allowed to go off.\n\n\nAlarmpak can be downloaded at:\n\n        http://home.earthlink.net/~allanmarcus/\n\nMuch fun with the extensions...",
+   "chars": 2323
+  },
+  {
+   "file": "LICENSE.TXT",
+   "kind": "text",
+   "text": "CONFIG e.G. SOFTWARE LICENSE\n============================\n\nENGLISH\n\nPLEASE READ THIS SOFTWARE LICENSE AGREEMENT \"LICENSE\"\nCAREFULLY BEFORE USING THE SOFTWARE. BY USING THE SOFTWARE,\nYOU ARE AGREEING TO BE BOUND BY THE TERMS OF THIS\nLICENSE. IF YOU DO NOT AGREE TO THE TERMS OF THIS LICENSE,\nCONFIG IS UNWILLING TO LICENSE THE PROGRAM TO YOU. IN THIS\nEVENT, PROMPTLY RETURN THIS UNOPENED, UNUSED SOFTWARE TO THE\nPLACE, WITHIN TEN (10) DAYS OF PURCHASE, WHERE YOU OBTAINED\nIT FOR A REFUND.\n\n1. License. Config e.G grants you a limited, non-exclusive,\nnon-transferable License to (a) use the Program on a single\nNewton device only, and (b) make only such copies of the\nsoftware portion of the Program as necessary to enable your\nuse of the Program on a single Newton device, provided any\nsuch software copies must include Config's copyright\nnotice. Config e.G. retains ownership of the Program and all\ncopyright and other proprietary rights therein. All rights\nnot expressly granted to you in this License are reserved.\n\n2. Permitted Uses and Restrictions. YOU MAY NOT: (a) Rent,\nlease, lend, loan, distribute, sublicense or otherwise\ntransfer the Program in whole or in part to any other party;\n(b) Make any copies of the documentation portion of the\nProgram; (c) Modify, translate, decompile, disassemble,\nreverse-engineer or otherwise reduce the Program to a\nhuman-perceivable form; or (d) Remove or obscure any\ncopyright or trademark notices, (e) transmit the Program\nfrom one unit to another electronically or by a network. Any\nupgrade or enhancement of the Program subsequently supplied\nby Config e.G. may be used only upon the destruction of the\nprior version. The older version cannot be sold or\ntransferred to any other third party. Unless otherwise\nspecified in writing by Config e.G., all upgrades and\nenhancements, if any, supplied to you shall be governed by\nthis License. This License and the License granted hereunter\nwill terminate automatically and without notice if you\nbreach any terms of this License, and you agree upon any\nsuch termination to return the Program to Config e.G.\n\n3. Limited Warranties. You expressly acknowledge and agree\nthat use of the Program is at your sole risk.  The Program\nand related documentation are provided \"AS IS\" and without\nwarranty of any kind and Config e.G.  EXPRESSLY DISCLAIM ALL\nWARRANTIES, EXPRESS OR IMPLIED, INCLUDING, BUT NOT LIMITED\nTO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS\nFOR A PARTICULAR PURPOSE. Config e.G. DOES NOT WARRANT THAT\nTHE FUNCTIONS CONTAINED IN THE PROGRAM WILL MEET YOUR\nREQUIREMENTS, OR THAT THE OPERATION OF THE PROGRAM WILL BE\nUNINTERRUPTED OR ERROR-FREE, OR THAT DEFECTS IN THE PROGRAM\nWILL BE CORRECTED. FURTHERMORE, Config e.G. DOES NOT WARRANT\nOR MAKE ANY REPRESENTATIONS REGARDING THE USE OR THE RESULTS\nOF THE USE OF THE PROGRAM OR RELATED DOCUMENTATION IN TERMS\nOF THEIR CORRECTNESS, ACCURACY, RELIABILITY, OR\nOTHERWISE. NO ORAL OR WRITTEN INFORMATION OR ADVICE GIVEN BY\nConfig e.G.  OR AN AUTHORIZED REPRESENTATIVE OF Config e.G.\nSHALL CREATE A WARRANTY OR IN ANY WAY INCREASE THE SCOPE OF\nTHIS WARRANTY. SHOULD THE PROGRAM PROVE DEFECTIVE, YOU (AND\nNOT Config e.G.  OR AN AUTHORIZED REPRESENTATIVE OF Config\ne.G.)  ASSUME THE ENTIRE COST OF ALL NECESSARY SERVICING,\nREPAIR OR CORRECTION. SOME JURISDICTIONS DO NOT ALLOW THE\nEXCLUSION IF IMPLIED WARRANTIES, SO THE ABOVE EXCLUSION MAY\nNOT APPLY TO YOU.\n\n4. Limitation of Liability. UNDER NO CIRCUMSTANCES INCLUDING\nNEGLIGENCE, SHALL Config e.G.  BE LIABLE FOR ANY INCIDENTAL,\nSPECIAL OR CONSEQUENTIAL DAMAGES THAT RESULT FROM THE USE OR\nINABILITY TO USE THE PROGRAM OR RELATED DOCUMENTATION, EVEN\nIF Config e.G.  OR AN AUTHORIZED REPRESENTATIVE OF Config\ne.G. HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH\nDAMAGES. Some jurisdictions do not allow the limitation or\nexclusion of liability for incidental or consequential\ndamages so the above limitation or exclusion may not apply\nto you. IN NO EVENT SHALL Config e.G. TOTAL LIABILITY TO YOU\nFOR ALL DAMAGES, LOSSES, AND CAUSES OF ACTION WHETHER IN\nCONTRACT, TORT INCLUDING NEGLIGENCE OR OTHERWISE EXCEED THE\nAMOUNT PAID BY YOU FOR THE PROGRAM.\n\n5. Export Law Assurances. You agree and certify that neither\nthe Program nor any other technical data received from\nConfig e.G., nor the direct product thereof, will be\nexported outside the United States except as authorized and\nas permitted by the laws and regulations of the United\nStates.\n\n6. U.S. Gouvernment Restricted Rights. If you are acquiring\nthe Program on behalf of any unit or agency of the United\nStates Government, the following provisions apply. The\nGovernment agrees: (a) if the Program is supplied to the\nDepartment of Defense (DoD), the Program is classified as\n\"Commercial Computer Software\" and the Government is\nacquiring only \"restricted rights\" in the Program, its\ndocumentation as that term is defined in Clause 252.227-\n7013(c)(1) of the DFARS; and (b) if the Program is supplied\nto any unit or agency of the United States Government other\nthan the DoD, the Government's rights in the Program, its\ndocumentation will be as defined in Clause 52.227-19(c)(2)\nof the FAR or, in the case of NASA, in Clause\n18-52.227-86(d) of the NASA Supplement to the FAR.\n\n7. Allocation of Risk. You acknowledge and agree that this\nLicense allocates risk between you and Config e.G.  as\nauthorized by the Uniform Commercial Code and other\napplicable law, and that the pricing of Config e.G. products\nreflects this allocation of risk and the limitations of\nliability contained in this License. If any remedy hereunder\nis determined to have failed of its essential purpose, all\nlimitations of liability and exclusions of damages set forth\nin this License shall remain in effect. If for any reason a\ncourt of competent jurisdiction finds any provision of this\nLicense, or portion thereof, to be unenforceable, that\nprovision of the License shall be enforced to the maximum\nextent permissible so as to effect the intent of the\nparties, and the remainder of this License shall continue in\nfull force and effect.\n\n8. State Law Rights. This License gives you specific legal\nrights, and you may also have other rights which vary from\nstate to state. Some states do not allow the exclusion or\nlimitation of implied warranties or of liability or\nconsequential damages, so some of the above may not apply to\nyou.\n\n9. General. This License constitutes the entire License\nbetween the parties with respect to the use of the Program\nor related documentation and supersedes all prior or\nconterporaneous understandings or Licenses, written or oral,\nregarding such subject matter. No amendment to or\nmodification of this License will be binding unless in\nwriting and signed by a duly authorized representative of\nConfig e.G.",
+   "chars": 6762
+  },
+  {
+   "file": "TT11c_e.zip/TTRAX11E/ALARMPAK.TXT",
+   "kind": "text",
+   "text": "Alarm Pak Extension for AlarmPak 2.01\n\n\nWhat are the features of AlarmPak?\n\nIt enhances the persistent alarm concept of the newton and gives you\nmany ways of configuring it:\n\n1) You can configure how many seconds should be between several rings.\n\n2) You can configure how often a sound is played at every ring.\n\n3) Possibility to configure auto-snooze. If the Newton falls asleep\n   it awakes after a configurable amount of time to start giving\n   alarms again. This is normally done until the batteries are empty\n   or the user dismisses the alarm.\n\n4) Option \"Gradually increase volume\". The first ring is silent and then\n   the volume is increased with every further ring.\n\n5) It stacks alarms, so that you can see all alrams you have not yet\n   dismissed in a list.\n\n6) The alarm window also has a manual snooze button.\n\n7) It contains 2 Soundpaks with some good alarm sounds (Church bells is\nmy favourit)\n\nThe tool is almost perfect, but just almost.\n\n1) The Newton switches off after 1 minute. If you have configured\n   gradually increase volume with an acceptable distance between the\n   rings (30secs-1minute), the Newton stops at a whisper volume and snoozes.\n\n2) If you configure auto-snooze and you are not at home when an alarm goes off,\n   your Newton will ring (with sleep intervals) until you switch it off (when\n   you are home again) or the batteries are dead.\n\n3) A mistake in the gradually increase routine has a wrap araound. When AlarmPak\n   reaches maximum volume, the next volume is silent again.\n\n4) If you have not dismissed an alarm and the newton awakens at 3am to\n   shift its todos, AlarmPak continues to ring at that time -- nice feature\n   which your wife will love...\n\nI have made an extension package which will fix the points mentioned above:\n\nto 1) You can now configure how often the newton should ring until\n      it switches off the first time!\n\nto 2) You can configure how many auto-snooze cycles should be made until\n      the newton falls asleep without snoozing.\n\nto 3) The overrund was removed. If AlarmPak reaches full volume it\n      keeps this.\n\nto 4) I have integrated a silent time between 2:50am and  3:20am. In this\n      time no rings are allowed to go off.\n\n\nAlarmpak can be downloaded at:\n\n        http://home.earthlink.net/~allanmarcus/\n\nMuch fun with the extensions...",
+   "chars": 2323
+  },
+  {
+   "file": "TT11c_e.zip/TTRAX11E/LICENSE.TXT",
+   "kind": "text",
+   "text": "CONFIG e.G. SOFTWARE LICENSE\n============================\n\nENGLISH\n\nPLEASE READ THIS SOFTWARE LICENSE AGREEMENT \"LICENSE\"\nCAREFULLY BEFORE USING THE SOFTWARE. BY USING THE SOFTWARE,\nYOU ARE AGREEING TO BE BOUND BY THE TERMS OF THIS\nLICENSE. IF YOU DO NOT AGREE TO THE TERMS OF THIS LICENSE,\nCONFIG IS UNWILLING TO LICENSE THE PROGRAM TO YOU. IN THIS\nEVENT, PROMPTLY RETURN THIS UNOPENED, UNUSED SOFTWARE TO THE\nPLACE, WITHIN TEN (10) DAYS OF PURCHASE, WHERE YOU OBTAINED\nIT FOR A REFUND.\n\n1. License. Config e.G grants you a limited, non-exclusive,\nnon-transferable License to (a) use the Program on a single\nNewton device only, and (b) make only such copies of the\nsoftware portion of the Program as necessary to enable your\nuse of the Program on a single Newton device, provided any\nsuch software copies must include Config's copyright\nnotice. Config e.G. retains ownership of the Program and all\ncopyright and other proprietary rights therein. All rights\nnot expressly granted to you in this License are reserved.\n\n2. Permitted Uses and Restrictions. YOU MAY NOT: (a) Rent,\nlease, lend, loan, distribute, sublicense or otherwise\ntransfer the Program in whole or in part to any other party;\n(b) Make any copies of the documentation portion of the\nProgram; (c) Modify, translate, decompile, disassemble,\nreverse-engineer or otherwise reduce the Program to a\nhuman-perceivable form; or (d) Remove or obscure any\ncopyright or trademark notices, (e) transmit the Program\nfrom one unit to another electronically or by a network. Any\nupgrade or enhancement of the Program subsequently supplied\nby Config e.G. may be used only upon the destruction of the\nprior version. The older version cannot be sold or\ntransferred to any other third party. Unless otherwise\nspecified in writing by Config e.G., all upgrades and\nenhancements, if any, supplied to you shall be governed by\nthis License. This License and the License granted hereunter\nwill terminate automatically and without notice if you\nbreach any terms of this License, and you agree upon any\nsuch termination to return the Program to Config e.G.\n\n3. Limited Warranties. You expressly acknowledge and agree\nthat use of the Program is at your sole risk.  The Program\nand related documentation are provided \"AS IS\" and without\nwarranty of any kind and Config e.G.  EXPRESSLY DISCLAIM ALL\nWARRANTIES, EXPRESS OR IMPLIED, INCLUDING, BUT NOT LIMITED\nTO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS\nFOR A PARTICULAR PURPOSE. Config e.G. DOES NOT WARRANT THAT\nTHE FUNCTIONS CONTAINED IN THE PROGRAM WILL MEET YOUR\nREQUIREMENTS, OR THAT THE OPERATION OF THE PROGRAM WILL BE\nUNINTERRUPTED OR ERROR-FREE, OR THAT DEFECTS IN THE PROGRAM\nWILL BE CORRECTED. FURTHERMORE, Config e.G. DOES NOT WARRANT\nOR MAKE ANY REPRESENTATIONS REGARDING THE USE OR THE RESULTS\nOF THE USE OF THE PROGRAM OR RELATED DOCUMENTATION IN TERMS\nOF THEIR CORRECTNESS, ACCURACY, RELIABILITY, OR\nOTHERWISE. NO ORAL OR WRITTEN INFORMATION OR ADVICE GIVEN BY\nConfig e.G.  OR AN AUTHORIZED REPRESENTATIVE OF Config e.G.\nSHALL CREATE A WARRANTY OR IN ANY WAY INCREASE THE SCOPE OF\nTHIS WARRANTY. SHOULD THE PROGRAM PROVE DEFECTIVE, YOU (AND\nNOT Config e.G.  OR AN AUTHORIZED REPRESENTATIVE OF Config\ne.G.)  ASSUME THE ENTIRE COST OF ALL NECESSARY SERVICING,\nREPAIR OR CORRECTION. SOME JURISDICTIONS DO NOT ALLOW THE\nEXCLUSION IF IMPLIED WARRANTIES, SO THE ABOVE EXCLUSION MAY\nNOT APPLY TO YOU.\n\n4. Limitation of Liability. UNDER NO CIRCUMSTANCES INCLUDING\nNEGLIGENCE, SHALL Config e.G.  BE LIABLE FOR ANY INCIDENTAL,\nSPECIAL OR CONSEQUENTIAL DAMAGES THAT RESULT FROM THE USE OR\nINABILITY TO USE THE PROGRAM OR RELATED DOCUMENTATION, EVEN\nIF Config e.G.  OR AN AUTHORIZED REPRESENTATIVE OF Config\ne.G. HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH\nDAMAGES. Some jurisdictions do not allow the limitation or\nexclusion of liability for incidental or consequential\ndamages so the above limitation or exclusion may not apply\nto you. IN NO EVENT SHALL Config e.G. TOTAL LIABILITY TO YOU\nFOR ALL DAMAGES, LOSSES, AND CAUSES OF ACTION WHETHER IN\nCONTRACT, TORT INCLUDING NEGLIGENCE OR OTHERWISE EXCEED THE\nAMOUNT PAID BY YOU FOR THE PROGRAM.\n\n5. Export Law Assurances. You agree and certify that neither\nthe Program nor any other technical data received from\nConfig e.G., nor the direct product thereof, will be\nexported outside the United States except as authorized and\nas permitted by the laws and regulations of the United\nStates.\n\n6. U.S. Gouvernment Restricted Rights. If you are acquiring\nthe Program on behalf of any unit or agency of the United\nStates Government, the following provisions apply. The\nGovernment agrees: (a) if the Program is supplied to the\nDepartment of Defense (DoD), the Program is classified as\n\"Commercial Computer Software\" and the Government is\nacquiring only \"restricted rights\" in the Program, its\ndocumentation as that term is defined in Clause 252.227-\n7013(c)(1) of the DFARS; and (b) if the Program is supplied\nto any unit or agency of the United States Government other\nthan the DoD, the Government's rights in the Program, its\ndocumentation will be as defined in Clause 52.227-19(c)(2)\nof the FAR or, in the case of NASA, in Clause\n18-52.227-86(d) of the NASA Supplement to the FAR.\n\n7. Allocation of Risk. You acknowledge and agree that this\nLicense allocates risk between you and Config e.G.  as\nauthorized by the Uniform Commercial Code and other\napplicable law, and that the pricing of Config e.G. products\nreflects this allocation of risk and the limitations of\nliability contained in this License. If any remedy hereunder\nis determined to have failed of its essential purpose, all\nlimitations of liability and exclusions of damages set forth\nin this License shall remain in effect. If for any reason a\ncourt of competent jurisdiction finds any provision of this\nLicense, or portion thereof, to be unenforceable, that\nprovision of the License shall be enforced to the maximum\nextent permissible so as to effect the intent of the\nparties, and the remainder of this License shall continue in\nfull force and effect.\n\n8. State Law Rights. This License gives you specific legal\nrights, and you may also have other rights which vary from\nstate to state. Some states do not allow the exclusion or\nlimitation of implied warranties or of liability or\nconsequential damages, so some of the above may not apply to\nyou.\n\n9. General. This License constitutes the entire License\nbetween the parties with respect to the use of the Program\nor related documentation and supersedes all prior or\nconterporaneous understandings or Licenses, written or oral,\nregarding such subject matter. No amendment to or\nmodification of this License will be binding unless in\nwriting and signed by a duly authorized representative of\nConfig e.G.",
+   "chars": 6762
+  },
+  {
+   "file": "MANUAL.PDF",
+   "kind": "pdf",
+   "text": "",
+   "download": "unna/applications/pim/TimeTrax1.1c/MANUAL.PDF",
+   "chars": 25003,
+   "preview": "Config\nInformationstechnik eG\n\n5\n\nTimeTrax Manual\nVersion 1.1 – December 1998\n\nC O N Fi G\n\n\n(c) 1998, Config Informationstechnik eG, Röttenbach, Germany\nPostal address: Lederhosenstr. 30, D-91341 Röttenbach, Germany\nPhone:\n+49.9195.995540\nFax:\n+49.9195.995541\nE-mail:\ninfo@config.de\nWWW:\nhttp://www.config.de/\n\n2\n\n\nOverview\nCongratulations for using TimeTrax. TimeTrax is a new time planner software from Config\nInformationstechnik, Germany. This manual guides you through the various screens and\nfeatures of TimeTrax. Operations and controls are discussed in the corresponding screen\nsections.\n\nInst"
+  },
+  {
+   "file": "ORDER.PDF",
+   "kind": "pdf",
+   "text": "",
+   "download": "unna/applications/pim/TimeTrax1.1c/ORDER.PDF",
+   "chars": 881,
+   "preview": "Config\nC O N Fi G\n\nInformationstechnik eG\nTimeTrax Order Form\n\nI want to register my demo copy of TimeTrax (Please provide your full address):\nName:\nStreet:\nCity:\nState:\n\nZIP Code:\n\nCountry:\n\nI pay DEM 79.95 (DEM 68.92 for customers from outside the European Union).\nI add DEM 5.00 if I choose fax or mail delivery of my registration key.\nI add DEM 10.00 if I pay by Euro Cheque.\n\nI pay by credit card:\n\nVISA\n\nMasterCard/EuroCard\n\nCard Number:\nExpiration Date:\n\nName on Card\n(if different from above):\n\nI pay by enclosed Euro Cheque (only with order by mail)\nMy TimeTrax Serial Number:\n\nI would like "
+  },
+  {
+   "file": "TT11c_e.zip/TTRAX11E/MANUAL.PDF",
+   "kind": "pdf",
+   "text": "",
+   "download": "unpacked/91912f267da2/MANUAL.PDF",
+   "chars": 25003,
+   "preview": "Config\nInformationstechnik eG\n\n5\n\nTimeTrax Manual\nVersion 1.1 – December 1998\n\nC O N Fi G\n\n\n(c) 1998, Config Informationstechnik eG, Röttenbach, Germany\nPostal address: Lederhosenstr. 30, D-91341 Röttenbach, Germany\nPhone:\n+49.9195.995540\nFax:\n+49.9195.995541\nE-mail:\ninfo@config.de\nWWW:\nhttp://www.config.de/\n\n2\n\n\nOverview\nCongratulations for using TimeTrax. TimeTrax is a new time planner software from Config\nInformationstechnik, Germany. This manual guides you through the various screens and\nfeatures of TimeTrax. Operations and controls are discussed in the corresponding screen\nsections.\n\nInst"
+  },
+  {
+   "file": "TT11c_e.zip/TTRAX11E/ORDER.PDF",
+   "kind": "pdf",
+   "text": "",
+   "download": "unpacked/0f56529d2419/ORDER.PDF",
+   "chars": 881,
+   "preview": "Config\nC O N Fi G\n\nInformationstechnik eG\nTimeTrax Order Form\n\nI want to register my demo copy of TimeTrax (Please provide your full address):\nName:\nStreet:\nCity:\nState:\n\nZIP Code:\n\nCountry:\n\nI pay DEM 79.95 (DEM 68.92 for customers from outside the European Union).\nI add DEM 5.00 if I choose fax or mail delivery of my registration key.\nI add DEM 10.00 if I pay by Euro Cheque.\n\nI pay by credit card:\n\nVISA\n\nMasterCard/EuroCard\n\nCard Number:\nExpiration Date:\n\nName on Card\n(if different from above):\n\nI pay by enclosed Euro Cheque (only with order by mail)\nMy TimeTrax Serial Number:\n\nI would like "
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "TT11c_e.zip",
+   "size": 216157,
+   "role": "archive",
+   "download": "unna/applications/pim/TimeTrax1.1c/TT11c_e.zip"
+  },
+  {
+   "file": "ALARMPAK.TXT",
+   "size": 2325,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/pim/TimeTrax1.1c/ALARMPAK.TXT"
+  },
+  {
+   "file": "APEXTEN.PKG",
+   "size": 6984,
+   "role": "package",
+   "download": "unna/applications/pim/TimeTrax1.1c/APEXTEN.PKG"
+  },
+  {
+   "file": "LICENSE.TXT",
+   "size": 6764,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/pim/TimeTrax1.1c/LICENSE.TXT"
+  },
+  {
+   "file": "MANUAL.PDF",
+   "size": 119463,
+   "download": "unna/applications/pim/TimeTrax1.1c/MANUAL.PDF",
+   "role": "document",
+   "kind": "pdf"
+  },
+  {
+   "file": "ORDER.PDF",
+   "size": 7007,
+   "download": "unna/applications/pim/TimeTrax1.1c/ORDER.PDF",
+   "role": "document",
+   "kind": "pdf"
+  },
+  {
+   "file": "PRINTING.PKG",
+   "size": 32224,
+   "role": "package",
+   "download": "unna/applications/pim/TimeTrax1.1c/PRINTING.PKG"
+  },
+  {
+   "file": "README.TXT",
+   "size": 1407,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/pim/TimeTrax1.1c/README.TXT"
+  },
+  {
+   "file": "TIMETRAX.PKG",
+   "size": 205072,
+   "role": "package",
+   "download": "unna/applications/pim/TimeTrax1.1c/TIMETRAX.PKG"
+  },
+  {
+   "file": "TT11c_e.zip/TTRAX11E/TIMETRAX.PKG",
+   "size": 205072,
+   "role": "package",
+   "download": "unpacked/116a67df3eb6/TIMETRAX.PKG"
+  },
+  {
+   "file": "TT11c_e.zip/TTRAX11E/ORDER.PDF",
+   "size": 7007,
+   "download": "unpacked/0f56529d2419/ORDER.PDF",
+   "role": "document",
+   "kind": "pdf"
+  },
+  {
+   "file": "TT11c_e.zip/TTRAX11E/ALARMPAK.TXT",
+   "size": 2325,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "TT11c_e.zip/TTRAX11E/APEXTEN.PKG",
+   "size": 6984,
+   "role": "package",
+   "download": "unpacked/154e29538c6f/APEXTEN.PKG"
+  },
+  {
+   "file": "TT11c_e.zip/TTRAX11E/VERSION1.1C",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "TT11c_e.zip/TTRAX11E/MANUAL.PDF",
+   "size": 119463,
+   "download": "unpacked/91912f267da2/MANUAL.PDF",
+   "role": "document",
+   "kind": "pdf"
+  },
+  {
+   "file": "TT11c_e.zip/TTRAX11E/README.TXT",
+   "size": 1445,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "TT11c_e.zip/TTRAX11E/LICENSE.TXT",
+   "size": 6900,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "TT11c_e.zip/TTRAX11E/PRINTING.PKG",
+   "size": 32224,
+   "role": "package",
+   "download": "unpacked/980d7937b3f3/PRINTING.PKG"
+  },
+  {
+   "file": "VERSION1.1C",
+   "size": 0,
+   "role": "other",
+   "download": "unna/applications/pim/TimeTrax1.1c/VERSION1.1C"
+  }
+ ],
+ "notPackages": []
+}

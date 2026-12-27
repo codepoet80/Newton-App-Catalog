@@ -1,0 +1,34 @@
+{
+ "id": "utilites-dates-enhancements-datecaln-1-4",
+ "docs": [
+  {
+   "file": "ReadMe.txt",
+   "kind": "text",
+   "text": "Date list UtilityThese freeware applications are for those who have to synchronize their Newton calendar with  an outside calendar.   The first program, “DateList” is for extracting changes made on the Newton for addition to the calendar.   The second program, “UpdateCal” replaces the Intelligent Assistant for adding entries into the Newton Calendar.  “DateList”:“DateList” lists future calendar entries which have changed between executions.  The lists may be printed, faxed or copied to the notepad.  When the close box is pressed, “DateList” will ask to reset the date last synchronized.  An “OK” will clear these entries from future lists, while “Cancel” does not reset the date therefore retaining the entries for future display.  The “Resync” button is used to reset the start date of the list as displayed in the title.  The Calendar removes entries which are deleted, and, therefore, they cannot be listed by this utility.  If deleted meetings are important, remove the description from the meeting but leave it in the calendar.  “DateList” will report these meetings, as deleted, and remove them when responding “OK”.“UpdateCal”:This application adds calendar entries to the Newton calendar.  It processes the first highlighted text found in any application.  The text must be in the format:\nDate\nStartTime   EndTime\nMeetingDescription\nDate  : any one word date description. (i.e. 12/20, 12/20/93, Mon),StartTime  : any one word time description (i.e. 13:00, 8am, 1:30PM)EndTime  : any one word time description (i.e. 13:00, 8am, 1:30PM)Meeting Description : the rest of the text, such as “Very Important Meeting”\nExample:   Mon 2pm 3pm Staff Meeting\nI use this program to process pages sent to my messaging card.  It differs from the Assistant by processing an ending time and not looking for names in the Meeting Description.  Meetings added with this utility will not be listed on “DateList” because itis assumed that they are updates from the other calendar system.\nHow I use this application:\nI am required to use PROFS to make my calendar public to the rest of the organization.\nI have my assistant page updates to PROFS to me in “UpdateCal” format.  I then copy them to the notepad and use “UpdateCal” to add them to the calendar.  During my travels I add and change meetings in the Newton Calendar.  Once a day or so I use “DateList” to print a list of updates which my assistant adds to PROFS.  Planned enhancements:\nMail list option.\nList changes to repeating meetings.\nPlease send me any comments or suggestions,  I would like to hear if this application is useful.\nThis version 1.4 corrects a problem where entries that were added by Connection kit or Inteligent Assistant were always listed as revised even after re-syncing.\nJohn Overton135 South State College Blvd.\nBrea,\nCA.\n92621J.OVERTON @APPLELINK.APPLE.COM",
+   "chars": 2836
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "DateList.pkg",
+   "size": 23308,
+   "role": "package",
+   "download": "unna/utilites/dates_enhancements/DateCaln 1.4/DateList.pkg"
+  },
+  {
+   "file": "ReadMe.txt",
+   "size": 2834,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/dates_enhancements/DateCaln 1.4/ReadMe.txt"
+  },
+  {
+   "file": "UpdatCal.pkg",
+   "size": 5900,
+   "role": "package",
+   "download": "unna/utilites/dates_enhancements/DateCaln 1.4/UpdatCal.pkg"
+  }
+ ],
+ "notPackages": []
+}

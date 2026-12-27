@@ -1,0 +1,169 @@
+{
+ "id": "apple-development-examples-endpoints-converting1xto20lab",
+ "docs": [
+  {
+   "file": "Converting 1.x To 2.0 Lab.sea/Converting 1.x To 2.0 Lab/2.0 ADSP Lab Solution/constants",
+   "kind": "text",
+   "text": "constant kMessage_Disconnected := \"Ready to connect…\";\nconstant kMessage_Listening := \"Waiting for connection...\";\nconstant kMessage_Connecting := \"Connecting...\";\nconstant kMessage_Connected := \"Connected, awaiting disconnect...\";\nconstant kMessage_Disconnecting := \"Disconnecting, please wait...\";\nconstant kMessage_NoPhoneNumber := \"Please specify a phone number to dial.\";\nconstant kMessage_ConnectFailed := \"Connection not established; no response.\";\nconstant kMessage_ListenTimedOut := \"A connection wasn't established before the Listen timed out\";\nconstant kMessage_ConnectECFailed := \"A reliable connection could not be established.\";\nconstant kMessage_BufferOverrun := \"The communications data buffer was overrun and has been reset.\";\nconstant kMessage_LostConnection := \"The connection seems to have dropped.\";\nconstant kMessage_ModemNotResponding := \"The modem is not responding.\";\nconstant kMessage_ModemPhoneLineBusy := \"The line is busy.\";\nconstant kMessage_ModemLineNoAnswer := \"There was no answer.\";\nconstant kMessage_ModemNoDialtone := \"There is no dialtone.\";\nconstant kMessage_ModemNotFound := \"There does not appear to be a modem attached to this unit.\";\nconstant kMessage_Timeout := \"The connection seems to have timed out.\";\nconstant kMessage_PortInUse := \"Another application seems to be using the communications port.\";",
+   "chars": 1344
+  },
+  {
+   "file": "Converting_1.x_To_2.0Lab.sea/Converting 1.x To 2.0 Lab/2.0 ADSP Lab Solution/constants",
+   "kind": "text",
+   "text": "constant kMessage_Disconnected := \"Ready to connect…\";\nconstant kMessage_Listening := \"Waiting for connection...\";\nconstant kMessage_Connecting := \"Connecting...\";\nconstant kMessage_Connected := \"Connected, awaiting disconnect...\";\nconstant kMessage_Disconnecting := \"Disconnecting, please wait...\";\nconstant kMessage_NoPhoneNumber := \"Please specify a phone number to dial.\";\nconstant kMessage_ConnectFailed := \"Connection not established; no response.\";\nconstant kMessage_ListenTimedOut := \"A connection wasn't established before the Listen timed out\";\nconstant kMessage_ConnectECFailed := \"A reliable connection could not be established.\";\nconstant kMessage_BufferOverrun := \"The communications data buffer was overrun and has been reset.\";\nconstant kMessage_LostConnection := \"The connection seems to have dropped.\";\nconstant kMessage_ModemNotResponding := \"The modem is not responding.\";\nconstant kMessage_ModemPhoneLineBusy := \"The line is busy.\";\nconstant kMessage_ModemLineNoAnswer := \"There was no answer.\";\nconstant kMessage_ModemNoDialtone := \"There is no dialtone.\";\nconstant kMessage_ModemNotFound := \"There does not appear to be a modem attached to this unit.\";\nconstant kMessage_Timeout := \"The connection seems to have timed out.\";\nconstant kMessage_PortInUse := \"Another application seems to be using the communications port.\";",
+   "chars": 1344
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Converting 1.x To 2.0 Lab.sea",
+   "size": 46460,
+   "role": "archive",
+   "download": "unna/apple/development/Examples/Endpoints/Converting 1.x To 2.0 Lab.sea"
+  },
+  {
+   "file": "Converting_1.x_To_2.0Lab.sea",
+   "size": 46460,
+   "role": "archive",
+   "download": "unna/apple/development/Examples/Endpoints/Converting_1.x_To_2.0Lab.sea"
+  },
+  {
+   "file": "Converting 1.x To 2.0 Lab.sea/Converting 1.x To 2.0 Lab/2.0 ADSP Lab Solution/MAC ADSP",
+   "size": 1453,
+   "role": "other"
+  },
+  {
+   "file": "Converting 1.x To 2.0 Lab.sea/Converting 1.x To 2.0 Lab/2.0 ADSP Lab Solution/constants",
+   "size": 1345,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Converting 1.x To 2.0 Lab.sea/Converting 1.x To 2.0 Lab/2.0 ADSP Lab Solution/debugProto",
+   "size": 6412,
+   "role": "other"
+  },
+  {
+   "file": "Converting 1.x To 2.0 Lab.sea/Converting 1.x To 2.0 Lab/2.0 ADSP Lab Solution/Comms.rsrc",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "Converting 1.x To 2.0 Lab.sea/Converting 1.x To 2.0 Lab/2.0 ADSP Lab Solution/Lab 8C-ADSP Endpoint",
+   "size": 1708,
+   "role": "other"
+  },
+  {
+   "file": "Converting 1.x To 2.0 Lab.sea/Converting 1.x To 2.0 Lab/2.0 ADSP Lab Solution/Lab 8C-ADSP Endpoint.pkg",
+   "size": 24092,
+   "role": "package",
+   "download": "unpacked/40e5217b7a8b/Lab 8C-ADSP Endpoint.pkg"
+  },
+  {
+   "file": "Converting 1.x To 2.0 Lab.sea/Converting 1.x To 2.0 Lab/2.0 ADSP Lab Solution/Main",
+   "size": 22601,
+   "role": "other"
+  },
+  {
+   "file": "Converting 1.x To 2.0 Lab.sea/Converting 1.x To 2.0 Lab/1.x ADSP Lab/MAC ADSP",
+   "size": 1363,
+   "role": "other"
+  },
+  {
+   "file": "Converting 1.x To 2.0 Lab.sea/Converting 1.x To 2.0 Lab/1.x ADSP Lab/debugProto",
+   "size": 6412,
+   "role": "other"
+  },
+  {
+   "file": "Converting 1.x To 2.0 Lab.sea/Converting 1.x To 2.0 Lab/1.x ADSP Lab/Comms.rsrc",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "Converting 1.x To 2.0 Lab.sea/Converting 1.x To 2.0 Lab/1.x ADSP Lab/Lab 8C-ADSP Endpoint",
+   "size": 1530,
+   "role": "other"
+  },
+  {
+   "file": "Converting 1.x To 2.0 Lab.sea/Converting 1.x To 2.0 Lab/1.x ADSP Lab/Lab 8C-ADSP Endpoint.pkg",
+   "size": 34116,
+   "role": "package",
+   "download": "unpacked/b6818a40b6bd/Lab 8C-ADSP Endpoint.pkg"
+  },
+  {
+   "file": "Converting 1.x To 2.0 Lab.sea/Converting 1.x To 2.0 Lab/1.x ADSP Lab/Main",
+   "size": 13122,
+   "role": "other"
+  },
+  {
+   "file": "Converting_1.x_To_2.0Lab.sea/Converting 1.x To 2.0 Lab/2.0 ADSP Lab Solution/MAC ADSP",
+   "size": 1453,
+   "role": "other"
+  },
+  {
+   "file": "Converting_1.x_To_2.0Lab.sea/Converting 1.x To 2.0 Lab/2.0 ADSP Lab Solution/constants",
+   "size": 1345,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Converting_1.x_To_2.0Lab.sea/Converting 1.x To 2.0 Lab/2.0 ADSP Lab Solution/debugProto",
+   "size": 6412,
+   "role": "other"
+  },
+  {
+   "file": "Converting_1.x_To_2.0Lab.sea/Converting 1.x To 2.0 Lab/2.0 ADSP Lab Solution/Comms.rsrc",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "Converting_1.x_To_2.0Lab.sea/Converting 1.x To 2.0 Lab/2.0 ADSP Lab Solution/Lab 8C-ADSP Endpoint",
+   "size": 1708,
+   "role": "other"
+  },
+  {
+   "file": "Converting_1.x_To_2.0Lab.sea/Converting 1.x To 2.0 Lab/2.0 ADSP Lab Solution/Lab 8C-ADSP Endpoint.pkg",
+   "size": 24092,
+   "role": "package",
+   "download": "unpacked/40e5217b7a8b/Lab 8C-ADSP Endpoint.pkg"
+  },
+  {
+   "file": "Converting_1.x_To_2.0Lab.sea/Converting 1.x To 2.0 Lab/2.0 ADSP Lab Solution/Main",
+   "size": 22601,
+   "role": "other"
+  },
+  {
+   "file": "Converting_1.x_To_2.0Lab.sea/Converting 1.x To 2.0 Lab/1.x ADSP Lab/MAC ADSP",
+   "size": 1363,
+   "role": "other"
+  },
+  {
+   "file": "Converting_1.x_To_2.0Lab.sea/Converting 1.x To 2.0 Lab/1.x ADSP Lab/debugProto",
+   "size": 6412,
+   "role": "other"
+  },
+  {
+   "file": "Converting_1.x_To_2.0Lab.sea/Converting 1.x To 2.0 Lab/1.x ADSP Lab/Comms.rsrc",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "Converting_1.x_To_2.0Lab.sea/Converting 1.x To 2.0 Lab/1.x ADSP Lab/Lab 8C-ADSP Endpoint",
+   "size": 1530,
+   "role": "other"
+  },
+  {
+   "file": "Converting_1.x_To_2.0Lab.sea/Converting 1.x To 2.0 Lab/1.x ADSP Lab/Lab 8C-ADSP Endpoint.pkg",
+   "size": 34116,
+   "role": "package",
+   "download": "unpacked/b6818a40b6bd/Lab 8C-ADSP Endpoint.pkg"
+  },
+  {
+   "file": "Converting_1.x_To_2.0Lab.sea/Converting 1.x To 2.0 Lab/1.x ADSP Lab/Main",
+   "size": 13122,
+   "role": "other"
+  }
+ ],
+ "notPackages": []
+}

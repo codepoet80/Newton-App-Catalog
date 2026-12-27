@@ -1,0 +1,28 @@
+{
+ "id": "utilites-hwr-enhancements-recwindow1-0",
+ "docs": [
+  {
+   "file": "RecWindow readme",
+   "kind": "text",
+   "text": "RecWindow v1.0\nFor OS 2.1 only\n\nRecWindow is a floating window which displays a list of alternate words for the last ten recognized words. Tapping a word on the list replaces the word in your text. It also includes buttons for hilighting words, doing letter-by letter recognition, keys for tab, return, space, period, comma. RecWindow also has a Caret tracking feature that allows it to follow the Caret as you write (Those of you that use PunctPad will already be familiar with this feature!).\n\nFreeware!\n\nCaveats:\n- RecWindow currently does not work with NewtWorks - hopefully  this will be implemented in the next version.\n- RecWindow creates its list from \"Newton-recognized\" words; no list is made when a word is typed, or replaced with a word from RecWindow. You can force another list of words by double tapping the word. In this case the Newton will do its own built-in pop up list. I hope to resolve this in the next version also.\n\nContacting me\nPlease feel free to send any comments, questions or problems to:\nWay-Chung Wong\nfirstvln@aol.com\n\nVisit Byte-Size Software on the web at\nhttp://members.aol.com/bytesizeww",
+   "chars": 1125
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "RecWindow readme",
+   "size": 1125,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/hwr_enhancements/RecWindow1.0/RecWindow readme"
+  },
+  {
+   "file": "RecWindow.pkg",
+   "size": 14120,
+   "role": "package",
+   "download": "unna/utilites/hwr_enhancements/RecWindow1.0/RecWindow.pkg"
+  }
+ ],
+ "notPackages": []
+}

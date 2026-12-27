@@ -1,0 +1,95 @@
+{
+ "id": "applications-backdrops-niftydrop",
+ "docs": [
+  {
+   "file": "niftydrop readme",
+   "kind": "text",
+   "text": "NiftyDrop v1.0\n==================================================\ncopyright 1998 Brian Sulcer <bsulcer@hyprmynd.com>\n\nAbout NiftyDrop\n---------------\nNiftyDrop is a modular backdrop application for your Newton.  The NiftyDrop core\ncan be enhanced by the addition of module packages.  These modules add new\ncomponents to the backdrop application (ex. volume slider).  Modules can be\nresized and rearranged within the backdrop's window so you can customize the\nlayout.  Selected modules may also be deactivated without removing the module\npackage.  The result is a backdrop application which can be as functional or as\nlightweight as you like.\n\nUsing NiftyDrop\n---------------\nTo make NiftyDrop your backdrop application, highlight its icon (NiftyDrop)\nin the ExtrasDrawer and select \"Make Backdrop\" from the action button popup\nmenu.\n\nTo setup NiftyDrop, you must install the NiftyDrop Setup package.  This package\nis only needed for setup of NiftyDrop and is not needed for normal operation of\nNiftyDrop.  Once opened, NiftyDrop Setup presents you with a list of preference\npanels.  These are Active Modules, Module Positioning and Sizing and individual\nmodule preference panels.\n\nThe Active Modules panel allows you to configure which of the installed modules\nare active.  There are two sets of active module preferences; one for portrait\norientations and one for landscape.\n\nThe Module Positioning and Sizing panel allows you to rearrange and resize the\ncurrently active modules.  There are two sets of positon and size settings; one\nfor portait orientations and one for landscape.  The screen will be rotated, if\nnecessay, when you select one of the orientations to configure.  To move a\nmodule, tap anywhere inside the border of its window and drag.  To resize a\nmodule, tap and drag the resize grabber in the lower-right corner of the module's\nwindow.  If a module has no resize grabber, then it is not resieable.  When you\nare done configuring the layout for that orientation, tap the \"Done\" button. The\nscreen will be returned to its previous orientation if needed.\n\nPreference panels for installed modules will allow you to configure features of\nthose modules.\n\nSee the NiftyDrop Modules README for information on each of the modules\ndistributed with NiftyDrop.\n\nRegistration Info\n-----------------\nThis package is freeware.\n\nContacting HyprMynd\n-------------------\nPlease send all comments, questions and bug reports to\nbsulcer@hyprmynd.com.  Visit http://www.hyprmynd.com/ to get the latest\nrelease of this and other Newton software.\n\nRevision History\n----------------\n1.0 (06 Mar 1998):\n    + Initial release",
+   "chars": 2619
+  },
+  {
+   "file": "modules/niftydrop modules readme",
+   "kind": "text",
+   "text": "NiftyDrop Modules v1.0\n==================================================\ncopyright 1998 Brian Sulcer <bsulcer@hyprmynd.com>\n\nAbout NiftyDrop Modules\n-----------------------\nNiftyDrop is distributed with a collection of sample modules.  These are Agenda\nModule, Banner Module, Battery Module, Calendar Module, Clock Module, HeapStatus\nModule, ScratchPad Module and Volume Module.\n\nAgenda Module is a display of your agenda (meetings, events, and/or todos) from\nthe Dates application.  It can be configured to display from 1 to 7 days worth of\nitems, and the display of different types of items can be configured.\n\nBanner Module displays a bit if static styled text.  This can contain anything\nyou want (name, contact info, quotes, etc).  The text it contains is configured\nvia the Banner Module Prefs panel in NiftyDrop Setup.\n\nBattery Module is a battery power guage.  It also indicates whether the Newton is\ncurrently running on battery or AC power.\n\nCalendar Module is a small month calendar, similar to to one displayed in the\nupper right corner of the Dates application.  It can be configured to open Dates\nto the selected day when tapped.\n\nClock Module is a time and date display.\n\nHeapStatus Module displays the number of bytes of frames heap that are currently\nfree.  Tapping the module will force a garbage collection and an update of the\ndisplay.\n\nScratchPad Module is a scratch pad view that can be used to jot notes or\nsketches. Its contents can be easily saved as a new note in Notes or cleared.\n\nVolume Module is a volume slider and indicator.  Tapping the speaker icon to its\nleft will mute the volume and lock the slider.  Tapping it again will restore the\nvolume to the level used before muting.\n\nUsing NiftyDrop Modules\n-----------------------\nTo use these modules, you will need to install the module packages and make\nthem active in NiftyDrop Setup.\n\nRegistration Info\n-----------------\nThis package is freeware.\n\nContacting HyprMynd\n-------------------\nPlease send all comments, questions and bug reports to\nbsulcer@hyprmynd.com.  Visit http://www.hyprmynd.com/ to get the latest\nrelease of this and other Newton software.\n\nRevision History\n----------------\n1.0 (06 Mar 1998):\n    + Initial release",
+   "chars": 2219
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "niftydrop readme",
+   "size": 2681,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/backdrops/NiftyDrop/niftydrop readme"
+  },
+  {
+   "file": "niftydrop-core.pkg",
+   "size": 7172,
+   "role": "package",
+   "download": "unna/applications/backdrops/NiftyDrop/niftydrop-core.pkg"
+  },
+  {
+   "file": "niftydrop-setup.pkg",
+   "size": 19300,
+   "role": "package",
+   "download": "unna/applications/backdrops/NiftyDrop/niftydrop-setup.pkg"
+  },
+  {
+   "file": "modules/agenda-module.pkg",
+   "size": 15204,
+   "role": "package",
+   "download": "unna/applications/backdrops/NiftyDrop/modules/agenda-module.pkg"
+  },
+  {
+   "file": "modules/banner-module.pkg",
+   "size": 6252,
+   "role": "package",
+   "download": "unna/applications/backdrops/NiftyDrop/modules/banner-module.pkg"
+  },
+  {
+   "file": "modules/battery-module.pkg",
+   "size": 5380,
+   "role": "package",
+   "download": "unna/applications/backdrops/NiftyDrop/modules/battery-module.pkg"
+  },
+  {
+   "file": "modules/calendar-module.pkg",
+   "size": 8356,
+   "role": "package",
+   "download": "unna/applications/backdrops/NiftyDrop/modules/calendar-module.pkg"
+  },
+  {
+   "file": "modules/clock-module.pkg",
+   "size": 4304,
+   "role": "package",
+   "download": "unna/applications/backdrops/NiftyDrop/modules/clock-module.pkg"
+  },
+  {
+   "file": "modules/heapstatus-module.pkg",
+   "size": 4716,
+   "role": "package",
+   "download": "unna/applications/backdrops/NiftyDrop/modules/heapstatus-module.pkg"
+  },
+  {
+   "file": "modules/niftydrop modules readme",
+   "size": 2278,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/backdrops/NiftyDrop/modules/niftydrop modules readme"
+  },
+  {
+   "file": "modules/scratchpad-module.pkg",
+   "size": 7092,
+   "role": "package",
+   "download": "unna/applications/backdrops/NiftyDrop/modules/scratchpad-module.pkg"
+  },
+  {
+   "file": "modules/volume-module.pkg",
+   "size": 6880,
+   "role": "package",
+   "download": "unna/applications/backdrops/NiftyDrop/modules/volume-module.pkg"
+  }
+ ],
+ "notPackages": []
+}

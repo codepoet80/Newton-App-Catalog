@@ -1,0 +1,2236 @@
+{
+ "id": "applications-amigo2-0",
+ "docs": [
+  {
+   "file": "docs/html/introduction.html",
+   "kind": "html",
+   "text": "AMIGO Userís Guide for AMIGO Version 2.0\n\n\nAmigo is an application written for the Newton MessagePad. When the Newton Messagepad was first introduced in 1991,\nAmigo Version 1.0 was written for this revolutionary computing device. The original Newton Messagpad or OMP, was not well received - it did not meet Appleís expectations - nor did it meet the industryís expectations. Nevertheless, the OMP was revolutionary because it introduced a new paradigm for a computing device. Amongst its most revolutionary features was its claimed ability to recognize handwriting. It was the first device of its kind in a package that could fit in a back pocket. The possibilities of one of the first natural input devices seemed to open a new world of potential applications. More subtle advances incorporated into Newton MessagePad, but nonetheless significant were the continuous operating system, and the virtual object-based store.",
+   "chars": 922
+  },
+  {
+   "file": "docs/html/introduction_pg._2.html",
+   "kind": "html",
+   "text": "AMIGO Userís Guide for AMIGO Version 2.0\n\n\nIntroduction 2\n\n\nIf you have ever travelled to a foreign country, where English was not the native language of the country, and the language of the country was not your native language, and fumbled with a dictionary or a pocket translator, you know that these devices are less than optimal as language references - especially for real time interaction. A better solution would be a device that could accept spoken or written input and show a translation. Of course, a voice recognizing translator is still some time off. But the Newton MessagePad appeard to be a perfect platform for a handheld translator that could accept written input and show a translation. Thus the idea for AMIGO.\n      AMIGO is an application created for the Newton MessagePad as a handheld language reference and simple translation program for English and Spanish. Unlike a pocket translator or a dictionary, there is no fumbling. You write a word or phrase and AMIGO attempts to translate it by looking for the word or phrase in its dictionary. AMIGO can also translate a sequence of words and phrases.",
+   "chars": 1121
+  },
+  {
+   "file": "docs/html/introduction_pg._3.html",
+   "kind": "html",
+   "text": "AMIGO Userís Guide for AMIGO Version 2.0\n\n\nIntroduction 3\n\n\nThe remainder of this manual describes how to use the AMIGO application for the Newton MessagePad. This documentation specifically describes the use of Version 2.0 of this program. Since the original version of AMIGO developed for the OMP, version 2.0 has undergone some significant changes. Multiple dictionaries, verb declension, and built-in vocabulary practice have all been incorporated into version 2.0 of AMIGO.\n   The documentation is now distributed as an HTML document. The reference is included with AMIGO Version 2.0 and can be viewed by any browser. The pages have been formatted so that the document can also be viewed on the MessagePad using an HTML viewer.\n\n\nClick for AMIGO installation directions",
+   "chars": 774
+  },
+  {
+   "file": "docs/html/main_view_icon_descriptions.html",
+   "kind": "html",
+   "text": "AMIGO Userís Guide for AMIGO Version 2.0\n\n\nMain View 10\n\n\nMain View Icons\n\n\nTapping this icon from the Main View, causes the dictionary view to be displayed. From this view it is possible to display the contents of any dictionary accessible to AMIGO.\n\n\nTapping this icon causes the translation mode to be set to English to Spanish. In this mode, words or phrases entered in English will be translated into Spanish. In the dictionary view, English words will be displayed in the word list.\n\n\nTo change to Spanish to English translation mode, tap this icon. In this mode, Spanish woords or phrases that are entered will be translated into English. Likewise, the dictionary view will display a list of Spanish words.\n\n\nTap this button to start AMIGOís flash card vocabulary practice.\n\n\nTo start a scramble puzzle, tap this button.\n\n\nTo set various options for AMIGO, tap this button.\n\n\nThe custom dictionary allows you to add words to AMIGOís main dictionaries. The custom dictionary is always searched before the standard dictionary. Tap this button to access the custom dictionary view.\n\n\nTap this button to learn about AMIGO and ACCSYS Corporation.\n\n\nTap this button to activate on board help for AMIGOís main view.\n\n\nClick on an icon above to go to information about the view or icon.",
+   "chars": 1285
+  },
+  {
+   "file": "docs/index.html",
+   "kind": "html",
+   "text": "AMIGO\n\n\nfor the Newton Messagepad\n\n\n120, 130, 2000, & 2100\n\n\nA Userís Manual for Version 2.0\n\n\nA product brought to you by the friendly software-smithys at:\n\n\nACCSYS Corporation\n\nIntroduction\n\nACCSYS\n\nMain View\n\n\nDictionary View\n\n\nCustom Dictionary\n\n\nIndex\n\n\nLearning Views\n\n\nCopyright (C) ACCSYS Corporation 1994-1998. All rights reserved.",
+   "chars": 340
+  },
+  {
+   "file": "docs/html/accsys.html",
+   "kind": "html",
+   "text": "AMIGO Userís Guide for AMIGO Version 2.0\n\n\nFounded in 1989, ACCSYS Corporation was created to\n\n\naddress special needs of corporations needing specialized expertise in advanced technology. At the time ACCSYS was founded, we assisted the business community with projects involving technologies like expert systems, natural language processing, and computer-based intelligent testing. Our mission is to provide assistance to businesses needing expertise in non-mainstream applications and technologies. Our markets, unlike the markets of most major and similar consulting concerns is to provide expertise in so-called orphan or early-emergent technologies. Our approach is to solicit and address client problems in the context of known technologies, making the best recommendation for the client. AMIGO is an example of ACCSYS Corporationís specialized knowledge in the area of language processing by computer.",
+   "chars": 907
+  },
+  {
+   "file": "docs/html/clearing_the_cache.html",
+   "kind": "html",
+   "text": "AMIGO Userís Guide for AMIGO Version 2.0\n\n\nMain View 6\n\n\nYou can clear the cache anytime you wish.\n\n\nThe ìx-edî diamond below the cache display diamond is used to clear the contents of the translation cache. When you want to erase all of the entries in the translation cache, simply tap on the ìx-edî diamond, and the contents of the cache will be cleared.",
+   "chars": 356
+  },
+  {
+   "file": "docs/html/custom_dictionary_2.html",
+   "kind": "html",
+   "text": "AMIGO Userís Guide for AMIGO Version 2.0\n\n\nCustom Dictionary View 2",
+   "chars": 67
+  },
+  {
+   "file": "docs/html/custom_dictionary_4.html",
+   "kind": "html",
+   "text": "AMIGO Userís Guide for AMIGO Version 2.0\n\n\nCustom Dictionary View 4\n\n\nCustom Dictionary View Input-Display Fields\n\n\nTwo fields are provided in the custom dictionary view. Each entry added to the custom dictionary consists of two parts. One of these is the English word or phrase and the other is the Spanish word or phrase.\n\n\nThe two fields serve two purposes. One is entry and the other is display. When a new entry is added to the custom dictionary, it is written in these fields. When the contents of the custom dictionary are view, the entrys are displayed in these fields also.",
+   "chars": 582
+  },
+  {
+   "file": "docs/html/custom_dictionary_5.html",
+   "kind": "html",
+   "text": "AMIGO Userís Guide for AMIGO Version 2.0\n\n\nCustom Dictionary View 5\n\n\nCustom Dictionary Buttons\n\n\nThe Add button is used to add an entry to the custom dictionary. After words have been entered into the English and Spanish fields, pressing the add button will store them in the custom dictionary.\n\n\nThe Delete button will remove the entry currently displayed in the English and Spanish fields from the custom dictionary. Once the entry is deleted from the custom dictionary, it can only be restored by re-entering it.\n\n\nYou can change the currently displayed entry, and save the modified entry in the custom dictionary by tapping the Edit button. Tapping the Edit button causes the current contents of the English and Spanish fields to replace the contents of the corresponding entry in the custom dictionary store.\n\n\nThe entry currently displayed in the English and Spanish fields can be cleared by tapping the Clear button. Tapping the clear button does not affect the contents of the custom dictionary - only the display fields.\n\n\nIf for some reason, you want to remove all of the entries from the custom dictionary, tap the Clear All Entries button. Once tapped, all entries in the custom dictionary will be removed. They cannot be restored by any means other than re-entry.\n\n\nTap this button to display the current entry in the English and Spanish fields. Use this button after clearing the English and Spanish fields to display the current entry in the custom dictionary.",
+   "chars": 1476
+  },
+  {
+   "file": "docs/html/custom_dictionary_6.html",
+   "kind": "html",
+   "text": "AMIGO Userís Guide for AMIGO Version 2.0\n\n\nCustom Dictionary View 6\n\n\nScrolling\n\n\nThe scroll buttons are used to move up and down in the custom dictionary. By tapping the up button, the previous entry to the one displayed will be shown. Likewise, tapping the down button will cause the next entry in the custom dictionary to be displayed.\n\n\nCustom Dictionary Telltale\n\n\nThe custom dictionary telltale displays the number of the entry that is displayed in the English and Spanish fields, and the total number of fields in the custom dictionary. As you scroll up and down in the custom dictionary, and as you add and delete custom dictionary entries, the custom dictionary telltale will be updated appropriately.\n\n\nCustom Dictionary Navigation Buttons\n\n\nTap this button go to AMIGOís Main View.\n\n\nTap this button to go to view the contents of AMIGOís current dictionary.\n\n\nTap this button to activate help for AMIGOís custom dictionary. Tap a second time to deactivate help mode.",
+   "chars": 977
+  },
+  {
+   "file": "docs/html/custom_dictionary_view.html",
+   "kind": "html",
+   "text": "AMIGO Userís Guide for AMIGO Version 2.0\n\n\nAMIGOís full dictionary contains approximately 6000 words and phrases.\n\n\nThis represents a useful subset of English and Spanish vocabularies. You may encounter words and phrases that are not part of AMIGOís full dictionary. For this reason, AMIGO has the capability to create a custom dictionary. In AMIGOís custom dictionary you can enter words or phrases and their translations. These custom words and phrases are stored in AMIGOís custom dictionary memory and remain until they are explicity deleted. When you enter a word or phrase or the main view to be translated, the custom dictionary is consulted first. If the word or phrase is found in the custom dictionary, then the translation contained in the custom dictionary is used for the translation. The custom dictionary view is shown on the next page.",
+   "chars": 851
+  },
+  {
+   "file": "docs/html/custom_dictionary_view_3.html",
+   "kind": "html",
+   "text": "AMIGO Userís Guide for AMIGO Version 2.0\n\n\nCustom Dictionary View 3\n\n\nThe custom dictionary view consists of four parts. These are the word display and entry area.\n\n\nA series of buttons is provided to manipulate words in the custom dictionary.\n\n\nA telltale showing the number of entries and the current entry displayed.\n\n\nAnd a set of AMIGO navigation buttons.",
+   "chars": 360
+  },
+  {
+   "file": "docs/html/dictionary_navigation_buttons.html",
+   "kind": "html",
+   "text": "AMIGO Userís Guide for AMIGO Version 2.0\n\n\nDictionary View 7\n\n\nDictionary View Navigation Buttons\n\n\nTap this button to return to AMIGOís main view.\n\n\nTap this button to go to AMIGOís custom dictionary view.\n\n\nTap this button to activate AMIGOís context sensitive help for the Dictionary View.",
+   "chars": 292
+  },
+  {
+   "file": "docs/html/dictionary_view.html",
+   "kind": "html",
+   "text": "AMIGO Userís Guide for AMIGO Version 2.0\n\n\nThe dictionary view allows you to view the contents of AMIGOís dictionary.\n\n\nUnlike, the AMIGOís main view, where you can enter a word or a phrase and AMIGO will ìlook upî the word or the phrase, the dictionary view allows you to access the contents of the dictionary directly. Through this view you will be able to scroll through the contents of the dictionary, a page at a time, or you can move through the dictionary by letter. You can also move through the contents of the dictionary by entering a series of letters. As each letter is entered, the view into the dictionary will display word or words that begin with the letters that have been entered. The list of words displayed will be in the source language. Click below to see the dictionary view.",
+   "chars": 798
+  },
+  {
+   "file": "docs/html/dictionary_view_-_conjugate.html",
+   "kind": "text",
+   "text": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 3.2//EN\">\n\n<HTML>\n<HEAD>\n<TITLE>Dictionary View - Conjugate</TITLE>\n<META NAME=\"Author\" CONTENT=\"R. Kaplan\">\n<META NAME=\"Generator\" CONTENT=\"NetObjects Fusion 2.0 for Windows\">\n\n</HEAD>\n\n<BODY BGCOLOR=\"#FFFFFF\" LINK=\"#0000FF\" VLINK=\"#800080\" TEXT=\"#000000\">\n</BODY>\n</HTML>",
+   "chars": 313
+  },
+  {
+   "file": "docs/html/dictionary_view_-_icons.html",
+   "kind": "text",
+   "text": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 3.2//EN\">\n\n<HTML>\n<HEAD>\n<TITLE>Dictionary View - Icons</TITLE>\n<META NAME=\"Author\" CONTENT=\"R. Kaplan\">\n<META NAME=\"Generator\" CONTENT=\"NetObjects Fusion 2.0 for Windows\">\n\n</HEAD>\n\n<BODY BGCOLOR=\"#FFFFFF\" LINK=\"#0000FF\" VLINK=\"#800080\" TEXT=\"#000000\">\n</BODY>\n</HTML>",
+   "chars": 309
+  },
+  {
+   "file": "docs/html/dictionary_view_-_word_list.html",
+   "kind": "html",
+   "text": "AMIGO Userís Guide for AMIGO Version 2.0\n\n\nDictionary View 3\n\n\nThe dictionary view word list displays a portion of the current dictionary. The portion displayed in controlled by the alphabet buttons below the word list. As new letters are entered by tapping on the alphabet buttons, the portion of the list changes to display words beginning with the letters enterd.\n\n\nTapping this control moves the word list to the beginning of the list.\n\n\nTapping this control moves the word list up one page at a time.\n\n\nTapping this control moves the word list down one page at a time.\n\nTapping this control moves the word list to the end of the list..",
+   "chars": 640
+  },
+  {
+   "file": "docs/html/dictionary_view_-_word_list_2.html",
+   "kind": "html",
+   "text": "AMIGO Userís Guide for AMIGO Version 2.0\n\n\nDictionary View 4\n\n\nWhen a word is tapped in the word list, the translation of that word (or phrase) appears here.\n\n\nIf the word has a classification in the dictionary (noun, verb, etc), it is shown here.",
+   "chars": 247
+  },
+  {
+   "file": "docs/html/dictionary_view_2.html",
+   "kind": "html",
+   "text": "AMIGO Userís Guide for AMIGO Version 2.0\n\n\nDictionary View 2\n\n\nClick on the above to see an explanation of this view",
+   "chars": 116
+  },
+  {
+   "file": "docs/html/dictionary_view_alphabet.html",
+   "kind": "text",
+   "text": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 3.2//EN\">\n\n<HTML>\n<HEAD>\n<TITLE>Dictionary View Alphabet</TITLE>\n<META NAME=\"Author\" CONTENT=\"R. Kaplan\">\n<META NAME=\"Generator\" CONTENT=\"NetObjects Fusion 2.0 for Windows\">\n\n</HEAD>\n\n<BODY BGCOLOR=\"#FFFFFF\" LINK=\"#0000FF\" VLINK=\"#800080\" TEXT=\"#000000\">\n</BODY>\n</HTML>",
+   "chars": 310
+  },
+  {
+   "file": "docs/html/dictionary_view_clear-backspace.html",
+   "kind": "html",
+   "text": "AMIGO Userís Guide for AMIGO Version 2.0\n\n\nDictionary View 5\n\n\nAs you tap letters to examine the contents of the dictionary, you may want to backup or clear the entire entry.\n\n\nThe backspace button is used to delete the last character that was tapped. When you tap this button, the last letter entered is removed, and the dictionary list is updated so that the first entry displayed in the list is a word whose initial letters match the letters now appearing in the lookup word area.\n\n\nThe clear button is used to completely delete the entry in the lookup word area. When this button is tapped, the entry is deleted, and the dictionary list is updated so that the first word or phrase is displayed in the list.",
+   "chars": 710
+  },
+  {
+   "file": "docs/html/dictionary_view_conjugation.html",
+   "kind": "html",
+   "text": "AMIGO Userís Guide for AMIGO Version 2.0\n\n\nDictionary View 6\n\n\nVerb Conjugation\n\n\nWhen a verb is entered as indicated by the POS display, you can request a conjugation for the verb by tapping the conjugate button below the dictionary view keyboard.\n\n\nSeveral hundred of the verbs in AMIGOís dictionary have conjugation information in the dictionary. If this is the case, the present tense verb conjugation will be displayed.",
+   "chars": 424
+  },
+  {
+   "file": "docs/html/dictionary_view_keyboard.html",
+   "kind": "html",
+   "text": "AMIGO Userís Guide for AMIGO Version 2.0\n\n\nDictionary View 4\n\n\nEntering Words using the Dictionary Viewís Keyboard\n\n\nOne way to view the contents of the dictionary is to scroll up and down in the word list. This could get tedious if you are looking for a specific word in a dictionary of 6000 entries. For this reason the letter buttons are provided.\n\n\nThe keyboard is used to enter letters in the lookup word area. As letters are tapped, they will appear in this area.\n\n\nAs letters are entered by tapping on the keyboard the dictionary word list is advanced to the first word having the entered letters as the words prefix. By using the keyboard it is possible to locate words in the dictionary fairly quickly.",
+   "chars": 711
+  },
+  {
+   "file": "docs/html/flash_card_3.html",
+   "kind": "html",
+   "text": "AMIGO Userís Guide for AMIGO Version 2.0\n\n\nFlash Cards 3\n\n\nIn the flash view, the ìflash wordî is shown before the list of translations. In the case above, the flash word is ìbasil.î The list of words or phrases that follow the flash word are those that might be the translation of the flash word. To choose a translation, tap on the word or phrase in the list which is the translation of the flash word.\n\n\n   When you tap on a word in the list, AMIGO will check to see if the selected word is the translation of the flash word. AMIGO will update the score according to whether the selected word is correct or incorrect.",
+   "chars": 620
+  },
+  {
+   "file": "docs/html/flash_card_4.html",
+   "kind": "html",
+   "text": "AMIGO Userís Guide for AMIGO Version 2.0\n\n\nFlash Cards 4\n\n\nWhen you tap on a word to select it, AMIGO will let you know if your selection is correct or incorrect.\n\n\nIf correct, the score correct (first score) will be incremented and the total number of words (second score) will also be incremented.\n\n\nIf wrong, the correct answer will be highlighted in the list, and the total number of words (second score) will be incremented.",
+   "chars": 429
+  },
+  {
+   "file": "docs/html/flash_card_5.html",
+   "kind": "html",
+   "text": "AMIGO Userís Guide for AMIGO Version 2.0\n\n\nFlash Cards 5\n\n\nFlash View Controls\n\n\nTap this icon to use the Flash Card on board help\n\n\nTap this button to clear the score and the number of words displayed\n\n\nTap this button to advanced to the next flash card (next word)\n\n\nCheck this box if after each guess you want the flash card to automatically advanced to the next flash card word after indicating whether the guess was correct or incorrect",
+   "chars": 441
+  },
+  {
+   "file": "docs/html/flash_cards.html",
+   "kind": "html",
+   "text": "AMIGO Userís Guide for AMIGO Version 2.0\n\n\nFlash Cards 1\n\n\nAMIGOís Flash Cards uses AMIGOís dictionary to allow you to practice your vocabulary. Like typical flash cards, AMIGO presents a word to translate. Unlike typical flash cards, you are given a list of five possible translations. When a translation from the list is selected, you will be shown whether the selection is correct or incorrect. If your selection is incorrect, the correct selection is shown, and then you can proceed to another flash card.\n\n\n   AMIGOís flash cards can be used with any of its dictionaries and also in either of its translation modes. For example, if it is used in English to Spanish mode, then a flash card word will be presented in English, and the possible translations will be in Spanish.\n\n\n   The next page depicts the flash card view.",
+   "chars": 826
+  },
+  {
+   "file": "docs/html/flash_cards_2.html",
+   "kind": "html",
+   "text": "AMIGO Userís Guide for AMIGO Version 2.0\n\n\nFlash Cards 2\n\n\nClick on this diagram to learn about its features and how to use them.",
+   "chars": 129
+  },
+  {
+   "file": "docs/html/help.html",
+   "kind": "html",
+   "text": "AMIGO Userís Guide for AMIGO Version 2.0\n\n\nHelp 1\n\n\nWhen you tap on the Help icon, the view will be placed in help mode.In this mode, when you tap anywhere on the view, help is provided for where you tapped. Help mode remains activated until you tap the help button again.",
+   "chars": 272
+  },
+  {
+   "file": "docs/html/help_2.html",
+   "kind": "html",
+   "text": "AMIGO Userís Guide for AMIGO Version 2.0\n\n\nHelp 2\n\n\nIn help mode, the View Dictionary button is tapped.\n\n\nIn help mode, a help window appears as shown. This window contains help about the view dictionary button.",
+   "chars": 211
+  },
+  {
+   "file": "docs/html/index.html",
+   "kind": "html",
+   "text": "AMIGO Userís Guide for AMIGO Version 2.0\n\n\nINDEX 1\n\n\nInstalling AMIGO",
+   "chars": 69
+  },
+  {
+   "file": "docs/html/index_2.html",
+   "kind": "html",
+   "text": "AMIGO Userís Guide for AMIGO Version 2.0\n\n\nINDEX 2",
+   "chars": 50
+  },
+  {
+   "file": "docs/html/index_3.html",
+   "kind": "html",
+   "text": "AMIGO Userís Guide for AMIGO Version 2.0\n\n\nINDEX 3",
+   "chars": 50
+  },
+  {
+   "file": "docs/html/index_4.html",
+   "kind": "html",
+   "text": "AMIGO Userís Guide for AMIGO Version 2.0\n\n\nINDEX 4",
+   "chars": 50
+  },
+  {
+   "file": "docs/html/installation.html",
+   "kind": "html",
+   "text": "AMIGO Userís Guide for AMIGO Version 2.0\n\n\nInstalling AMIGO\n\n\nThe AMIGO Installation disk contains two folders. One of these is the ìSoftwareî folder and the other is the ìDocumentationî folder. The software folder contains the packages that need to be installed for AMIGO to function properly. There are 4 files that need to be installed. These are:\n\n\namigo.pkg\n\n\nall-lex.pkg\n\n\nm-lex.pkg\n\n\nc-lex.pkg\n\n\nThe package files contain the following:\n\n\namigo.pkg\n\n\nThis package contains the AMIGO program\n\n\nall-lex.pkg\n\nm-lex.pkg\n\nc-lex.pkg\n\n\nThis package contains AMIGOís full dictionary\n\n\nThis package contains AMIGOís medical dictionary\n\n\nThis package contains AMIGOís computer dictionary\n\n\nInstall these files using the package installer or the Newton Connection Utility.",
+   "chars": 768
+  },
+  {
+   "file": "docs/html/large_translation_view.html",
+   "kind": "html",
+   "text": "AMIGO Userís Guide for AMIGO Version 2.0\n\n\nMain View 7\n\nMore Space for Translations\n\n\nSometimes the phrase or sentence you want to translate will not fit in the space provided in the main view. Sometimes the translated phrase will be too long to be displayed completely on the main view. When this occurs you can tap on the large translation view button.\n\n\nWhen you tap this icon (you can tap it above), a new view appears. The new view contains a larger area for the entry of a phrase to translate, and a larger view for the area in which a translation will appear. You can translate directly from this view, or you can look at a translation created from the main view on the large translation view.",
+   "chars": 700
+  },
+  {
+   "file": "docs/html/large_translation_view_2.html",
+   "kind": "html",
+   "text": "AMIGO Userís Guide for AMIGO Version 2.0\n\n\nMain View 8\n\n\nThe Large Translation View",
+   "chars": 83
+  },
+  {
+   "file": "docs/html/learning_views.html",
+   "kind": "html",
+   "text": "AMIGO Userís Guide for AMIGO Version 2.0\n\n\nThe learning views are unique to AMIGO. No other program like\n\n\nAMIGO offers the capability to behave as a learning tool. These capabilities are a way to leverage the contents of AMIGOís dictionary both as a reference tool and a learning tool. AMIGO Version 2.0 has two learning views. They are:\n\n\nFlash Cards - In this view you can practice your vocabulary. Flash Cards operates very much like traditional flash cards. In this view you are presented with a word, and you must select its correct translation.\n\n\nWord Scramble - This view is a challenging way to practice your vobcabulary. AMIGO uses its dictionary to produce a word scramble puzzle in which a selected list of words are hidden in a puzzle.",
+   "chars": 748
+  },
+  {
+   "file": "docs/html/main_view.html",
+   "kind": "html",
+   "text": "AMIGO Userís Guide for AMIGO Version 2.0\n\n\nWhen AMIGO is started by tapping the AMIGO icon in the Extras Drawer,\n\n\nthe first view that is displayed is AMIGOís Main View. You can see a depiction of the Main View by clicking on the right arrow below. AMIGOís Main view allows you to access all of the things that AMIGO can do. From the main view, you will be able to:\n\n\n\t•\tEnter a word or phrase to be translated\n\t•\tSelect the translation mode\n\t•\tLook at the contents of the dictionary\n\t•\tLook at, and modify the contents of the custom dictionary\n\t•\tStart the flash cards or scramble puzzle\n\t•\tSelect AMIGOís dictionary\n\t•\tAccess AMIGOís online help",
+   "chars": 647
+  },
+  {
+   "file": "docs/html/main_view_keyboard.html",
+   "kind": "html",
+   "text": "AMIGO Userís Guide for AMIGO Version 2.0\n\n\nMain View 10\n\n\nMain View Keyboard\n\n\nLarge Translation View Keyboard\n\n\nThe small keyboard icon, appearing on the main view, when tapped, opens Newtonís keyboard. If you prefer using the keyboard to enter words and phrases to be translated, tap on the keybaord icon. At any time, you can close the keyboard and return to writing directly into the translation field.\nA keyboard button also appears on the large translation view and has the same purpose.",
+   "chars": 493
+  },
+  {
+   "file": "docs/html/main_view_navigation.html",
+   "kind": "html",
+   "text": "AMIGO Userís Guide for AMIGO Version 2.0\n\n\nMain View 9\n\n\nGetting Around AMIGO\n\n\nFrom the main view of AMIGO, it is possible to navigate to other parts of the application. As you know, the main view is used to enter phrases and to have AMIGO look for them in its dictionary and display a word-based or phrase-based translation. It also possible to look at the contents of AMIGOís dictionary directly. This is accomplished through the dictionary view. Likewise, the custom dictionary view gives you access to any words or phrases you add to this dictionary.\n\n\nThe lower part of the main view is shown above. Click on any of the icons to go to an explanation of their purpose.",
+   "chars": 673
+  },
+  {
+   "file": "docs/html/main_view_pg._3.html",
+   "kind": "html",
+   "text": "AMIGO Userís Guide for AMIGO Version 2.0\n\n\nMain View 3\n\n\nEntering a word or phrase to be translated.\n\n\nThe space provided (labeled in the above depiction ìEnglishî), is used to enter a word or phrase to be translated. The label ìEnglishî is the from-language. The label ìSpanishî is the to-language. Once a word or phrase is translated it will appear in the space below the label ìSpanishî\n\t•\tTo have a word or phrase translated once it is entered, tap the ìTranslateî button.\n\t•\tTo clear the entry, tap the ìClearî button.",
+   "chars": 523
+  },
+  {
+   "file": "docs/html/main_view_pg_2.html",
+   "kind": "html",
+   "text": "AMIGO Userís Guide for AMIGO Version 2.0\n\n\nMain View 2\n\n\nClick on the element of the Main View for a description of that element.",
+   "chars": 129
+  },
+  {
+   "file": "docs/html/main_view_pg_4.html",
+   "kind": "html",
+   "text": "AMIGO Userís Guide for AMIGO Version 2.0\n\n\nMain View 4\n\n\nAMIGO remembers the phrases you entered.\n\n\nThe Translation Cache\nWhen you enter a word or a phrase to be translated, AMIGO saves the word or phrase in a special place in its memory called a cache. In fact, AMIGO remembers the last 10 words or phrases you entered. You can access the translation cache by tapping the diamond to the left of the word/phrase input area.\n\n\nTap on the diamond in the depiction above to see what the cache looks like when it is displayed. Note: You will have to translate one or more phrases to see a cache.",
+   "chars": 591
+  },
+  {
+   "file": "docs/html/options_2.html",
+   "kind": "html",
+   "text": "AMIGO Userís Guide for AMIGO Version 2.0\n\n\nOptions View 2\n\n\nSelecting the dictionary you want to use.\n\n\nAMIGOís dictionaries have been seperated into three seperate and diffierent dictionaries. The ìmainî dictionary,\n\n\ncontains all of the words and phrases available to AMIGO. A second dictionary contains only words that are classified as ìmedical,î and the third dictionary contains only words and phrases that are relevant to computers and computer systems. The dictionaries have been seperated for convenience and speed. The medical and computer dictionaries are significantly smaller than the complete dictionary. You can select a dictionary by simply tapping on the appropriate dictionary button in the options view.\n\n\nTap this button to select the full dictionary.\n\n\nTap this button to select the medical dictionary ONLY.\n\n\nTap this button to select the computer dictionary ONLY",
+   "chars": 885
+  },
+  {
+   "file": "docs/html/options_3.html",
+   "kind": "html",
+   "text": "AMIGO Userís Guide for AMIGO Version 2.0\n\n\nOptions View 3\n\n\nSetting options for the scramble puzzle.\n\n\nThe scramble puzzle is a way that you can practice your vocabulary. When a scramble puzzle is created, words in the target language are hidden in a table of letters. Your challenge is to locate the words in the table. Hints are given in the source\n\n\nlanguage.\n\n\n   You have control over the words that are used in the puzzle. You can control the words used in the puzzle in two ways. You can select the maximum number of letters used in each word in the puzzle and you can avoid any special words - no medical or computer terms used in the puzzle. Your option for the maximum length of words is 4, 5, 8, 10, or an unlimited number of letters. Tap on the desired number of letters in the words used in the scramble puzzle. Tap the ìNo Special Wordsî box to limit the use of special words in the puzzle.",
+   "chars": 904
+  },
+  {
+   "file": "docs/html/options_4.html",
+   "kind": "html",
+   "text": "AMIGO Userís Guide for AMIGO Version 2.0\n\n\nOptions View 4\n\n\nControlling the search process.\n\n\nWhen a word or phrase is entered, AMIGO searches its dictionaries looking for a match to a word or words of the\n\nentered words of\n\nAMIGO uses\n\n\nsource language.\n\n\nheuristics to control\n\n\nhow AMIGO searches for a word or a phrase. For example, when searching for a word or words, AMIGO attempts to first find the longest phrase that matches the source phrase.\n\n\n   Consider the words walk, walked, and walking. Each of these words shares the same root word - walk. Now, in AMIGOís standard searching mode, if you enter the word ìwalkingî as the source word, then chances are it will not be in the dictionary. But, the word ìwalkî is in the dictionary. By checking the ìSearch by prefix alsoî option in the options box, AMIGO will, as a last resort, try to match the prefix of a word with an entry in a dictionary. In this case, if the word ìwalkingî is entered, and if the word ìwalkî is in the dictionary, a prefix match will occur, and walking will be translated as ìwalk.î",
+   "chars": 1068
+  },
+  {
+   "file": "docs/html/options_view.html",
+   "kind": "html",
+   "text": "AMIGO Userís Guide for AMIGO Version 2.0\n\n\nOptions View\n\n\nThe Options View is used to set various options for the AMIGO program. Specifically, it is possible to select the dictionary used, the type of search to be performed, and options for the scramble puzzle. Click on the view above to learn more about the various AMIGO options that you can set.",
+   "chars": 349
+  },
+  {
+   "file": "docs/html/scramble_2.html",
+   "kind": "html",
+   "text": "AMIGO Userís Guide for AMIGO Version 2.0\n\n\nWord Scramble Puzzle 2\n\n\nAs you can see, the words in the puzzle can be placed in any direction. They can overlap or use letters from one another.\n\n\nThe scramble puzzle in AMIGO offers a slight twist on this basic puzzle. The puzzles produced by AMIGO are in two languages. The word list is in one of the languages and the puzzle will contain words in the other language. So, for example, the list of words may be in English, and the embedded words will be in Spanish.\n\n\nClick on the right arrow to look at the Scramble Puzzle view.",
+   "chars": 575
+  },
+  {
+   "file": "docs/html/scramble_3.html",
+   "kind": "html",
+   "text": "AMIGO Userís Guide for AMIGO Version 2.0\n\n\nWord Scramble Puzzle 3",
+   "chars": 65
+  },
+  {
+   "file": "docs/html/scramble_4.html",
+   "kind": "html",
+   "text": "AMIGO Userís Guide for AMIGO Version 2.0\n\n\nWord Scramble Puzzle 4\n\n\nThe scramble puzzle consists of the puzzle table and several controls.\n\n\nEach and every time you play the scramble puzzle, a new puzzle table will be displayed. Within the table will be the translationsof the words in the word list below the puzzle. To select a letter that you believe is part of a word, tap the letter.\n\n\nTo de-select a letter that was selected, tap on it again.\n\n\nTo locate a word in the table, all letters in the word must be selected. When all letters in a word are selected, the word will be checked-off in the word list.Once a word is found, the letters in the word cannot be de-selected.",
+   "chars": 679
+  },
+  {
+   "file": "docs/html/scramble_5.html",
+   "kind": "html",
+   "text": "AMIGO Userís Guide for AMIGO Version 2.0\n\n\nWord Scramble Puzzle 5\n\n\nAs you locate words in the word list, a check mark will be automatically placed in the check boxes next to the word.\n\n\nThe three scramble puzzle buttons are shown to the left. They are used to produce a new puzzle, to show the solution to the puzzle, and\n\n\nto clear selected cells in the puzzle.\n\n\nA new puzzle can be generated when the new button is tapped. The new puzzle will be generated according to the settings in the Options View.\n\n\nTo see the solution to the puzzle, tap the SHOW button.\n\n\nThe CLEAR button de-selects any selected letters that are not part of identified words.",
+   "chars": 654
+  },
+  {
+   "file": "docs/html/scramble_puzzle.html",
+   "kind": "html",
+   "text": "AMIGO Userís Guide for AMIGO Version 2.0\n\n\nWord Scramble Puzzle 1\n\n\nThe second vocabulary learning tool is the word scramble puzzle. In a word scramble puzzle, words are embedded into a table of letters. A list of words are given and the object of the puzzle is to locate each of the words in the list in the table. The difficulty is that the words in the table can be in any direction - up, down, backwards, forwards, and diagonal. For example, consider the small scramble puzzle shown below.\n\n\nRain\n\n\nRun\n\n\nSnap\n\n\nFish\n\n\nOn the left is an example of a scramble puzzle. There are four words embedded into this puzzle. See if you locate the words. The four words are shown below the puzzle.\n\n\nClick on the puzzle to see the solution to the puzzle.\n\n\nClick on the arrow to see the scramble puzzle view.",
+   "chars": 801
+  },
+  {
+   "file": "docs/html/translation_cache_example.html",
+   "kind": "html",
+   "text": "AMIGO Userís Guide for AMIGO Version 2.0\n\n\nMain View 5\n\n\nThe translation cache contains up to 10 of the last words or phrases entered.\n\n\nIn the depiction below, the cache was exposed by tapping on the diamond. Tapping on the diamond is AMIGOís way of knowing you want the cache displayed. If the cache is empy, nothing will be displayed.\n\n\nAs you can see, the cache holds a list of entries. Tapping on one of these entries rapidly displays the translation of the entry. Since it is held in the cache, it is immediately displayed. The cache display disappears when the translation is displayed.",
+   "chars": 593
+  },
+  {
+   "file": "docs/assets/applets/sitemapper.html",
+   "kind": "text",
+   "text": "<HTML>\n  <HEAD>\n<BODY BGCOLOR=#ffffff onload=\"if(navigator.userAgent.substring(0,9) == 'Mozilla/3'){focus()}\">\n   <TITLE> SiteMapper </TITLE>\n\n  </HEAD>\n\n  <BODY>\n<script language=\"JavaScript\">\n<!--\ndocument.write('<APPLET CODE=\"Sitemapper.class\" CODEBASE=\"file:///C:/NETOBJECTS FUSION 2.0/Components/Sitemapper/\" ARCHIVE=Sitemapper.zip WIDTH=350 HEIGHT=300>');\n//-->\n</script>\n\n<param name=\"cabbase\" value=\"Sitemapper.cab\">\n<param name=\"source_file\" value=\"Home%./index.html*#Introduction%./html/introduction.html*##Introduction Pg. 2%./html/introduction_pg._2.html*##Introduction Pg. 3%./html/introduction_pg._3.html*#ACCSYS%./html/accsys.html*#Installation%./html/installation.html*#Main View%./html/main_view.html*##Main View Pg 2%./html/main_view_pg_2.html*###Main View Pg. 3%./html/main_view_pg._3.html*###Main View Pg 4%./html/main_view_pg_4.html*####Translation Cache Example%./html/translation_cache_example.html*####Clearing the Cache%./html/clearing_the_cache.html*###Large Translation View%./html/large_translation_view.html*####Large Translation View 2%./html/large_translation_view_2.html*###Main View Navigation%./html/main_view_navigation.html*####Main View Icon Descriptions%./html/main_view_icon_descriptions.html*###Main View Keyboard%./html/main_view_keyboard.html*###Help%./html/help.html*####Help 2%./html/help_2.html*#Options View%./html/options_view.html*##Options 2%./html/options_2.html*##Options 3%./html/options_3.html*##Options 4%./html/options_4.html*#Dictionary View%./html/dictionary_view.html*##Dictionary View 2%./html/dictionary_view_2.html*###Dictionary View - Word List%./html/dictionary_view_-_word_list.html*####Dictionary View - Word List 2%./html/dictionary_view_-_word_list_2.html*###Dictionary View Keyboard%./html/dictionary_view_keyboard.html*####Dictionary View Clear-Backspace%./html/dictionary_view_clear-backspace.html*###Dictionary View Conjugation%./html/dictionary_view_conjugation.html*###Dictionary Navigation Buttons%./html/dictionary_navigation_buttons.html*#Custom Dictionary View%./html/custom_dictionary_view.html*##Custom Dictionary 2%./html/custom_dictionary_2.html*###Custom Dictionary View 3%./html/custom_dictionary_view_3.html*###Custom Dictionary 4%./html/custom_dictionary_4.html*###Custom Dictionary 5%./html/custom_dictionary_5.html*###Custom Dictionary 6%./html/custom_dictionary_6.html*#Learning Views%./html/learning_views.html*##Flash Cards%./html/flash_cards.html*###Flash Cards 2%./html/flash_cards_2.html*###Flash Card 3%./html/flash_card_3.html*###Flash Card 4%./html/flash_card_4.html*###Flash Card 5%./html/flash_card_5.html*##Scramble Puzzle%./html/scramble_puzzle.html*###Scramble 2%./html/scramble_2.html*###Scramble 3%./html/scramble_3.html*###Scramble 4%./html/scramble_4.html*###Scramble 5%./html/scramble_5.html*#Index%./html/index.html*##Index 2%./html/index_2.html*###Index 3%./html/index_3.html*####Index 4%./html/index_4.html*\">\n</APPLET>\n</BODY>\n</HTML>",
+   "chars": 2944
+  }
+ ],
+ "images": [
+  {
+   "file": "docs/assets/PlainBanner.gif",
+   "src": "media/5044f9a5b74c/PlainBanner.gif"
+  },
+  {
+   "file": "docs/assets/PlainButtonOn.gif",
+   "src": "media/6ce78f1aceba/PlainButtonOn.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_14da35c0.gif",
+   "src": "media/881adcc70a78/img_14da35c0.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_38d35c4.gif",
+   "src": "media/e98d0877a2de/img_38d35c4.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_4b460825.gif",
+   "src": "media/374ceaa7540c/img_4b460825.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_4b74c786.gif",
+   "src": "media/3fdde242e299/img_4b74c786.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_4d6c3660.gif",
+   "src": "media/36ea6ffa49e3/img_4d6c3660.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_55d205a0.gif",
+   "src": "media/c44b7f173ef2/img_55d205a0.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_7167200.gif",
+   "src": "media/e98d0877a2de/img_7167200.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_8d00640.gif",
+   "src": "media/3536a9c9b917/img_8d00640.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_ac6f7a1.gif",
+   "src": "media/3d5d7544c975/img_ac6f7a1.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_ac6fac2.gif",
+   "src": "media/c44b7f173ef2/img_ac6fac2.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_b0d3523.gif",
+   "src": "media/28226d9fe5bc/img_b0d3523.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_cdef840.gif",
+   "src": "media/e98d0877a2de/img_cdef840.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_d39e621.gif",
+   "src": "media/e98d0877a2de/img_d39e621.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_d3a64e2.gif",
+   "src": "media/374ceaa7540c/img_d3a64e2.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_d3a6803.gif",
+   "src": "media/08ce0bf4d81e/img_d3a6803.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_d3a6ee4.gif",
+   "src": "media/64822cbb9233/img_d3a6ee4.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_d3a72a5.gif",
+   "src": "media/88d3e2b0a852/img_d3a72a5.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_d542d06.gif",
+   "src": "media/e98d0877a2de/img_d542d06.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_d920787.gif",
+   "src": "media/e98d0877a2de/img_d920787.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_d921188.gif",
+   "src": "media/009e1aa685f9/img_d921188.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_d922309.gif",
+   "src": "media/c44b7f173ef2/img_d922309.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_d92262a.gif",
+   "src": "media/d25e720e4a20/img_d92262a.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_dbaadab.gif",
+   "src": "media/e98d0877a2de/img_dbaadab.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_e28db8c.gif",
+   "src": "media/e98d0877a2de/img_e28db8c.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_e28facd.gif",
+   "src": "media/108d155cda4d/img_e28facd.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_e29032e.gif",
+   "src": "media/64822cbb9233/img_e29032e.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_e653caf.gif",
+   "src": "media/e98d0877a2de/img_e653caf.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_e659c210.gif",
+   "src": "media/60c77829ecb9/img_e659c210.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_e659fe11.gif",
+   "src": "media/89234fb40d9d/img_e659fe11.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_e675ae0.gif",
+   "src": "media/e98d0877a2de/img_e675ae0.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_e6a3521.gif",
+   "src": "media/36ea6ffa49e3/img_e6a3521.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_e6a7162.gif",
+   "src": "media/26bc67b01b7f/img_e6a7162.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_e7594012.gif",
+   "src": "media/e98d0877a2de/img_e7594012.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_e760f013.gif",
+   "src": "media/27eda6321101/img_e760f013.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_e8672a14.gif",
+   "src": "media/e98d0877a2de/img_e8672a14.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_e867d415.gif",
+   "src": "media/009e1aa685f9/img_e867d415.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_eb377a16.gif",
+   "src": "media/e98d0877a2de/img_eb377a16.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_ef95d617.gif",
+   "src": "media/e98d0877a2de/img_ef95d617.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_f0ee4e18.gif",
+   "src": "media/e98d0877a2de/img_f0ee4e18.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_f2cd3619.gif",
+   "src": "media/e98d0877a2de/img_f2cd3619.gif"
+  },
+  {
+   "file": "docs/assets/images/ACCSYS_72%.gif",
+   "src": "media/8ea514e5c4fc/ACCSYS_72_.gif"
+  },
+  {
+   "file": "docs/assets/images/ACCSYS_button.gif",
+   "src": "media/d3b9518ebf08/ACCSYS_button.gif"
+  },
+  {
+   "file": "docs/assets/images/AMIGO_Cache_Access.gif",
+   "src": "media/3db34bb76240/AMIGO_Cache_Access.gif"
+  },
+  {
+   "file": "docs/assets/images/AMIGO_Clear_Cache.gif",
+   "src": "media/61fe70d960f1/AMIGO_Clear_Cache.gif"
+  },
+  {
+   "file": "docs/assets/images/AMIGO_Dictionary_View.gif",
+   "src": "media/687afd8ca2bf/AMIGO_Dictionary_View.gif"
+  },
+  {
+   "file": "docs/assets/images/AMIGO_Main_Input_Version_2.gif",
+   "src": "media/922fcebff67e/AMIGO_Main_Input_Version_2.gif"
+  },
+  {
+   "file": "docs/assets/images/AMIGO_Main_View_Input_Version_2.gif",
+   "src": "media/922fcebff67e/AMIGO_Main_View_Input_Version_2.gif"
+  },
+  {
+   "file": "docs/assets/images/AMIGO_Options_View.gif",
+   "src": "media/be22d731f86d/AMIGO_Options_View.gif"
+  },
+  {
+   "file": "docs/assets/images/AMIGO_hands_button.gif",
+   "src": "media/e629cc44152a/AMIGO_hands_button.gif"
+  },
+  {
+   "file": "docs/assets/images/AMIGO_help_button.gif",
+   "src": "media/01b7052f5f0f/AMIGO_help_button.gif"
+  },
+  {
+   "file": "docs/assets/images/AMIGO_main_navigation_icons.gif",
+   "src": "media/8c0ac7c3a9f2/AMIGO_main_navigation_icons.gif"
+  },
+  {
+   "file": "docs/assets/images/All_Words_Button.gif",
+   "src": "media/3019988bdfe6/All_Words_Button.gif"
+  },
+  {
+   "file": "docs/assets/images/Amigo_Cache_Example.gif",
+   "src": "media/0886eb28de3b/Amigo_Cache_Example.gif"
+  },
+  {
+   "file": "docs/assets/images/Amigo_Custom_Dictionary_View.gif",
+   "src": "media/38b3889b7a4d/Amigo_Custom_Dictionary_View.gif"
+  },
+  {
+   "file": "docs/assets/images/Amigo_Custom_Dictionary_View_Word_Display.gif",
+   "src": "media/1c1fb539c23d/Amigo_Custom_Dictionary_View_Word_Display.gif"
+  },
+  {
+   "file": "docs/assets/images/Amigo_Flash_View.gif",
+   "src": "media/b1849a175862/Amigo_Flash_View.gif"
+  },
+  {
+   "file": "docs/assets/images/Amigo_Help_Sample.gif",
+   "src": "media/1d6f163e3200/Amigo_Help_Sample.gif"
+  },
+  {
+   "file": "docs/assets/images/Amigo_Main_Version_2.0_Help_Mode.gif",
+   "src": "media/fedcb58de2a9/Amigo_Main_Version_2.0_Help_Mode.gif"
+  },
+  {
+   "file": "docs/assets/images/Amigo_Main_View_Version_2.gif",
+   "src": "media/751585f07806/Amigo_Main_View_Version_2.gif"
+  },
+  {
+   "file": "docs/assets/images/Amigo_Word_Scramble_Puzzle.gif",
+   "src": "media/e826a7c67195/Amigo_Word_Scramble_Puzzle.gif"
+  },
+  {
+   "file": "docs/assets/images/Brown_Left_Arrow.gif",
+   "src": "media/53ca80c48582/Brown_Left_Arrow.gif"
+  },
+  {
+   "file": "docs/assets/images/Brown_Right_Arrow.gif",
+   "src": "media/44f4712ddff3/Brown_Right_Arrow.gif"
+  },
+  {
+   "file": "docs/assets/images/Conjugation_View.gif",
+   "src": "media/f76eabe55049/Conjugation_View.gif"
+  },
+  {
+   "file": "docs/assets/images/Custom_Dictionary_Add_Button.gif",
+   "src": "media/773f711f3b5e/Custom_Dictionary_Add_Button.gif"
+  },
+  {
+   "file": "docs/assets/images/Custom_Dictionary_Clear.gif",
+   "src": "media/8492e22374bd/Custom_Dictionary_Clear.gif"
+  },
+  {
+   "file": "docs/assets/images/Custom_Dictionary_Clear_All_Entries_Button.gif",
+   "src": "media/7a743fd07d44/Custom_Dictionary_Clear_All_Entries_Button.gif"
+  },
+  {
+   "file": "docs/assets/images/Custom_Dictionary_Delete_Button.gif",
+   "src": "media/f011f5f149a5/Custom_Dictionary_Delete_Button.gif"
+  },
+  {
+   "file": "docs/assets/images/Custom_Dictionary_Edit_Button.gif",
+   "src": "media/ac5b201cf7fa/Custom_Dictionary_Edit_Button.gif"
+  },
+  {
+   "file": "docs/assets/images/Custom_Dictionary_Help_Button.gif",
+   "src": "media/01b7052f5f0f/Custom_Dictionary_Help_Button.gif"
+  },
+  {
+   "file": "docs/assets/images/Custom_Dictionary_Main_View_Button.gif",
+   "src": "media/c976d32e0ecd/Custom_Dictionary_Main_View_Button.gif"
+  },
+  {
+   "file": "docs/assets/images/Custom_Dictionary_Scroll_Buttons.gif",
+   "src": "media/9275dbca52be/Custom_Dictionary_Scroll_Buttons.gif"
+  },
+  {
+   "file": "docs/assets/images/Custom_Dictionary_Show_Button.gif",
+   "src": "media/b063a8de502c/Custom_Dictionary_Show_Button.gif"
+  },
+  {
+   "file": "docs/assets/images/Custom_Dictionary_View_Button.gif",
+   "src": "media/cacd93de5a4f/Custom_Dictionary_View_Button.gif"
+  },
+  {
+   "file": "docs/assets/images/Custom_Dictionary_View_Buttons.gif",
+   "src": "media/c9b1ba305bab/Custom_Dictionary_View_Buttons.gif"
+  },
+  {
+   "file": "docs/assets/images/Custom_Dictionary_View_Controls.gif",
+   "src": "media/dd6322090515/Custom_Dictionary_View_Controls.gif"
+  },
+  {
+   "file": "docs/assets/images/Custom_Dictionary_View_Dictionary.gif",
+   "src": "media/7c5143950ee6/Custom_Dictionary_View_Dictionary.gif"
+  },
+  {
+   "file": "docs/assets/images/Custom_Dictionary_View_Telltale.gif",
+   "src": "media/2851f8bc97e3/Custom_Dictionary_View_Telltale.gif"
+  },
+  {
+   "file": "docs/assets/images/Dictionary_Selection_Options.gif",
+   "src": "media/58d10fe1028a/Dictionary_Selection_Options.gif"
+  },
+  {
+   "file": "docs/assets/images/Dictionary_View_Backspace_Button.gif",
+   "src": "media/fa372cde6a89/Dictionary_View_Backspace_Button.gif"
+  },
+  {
+   "file": "docs/assets/images/Dictionary_View_Clear_Button.gif",
+   "src": "media/3131a86b09c5/Dictionary_View_Clear_Button.gif"
+  },
+  {
+   "file": "docs/assets/images/Dictionary_View_Custom_Dictionary_Button.gif",
+   "src": "media/ca4af9536511/Dictionary_View_Custom_Dictionary_Button.gif"
+  },
+  {
+   "file": "docs/assets/images/Dictionary_View_Icon.gif",
+   "src": "media/7c5143950ee6/Dictionary_View_Icon.gif"
+  },
+  {
+   "file": "docs/assets/images/Dictionary_View_Keybaord.gif",
+   "src": "media/05a12d571654/Dictionary_View_Keybaord.gif"
+  },
+  {
+   "file": "docs/assets/images/Dictionary_View_Keyboard.gif",
+   "src": "media/4bbd0ee140c6/Dictionary_View_Keyboard.gif"
+  },
+  {
+   "file": "docs/assets/images/Dictionary_View_Word_List.gif",
+   "src": "media/bc12232cfe8a/Dictionary_View_Word_List.gif"
+  },
+  {
+   "file": "docs/assets/images/Flash_View_Icon.gif",
+   "src": "media/ae6beb0af155/Flash_View_Icon.gif"
+  },
+  {
+   "file": "docs/assets/images/Flash_view_auto_advance_check_box.gif",
+   "src": "media/b27f6c96f677/Flash_view_auto_advance_check_box.gif"
+  },
+  {
+   "file": "docs/assets/images/Flash_view_clear_score_button.gif",
+   "src": "media/f636de303955/Flash_view_clear_score_button.gif"
+  },
+  {
+   "file": "docs/assets/images/Flash_view_controls.gif",
+   "src": "media/0880f31af7e0/Flash_view_controls.gif"
+  },
+  {
+   "file": "docs/assets/images/Flash_view_next_button.gif",
+   "src": "media/51a0e6b08d3d/Flash_view_next_button.gif"
+  },
+  {
+   "file": "docs/assets/images/Home_Button.gif",
+   "src": "media/51d656228af4/Home_Button.gif"
+  },
+  {
+   "file": "docs/assets/images/Installing_AMIGO.gif",
+   "src": "media/da7f3a668ce0/Installing_AMIGO.gif"
+  },
+  {
+   "file": "docs/assets/images/Introduction_Button.gif",
+   "src": "media/de20699ca0d0/Introduction_Button.gif"
+  },
+  {
+   "file": "docs/assets/images/Large_Translation_View.gif",
+   "src": "media/bebe87baa6b2/Large_Translation_View.gif"
+  },
+  {
+   "file": "docs/assets/images/Large_Translation_View_Icon.gif",
+   "src": "media/f64e26007466/Large_Translation_View_Icon.gif"
+  },
+  {
+   "file": "docs/assets/images/Learning_Views_Button.gif",
+   "src": "media/e14519626ef0/Learning_Views_Button.gif"
+  },
+  {
+   "file": "docs/assets/images/Main_View_Button.gif",
+   "src": "media/2c008657d8da/Main_View_Button.gif"
+  },
+  {
+   "file": "docs/assets/images/Main_View_Keyboard.gif",
+   "src": "media/c9d7cd26c0e8/Main_View_Keyboard.gif"
+  },
+  {
+   "file": "docs/assets/images/Return_to_Main_View_Button.gif",
+   "src": "media/c976d32e0ecd/Return_to_Main_View_Button.gif"
+  },
+  {
+   "file": "docs/assets/images/Scramble_Puzzle_Buttons.gif",
+   "src": "media/bd1b7019ec54/Scramble_Puzzle_Buttons.gif"
+  },
+  {
+   "file": "docs/assets/images/Scramble_Puzzle_Clear_Button.gif",
+   "src": "media/296d9fbc7a33/Scramble_Puzzle_Clear_Button.gif"
+  },
+  {
+   "file": "docs/assets/images/Scramble_Puzzle_New_Button.gif",
+   "src": "media/9061e18e16de/Scramble_Puzzle_New_Button.gif"
+  },
+  {
+   "file": "docs/assets/images/Scramble_Puzzle_Show_Button.gif",
+   "src": "media/22cf89df30fa/Scramble_Puzzle_Show_Button.gif"
+  },
+  {
+   "file": "docs/assets/images/Scramble_Puzzle_Table.gif",
+   "src": "media/f99daa9a37fd/Scramble_Puzzle_Table.gif"
+  },
+  {
+   "file": "docs/assets/images/Scramble_Puzzle_Word_List.gif",
+   "src": "media/1ae8ade6361b/Scramble_Puzzle_Word_List.gif"
+  },
+  {
+   "file": "docs/assets/images/Scramble_View_Icon.gif",
+   "src": "media/69f457301803/Scramble_View_Icon.gif"
+  },
+  {
+   "file": "docs/assets/images/Search_Options.gif",
+   "src": "media/80d165b086ab/Search_Options.gif"
+  },
+  {
+   "file": "docs/assets/images/Small_Scramble_Puzzle.gif",
+   "src": "media/fec78b579747/Small_Scramble_Puzzle.gif"
+  },
+  {
+   "file": "docs/assets/images/Small_Scramble_Puzzle_Solution.gif",
+   "src": "media/8d4a5cc41872/Small_Scramble_Puzzle_Solution.gif"
+  },
+  {
+   "file": "docs/assets/images/Verb_Entry_Example.gif",
+   "src": "media/10a3925048fd/Verb_Entry_Example.gif"
+  },
+  {
+   "file": "docs/assets/images/Wrong_flash_card_view.gif",
+   "src": "media/344cd41bacdb/Wrong_flash_card_view.gif"
+  },
+  {
+   "file": "docs/assets/images/accsys_22.gif",
+   "src": "media/d9d6bf56082b/accsys_22.gif"
+  },
+  {
+   "file": "docs/assets/images/accsys_72.gif",
+   "src": "media/8ea514e5c4fc/accsys_72.gif"
+  },
+  {
+   "file": "docs/assets/images/bottom_arrow.gif",
+   "src": "media/3b7974a92385/bottom_arrow.gif"
+  },
+  {
+   "file": "docs/assets/images/computer_words_button.gif",
+   "src": "media/beda5f2c9519/computer_words_button.gif"
+  },
+  {
+   "file": "docs/assets/images/correct_flash_view.gif",
+   "src": "media/d650578d359e/correct_flash_view.gif"
+  },
+  {
+   "file": "docs/assets/images/custom_dictionary_button.gif",
+   "src": "media/ca4af9536511/custom_dictionary_button.gif"
+  },
+  {
+   "file": "docs/assets/images/dot_clear.gif",
+   "src": "media/48b05c92bd25/dot_clear.gif"
+  },
+  {
+   "file": "docs/assets/images/down_arrow.gif",
+   "src": "media/c0629732cc4d/down_arrow.gif"
+  },
+  {
+   "file": "docs/assets/images/etos_button.gif",
+   "src": "media/ee415386bbd1/etos_button.gif"
+  },
+  {
+   "file": "docs/assets/images/flash_button.gif",
+   "src": "media/ae6beb0af155/flash_button.gif"
+  },
+  {
+   "file": "docs/assets/images/flash_card_view_flash_word_and_translations.gif",
+   "src": "media/f0833a455453/flash_card_view_flash_word_and_translations.gif"
+  },
+  {
+   "file": "docs/assets/images/index_icon.gif",
+   "src": "media/b41547977f56/index_icon.gif"
+  },
+  {
+   "file": "docs/assets/images/medical_words_button.gif",
+   "src": "media/05d6f1d6cf96/medical_words_button.gif"
+  },
+  {
+   "file": "docs/assets/images/nolinks.gif",
+   "src": "media/d11a24aa7bb0/nolinks.gif"
+  },
+  {
+   "file": "docs/assets/images/options_button.gif",
+   "src": "media/bc9ed83fe15e/options_button.gif"
+  },
+  {
+   "file": "docs/assets/images/scramble_button.gif",
+   "src": "media/69f457301803/scramble_button.gif"
+  },
+  {
+   "file": "docs/assets/images/scramble_options.gif",
+   "src": "media/7b5cd0807d94/scramble_options.gif"
+  },
+  {
+   "file": "docs/assets/images/small_Newton.gif",
+   "src": "media/1061e795e900/small_Newton.gif"
+  },
+  {
+   "file": "docs/assets/images/stoe_button.gif",
+   "src": "media/ee415386bbd1/stoe_button.gif"
+  },
+  {
+   "file": "docs/assets/images/top_arrow.gif",
+   "src": "media/856089778b6d/top_arrow.gif"
+  },
+  {
+   "file": "docs/assets/images/up_arrow.gif",
+   "src": "media/00d1820be7d4/up_arrow.gif"
+  }
+ ],
+ "files": [
+  {
+   "file": "ALL-LEX.PKG",
+   "size": 799484,
+   "role": "package",
+   "download": "unna/applications/Amigo2.0/ALL-LEX.PKG"
+  },
+  {
+   "file": "Amigo2.pkg",
+   "size": 252864,
+   "role": "package",
+   "download": "unna/applications/Amigo2.0/Amigo2.pkg"
+  },
+  {
+   "file": "C-LEX.PKG",
+   "size": 35912,
+   "role": "package",
+   "download": "unna/applications/Amigo2.0/C-LEX.PKG"
+  },
+  {
+   "file": "M-LEX.PKG",
+   "size": 76104,
+   "role": "package",
+   "download": "unna/applications/Amigo2.0/M-LEX.PKG"
+  },
+  {
+   "file": "docs/index.html",
+   "size": 14965,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/Amigo2.0/docs/index.html"
+  },
+  {
+   "file": "docs/assets/PlainBanner.gif",
+   "size": 1269,
+   "role": "image",
+   "src": "media/5044f9a5b74c/PlainBanner.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/PlainBanner.gif"
+  },
+  {
+   "file": "docs/assets/PlainButtonOn.gif",
+   "size": 235,
+   "role": "image",
+   "src": "media/6ce78f1aceba/PlainButtonOn.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/PlainButtonOn.gif"
+  },
+  {
+   "file": "docs/assets/applets/sitemapper.html",
+   "size": 2944,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/Amigo2.0/docs/assets/applets/sitemapper.html"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_14da35c0.gif",
+   "size": 880,
+   "role": "image",
+   "src": "media/881adcc70a78/img_14da35c0.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/auto_generated_images/img_14da35c0.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_38d35c4.gif",
+   "size": 85,
+   "role": "image",
+   "src": "media/e98d0877a2de/img_38d35c4.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/auto_generated_images/img_38d35c4.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_4b460825.gif",
+   "size": 906,
+   "role": "image",
+   "src": "media/374ceaa7540c/img_4b460825.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/auto_generated_images/img_4b460825.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_4b74c786.gif",
+   "size": 1127,
+   "role": "image",
+   "src": "media/3fdde242e299/img_4b74c786.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/auto_generated_images/img_4b74c786.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_4d6c3660.gif",
+   "size": 1116,
+   "role": "image",
+   "src": "media/36ea6ffa49e3/img_4d6c3660.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/auto_generated_images/img_4d6c3660.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_55d205a0.gif",
+   "size": 2921,
+   "role": "image",
+   "src": "media/c44b7f173ef2/img_55d205a0.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/auto_generated_images/img_55d205a0.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_7167200.gif",
+   "size": 85,
+   "role": "image",
+   "src": "media/e98d0877a2de/img_7167200.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/auto_generated_images/img_7167200.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_8d00640.gif",
+   "size": 932,
+   "role": "image",
+   "src": "media/3536a9c9b917/img_8d00640.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/auto_generated_images/img_8d00640.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_ac6f7a1.gif",
+   "size": 1110,
+   "role": "image",
+   "src": "media/3d5d7544c975/img_ac6f7a1.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/auto_generated_images/img_ac6f7a1.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_ac6fac2.gif",
+   "size": 2921,
+   "role": "image",
+   "src": "media/c44b7f173ef2/img_ac6fac2.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/auto_generated_images/img_ac6fac2.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_b0d3523.gif",
+   "size": 2943,
+   "role": "image",
+   "src": "media/28226d9fe5bc/img_b0d3523.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/auto_generated_images/img_b0d3523.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_cdef840.gif",
+   "size": 85,
+   "role": "image",
+   "src": "media/e98d0877a2de/img_cdef840.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/auto_generated_images/img_cdef840.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_d39e621.gif",
+   "size": 85,
+   "role": "image",
+   "src": "media/e98d0877a2de/img_d39e621.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/auto_generated_images/img_d39e621.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_d3a64e2.gif",
+   "size": 906,
+   "role": "image",
+   "src": "media/374ceaa7540c/img_d3a64e2.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/auto_generated_images/img_d3a64e2.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_d3a6803.gif",
+   "size": 2894,
+   "role": "image",
+   "src": "media/08ce0bf4d81e/img_d3a6803.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/auto_generated_images/img_d3a6803.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_d3a6ee4.gif",
+   "size": 2940,
+   "role": "image",
+   "src": "media/64822cbb9233/img_d3a6ee4.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/auto_generated_images/img_d3a6ee4.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_d3a72a5.gif",
+   "size": 2910,
+   "role": "image",
+   "src": "media/88d3e2b0a852/img_d3a72a5.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/auto_generated_images/img_d3a72a5.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_d542d06.gif",
+   "size": 85,
+   "role": "image",
+   "src": "media/e98d0877a2de/img_d542d06.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/auto_generated_images/img_d542d06.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_d920787.gif",
+   "size": 85,
+   "role": "image",
+   "src": "media/e98d0877a2de/img_d920787.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/auto_generated_images/img_d920787.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_d921188.gif",
+   "size": 2892,
+   "role": "image",
+   "src": "media/009e1aa685f9/img_d921188.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/auto_generated_images/img_d921188.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_d922309.gif",
+   "size": 2921,
+   "role": "image",
+   "src": "media/c44b7f173ef2/img_d922309.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/auto_generated_images/img_d922309.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_d92262a.gif",
+   "size": 2937,
+   "role": "image",
+   "src": "media/d25e720e4a20/img_d92262a.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/auto_generated_images/img_d92262a.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_dbaadab.gif",
+   "size": 85,
+   "role": "image",
+   "src": "media/e98d0877a2de/img_dbaadab.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/auto_generated_images/img_dbaadab.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_e28db8c.gif",
+   "size": 85,
+   "role": "image",
+   "src": "media/e98d0877a2de/img_e28db8c.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/auto_generated_images/img_e28db8c.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_e28facd.gif",
+   "size": 2893,
+   "role": "image",
+   "src": "media/108d155cda4d/img_e28facd.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/auto_generated_images/img_e28facd.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_e29032e.gif",
+   "size": 2940,
+   "role": "image",
+   "src": "media/64822cbb9233/img_e29032e.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/auto_generated_images/img_e29032e.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_e653caf.gif",
+   "size": 85,
+   "role": "image",
+   "src": "media/e98d0877a2de/img_e653caf.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/auto_generated_images/img_e653caf.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_e659c210.gif",
+   "size": 2912,
+   "role": "image",
+   "src": "media/60c77829ecb9/img_e659c210.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/auto_generated_images/img_e659c210.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_e659fe11.gif",
+   "size": 2938,
+   "role": "image",
+   "src": "media/89234fb40d9d/img_e659fe11.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/auto_generated_images/img_e659fe11.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_e675ae0.gif",
+   "size": 85,
+   "role": "image",
+   "src": "media/e98d0877a2de/img_e675ae0.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/auto_generated_images/img_e675ae0.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_e6a3521.gif",
+   "size": 1116,
+   "role": "image",
+   "src": "media/36ea6ffa49e3/img_e6a3521.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/auto_generated_images/img_e6a3521.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_e6a7162.gif",
+   "size": 2067,
+   "role": "image",
+   "src": "media/26bc67b01b7f/img_e6a7162.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/auto_generated_images/img_e6a7162.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_e7594012.gif",
+   "size": 85,
+   "role": "image",
+   "src": "media/e98d0877a2de/img_e7594012.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/auto_generated_images/img_e7594012.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_e760f013.gif",
+   "size": 2900,
+   "role": "image",
+   "src": "media/27eda6321101/img_e760f013.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/auto_generated_images/img_e760f013.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_e8672a14.gif",
+   "size": 85,
+   "role": "image",
+   "src": "media/e98d0877a2de/img_e8672a14.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/auto_generated_images/img_e8672a14.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_e867d415.gif",
+   "size": 2892,
+   "role": "image",
+   "src": "media/009e1aa685f9/img_e867d415.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/auto_generated_images/img_e867d415.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_eb377a16.gif",
+   "size": 85,
+   "role": "image",
+   "src": "media/e98d0877a2de/img_eb377a16.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/auto_generated_images/img_eb377a16.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_ef95d617.gif",
+   "size": 85,
+   "role": "image",
+   "src": "media/e98d0877a2de/img_ef95d617.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/auto_generated_images/img_ef95d617.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_f0ee4e18.gif",
+   "size": 85,
+   "role": "image",
+   "src": "media/e98d0877a2de/img_f0ee4e18.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/auto_generated_images/img_f0ee4e18.gif"
+  },
+  {
+   "file": "docs/assets/auto_generated_images/img_f2cd3619.gif",
+   "size": 85,
+   "role": "image",
+   "src": "media/e98d0877a2de/img_f2cd3619.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/auto_generated_images/img_f2cd3619.gif"
+  },
+  {
+   "file": "docs/assets/images/ACCSYS_72%.gif",
+   "size": 7378,
+   "role": "image",
+   "src": "media/8ea514e5c4fc/ACCSYS_72_.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/ACCSYS_72%.gif"
+  },
+  {
+   "file": "docs/assets/images/ACCSYS_button.gif",
+   "size": 2857,
+   "role": "image",
+   "src": "media/d3b9518ebf08/ACCSYS_button.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/ACCSYS_button.gif"
+  },
+  {
+   "file": "docs/assets/images/AMIGO_Cache_Access.gif",
+   "size": 1406,
+   "role": "image",
+   "src": "media/3db34bb76240/AMIGO_Cache_Access.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/AMIGO_Cache_Access.gif"
+  },
+  {
+   "file": "docs/assets/images/AMIGO_Clear_Cache.gif",
+   "size": 1392,
+   "role": "image",
+   "src": "media/61fe70d960f1/AMIGO_Clear_Cache.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/AMIGO_Clear_Cache.gif"
+  },
+  {
+   "file": "docs/assets/images/AMIGO_Dictionary_View.gif",
+   "size": 5099,
+   "role": "image",
+   "src": "media/687afd8ca2bf/AMIGO_Dictionary_View.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/AMIGO_Dictionary_View.gif"
+  },
+  {
+   "file": "docs/assets/images/AMIGO_Main_Input_Version_2.gif",
+   "size": 1737,
+   "role": "image",
+   "src": "media/922fcebff67e/AMIGO_Main_Input_Version_2.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/AMIGO_Main_Input_Version_2.gif"
+  },
+  {
+   "file": "docs/assets/images/AMIGO_Main_View_Input_Version_2.gif",
+   "size": 1737,
+   "role": "image",
+   "src": "media/922fcebff67e/AMIGO_Main_View_Input_Version_2.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/AMIGO_Main_View_Input_Version_2.gif"
+  },
+  {
+   "file": "docs/assets/images/AMIGO_Options_View.gif",
+   "size": 3180,
+   "role": "image",
+   "src": "media/be22d731f86d/AMIGO_Options_View.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/AMIGO_Options_View.gif"
+  },
+  {
+   "file": "docs/assets/images/AMIGO_hands_button.gif",
+   "size": 942,
+   "role": "image",
+   "src": "media/e629cc44152a/AMIGO_hands_button.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/AMIGO_hands_button.gif"
+  },
+  {
+   "file": "docs/assets/images/AMIGO_help_button.gif",
+   "size": 934,
+   "role": "image",
+   "src": "media/01b7052f5f0f/AMIGO_help_button.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/AMIGO_help_button.gif"
+  },
+  {
+   "file": "docs/assets/images/AMIGO_main_navigation_icons.gif",
+   "size": 1747,
+   "role": "image",
+   "src": "media/8c0ac7c3a9f2/AMIGO_main_navigation_icons.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/AMIGO_main_navigation_icons.gif"
+  },
+  {
+   "file": "docs/assets/images/All_Words_Button.gif",
+   "size": 1016,
+   "role": "image",
+   "src": "media/3019988bdfe6/All_Words_Button.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/All_Words_Button.gif"
+  },
+  {
+   "file": "docs/assets/images/Amigo_Cache_Example.gif",
+   "size": 2035,
+   "role": "image",
+   "src": "media/0886eb28de3b/Amigo_Cache_Example.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Amigo_Cache_Example.gif"
+  },
+  {
+   "file": "docs/assets/images/Amigo_Custom_Dictionary_View.gif",
+   "size": 4105,
+   "role": "image",
+   "src": "media/38b3889b7a4d/Amigo_Custom_Dictionary_View.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Amigo_Custom_Dictionary_View.gif"
+  },
+  {
+   "file": "docs/assets/images/Amigo_Custom_Dictionary_View_Word_Display.gif",
+   "size": 1561,
+   "role": "image",
+   "src": "media/1c1fb539c23d/Amigo_Custom_Dictionary_View_Word_Display.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Amigo_Custom_Dictionary_View_Word_Display.gif"
+  },
+  {
+   "file": "docs/assets/images/Amigo_Flash_View.gif",
+   "size": 4816,
+   "role": "image",
+   "src": "media/b1849a175862/Amigo_Flash_View.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Amigo_Flash_View.gif"
+  },
+  {
+   "file": "docs/assets/images/Amigo_Help_Sample.gif",
+   "size": 4154,
+   "role": "image",
+   "src": "media/1d6f163e3200/Amigo_Help_Sample.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Amigo_Help_Sample.gif"
+  },
+  {
+   "file": "docs/assets/images/Amigo_Main_Version_2.0_Help_Mode.gif",
+   "size": 4201,
+   "role": "image",
+   "src": "media/fedcb58de2a9/Amigo_Main_Version_2.0_Help_Mode.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Amigo_Main_Version_2.0_Help_Mode.gif"
+  },
+  {
+   "file": "docs/assets/images/Amigo_Main_View_Version_2.gif",
+   "size": 4087,
+   "role": "image",
+   "src": "media/751585f07806/Amigo_Main_View_Version_2.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Amigo_Main_View_Version_2.gif"
+  },
+  {
+   "file": "docs/assets/images/Amigo_Word_Scramble_Puzzle.gif",
+   "size": 7336,
+   "role": "image",
+   "src": "media/e826a7c67195/Amigo_Word_Scramble_Puzzle.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Amigo_Word_Scramble_Puzzle.gif"
+  },
+  {
+   "file": "docs/assets/images/Brown_Left_Arrow.gif",
+   "size": 1119,
+   "role": "image",
+   "src": "media/53ca80c48582/Brown_Left_Arrow.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Brown_Left_Arrow.gif"
+  },
+  {
+   "file": "docs/assets/images/Brown_Right_Arrow.gif",
+   "size": 1114,
+   "role": "image",
+   "src": "media/44f4712ddff3/Brown_Right_Arrow.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Brown_Right_Arrow.gif"
+  },
+  {
+   "file": "docs/assets/images/Conjugation_View.gif",
+   "size": 2098,
+   "role": "image",
+   "src": "media/f76eabe55049/Conjugation_View.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Conjugation_View.gif"
+  },
+  {
+   "file": "docs/assets/images/Custom_Dictionary_Add_Button.gif",
+   "size": 969,
+   "role": "image",
+   "src": "media/773f711f3b5e/Custom_Dictionary_Add_Button.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Custom_Dictionary_Add_Button.gif"
+  },
+  {
+   "file": "docs/assets/images/Custom_Dictionary_Clear.gif",
+   "size": 971,
+   "role": "image",
+   "src": "media/8492e22374bd/Custom_Dictionary_Clear.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Custom_Dictionary_Clear.gif"
+  },
+  {
+   "file": "docs/assets/images/Custom_Dictionary_Clear_All_Entries_Button.gif",
+   "size": 1072,
+   "role": "image",
+   "src": "media/7a743fd07d44/Custom_Dictionary_Clear_All_Entries_Button.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Custom_Dictionary_Clear_All_Entries_Button.gif"
+  },
+  {
+   "file": "docs/assets/images/Custom_Dictionary_Delete_Button.gif",
+   "size": 989,
+   "role": "image",
+   "src": "media/f011f5f149a5/Custom_Dictionary_Delete_Button.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Custom_Dictionary_Delete_Button.gif"
+  },
+  {
+   "file": "docs/assets/images/Custom_Dictionary_Edit_Button.gif",
+   "size": 964,
+   "role": "image",
+   "src": "media/ac5b201cf7fa/Custom_Dictionary_Edit_Button.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Custom_Dictionary_Edit_Button.gif"
+  },
+  {
+   "file": "docs/assets/images/Custom_Dictionary_Help_Button.gif",
+   "size": 934,
+   "role": "image",
+   "src": "media/01b7052f5f0f/Custom_Dictionary_Help_Button.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Custom_Dictionary_Help_Button.gif"
+  },
+  {
+   "file": "docs/assets/images/Custom_Dictionary_Main_View_Button.gif",
+   "size": 968,
+   "role": "image",
+   "src": "media/c976d32e0ecd/Custom_Dictionary_Main_View_Button.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Custom_Dictionary_Main_View_Button.gif"
+  },
+  {
+   "file": "docs/assets/images/Custom_Dictionary_Scroll_Buttons.gif",
+   "size": 883,
+   "role": "image",
+   "src": "media/9275dbca52be/Custom_Dictionary_Scroll_Buttons.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Custom_Dictionary_Scroll_Buttons.gif"
+  },
+  {
+   "file": "docs/assets/images/Custom_Dictionary_Show_Button.gif",
+   "size": 978,
+   "role": "image",
+   "src": "media/b063a8de502c/Custom_Dictionary_Show_Button.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Custom_Dictionary_Show_Button.gif"
+  },
+  {
+   "file": "docs/assets/images/Custom_Dictionary_View_Button.gif",
+   "size": 2962,
+   "role": "image",
+   "src": "media/cacd93de5a4f/Custom_Dictionary_View_Button.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Custom_Dictionary_View_Button.gif"
+  },
+  {
+   "file": "docs/assets/images/Custom_Dictionary_View_Buttons.gif",
+   "size": 1702,
+   "role": "image",
+   "src": "media/c9b1ba305bab/Custom_Dictionary_View_Buttons.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Custom_Dictionary_View_Buttons.gif"
+  },
+  {
+   "file": "docs/assets/images/Custom_Dictionary_View_Controls.gif",
+   "size": 1300,
+   "role": "image",
+   "src": "media/dd6322090515/Custom_Dictionary_View_Controls.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Custom_Dictionary_View_Controls.gif"
+  },
+  {
+   "file": "docs/assets/images/Custom_Dictionary_View_Dictionary.gif",
+   "size": 974,
+   "role": "image",
+   "src": "media/7c5143950ee6/Custom_Dictionary_View_Dictionary.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Custom_Dictionary_View_Dictionary.gif"
+  },
+  {
+   "file": "docs/assets/images/Custom_Dictionary_View_Telltale.gif",
+   "size": 953,
+   "role": "image",
+   "src": "media/2851f8bc97e3/Custom_Dictionary_View_Telltale.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Custom_Dictionary_View_Telltale.gif"
+  },
+  {
+   "file": "docs/assets/images/Dictionary_Selection_Options.gif",
+   "size": 1360,
+   "role": "image",
+   "src": "media/58d10fe1028a/Dictionary_Selection_Options.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Dictionary_Selection_Options.gif"
+  },
+  {
+   "file": "docs/assets/images/Dictionary_View_Backspace_Button.gif",
+   "size": 892,
+   "role": "image",
+   "src": "media/fa372cde6a89/Dictionary_View_Backspace_Button.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Dictionary_View_Backspace_Button.gif"
+  },
+  {
+   "file": "docs/assets/images/Dictionary_View_Clear_Button.gif",
+   "size": 919,
+   "role": "image",
+   "src": "media/3131a86b09c5/Dictionary_View_Clear_Button.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Dictionary_View_Clear_Button.gif"
+  },
+  {
+   "file": "docs/assets/images/Dictionary_View_Custom_Dictionary_Button.gif",
+   "size": 970,
+   "role": "image",
+   "src": "media/ca4af9536511/Dictionary_View_Custom_Dictionary_Button.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Dictionary_View_Custom_Dictionary_Button.gif"
+  },
+  {
+   "file": "docs/assets/images/Dictionary_View_Icon.gif",
+   "size": 974,
+   "role": "image",
+   "src": "media/7c5143950ee6/Dictionary_View_Icon.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Dictionary_View_Icon.gif"
+  },
+  {
+   "file": "docs/assets/images/Dictionary_View_Keybaord.gif",
+   "size": 2302,
+   "role": "image",
+   "src": "media/05a12d571654/Dictionary_View_Keybaord.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Dictionary_View_Keybaord.gif"
+  },
+  {
+   "file": "docs/assets/images/Dictionary_View_Keyboard.gif",
+   "size": 2082,
+   "role": "image",
+   "src": "media/4bbd0ee140c6/Dictionary_View_Keyboard.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Dictionary_View_Keyboard.gif"
+  },
+  {
+   "file": "docs/assets/images/Dictionary_View_Word_List.gif",
+   "size": 2750,
+   "role": "image",
+   "src": "media/bc12232cfe8a/Dictionary_View_Word_List.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Dictionary_View_Word_List.gif"
+  },
+  {
+   "file": "docs/assets/images/Flash_View_Icon.gif",
+   "size": 870,
+   "role": "image",
+   "src": "media/ae6beb0af155/Flash_View_Icon.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Flash_View_Icon.gif"
+  },
+  {
+   "file": "docs/assets/images/Flash_view_auto_advance_check_box.gif",
+   "size": 960,
+   "role": "image",
+   "src": "media/b27f6c96f677/Flash_view_auto_advance_check_box.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Flash_view_auto_advance_check_box.gif"
+  },
+  {
+   "file": "docs/assets/images/Flash_view_clear_score_button.gif",
+   "size": 1028,
+   "role": "image",
+   "src": "media/f636de303955/Flash_view_clear_score_button.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Flash_view_clear_score_button.gif"
+  },
+  {
+   "file": "docs/assets/images/Flash_view_controls.gif",
+   "size": 1589,
+   "role": "image",
+   "src": "media/0880f31af7e0/Flash_view_controls.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Flash_view_controls.gif"
+  },
+  {
+   "file": "docs/assets/images/Flash_view_next_button.gif",
+   "size": 963,
+   "role": "image",
+   "src": "media/51a0e6b08d3d/Flash_view_next_button.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Flash_view_next_button.gif"
+  },
+  {
+   "file": "docs/assets/images/Home_Button.gif",
+   "size": 2844,
+   "role": "image",
+   "src": "media/51d656228af4/Home_Button.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Home_Button.gif"
+  },
+  {
+   "file": "docs/assets/images/Installing_AMIGO.gif",
+   "size": 2523,
+   "role": "image",
+   "src": "media/da7f3a668ce0/Installing_AMIGO.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Installing_AMIGO.gif"
+  },
+  {
+   "file": "docs/assets/images/Introduction_Button.gif",
+   "size": 2914,
+   "role": "image",
+   "src": "media/de20699ca0d0/Introduction_Button.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Introduction_Button.gif"
+  },
+  {
+   "file": "docs/assets/images/Large_Translation_View.gif",
+   "size": 4755,
+   "role": "image",
+   "src": "media/bebe87baa6b2/Large_Translation_View.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Large_Translation_View.gif"
+  },
+  {
+   "file": "docs/assets/images/Large_Translation_View_Icon.gif",
+   "size": 879,
+   "role": "image",
+   "src": "media/f64e26007466/Large_Translation_View_Icon.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Large_Translation_View_Icon.gif"
+  },
+  {
+   "file": "docs/assets/images/Learning_Views_Button.gif",
+   "size": 2943,
+   "role": "image",
+   "src": "media/e14519626ef0/Learning_Views_Button.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Learning_Views_Button.gif"
+  },
+  {
+   "file": "docs/assets/images/Main_View_Button.gif",
+   "size": 2915,
+   "role": "image",
+   "src": "media/2c008657d8da/Main_View_Button.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Main_View_Button.gif"
+  },
+  {
+   "file": "docs/assets/images/Main_View_Keyboard.gif",
+   "size": 928,
+   "role": "image",
+   "src": "media/c9d7cd26c0e8/Main_View_Keyboard.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Main_View_Keyboard.gif"
+  },
+  {
+   "file": "docs/assets/images/Return_to_Main_View_Button.gif",
+   "size": 968,
+   "role": "image",
+   "src": "media/c976d32e0ecd/Return_to_Main_View_Button.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Return_to_Main_View_Button.gif"
+  },
+  {
+   "file": "docs/assets/images/Scramble_Puzzle_Buttons.gif",
+   "size": 1187,
+   "role": "image",
+   "src": "media/bd1b7019ec54/Scramble_Puzzle_Buttons.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Scramble_Puzzle_Buttons.gif"
+  },
+  {
+   "file": "docs/assets/images/Scramble_Puzzle_Clear_Button.gif",
+   "size": 967,
+   "role": "image",
+   "src": "media/296d9fbc7a33/Scramble_Puzzle_Clear_Button.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Scramble_Puzzle_Clear_Button.gif"
+  },
+  {
+   "file": "docs/assets/images/Scramble_Puzzle_New_Button.gif",
+   "size": 963,
+   "role": "image",
+   "src": "media/9061e18e16de/Scramble_Puzzle_New_Button.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Scramble_Puzzle_New_Button.gif"
+  },
+  {
+   "file": "docs/assets/images/Scramble_Puzzle_Show_Button.gif",
+   "size": 972,
+   "role": "image",
+   "src": "media/22cf89df30fa/Scramble_Puzzle_Show_Button.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Scramble_Puzzle_Show_Button.gif"
+  },
+  {
+   "file": "docs/assets/images/Scramble_Puzzle_Table.gif",
+   "size": 3780,
+   "role": "image",
+   "src": "media/f99daa9a37fd/Scramble_Puzzle_Table.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Scramble_Puzzle_Table.gif"
+  },
+  {
+   "file": "docs/assets/images/Scramble_Puzzle_Word_List.gif",
+   "size": 1726,
+   "role": "image",
+   "src": "media/1ae8ade6361b/Scramble_Puzzle_Word_List.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Scramble_Puzzle_Word_List.gif"
+  },
+  {
+   "file": "docs/assets/images/Scramble_View_Icon.gif",
+   "size": 866,
+   "role": "image",
+   "src": "media/69f457301803/Scramble_View_Icon.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Scramble_View_Icon.gif"
+  },
+  {
+   "file": "docs/assets/images/Search_Options.gif",
+   "size": 1164,
+   "role": "image",
+   "src": "media/80d165b086ab/Search_Options.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Search_Options.gif"
+  },
+  {
+   "file": "docs/assets/images/Small_Scramble_Puzzle.gif",
+   "size": 2837,
+   "role": "image",
+   "src": "media/fec78b579747/Small_Scramble_Puzzle.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Small_Scramble_Puzzle.gif"
+  },
+  {
+   "file": "docs/assets/images/Small_Scramble_Puzzle_Solution.gif",
+   "size": 3140,
+   "role": "image",
+   "src": "media/8d4a5cc41872/Small_Scramble_Puzzle_Solution.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Small_Scramble_Puzzle_Solution.gif"
+  },
+  {
+   "file": "docs/assets/images/Verb_Entry_Example.gif",
+   "size": 2227,
+   "role": "image",
+   "src": "media/10a3925048fd/Verb_Entry_Example.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Verb_Entry_Example.gif"
+  },
+  {
+   "file": "docs/assets/images/Wrong_flash_card_view.gif",
+   "size": 2609,
+   "role": "image",
+   "src": "media/344cd41bacdb/Wrong_flash_card_view.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/Wrong_flash_card_view.gif"
+  },
+  {
+   "file": "docs/assets/images/accsys_22.gif",
+   "size": 1493,
+   "role": "image",
+   "src": "media/d9d6bf56082b/accsys_22.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/accsys_22.gif"
+  },
+  {
+   "file": "docs/assets/images/accsys_72.gif",
+   "size": 7378,
+   "role": "image",
+   "src": "media/8ea514e5c4fc/accsys_72.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/accsys_72.gif"
+  },
+  {
+   "file": "docs/assets/images/bottom_arrow.gif",
+   "size": 857,
+   "role": "image",
+   "src": "media/3b7974a92385/bottom_arrow.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/bottom_arrow.gif"
+  },
+  {
+   "file": "docs/assets/images/computer_words_button.gif",
+   "size": 1044,
+   "role": "image",
+   "src": "media/beda5f2c9519/computer_words_button.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/computer_words_button.gif"
+  },
+  {
+   "file": "docs/assets/images/correct_flash_view.gif",
+   "size": 2441,
+   "role": "image",
+   "src": "media/d650578d359e/correct_flash_view.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/correct_flash_view.gif"
+  },
+  {
+   "file": "docs/assets/images/custom_dictionary_button.gif",
+   "size": 970,
+   "role": "image",
+   "src": "media/ca4af9536511/custom_dictionary_button.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/custom_dictionary_button.gif"
+  },
+  {
+   "file": "docs/assets/images/dot_clear.gif",
+   "size": 54,
+   "role": "image",
+   "src": "media/48b05c92bd25/dot_clear.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/dot_clear.gif"
+  },
+  {
+   "file": "docs/assets/images/down_arrow.gif",
+   "size": 848,
+   "role": "image",
+   "src": "media/c0629732cc4d/down_arrow.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/down_arrow.gif"
+  },
+  {
+   "file": "docs/assets/images/etos_button.gif",
+   "size": 968,
+   "role": "image",
+   "src": "media/ee415386bbd1/etos_button.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/etos_button.gif"
+  },
+  {
+   "file": "docs/assets/images/flash_button.gif",
+   "size": 870,
+   "role": "image",
+   "src": "media/ae6beb0af155/flash_button.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/flash_button.gif"
+  },
+  {
+   "file": "docs/assets/images/flash_card_view_flash_word_and_translations.gif",
+   "size": 3824,
+   "role": "image",
+   "src": "media/f0833a455453/flash_card_view_flash_word_and_translations.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/flash_card_view_flash_word_and_translations.gif"
+  },
+  {
+   "file": "docs/assets/images/index_icon.gif",
+   "size": 871,
+   "role": "image",
+   "src": "media/b41547977f56/index_icon.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/index_icon.gif"
+  },
+  {
+   "file": "docs/assets/images/medical_words_button.gif",
+   "size": 1049,
+   "role": "image",
+   "src": "media/05d6f1d6cf96/medical_words_button.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/medical_words_button.gif"
+  },
+  {
+   "file": "docs/assets/images/nolinks.gif",
+   "size": 19551,
+   "role": "image",
+   "src": "media/d11a24aa7bb0/nolinks.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/nolinks.gif"
+  },
+  {
+   "file": "docs/assets/images/options_button.gif",
+   "size": 891,
+   "role": "image",
+   "src": "media/bc9ed83fe15e/options_button.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/options_button.gif"
+  },
+  {
+   "file": "docs/assets/images/scramble_button.gif",
+   "size": 866,
+   "role": "image",
+   "src": "media/69f457301803/scramble_button.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/scramble_button.gif"
+  },
+  {
+   "file": "docs/assets/images/scramble_options.gif",
+   "size": 1622,
+   "role": "image",
+   "src": "media/7b5cd0807d94/scramble_options.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/scramble_options.gif"
+  },
+  {
+   "file": "docs/assets/images/small_Newton.gif",
+   "size": 1505,
+   "role": "image",
+   "src": "media/1061e795e900/small_Newton.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/small_Newton.gif"
+  },
+  {
+   "file": "docs/assets/images/stoe_button.gif",
+   "size": 968,
+   "role": "image",
+   "src": "media/ee415386bbd1/stoe_button.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/stoe_button.gif"
+  },
+  {
+   "file": "docs/assets/images/top_arrow.gif",
+   "size": 856,
+   "role": "image",
+   "src": "media/856089778b6d/top_arrow.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/top_arrow.gif"
+  },
+  {
+   "file": "docs/assets/images/up_arrow.gif",
+   "size": 846,
+   "role": "image",
+   "src": "media/00d1820be7d4/up_arrow.gif",
+   "download": "unna/applications/Amigo2.0/docs/assets/images/up_arrow.gif"
+  },
+  {
+   "file": "docs/html/accsys.html",
+   "size": 8626,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/Amigo2.0/docs/html/accsys.html"
+  },
+  {
+   "file": "docs/html/clearing_the_cache.html",
+   "size": 5954,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/Amigo2.0/docs/html/clearing_the_cache.html"
+  },
+  {
+   "file": "docs/html/custom_dictionary_2.html",
+   "size": 6012,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/Amigo2.0/docs/html/custom_dictionary_2.html"
+  },
+  {
+   "file": "docs/html/custom_dictionary_4.html",
+   "size": 7194,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/Amigo2.0/docs/html/custom_dictionary_4.html"
+  },
+  {
+   "file": "docs/html/custom_dictionary_5.html",
+   "size": 13736,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/Amigo2.0/docs/html/custom_dictionary_5.html"
+  },
+  {
+   "file": "docs/html/custom_dictionary_6.html",
+   "size": 12910,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/Amigo2.0/docs/html/custom_dictionary_6.html"
+  },
+  {
+   "file": "docs/html/custom_dictionary_view.html",
+   "size": 8739,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/Amigo2.0/docs/html/custom_dictionary_view.html"
+  },
+  {
+   "file": "docs/html/custom_dictionary_view_3.html",
+   "size": 8313,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/Amigo2.0/docs/html/custom_dictionary_view_3.html"
+  },
+  {
+   "file": "docs/html/dictionary_navigation_buttons.html",
+   "size": 8152,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/Amigo2.0/docs/html/dictionary_navigation_buttons.html"
+  },
+  {
+   "file": "docs/html/dictionary_view.html",
+   "size": 8734,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/Amigo2.0/docs/html/dictionary_view.html"
+  },
+  {
+   "file": "docs/html/dictionary_view_-_conjugate.html",
+   "size": 314,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/Amigo2.0/docs/html/dictionary_view_-_conjugate.html"
+  },
+  {
+   "file": "docs/html/dictionary_view_-_icons.html",
+   "size": 310,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/Amigo2.0/docs/html/dictionary_view_-_icons.html"
+  },
+  {
+   "file": "docs/html/dictionary_view_-_word_list.html",
+   "size": 10339,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/Amigo2.0/docs/html/dictionary_view_-_word_list.html"
+  },
+  {
+   "file": "docs/html/dictionary_view_-_word_list_2.html",
+   "size": 5807,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/Amigo2.0/docs/html/dictionary_view_-_word_list_2.html"
+  },
+  {
+   "file": "docs/html/dictionary_view_2.html",
+   "size": 6131,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/Amigo2.0/docs/html/dictionary_view_2.html"
+  },
+  {
+   "file": "docs/html/dictionary_view_alphabet.html",
+   "size": 311,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/Amigo2.0/docs/html/dictionary_view_alphabet.html"
+  },
+  {
+   "file": "docs/html/dictionary_view_clear-backspace.html",
+   "size": 8428,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/Amigo2.0/docs/html/dictionary_view_clear-backspace.html"
+  },
+  {
+   "file": "docs/html/dictionary_view_conjugation.html",
+   "size": 7255,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/Amigo2.0/docs/html/dictionary_view_conjugation.html"
+  },
+  {
+   "file": "docs/html/dictionary_view_keyboard.html",
+   "size": 7825,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/Amigo2.0/docs/html/dictionary_view_keyboard.html"
+  },
+  {
+   "file": "docs/html/flash_card_3.html",
+   "size": 6661,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/Amigo2.0/docs/html/flash_card_3.html"
+  },
+  {
+   "file": "docs/html/flash_card_4.html",
+   "size": 7708,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/Amigo2.0/docs/html/flash_card_4.html"
+  },
+  {
+   "file": "docs/html/flash_card_5.html",
+   "size": 9066,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/Amigo2.0/docs/html/flash_card_5.html"
+  },
+  {
+   "file": "docs/html/flash_cards.html",
+   "size": 5745,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/Amigo2.0/docs/html/flash_cards.html"
+  },
+  {
+   "file": "docs/html/flash_cards_2.html",
+   "size": 6025,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/Amigo2.0/docs/html/flash_cards_2.html"
+  },
+  {
+   "file": "docs/html/help.html",
+   "size": 5827,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/Amigo2.0/docs/html/help.html"
+  },
+  {
+   "file": "docs/html/help_2.html",
+   "size": 6721,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/Amigo2.0/docs/html/help_2.html"
+  },
+  {
+   "file": "docs/html/index.html",
+   "size": 11331,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/Amigo2.0/docs/html/index.html"
+  },
+  {
+   "file": "docs/html/index_2.html",
+   "size": 8161,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/Amigo2.0/docs/html/index_2.html"
+  },
+  {
+   "file": "docs/html/index_3.html",
+   "size": 7576,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/Amigo2.0/docs/html/index_3.html"
+  },
+  {
+   "file": "docs/html/index_4.html",
+   "size": 5443,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/Amigo2.0/docs/html/index_4.html"
+  },
+  {
+   "file": "docs/html/installation.html",
+   "size": 10723,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/Amigo2.0/docs/html/installation.html"
+  },
+  {
+   "file": "docs/html/introduction.html",
+   "size": 8782,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/Amigo2.0/docs/html/introduction.html"
+  },
+  {
+   "file": "docs/html/introduction_pg._2.html",
+   "size": 5152,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/Amigo2.0/docs/html/introduction_pg._2.html"
+  },
+  {
+   "file": "docs/html/introduction_pg._3.html",
+   "size": 6744,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/Amigo2.0/docs/html/introduction_pg._3.html"
+  },
+  {
+   "file": "docs/html/large_translation_view.html",
+   "size": 6689,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/Amigo2.0/docs/html/large_translation_view.html"
+  },
+  {
+   "file": "docs/html/large_translation_view_2.html",
+   "size": 5777,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/Amigo2.0/docs/html/large_translation_view_2.html"
+  },
+  {
+   "file": "docs/html/learning_views.html",
+   "size": 10699,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/Amigo2.0/docs/html/learning_views.html"
+  },
+  {
+   "file": "docs/html/main_view.html",
+   "size": 9736,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/Amigo2.0/docs/html/main_view.html"
+  },
+  {
+   "file": "docs/html/main_view_icon_descriptions.html",
+   "size": 14404,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/Amigo2.0/docs/html/main_view_icon_descriptions.html"
+  },
+  {
+   "file": "docs/html/main_view_keyboard.html",
+   "size": 5541,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/Amigo2.0/docs/html/main_view_keyboard.html"
+  },
+  {
+   "file": "docs/html/main_view_navigation.html",
+   "size": 6839,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/Amigo2.0/docs/html/main_view_navigation.html"
+  },
+  {
+   "file": "docs/html/main_view_pg._3.html",
+   "size": 6795,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/Amigo2.0/docs/html/main_view_pg._3.html"
+  },
+  {
+   "file": "docs/html/main_view_pg_2.html",
+   "size": 7149,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/Amigo2.0/docs/html/main_view_pg_2.html"
+  },
+  {
+   "file": "docs/html/main_view_pg_4.html",
+   "size": 7096,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/Amigo2.0/docs/html/main_view_pg_4.html"
+  },
+  {
+   "file": "docs/html/options_2.html",
+   "size": 9817,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/Amigo2.0/docs/html/options_2.html"
+  },
+  {
+   "file": "docs/html/options_3.html",
+   "size": 7888,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/Amigo2.0/docs/html/options_3.html"
+  },
+  {
+   "file": "docs/html/options_4.html",
+   "size": 8314,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/Amigo2.0/docs/html/options_4.html"
+  },
+  {
+   "file": "docs/html/options_view.html",
+   "size": 6214,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/Amigo2.0/docs/html/options_view.html"
+  },
+  {
+   "file": "docs/html/scramble_2.html",
+   "size": 7390,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/Amigo2.0/docs/html/scramble_2.html"
+  },
+  {
+   "file": "docs/html/scramble_3.html",
+   "size": 5390,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/Amigo2.0/docs/html/scramble_3.html"
+  },
+  {
+   "file": "docs/html/scramble_4.html",
+   "size": 7716,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/Amigo2.0/docs/html/scramble_4.html"
+  },
+  {
+   "file": "docs/html/scramble_5.html",
+   "size": 10054,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/Amigo2.0/docs/html/scramble_5.html"
+  },
+  {
+   "file": "docs/html/scramble_puzzle.html",
+   "size": 9022,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/Amigo2.0/docs/html/scramble_puzzle.html"
+  },
+  {
+   "file": "docs/html/translation_cache_example.html",
+   "size": 6871,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/Amigo2.0/docs/html/translation_cache_example.html"
+  }
+ ],
+ "notPackages": []
+}

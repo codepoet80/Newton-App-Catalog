@@ -1,0 +1,41 @@
+{
+ "id": "applications-financial-expensor",
+ "docs": [
+  {
+   "file": "Readme.txt",
+   "kind": "text",
+   "text": "Order It README file:\nOrder It is a shareware order entry program.  Enclosed in this ZIP file you should find the following files:\nREADME.TXT\n- This file\nOrderIt.PKG   - The Newton PackageOrder\nIt.DOC   - A text file of the documentation This is the shareware release of the software.  Please feel free to distibuteit to as many people and places as you wish.  For any companies that would like to include it on CD-ROM products of the like, take this as your ok to doso.\nThis version is limited.  You can only enter four expense items.  I figure that is enough to get a feel for it and print some report samples and yet notbe able to really use it for an extended period of time.  I hope that it i snot too limited to turn people off, but I do need to give you some incentive to register it beyond just a manual.  It is such an easy application to usea manual is not really needed so it is not much incentive.\nIf you choose to register, you will receive a manual and an unlimited version.\nI will be putting this up on SWREG on Compuserve, so look forward to a message telling what the SWREG number is.\nIf you have suggestions or bugs please contact me so that I may fix or consider them.\nMy address is:\nTony Pitman15248 North 35th StreetPhoenix, AZ  85032(602) 991-7272My compuserve address is: 71441,741If you decide to register you may either send me a check or money order to the above address or SWREG should be available soon.",
+   "chars": 1431
+  },
+  {
+   "file": "Expensor.doc",
+   "kind": "text",
+   "text": "Expensor\n\nThe easiest to use expense tracking program for the Newton\nPlatform\n\nby Tony Pitman\n\n\nMain Expense Screen\n\n\nDescription\n\nThis is the description of what the expense is for.  It is also\nwhat will show up in the overview box if you push the overview\nbutton at the bottom of the Newton screen.\n\n\nDate\n\nThis is the date of the expense.  It is a Newton date field and\nif you double tap it to get a keyboard for typing it will only\nbring up the date keyboard.\n\n\nAmount\n\nThis is the amount of the expense.  It is a Newton numeric field\nand if you double tap it to get a keyboard for typing it will\nonly bring up the numeric keyboard.\n\n\nCategory\n\nThis is the category of the expense.  When you push the category\nbutton you bring up the category lookup.  This lookup consists\nof all those categories that you have entered on an expense\npreviously.  Every time you enter a new expense and exit the\nprogram or move to another expense entry, Newton checks to see\nif the category on the current expense is in the lookup yet.  If\nit is not Newton adds it to the list.  There is no limit to the\nnumber of categories you enter (only available storage space).\n\n\nClient\n\nThis is the client of the expense.  When you push the client\nbutton you bring up the client lookup.  This lookup consists of\nall those clients that you have entered on an expense\npreviously.  Every time you enter a new expense and exit the\nprogram or move to another expense entry, Newton checks to see\nif the client on the current expense is in the lookup yet.  If\nit is not Newton adds it to the list.  There is no limit to the\nnumber of categories you enter (only available storage space).\n\n\nNew Button\n\nThe new button adds a new entry to the expense soup and clears\nthe entry areas on the screen.\n\n\nRemove All Button\n\nThe remove all button removes all of the soups and other\ninformation related to Expensor from Newton.  After selecting\nthis button you get to confirm that this is what you really want\nto do.  If you choose OK a window comes up informing you that\nall of the soups are gone and to exit Expensor and remove it.\nYou may actually restart Expensor after exiting and you will be\nstarting as if you had just installed Expensor for the first\ntime with no data.\n\n\nAction Button\n\nThe action button gives you the normal choices of Print, Fax,\nBeam, Mail and Delete.  Printing and Faxing prints a report of\nall currently entered expenses.  Expensor is designed to be use\nfor a period of gathering expenses (for example a trip),\nprinting out the reports and then clearing those expenses for\nthe next trip.  It is a very basic application.  This may change\nin the future if there is a demand for it.  For this reason,\nprinting and faxing only give you two types of reports.\n\n\nThe first is ordered by category and the second is ordered by\nclient.  Both reports look the same except for the order that\nthe records are in and the sub-total breaks.  For the category\nreport they are in order by category (I hope this is not being\ntoo obvious) and the sub-totals are after every group of\ncategories.  The same goes for the 'By Client' report.\n\n\nAs I stated before, if there is a high enough demand for it, I\nmay add the abilities to keep expenses by date also and then be\nable to print a date range, but because of the complexity of it\n(and I do claim this to be the easiest expense program for the\nNewton platform), I have chosen to keep it simple for now.\n\n\nDelete expense does just that.  I have also chosen to use the\nstandard Newton deletion animation of throwing a piece of paper\naway.  I hope you like it.\n\n\nClose Box\n\nThe close box closes Expensor.  All entries are automatically\nsaved like most things on the Newton, so you do not have to save\nthem yourself.\n\n\nThis concludes the instructions for Expensor.",
+   "chars": 3780
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Expensor.doc",
+   "size": 3796,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/financial/Expensor/Expensor.doc"
+  },
+  {
+   "file": "Expensor.pkg",
+   "size": 37856,
+   "role": "package",
+   "download": "unna/applications/financial/Expensor/Expensor.pkg"
+  },
+  {
+   "file": "Readme.txt",
+   "size": 1415,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/financial/Expensor/Readme.txt"
+  }
+ ],
+ "notPackages": []
+}

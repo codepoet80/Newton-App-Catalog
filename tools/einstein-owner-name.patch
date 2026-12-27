@@ -1,0 +1,35 @@
+diff --git a/Emulator/Host/THostInfo.cpp b/Emulator/Host/THostInfo.cpp
+index 049269b0..163e0524 100644
+--- a/Emulator/Host/THostInfo.cpp
++++ b/Emulator/Host/THostInfo.cpp
+@@ -216,6 +216,9 @@ THostInfo::GetHostTimeZone(void) const
+ void
+ THostInfo::RetrieveUserInfo(void)
+ {
++	// EINSTEIN_OWNER_NAME: the owner's name to give the Newton, in place of
++	// the host user's (for screenshots that must not show who ran them)
++	const char* theOwnerName = ::getenv("EINSTEIN_OWNER_NAME");
+ 	do
+ 	{
+ #ifdef _WIN32
+@@ -231,7 +234,7 @@ THostInfo::RetrieveUserInfo(void)
+ 		// - Carbon access to the full name
+ 
+ 		ABAddressBookRef theABRef = ABGetSharedAddressBook();
+-		ABPersonRef theUserRef = ABGetMe(theABRef);
++		ABPersonRef theUserRef = theOwnerName ? NULL : ABGetMe(theABRef);
+ 		if (theUserRef)
+ 		{
+ 			// Good. User has a card.
+@@ -444,7 +447,10 @@ THostInfo::RetrieveUserInfo(void)
+ 		// Try pwent.
+ 		endpwent();
+ 		const char* theName = 0;
+-		if (theUserPasswdStruct)
++		if (theOwnerName)
++		{
++			theName = theOwnerName;
++		} else if (theUserPasswdStruct)
+ 		{
+ 			theName = theUserPasswdStruct->pw_gecos;
+ 		} else

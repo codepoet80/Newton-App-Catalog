@@ -1,0 +1,28 @@
+{
+ "id": "utilites-stationary-phonememoii",
+ "docs": [
+  {
+   "file": "PhoneMemo II ReadMe.txt",
+   "kind": "text",
+   "text": "Phone Memoversion 2.0by Scott Jenson\nJune 12, 1996Introduction\n\nNotePad Stationery for Newton 2.0 systems. Phone Memo helps you manage your phone calls.  It adds an additional item in the\"\nNew\" menu in the NotePad that creates notes especially setup to handle phone calls.\nI hear you ask, \"Why have stationery when you can use the Calls Application?\n\" Good Question. Here are my answers:- I spend most of my time in the NotePad and wanted something integrated with it.- I wanted alarms to remind me to call someone.- I wanted to jump to the person's Name card quickly.- I wanted new people to be added into the Names app for me.\nLots of loving care went into Phone Memo to make it useful and fun.  (Be sure to check out the alarm sounds!)  If you use it, please feed the programmer: send himemail at jenson@apple.com  Don't worry, bugs and comments accepted equally.\nPhone Memo is free but all rights are reserved by Scott Jenson.  It can also be freely distributed as long as this read me file is included with the PhoneMemo.pkg file.\nKnown limitation:  Load Phone Memo into internal memory, not onto a card.  If you put it on a card, and try to eject the card, it will give you the \"grip of death\".I kept the app small (30k) so keeping it internal shouldn't be a problem. Version 2.0\n\nI've received LOTS of great feedback from users of PhoneMemo.  There is no way to incorporate all of the requested features.  My goal has always been to keepPhone Memo clean and small.  However, the following additions seemed worth it:- Alarms now have a \"Snooze\" button- You can create a Todo item of a PhoneMemo.- There is a popup list of common notes to insert when placing a call.- The overview now shows if an alarm is set.- When creating a new card, you can set a name AND a company I've also fixed lots of bugs.  I won't bore you to death with all of them but the three that received the most mail will get a mention:- When you check a call as completed, it stays checked now.- You no longer get an extra space in phone numbers when you create a new card.- The \"Show Memo\" feature of alarms now works with BackDrop+Installing over version 1.0\n\nInstalling a new piece of stationery can be tricky.  The biggest problem is installing while you have a PhoneMemo visible.  Here is the best bet:1) Go to a folder in the NotePad with no Phone Memos in it.2) Open extras and go to the Extensions folder3) Scrub out Phone Memo 1.04) Go back to \"Unfiled icons\" and open Connection to install PhoneMemo 2.0Unfortunately, there is a bug in PhoneMemo 1.0 that will most likely force you  to reboot your Newton.  My apologies.  You will know it is time to reboot when tapping the routing button (the envelope in the upper right of the screen) willbeep at you with an error.  I thought I had that EnsureInternal thingdown (Geek joke -- sorry)",
+   "chars": 2821
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "PhoneMemo II ReadMe.txt",
+   "size": 2848,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/stationary/PhoneMemoII/PhoneMemo II ReadMe.txt"
+  },
+  {
+   "file": "PhoneMemo II.pkg",
+   "size": 44772,
+   "role": "package",
+   "download": "unna/utilites/stationary/PhoneMemoII/PhoneMemo II.pkg"
+  }
+ ],
+ "notPackages": []
+}

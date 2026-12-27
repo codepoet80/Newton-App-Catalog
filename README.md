@@ -1,0 +1,142 @@
+# Newton-App-Catalog
+
+A catalog of Apple Newton software, in the spirit of the webOS App Museum: every title from the United Network of Newton Archives (UNNA), with metadata read from the packages themselves, Extras icons, screenshots taken in the Einstein emulator, and device compatibility.
+
+The site (`site/`) is static: `index.html`, `app.js` and `style.css` read `site/data/catalog.json` (and `emulator.json`), so it can be hosted anywhere. An on-device browser for the Newton is planned.
+
+## Building the data
+
+1. Mirror UNNA (`../unna-mirror/fetch.py`): the 2006 torrent snapshot, fetched politely from unna.dillernet.com.
+2. Extract:
+   ```sh
+   tools/extract.py
+   ```
+   With no arguments it reads the trees named in `sources.json`: the UNNA mirror, and the software this catalog adds (see "Adding software"). `tools/extract.py MIRROR OUT [WORK] [--also DIR]` still names them by hand.
+   Every leaf folder of UNNA becomes an entry. Packages are found by their contents, also inside `.hqx`/`.sit`/`.sea`/`.zip` archives (unpacked with `unar`, `brew install unar`), and a package that came out of an archive (or a MacBinary wrapper) is copied, unpacked, to `site/data/unpacked/`. Everything else is downloaded from where it lies in the mirror. From each package: name, app symbols, title, version, dates, copyright, part types, the toolkit and platform file it was built with, the view size, and the icon (as PNG). Descriptions come from the readmes.
+3. Screenshots:
+   ```sh
+   tools/screenshots.py site/data --workers 4
+   ```
+   Runs every application in headless Einstein emulators (MessagePad 2000 ROM, `Newton-Toolkit/Tools/emu.py`), starting each from a clean Newton: install, open, screenshot. Results go to `site/data/emulator.json`.
+
+4. Publish to Azure Blob Storage: copy `example-config.json` to `config.json` (gitignored), fill in the container's URL, a SAS token for it (Read, Add, Create, Write, List; no Delete) and the plain-HTTP host it is served at, then:
+   ```sh
+   tools/upload.py --dry-run    # what would be sent
+   tools/upload.py
+   ```
+   The container is laid out as the mirror is: `unna/...` (the UNNA mirror, exactly as fetched), `added/...` (the catalog's additions, as they came) and `unpacked/<sha1>/<name>` (only what came out of archives, content-addressed). A file that lies loose in the mirror is linked at its own path, so nothing is stored twice. It sends only what the container lacks, and never deletes. Then it sets `site/config.json`'s `packageHost`, so the site's downloads come from the container; with no `packageHost`, the site links to `site/data/`. A Newton can't speak modern TLS, so serve the container under a host that also answers plain HTTP (a custom domain with "secure transfer required" off), as `appstorage.webosarchive.org` does for the App Museum.
+
+## Where things live
+
+- **In the repo:** all metadata. `site/data/catalog.json` (generated from the packages), `site/data/icons/`, `site/data/screenshots/`, `site/data/emulator.json`, and `curated.json`, the hand corrections (titles, descriptions, compat) that `extract.py` lays over the generated data, so they survive every regeneration. Edit `curated.json`, never `catalog.json`.
+- **In Azure:** the files themselves: the UNNA mirror, the additions and what was unpacked from archives (`site/data/unpacked/`, gitignored). Locally, `site/data/unna` and `site/data/added` are links to the two trees (made by `extract.py`, gitignored), so the site serves files from the same paths as the container.
+
+## Compatibility
+
+Inferred per entry (`compat` in `catalog.json`), marked `basis: inferred`:
+
+- **minOS**: 2.1 if built with the Newton 2.1 platform file; 2.0 if it is a `package1` or built for 2.0; otherwise 1.x.
+- **mp100** (MessagePad, 100–130 on Newton 1.x), **mp120_20** (120/130 on Newton 2.0): the OS fits and the main view fits a 240 x 336 screen.
+- **mp2000** (2000/2100, Newton 2.1): always.
+- **emate** (eMate 300, 480 x 320): the main view is at most about 320 high.
+
+An app that opened in the emulator is marked as tested on the MessagePad 2000.
+
+## Layout
+
+- `tools/newtonpkg.py`: reads packages and decodes NewtonScript objects.
+- `tools/extract.py`: builds `catalog.json`, icons and the unpacked packages.
+- `tools/screenshots.py`: runs the apps in Einstein (screenshots repacked as 4-bit PNGs by `tools/pngpack.py`). Apps that did not open keep what the screen showed (often an error or a registration dialog), shown separately on the site. It uses its own Einstein, built by `tools/build_einstein.sh`: the one in `../Einstein` plus `tools/einstein-owner-name.patch`, so the screens show "Newton User" and never your name. Without it, the tool stops.
+- `tools/upload.py`: sends the packages to Azure (standard library only, SharedKey auth).
+- `site/`: the web catalog.
+
+## curated.json
+
+Hand corrections by entry id, laid over the generated catalog on every run of
+`extract.py`. Any field may be set (`title`, `kind`, `compat`...); besides:
+
+- `description`: shown above the readme as the entry's About text.
+- `alsoIn`: more categories the entry shows under (`["games"]`).
+- `note`: one line shown on the entry page.
+- `requires`: what the software needs installed: entry ids, or the name of
+  software that is not in the archive (any text with a space). The entries
+  named get a "Needed by" link back.
+
+And settings, whose keys start with `_`:
+
+- `_collections`: folders of unrelated software side by side (Apple's sample
+  code): each item in them becomes an entry of its own.
+- `_developers`: names for package signatures, where the copyright notices do
+  not settle it (`"VtHick": "Catamount Software"`).
+
+## How some things are worked out
+
+- **Package roles.** Each package is the entry's `main` software, or a
+  `registration` helper, `remover`, `unlocker`, `runtime`, `installer`,
+  `manual`, `font` or other `part`, from its name and part titles. Helpers
+  never give an entry its title, kind or icon.
+- **Developers.** A signature (`:SAS`) is named by the copyright holder most of
+  its packages give. NTK's Apple notice and Paperback's David Fedor notice are
+  tool defaults and count only for Apple's and Paperback's own signatures;
+  `:SIG`, NTK's default signature, names no one. A name seen on under half a
+  signature's packages is a guess, so the signature itself is shown.
+- **Lost line breaks.** Some plain-text readmes reached UNNA with their Mac line
+  endings stripped. `documents.py` puts them back where the text shows a seam:
+  a heading number, a sentence running into the next, a word joined to a
+  capitalized one, and words a wrap ran together (checked against macOS's
+  spelling checker, built from `tools/spell/known.swift`).
+- **Emulator tries.** An app is tried alone; if it does not open, or says
+  something is missing, again with its runtime, part and font packages; then
+  with the clock set to its own time (demos that expired). What alerts say is
+  kept as the entry's compatibility notes.
+
+## descriptions.json
+
+A one- or two-sentence description of every entry, shown beside its
+screenshot. `tools/describe.py batches` writes what is known about each entry
+(its About or readme, packages, files, what its screen showed in the
+emulator) into batches for a reader to describe; `describe.py merge` reads the
+results back. Each description says where it came from: `about` (the
+software's own documentation), `files` (its packages, screen and other files)
+or `title` (little more than its name); the page marks the last two. Fix one
+by hand by editing its text and setting `"source": "hand"`, which a later merge
+keeps.
+
+## Adding software
+
+UNNA's snapshot is from 2006 and rarely changes; this catalog keeps adding to
+it. Added software lives in its own tree (`added` in `sources.json`, now
+`../unna-mirror/catalog-additions/files`), laid out the way UNNA is
+(`games/ColumbosMysteryCapers/...`), and goes to the same storage as the rest.
+Each addition is recorded in `additions.json`, in this repo: when it was
+added and where the copy came from, which the entry page shows in place of
+UNNA's links. The site's Source filter and a "new" mark on the tile set them
+apart.
+
+```sh
+tools/add.py ~/Downloads/SomeApp games --source "Read from the author's original disk, 1996"
+```
+
+`add.py` copies a folder (the package with its readme and anything else) or a
+single file into the tree as CATEGORY/NAME, leaving out Finder's dot files.
+It stops if a package is already in the catalog (`--force` to add anyway),
+records the addition, runs `extract.py`, points out other entries with the
+same app (another version?), and runs the emulator for the new entry. Then:
+
+- a description in `descriptions.json`, `"source": "hand"` (or a describe
+  batch: `describe.py batches site/data OUT --only-missing`)
+- curated fields as for any entry: `title`, `kind`, `note`, `requires` in
+  `curated.json`
+- a readme next to the package says what it is and where this copy came
+  from, for anyone who downloads it
+
+## The home page
+
+`site/home.json`, edited by hand and read by the site as it is (no rebuild):
+`intro` (the paragraph under the title), `hero` (the three screenshots in the
+collage), `featured` and `new` (entry ids in the order shown; an entry's id is
+in its address, `#/app/<id>`). An item can be `{"id": ..., "blurb": "..."}`
+to say something other than the entry's description. An empty `new` shows the
+latest additions from `additions.json`. The full list with filters is at
+`#/browse`; the home page's search and category links open it filtered
+(`#/browse?q=chess`, `#/browse?category=games`).

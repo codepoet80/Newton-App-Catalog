@@ -1,0 +1,41 @@
+// What is on the screen besides the Notes and the button bar: one line per
+// window (W), per labeled button in it (B) and per piece of text in it (T), as
+//   W~symbol~left~top~right~bottom   B~label~left~top~right~bottom   T~text
+// separated by "^". Used by screenshots.py to get past dialogs, and to keep
+// what they said.
+begin
+	local out := "";
+	local box := func(v) begin
+		local b := v:GlobalBox();
+		"~" & b.left & "~" & b.top & "~" & b.right & "~" & b.bottom
+	end;
+	local clean := func(s) begin
+		s := Clone(s);   // StrReplace changes the string itself
+		StrReplace(s, "^", " ", nil);
+		StrReplace(s, "~", " ", nil);
+		StrReplace(s, "\n", " ", nil);
+		if StrLen(s) > 400 then SubStr(s, 0, 400) else s
+	end;
+	local walk;
+	walk := func(v, depth) begin
+		if depth < 8 and Visible(v) then begin
+			if v.buttonClickScript then begin
+				local b := v:GlobalBox();
+				if IsString(v.text) and StrLen(v.text) < 40 then
+					out := out & "B~" & v.text & call box with (v) & "^"
+				else if b.right - b.left <= 24 and b.bottom - b.top <= 24 then
+					out := out & "B~[x]" & call box with (v) & "^";
+			end else if IsString(v.text) and StrLen(v.text) > 0 then
+				out := out & "T~" & call clean with (v.text) & "^";
+			foreach c in v:ChildViewFrames() do
+				call walk with (c, depth + 1);
+		end;
+	end;
+	foreach w in GetRoot():ChildViewFrames() do
+		if Visible(w) and w.appSymbol <> 'paperroll and w.appSymbol <> 'buttons then begin
+			out := out & "W~" & (if w.appSymbol then SPrintObject(w.appSymbol) else "?") & call box with (w) & "^";
+			foreach c in w:ChildViewFrames() do
+				call walk with (c, 1);
+		end;
+	out
+end

@@ -1,0 +1,97 @@
+{
+ "id": "apple-development-examples-samplecodemac-cardfileextensions1sea",
+ "docs": [
+  {
+   "file": "Cardfile Extensions-1.sea.hqx/Cardfile Extensions-1/Cardfile Extensions.text",
+   "kind": "text",
+   "text": "// Text of project Cardfile Extensions written on 11/22/95 at 6:38 PM\n// Beginning of file Social Security Stationery\n\n// Before Script for \"_view000\"\n// Copyright ©1995 Apple Computer, Inc.  All rights reserved.\n\n\n_view000 :=\n    {viewBounds: {left: 0, top: 0, right: 0, bottom: 0},\n     viewFlags: 1,\n     viewFormat: 0,\n     viewJustify: 240,\n     name: \"Social Security\",\n     infoFrame:\n       {\n       \tcheckPrefix: '[true, nil],\t\t\t\t// single-instance appears in top level of soup entry\n       \t\t\t\t\t\t\t\t\t\t\t// no multiple-instance since socsecnum is unique\n       \tcheckPaths: '[|socialSecurity:PIEDTS|],\t// slot where data is stored\n       \tformatFunc: func(data) begin \t\t\t// <data> will be an array with one elt, <soupentry>.socsecnum\n       \t\tif StrFilled(data[0]) then\n       \t\t\tParamStr(\"Soc sec #: ^0\", data);\t// return string to show in All Info view\n       \t\telse\n       \t\t\t\"\";\t\t\t\t\t\t\t\t\t// must return a string\n       \tend,\n       },\n     protection:\n       'private\t\t// only show up in Names, not in IOBox\n       ,\n     symbol: '|socialSecurity:PIEDTS|,\n     type:\n       'editor\t\t// so it will show up in \"Add\" menu\n       ,\n     viewClass: 74\n    };\n\n_view001 :=\n    {path: '|socialSecurity:PIEDTS|,\n     viewBounds: {left: 0, top: 0, right: 0, bottom: 40},\n     label: \"Social Security\",\n     viewLineSpacing: 32,\n     _proto: @422\n    };\nAddStepForm(_view000, _view001);\n\n\nconstant |layout_Social Security Stationery| := _view000;\n// End of file Social Security Stationery\n// Beginning of file Cars Stationery\n\n// Before Script for \"_view002\"\n// Copyright ©1995 Apple Computer, Inc.  All rights reserved.\n\n\n_view002 :=\n    {viewBounds: {left: 0, top: 0, right: 0, bottom: 0},\n     viewFlags: 1,\n     viewFormat: 0,\n     viewJustify: 240,\n     name:\n       \"Car\"\t// what will appear in the Add menu\n       ,\n     infoFrame:\n       {\n       \tcheckPrefix: '[nil, [pathExpr: |cars:PIEDTS|]],\t// multiple-instances appear in array called 'cars\n       \tcheckPaths: '[make, model],\t\t\t\t\t\t// slots in car frame where data is stored\n       \tformatFunc: func(data) begin \t\t\t\t\t// <data> will be [cars.make, cars.model] for one car\n       \t\tParamStr(\"Car: ^?0^0 ||^1\", data);\t\t\t// return string to show in All Info view\n       \tend,\n       },\n     protection:\n       'private\t\t// only show in Names, not in IOBox\n       ,\n     symbol: '|cars:PIEDTS|,\n     type:\n       'editor\t\t// editors will show up in Add menu\n       ,\n     viewClass: 74\n    };\n\nmake :=\n    {\n     path:\n       nil\t\t// will be set dynamically by viewSetupFormScript\n       ,\n     viewJustify: 8240,\n     viewBounds: {left: 0, top: 0, right: 0, bottom: 40},\n     label: \"Make\",\n     viewLineSpacing: 32,\n     flavor:\n       {\n               _proto: newtCustomFilter,\n               recFlags: vVisible + vClickable + vGesturesAllowed + vPunctuationAllowed + vCapsRequired,\n       },\n     viewSetupFormScript:\n       func()\n       begin\n       \tif IsSymbol(selectedPath) then\n       \t\tself.path := [pathExpr: selectedPath]\n       \telse\n       \t\tself.path := Clone(selectedPath);\n       \tAddArraySlot(path, 'make);\n       \tinherited:?viewSetupFormScript();\n       end,\n     debug: \"make\",\n     _proto: @422\n    };\nAddStepForm(_view002, make);\n\n\nmodel :=\n    {\n     path:\n       nil\t\t// will be set dynamically by viewSetupFormScript\n       ,\n     viewJustify: 8240,\n     viewBounds: {left: 0, top: 0, right: 0, bottom: 40},\n     flavor:\n       {\n               _proto: newtCustomFilter,\n               recFlags: vVisible + vClickable + vGesturesAllowed + vPunctuationAllowed + vCapsRequired,\n       },\n     label: \"Model\",\n     viewLineSpacing: 32,\n     viewSetupFormScript:\n       func()\n       begin\n       \tif IsSymbol(selectedPath) then\n       \t\tself.path := [pathExpr: selectedPath]\n       \telse\n       \t\tself.path := Clone(selectedPath);\n       \tAddArraySlot(path, 'model);\n       \tinherited:?viewSetupFormScript();\n       end,\n     debug: \"model\",\n     _proto: @422\n    };\nAddStepForm(_view002, model);\n\n\nconstant |layout_Cars Stationery| := _view002;\n// End of file Cars Stationery\n// Beginning of file Sorton Layout\n\n// Before Script for \"_view003\"\n// Copyright ©1995 Apple Computer, Inc.  All rights reserved.\n\n\n_view003 :=\n    {\n     masterSoupSlot:\n       'Names\t\t// will be a layout for the cardfile soup\n       ,\n     name: \"Sorton\",\n     viewFlags: 1,\n     viewFormat: 0,\n     forceNewEntry: nil,\n     protection:\n       'public\t\t\t// show up in IOBox too\n       ,\n     symbol: '|sortonLayout:PIEDTS|,\n     type:\n       'viewer\t\t// show up in \"Show\" menu\n       ,\n     viewBounds: {left: 0, top: 0, right: 0, bottom: 0},\n     viewJustify: 240,\n     _proto: @402\n    };\n\n_view004 :=\n    {viewBounds: {left: 5, top: 5, right: 0, bottom: 28},\n     viewJustify: 240,\n     _proto: @406\n    };\nAddStepForm(_view003, _view004);\n\n_view005 :=\n    {path: 'sorton,\n     viewJustify: 8388656,\n     viewBounds: {left: 8, top: 16, right: 24, bottom: 32}\n     ,\n     viewFont: userFont18,\n     _proto: @414\n    };\nAddStepForm(_view004, _view005);\n\n\nconstant |layout_Sorton Layout| := _view003;\n// End of file Sorton Layout\n// Beginning of file Car DataDef\n\n// Before Script for \"_view006\"\n// Copyright ©1995 Apple Computer, Inc.  All rights reserved.\n\n\n_view006 :=\n    {symbol: '|car:PIEDTS|,\n     name:\n       \"Car\"\t\t// appears in the \"New\" menu\n       ,\n     description:\n       \"Car\"\t\t// long description of data (unused by Names app)\n       ,\n     superSymbol:\n       'names\t\t// stationery for card file\n       ,\n     icon: GetPictAsBits(\"CarIcon\", nil),\n     overviewIcon: GetPictAsBits(\"CarOverviewIcon\", nil),\n     MakeNewEntry:\n       func()\n       \tClone('{version: 2, class: |car:PIEDTS|});,\n     TextScript:\n       func()\n       \t// this call works if infoFrame's formatFunc is correct.\n       \tGetRoot().cardfile:kGenericTextFunc(target);,\n     StringExtract:\n       func(entry, nLines)\n       \tParamStr(\"^0\", [entry.carName]);,\n     viewsToDisplay:\n       // this is required only for CardFile dataDefs (same with overviewIcon)\n       ['default, '|carMakeModel:PIEDTS|]\t// viewDefs to show in Add button.\n\n       // could use an empty array here, you'd still get all the views,\n       // but the ones that appear in the array will be first in the list,\n       // and in the order the appear in the array.\n       ,\n     _proto: @451\n    };\n\n\nconstant |layout_Car DataDef| := _view006;\n// End of file Car DataDef\n// Beginning of file Car Name ViewDef\n\n// Before Script for \"_view007\"\n// Copyright ©1995 Apple Computer, Inc.  All rights reserved.\n\n\n_view007 :=\n    {viewBounds: {left: 0, top: 0, right: 0, bottom: 0},\n     viewFlags: 1,\n     viewFormat: 0,\n     viewJustify: 240,\n     infoFrame:\n       {\n       \tcheckPrefix: '[true, nil],\t\t\t\t// each car has one name\n       \tcheckPaths: '[carname],\t\t\t\t\t// slot in entry where data is stored\n       \t\t\t\t\t\t\t\t\t\t\t// don't need suffix in this case, because we control the\n       \t\t\t\t\t\t\t\t\t\t\t// entire soup entry (via the 'class slot)\n       \tformatFunc: func(data) begin \t\t\t// <data> will be [<entry>.carname]\n       \t\tParamStr(\"^0\", data);\t\t\t\t// return string to show in All Info view\n       \tend,\n       },\n     protection:\n       'private\t\t// show up only in Names, not in IOBox\n       ,\n     symbol:\n       'default\t\t// every dataDef must have at least one 'default viewDef\n       ,\n     type:\n       'editor\t\t// will show up in \"Add\" menu\n       ,\n     name: \"Name\",\n     viewClass: 74\n    };\n\nname :=\n    {path: 'carname,\n     viewJustify: 8240,\n     viewBounds: {left: 0, top: 0, right: 0, bottom: 40},\n     viewLineSpacing: 32,\n     flavor:\n       {\n               _proto: newtCustomFilter,\n               recFlags: vVisible + vClickable + vGesturesAllowed + vPunctuationAllowed + vCapsRequired,\n       },\n     viewQuitScript:\n       func()\n       \tbegin\n       \t\ttarget.sorton := target.(path);\t\t// Names soup requires a value in 'sorton\n       \t\tinherited:?viewQuitScript();\t\t// this method is defined internally\n       \tend,\n     debug: \"name\",\n     _proto: @422\n    };\nAddStepForm(_view007, name);\n\n\nconstant |layout_Car Name ViewDef| := _view007;\n// End of file Car Name ViewDef\n// Beginning of file Car Make/Model ViewDef\n\n// Before Script for \"_view008\"\n// Copyright ©1995 Apple Computer, Inc.  All rights reserved.\n\n\n_view008 :=\n    {viewBounds: {left: 0, top: 0, right: 0, bottom: 0},\n     viewFlags: 1,\n     viewFormat: 0,\n     viewJustify: 240,\n     name: \"Car Info\",\n     infoFrame:\n       {\n       \tcheckPrefix: '[true, nil],\t\t\t\t// each car has one make and model, at top level\n       \tcheckPaths: '[make, model],\t\t\t\t// slots in entry where data is stored\n       \tformatFunc: func(data) begin \t\t\t// <data> will be [<entry>.make, <entry>.model]\n       \t\tParamStr(\"Car: ^?0^0 ||^1\", data);\t\t// return string to show in All Info view\n       \tend,\n       },\n     protection:\n       'private\t\t// show up in Names only, not IOBox\n       ,\n     symbol: '|carMakeModel:PIEDTS|,\n     type:\n       'editor\t\t\t// show up in \"Add\" menu\n       ,\n     viewClass: 74\n    };\n\nmake :=\n    {path: 'make,\n     viewJustify: 8240,\n     viewBounds: {left: 0, top: 0, right: 0, bottom: 40},\n     flavor:\n       {\n               _proto: newtCustomFilter,\n               recFlags: vVisible + vClickable + vGesturesAllowed + vPunctuationAllowed + vCapsRequired,\n       },\n     viewLineSpacing: 32,\n     label: \"Make\",\n     debug: \"make\",\n     _proto: @422\n    };\nAddStepForm(_view008, make);\n\n\nmodel :=\n    {path: 'model,\n     viewJustify: 8240,\n     viewBounds: {left: 0, top: 0, right: 0, bottom: 40},\n     flavor:\n       {\n               _proto: newtCustomFilter,\n               recFlags: vVisible + vClickable + vGesturesAllowed + vPunctuationAllowed + vCapsRequired,\n       },\n     viewLineSpacing: 32,\n     label: \"Model\",\n     debug: \"model\",\n     _proto: @422\n    };\nAddStepForm(_view008, model);\n\n\nconstant |layout_Car Make/Model ViewDef| := _view008;\n// End of file Car Make/Model ViewDef\n// Beginning of file Car Bizcard ViewDef\n\n// Before Script for \"_view009\"\n// Copyright ©1995 Apple Computer, Inc.  All rights reserved.\n\n\n_view009 :=\n    {viewBounds: {left: 0, top: 0, right: 240, bottom: 160},\n     viewFlags: 33,\n     viewFormat: 0,\n     viewJustify: 80,\n     bizCardIcon: nil,\n     bizCardNum:\n       1001\t// cardType that corresponds to this format\n       ,\n     name:\n       \"CarDef Bizcard\"\t\t// not currently used by Names application\n       ,\n     symbol: '|carBizCard:PIEDTS|,\n     type:\n       'bizcard\t\t// means something special to Names app -- small, readonly view\n       ,\n     viewClass: 74\n    };\n\ncarname :=\n    {\n     text:\n       nil\t\t// set by viewSetupFormScript\n       ,\n     viewBounds: {left: 5, top: 5, right: 0, bottom: 28},\n     viewSetupFormScript:\n       func()\n       \tbegin\n       \t\tself.text := target.carname;\t// get data out of soup entry\n       \t\tinherited:?viewSetupFormScript();\n       \tend,\n     viewFont: userFont18,\n     viewJustify: 8388656,\n     debug: \"carname\",\n     _proto: @218\n    };\nAddStepForm(_view009, carname);\n\n\nconstant |layout_Car Bizcard ViewDef| := _view009;\n// End of file Car Bizcard ViewDef\n// Beginning of text file Install & Remove Scripts.f\n// Copyright ©1995 Apple Computer, Inc.  All rights reserved.\n\n\n// use this to guarantee that this package will not be installed on\n// a unit which does not include exactly version 2.0 of the Card File application.\n// If the version is > 2, then these APIs are *not* guaranteed to work, so we check for this...\nSetPartFrameSlot('DoNotInstall, func()\n\tnot getroot().cardfile or (getroot().cardfile.version and getroot().cardfile.version > 2));\n\nInstallScript := func(partFrame, removeFrame)\n\tbegin\n\t\t// stationery that takes just one value\n\t\tRegisterViewDef(GetLayout(\"Social Security Stationery\"), EnsureInternal('person));\n\n\t\t// stationery that can have multiple values\n\t\tRegisterViewDef(GetLayout(\"Cars Stationery\"), EnsureInternal('person));\n\t\tRegisterViewDef(GetLayout(\"Cars Stationery\"), EnsureInternal('company));\n\n\t\t// add a new layout window to \"Show\" menu\n\t\tGetRoot().cardfile:AddLayout(GetLayout(\"Sorton Layout\"));\n\n\t\t// new data type for cardfile (not 'person, 'group)\n\t\tlocal dataDefSym := EnsureInternal('|car:PIEDTS|);\n\t\tRegDataDef(dataDefSym, GetLayout(\"Car DataDef\"));\n\t\tRegisterViewDef(GetLayout(\"Car Name ViewDef\"), dataDefSym);\n\t\tRegisterViewDef(GetLayout(\"Car Make/Model ViewDef\"), dataDefSym);\n\t\tRegisterViewDef(GetLayout(\"Car Bizcard ViewDef\"), dataDefSym);\n\t\tRegisterViewDef(GetViewDefs('person).allInfo, dataDefSym);\t// steal AllInfo view from cardfile\n\n\tend;\n\nRemoveScript := func(removeFrame)\n\tbegin\n\t\tUnregisterViewDef('|socialSecurity:PIEDTS|, 'person);\n\t\t// call kXMitViewDefChangeFunc with ('|socialSecurity:PIEDTS|, 'person, 'remove, kAppSymbol);\n\n\t\tUnregisterViewDef('|cars:PIEDTS|, 'person);\n\t\tUnregisterViewDef('|cars:PIEDTS|, 'company);\n\n\t\t// don't use GetRoot().cardfile:RemoveLayout('|sortonLayout:PIEDTS|);\n\t\tcall kCardFileSafeRemoveLayoutFunc with ('|sortonLayout:PIEDTS|);\n\n\t\tUnRegDataDef('|car:PIEDTS|);\n\t\t// Removal is currently unsafe.  There is no notification to the application that\n\t\t// may be using the stationery that it has been removed.\n\t\t// Newton Engineering is working on a solution, which will be something like this:\n\t\t// call kXmitDataDefChangeFunc with ('|car:PIEDTS|, 'remove, kAppSymbol);\n\t\tUnregisterViewDef('default, '|car:PIEDTS|);\n\t\tUnregisterViewDef('|carMakeModel:PIEDTS|, '|car:PIEDTS|);\n\t\tUnregisterViewDef('|carBizCard:PIEDTS|, '|car:PIEDTS|);\n\t\tUnregisterViewDef('allinfo, '|car:PIEDTS|);\n\tend;\n// End of text file Install & Remove Scripts.f",
+   "shared": true,
+   "chars": 13547
+  },
+  {
+   "file": "Cardfile Extensions-1.sea.hqx/Cardfile Extensions-1/Install & Remove Scripts.f",
+   "kind": "source",
+   "text": "// Copyright ©1995 Apple Computer, Inc.  All rights reserved.\n\n\n// use this to guarantee that this package will not be installed on\n// a unit which does not include exactly version 2.0 of the Card File application.\n// If the version is > 2, then these APIs are *not* guaranteed to work, so we check for this...\nSetPartFrameSlot('DoNotInstall, func()\n\tnot getroot().cardfile or (getroot().cardfile.version and getroot().cardfile.version > 2));\n\nInstallScript := func(partFrame, removeFrame)\n\tbegin\n\t\t// stationery that takes just one value\n\t\tRegisterViewDef(GetLayout(\"Social Security Stationery\"), EnsureInternal('person));\n\n\t\t// stationery that can have multiple values\n\t\tRegisterViewDef(GetLayout(\"Cars Stationery\"), EnsureInternal('person));\n\t\tRegisterViewDef(GetLayout(\"Cars Stationery\"), EnsureInternal('company));\n\n\t\t// add a new layout window to \"Show\" menu\n\t\tGetRoot().cardfile:AddLayout(GetLayout(\"Sorton Layout\"));\n\n\t\t// new data type for cardfile (not 'person, 'group)\n\t\tlocal dataDefSym := EnsureInternal('|car:PIEDTS|);\n\t\tRegDataDef(dataDefSym, GetLayout(\"Car DataDef\"));\n\t\tRegisterViewDef(GetLayout(\"Car Name ViewDef\"), dataDefSym);\n\t\tRegisterViewDef(GetLayout(\"Car Make/Model ViewDef\"), dataDefSym);\n\t\tRegisterViewDef(GetLayout(\"Car Bizcard ViewDef\"), dataDefSym);\n\t\tRegisterViewDef(GetViewDefs('person).allInfo, dataDefSym);\t// steal AllInfo view from cardfile\n\n\tend;\n\nRemoveScript := func(removeFrame)\n\tbegin\n\t\tUnregisterViewDef('|socialSecurity:PIEDTS|, 'person);\n\t\t// call kXMitViewDefChangeFunc with ('|socialSecurity:PIEDTS|, 'person, 'remove, kAppSymbol);\n\n\t\tUnregisterViewDef('|cars:PIEDTS|, 'person);\n\t\tUnregisterViewDef('|cars:PIEDTS|, 'company);\n\n\t\t// don't use GetRoot().cardfile:RemoveLayout('|sortonLayout:PIEDTS|);\n\t\tcall kCardFileSafeRemoveLayoutFunc with ('|sortonLayout:PIEDTS|);\n\n\t\tUnRegDataDef('|car:PIEDTS|);\n\t\t// Removal is currently unsafe.  There is no notification to the application that\n\t\t// may be using the stationery that it has been removed.\n\t\t// Newton Engineering is working on a solution, which will be something like this:\n\t\t// call kXmitDataDefChangeFunc with ('|car:PIEDTS|, 'remove, kAppSymbol);\n\t\tUnregisterViewDef('default, '|car:PIEDTS|);\n\t\tUnregisterViewDef('|carMakeModel:PIEDTS|, '|car:PIEDTS|);\n\t\tUnregisterViewDef('|carBizCard:PIEDTS|, '|car:PIEDTS|);\n\t\tUnregisterViewDef('allinfo, '|car:PIEDTS|);\n\tend;",
+   "shared": true,
+   "chars": 2364
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Cardfile Extensions-1.sea.hqx",
+   "size": 60305,
+   "role": "archive",
+   "download": "unna/apple/development/Examples/SampleCodeMac/Cardfile Extensions-1.sea.hqx"
+  },
+  {
+   "file": "Cardfile Extensions-1.sea.hqx/Cardfile Extensions-1/Car Name ViewDef",
+   "size": 2639,
+   "role": "other"
+  },
+  {
+   "file": "Cardfile Extensions-1.sea.hqx/Cardfile Extensions-1/Car DataDef",
+   "size": 3005,
+   "role": "other"
+  },
+  {
+   "file": "Cardfile Extensions-1.sea.hqx/Cardfile Extensions-1/Car Bizcard ViewDef",
+   "size": 1599,
+   "role": "other"
+  },
+  {
+   "file": "Cardfile Extensions-1.sea.hqx/Cardfile Extensions-1/Social Security Stationery",
+   "size": 2120,
+   "role": "other"
+  },
+  {
+   "file": "Cardfile Extensions-1.sea.hqx/Cardfile Extensions-1/Cardfile Extensions.pkg",
+   "size": 9640,
+   "role": "package",
+   "download": "unpacked/385715a53484/Cardfile Extensions.pkg"
+  },
+  {
+   "file": "Cardfile Extensions-1.sea.hqx/Cardfile Extensions-1/Cardfile Extensions.rsrc",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "Cardfile Extensions-1.sea.hqx/Cardfile Extensions-1/Car Make:Model ViewDef",
+   "size": 2583,
+   "role": "other"
+  },
+  {
+   "file": "Cardfile Extensions-1.sea.hqx/Cardfile Extensions-1/Sorton Layout",
+   "size": 1324,
+   "role": "other"
+  },
+  {
+   "file": "Cardfile Extensions-1.sea.hqx/Cardfile Extensions-1/Cardfile Extensions.text",
+   "size": 13583,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Cardfile Extensions-1.sea.hqx/Cardfile Extensions-1/Cars Stationery",
+   "size": 3774,
+   "role": "other"
+  },
+  {
+   "file": "Cardfile Extensions-1.sea.hqx/Cardfile Extensions-1/Install & Remove Scripts.f",
+   "size": 2374,
+   "role": "document",
+   "kind": "source"
+  },
+  {
+   "file": "Cardfile Extensions-1.sea.hqx/Cardfile Extensions-1/Cardfile Extensions",
+   "size": 4058,
+   "role": "other"
+  },
+  {
+   "file": "Cardfile Extensions-1.sea.hqx/Cardfile Extensions-1/README.Cardfile Extensions",
+   "size": 4911,
+   "role": "other"
+  }
+ ],
+ "notPackages": []
+}

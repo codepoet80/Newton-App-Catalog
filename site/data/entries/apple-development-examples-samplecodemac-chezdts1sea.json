@@ -1,0 +1,209 @@
+{
+ "id": "apple-development-examples-samplecodemac-chezdts1sea",
+ "docs": [
+  {
+   "file": "ChezDTS-1.sea.hqx/ChezDTS-1/ChezDTS.text",
+   "kind": "text",
+   "text": "// Text of project ChezDTS written on 5/22/96 at 8:07 PM\n// Beginning of text file ChezDTS constants\n/*\n**      Newton Developer Technical Support Sample Code\n**\n**      Chez DTS - How to register application pieces and not waste heap\n**\n**      by David Fedor, Newton Developer Technical Support\n**\n**      Copyright © 1996 by Apple Computer, Inc.  All rights reserved.\n**\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation is 100% yours.  You are not\n**      permitted to modify and redistribute the source as \"DTS Sample Code.\"\n**      If you are going to re-distribute the source, we require that you\n**      make it clear in the source that the code was descended from\n**      Apple-provided sample code, but that you've made changes.\n*/\n\n// This is the symbol for the global registry\nconstant kChezDTSFrame := '|ChezDTSRegistry:DTS|;\n\n// This is the symbol for the main application's base view\nconstant kChezDTSAppSym := '|ChezDTS:DTS|;\n\n\n// The kChezDTSRegisterFunc and kChezDTSUnRegisterFunc functions are\n// just called by the auto parts... they're not used by the app at all.\n\nDefConst('kChezDTSRegisterFunc, func(sym, frame)\n\tbegin\n\t\t// create the registry if necessary\n\t\tif not IsFrame(GetGlobalVar(kChezDTSFrame)) then\n\t\t\tDefGlobalVar(EnsureInternal(kChezDTSFrame), TotalClone('{}));\n\n\t\t// register this object\n\t\tGetGlobalVar(kChezDTSFrame).(EnsureInternal(sym)) := frame;\n\n\t\t// let the app know things changed.\n\t\tAddProcrastinatedCall(kChezDTSAppSym,\n\t\t\tfunc() if GetRoot().(kChezDTSAppSym) then\n\t\t\t\tGetRoot().(kChezDTSAppSym):?ThingsChanged(), nil, 1);\n\tend);\n\nDefConst('kChezDTSUnRegisterFunc, func(sym)\n\tbegin\n\t\t// unregister this object\n\t\tRemoveSlot(GetGlobalVar(kChezDTSFrame), sym);\n\n\t\t// let the app know things changed.\n\t\tAddProcrastinatedCall(kChezDTSAppSym,\n\t\t\tfunc() if GetRoot().(kChezDTSAppSym) then\n\t\t\t\tGetRoot().(kChezDTSAppSym):?ThingsChanged(), nil, 1);\n\tend);\n// End of text file ChezDTS constants\n// Beginning of file ChezDTS form\n\n// Before Script for \"baseview\"\n/*\n**      Newton Developer Technical Support Sample Code\n**\n**      Chez DTS - How to register application pieces and not waste heap\n**\n**      by David Fedor, Newton Developer Technical Support\n**\n**      Copyright © 1996 by Apple Computer, Inc.  All rights reserved.\n**\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation is 100% yours.  You are not\n**      permitted to modify and redistribute the source as \"DTS Sample Code.\"\n**      If you are going to re-distribute the source, we require that you\n**      make it clear in the source that the code was descended from\n**      Apple-provided sample code, but that you've made changes.\n*/\n\nbaseview :=\n    {viewBounds: {left: 15, top: 15, right: 85, bottom: 60},\n     viewFlags: 1,\n     viewFormat: 50332241,\n     declareSelf: 'base,\n     ThingsChanged:\n       func()\n       \tbegin\n       \t\tif thelist then\t\t// We might not be open when this method is called...\n       \t\t\tthelist:RedoDisplay();\n       \tend,\n     reorienttoscreen:\n       // Allow the app to work when the screen is rotated.\n       // The viewBounds are proportional to the screen size,\n       // so we don't care at all what size screen we're on.\n\n       ROM_DefRotateFunc\t,\n     viewJustify: -67108864,\n     debug: \"baseview\",\n     viewClass: 74\n    };\n\n_view000 :=\n    {title: \"Chez DTS\",\n     viewBounds: {left: 0, top: 3, right: 112, bottom: 19},\n     viewJustify: 22,\n     _proto: @229\n    };\nAddStepForm(baseview, _view000);\n\n\n_view001 :=\n    {text: \"Tonight's specials are:\",\n     viewBounds: {left: 6, top: 24, right: 150, bottom: 40},\n     _proto: @218\n    };\nAddStepForm(baseview, _view001);\n\n\nthelist :=\n    {viewBounds: {left: 15, top: 40, right: -17, bottom: -20},\n     viewFlags: 35,\n     viewFont: simpleFont9,\n     viewFormat: 337,\n     viewLineSpacing: 11,\n     redoDisplay:\n       func()\n       begin\n       \tlocal thetext;\n\n       \t// just to make sure, check that the frame exists\n       \tif not IsFrame(GetGlobalVar(kChezDTSFrame)) then\n       \t\tthetext := \"\";\n       \telse\n       \t\t// Get the titles for each installed element, with a carriage return between each one.\n       \t\t// (I added a space at the front of each line to make it look a little better.)\n       \t\tthetext := Stringer(foreach v in GetGlobalVar(kChezDTSFrame) collect \" \" & v.title & $\\n);\n\n       \t// stick the list in our paragraph view\n       \tif strlen(thetext) >0 then\n       \t\tSetValue(self, 'text, thetext);\n       \telse\n       \t\t// No auto parts have been registered!  The cupboard is bare!\n       \t\tSetValue(self, 'text, \"\\n\\n    (Sorry, we're closed!)\");\n\n       end,\n     viewSetupFormScript:\n       func()\n       \tbegin\n       \t\tself:RedoDisplay();\n       \tend,\n     viewJustify: 240,\n     debug: \"thelist\",\n     viewClass: 81\n    };\nAddStepForm(baseview, thelist);\nStepDeclare(baseview, thelist, 'thelist);\n\n\n_view002 := {_proto: @166};\nAddStepForm(baseview, _view002);\n\n\nconstant |layout_ChezDTS form| := baseview;\n// End of file ChezDTS form",
+   "chars": 5241
+  },
+  {
+   "file": "ChezDTS-1.sea.hqx/ChezDTS-1/ChezDTS constants",
+   "kind": "text",
+   "text": "/*\n**      Newton Developer Technical Support Sample Code\n**\n**      Chez DTS - How to register application pieces and not waste heap\n**\n**      by David Fedor, Newton Developer Technical Support\n**\n**      Copyright © 1996 by Apple Computer, Inc.  All rights reserved.\n**\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation is 100% yours.  You are not\n**      permitted to modify and redistribute the source as \"DTS Sample Code.\"\n**      If you are going to re-distribute the source, we require that you\n**      make it clear in the source that the code was descended from\n**      Apple-provided sample code, but that you've made changes.\n*/\n\n// This is the symbol for the global registry\nconstant kChezDTSFrame := '|ChezDTSRegistry:DTS|;\n\n// This is the symbol for the main application's base view\nconstant kChezDTSAppSym := '|ChezDTS:DTS|;\n\n\n// The kChezDTSRegisterFunc and kChezDTSUnRegisterFunc functions are\n// just called by the auto parts... they're not used by the app at all.\n\nDefConst('kChezDTSRegisterFunc, func(sym, frame)\n\tbegin\n\t\t// create the registry if necessary\n\t\tif not IsFrame(GetGlobalVar(kChezDTSFrame)) then\n\t\t\tDefGlobalVar(EnsureInternal(kChezDTSFrame), TotalClone('{}));\n\n\t\t// register this object\n\t\tGetGlobalVar(kChezDTSFrame).(EnsureInternal(sym)) := frame;\n\n\t\t// let the app know things changed.\n\t\tAddProcrastinatedCall(kChezDTSAppSym,\n\t\t\tfunc() if GetRoot().(kChezDTSAppSym) then\n\t\t\t\tGetRoot().(kChezDTSAppSym):?ThingsChanged(), nil, 1);\n\tend);\n\nDefConst('kChezDTSUnRegisterFunc, func(sym)\n\tbegin\n\t\t// unregister this object\n\t\tRemoveSlot(GetGlobalVar(kChezDTSFrame), sym);\n\n\t\t// let the app know things changed.\n\t\tAddProcrastinatedCall(kChezDTSAppSym,\n\t\t\tfunc() if GetRoot().(kChezDTSAppSym) then\n\t\t\t\tGetRoot().(kChezDTSAppSym):?ThingsChanged(), nil, 1);\n\tend);",
+   "shared": true,
+   "chars": 1929
+  },
+  {
+   "file": "ChezDTS-1.sea.hqx/ChezDTS-1/French Onion autopart",
+   "kind": "text",
+   "text": "/*\n**      Newton Developer Technical Support Sample Code\n**\n**      Chez DTS - How to register application pieces and not waste heap\n**      Auto part for French Onion Soup (part of the Chez DTS sample)\n**\n**      by David Fedor, Newton Developer Technical Support\n**\n**      Copyright © 1996 by Apple Computer, Inc.  All rights reserved.\n**\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation is 100% yours.  You are not\n**      permitted to modify and redistribute the source as \"DTS Sample Code.\"\n**      If you are going to re-distribute the source, we require that you\n**      make it clear in the source that the code was descended from\n**      Apple-provided sample code, but that you've made changes.\n*/\n\n// Doesn't do anything other than register itself in the \"ChezDTS\" frame,\n// using just enough of the heap to survive card removal.\n\ninstallscript := func(partFrame, removeFrame) begin\n\tcall kChezDTSRegisterFunc with (kAppSymbol,\n\t\t\t\t'{title:\t\"French Onion Soup\",\n\t\t\t\t  color:\tbrownish});\nend;\n\nRemoveScript := func(partFrame)\n\tbegin\n\t\tcall kChezDTSUnregisterFunc with (kAppSymbol);\n\tend;",
+   "shared": true,
+   "chars": 1240
+  },
+  {
+   "file": "ChezDTS-1.sea.hqx/ChezDTS-1/French Onion.text",
+   "kind": "text",
+   "text": "// Text of project French Onion written on 5/22/96 at 8:07 PM\n// Beginning of text file ChezDTS constants\n/*\n**      Newton Developer Technical Support Sample Code\n**\n**      Chez DTS - How to register application pieces and not waste heap\n**\n**      by David Fedor, Newton Developer Technical Support\n**\n**      Copyright © 1996 by Apple Computer, Inc.  All rights reserved.\n**\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation is 100% yours.  You are not\n**      permitted to modify and redistribute the source as \"DTS Sample Code.\"\n**      If you are going to re-distribute the source, we require that you\n**      make it clear in the source that the code was descended from\n**      Apple-provided sample code, but that you've made changes.\n*/\n\n// This is the symbol for the global registry\nconstant kChezDTSFrame := '|ChezDTSRegistry:DTS|;\n\n// This is the symbol for the main application's base view\nconstant kChezDTSAppSym := '|ChezDTS:DTS|;\n\n\n// The kChezDTSRegisterFunc and kChezDTSUnRegisterFunc functions are\n// just called by the auto parts... they're not used by the app at all.\n\nDefConst('kChezDTSRegisterFunc, func(sym, frame)\n\tbegin\n\t\t// create the registry if necessary\n\t\tif not IsFrame(GetGlobalVar(kChezDTSFrame)) then\n\t\t\tDefGlobalVar(EnsureInternal(kChezDTSFrame), TotalClone('{}));\n\n\t\t// register this object\n\t\tGetGlobalVar(kChezDTSFrame).(EnsureInternal(sym)) := frame;\n\n\t\t// let the app know things changed.\n\t\tAddProcrastinatedCall(kChezDTSAppSym,\n\t\t\tfunc() if GetRoot().(kChezDTSAppSym) then\n\t\t\t\tGetRoot().(kChezDTSAppSym):?ThingsChanged(), nil, 1);\n\tend);\n\nDefConst('kChezDTSUnRegisterFunc, func(sym)\n\tbegin\n\t\t// unregister this object\n\t\tRemoveSlot(GetGlobalVar(kChezDTSFrame), sym);\n\n\t\t// let the app know things changed.\n\t\tAddProcrastinatedCall(kChezDTSAppSym,\n\t\t\tfunc() if GetRoot().(kChezDTSAppSym) then\n\t\t\t\tGetRoot().(kChezDTSAppSym):?ThingsChanged(), nil, 1);\n\tend);\n// End of text file ChezDTS constants\n// Beginning of text file French Onion autopart\n/*\n**      Newton Developer Technical Support Sample Code\n**\n**      Chez DTS - How to register application pieces and not waste heap\n**      Auto part for French Onion Soup (part of the Chez DTS sample)\n**\n**      by David Fedor, Newton Developer Technical Support\n**\n**      Copyright © 1996 by Apple Computer, Inc.  All rights reserved.\n**\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation is 100% yours.  You are not\n**      permitted to modify and redistribute the source as \"DTS Sample Code.\"\n**      If you are going to re-distribute the source, we require that you\n**      make it clear in the source that the code was descended from\n**      Apple-provided sample code, but that you've made changes.\n*/\n\n// Doesn't do anything other than register itself in the \"ChezDTS\" frame,\n// using just enough of the heap to survive card removal.\n\ninstallscript := func(partFrame, removeFrame) begin\n\tcall kChezDTSRegisterFunc with (kAppSymbol,\n\t\t\t\t'{title:\t\"French Onion Soup\",\n\t\t\t\t  color:\tbrownish});\nend;\n\nRemoveScript := func(partFrame)\n\tbegin\n\t\tcall kChezDTSUnregisterFunc with (kAppSymbol);\n\tend;\n// End of text file French Onion autopart",
+   "shared": true,
+   "chars": 3404
+  },
+  {
+   "file": "ChezDTS-1.sea.hqx/ChezDTS-1/Gnocchi autopart",
+   "kind": "text",
+   "text": "/*\n**      Newton Developer Technical Support Sample Code\n**\n**      Chez DTS - How to register application pieces and not waste heap\n**      Auto part for Gnocchi (part of the Chez DTS sample)\n**\n**      by David Fedor, Newton Developer Technical Support\n**\n**      Copyright © 1996 by Apple Computer, Inc.  All rights reserved.\n**\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation is 100% yours.  You are not\n**      permitted to modify and redistribute the source as \"DTS Sample Code.\"\n**      If you are going to re-distribute the source, we require that you\n**      make it clear in the source that the code was descended from\n**      Apple-provided sample code, but that you've made changes.\n*/\n\n// Doesn't do anything other than register itself in the \"ChezDTS\" frame,\n// using just enough of the heap to survive card removal.\n\ninstallscript := func(partFrame, removeFrame)\n\tbegin\n\t\tcall kChezDTSRegisterFunc with (kAppSymbol,\n\t\t\t\t\t'{title:\t\"Gnocchi with Gorgonzola\",\n\t\t\t\t\t  color:\twhite});\n\tend;\n\nRemoveScript := func(partFrame)\n\tbegin\n\t\tcall kChezDTSUnregisterFunc with (kAppSymbol);\n\tend;",
+   "shared": true,
+   "chars": 1238
+  },
+  {
+   "file": "ChezDTS-1.sea.hqx/ChezDTS-1/Gnocchi.text",
+   "kind": "text",
+   "text": "// Text of project Gnocchi written on 5/22/96 at 8:09 PM\n// Beginning of text file ChezDTS constants\n/*\n**      Newton Developer Technical Support Sample Code\n**\n**      Chez DTS - How to register application pieces and not waste heap\n**\n**      by David Fedor, Newton Developer Technical Support\n**\n**      Copyright © 1996 by Apple Computer, Inc.  All rights reserved.\n**\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation is 100% yours.  You are not\n**      permitted to modify and redistribute the source as \"DTS Sample Code.\"\n**      If you are going to re-distribute the source, we require that you\n**      make it clear in the source that the code was descended from\n**      Apple-provided sample code, but that you've made changes.\n*/\n\n// This is the symbol for the global registry\nconstant kChezDTSFrame := '|ChezDTSRegistry:DTS|;\n\n// This is the symbol for the main application's base view\nconstant kChezDTSAppSym := '|ChezDTS:DTS|;\n\n\n// The kChezDTSRegisterFunc and kChezDTSUnRegisterFunc functions are\n// just called by the auto parts... they're not used by the app at all.\n\nDefConst('kChezDTSRegisterFunc, func(sym, frame)\n\tbegin\n\t\t// create the registry if necessary\n\t\tif not IsFrame(GetGlobalVar(kChezDTSFrame)) then\n\t\t\tDefGlobalVar(EnsureInternal(kChezDTSFrame), TotalClone('{}));\n\n\t\t// register this object\n\t\tGetGlobalVar(kChezDTSFrame).(EnsureInternal(sym)) := frame;\n\n\t\t// let the app know things changed.\n\t\tAddProcrastinatedCall(kChezDTSAppSym,\n\t\t\tfunc() if GetRoot().(kChezDTSAppSym) then\n\t\t\t\tGetRoot().(kChezDTSAppSym):?ThingsChanged(), nil, 1);\n\tend);\n\nDefConst('kChezDTSUnRegisterFunc, func(sym)\n\tbegin\n\t\t// unregister this object\n\t\tRemoveSlot(GetGlobalVar(kChezDTSFrame), sym);\n\n\t\t// let the app know things changed.\n\t\tAddProcrastinatedCall(kChezDTSAppSym,\n\t\t\tfunc() if GetRoot().(kChezDTSAppSym) then\n\t\t\t\tGetRoot().(kChezDTSAppSym):?ThingsChanged(), nil, 1);\n\tend);\n// End of text file ChezDTS constants\n// Beginning of text file Gnocchi autopart\n/*\n**      Newton Developer Technical Support Sample Code\n**\n**      Chez DTS - How to register application pieces and not waste heap\n**      Auto part for Gnocchi (part of the Chez DTS sample)\n**\n**      by David Fedor, Newton Developer Technical Support\n**\n**      Copyright © 1996 by Apple Computer, Inc.  All rights reserved.\n**\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation is 100% yours.  You are not\n**      permitted to modify and redistribute the source as \"DTS Sample Code.\"\n**      If you are going to re-distribute the source, we require that you\n**      make it clear in the source that the code was descended from\n**      Apple-provided sample code, but that you've made changes.\n*/\n\n// Doesn't do anything other than register itself in the \"ChezDTS\" frame,\n// using just enough of the heap to survive card removal.\n\ninstallscript := func(partFrame, removeFrame)\n\tbegin\n\t\tcall kChezDTSRegisterFunc with (kAppSymbol,\n\t\t\t\t\t'{title:\t\"Gnocchi with Gorgonzola\",\n\t\t\t\t\t  color:\twhite});\n\tend;\n\nRemoveScript := func(partFrame)\n\tbegin\n\t\tcall kChezDTSUnregisterFunc with (kAppSymbol);\n\tend;\n// End of text file Gnocchi autopart",
+   "shared": true,
+   "chars": 3387
+  },
+  {
+   "file": "ChezDTS-1.sea.hqx/ChezDTS-1/Salmon autopart",
+   "kind": "text",
+   "text": "/*\n**      Newton Developer Technical Support Sample Code\n**\n**      Chez DTS - How to register application pieces and not waste heap\n**      Auto part for Salmon (part of the Chez DTS sample)\n**\n**      by David Fedor, Newton Developer Technical Support\n**\n**      Copyright © 1996 by Apple Computer, Inc.  All rights reserved.\n**\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation is 100% yours.  You are not\n**      permitted to modify and redistribute the source as \"DTS Sample Code.\"\n**      If you are going to re-distribute the source, we require that you\n**      make it clear in the source that the code was descended from\n**      Apple-provided sample code, but that you've made changes.\n*/\n\n// Doesn't do anything other than register itself in the \"ChezDTS\" frame,\n// using just enough of the heap to survive card removal.\n\ninstallscript := func(partFrame, removeFrame)\n\tbegin\n\t\tcall kChezDTSRegisterFunc with (kAppSymbol,\n\t\t\t\t\t'{title:\t\"Salmon in Puff Pastry\",\n\t\t\t\t\t  color:\tpink});\n\tend;\n\nRemoveScript := func(partFrame)\n\tbegin\n\t\tcall kChezDTSUnregisterFunc with (kAppSymbol);\n\tend;",
+   "shared": true,
+   "chars": 1234
+  },
+  {
+   "file": "ChezDTS-1.sea.hqx/ChezDTS-1/Salmon.text",
+   "kind": "text",
+   "text": "// Text of project Salmon written on 5/22/96 at 8:10 PM\n// Beginning of text file ChezDTS constants\n/*\n**      Newton Developer Technical Support Sample Code\n**\n**      Chez DTS - How to register application pieces and not waste heap\n**\n**      by David Fedor, Newton Developer Technical Support\n**\n**      Copyright © 1996 by Apple Computer, Inc.  All rights reserved.\n**\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation is 100% yours.  You are not\n**      permitted to modify and redistribute the source as \"DTS Sample Code.\"\n**      If you are going to re-distribute the source, we require that you\n**      make it clear in the source that the code was descended from\n**      Apple-provided sample code, but that you've made changes.\n*/\n\n// This is the symbol for the global registry\nconstant kChezDTSFrame := '|ChezDTSRegistry:DTS|;\n\n// This is the symbol for the main application's base view\nconstant kChezDTSAppSym := '|ChezDTS:DTS|;\n\n\n// The kChezDTSRegisterFunc and kChezDTSUnRegisterFunc functions are\n// just called by the auto parts... they're not used by the app at all.\n\nDefConst('kChezDTSRegisterFunc, func(sym, frame)\n\tbegin\n\t\t// create the registry if necessary\n\t\tif not IsFrame(GetGlobalVar(kChezDTSFrame)) then\n\t\t\tDefGlobalVar(EnsureInternal(kChezDTSFrame), TotalClone('{}));\n\n\t\t// register this object\n\t\tGetGlobalVar(kChezDTSFrame).(EnsureInternal(sym)) := frame;\n\n\t\t// let the app know things changed.\n\t\tAddProcrastinatedCall(kChezDTSAppSym,\n\t\t\tfunc() if GetRoot().(kChezDTSAppSym) then\n\t\t\t\tGetRoot().(kChezDTSAppSym):?ThingsChanged(), nil, 1);\n\tend);\n\nDefConst('kChezDTSUnRegisterFunc, func(sym)\n\tbegin\n\t\t// unregister this object\n\t\tRemoveSlot(GetGlobalVar(kChezDTSFrame), sym);\n\n\t\t// let the app know things changed.\n\t\tAddProcrastinatedCall(kChezDTSAppSym,\n\t\t\tfunc() if GetRoot().(kChezDTSAppSym) then\n\t\t\t\tGetRoot().(kChezDTSAppSym):?ThingsChanged(), nil, 1);\n\tend);\n// End of text file ChezDTS constants\n// Beginning of text file Salmon autopart\n/*\n**      Newton Developer Technical Support Sample Code\n**\n**      Chez DTS - How to register application pieces and not waste heap\n**      Auto part for Salmon (part of the Chez DTS sample)\n**\n**      by David Fedor, Newton Developer Technical Support\n**\n**      Copyright © 1996 by Apple Computer, Inc.  All rights reserved.\n**\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation is 100% yours.  You are not\n**      permitted to modify and redistribute the source as \"DTS Sample Code.\"\n**      If you are going to re-distribute the source, we require that you\n**      make it clear in the source that the code was descended from\n**      Apple-provided sample code, but that you've made changes.\n*/\n\n// Doesn't do anything other than register itself in the \"ChezDTS\" frame,\n// using just enough of the heap to survive card removal.\n\ninstallscript := func(partFrame, removeFrame)\n\tbegin\n\t\tcall kChezDTSRegisterFunc with (kAppSymbol,\n\t\t\t\t\t'{title:\t\"Salmon in Puff Pastry\",\n\t\t\t\t\t  color:\tpink});\n\tend;\n\nRemoveScript := func(partFrame)\n\tbegin\n\t\tcall kChezDTSUnregisterFunc with (kAppSymbol);\n\tend;\n// End of text file Salmon autopart",
+   "shared": true,
+   "chars": 3380
+  },
+  {
+   "file": "ChezDTS-1.sea.hqx/ChezDTS-1/Souffl%8e autopart",
+   "kind": "text",
+   "text": "/*\n**      Newton Developer Technical Support Sample Code\n**\n**      Chez DTS - How to register application pieces and not waste heap\n**      Auto part for Soufflé (part of the Chez DTS sample)\n**\n**      by David Fedor, Newton Developer Technical Support\n**\n**      Copyright © 1996 by Apple Computer, Inc.  All rights reserved.\n**\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation is 100% yours.  You are not\n**      permitted to modify and redistribute the source as \"DTS Sample Code.\"\n**      If you are going to re-distribute the source, we require that you\n**      make it clear in the source that the code was descended from\n**      Apple-provided sample code, but that you've made changes.\n*/\n\n// Doesn't do anything other than register itself in the \"ChezDTS\" frame,\n// using just enough of the heap to survive card removal.\n\ninstallScript := func(partFrame, removeFrame)\n\tbegin\n\t\tcall kChezDTSRegisterFunc with (kAppSymbol,\n\t\t\t\t\t'{title:\t\"Grand Marnier Soufflé\",\n\t\t\t\t\t  color:\tgoldenBrown});\n\tend;\n\nRemoveScript := func(partFrame)\n\tbegin\n\t\tcall kChezDTSUnregisterFunc with (kAppSymbol);\n\tend;",
+   "shared": true,
+   "chars": 1242
+  },
+  {
+   "file": "ChezDTS-1.sea.hqx/ChezDTS-1/Souffl%8e.text",
+   "kind": "text",
+   "text": "// Text of project Soufflé written on 5/22/96 at 8:10 PM\n// Beginning of text file ChezDTS constants\n/*\n**      Newton Developer Technical Support Sample Code\n**\n**      Chez DTS - How to register application pieces and not waste heap\n**\n**      by David Fedor, Newton Developer Technical Support\n**\n**      Copyright © 1996 by Apple Computer, Inc.  All rights reserved.\n**\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation is 100% yours.  You are not\n**      permitted to modify and redistribute the source as \"DTS Sample Code.\"\n**      If you are going to re-distribute the source, we require that you\n**      make it clear in the source that the code was descended from\n**      Apple-provided sample code, but that you've made changes.\n*/\n\n// This is the symbol for the global registry\nconstant kChezDTSFrame := '|ChezDTSRegistry:DTS|;\n\n// This is the symbol for the main application's base view\nconstant kChezDTSAppSym := '|ChezDTS:DTS|;\n\n\n// The kChezDTSRegisterFunc and kChezDTSUnRegisterFunc functions are\n// just called by the auto parts... they're not used by the app at all.\n\nDefConst('kChezDTSRegisterFunc, func(sym, frame)\n\tbegin\n\t\t// create the registry if necessary\n\t\tif not IsFrame(GetGlobalVar(kChezDTSFrame)) then\n\t\t\tDefGlobalVar(EnsureInternal(kChezDTSFrame), TotalClone('{}));\n\n\t\t// register this object\n\t\tGetGlobalVar(kChezDTSFrame).(EnsureInternal(sym)) := frame;\n\n\t\t// let the app know things changed.\n\t\tAddProcrastinatedCall(kChezDTSAppSym,\n\t\t\tfunc() if GetRoot().(kChezDTSAppSym) then\n\t\t\t\tGetRoot().(kChezDTSAppSym):?ThingsChanged(), nil, 1);\n\tend);\n\nDefConst('kChezDTSUnRegisterFunc, func(sym)\n\tbegin\n\t\t// unregister this object\n\t\tRemoveSlot(GetGlobalVar(kChezDTSFrame), sym);\n\n\t\t// let the app know things changed.\n\t\tAddProcrastinatedCall(kChezDTSAppSym,\n\t\t\tfunc() if GetRoot().(kChezDTSAppSym) then\n\t\t\t\tGetRoot().(kChezDTSAppSym):?ThingsChanged(), nil, 1);\n\tend);\n// End of text file ChezDTS constants\n// Beginning of text file Soufflé autopart\n/*\n**      Newton Developer Technical Support Sample Code\n**\n**      Chez DTS - How to register application pieces and not waste heap\n**      Auto part for Soufflé (part of the Chez DTS sample)\n**\n**      by David Fedor, Newton Developer Technical Support\n**\n**      Copyright © 1996 by Apple Computer, Inc.  All rights reserved.\n**\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation is 100% yours.  You are not\n**      permitted to modify and redistribute the source as \"DTS Sample Code.\"\n**      If you are going to re-distribute the source, we require that you\n**      make it clear in the source that the code was descended from\n**      Apple-provided sample code, but that you've made changes.\n*/\n\n// Doesn't do anything other than register itself in the \"ChezDTS\" frame,\n// using just enough of the heap to survive card removal.\n\ninstallScript := func(partFrame, removeFrame)\n\tbegin\n\t\tcall kChezDTSRegisterFunc with (kAppSymbol,\n\t\t\t\t\t'{title:\t\"Grand Marnier Soufflé\",\n\t\t\t\t\t  color:\tgoldenBrown});\n\tend;\n\nRemoveScript := func(partFrame)\n\tbegin\n\t\tcall kChezDTSUnregisterFunc with (kAppSymbol);\n\tend;\n// End of text file Soufflé autopart",
+   "shared": true,
+   "chars": 3391
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "ChezDTS-1.sea.hqx",
+   "size": 66248,
+   "role": "archive",
+   "download": "unna/apple/development/Examples/SampleCodeMac/ChezDTS-1.sea.hqx"
+  },
+  {
+   "file": "ChezDTS-1.sea.hqx/ChezDTS-1/Salmon.text",
+   "size": 3401,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "ChezDTS-1.sea.hqx/ChezDTS-1/ChezDTS.text",
+   "size": 5293,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "ChezDTS-1.sea.hqx/ChezDTS-1/Gnocchi",
+   "size": 816,
+   "role": "other"
+  },
+  {
+   "file": "ChezDTS-1.sea.hqx/ChezDTS-1/Gnocchi.text",
+   "size": 3410,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "ChezDTS-1.sea.hqx/ChezDTS-1/ChezDTS form",
+   "size": 4862,
+   "role": "other"
+  },
+  {
+   "file": "ChezDTS-1.sea.hqx/ChezDTS-1/French Onion",
+   "size": 820,
+   "role": "other"
+  },
+  {
+   "file": "ChezDTS-1.sea.hqx/ChezDTS-1/ChezDTS.pkg",
+   "size": 4596,
+   "role": "package",
+   "download": "unpacked/7548f9b0fdb3/ChezDTS.pkg"
+  },
+  {
+   "file": "ChezDTS-1.sea.hqx/ChezDTS-1/Souffl%8e",
+   "size": 496,
+   "role": "other"
+  },
+  {
+   "file": "ChezDTS-1.sea.hqx/ChezDTS-1/README.ChezDTS",
+   "size": 2247,
+   "role": "other"
+  },
+  {
+   "file": "ChezDTS-1.sea.hqx/ChezDTS-1/Salmon autopart",
+   "size": 1239,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "ChezDTS-1.sea.hqx/ChezDTS-1/ChezDTS constants",
+   "size": 1943,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "ChezDTS-1.sea.hqx/ChezDTS-1/Gnocchi.pkg",
+   "size": 2216,
+   "role": "package",
+   "download": "unpacked/112ad63622eb/Gnocchi.pkg"
+  },
+  {
+   "file": "ChezDTS-1.sea.hqx/ChezDTS-1/Gnocchi autopart",
+   "size": 1245,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "ChezDTS-1.sea.hqx/ChezDTS-1/French Onion.text",
+   "size": 3425,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "ChezDTS-1.sea.hqx/ChezDTS-1/Souffl%8e autopart",
+   "size": 1247,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "ChezDTS-1.sea.hqx/ChezDTS-1/ChezDTS",
+   "size": 812,
+   "role": "other"
+  },
+  {
+   "file": "ChezDTS-1.sea.hqx/ChezDTS-1/Salmon.pkg",
+   "size": 2212,
+   "role": "package",
+   "download": "unpacked/fb22f9392510/Salmon.pkg"
+  },
+  {
+   "file": "ChezDTS-1.sea.hqx/ChezDTS-1/Souffl%8e.text",
+   "size": 3412,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "ChezDTS-1.sea.hqx/ChezDTS-1/French Onion autopart",
+   "size": 1245,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "ChezDTS-1.sea.hqx/ChezDTS-1/French Onion.pkg",
+   "size": 2220,
+   "role": "package",
+   "download": "unpacked/32379251e9d8/French Onion.pkg"
+  },
+  {
+   "file": "ChezDTS-1.sea.hqx/ChezDTS-1/Souffl%8e.pkg",
+   "size": 2216,
+   "role": "package",
+   "download": "unpacked/3bc4fdccd5e2/Souffl_8e.pkg"
+  },
+  {
+   "file": "ChezDTS-1.sea.hqx/ChezDTS-1/Salmon",
+   "size": 814,
+   "role": "other"
+  }
+ ],
+ "notPackages": []
+}

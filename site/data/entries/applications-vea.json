@@ -1,0 +1,267 @@
+{
+ "id": "applications-vea",
+ "docs": [
+  {
+   "file": "Readme",
+   "kind": "text",
+   "text": "Updated: 12 December  1997, 1127 hours\n\nThe current version of Vea does not ship with diagram exporting to the\ndesktop.\n\n\nFor more information and latest versions, check our web site at\n\thttp://www.aplanet.com\n\n\nInstall the NewtonID.pkg or Load1st.pkg first.\nInstall Veaxxx.pkg\nInstall templates from the temp directory.\nInstall the tempedit.pkg or template editor.pkg.\n\n-----------------Contact Information-----------------------------------\n\nPlanet Computing, Inc.\n2214B Braker Lane\nAustin, Texas 78753 USA\n(512) 832-8955 Voice\n(512) 832-6430 Fax\n\ninternet:  sales@aplanet.com    (<- preferred...checked daily)\nURL:       http://www.aplanet.com\nftp:       ftp://ftp.aplanet.com\n\n\n--------------------------Version History------------------------------\n\n1.0  - 3/28/96\n     * first public release\n\n1.2  - 7/21/97\n     * Fixed for 2000 release.  Soup entries now at 2.0 compliance.\n\n1.2a - not released for beta use\n     * Shape scripts draw properly\n     * Popup windows save were last located to re-open there\n     * Free Rotate removed for all objects and shapes, still broken\n     * Rotation 90, 180, 270 removed until vector-based\n     * Group objects removed until ungroup corrected\n\n1.2b - expires 8/21/97\n     * Installed on web page\n     * Coordinate text list, highlighted arrows, and template list view\n     * Soup Deletion error fixed\n     * Overview delete fixed\n\n1.2c - 8/7/97 expires 9/11/97\n     * Object deletion within an object\n     * Template name displayed when tap/hold on template bar\n         includes Heap Space free-mem display, with garbage collect\n     * delete entire \"tree\" of sub-templates\n     * Will not open root diagram upon deletion of first child template\n\n1.2d - 8/13/97 expires 9/11/97\n     * Install NewtonID registration stuff\n     * Template Text List pulls off the template orginally intended, and\n         is accurate after a resize\n     * KAGI payment ($75 by web, $80, plus $8 shipping for boxed version.\n     * Resubmitted to the web page, incomplete compile for earlier 8/13/97d.\n\n1.2e - 8/25/97 expires 9/11/97\n     * Final version of 1.2 will require Newton ID for registration, unless\n         a site license is purchased.\n     * Registered users are receiving this by e-mail, new purchases will be\n         sent updates through e-mail as they are available.\n     * Cleaned up some heap use...(ongoing process)\n     * Grouping and Ungrouping restored to application\n     * Nudge will not nudge past the top or left of editor bounds,\n         used to scroll up or left off of the editor\n     * Grouped objects can be moved ONLY if selected.\n         Singular objects can still be moved without selection.\n     * Import under an object's detail puts that icon BACK into the template bar\n         This was actually a part of Vea, but ran out of heap regularly.\n         Still working on including templates within the template for typicals.\n         This means that a computer with video card, hard drive, etc, will be\n         place within the template bar as an empty computer.\n     * Edit layers has been re-written to ensure correct representation of\n         the names.\n     * Trash sounds have been fixed.\n     * Trash shapes error fixed.\n     * Remove a template from a template list by a tap-and-hold on the\n         template icon within the template button bar.  It will bring\n         up the regular icon editor, which has delete under the \"action\"\n         button.  (That little envelope-looking icon.)  Import will\n         not work since the icon already exists in the template list.\n         No verification has been done to see if changes are saved back\n         to the template itself if changes are made.\n     * Tap and hold the little hand in the tools area to bring up the gross-\n         movement screen.\n     * Tap and hold the lasso in the tools area to bring up the object selector\n         buttons.\n     * Show all or some layers by checking the check boxes within the \"edit\n         Layers\" selection within the \"Layers\" button on the top, right side\n         of the screen.\n     * If registered users would update us with their Newton ID name and the\n         hardware serial number on their 2000's, we will email their\n         registration code to them, so that upgrades can be downloaded\n         from the web.\n     * Template Editor (not to be confused with the editor screen in the\n         Vea application) deleting icons fixed.  I hated this error, so\n         just had to fix it.\n\n1.2f - 9/8/97 expires 9/20/97\n\n     * Typicals now supported for addition to the user template set.\n         This permits multi-level templates, i.e. a computer template\n         would have a network card, hard drive, modem, etc. and this\n         can be reflected in the typical.  Typicals have a \"Typical\"\n         in the top of the template button.\n     * A \"T:\" prefix in the template text list indicates a typical, as\n         well.\n     * Subtemplates are not shown.\n     * Caret problem resolved by making the edit layer larger and floating\n        the tools above it.\n     * 48401 startup error corrected\n\n1.2g - 9/22/97 expires 10/27/97\n     * Can now drag-n-drop typicals into object icons, and vice-versa.\n     * Rotate of an object icon uses the original bitmap, and cannot\n        be further rotated without skewing the bitmap, and forcing an\n        \"undo\" by the user through the \"Rotate Palette\".\n     * Changing displayed sets without sets loaded caused an error, corrected.\n     * No displayed tag for an icon.  Probably in 1.2h.(next feature addition)\n     * Use the \"Nudge Palette\" to fine-tune positioning.\n\n1.3b1 - 9/29/97 expires 11/27/97\n     * Rubberbanding\n     * Icon Tags\n     * Preferences update\n     * Stationery bug wrappers, so non-standard stationery does not raise an\n        error.\n\n1.3b2 - 9/29/97 expires 1/6/97\n     * Page View w/icons to tell where you are in your diagram.  This is\n        preventing the release as I cannot get the pageview to synchronize\n        with the icon rubberbands and group outlines.  Still working on\n        this...although it does work well at the 1:1 scale. :)\n     * Zoom changed from 32 to 8, since at 8, so much information is lost\n        as to be not worth the gain, may even go to 4.  The zoom function\n        is meant to be a CAD function, which of course has not yet been\n        implemented.\n     * No tags are displayed at small scales for the same reason as above.\n     * Graph paper is not shown at smaller zooms for those reasons stated\n        above.\n     * Zoom errors fixed where it would raise an error going from one zoom\n        to another.\n     * Must hilight a group to move it.  (I just keep reminding people of this.)\n     * A group will display a border if tags are shown.\n     * Tags are drag-n-drop, meaning that you do not have to create a\n        \"description\" in the detail to get  a tag.  Just go to the\n        annotation screen \"A\"-tool, and form a description of the item.\n        Copy it to the clipboard.  Select an editing tool for the layer.\n        Drop the text onto the icon, and it will be displayed.  Single\n        objects can have their text edited.  Grouped objects cannot.\n        However, the annotation screen provides the normal Newton editing\n        functions, providing ample space to create a description.  Only\n        groups and objects can accept text drops, not stationery and not\n        shapes.  I may add stationery drag-n-drop, but the mini-view\n        synchronization with the rubberbands and group outlines still\n        takes priority.\n     * The \"object selector\" will activate the \"Object\" button.\n     * \"Gross Locate\" renamed to \"Page View\" to correctly (again) identify\n        the operation, since the \"Gross Locate\" wasn't a particularly\n        interesting function, and now it is...\n\n1.3b3 - 10/16/97 expires 1/6/97\n     * Drag-n-drop of text complete throughout stationery, shapes, objects,\n        and groups.\n     * Select and drag for all objects on the layer.\n     * Selected shapes can now be dragged past screen bounds.\n     * Added a \"Clear All Links\" in \"Object\" button to clear rubberbands\n        for all selected links.\n     * Mini-view tracks with screen properly.\n     * \"Zoom In/Out\" changed to a more properly identified, \"Scale Drawing\"\n     * \"Page View\" renamed to \"Mini View\" (are you lost yet? 8 >)\n     * Icons not yet sizing properly from small scales.\n\n1.3b4 - 11/7/97 expires 1/6/97\n     * Printing of entire diagram to however many pages it takes at full-size.\n       Print title of diagram in right corner and annotation screen text.\n     * Bug arose whereby the layers would not display if selected, fixed.\n\n1.4   - 11/25/97 expires 1/6/97\n     * Single-page and multi-page document printing.\n     * Text export to desktop, down to the annotation text and links.\n     * Updated online documentation.\n\n1.4.1 - 12/8/97 expires 1/6/97\n     * Newton must be loaded prior to running Vea, or you got a 48807\n        error.  Now, it just gives an informative warning that NewtonID\n        must be loaded.\n     * Added Diagram linking within Diagrams.  The Vea icon and the\n        Diagram name are added to the template icon bar, and are deleted\n        as diagrams are deleted.  Select within the \"Displayed Sets\"\n        window.\n\n1.4.2 - 12/13/97 does not expire\n     * Use faxes within the InBox as backgrounds for a Vea Diagram.  The\n        entry in the InBox is the source, but once an icon is dropped onto\n        the Diagram, the bitmap is copied to the current Diagram's soup.\n        Dropping text on the background template button on the template\n        button bar will rename that button.  The Prefs screen has a\n        selection for adding new backgrounds from the InBox.  Select the\n        option in \"Template Names\" and it will re-confirm, and then add\n        the buttons to the template button bar.  To restore the background\n        graph paper, select an object, and choose \"Restore Graphpaper\"\n        in the Object button.\n     * Vea no longer has an expiration date.  The nagware screen is still\n        active, and printing Diagrams will place a banner over the printed\n        diagram.\n     * Scrolling the \"Displayed Sets\" fixed.\n\n1.4.3 - 12/15/97 does not expire\n     * Print registration and -48221 error on action button corrected.\n\n1.4.4 - 12/18/97 does not expire\n     * Fixes -48402 error when moving shape objects\n     * Adds dialog to confirm reset of graph paper background from fax back-\n        ground.\n     * Adds dialog to confirm clearing of rubberbanding on selected objects.\n\n***********************************************************************\nKnown Program Limitations:\n***********************************************************************\n* Rotate shape inop due to the function being removed.\n\n* Vertical dimensions ghosted when displayed.\n\n* Template editor length and width settings for all new icons are\n  defaulted to 32 x 32 pixels.  These can be changed within the\n  template editor.\n\n* Resize objects through tools.  The length and width must\n  be changed within the object detail view.\n\n* Resizing to 100% causing a redraw every time.  The current set of\n  templates were created for 72 dpi, and are displayed for 100 dpi.\n  This is due to compatibility with the MP120 and MP130.\n\n* Shape attributes change will occasionally fail to update the palette\n  \"status\".  Still haven't tracked this down to its source, since it\n  cannot be duplicated when testing. Not considered critical.\n\n--------------------Other Programs By Planet Computing, Inc.----------------\n\nFor Planet Computing's current list of programs and services visit our\n\nweb site: http://www.aplanet.com\n\no Mercury Service Dispatch, dispatch software using Notes across 93% of US\no LinkPad, LIMS (Laboratory Information Management System) interface",
+   "chars": 11803
+  },
+  {
+   "file": "Full_Vea.zip/Readme",
+   "kind": "text",
+   "text": "Updated: 12 December  1997, 1127 hours\n\nThe current version of Vea does not ship with diagram exporting to the\ndesktop.\n\n\nFor more information and latest versions, check our web site at\n\thttp://www.aplanet.com\n\n\nInstall the NewtonID.pkg or Load1st.pkg first.\nInstall Veaxxx.pkg\nInstall templates from the temp directory.\nInstall the tempedit.pkg or template editor.pkg.\n\n-----------------Contact Information-----------------------------------\n\nPlanet Computing, Inc.\n2214B Braker Lane\nAustin, Texas 78753 USA\n(512) 832-8955 Voice\n(512) 832-6430 Fax\n\ninternet:  sales@aplanet.com    (<- preferred...checked daily)\nURL:       http://www.aplanet.com\nftp:       ftp://ftp.aplanet.com\n\n\n--------------------------Version History------------------------------\n\n1.0  - 3/28/96\n     * first public release\n\n1.2  - 7/21/97\n     * Fixed for 2000 release.  Soup entries now at 2.0 compliance.\n\n1.2a - not released for beta use\n     * Shape scripts draw properly\n     * Popup windows save were last located to re-open there\n     * Free Rotate removed for all objects and shapes, still broken\n     * Rotation 90, 180, 270 removed until vector-based\n     * Group objects removed until ungroup corrected\n\n1.2b - expires 8/21/97\n     * Installed on web page\n     * Coordinate text list, highlighted arrows, and template list view\n     * Soup Deletion error fixed\n     * Overview delete fixed\n\n1.2c - 8/7/97 expires 9/11/97\n     * Object deletion within an object\n     * Template name displayed when tap/hold on template bar\n         includes Heap Space free-mem display, with garbage collect\n     * delete entire \"tree\" of sub-templates\n     * Will not open root diagram upon deletion of first child template\n\n1.2d - 8/13/97 expires 9/11/97\n     * Install NewtonID registration stuff\n     * Template Text List pulls off the template orginally intended, and\n         is accurate after a resize\n     * KAGI payment ($75 by web, $80, plus $8 shipping for boxed version.\n     * Resubmitted to the web page, incomplete compile for earlier 8/13/97d.\n\n1.2e - 8/25/97 expires 9/11/97\n     * Final version of 1.2 will require Newton ID for registration, unless\n         a site license is purchased.\n     * Registered users are receiving this by e-mail, new purchases will be\n         sent updates through e-mail as they are available.\n     * Cleaned up some heap use...(ongoing process)\n     * Grouping and Ungrouping restored to application\n     * Nudge will not nudge past the top or left of editor bounds,\n         used to scroll up or left off of the editor\n     * Grouped objects can be moved ONLY if selected.\n         Singular objects can still be moved without selection.\n     * Import under an object's detail puts that icon BACK into the template bar\n         This was actually a part of Vea, but ran out of heap regularly.\n         Still working on including templates within the template for typicals.\n         This means that a computer with video card, hard drive, etc, will be\n         place within the template bar as an empty computer.\n     * Edit layers has been re-written to ensure correct representation of\n         the names.\n     * Trash sounds have been fixed.\n     * Trash shapes error fixed.\n     * Remove a template from a template list by a tap-and-hold on the\n         template icon within the template button bar.  It will bring\n         up the regular icon editor, which has delete under the \"action\"\n         button.  (That little envelope-looking icon.)  Import will\n         not work since the icon already exists in the template list.\n         No verification has been done to see if changes are saved back\n         to the template itself if changes are made.\n     * Tap and hold the little hand in the tools area to bring up the gross-\n         movement screen.\n     * Tap and hold the lasso in the tools area to bring up the object selector\n         buttons.\n     * Show all or some layers by checking the check boxes within the \"edit\n         Layers\" selection within the \"Layers\" button on the top, right side\n         of the screen.\n     * If registered users would update us with their Newton ID name and the\n         hardware serial number on their 2000's, we will email their\n         registration code to them, so that upgrades can be downloaded\n         from the web.\n     * Template Editor (not to be confused with the editor screen in the\n         Vea application) deleting icons fixed.  I hated this error, so\n         just had to fix it.\n\n1.2f - 9/8/97 expires 9/20/97\n\n     * Typicals now supported for addition to the user template set.\n         This permits multi-level templates, i.e. a computer template\n         would have a network card, hard drive, modem, etc. and this\n         can be reflected in the typical.  Typicals have a \"Typical\"\n         in the top of the template button.\n     * A \"T:\" prefix in the template text list indicates a typical, as\n         well.\n     * Subtemplates are not shown.\n     * Caret problem resolved by making the edit layer larger and floating\n        the tools above it.\n     * 48401 startup error corrected\n\n1.2g - 9/22/97 expires 10/27/97\n     * Can now drag-n-drop typicals into object icons, and vice-versa.\n     * Rotate of an object icon uses the original bitmap, and cannot\n        be further rotated without skewing the bitmap, and forcing an\n        \"undo\" by the user through the \"Rotate Palette\".\n     * Changing displayed sets without sets loaded caused an error, corrected.\n     * No displayed tag for an icon.  Probably in 1.2h.(next feature addition)\n     * Use the \"Nudge Palette\" to fine-tune positioning.\n\n1.3b1 - 9/29/97 expires 11/27/97\n     * Rubberbanding\n     * Icon Tags\n     * Preferences update\n     * Stationery bug wrappers, so non-standard stationery does not raise an\n        error.\n\n1.3b2 - 9/29/97 expires 1/6/97\n     * Page View w/icons to tell where you are in your diagram.  This is\n        preventing the release as I cannot get the pageview to synchronize\n        with the icon rubberbands and group outlines.  Still working on\n        this...although it does work well at the 1:1 scale. :)\n     * Zoom changed from 32 to 8, since at 8, so much information is lost\n        as to be not worth the gain, may even go to 4.  The zoom function\n        is meant to be a CAD function, which of course has not yet been\n        implemented.\n     * No tags are displayed at small scales for the same reason as above.\n     * Graph paper is not shown at smaller zooms for those reasons stated\n        above.\n     * Zoom errors fixed where it would raise an error going from one zoom\n        to another.\n     * Must hilight a group to move it.  (I just keep reminding people of this.)\n     * A group will display a border if tags are shown.\n     * Tags are drag-n-drop, meaning that you do not have to create a\n        \"description\" in the detail to get  a tag.  Just go to the\n        annotation screen \"A\"-tool, and form a description of the item.\n        Copy it to the clipboard.  Select an editing tool for the layer.\n        Drop the text onto the icon, and it will be displayed.  Single\n        objects can have their text edited.  Grouped objects cannot.\n        However, the annotation screen provides the normal Newton editing\n        functions, providing ample space to create a description.  Only\n        groups and objects can accept text drops, not stationery and not\n        shapes.  I may add stationery drag-n-drop, but the mini-view\n        synchronization with the rubberbands and group outlines still\n        takes priority.\n     * The \"object selector\" will activate the \"Object\" button.\n     * \"Gross Locate\" renamed to \"Page View\" to correctly (again) identify\n        the operation, since the \"Gross Locate\" wasn't a particularly\n        interesting function, and now it is...\n\n1.3b3 - 10/16/97 expires 1/6/97\n     * Drag-n-drop of text complete throughout stationery, shapes, objects,\n        and groups.\n     * Select and drag for all objects on the layer.\n     * Selected shapes can now be dragged past screen bounds.\n     * Added a \"Clear All Links\" in \"Object\" button to clear rubberbands\n        for all selected links.\n     * Mini-view tracks with screen properly.\n     * \"Zoom In/Out\" changed to a more properly identified, \"Scale Drawing\"\n     * \"Page View\" renamed to \"Mini View\" (are you lost yet? 8 >)\n     * Icons not yet sizing properly from small scales.\n\n1.3b4 - 11/7/97 expires 1/6/97\n     * Printing of entire diagram to however many pages it takes at full-size.\n       Print title of diagram in right corner and annotation screen text.\n     * Bug arose whereby the layers would not display if selected, fixed.\n\n1.4   - 11/25/97 expires 1/6/97\n     * Single-page and multi-page document printing.\n     * Text export to desktop, down to the annotation text and links.\n     * Updated online documentation.\n\n1.4.1 - 12/8/97 expires 1/6/97\n     * Newton must be loaded prior to running Vea, or you got a 48807\n        error.  Now, it just gives an informative warning that NewtonID\n        must be loaded.\n     * Added Diagram linking within Diagrams.  The Vea icon and the\n        Diagram name are added to the template icon bar, and are deleted\n        as diagrams are deleted.  Select within the \"Displayed Sets\"\n        window.\n\n1.4.2 - 12/13/97 does not expire\n     * Use faxes within the InBox as backgrounds for a Vea Diagram.  The\n        entry in the InBox is the source, but once an icon is dropped onto\n        the Diagram, the bitmap is copied to the current Diagram's soup.\n        Dropping text on the background template button on the template\n        button bar will rename that button.  The Prefs screen has a\n        selection for adding new backgrounds from the InBox.  Select the\n        option in \"Template Names\" and it will re-confirm, and then add\n        the buttons to the template button bar.  To restore the background\n        graph paper, select an object, and choose \"Restore Graphpaper\"\n        in the Object button.\n     * Vea no longer has an expiration date.  The nagware screen is still\n        active, and printing Diagrams will place a banner over the printed\n        diagram.\n     * Scrolling the \"Displayed Sets\" fixed.\n\n1.4.3 - 12/15/97 does not expire\n     * Print registration and -48221 error on action button corrected.\n\n1.4.4 - 12/18/97 does not expire\n     * Fixes -48402 error when moving shape objects\n     * Adds dialog to confirm reset of graph paper background from fax back-\n        ground.\n     * Adds dialog to confirm clearing of rubberbanding on selected objects.\n\n***********************************************************************\nKnown Program Limitations:\n***********************************************************************\n* Rotate shape inop due to the function being removed.\n\n* Vertical dimensions ghosted when displayed.\n\n* Template editor length and width settings for all new icons are\n  defaulted to 32 x 32 pixels.  These can be changed within the\n  template editor.\n\n* Resize objects through tools.  The length and width must\n  be changed within the object detail view.\n\n* Resizing to 100% causing a redraw every time.  The current set of\n  templates were created for 72 dpi, and are displayed for 100 dpi.\n  This is due to compatibility with the MP120 and MP130.\n\n* Shape attributes change will occasionally fail to update the palette\n  \"status\".  Still haven't tracked this down to its source, since it\n  cannot be duplicated when testing. Not considered critical.\n\n--------------------Other Programs By Planet Computing, Inc.----------------\n\nFor Planet Computing's current list of programs and services visit our\n\nweb site: http://www.aplanet.com\n\no Mercury Service Dispatch, dispatch software using Notes across 93% of US\no LinkPad, LIMS (Laboratory Information Management System) interface",
+   "chars": 11803
+  },
+  {
+   "file": "read_me.txt",
+   "kind": "text",
+   "text": "The current version of Vea does not ship with diagram exporting to the\ndesktop.  This will be released sometime in the second quarter of '96.\nFor more information check our web site at http://www.aplanet.com.\n\n-----------------Contact Information-----------------------------------\nPlanet Computing, Inc.\n13106 Rochester Lane\nAustin, Texas 78753 USA\n(512) 251-0426 Voice\n(512) 252-2816 Fax\ninternet   :  sales@aplanet.com    (<- preferred...checked daily)\nURL:  http://www.aplanet.com\nftp:  ftp://ftp.aplanet.com\n\n--------------------------Version History------------------------------\n1.0 - 3/28/96 -   * first public release\n\n--------------------Other Programs By Planet Computing, Inc.----------------\nFor Planet Computing's current list of programs and services visit our\nweb site: http://www.aplanet.com\n\n<<Macintosh users: The little boxes in the left hand column are DOS\nlinefeeds. The linefeeds are embedded so that DOS users can read this file.>>",
+   "chars": 955
+  },
+  {
+   "file": "newtonid.txt",
+   "kind": "text",
+   "text": "=========================================================================\nNewtonID 2.0 for NOS 2.x\n\nFoundation Systems and Adam Tow\nLast Update: January 1, 1998\n\nCopyright (c) 1997-1998 Foundation Systems. All Rights Reserved\n=========================================================================\n\n\nWhat is NewtonID?\n=========================================================================\nNewtonID is a free application for the Newton user and developer\ncommunity that simplifies and standardizes software registration.\nIt has the following features:\n\n\t1) Universal Owner Name\n\t2) Displays the Newton's Hardware Serial Number\n\t3) Repository for software registration codes\n\nThird-party applications that key their registration codes based\non an owner card sometimes run into problems on Newtons with\nmultiple owner cards.\n\nNewtonID eliminates this problem by creating a Universal Owner\nName for handling software registration. In addition, NewtonID\ndisplays a Newton's hardware serial number. Applications that are\nNewtonID-Aware can base their software registration schemes in\nthree ways:\n\n\t1) NewtonID Owner Name\n\t2) Hardware Serial Number\n\t3) Both (1) and (2)\n\nFor more information on NewtonID, please refer to the\nNewtonID User's Guide.\n\n\nWhat's new in NewtonID 2.0?\n=========================================================================\nThe following are features added to NewtonID since version 1.8:\n\n\to Redesigned User Interface (UI)\n\to NewtonID Documentation available in Adobe Acrobat PDF format.\n\to Revised NewtonID API Documentation.\n\n\nWhat's in this package?\n=========================================================================\nIncluded in this package are the following files:\n\no newtonid.txt: Readme file for NewtonID.\no NewtonID 2.0.pkg: The NewtonID 2.0 package.\no NewtonID 2.0 Manual.pdf: The NewtonID Manual in PDF format.\n\nNOTE: To view the NewtonID documentation, you will need to install Adobe\nAcrobat for your PC. Please visit the Adobe website for more information\non Acrobat: http://www.adobe.com/acrobat\n\n\nInstallation and Usage\n=========================================================================\nPlease refer to the NewtonID User's Guide included in this archive\nfor instructions on installing and using NewtonID.\n\n\nDeveloper API\n=========================================================================\nThe Public API for NewtonID is available in the NewtonID User's Guide.\nThere is also a NewtonID Developer's Kit available from Foundation\nSystems. Please visit their website at: http://www.tow.com/ for more\ninformation on making your applications NewtonID-Aware.\n\n\nPricing and availability\n=========================================================================\nNewtonID is free for use by the Newton community, developers and users.\n\nYou can always get the latest version of NewtonID from the\nFoundation Systems website:\n\n\thttp://www.tow.com/downloads/downloads.html\n\n\nContacting Foundation Systems\n=========================================================================\nFoundation Systems is committed to creating synergy within the\nNewton community. Its products are dedicated to those who become\nsuccessful by helping other people become successful.\n\nIf you have any questions and comments regarding NewtonID, or any\nother product by Foundation Systems, please contact us at:\n\n\tInternet:\tsupport@tow.com\n\n\tWWW:\t\thttp://www.tow.com/\n\n\tMail:\t\tFoundation Systems\n\t\t\t\tPO Box 2330\n\t\t\t\tStanford, CA 94309-2330\n\t\t\t\tUSA",
+   "shared": true,
+   "chars": 3468
+  },
+  {
+   "file": "Full_Vea.zip/newtonid.txt",
+   "kind": "text",
+   "text": "=========================================================================\nNewtonID 2.0 for NOS 2.x\n\nFoundation Systems and Adam Tow\nLast Update: January 1, 1998\n\nCopyright (c) 1997-1998 Foundation Systems. All Rights Reserved\n=========================================================================\n\n\nWhat is NewtonID?\n=========================================================================\nNewtonID is a free application for the Newton user and developer\ncommunity that simplifies and standardizes software registration.\nIt has the following features:\n\n\t1) Universal Owner Name\n\t2) Displays the Newton's Hardware Serial Number\n\t3) Repository for software registration codes\n\nThird-party applications that key their registration codes based\non an owner card sometimes run into problems on Newtons with\nmultiple owner cards.\n\nNewtonID eliminates this problem by creating a Universal Owner\nName for handling software registration. In addition, NewtonID\ndisplays a Newton's hardware serial number. Applications that are\nNewtonID-Aware can base their software registration schemes in\nthree ways:\n\n\t1) NewtonID Owner Name\n\t2) Hardware Serial Number\n\t3) Both (1) and (2)\n\nFor more information on NewtonID, please refer to the\nNewtonID User's Guide.\n\n\nWhat's new in NewtonID 2.0?\n=========================================================================\nThe following are features added to NewtonID since version 1.8:\n\n\to Redesigned User Interface (UI)\n\to NewtonID Documentation available in Adobe Acrobat PDF format.\n\to Revised NewtonID API Documentation.\n\n\nWhat's in this package?\n=========================================================================\nIncluded in this package are the following files:\n\no newtonid.txt: Readme file for NewtonID.\no NewtonID 2.0.pkg: The NewtonID 2.0 package.\no NewtonID 2.0 Manual.pdf: The NewtonID Manual in PDF format.\n\nNOTE: To view the NewtonID documentation, you will need to install Adobe\nAcrobat for your PC. Please visit the Adobe website for more information\non Acrobat: http://www.adobe.com/acrobat\n\n\nInstallation and Usage\n=========================================================================\nPlease refer to the NewtonID User's Guide included in this archive\nfor instructions on installing and using NewtonID.\n\n\nDeveloper API\n=========================================================================\nThe Public API for NewtonID is available in the NewtonID User's Guide.\nThere is also a NewtonID Developer's Kit available from Foundation\nSystems. Please visit their website at: http://www.tow.com/ for more\ninformation on making your applications NewtonID-Aware.\n\n\nPricing and availability\n=========================================================================\nNewtonID is free for use by the Newton community, developers and users.\n\nYou can always get the latest version of NewtonID from the\nFoundation Systems website:\n\n\thttp://www.tow.com/downloads/downloads.html\n\n\nContacting Foundation Systems\n=========================================================================\nFoundation Systems is committed to creating synergy within the\nNewton community. Its products are dedicated to those who become\nsuccessful by helping other people become successful.\n\nIf you have any questions and comments regarding NewtonID, or any\nother product by Foundation Systems, please contact us at:\n\n\tInternet:\tsupport@tow.com\n\n\tWWW:\t\thttp://www.tow.com/\n\n\tMail:\t\tFoundation Systems\n\t\t\t\tPO Box 2330\n\t\t\t\tStanford, CA 94309-2330\n\t\t\t\tUSA",
+   "shared": true,
+   "chars": 3468
+  },
+  {
+   "file": "newtonid.pdf",
+   "kind": "pdf",
+   "text": "",
+   "download": "unna/applications/Vea/newtonid.pdf",
+   "shared": true,
+   "chars": 20063,
+   "preview": "U’ G\n\nNID\n .\n\n\nF S\n© 1997-1998 Foundation Systems. All Rights Reserved.\nPO Box 2330\nStanford, CA 94309-2330\nhttp://www.tow.com/\nEvery effort has been made to ensure that the information presented in this manual is accurate. Foundation Systems\nis not responsible for printing or clerical errors.\nApple, Newton, MessagePad, eMate, the Light bulb logo, and Macintosh are registered trademarks of Apple\nComputer, Inc., registered in the U.S. and other countries.\nMicrosoft is a trademark, and Windows is a registered trademark of Microsoft Corp.\nMention of third-part"
+  },
+  {
+   "file": "Full_Vea.zip/newtonid.pdf",
+   "kind": "pdf",
+   "text": "",
+   "download": "unpacked/a855bbe0deff/newtonid.pdf",
+   "shared": true,
+   "chars": 20063,
+   "preview": "U’ G\n\nNID\n .\n\n\nF S\n© 1997-1998 Foundation Systems. All Rights Reserved.\nPO Box 2330\nStanford, CA 94309-2330\nhttp://www.tow.com/\nEvery effort has been made to ensure that the information presented in this manual is accurate. Foundation Systems\nis not responsible for printing or clerical errors.\nApple, Newton, MessagePad, eMate, the Light bulb logo, and Macintosh are registered trademarks of Apple\nComputer, Inc., registered in the U.S. and other countries.\nMicrosoft is a trademark, and Windows is a registered trademark of Microsoft Corp.\nMention of third-part"
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Full_Vea.zip",
+   "size": 634557,
+   "role": "archive",
+   "download": "unna/applications/Vea/Full_Vea.zip"
+  },
+  {
+   "file": "Full_Vea.zip/tempedit.pkg",
+   "size": 108696,
+   "role": "package",
+   "download": "unpacked/fa4aff360186/tempedit.pkg"
+  },
+  {
+   "file": "Full_Vea.zip/WINNPI2.EXE",
+   "size": 289418,
+   "role": "other"
+  },
+  {
+   "file": "Full_Vea.zip/Vea.pkg",
+   "size": 278824,
+   "role": "package",
+   "download": "unpacked/401d1b3414e4/Vea.pkg"
+  },
+  {
+   "file": "Full_Vea.zip/Readme",
+   "size": 11870,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Full_Vea.zip/load1st.pkg",
+   "size": 27268,
+   "role": "package",
+   "download": "unpacked/e3a800af08e1/load1st.pkg"
+  },
+  {
+   "file": "Full_Vea.zip/newtonid.txt",
+   "size": 3575,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Full_Vea.zip/VeaCrack.pkg",
+   "size": 3960,
+   "role": "package",
+   "download": "unpacked/939c9fb0e5ee/VeaCrack.pkg"
+  },
+  {
+   "file": "Full_Vea.zip/VeaHelp.pkg",
+   "size": 235464,
+   "role": "package",
+   "download": "unpacked/916f96bdbdc7/VeaHelp.pkg"
+  },
+  {
+   "file": "Full_Vea.zip/newtonid.pdf",
+   "size": 86794,
+   "download": "unpacked/a855bbe0deff/newtonid.pdf",
+   "role": "document",
+   "kind": "pdf"
+  },
+  {
+   "file": "Full_Vea.zip/template/OFFICE.PKG",
+   "size": 12780,
+   "role": "package",
+   "download": "unpacked/7a811aeeca2a/OFFICE.PKG"
+  },
+  {
+   "file": "Full_Vea.zip/template/LAN.PKG",
+   "size": 28684,
+   "role": "package",
+   "download": "unpacked/1e05f9c8fc64/LAN.PKG"
+  },
+  {
+   "file": "Full_Vea.zip/template/FLOW.PKG",
+   "size": 15840,
+   "role": "package",
+   "download": "unpacked/213ecef1080c/FLOW.PKG"
+  },
+  {
+   "file": "Full_Vea.zip/template/BASIC.PKG",
+   "size": 11628,
+   "role": "package",
+   "download": "unpacked/5c1b0718defc/BASIC.PKG"
+  },
+  {
+   "file": "Full_Vea.zip/template/ARCHRMOD.PKG",
+   "size": 7860,
+   "role": "package",
+   "download": "unpacked/e70c0ab7f11b/ARCHRMOD.PKG"
+  },
+  {
+   "file": "Full_Vea.zip/template/BIZPROCS.PKG",
+   "size": 10432,
+   "role": "package",
+   "download": "unpacked/283e6ad0f99f/BIZPROCS.PKG"
+  },
+  {
+   "file": "Full_Vea.zip/template/Ducts.pkg",
+   "size": 12456,
+   "role": "package",
+   "download": "unpacked/2925b9ee6eca/Ducts.pkg"
+  },
+  {
+   "file": "Readme",
+   "size": 11870,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/Vea/Readme"
+  },
+  {
+   "file": "Vea.pkg",
+   "size": 278824,
+   "role": "package",
+   "download": "unna/applications/Vea/Vea.pkg"
+  },
+  {
+   "file": "VeaCrack.pkg",
+   "size": 3960,
+   "role": "package",
+   "download": "unna/applications/Vea/VeaCrack.pkg"
+  },
+  {
+   "file": "VeaHelp.pkg",
+   "size": 235464,
+   "role": "package",
+   "download": "unna/applications/Vea/VeaHelp.pkg"
+  },
+  {
+   "file": "load1st.pkg",
+   "size": 27268,
+   "role": "package",
+   "download": "unna/applications/Vea/load1st.pkg"
+  },
+  {
+   "file": "newtonid.pdf",
+   "size": 86794,
+   "download": "unna/applications/Vea/newtonid.pdf",
+   "role": "document",
+   "kind": "pdf"
+  },
+  {
+   "file": "newtonid.txt",
+   "size": 3474,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/Vea/newtonid.txt"
+  },
+  {
+   "file": "read_me.txt",
+   "size": 963,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/Vea/read_me.txt"
+  },
+  {
+   "file": "regcard.pkg",
+   "size": 12280,
+   "role": "package",
+   "download": "unna/applications/Vea/regcard.pkg"
+  },
+  {
+   "file": "tempedit.pkg",
+   "size": 108696,
+   "role": "package",
+   "download": "unna/applications/Vea/tempedit.pkg"
+  },
+  {
+   "file": "template/ARCHRMOD.PKG",
+   "size": 7860,
+   "role": "package",
+   "download": "unna/applications/Vea/template/ARCHRMOD.PKG"
+  },
+  {
+   "file": "template/BASIC.PKG",
+   "size": 11628,
+   "role": "package",
+   "download": "unna/applications/Vea/template/BASIC.PKG"
+  },
+  {
+   "file": "template/BIZPROCS.PKG",
+   "size": 10432,
+   "role": "package",
+   "download": "unna/applications/Vea/template/BIZPROCS.PKG"
+  },
+  {
+   "file": "template/Ducts.pkg",
+   "size": 12456,
+   "role": "package",
+   "download": "unna/applications/Vea/template/Ducts.pkg"
+  },
+  {
+   "file": "template/FLOW.PKG",
+   "size": 15840,
+   "role": "package",
+   "download": "unna/applications/Vea/template/FLOW.PKG"
+  },
+  {
+   "file": "template/LAN.PKG",
+   "size": 28684,
+   "role": "package",
+   "download": "unna/applications/Vea/template/LAN.PKG"
+  },
+  {
+   "file": "template/OFFICE.PKG",
+   "size": 12780,
+   "role": "package",
+   "download": "unna/applications/Vea/template/OFFICE.PKG"
+  }
+ ],
+ "notPackages": []
+}

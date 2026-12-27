@@ -1,0 +1,34 @@
+{
+ "id": "utilites-bulletproof",
+ "docs": [
+  {
+   "file": "readme.txt",
+   "kind": "text",
+   "text": "In the true Hacker spirit I have released these programs as freeware. Anything as cool as the newton shouldn't be blemished by the commercialism of shareware fees. If you like the programs or have an idea on how to improve them please e-mail me at aew@unh.edu. Newton RebooterNewton Rebooter was my first 'Real' program written with Steve Wyer's Newt development environment. Rebooter will allow you to reboot your Newton without having to pull off your battery cover. This is especially important for MP110 owners since the covers tend to wear out easilly on these machines. Rebooter also has two additional buttons. One is labeled \"GC\" and will do a garbage collecton on your Frame Heap memory recovering any unused memory. The \"Sleep\" button will cause your Newton to sleep or power off.Newton SleeperWhile Tucker Hurton (teh@bigred.unh.edu) was finishing up the QA work on Rebooter he thought that it would be really cool if there was a button on the Notepad satus bar that would allow the Newton to sleep immediately when the button is tapped. When you hold the pen down on the button (selecting it with the familliar chirp sound) it will also run Rebooter if it is installed. If you choose to install only Sleeper and not Rebooter then selecting the sleeper button will simply give you a warning warble sound. When using Sleeper you can tap the button and slip your stylus in the slot and be done. No more juggling the newton around in your hands to switch off the switch. This also reduces the wear and tear on the power switch. I know it's not an earth shattering program but it allowed me to learn how to do Notepad buttons and kept Tucker happy. What do you want from a 2 hour programming project?Newton Sleeper is an Autopart. It has no icon in the extras drawer. When installed it will place a button on the Notepad's status bar that has an icon resembling the one on the power switch. The button will go away if the package is removed. Sleeper uses about 1.3K of heap and only about 3K total space when installed. Obligitory Disclaimer: These programs come with no warranty expressed or implied and I am not responsible for any data loss, damages, etc. that they may cause. I grant license for unlimited free use of these programs which may be distributed by any means provided no fees are charged for them beyond a reasonable media charge.",
+   "chars": 2353
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "REBOOTER.PKG",
+   "size": 6112,
+   "role": "package",
+   "download": "unna/utilites/BulletProof/REBOOTER.PKG"
+  },
+  {
+   "file": "SLEEPER.PKG",
+   "size": 3464,
+   "role": "package",
+   "download": "unna/utilites/BulletProof/SLEEPER.PKG"
+  },
+  {
+   "file": "readme.txt",
+   "size": 2353,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/BulletProof/readme.txt"
+  }
+ ],
+ "notPackages": []
+}

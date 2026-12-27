@@ -1,0 +1,28 @@
+{
+ "id": "utilites-patches-aussielocale",
+ "docs": [
+  {
+   "file": "Notes.txt",
+   "kind": "text",
+   "text": "AussieLocale 2.1G'Day,Well for us fussy Aussies, here is a little correction for the Newton.\nAustralia hasn't used miles to measure distance since about the time I was born, yet the Newton's Locales settings thinks we do. (Set to Australia and look at Time Zones.) AussieLocale sets things right. Everything else should be right too: A4 paper, proper dates etc. You also get a bunch of Australian cities in Time Zones and proper telephone number handling. The same goes for Japan -which uses the same 0x phone numbers (not to mention use kilometers, A4 paper, drive on the left-hand side of the road and drink beer that doesn't taste like water!)Version 3 adds a 24 hour option. You need to set it yourself in the Prefs' Locale menu and will need to do so every time you put the card back in if that is where it is installed. I suggest you install in internal memory. This 24H clock doesn't use the military-style 0x:xx H style, but I am sure it will be of use.\nCompletely free! (but you can buy me a XXXX if we ever meet.)Distribution allowed.\nHappy Scratching,Richard NorthcottEnfour, Inc.\nTokyoeWorld:\nENFOURAppleLink: ENFOUR.DVJThanks to Andrew Scott & Shalene McClure for the long/latitude info.",
+   "chars": 1200
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "AussieLocale3.pkg",
+   "size": 20636,
+   "role": "package",
+   "download": "unna/utilites/patches/AussieLocale/AussieLocale3.pkg"
+  },
+  {
+   "file": "Notes.txt",
+   "size": 1197,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/patches/AussieLocale/Notes.txt"
+  }
+ ],
+ "notPackages": []
+}

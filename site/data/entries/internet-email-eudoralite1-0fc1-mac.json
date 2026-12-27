@@ -1,0 +1,65 @@
+{
+ "id": "internet-email-eudoralite1-0fc1-mac",
+ "docs": [
+  {
+   "file": "readme.txt",
+   "kind": "text",
+   "text": "Eudora Light for Newton\nVersion 1.0fc1First Off.....this is free software, and no support is provided. If bugs and suggestions are sent to the addresses below, all efforts will be made to correct the problem. Thank you for your understanding.\nWelcome to the Eudora Light for Newton ! Eudora Light for Newton (ELFN) was designed to extend Eudora's mail capabilities to include the Newton . You have the ability to read mail, reply to, forward, and even create new mail on your Newton. Once you return to your desktop machine, you connect the Newton and all your outgoing mail on the Newton will be transferred to your desktop Eudora and sent. In addition, you can have your desktop machine setup with a modem and then call into your machine using your Newton (this requires a Hayes compatible modem).Please follow the instructions contained in the User Manual in order to install ELFN.This version of the software communicates ONLY with the desktop version of Eudora. There is no provision for a direct connection to a POP server. We have to reserve something for the commercial version, don't we...GRIN.NOTE !!!!!\n\nEudora Connection will ONLY work with versions of Eudora 1.5.2 or 2.1.2 or earlier.  The current release of Eudora Pro has a bug in the Apple Event handler that prevents the correct creating of mail.  Sorry for the inconvience, a new release of Eudora will be out soon, that corrects this problem. Thank you for your patience. We would like you to exercise this program as much as possible and report bugs as soon as possible to us at: newton-eudora-bugs@qualcomm.com. If there is a feature you would like implemented, please send those requests to newton-eudora-suggest@qualcomm.com. Please use these addresses so we know what we must focus on in the next few weeks. To support your ease of communicating with us,  choose About (from the info button) in ELFN, you can then click on the appropriate button to have a new message created for you.\nRemember, Please direct all questions that aren't bugs or suggestions to: newton-eudora-test@qualcomm.com.\nPossible problems:\n\nProblem: Newton runs out of memory.\nSolution: If you receive the message that the Newton has run out of memory, restarting may fix this, please send in a bug report indicating what you did to come to this point. Also, indicate how many messages were in your mailbox on the New on. If you run out of storage space, get a larger storage card. (No one said that mail was going to be small!)Problem: Macintosh complains that the Table of contents is not the correct version.\nSolution: Delete the mailbox's TOC file from the finder, and open the mailbox in eudora and allow the rebuilding of the TOC. This should correct this problem.\nProblem: Mail in the Eudora Mailbox isn't being marked as read.\nSolution: Insure the preferences selection for Marking downloaded mail as read is indeed checked.  Also, if Eudora has the mailbox open...i.e. the In Box...the Table Of Contents (which contains the status info) will be written to disk by Eudora...over writting any changes made by Eudora Connection.\nThanks in advance for your time and cooperation.\nScott GrubyJerry Pickering",
+   "chars": 3156
+  },
+  {
+   "file": "eudora_p/readme.txt",
+   "kind": "text",
+   "text": "Available NOW on ftp://gaea.kgs.ukans.edu/incoming/EudoraPOP.sit.hqx andftp://newton.uiowa.edu/submissions/EudoraPOP.sit.hqx A simple POP 3 Server for Macs Copyright © 1994, John Schettino -js12@gte.com All Rights Reserved.\nThis is an AppleScript 1.1 script showing how to serve mail using the POP3 protocol and TCP/IP.You will need AppleScript 1.1, Eudora 2.1 and the TCP/IP Suite Vers 1.1.2 Copyright © 1993–1994, AtulButte. All Rights Reserved. It is available inftp://gaea.kgs.ukans.edu/applescript/osaxenInstalling:\nOpen the file using the script editor and set the following values:property username: \"somename\" -- set to your user name property password: \"somepass\" -- set to your password property boxName: \"For Newton\" -- set to your Eudora mail box containing mail for LunaMailset the username to match the value in LunaMail used in the connect script's user name field set the password to match the password fieldset the boxName to the name of the mail folder in Eudora you want to dump to LunaMail Save as a stay open, never show startup screen application.\nSetting up LunaMail:\nMake a service that has the In Box script set to connect to your mac via telnet.\nExampletelnet ^3 110Running:\nYou can run the script all the time, or just when you want to transfermail. When not connected, it uses very little CPU time.\nWhenever LunaMail connects, ALL the messages in this mailbox will be sent to the Newton.\nYou will have to manually delete these messages from Eudora once the transfer is complete.\nI can change this so that once a message is transferred it is marked as read, but for now this works very well. I use it to transfer messages I move into this mailbox to the newton.\nNOTE: Only the In box is supported, some day I'll write the SMTP server :) to support the Out Box.\nEmail comments, bugs, feature requests, and spare change to: js12@gte.com",
+   "chars": 1861
+  },
+  {
+   "file": "eudora_p/eudorapo.txt",
+   "kind": "text",
+   "text": "(*\n\n   SIMPLE POP 3 Server for MacsThis is an AppleScript 1.1 script showing how to servemail using the POP 3 protocol using TCP/IP.\nversion 1 12/21/94   by John C. Schettino, Jr (js12@gte.com)   Copyright © 1994, John Schettino - js12@gte.comMay be freely distributed\n\n *)(*\n\n REQUIRED osax (available on ftp://gaea.kgs.ukans.edu/applescript/osaxen)Requires TCP/IP Suite Vers 1.1.2 Copyright © 1993–1994, Atul Butte. All Rights Reserved.\n\n *)--| Constantsproperty CRLF : (ASCII character of 13) & (ASCII character of 10) -- All TCP/IP interactions end in CR LF--| Settingsproperty username : \"yourName\" -- set to your user nameproperty password : \"yourpassword\" -- set to your passwordproperty mailfolder : \"For Newton\" -- set to your Eudora mail folder containing mail for LunaMail--| global flagsglobal okUser, tcpSocket, deletedon run\t-- create the POP socket\tset tcpSocket to (tcp wait for connect port 110 buffer size 10240)end runon quit\t-- close the POP socket\ttcp close stream tcpSocket\tcontinue quitend quiton idle\tset okUser to false\tset userPass to false\tif connection status of (tcp status stream tcpSocket) is not Connected then\t\treturn 5 -- wait for a connection... if no connection, try again in 5 seconds\tend if\t\tset deleted to {}\t-- send greeting\ttcp write data \"+OK POP3 server ready\" & CRLF stream tcpSocket\t\t-- handle protocol messages\trepeat\t\ttry\t\t\t-- read request\t\t\trepeat until (tcp ahead stream tcpSocket characters CRLF)\t\t\tend repeat\nset msg to tcp read until characters CRLF stream tcpSocket strip characters CRLF\n-- process request\t\t\tif word 1 of msg = \"USER\" then\nif word 2 of msg ≠ \"js12\" then\ntcp write data \"-ERR\" & CRLF stream tcpSocket\nelse\ntcp write data \"+OK js12\" & CRLF stream tcpSocket\nset okUser to true\nend if\t\t\telse if word 1 of msg = \"PASS\" then\nif not okUser or word 2 of msg ≠ \"mindmagi\" then\ntcp write data \"-ERR\" & CRLF stream tcpSocket\nset userPass to false\nset okUser to false\nelse\ntcp write data \"+OK js12\" & CRLF stream tcpSocket\nset userPass to true\nend if\t\t\telse if word 1 of msg = \"QUIT\" then\ntcp write data \"+OK later, man\" & CRLF stream tcpSocket\nexit repeat\t\t\telse if not userPass then\ntcp write data \"-ERR no valid user\" & CRLF stream tcpSocket\t\t\telse\nif word 1 of msg = \"STAT\" then\n-- find number of email messages and their size\ntell application \"Eudora2.1\"\nset numsg to the number of message in mailbox \"For Newton\" of mail folder \"\"\nset sizemsg to space required of mailbox \"For Newton\" of mail folder \"\"\nend tell\ntcp write data \"+OK \" & numsg & \" \" & sizemsg * 1024 & CRLF stream tcpSocket\nelse if word 1 of msg = \"LIST\" then\nif number of words in msg = 2 then\nset msgNo to word 2 of msg as integer\ntell application \"Eudora2.1\"\nset mmsg to (a reference to message msgNo of mailbox \"For Newton\" of mail folder \"\")\nset sizemsg to (get size of mmsg)\nend tell\ntcp write data \"+OK \" & msgNo & \" \" & sizemsg & CRLF stream tcpSocket\n-- err no such message\nelse\ntcp write data \"+OK scan follows\" & CRLF stream tcpSocket\ntell application \"Eudora2.1\"\nset numsg to the number of message in mailbox \"For Newton\" of mail folder \"\"\nrepeat with msgNo from 1 to numsg\nset mmsg to (a reference to message msgNo of mailbox \"For Newton\" of mail folder \"\")\nset sizemsg to (get size of mmsg)\ntcp write data \"\" & msgNo & \" \" & sizemsg & CRLF stream tcpSocket\nend repeat\nend tell\ntcp write data \".\" & CRLF stream tcpSocket\nend if\nelse if word 1 of msg = \"TOP\" then\nset msgNo to word 2 of msg as integer\nset linesWanted to word 3 of msg as integer\ntcp write data \"+OK top of message follows\" & CRLF stream tcpSocket\ntell application \"Eudora2.1\"\nset mmsg to (a reference to message msgNo of mailbox \"For Newton\" of mail folder \"\")\nset sizemsg to (get size of mmsg)\nset msgtext to contents of mmsg\nend tell\nset returnString to \"\"\nset numSent to 0\nset inBody to false\nrepeat with p in paragraphs of msgtext\nif contents of p is \".\" then set p to \">.\"\nif length of (contents of p) = 0 then set inBody to true\nif not inBody or (inBody and numSent ≤ linesWanted) then\nif inBody then set numSent to numSent + 1\nset returnString to returnString & p & CRLF\nelse\nexit repeat\nend if\nend repeat\ntcp write data returnString & \".\" & CRLF stream tcpSocket\nelse if word 1 of msg = \"RETR\" then\nset msgNo to word 2 of msg as integer\ntell application \"Eudora2.1\"\nset mmsg to (a reference to message msgNo of mailbox \"For Newton\" of mail folder \"\")\nset sizemsg to (get size of mmsg)\ntcp write data \"+OK \" & msgNo & \" \" & sizemsg & CRLF stream tcpSocket\nset msgtext to contents of mmsg\nend tell\nset returnString to \"\"\nrepeat with p in paragraphs of msgtext\nif contents of p is \".\" then set p to \">.\"\nset returnString to returnString & p & CRLF\nend repeat\ntcp write data returnString & \".\" & CRLF stream tcpSocket\nelse if word 1 of msg = \"DELE\" then\nset msgNo to word 2 of msg as integer\nset end of deleted to msgNo\ntcp write data \"+OK \" & msgNo & \" deleted\" & CRLF stream tcpSocket\nelse if word 1 of msg = \"NOOP\" then\ntcp write data \"+OK\" & CRLF stream tcpSocket\nelse if word 1 of msg = \"RSET\" then\n-- reset all deleted message\nset deleted to {}\ntcp write data \"+OK\" & CRLF stream tcpSocket\nend if\t\t\tend if\t\ton error str\t\t\t-- some error happened.. give up and close the socket\t\t\ttcp write data \"-ERR \" & str & CRLF stream tcpSocket\t\t\tset deleted to {}\t\t\texit repeat\t\tend try\t\t\tend repeat\t-- delete any marked messages\ttcp close stream tcpSocket\tset numDel to number of items in deleted\tif numDel > 0 then\t\ttell application \"Eudora2.1\"\t\t\trepeat with i from 0 to numDel - 1\nset mmsg to (a reference to message (item (numDel - i) of deleted) of mailbox \"For Newton\" of mail folder \"\")\nmove mmsg to end of mailbox \"Trash\" of mail folder \"\"\t\t\tend repeat\t\tend tell\tend if\t\tset tcpSocket to (tcp wait for connect port 110 buffer size 10240)\treturn 5end idle",
+   "chars": 5767
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "eulite.sea.sit",
+   "size": 312376,
+   "role": "archive",
+   "download": "unna/internet/email/EudoraLite1.0fc1-mac/eulite.sea.sit"
+  },
+  {
+   "file": "eulite.sea.sit/Eudora lite for Newton.sea",
+   "size": 293812,
+   "role": "other"
+  },
+  {
+   "file": "newteudo.pkg",
+   "size": 162984,
+   "role": "package",
+   "download": "unna/internet/email/EudoraLite1.0fc1-mac/newteudo.pkg"
+  },
+  {
+   "file": "readme.txt",
+   "size": 3167,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/internet/email/EudoraLite1.0fc1-mac/readme.txt"
+  },
+  {
+   "file": "eudora_p/eudorapo.txt",
+   "size": 6386,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/internet/email/EudoraLite1.0fc1-mac/eudora_p/eudorapo.txt"
+  },
+  {
+   "file": "eudora_p/readme.txt",
+   "size": 1844,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/internet/email/EudoraLite1.0fc1-mac/eudora_p/readme.txt"
+  }
+ ],
+ "notPackages": []
+}

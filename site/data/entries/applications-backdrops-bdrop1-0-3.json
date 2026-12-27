@@ -1,0 +1,34 @@
+{
+ "id": "applications-backdrops-bdrop1-0-3",
+ "docs": [
+  {
+   "file": "Read Me.txt",
+   "kind": "text",
+   "text": "bDrop 1.0.3 and aScroll 1.0.2\n\nbDrop103.pkg MUST be installed prior to installing aScroll102.pkg.  Both packages are required for full functionality (Except on eMates, only bDrop is required).\n\nIf you are unpgrading from bDrop1.0.2, there is no need to re-install aScroll102.\n\nKnown to be incompatable with Button Bar plus, KillBB and similiar programs (Replaces the need for them, as well).\n\naScroll (Floating Button Bar) is known to be incompatable with the Docking software.  So be sure to disable aScroll before backing up (Click on the arrow icon in bDrop).\n\nTo change your image, just go to Prefs (Inside bDrop) and click \"Change Background\".  Click on the \"<-\" and \"->\" buttons to browse through your NetHopper Cache or click on the \"Hexpaint\" button to set your \"bDrop\" to your own drawing.  Click on the image to set it as your \"bDrop\".  You may scale and/or crop it to how you see fit.   Note that you do not need to indicate which store to use, although a store button is there if you want to manually set which store to use.  It will automatically go through all available images in your cache on all stores.  To fill your cache with cool images goto:  http://GojiraWare.com/images/\n\nDo not use images bigger than 128x128 pixels for patterns.  Do not use images bigger than 480x480 pixels.  If your image is bigger than these dimensions for those applications, scale and/or crop your image to those dimensions or smaller.  If this is ignored performance and heap will suffer.\n\nThe HexPaint demo can be downloaded from:  http://www.hexdump.com\n\n\nVersion History\n\n1.0.1 fixed two bugs with bDrop 1.0:\n\nA. aScroll (Floating Scroller) now works with all known MP2X00's.\n\nB. aScroll is now drag-able.\n\n\n1.0.2 fixed three bugs with bDrop 1.0.1:\n\nA. bDrop now works with all known MP2X00's.\n\nB. Backdrop Auxiliary buttons are now supported. Examples of Backdrop Auxiliary buttons are Quicken, PowerOff,  etc.\n\nC. The bDrop application is 10% smaller than the previous versions.\n\n\n1.0.3 adds four new features to bDrop 1.0.2:\n\nA. bDrop now works with all known eMate's.\n\nB. There is now a Celsius preference, for displaying the temperture in Celsius.\n\nC. There is now a small-text preference, which when not set displays the time and temperture in a larger bold font.\n\nD. You can now set bDrop prefs from the \"Prefs\" in your Extras drawer.\n\n\nbDrop 1.0.3 (Budled with aScroll) is $20.00.  If you enjoy using it, please send $20 (Suggested price, send whatever makes you happy) to:\n\n\t\t\tGojiraWare\n\t\t\t1543 P.O. Box\n\t\t\tMammoth Lakes, CA\n\t\t\t93546\n\n__________________________________________________________________\nNothing is for free.  If you want great software like bDrop to be around, you MUST register!  Do not abuse the honesty policy or software development will cease!  Registered users will get free upgrades until version 2.x, at which point registered users can upgrade for 50% off.\n******************************************************************\n\n\njeshua@GojiraWare.com\n\n\n1998, GojiraWare, Jeshua Lacock.  All rights Reserved.",
+   "chars": 3040
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Read Me.txt",
+   "size": 3047,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/backdrops/bDrop1.0.3/Read Me.txt"
+  },
+  {
+   "file": "aScroll102.pkg",
+   "size": 18704,
+   "role": "package",
+   "download": "unna/applications/backdrops/bDrop1.0.3/aScroll102.pkg"
+  },
+  {
+   "file": "bDrop103.pkg",
+   "size": 133232,
+   "role": "package",
+   "download": "unna/applications/backdrops/bDrop1.0.3/bDrop103.pkg"
+  }
+ ],
+ "notPackages": []
+}

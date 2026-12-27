@@ -1,0 +1,28 @@
+{
+ "id": "games-scrabblescorer",
+ "docs": [
+  {
+   "file": "readme.txt",
+   "kind": "text",
+   "text": "ScrabbleScorer for Newton\nwritten by Victor Rehorst (chuma@chuma.org)\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n\nScrabbleScorer requires Waba for Newton.  Get it from Sean Luke's Waba site:\n\nhttp://cs.gmu.edu/~sean/newton/waba/\n\nScrabbleScorer is a quick and dirty hack because I wanted something automated\nto score my Scrabble games.\n\nThere are scores for up to four players.  Enter the scores to be added in the\ntop entry places.  There's one for each list (player).  You can enter all\nthe scores for a round before adding them.  To add, tap the Add Scores\nbutton.  You can use the lists to review scores, and also hilight them\nand remove them.  Should be pretty self-explanatory.\n\n\nScrabble is a registered trademark of Milton-Bradley Company.",
+   "chars": 748
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "ScrabbleScorer.pkg",
+   "size": 15096,
+   "role": "package",
+   "download": "unna/games/ScrabbleScorer/ScrabbleScorer.pkg"
+  },
+  {
+   "file": "readme.txt",
+   "size": 751,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/games/ScrabbleScorer/readme.txt"
+  }
+ ],
+ "notPackages": []
+}

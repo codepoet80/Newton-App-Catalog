@@ -1,0 +1,28 @@
+{
+ "id": "utilites-power-powergasm0-2",
+ "docs": [
+  {
+   "file": "README.Powergasm.txt",
+   "kind": "text",
+   "text": "README.Powergasm\n\nThis file describes a preliminary version of a slightly silly batterymonitor for the Newton PDA.Description\n\nThis program is a simple battery monitor which plays the orgasm soundfrom \"When Harry Met Sally\" when the charger is plugged in.  The ideawas shamelessly stolen from the PowerOrgasm extension for ApplePowerBooks.  A button is also provided to \"Fake It\".  It is just for fun, and has no other intended utility.Version\n\n0.2Screen Layout\n\nThe screen layout of this program from top to bottom and left to righthas the following elements:++ Title:-- The name of the application \"Powergasm\".++ Battery Monitor:-- A simple guage showing the battery level.++ Info button:-- A button, which when tapped will cause some basic info about Powergasmto be displayed.++ \"Fake it\" button:-- A button, which when tapped will cause the orgasm sound to be played.++ Close box:-- Closes Powergasm.Caveats:\n\n Powergasm eats up a lot of space.* There doesn't appear to be a way to distinguish between a fully charged   battery and a plugged in charger.  This means that as you use a fully   charged battery fluctuation in battery readings may cause spontaneous   orgasms.  If someone out there can tell me a way to tell precisely   how to detect a charged, I'd be greatful.* There are occaisional pops/clicks in the sound.* Powergasm remembers where you dragged it between uses, but   forgets after a reset.* The buttons are so small and so close to the draggable edge that   the lower parts of buttons only work marginally.* Only tested on Newton MP 100.* No doubt other problems exist.Legal stuff\n\nThis program is Copyright © 1994 by James Thiele. It may be distributedfreely as long as the program is unmodified and is accompanied by thisREADME file.Because there are too many lawyers in the world, I add the followingstatement:This program is made available without any claim that it is suitable forany use.  The author's liability is limited to what was charged for itwhich was nothing.  It works OK on my MP 100, but I am not making any otherstatements of other systems it could or should run on.Credits\n\nThanks to Hardy Macia for his protoFloatDragNGo prototype.Thanks to Area51 on eWorld for chastising me during a conferencefor using undocumented features and causing me to rewrite it to be clean.Author\n\nJames ThieleYou can let the author know what you think of this program by contacting him at:email:jet@eskimo.com73537,1460\non Compuserve (checked rarely)JamesThiele\non eWorld (checked rarely)JET1\non AOL  (checked rarely)Snail mail:8217 5th Ave NE, #303Seattle, WA  98115(Addresses valid as of 2 December 1994)",
+   "chars": 2628
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "PowerGasm.pkg",
+   "size": 73784,
+   "role": "package",
+   "download": "unna/utilites/power/PowerGasm0.2/PowerGasm.pkg"
+  },
+  {
+   "file": "README.Powergasm.txt",
+   "size": 2716,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/power/PowerGasm0.2/README.Powergasm.txt"
+  }
+ ],
+ "notPackages": []
+}

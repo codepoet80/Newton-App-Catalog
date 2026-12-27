@@ -1,0 +1,28 @@
+{
+ "id": "applications-nanocad",
+ "docs": [
+  {
+   "file": "README.txt",
+   "kind": "text",
+   "text": "NanoCAD 1.0\nA 3D wireframe object viewer/generator for the Newton MessagePad 2000 and eMate 300.\n9/17/97\n\nNanoCAD is a freeware application for viewing and creating simple wireframe 3D shapes.  You may rotate the default 3D shape (a cube) or create your own using the Extrude tool or the Lathe tool.  This version of NanoCAD requires a Newton MessagePad 2000 or eMate 300 (MessagePad 2000 recommended for best performance).\n\nTo use NanoCAD:\n1) Install the \"NanoCAD\" application on your Newton device.\n2) Tap on the NanoCAD icon in the Extras drawer to run the program.\n3) The application will open with an empty screen and 3 main buttons.  Tap the \"Reset View\" button to display the default 3D cube.  Tapping inside the display window near one of the edges will rotate the 3D shape.  Hold the pen down for continuous rotation.\n4) Tap the \"Auto Rotate On/Off\" button to toggle the automatic rotation mode on and off.\n5) Tap the \"Editor\" button to pop up the Shape Editor window.\n6) The \"Clear Shape\" button erases any existing shape (the main NanoCAD display will then begin using the default 3D cube again).\n7) Tap on the graph paper window to create connected line segments.  The first tap creates a point, while subsequent taps create lines connecting each tap.  You need to create at least one line segment (a single point will not work) to create a shape.  Your shape does not need to form an enclosed polygon.\n8) Tap the \"Extrude Shape\" button to generate a 3D representation of your shape.  This 3D shape will have depth (like cutting a cookie from dough).  Tap \"Done\" to exit the Editor and return to the main NanoCAD screen.  You can then tap \"Reset View\" to display and rotate your new shape.\n9) Tap on the \"Editor\" button to enter the Shape Editor window again.  The graph paper window will be displaying the shape you created in Step 7 above.  Tap \"Clear Shape\" to erase the shape.  Create a new shape by tapping on the left or right side of the center vertical line.  (You may cross the center line, but for the purposes of this exercise, stay on one side or the other).\n10) Tap the \"Lathe Shape\" button to generate a 3D representation of your shape.  This 3D shape will be created by spinning your shape around the center vertical axis to create a roughly cylindrical object.  Tap on \"Done\" to exit the Editor and return to the main NanoCAD screen.  You can then tap \"Reset View\" to display and rotate your new shape.\n\nHints:\n* The fewer the line segments you make, the less complex your finished object will be.  Your object will then rotate much faster when displaying it.  A MessagePad 2000 is recommended for complex objects.\n* Tapping the \"Reset View\" button will return the object to its non-rotated starting point.\n* When Lathing an object, try these shapes:\n     Tap out a triangle or square in the left half of the display away from the center line.  When you lathe the object, a doughnut like shape will be created.\n     Tap out half the profile of an object like a glass, bowl or urn with the bottom segment touching the center line.  The lathed object will be a 3D version of the entire glass, bowl or urn.\n     Tap out a curve starting at the top of the center line and curving away to touch the left (or right) middle edge of the screen.  Continue your curve, finally ending up at the bottom of the center line.  A spherical object will be lathed (like a globe).\n\nThanks for trying out this and my other Newton software!\nLee Moon\nhttp://members.aol.com/LeeMoon/\nLeeMoon@aol.com",
+   "chars": 3504
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "NanoCAD.pkg",
+   "size": 22964,
+   "role": "package",
+   "download": "unna/applications/NanoCAD/NanoCAD.pkg"
+  },
+  {
+   "file": "README.txt",
+   "size": 3505,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/NanoCAD/README.txt"
+  }
+ ],
+ "notPackages": []
+}

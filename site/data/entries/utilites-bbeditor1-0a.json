@@ -1,0 +1,47 @@
+{
+ "id": "utilites-bbeditor1-0a",
+ "docs": [
+  {
+   "file": "BB Editor readme",
+   "kind": "text",
+   "text": "BB Editor v.1.0a (for NOS 2.1 only)\n\n10/23/98\nEven though I love the Newton's HWR, editing text and recognizing some punctuations are a bit troublesome. I then created PunctPad, but even though it's a great tool it still took up screen space. So here's BB Editor.\n\nHonoware\nSupport Newton Developers! BB Editor is honorware and costs $5.00 cash (U.S.).\nPlease send registration fee to:\nWay Wong\n5714 Clearsite Street\nTorrance, Ca 90505\n\nInstalling\nBB Editor comes with two packages. BB Editor.pkg is the main app, BBEditor button.pkg is a button that resides on the bottom left corner of the Newton's button bar. You should install both packages, preferably on the internal store.\n\n***A user has reported that when using BBEditor button and DashBoard he loses the links to his apps on a card. This is his user defined list of apps. Gesture links and the pull down menu links are lost. His only solution is a hard reset and restore from a backup that did not include BBEditor button. Myself and Mark Mason of Five Speed software are aware of the problem. Currently there is no fix. Since it seems to be related only to BBEditor button, I would suggest creating a gesture for launching BBEditor and DON'T install BBeditor button.\n\nUse\nBB Editor is a palette of editing buttons and punctuation keys that overlays the MP2000/2100 soft button bar (BB Editor will not work on the MP130 or earlier). Since BB Editor covers the button bar, it takes up no writable screen space.\n\nBesides the standard keyboard keys, BB Editor has the following special editing/punctuation keys:\n- \"Word\" hilites a word. A series of taps in quick succession will add the previous word to the hilite.\n- \"All\" A single tap will hilite a paragraph,  a double-tap hilites the entire text.\n- \"NoSpace\" will remove all spaces from a hilited text.\n- \"Caps\" will capitalize or decapitalize the first word in a hilited text.\n- There are a set of up, down, back and forward caret positioning keys in an inverted \"T\" shape. These keys are framed.\n- The \" , {} and () keys will type a set of double quotes/parenthesis/brackets and position the caret between them.\n- s and 's keys are ones I personally always need for plurals and possesives!\n- BB Editor has its own \"Undo\" and scroll/overview buttons that works just like the Newton's builtin controls.\n- Below the Undo button is a \"P\" button. With each successive tap the changes from the main punctuation keyboard (P), to a numeric keyboard (N), then to a user-defined keyboard (U).\n- The user-defined keyboard holds up to 12 keys for your editing pleasure! To edit the user-defined keyboard (U), tap the \"i\" button then tap \"Prefs\". This will bring up the user-defined keys editor.\n- At the bottom left of BB Editor is an expand/shrink button to open and close BBeditor on the fly.\n\nCaveats:\n\n-If you are a DashBoard user, when you rotate the screen BB Editor may be hidden behind DashBoard. You will need to launch BB Editor again.\n- Some Button Bar enhancing programs such as BB+ and BarKeep allow you to change the thickness of the BB. While BB Editor will adjust its dimensions to fit the modified BB, the narrow comfiguration will make the buttons/keys look quite scrunched up.\n- BBEditor has been quite happy with Gesture Launch by ICS on my Newton!\n\nAbout my programs:\nI have a lot of fun creating Newton utilities that are unique (and within my limited programming skills!). I first design them for my own personal use by enhancing the NOS so it could be a little more convenient to use. I really strive to include a few that features no other apps have and to me that's what makes them unique, useful and maybe a little fun.\n\nContacting me\nPlease feel free to send any comments, questions or problems:\nWay-Chung Wong\nfirstvln@aol.com\n\nVisit Byte-Size Software on the web at\nhttp://members.aol.com/bytesizeww",
+   "chars": 3830
+  },
+  {
+   "file": "DashBoard Users Must Read!!.txt",
+   "kind": "text",
+   "text": "***A user has reported that when using BBEditor button and DashBoard he loses the links to his apps on a card. This is the user defined list of apps. Gesture links and the pull down menu links are lost. His only solution is a hard reset and restore from a backup that did not include BBEditor button. Myself and Mark Mason of Five Speed software are aware of the problem. Currently there is no fix. So far there is only one reported incident but to be safe I would suggest the following:\n\nSince it seems to be related only to the BBEditor button, I would suggest NOT to install the BBeditor button. In place of the button, create a gesture to launch BBEditor. (Version 1.0a removes the alert message that pops up when you shrink BBEditor and the button is not installed.)",
+   "chars": 771
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "BB Editor readme",
+   "size": 3887,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/BBEditor1.0a/BB Editor readme"
+  },
+  {
+   "file": "BB Editor.pkg",
+   "size": 36100,
+   "role": "package",
+   "download": "unna/utilites/BBEditor1.0a/BB Editor.pkg"
+  },
+  {
+   "file": "BBEditor button.pkg",
+   "size": 6548,
+   "role": "package",
+   "download": "unna/utilites/BBEditor1.0a/BBEditor button.pkg"
+  },
+  {
+   "file": "DashBoard Users Must Read!!.txt",
+   "size": 772,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/BBEditor1.0a/DashBoard Users Must Read!!.txt"
+  }
+ ],
+ "notPackages": []
+}

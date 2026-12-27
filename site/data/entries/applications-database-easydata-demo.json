@@ -1,0 +1,105 @@
+{
+ "id": "applications-database-easydata-demo",
+ "docs": [
+  {
+   "file": "README.TXT",
+   "kind": "text",
+   "text": "Installing the software on your Newton\n\nUse Newton Package Installer, Newton Backup Utility, or the Newton\nConnection Kit to install the packages Easydata.pkg, ECSetup.pkg,\nCopyFromNames.pkg (if you want to use the \"copy from name file\" feature),\nMakeWKS.pkg (if you wish to be able to exchange data with QuickFigure\nPro) and Report.pkg on your Newton.\n\nChanges in version 1.9:\n\n* This version is fully compatible with Newton OS 2.0, although it will\nstill work on older Newtons.\n\n* EasyData will run in horizontal or vertical orientation under OS 2.0. If\nyou rotate the screen  while EasyData is running, the current file will be\nclosed and you will be returned to the file selection screen. The layout\neditor and report editor will only work in vertical mode, however.\n\n* The \"sort by\" menu will now list field names rather than symbols.\n\n* A possible \"invalid index\" (-48013) error has been fixed. It occurred\nbecause EasyData wasn't registering user-defined indexes to be created on\nnewly inserted RAM cards.\n\n* Several bugs were fixed in the report editor.\n\n* A new plug-in module lets you send selected records to a QuickFigure Pro\nworksheet.\n\nChanges since version 1.6\n\nNew Features:\n\n* New layout options and field types - buttons and timestamps. Buttons can\nbe scripted with NewtonScript code to use built-in newton features or call\nother applications to manipulate data. Timestamps will automatically be set\nto the time and/or date the record is created or modified. New field\nattributes let you place up to two fields on a single line in the entry view\nand create fields that can't be modified after an initial value is entered.\n\n* The list view format has changed and you can now specify which fields you\nwant shown. In the field setup window, select the \"Show in List\" button for\nany field you want to be displayed in the list view.\n\n* New plug-in architecture allows EasyData to be extended and enhanced via\nexternal code modules.\n\n* Multi-record reports can be printed. A report editor plug-in lets you\ndesign a report for each file.\n\n* You can now specify which field to sort by in the list view by selecting\nthe \"Index\" button in the setup window. A popup list of the indexes will be\nshown at the top of the list screen.\n\n* Lookups are now available. You can use the lookup function in a formula to\nrelate data between different files or extract data from non-EasyData files\nsuch as the built-in Names application.\n\n* The connection icon now appears in the file list screen, so you can create\nor upload files from a computer if no other files exist.\n\n* Both formulas & buttons are compatible with the CHAIN function in NS Basic\nversion 2.5, so you can  use an NS Basic program to do the calcuations or\nrun an NS Basic program from a button.\n\n* EasyComm for 4D is now PowerMac native and available as a drop-in\nextension for 4D 3.2.5 or later. A version for 4D for Windows will be\navailable when that version of 4D ships.\n\n* The menus have been re-arranged in EasyComm Universal and new features\nhave been added to make it easier to copy file structures between different\nNewtons.\n\n* A data transfer application is now available for Windows.\n\nNOTES:\n\n* If you use the connection button from the file list screen, don't use any\nfile-specific commands without specifying a file name explicitly. If you use\na command such as Send Records from the list screen you must explicitly\nspecify a file name.\n\n* The internal format of formulas has changed since 1.6. You may get an\nerror if you try to display a record in a file containing formulas.\nDisregard that error and open the design window and re-enter your formulas.\nThis was necessary since the old formulas were enclosed in curly braces (\"{\"\nand \"}\"). For greater flexibility, we're now using characters that don't\noccur in NewtonScript as formula delimiters so you can now enter expressions\nwhich contain NewtonScript frames.",
+   "chars": 3891
+  },
+  {
+   "file": "EASYDATA.DOC",
+   "kind": "word",
+   "text": "",
+   "chars": 62536,
+   "textDownload": "unpacked/d2c033cf7443/EASYDATA.txt",
+   "textSize": 62568,
+   "preview": "EasyData 2.0\n\n\nEasyData™was written by Mike Cohen.\nEasyData 2.0, Copyright © 1996, by ISIS International, Inc., and its Licensors.\nManual by Mike Cohen & Paul Harwitz.\nEasyData 2.0 Manual, Copyright © 1996, by ISIS International, Inc.\nAll Rights Reserved.\n\n\nApple, the Apple logo, AppleScript, AppleTalk, LocalTalk, Macintosh, MessagePad, Newton, and PowerMac are registered trademarks of Apple Computer, Inc.\nFileMaker Pro is a registered trademark of Claris.\n4D and 4th DIMENSION are registered trademarks of ACI and ACI US, Inc.\nOS/2 is a registered trademark of IBM.\nExcel and Windows are registe"
+  },
+  {
+   "file": "SETUP.INI",
+   "kind": "text",
+   "text": "; EasyData initialization file\n;\n\n[Application]\nName=EasyData 2.0 (Demo)\nSpaceRequired=873000\nDirectory=C:\\EASYDATA\nGroup Description=EasyData 2.0\nReadme=README.TXT\n\n[Directories]\n\n[Dir-Main]\nREADME.TXT=ReadMe File,1,Y\nEC-DEMO.EXE=EasyComm for Windows Program,1,Y\nED-DEMO.PKG=EasyData Newton Application,1,Y\nEASYDATA.DOC=Manual,1,Y\nDESIGN.PKG=EasyData Design Utility,1,Y\nCONVERT.PKG=EasyData 1.x -> 2.0 converter,1,Y\nNEWTINST.EXE=Newton Package Installer,1,Y\nNEWTINST.EXE=Newton Package Installer,1,Y\n\n[System]\nVBRUN300.DLL=VB 3.0 Runtime,1,P\nGRID.VBX=Grid VBX,1,D\nCMDIALOG.VBX=Common Dialog Functions,1,D\n\n[Icons]\nEC-DEMO.EXE=EasyComm 2.0\nREADME.TXT=EasyData ReadMe\nEASYDATA.DOC=EasyData Manual\nNEWTINST.EXE=Newton Package Installer",
+   "chars": 733
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "CMDIALOG.VBX",
+   "size": 18688,
+   "role": "other",
+   "download": "unna/applications/database/EasyData-Demo/CMDIALOG.VBX"
+  },
+  {
+   "file": "EASYDATA.DOC",
+   "size": 411136,
+   "role": "document",
+   "kind": "word",
+   "download": "unna/applications/database/EasyData-Demo/EASYDATA.DOC"
+  },
+  {
+   "file": "EC-DEMO.EXE",
+   "size": 28460,
+   "role": "other",
+   "download": "unna/applications/database/EasyData-Demo/EC-DEMO.EXE"
+  },
+  {
+   "file": "GRID.VBX",
+   "size": 45136,
+   "role": "other",
+   "download": "unna/applications/database/EasyData-Demo/GRID.VBX"
+  },
+  {
+   "file": "NEWTINST.EXE",
+   "size": 183216,
+   "role": "other",
+   "download": "unna/applications/database/EasyData-Demo/NEWTINST.EXE"
+  },
+  {
+   "file": "README.TXT",
+   "size": 3891,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/database/EasyData-Demo/README.TXT"
+  },
+  {
+   "file": "SETUP.EXE",
+   "size": 28672,
+   "role": "other",
+   "download": "unna/applications/database/EasyData-Demo/SETUP.EXE"
+  },
+  {
+   "file": "SETUP.INI",
+   "size": 766,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/database/EasyData-Demo/SETUP.INI"
+  },
+  {
+   "file": "VBRUN300.DLL",
+   "size": 398416,
+   "role": "other",
+   "download": "unna/applications/database/EasyData-Demo/VBRUN300.DLL"
+  },
+  {
+   "file": "convert.pkg",
+   "size": 11768,
+   "role": "package",
+   "download": "unna/applications/database/EasyData-Demo/convert.pkg"
+  },
+  {
+   "file": "design.pkg",
+   "size": 54016,
+   "role": "package",
+   "download": "unna/applications/database/EasyData-Demo/design.pkg"
+  },
+  {
+   "file": "ed-demo.pkg",
+   "size": 125916,
+   "role": "package",
+   "download": "unna/applications/database/EasyData-Demo/ed-demo.pkg"
+  }
+ ],
+ "notPackages": []
+}

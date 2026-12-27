@@ -1,0 +1,49 @@
+{
+ "id": "apple-development-examples-samplecodemac-radiocluster3sea",
+ "docs": [
+  {
+   "file": "RadioCluster-3.sea.hqx/RadioCluster-3/Cluster.text",
+   "kind": "text",
+   "text": "// Text of project Cluster written on 11/21/95 at 2:29 PM\n// Beginning of file Cluster.t\n\n// Before Script for \"baseView\"\n// Copyright © 1993-1995 by Apple Computer, Inc.  All rights reserved.\n\nnil\n\nbaseView :=\n    {title: \"Radio Cluster Example\",\n     viewBounds: {left: 2, top: 2, right: 242, bottom: 338},\n     viewSetupFormScript:\n       func()\n       begin\n       \tlocal b := GetAppParams();\n       \tconstant kMaxWidth := 240;\n       \tconstant kMaxHeight := 336;\n       \tself.viewBounds := RelBounds(b.appAreaLeft, b.appAreaTop,\n       \t\t\t\t\t\t\t\t\t\t  MIN(b.appAreaWidth, kMaxWidth),\n       \t\t\t\t\t\t\t\t\t\t  MIN(b.appAreaHeight, kMaxHeight));\n       end,\n     debug: \"baseView\",\n     _proto: @157\n    };\n\nmainCluster :=\n    {viewBounds: {left: 44, top: 116, right: 196, bottom: 220},\n     viewFlags: 3,\n     clusterChanged:\n       func()\n       begin\n           theSelection:Hide();  // force transition effect (drawer)\n           SetValue(theSelection, 'text, \"Selected no\" && clusterValue);\n           theSelection:Show();\n       end,\n     viewFormat: 67109456,\n     viewJustify: 0,\n     debug: \"mainCluster\",\n     _proto: @203\n    };\nAddStepForm(baseView, mainCluster);\nStepDeclare(baseView, mainCluster, 'mainCluster);\n\nradio1 :=\n    {buttonValue: 1,\n     viewBounds: {left: 8, top: 16, right: 120, bottom: 32},\n     text: \"Do this\",\n     debug: \"radio1\",\n     _proto: @202\n    };\nAddStepForm(mainCluster, radio1);\n\n\nradio2 :=\n    {buttonValue: 2,\n     viewBounds: {left: 8, top: 40, right: 120, bottom: 56},\n     text: \"Or This!\",\n     debug: \"radio2\",\n     _proto: @202\n    };\nAddStepForm(mainCluster, radio2);\n\n\nradio3 :=\n    {buttonValue: 3,\n     viewBounds: {left: 8, top: 64, right: 120, bottom: 80},\n     text: \"Or maybe this!\",\n     debug: \"radio3\",\n     _proto: @202\n    };\nAddStepForm(mainCluster, radio3);\n\n\nclusterLabel :=\n    {text: \"The CLUSTER!!!\",\n     viewBounds: {left: 53, top: 109, right: 141, bottom: 125},\n     viewTransferMode: 0,\n     debug: \"clusterLabel\",\n     _proto: @218\n    };\nAddStepForm(baseView, clusterLabel);\n\n\nselectLabel :=\n    {text: \"User Selected:\",\n     viewBounds: {left: 34, top: 250, right: 114, bottom: 266},\n     debug: \"selectLabel\",\n     _proto: @218\n    };\nAddStepForm(baseView, selectLabel);\n\n\nTheSelection :=\n    {text: \"Nothing yet\\u2026\",\n     viewBounds: {left: 115, top: 250, right: 193, bottom: 262},\n     viewFormat: 33554768,\n     viewEffect: 65144832,\n     debug: \"TheSelection\",\n     _proto: @218\n    };\nAddStepForm(baseView, TheSelection);\nStepDeclare(baseView, TheSelection, 'TheSelection);\n\n\ninfo :=\n    {text: \"This simple sample shows how radioclusters and radiobuttons work.\",\n     viewBounds: {left: 26, top: 26, right: 210, bottom: 74},\n     viewJustify: 0,\n     debug: \"info\",\n     _proto: @218\n    };\nAddStepForm(baseView, info);\n\n\nconstant |layout_Cluster.t| := baseView;\n// End of file Cluster.t",
+   "shared": true,
+   "chars": 2867
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "RadioCluster-3.sea.hqx",
+   "size": 36367,
+   "role": "archive",
+   "download": "unna/apple/development/Examples/SampleCodeMac/RadioCluster-3.sea.hqx"
+  },
+  {
+   "file": "RadioCluster-3.sea.hqx/RadioCluster-3/Cluster.t",
+   "size": 3121,
+   "role": "other"
+  },
+  {
+   "file": "RadioCluster-3.sea.hqx/RadioCluster-3/Cluster",
+   "size": 258,
+   "role": "other"
+  },
+  {
+   "file": "RadioCluster-3.sea.hqx/RadioCluster-3/README.RadioCluster",
+   "size": 261,
+   "role": "other"
+  },
+  {
+   "file": "RadioCluster-3.sea.hqx/RadioCluster-3/Cluster.pkg",
+   "size": 6256,
+   "role": "package",
+   "download": "unpacked/cb48e0976d88/Cluster.pkg"
+  },
+  {
+   "file": "RadioCluster-3.sea.hqx/RadioCluster-3/Cluster.text",
+   "size": 2881,
+   "role": "document",
+   "kind": "text"
+  }
+ ],
+ "notPackages": []
+}

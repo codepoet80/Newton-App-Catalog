@@ -1,0 +1,67 @@
+{
+ "id": "apple-development-examples-samplecodemac-bitchinpiano3sea",
+ "docs": [
+  {
+   "file": "Bitchin' Piano-3.sea.hqx/Bitchin' Piano-3/Piano.text",
+   "kind": "text",
+   "text": "// Text of project Piano written on 11/20/95 at 5:45 PM\n// Beginning of text file Project Data\n/*\n**      Newton Developer Technical Support Sample Code\n**\n**      Bitchin' Piano, Shows loading and playing sounds and different pitches\n**\n**      by Todd Courtois, Newton Developer Technical Support\n**\n**      Copyright © 1993-1995 by Apple Computer, Inc.  All rights reserved.\n**\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation is 100% yours.  You are not\n**      permitted to modify and redistribute the source as \"DTS Sample Code.\"\n**      If you are going to re-distribute the source, we require that you\n**      make it clear in the source that the code was descended from\n**      Apple-provided sample code, but that you've made changes.\n*/\n\n\nrf := OpenResFileX(HOME & \"resources\");\n\n\n// Read in the 11KHz sampled sound\nhiSound := GetSound11(\"1760Hz22K\") ;\nloSound := GetSound11(\"880Hz22K\");\n\n// close up any resource files that were opened (VERY important)\nCloseResFileX(rf);\n\n\n// End of text file Project Data\n// Beginning of file main.t\n\n// Before Script for \"mainView\"\n/*\n**      Newton Developer Technical Support Sample Code\n**\n**      Bitchin' Piano, Shows loading and playing sounds and different pitches\n**\n**      by Todd Courtois, Newton Developer Technical Support\n**\n**      Copyright © 1993-1995 by Apple Computer, Inc.  All rights reserved.\n**\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation is 100% yours.  You are not\n**      permitted to modify and redistribute the source as \"DTS Sample Code.\"\n**      If you are going to re-distribute the source, we require that you\n**      make it clear in the source that the code was descended from\n**      Apple-provided sample code, but that you've made changes.\n*/\n\nmainView :=\n    {viewBounds: {top: 2, left: 0, right: 234, bottom: 315},\n     originalRate: 22026.43172,\n     TweakSound:\n       func(whichSound,theRate)\n       begin\n            whichSound.samplingRate := theRate;\n            PlaySound(whichSound);\n            whichSound.samplingRate := originalRate;\n       end,\n     viewSetupFormScript:\n       func()\n       begin\n\n\n       \t// resize to fit on all \"small\" newtons.\n       \tlocal b := GetAppParams();\n       \tconstant kMaxWidth := 240;\n       \tconstant kMaxHeight := 336;\n       \tself.viewBounds := RelBounds(b.appAreaLeft, b.appAreaTop,\n       \t\t\t\t\t\t\t\t\t\t  MIN(b.appAreaWidth, kMaxWidth),\n       \t\t\t\t\t\t\t\t\t\t  MIN(b.appAreaHeight, kMaxHeight));\n\n\n            highSound := clone(highSound);\n            lowSound := clone(lowSound);\n\n\n            highSound.samplingRate := originalRate;\n            lowSound.samplingRate := originalRate;\n       end,\n     viewFlags: 1,\n     viewFormat: 336,\n     declareSelf: 'base,\n     lowSound: loSound\n     ,\n     highSound: hiSound,\n     title: \"Bitchin Piano\",\n     debug: \"mainView\",\n     _proto: @157\n    };\n\ntheKeyboard :=\n    {\n     keyDefinitions:\n       [\n\n        [keyVUnit, keyVUnit,\n       \t\t\t\t\"1\",  1,\t\t      keyHUnit + keyVUnit + keyFramed + keyAutoHilite + keyRoundingUnit*3,\n       \t\t\t\t\"2\",  2.00000,\t\tkeyHUnit + keyVUnit + keyFramed + keyAutoHilite + keyRoundingUnit*3],\n\n        [keyVUnit, keyVUnit,\n       \t\t\t\t\"3\",    1.05946,\t\tkeyHUnit + keyVUnit + keyFramed + keyAutoHilite + keyRoundingUnit*3,\n       \t\t\t\t\"4\",  2.11893,\t\tkeyHUnit + keyVUnit + keyFramed + keyAutoHilite + keyRoundingUnit*3],\n\n        [keyVUnit, keyVUnit,\n       \t\t\t\t\"5\",  1.12246,\t\tkeyHUnit + keyVUnit + keyFramed + keyAutoHilite + keyRoundingUnit*3,\n       \t\t\t\t\"6\",  2.24492,\t\tkeyHUnit + keyVUnit + keyFramed + keyAutoHilite + keyRoundingUnit*3],\n\n        [keyVUnit, keyVUnit,\n       \t\t\t\t\"7\",  1.18921,\t\tkeyHUnit + keyVUnit + keyFramed + keyAutoHilite + keyRoundingUnit*3,\n       \t\t\t\t\"8\",  2.37841,\t\tkeyHUnit + keyVUnit + keyFramed + keyAutoHilite + keyRoundingUnit*3],\n\n        [keyVUnit, keyVUnit,\n       \t\t\t\t\"9\",   1.25992,\t\tkeyHUnit + keyVUnit + keyFramed + keyAutoHilite + keyRoundingUnit*3,\n       \t\t\t\t\"10\",  2.51984,\t\tkeyHUnit + keyVUnit + keyFramed + keyAutoHilite + keyRoundingUnit*3],\n\n        [keyVUnit, keyVUnit,\n       \t\t\t\t\"11\",  1.33484,\t\tkeyHUnit + keyVUnit + keyFramed + keyAutoHilite + keyRoundingUnit*3,\n       \t\t\t\t\"12\",  2.66968,\t\tkeyHUnit + keyVUnit + keyFramed + keyAutoHilite + keyRoundingUnit*3],\n\n        [keyVUnit, keyVUnit,\n       \t\t\t\t\"13\",  1.41421,\t\tkeyHUnit + keyVUnit + keyFramed + keyAutoHilite + keyRoundingUnit*3,\n       \t\t\t\t\"14\",  2.82843,\t\tkeyHUnit + keyVUnit + keyFramed + keyAutoHilite + keyRoundingUnit*3],\n\n        [keyVUnit, keyVUnit,\n       \t\t\t\t\"15\",  1.49831,\t\tkeyHUnit + keyVUnit + keyFramed + keyAutoHilite + keyRoundingUnit*3,\n       \t\t\t\t\"16\",  2.99661,\t\tkeyHUnit + keyVUnit + keyFramed + keyAutoHilite + keyRoundingUnit*3],\n\n        [keyVUnit, keyVUnit,\n       \t\t\t\t\"17\",  1.58740,\t\tkeyHUnit + keyVUnit + keyFramed + keyAutoHilite + keyRoundingUnit*3,\n       \t\t\t\t\"18\",  3.17480,\t\tkeyHUnit + keyVUnit + keyFramed + keyAutoHilite + keyRoundingUnit*3],\n\n       [keyVUnit, keyVUnit,\n       \t\t\t\t\"19\",  1.68179,\t\tkeyHUnit + keyVUnit + keyFramed + keyAutoHilite + keyRoundingUnit*3,\n       \t\t\t\t\"20\",  3.36359,\t\tkeyHUnit + keyVUnit + keyFramed + keyAutoHilite + keyRoundingUnit*3],\n\n        [keyVUnit, keyVUnit,\n       \t\t\t\t\"21\",  1.78180,\t\tkeyHUnit + keyVUnit + keyFramed + keyAutoHilite + keyRoundingUnit*3,\n       \t\t\t\t\"22\",  3.56359,\t\tkeyHUnit + keyVUnit + keyFramed + keyAutoHilite + keyRoundingUnit*3],\n\n        [keyVUnit, keyVUnit,\n       \t\t\t\t\"23\", 1.88775,\t\tkeyHUnit + keyVUnit + keyFramed + keyAutoHilite + keyRoundingUnit*3,\n       \t\t\t\t\"24\",  3.77550,\t\tkeyHUnit + keyVUnit + keyFramed + keyAutoHilite + keyRoundingUnit*3],\n\n        [keyVUnit, keyVUnit,\n       \t\t\t\t\"25\",  2.00000,\t\tkeyHUnit + keyVUnit + keyFramed + keyAutoHilite + keyRoundingUnit*3,\n       \t\t\t\t\"26\",  4.00000,\t\tkeyHUnit + keyVUnit + keyFramed + keyAutoHilite + keyRoundingUnit*3]\n\n\n       \t],\n     viewBounds: {left: 40, top: 16, right: 200, bottom: 288},\n     keyPressScript:\n       func(key)\n       begin\n            if (key < 2) then\n            :TweakSound(highSound,originalRate/key)\n\n            else\n                :TweakSound(lowSound,originalRate/(key/2));\n\n       end,\n     debug: \"theKeyboard\",\n     _proto: @188\n    };\nAddStepForm(mainView, theKeyboard);\n\n\nconstant |layout_main.t| := mainView;\n// End of file main.t",
+   "shared": true,
+   "chars": 6531
+  },
+  {
+   "file": "Bitchin' Piano-3.sea.hqx/Bitchin' Piano-3/Project Data",
+   "kind": "text",
+   "text": "/*\n**      Newton Developer Technical Support Sample Code\n**\n**      Bitchin' Piano, Shows loading and playing sounds and different pitches\n**\n**      by Todd Courtois, Newton Developer Technical Support\n**\n**      Copyright © 1993-1995 by Apple Computer, Inc.  All rights reserved.\n**\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation is 100% yours.  You are not\n**      permitted to modify and redistribute the source as \"DTS Sample Code.\"\n**      If you are going to re-distribute the source, we require that you\n**      make it clear in the source that the code was descended from\n**      Apple-provided sample code, but that you've made changes.\n*/\n\n\nrf := OpenResFileX(HOME & \"resources\");\n\n\n// Read in the 11KHz sampled sound\nhiSound := GetSound11(\"1760Hz22K\") ;\nloSound := GetSound11(\"880Hz22K\");\n\n// close up any resource files that were opened (VERY important)\nCloseResFileX(rf);",
+   "shared": true,
+   "chars": 1029
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Bitchin' Piano-3.sea.hqx",
+   "size": 58503,
+   "role": "archive",
+   "download": "unna/apple/development/Examples/SampleCodeMac/Bitchin' Piano-3.sea.hqx"
+  },
+  {
+   "file": "Bitchin' Piano-3.sea.hqx/Bitchin' Piano-3/README.Bitchin' Piano",
+   "size": 1468,
+   "role": "other"
+  },
+  {
+   "file": "Bitchin' Piano-3.sea.hqx/Bitchin' Piano-3/main.t",
+   "size": 9353,
+   "role": "other"
+  },
+  {
+   "file": "Bitchin' Piano-3.sea.hqx/Bitchin' Piano-3/Piano",
+   "size": 764,
+   "role": "other"
+  },
+  {
+   "file": "Bitchin' Piano-3.sea.hqx/Bitchin' Piano-3/resources",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "Bitchin' Piano-3.sea.hqx/Bitchin' Piano-3/Piano.pkg",
+   "size": 51604,
+   "role": "package",
+   "download": "unpacked/b758a858e1b3/Piano.pkg"
+  },
+  {
+   "file": "Bitchin' Piano-3.sea.hqx/Bitchin' Piano-3/Project Data",
+   "size": 1032,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Bitchin' Piano-3.sea.hqx/Bitchin' Piano-3/Piano.text",
+   "size": 6708,
+   "role": "document",
+   "kind": "text"
+  }
+ ],
+ "notPackages": []
+}

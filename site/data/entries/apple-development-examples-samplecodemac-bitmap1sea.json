@@ -1,0 +1,48 @@
+{
+ "id": "apple-development-examples-samplecodemac-bitmap1sea",
+ "docs": [
+  {
+   "file": "Bitmap-1.sea.hqx/Bitmap-1/Bitmap.text",
+   "kind": "text",
+   "text": "// Text of project Bitmap written on 11/20/95 at 6:10 PM\n// Beginning of file Bitmap Layout\n\n// Before Script for \"myapp\"\n// Newton Developer Technical Support Sample Code\n// Bitmap, bitmap transform sample\n// by Bob Ebert & J. Christopher Bell, Newton Developer Technical Support\n// Copyright ©1995 Apple Computer, Inc.  All rights reserved.\n\n// You may incorporate this sample code into your applications without\n// restriction.  This sample code has been provided \"AS IS\" and the\n// responsibility for its operation is 100% yours.  You are not\n// permitted to modify and redistribute the source as \"DTS Sample Code.\"\n// If you are going to re-distribute the source, we require that you\n// make it clear in the source that the code was descended from\n// Apple-provided sample code, but that you've made changes.\n\n\nmyapp :=\n    {title: \"Bitmap Transforms\",\n     viewBounds: {left: 0, top: 0, right: 240, bottom: 320},\n     viewFormat: 83951953,\n     viewSetupFormScript:\n       func()\n       \tbegin\n       \t\tconstant kMaxWidth := 240;\n       \t\tconstant kMaxHeight := 336;\n       \t\tlocal b := GetAppParams();\n\n       \t\tviewBounds := RelBounds(b.appAreaLeft, b.appAreaTop,\n       \t\t\t\tMin(b.appAreaWidth, kMaxWidth),\n       \t\t\t\tMin(b.appAreaHeight, kMaxHeight) );\n\n       \t\tmyapp := self;\n       \tend,\n     NewBitmap:\n       func()\n       \tbegin\n       \t\tlocal bitmap := MakeBitmap(original:localbox().right, original:localbox().bottom, nil);\n\n       \t\tlocal shapes := [\n       \t\t\tMakeText(GetRandomWord(3,5) && \"&\" &&\n       \t        \t\t GetRandomWord(8,10), 10, 20, 100, 33),\n       \t        MakeOval(Random(30,40), Random(40,50), Random(50, 70), Random(60, 70)),\n       \t    ];\n       \t\tDrawIntoBitmap(shapes, '{pen: 2, font: {family: espy, face:0, size:10}}, bitmap);\n\n       \t\tSetValue(original, 'bitmap, bitmap);\n       \t\tSetValue(once, 'bitmap, DeepClone(bitmap));\n       \t\tSetValue(again, 'bitmap, DeepClone(bitmap));\n       \tend,\n     viewSetupDoneScript:\n       func()\n       \t:NewBitmap();,\n     DoTransform:\n       func(operation)\n       \tbegin\n       \t\tlocal tempBitmap;\n       \t\tlocal transform;\n       \t\tif SetContains('[flipHorizontal, flipVertical, rotateRight, rotateLeft], operation) then\n       \t\t\tbegin\n       \t\t\t\tSetValue(once, 'bitmap, MungeBitmap(DeepClone(original.bitmap), operation, nil));\n       \t\t\t\tSetValue(again, 'bitamp, MungeBitmap(again.bitmap, operation, nil));\n       \t\t\tend;\n       \t\telse if operation = 'viewIntoBitmap then\n       \t\t\tbegin\n       \t\t\t\ttempBitmap := MakeBitmap(original:localbox().right, original:localbox().bottom, nil);\n       \t\t\t\toperations:ViewIntoBitmap(nil, nil, tempBitmap);\n       \t\t\t\tSetValue(once, 'bitmap, tempBitmap);\n\n       \t\t\t\ttempBitmap := DeepClone(again.bitmap);\n       \t\t\t\toperations:ViewIntoBitmap(nil, nil, tempBitmap);\n       \t\t\t\tSetValue(again, 'bitmap, tempBitmap);\n       \t\t\tend\n       \t\telse if operation = 'offset then\n       \t\t\tbegin\n       \t\t\t\ttransform := {transform: [Random(5,10), Random(5, 10)]};\n       \t\t\t\ttempBitmap := MakeBitmap(original:localbox().right, original:localbox().bottom, nil);\n       \t\t\t\tDrawIntoBitmap(original.bitmap, transform, tempBitmap);\n       \t\t\t\tSetValue(once, 'bitmap, tempBitmap);\n\n       \t\t\t\ttempBitmap := MakeBitmap(original:localbox().right, original:localbox().bottom, nil);\n       \t\t\t\tDrawIntoBitmap(again.bitmap, transform, tempBitmap);\n       \t\t\t\tSetValue(again, 'bitmap, tempBitmap);\n       \t\t\tend\n       \t\telse if operation = 'scale then\n       \t\t\tbegin\n       \t\t\t\tlocal box := original:localbox();\n       \t\t\t\ttransform := {transform: [box, InsetRect(box, - box.right DIV 4, - box.bottom DIV 4)]};\n       \t\t\t\ttempBitmap := MakeBitmap(original:localbox().right, original:localbox().bottom, nil);\n       \t\t\t\tDrawIntoBitmap(original.bitmap, transform, tempBitmap);\n       \t\t\t\tSetValue(once, 'bitmap, DeepClone(tempBitmap));\n\n       \t\t\t\ttempBitmap := MakeBitmap(original:localbox().right, original:localbox().bottom, nil);\n       \t\t\t\tDrawIntoBitmap(again.bitmap, transform, tempBitmap);\n       \t\t\t\tSetValue(again, 'bitmap, tempBitmap);\n       \t\t\tend;\n       end,\n     viewJustify: 80,\n     debug: \"myapp\",\n     _proto: @157\n    };\n\nOriginal :=\n    {text: \"Original\",\n     viewBounds: {left: 90, top: 26, right: 146, bottom: 42},\n     viewJustify: 2,\n     debug: \"Original\",\n     _proto: @218\n    };\nAddStepForm(myapp, Original);\n\n\noriginal :=\n    {viewBounds: {left: 67, top: 51, right: 169, bottom: 137},\n     viewFlags: 33,\n     viewDrawScript:\n       func()\n       begin\n       \tif bitmap then\n       \t\t:DrawShape(bitmap, nil);\n       end,\n     viewFormat: 336,\n     bitMap: nil,\n     debug: \"original\",\n     viewClass: 74\n    };\nAddStepForm(myapp, original);\nStepDeclare(myapp, original, 'original);\n\n\nNew :=\n    {\n     buttonClickScript:\n       func()\n       \tbegin\n       \t\t:NewBitmap();\n       \tend,\n     text: \"New Bitmaps\",\n     viewBounds: {left: 20, top: 150, right: 96, bottom: 163},\n     debug: \"New\",\n     _proto: @226\n    };\nAddStepForm(myapp, New);\n\n\nOperations :=\n    {text: \"Transform\",\n     viewBounds: {left: 140, top: 150, right: 205, bottom: 163},\n     pickActionScript:\n       func(itemSelected)\n       \tbegin\n       \t\tif kDebugOn then print(\"Item selected: \" & transforms[itemSelected]);\n       \t\t:DoTransform(transforms[itemSelected]);\n       \t\t:Hilite(nil);\n       \tend ,\n     popup:\n       [\n       \t\"Flip Horizontal\",\n       \t\"Flip Vertical\",\n       \t\"Rotate Right\",\n       \t\"Rotate Left\",\n       \t\"Copy ViewIntoBitmap\",\n       \t\"Offset\",\n       \t\"Scale 125%\",\n       ],\n     viewFlags: 515,\n     viewJustify: 8388614,\n     transforms:\n       [\n       \t'flipHorizontal,\n       \t'flipVertical,\n       \t'rotateRight,\n       \t'rotateLeft,\n       \t'viewIntoBitmap,\n       \t'offset,\n       \t'scale\n       ],\n     debug: \"Operations\",\n     _proto: @386\n    };\nAddStepForm(myapp, Operations);\nStepDeclare(myapp, Operations, 'Operations);\n\n\nonce :=\n    {viewBounds: {left: 11, top: 179, right: 113, bottom: 265},\n     viewFlags: 33,\n     viewFormat: 336,\n     viewDrawScript:\n       func()\n       begin\n       \tif bitmap then\n       \t\t:DrawShape(bitmap, nil);\n       end,\n     bitMap: nil,\n     debug: \"once\",\n     viewClass: 74\n    };\nAddStepForm(myapp, once);\nStepDeclare(myapp, once, 'once);\n\n\nTransform Once :=\n    {text: \"Transform\\nOnce\",\n     viewBounds: {left: 10, top: 274, right: 114, bottom: 290},\n     viewJustify: 2,\n     debug: \"Transform Once\",\n     _proto: @218\n    };\nAddStepForm(myapp, Transform Once);\n\n\nagain :=\n    {viewBounds: {left: 131, top: 179, right: 233, bottom: 265},\n     viewFlags: 33,\n     viewFormat: 336,\n     viewDrawScript:\n       func()\n       begin\n       \tif bitmap then\n       \t\t:DrawShape(bitmap, nil);\n       end,\n     bitMap: nil,\n     debug: \"again\",\n     viewClass: 74\n    };\nAddStepForm(myapp, again);\nStepDeclare(myapp, again, 'again);\n\n\nTransform Again :=\n    {text: \"Transform\\nAgain\",\n     viewBounds: {left: 130, top: 274, right: 234, bottom: 290},\n     viewJustify: 2,\n     debug: \"Transform Again\",\n     _proto: @218\n    };\nAddStepForm(myapp, Transform Again);\n\n\nconstant |layout_Bitmap Layout| := myapp;\n// End of file Bitmap Layout",
+   "chars": 7122
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Bitmap-1.sea.hqx",
+   "size": 42099,
+   "role": "archive",
+   "download": "unna/apple/development/Examples/SampleCodeMac/Bitmap-1.sea.hqx"
+  },
+  {
+   "file": "Bitmap-1.sea.hqx/Bitmap-1/Bitmap Layout",
+   "size": 10263,
+   "role": "other"
+  },
+  {
+   "file": "Bitmap-1.sea.hqx/Bitmap-1/Bitmap",
+   "size": 420,
+   "role": "other"
+  },
+  {
+   "file": "Bitmap-1.sea.hqx/Bitmap-1/Bitmap.text",
+   "size": 7208,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Bitmap-1.sea.hqx/Bitmap-1/Bitmap.pkg",
+   "size": 8420,
+   "role": "package",
+   "download": "unpacked/4ea22932f2cd/Bitmap.pkg"
+  },
+  {
+   "file": "Bitmap-1.sea.hqx/Bitmap-1/README.Bitmap",
+   "size": 1808,
+   "role": "other"
+  }
+ ],
+ "notPackages": []
+}

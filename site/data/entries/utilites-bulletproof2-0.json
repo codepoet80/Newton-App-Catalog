@@ -1,0 +1,34 @@
+{
+ "id": "utilites-bulletproof2-0",
+ "docs": [
+  {
+   "file": "readme.txt",
+   "kind": "text",
+   "text": "Bulletproof UtilitiesIn the true Hacker spirit I have released these programs as freeware. Anything as cool as the newton shouldn't be blemished by the commercialism of shareware fees. If you like the programs or have an idea on how to improve them please e-mail me at aew@unh.edu or stop by my newton WWW page at: http://pease1.sr.unh.edu/aew/newton.\nNewton Rebooter 2.1Newton Rebooter 1.0 was my first 'Real' program written with Steve Wyer's Newt development environment. Rebooter will allow you to reboot your Newton without having to use the reset button. This is especially important for MP110 owners since the covers tend to wear out easilly on these machines. Rebooter also has two additional buttons. One is labeled \"GC\" and will do a garbage collect on on your Frame Heap memory recovering any unused memory. The \"Sleep\" button will cause your Newton to sleep or power off.\nRebooter 2.1 is compatible with the 2.0 operating system. Some of the functions that I used in Rebooter 1.0 changed in 2.0 so I updated the utility to be compatible.\nNewton Sleeper2While Tucker Hurt on (teh@bigred.unh.edu) was finishing up the QA work on Rebooter he thought that it would be really cool if there was a button on the Notepad satus bar that would allow the Newton to sleep immediately when the button is tapped. Since in 2.0 the user can have any program as the backdrop the original sleeper was pretty much useless. For 2.1 users running on an MP2000 I have created a program that simply makes the newton sleep when pressed. This program (Sleeper2) can be installed on the software button bar for ease of use.\nObligitory Disclaimer: These programs come with no warranty expressed or implied and I am not responsible for any data loss, damages, etc. that they may cause. I grant license for unlimited free use of these programs which may be distributed by any means provided no fees are charged for them beyond a reasonable media charge.",
+   "chars": 1936
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Rebooter.pkg",
+   "size": 5568,
+   "role": "package",
+   "download": "unna/utilites/BulletProof2.0/Rebooter.pkg"
+  },
+  {
+   "file": "Sleeper.pkg",
+   "size": 3004,
+   "role": "package",
+   "download": "unna/utilites/BulletProof2.0/Sleeper.pkg"
+  },
+  {
+   "file": "readme.txt",
+   "size": 1926,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/BulletProof2.0/readme.txt"
+  }
+ ],
+ "notPackages": []
+}

@@ -1,0 +1,34 @@
+{
+ "id": "utilites-keyboards-numberkeys",
+ "docs": [
+  {
+   "file": "NumKeys.readme.txt",
+   "kind": "text",
+   "text": "NumberKeys is an alternative to the numeric keyboard.  When you open it,  a menu pops up.  Selecting an item types it and opens the menu again.  Tapping anywhere else closes it.\nI wrote Numberkeys because I love Grafitti but I hate using it to enter numbers.  I needed a quick and convenient way to enter numbers correctly.\nSeveral of the menu entries need explanation.  The blank at the top of the menu is really the delete key.  The second is the space key.  The blank which is the penultimate entry is the right arrow key.  The square at the bottom is the left arrow.\nNumberkeys needs a direct access method to be useful.  The included NUmndo.pkg will cause Numberkeys to popup when you tap the word \"Undo\" under the Undo Button.  You can use any other access utility that you have, such as Scrollex, RYO, shortcuts etc.\nNumberKeys is freeware.   It is c. 1995 by S. Millman (StephenM35@aol.com, StephenM10@eworld.com).There's no information inside the package.   If you lose this file, you're on your own.",
+   "chars": 1009
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "NUmndo.pkg",
+   "size": 2724,
+   "role": "package",
+   "download": "unna/utilites/keyboards/NumberKeys/NUmndo.pkg"
+  },
+  {
+   "file": "NumKeys.readme.txt",
+   "size": 1005,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/keyboards/NumberKeys/NumKeys.readme.txt"
+  },
+  {
+   "file": "NumberKeys.pkg",
+   "size": 4164,
+   "role": "package",
+   "download": "unna/utilites/keyboards/NumberKeys/NumberKeys.pkg"
+  }
+ ],
+ "notPackages": []
+}

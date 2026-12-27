@@ -1,0 +1,312 @@
+{
+ "id": "applications-medical-handlink-source",
+ "docs": [
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/other/Physical Exam Code",
+   "kind": "text",
+   "text": "// example of how to dump soup contents\nDumpNameSoup := func()\nbegin\n\tlocal theSoup, c, val;\n\n\t// get soup\n\ttheSoup := GetUnionSoup(\"General:Drugs:VI:Med\");\n\n\t// create a cursor (no index spec means use default order, all entries)\n\tlocal c := theSoup:Query({});\n\n\t// while valid entries, dump the name information out\n\tval := c:Entry();\n\twhile val do\n\t\tbegin\n\t\t\t// modify this as you wish\n\t\t\tprint(val.class);\n\t\t\tprint(val.subclass);\n\t\t\tprint(val.genName);\n\t\t\tprint(val.brandName);\n\t\t\tprint(val.strength);\n\t\t\tprint(val.route);\n\t\t\tprint(val.frequency);\n\t\t\tprint(val.cost);\n\t\t\tprint(\"\\n\");\n\t\t\tval := c:Next();\n\t\tend\nend; // big end\n\n---------\n\ninternal := GetStores()[0];\nGetPackagesNames(internal);\n\nmyPkg := '|NetTest:Newton|;\nGetAppName(myPkg);\n\nGetStores()[0]:GetSoupNames();\n\n---------\n\nlocal theSoup := GetUnionSoupAlways(\"Packages\");\nlocal theAppArray := [];\n\nmyAppCursor := theSoup:Query({indexPath: 'app});\nmyEntry := myAppCursor:Entry();\nmyAppTotal := myAppCursor:CountEntries();\n\n\n\tfor i := 1 to myAppTotal do\n\t\tbegin\n\t\t\tmyEntry := myAppCursor:Entry();\n\t\t\taddArraySlot(theAppArray, myEntry.text);\n\t\t\tmyAppCursor:Next();\n\t\tend;\n\nprint(theAppArray);\n\n---------\n\nlocal theSoup := GetUnionSoupAlways(\"Packages\");\ntheSoup:GetMember(GetStores()[0]);\nlocal AppIndexSpec := {structure:'slot,\n\t\t\t\t\t\tpath:'app,\n\t\t\t\t\t\ttype:'symbol};\ntheSoup:AddIndexXmit(AppIndexSpec, nil);\n\n---------\n\nlocal theSoup := GetStores()[0]:GetSoup(\"Medicine Man\");\ntheSoup:GetIndexes();\n\n---------\n\nlocal theSoup := GetUnionSoupAlways(\"Packages\");\n\nmyAppCursor := theSoup:Query({indexPath: 'app});\nmyAppCursor:Entry();\nmyAppCursor:CountEntries();\n\n---------\n\nlocal theSoup := GetUnionSoupAlways(\"Packages\");\nlocal theAppArray := [];\n\nmyCursor := theSoup:Query({indexPath: 'app});\nmyEntry := myAppCursor:Entry();\nmyAppTotal := myAppCursor:CountEntries();\n\n\n\tfor i := 1 to myAppTotal do\n\t\tbegin\n\t\t\tmyEntry := myAppCursor:Entry();\n       \t\t\taddArraySlot(theAppArray, myEntry.text);\n\t\t\tmyAppCursor:Next();\n\t\tend;\n\n\t//Remove the Background App from the array\n\tlocal BackgroundApp := GetView('viewFrontMost);\n\tlocal BackgroundAppSymbol := BackgroundApp.appSymbol;\n\tif BackgroundApp then begin\n\t\t//Go to it's packages soup entry\n\t\tlocal BackgroundAppFrame := myAppCursor:GotoKey(BackgroundAppSymbol);\n\t\t// Remove if it's already in the list\n\t\tlocal FindAndDestroy := LSearch(theAppArray,BackgroundAppFrame.text,0,'|=|,nil);\n\t\tRemoveSlot(theAppArray,FindAndDestroy);\n\tend;\n\nprint(theAppArray);\n\n---------\n\ntheSoup := GetUnionSoupAlways(\"Medicine Man\");\ntheSoup:GetMember(GetStores()[0]);\nlocal AppIndexSpec := {structure:'slot,\n\t\t\t\t\t\tpath:'lastName,\n\t\t\t\t\t\ttype:'string};\ntheSoup:AddIndexXmit(AppIndexSpec, nil);\n\n---------\n\nlocal theSoup := GetUnionSoupAlways(\"Packages\");\nmyAppCursor := theSoup:Query({indexPath: 'class});\nmyAppCursor:Entry();\n\nmyAppCursor:Next();\n\n---------\n\nlocal theSoup := GetStores()[0]:GetSoup(\"Packages\");\ntheSoup:GetIndexes();\n\nlocal theSoup := GetStores()[0]:GetSoup(\"Packages\");\ntheSoup:RemoveIndexXmit('app, nil);\n\nlocal theSoup := GetUnionSoupAlways(\"Packages\");\ntheSoup:GetMember(GetStores()[0]);\nlocal AppIndexSpec := {structure:'slot,\n\t\t\t\t\t\tpath:'app,\n\t\t\t\t\t\ttype:'symbol};\ntheSoup:AddIndexXmit(AppIndexSpec, nil);\n\n---------\n\nlocal theSoup := GetUnionSoupAlways(\"SystemAlarmSoup\");\nmyAppCursor := theSoup:Query({indexPath: 'TimeInSeconds});\nmyAppCursor:Entry();\n\n---------\n\nlocal theList := getGlobals();\nlocal theArray := foreach value in theList.UnionSoupRegistry collect value.apps;\nprint(theArray);\n\n---------\n\n\tlocal ParCur := call kGetPartCursorFunc with (nil, nil, '_all);\n\tlocal ParEnt := ParCur:entry();\n\twhile ParEnt do begin\n//\t\tlocal Tex := call kGetPartEntryDataFunc with (ParEnt).text;\n\t\tprint(ParEnt);\n\t\tParEnt := ParCur:next();\n\tend;\n\n---------\n\n\t\t\t\t\tlocal ParCur := call kGetPartCursorFunc with (nil,nil,'_all);\n\t\t\t\t\tlocal ParEnt := ParCur:entry();\n\t\t\t\t\twhile ParEnt do begin\n\t\t\t\t\t\tif (ParEnt.class = 'FormEntry\n\t\t\t\t\t\t\tOR ParEnt.class = 'FrozenEntry)\n\t\t\t\t\t\t\tAND ParEnt.labels <> '_extensions\n\t\t\t\t\t\t\tAND ParEnt.app <> kAppSymbol\n\t\t\t\t\t\tthen begin\n\t\t\t\t\t\t\tAddArraySlot(NewLabCom,\n\t\t\t\t\t\t\t\t{item: ParEnt.text, appAlias: MakeEntryAlias(ParEnt)}\n\t\t\t\t\t\t\t);\n\t\t\t\t\t\tend;\n\t\t\t\t\t\tParEnt := ParCur:next();\n\n\n---------\nkAppSymbol := '|Edit Picker:STARMER|;\nkDataSymbol := '|Edit Picker:STARMER|;\nkSoupEntry := \t{\n\t\tclass: kDataSymbol,\n\t\tviewStationery: kDataSymbol,\n\t\tChiefComplaintArray: [],\n\t\tPhysicianArray: [],\n\t};\n\n// a function to return a new entry:\n\nnewDrug := func(ChiefComplaintArray, PhysicianArray)\nbegin\n\tlocal Drug := Clone(kSoupEntry) ;\n\tDrug.ChiefComplaintArray := ChiefComplaintArray;\n\tDrug.PhysicianArray := PhysicianArray;\n\t// return the drug\n\tDrug;\nend;\n\ntheStore:= getStores()[0];\n\n// create a soup with four indexes based on different slots\ntheDrugs:= theStore:CreateSoupXMit(\"MedMan User Data\",nil,kAppSymbol);\n\n\n// add some entries to my soup, I could omit or add slots at this stage\ntheDrugs:AddXmit(call newDrug with ([\"Chest Pain\", \"Shortness of breath\", \"Nausea & Vomiting\", \"Mental Status Changes\", \"Weakness\", \"Abdominal Pain\"], [\"John Starmer, MD\"]), kAppSymbol);\n\nkSoupEntry := nil;\nkAppSymbol := nil;\nnewDrug := nil;\ntheDrugs := nil;\ntheStore := nil;\n\n#2        NIL\n-----------\nkAppSymbol := '|DrugList:STARMER|;\nkDataSymbol := '|DrugList:STARMER|;\nkSoupEntry := \t{\n\t\tclass: kDataSymbol,\n\t\tviewStationery: kDataSymbol,\n\t\tdrugClass: nil,\n\t\tdrugSubclass: nil,\n\t\tgenericName: \"\",\n\t\ttradeName: \"\",\n\t\tdose: \"\",\n\t\troute: \"\",\n\t\tfrequency: \"\",\n\t\tdoseArray: [],\n\t\trouteArray: [],\n\t\tfrequencyArray: [],\n\n\t};\n\n// a function to return a new entry:\n\nnewDrug := func(drugClass, drugSubclass, genericName, tradeName, dose, route, frequency, doseArray, routeArray, frequencyArray)\nbegin\n\tlocal Drug := Clone(kSoupEntry) ;\n\tDrug.drugClass := drugClass;\n\tDrug.drugSubclass := drugSubclass;\n\tDrug.genericName := genericName;\n\tDrug.tradeName := tradeName;\n\tDrug.dose := dose;\n\tDrug.route := route;\n\tDrug.frequency := frequency;\n\tDrug.doseArray := doseArray;\n\tDrug.routeArray := routeArray;\n\tDrug.frequencyArray := frequencyArray;\n\t// return the drug\n\tDrug;\nend;\n\ntheStore:= getStores()[0];\n\n// create a soup with four indexes based on different slots\ntheDrugs:= theStore:CreateSoupXMit(\"Drug List\",\n[\n{structure: 'slot, path: 'drugClass, type: 'symbol},\n{structure: 'slot, path: 'drugSubclass, type: 'symbol},\n{structure: 'slot, path: 'genericName, type: 'string},\n{structure: 'slot, path: 'tradeName, type: 'string},\n],kAppSymbol);\n\n\n// add some entries to my soup, I could omit or add slots at this stage\ntheDrugs:AddXmit(call newDrug with ('Musculoskeletal, 'NSAIDs, \"acetominophen\", \"Tylenol\", \"325 mg\", \"PO\", \"QID\", [\"325 mg\", \"650 mg\", \"1000 mg\"], [\"PO\"], [\"QID\", \"q6h\", \"q4h\", \"PRN\"]), kAppSymbol);\n\ntheDrugs:AddXmit(call newDrug with ('Respiratory, '|Beta agonists|, \"albuterol mdi\", \"Ventolin\", \"2 puffs\", \"inh\", \"QID\", [\"2 puffs\"], [\"inh\"], [\"QID\", \"q4h\", \"PRN\"]), kAppSymbol);\n\ntheDrugs:AddXmit(call newDrug with ('Respiratory, '|Beta agonists|, \"albuterol mdi\", \"Proventil\", \"2 puffs\", \"inh\", \"QID\", [\"2 puffs\"], [\"inh\"], [\"QID\", \"q4h\", \"PRN\"]), kAppSymbol);\n\ntheDrugs:AddXmit(call newDrug with ('Musculoskeletal, 'NSAIDs, \"aspirin\", \"aspirin\", \"325 mg\", \"PO\", \"QID\", [\"325 mg\", \"650 mg\"], [\"PO\"], [\"QID\", \"q4h\", \"q6h\", \"PRN\"]), kAppSymbol);\n\ntheDrugs:AddXmit(call newDrug with ('Cardiovascular, '|ACE inhibitors|, \"captopril\", \"Capoten\", \"6.25 mg\", \"PO\", \"BID\", [\"6.25 mg\", \"12.5 mg\", \"25 mg\"], [\"PO\"], [\"BID\", \"TID\"]), kAppSymbol);\n\ntheDrugs:AddXmit(call newDrug with ('Cardiovascular, 'Antihypertensives, \"clonidine\", \"Catapres\", \"0.1 mg\", \"PO\", \"BID\", [\"0.1 mg\", \"0.2 mg\", \"0.3 mg\"], [\"PO\"], [\"BID\", \"TID\"]), kAppSymbol);\n\ntheDrugs:AddXmit(call newDrug with ('Cardiovascular, 'Antihypertensives, \"clonidine transdermal\", \"Catapres-TTS transdermal\", \"1\", \"top\", \"qWeek\", [\"1\", \"2\", \"3\"], [\"top\"], [\"qWeek\"]), kAppSymbol);\n\ntheDrugs:AddXmit(call newDrug with ('|OB/Gyn|, 'Estrogens, \"conjugated estrogens\", \"Premarin\", \".625 mg\", \"PO\", \"QD\", [\".625 mg\"], [\"PO\"], [\"QD\"]), kAppSymbol);\n\ntheDrugs:AddXmit(call newDrug with ('Cardiovascular, 'Glycosides, \"digoxin\", \"Lanoxin\", \"0.125 mg\", \"PO\", \"QD\", [\"0.125 mg\", \"0.25 mg\"], [\"PO\", \"IV\"], [\"QD\"]), kAppSymbol);\n\ntheDrugs:AddXmit(call newDrug with ('Cardiovascular, '|Calcium antagonists|, \"diltiazem\", \"Cardiazem\", \"30 mg\", \"PO\", \"TID\", [\"30 mg\", \"60 mg\", \"90 mg\", \"120 mg\"], [\"PO\", \"IV\"], [\"TID\", \"QID\"]), kAppSymbol);\n\ntheDrugs:AddXmit(call newDrug with ('Cardiovascular, '|Calcium antagonists|, \"diltiazem SR\", \"Cardiezem CD\", \"120 mg\", \"PO\", \"QD\", [\"120 mg\", \"180 mg\", \"240 mg\", \"300 mg\"], [\"PO\"], [\"QD\"]), kAppSymbol);\n\ntheDrugs:AddXmit(call newDrug with ('Cardiovascular, 'Antihypertensives, \"doxazosin\", \"Cardura\", \"1 mg\", \"PO\", \"QD\", [\"1 mg\", \"2 mg\", \"4 mg\", \"8 mg\"], [\"PO\"], [\"QD\"]), kAppSymbol);\n\ntheDrugs:AddXmit(call newDrug with ('Cardiovascular, '|ACE inhibitors|, \"enalapril\", \"Vasotec\", \"2.5 mg\", \"PO\", \"QD\", [\"2.5 mg\", \"5 mg\", \"10 mg\", \"20 mg\"], [\"PO\", \"IV\"], [\"QD\", \"BID\", \"q6h\"]), kAppSymbol);\n\n\nkSoupEntry := nil;\nkAppSymbol := nil;\nkDataSymbol := nil;\nnewDrug := nil;\ntheDrugs := nil;\ntheStore := nil;\n#2        NIL\n-----------------\n\nkAppSymbol := '|MedManUserData:STARMER|;\nkDataSymbol := '|MedManUserData:STARMER|;\nkSoupEntry := \t{\n\t\tclass: kDataSymbol,\n\t\tviewStationery: kDataSymbol,\n\t\tChiefComplaintArray: [],\n\t\tPhysicianArray: [],\n\t\tHospitalArray: [],\n\t\tChemistryArray: [],\n\t};\n\n// a function to return a new entry:\n\nnewDrug := func(ChiefComplaintArray, PhysicianArray, HospitalArray, ChemistryArray)\nbegin\n\tlocal Drug := Clone(kSoupEntry) ;\n\tDrug.ChiefComplaintArray := ChiefComplaintArray;\n\tDrug.PhysicianArray := PhysicianArray;\n\tDrug.HospitalArray := HospitalArray;\n\tDrug.ChemistryArray := ChemistryArray;\n\t// return the drug\n\tDrug;\nend;\n\ntheStore:= getStores()[0];\n\n// create a soup with four indexes based on different slots\ntheDrugs:= theStore:CreateSoupXMit(\"MedMan User Data\",nil,kAppSymbol);\n\n\n// add some entries to my soup, I could omit or add slots at this stage\ntheDrugs:AddXmit(call newDrug with ([\"Chest Pain\", \"Shortness of breath\", \"Nausea & Vomiting\", \"Mental Status Changes\", \"Weakness\", \"Abdominal Pain\"],\n[\"John Starmer, MD\"],\n[\"University\", \"Baptist\"],\n[\t[\"Chem-7\", \"Na:\", \"CO2:\", \"GLU:\", \"K:\", \"BUN:\", \"AG:\", \"Cl:\", \"Cr:\"],\n\t[\"Chem-20\", \"Na:\", \"Ca:\", \"AlkP:\", \"K:\", \"PO4:\", \"AST:\", \"Cl:\", \"Prot:\", \"ALT:\", \"CO2:\", \"Alb:\", \"Chol:\", \"BUN:\", \"BiliT:\", \"UAcid:\", \"Cr:\", \"BiliD:\", \"AG:\", \"GLU:\"],\n\t[\"CBC\", \"WBC:\", \"Plt:\", \"L:\", \"Hgb:\", \"S:\", \"M:\", \"Hct:\", \"B:\"],\n]), kAppSymbol);\n\nkSoupEntry := nil;\nkAppSymbol := nil;\nnewDrug := nil;\ntheDrugs := nil;\ntheStore := nil;\n\n#2        NIL\n\n\tSoup index does not exist\n\tevt.ex.fr.store\n\t-48013\n\n\tSoup index does not exist\n\tevt.ex.fr.store\n\t-48013\n[\"Chem-7\", 48730846, \"2\", \"\", \"9\", \"\", \"8\", \"\", \"\", \"\"]\n[\"Chem-20\", 48730846, \"\", \"\", \"\", \"\", \"2\", \"\", \"\", \"\", \"\", \"7\", \"\", \"\", \"\", \"12\", ...]\n---------------\nChapter 2\n\nmyFunctions :={};\n\n#4422409  {}\nmyFunctions.Min := func(anArray)\nbegin\n\tlocal minSoFar :=nil;\n\tforeach element in anArray do\n\t\tif minSoFar = nil or element < minSoFar then\n\t\t\tminSoFar := element;\n\treturn minSoFar;\nend;\n#442EE0D  <function, 1 arg(s) #442EE0D>\n\n\nmyFunctions:Min([5, 7, 3, 1, 10])\n\n#4        1\nmyFunctions:Min([])\n\n#2        NIL\ncounter := {\n\tlastcount : 0,\n\tNext: func()\n\tbegin\n\t\treturn lastCount := lastCount + 1;\n\tend;\n}\n#4431FF9  {lastcount: 0,\n           next: <function, 0 arg(s) #4431FBD>}\n\ncounter:Next();\n#4        1\n\ncounter:Next();\n\n#8        2\ncounter:Next();\n#C        3\ncounter\n#4431FF9  {lastcount: 3,\n           next: <function, 0 arg(s) #4431FBD>}\ncounter.lastCount := 0;\n#0        0\ncounter:Next();\n#4        1\ncounter:Next();\n#8        2\ncounter:Next();\n#C        3\n------------------------\n\"Hello, world\"\n\"Hello, world\"\n\"9/1/96 2:33 pm\"\n\"Hello, world\"\n\"9/1/96 2:33 pm\"\n\"Hello, world\"\n\"9/1/96 2:33 pm\"\n-------------------\nExercises 1 - 4\n1)\nmyFunctions :={};\n\n#442D72D  {}\nmyFunctions.ReverseArray := func(anArray)\nbegin\n\tlocal newArray := Clone(anArray);\n\n\tForeach index, element in anArray do\n\t\tnewArray[Length(anArray)-1 - index ] := element;\n\treturn newArray;\nend;\n#44316AD  <function, 1 arg(s) #44316AD>\n\nmyFunctions:ReverseArray([1,2,3,4,5])\n\n#443192D  [5, 4, 3, 2, 1]\n\n-----------------------\n\n\nlocal theSoup := getUnionSoupAlways(\"Medicus User Data\");\nlocal theCursor := theSoup:Query({});\nlocal theEntry := theCursor:Entry();\nprint(theEntry.PhysicalExamFrame);\n\n\n---------------------\n\nlocal PE := {\tvitals: {temp: nil, pulse: nil, rr: nil, bp: nil, wt: nil, pulseOx: nil},\n\t\t\t\tInOut: {in: nil, out: nil, timePeriod: nil},\n\t\t\t\theadNneck: {array: [], examined: nil, sketch: nil},\n\t\t\t\theartNlungs: {array: [], examined: nil, sketch: nil},\n\t\t\t\tabdomenNback: {array: [], examined: nil, sketch: nil},\n\t\t\t\tgiNgu: {array: [], examined: nil, sketch: nil},\n\t\t\t\textremities: {array: [], examined: nil, sketch: nil},\n\t\t\t\tneuro: {array: [], examined: nil, sketch: nil},\n\t\t\t\tskin: {array: [], examined: nil, sketch: nil}\n\t\t\t};\n\nfunc()\nbegin\n\t// set up soup \"Medicus User Data\" Soup\n\tlocal soup := GetUnionSoupAlways(\"Medicus User Data\");\n\tlocal cursor := soup:Query({});\n\tlocal entry := cursor:Entry();\n\n\t\t// make the soup if it's not there\n\t\tif not entry then begin\n\t\t\tmySplashScreen:UpdateStatus(\"Setting up user data...\");\n\n\t\t\tlocal oldSoup := GetUnionSoupAlways(\"MedMan User Data\");\n\t\t\tlocal oldCursor := oldSoup:Query({});\n\t\t\tlocal oldEntry := oldCursor:Entry();\n\n\t\t\tkSoupEntry := \t{\n\t\t\t\t\t\t\tclass: '|MedicusUserData:STARMER|,\n\t\t\t\t\t\t\tviewStationery: '|MedicusUserData:STARMER|,\n\t\t\t\t\t\t\tChiefComplaintArray: [],\n\t\t\t\t\t\t\tPhysicianArray: [],\n\t\t\t\t\t\t\tHospitalArray: [],\n\t\t\t\t\t\t\tChemistryArray: [],\n\t\t\t\t\t\t\tToDoItemsArray: [],\n\t\t\t\t\t\t\tPMedHxArray: [],\n\t\t\t\t\t\t\tPSurgHxArray: [],\n\t\t\t\t\t\t\tProblemListArray: [],\n\t\t\t\t\t\t\tAllergiesArray: [],\n\t\t\t\t\t\t\tPhysicalExamFrame: {},\n\t\t\t\t\t\t\t};\n\n\t\t\t// a function to return a new entry:\n\n\t\t\t\tnewDrug := func(ChiefComplaintArray, PhysicianArray, HospitalArray, ChemistryArray, ToDoItemsArray, PMedHxArray, PSurgHxArray, ProblemListArray, AllergiesArray, PhysicalExamFrame)\n\t\t\t\t\tbegin\n\t\t\t\t\t\tlocal Drug := Clone(kSoupEntry) ;\n\t\t\t\t\t\tDrug.ChiefComplaintArray := ChiefComplaintArray;\n\t\t\t\t\t\tDrug.PhysicianArray := PhysicianArray;\n\t\t\t\t\t\tDrug.HospitalArray := HospitalArray;\n\t\t\t\t\t\tDrug.ChemistryArray := ChemistryArray;\n\t\t\t\t\t\tDrug.ToDoItemsArray := ToDoItemsArray;\n\t\t\t\t\t\tDrug.PMedHxArray := PMedHxArray;\n\t\t\t\t\t\tDrug.PSurgHxArray := PSurgHxArray;\n\t\t\t\t\t\tDrug.ProblemListArray := ProblemListArray;\n\t\t\t\t\t\tDrug.AllergiesArray := AllergiesArray;\n\t\t\t\t\t\tDrug.PhysicalExamFrame := PhysicalExamFrame;\n\t\t\t\t\t\t// return the drug\n\t\t\t\t\t\tDrug;\n\t\t\t\t\tend;\n\n\t\t\t\ttheStore:= getStores()[0];\n\n\t\t\t\t// create a soup with four indexes based on different slots\n\t\t\t\ttheDrugs:= theStore:CreateSoupXMit(\"Medicus User Data\",nil,kAppSymbol);\n\n\t\t\t\tif oldEntry then begin\n\t\t\t\t\twhile oldEntry do begin\n\t\t\t\t\t\tlocal newEntry := clone(oldEntry);\n\t\t\t\t\t\ttheDrugs:AddFlushedXmit(newEntry,'|MEDICINE:STARMER|);\n\t\t\t\t\t\toldEntry := oldCursor:Next();\n\t\t\t\t\tend;\n\t\t\t\tend;\n\t\t\t\telse begin\n\n\n\t\t\t\t// add some entries to my soup, I could omit or add slots at this stage\n\t\t\t\ttheDrugs:AddXmit(call newDrug with ([\"Chest Pain\", \"Shortness of breath\", \"Nausea & Vomiting\", \"Mental Status Changes\", \"Weakness\", \"Abdominal Pain\"],\n\t\t\t\t\t\t\t\t\t[\"John Starmer, MD\"],\n\t\t\t\t\t\t\t\t\t[\"University\", \"Baptist\"],\n\t\t\t\t\t\t\t\t\t[\t[\"Chem-7\", \"Na:\", \"K:\", \"Cl:\", \"CO2:\", \"BUN:\", \"Cr:\", \"Glu:\", \"AG:\"],\n\t\t\t\t\t\t\t\t\t\t[\"Renal\", \"Na:\", \"K:\", \"Cl:\", \"CO2:\", \"BUN:\", \"Cr:\", \"Glu:\", \"Ca:\", \"Alb:\", \"PO4:\", \"AG:\"],\n\t\t\t\t\t\t\t\t\t\t[\"Chem-20\", \"Na:\", \"K:\", \"Cl:\", \"CO2:\", \"BUN:\", \"Cr:\", \"Glu:\", \"Ca:\", \"Alb:\", \"Prot:\", \"BiliT:\", \"BiliD:\", \"AlkP:\", \"AST:\", \"ALT:\", \"PO4:\", \"UricA:\", \"LDH:\", \"Chol:\", \"Trig:\", \"AG:\"],\n\t\t\t\t\t\t\t\t\t\t[\"Mg\", \"Mg:\"],\n\t\t\t\t\t\t\t\t\t\t[\"CBC\", \"WBC:\", \"Hgb:\", \"Hct:\", \"MCV:\", \"RDW:\", \"Plt:\", \"S:\", \"B:\", \"L:\", \"M:\"],\n\t\t\t\t\t\t\t\t\t\t[\"ABG\", \"pH:\", \"pCO2:\", \"pO2:\", \"sat %:\", \"FiO2:\"],\n\t\t\t\t\t\t\t\t\t\t[\"HBA1C\", \"HBA1C\"],\n\t\t\t\t\t\t\t\t\t\t[\"TSH\", \"TSH:\"],\n\t\t\t\t\t\t\t\t\t\t[\"Cardiac Enzymes\", \"CK:\", \"MB:\", \"MB%:\", \"LDH:\", \"LD1%:\"],\n\t\t\t\t\t\t\t\t\t\t[\"Cholesterol Panel\", \"Tot:\", \"Trig:\", \"HDL:\", \"LDL:\"],\n\t\t\t\t\t\t\t\t\t\t[\"EKG\", \"Result:\"],\n\t\t\t\t\t\t\t\t\t\t[\"NM (perfusion)\", \"Result:\"],\n\t\t\t\t\t\t\t\t\t\t[\"x-Ray (chest)\", \"Result:\"],\n\t\t\t\t\t\t\t\t\t\t[\"x-Ray (mammo)\", \"Result:\"],\n\t\t\t\t\t\t\t\t\t\t[\"Pap smear\", \"Result:\"],\n\t\t\t\t\t\t\t\t\t\t[\"Urinalysis\", \"S.G.:\", \"pH:\", \"Prot:\", \"Glu:\", \"Ket:\", \"Bili:\", \"Bld:\", \"WBC:\", \"RBC:\", \"Nit:\", \"Epi:\", \"Casts:\"],\n\t\t\t\t\t\t\t\t\t\t[\"Urine (24 hr)\", \"Prot:\", \"Cr:\", \"CrCl:\"],\n\t\t\t\t\t\t\t\t\t\t[\"Culture (blood)\", \"Result:\"],\n\t\t\t\t\t\t\t\t\t\t[\"Culture (sputum)\", \"Result:\"],\n\t\t\t\t\t\t\t\t\t\t[\"Culture (other)\", \"Result:\"],\n\t\t\t\t\t\t\t\t\t\t[\"Other\", \"Result:\"]\n\t\t\t\t\t\t\t\t\t],\n\t\t\t\t\t\t\t\t\t[\"Check X-Ray\", \"Check Labs\", \"Call PCP\", \"Obtain Old Records\"],\n\t\t\t\t\t\t\t\t\t[\"Anemia\", \"Asthma\", \"COPD\", \"CAD\", \"CHF\", \"HTN\", \"s/p MI\", \"PVD\", \"DM type I\", \"DM type II\", \"ETOH Abuse\"],\n\t\t\t\t\t\t\t\t\t[\"s/p CABG\", \"s/p Fem-Pop\", \"s/p TURP\", \"s/p BKA\", \"s/p AKA\", \"s/p MVR\"],\n\t\t\t\t\t\t\t\t\t[\"Asthma\", \"COPD\", \"Pneumonia\", \"CAD\", \"HTN\", \"UTI\", \"Pyelonephritis\", \"Diabetes\", \"DKA\"],\n\t\t\t\t\t\t\t\t\t[\"Codiene\", \"Morphine\", \"PCN\", \"Sulfa\"],\n\t\t\t\t\t\t\t\t\t{\n\t\t\t\t\t\t\t\t\t\tskin: { data: [\"Annular\",\"Serpiginous\",\"Iris\",\"Irregular\",\"Zosteriform\",\"Linear\",\"Retiform\",\"Diffuse\",\"Macules\",\"Maculopapules\",\"Papules\",\"Plaques\",\"Nodules\",\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\"Wheals\",\"Vesicles\",\"Bullae\",\"Pustules\",\"Cysts\",\"Vegetations\",\"Hyperkeratosis\",\"Scales\",\"Lichenifications\",\"Crusts\",\"Atrophy\",\"Sclerosis\",\"Erosions\",\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\"Fissures\",\"Ulcers\",\"Gangrene\",\"Erythematous\",\"Hyperpigmented\",\"Hypopigmented\",\"Jaundice\",\"Edematous\",\"Painful\",\"Non-Painful\",\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\"Head\",\"Neck\",\"Chest\",\"Axilla\",\"Abdomen\",\"Ingunial Region\",\"Sun-Exposed Area\",\"Extensor Surfaces\",\"Joints\",\"Elbows\",\"Hands\",\"Knees\",\"Feet\"\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t],\n\t\t\t\t\t\t\t\t\t\t\t\tnormal: []},\n\n\t\t\t\t\t\t\t\t\t\theadNneck: {data: [\"NCAT\",\"Tenderness to palpation\",\"Laceration at\",\"Left\",\"Right\",\"Bi-\",\"Frontal\",\"Temporal\",\"Parietal\",\"Occipital\",\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\"Orbital\",\"Ethmoidal\",\"Maxillary\",\"Mandibulary\",\"EOMI\",\"OS\",\"OD\",\"Bilateral\",\"Ptosis\",\"Blind\",\"Nystagmus to\",\"Palsy to\",\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\"Upward Gaze\",\"Downward Gaze\",\"Lateral Gaze\",\"Nasal Gaze\",\"Hemianopsia\",\"Left\",\"Right\",\"Homonymous\",\"Nasal\",\"Temporal\",\"Bitemporal\",\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\"Sclera\",\"Muddy\",\"Jaundice\",\"Subconjunctival Hemorrhage\",\"Pupils\",\"Left\",\"Right\",\"Bilateral\",\"PERRL\",\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\"Cataracts\",\"Cataract Surgery\",\"Marcus Gunn\",\"Argyll Robertson\",\"Dilated\",\"Pinpoint\",\"Fundus\",\"Normal\",\"Left\",\"Right\",\"Bilateral\",\"A-V nicking\",\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\"Copper-Wiring\",\"Silver-Wiring\",\"Cotton-Wool Spots\",\"Hemorrhages\",\"Papilledema\",\"Ears\",\"Left\",\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\"Right\",\"Bilateral\",\"TM Clear\",\"TM Retracted\",\"TM Bulging\",\"Erythema\",\"Cerumen\",\"Mouth and Pharynx\",\"Mucosa Moist without Erythema\",\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\"Thrush\",\"Tonsillar Erythema\",\"Tonsillar Exudate\",\"Dry Mucosa\",\"Poor Dentitia\",\"Neck\",\"Left\",\"Right\",\"Bilateral\",\"Bruit\",\"Supple\",\"Stiff\",\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\"Thyromegaly\",\"Tracheal Deviation\",\"No Adenopathy\",\"Adenopathy\",\"Submental\",\"Submandibular\",\"Anterior Cervical\",\"Posterior Cervial\",\"Preauricular\",\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\"Postauricular\",\"Supraclavicular\"\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t],\n\t\t\t\t\t\t\t\t\t\t\t\t\tnormal: [0,14,37,40,68,69,75,80,84]},\n\n\t\t\t\t\t\t\t\t\t\theartNlungs: {data: [\"CV\",\"Regular Rate & Rhythm without Murmur, Gallop, or Rub\",\"Murmur\",\"1/6\",\"2/6\",\"3/6\",\"4/6\",\"5/6\",\"6/6\",\"Early\",\"Mid\",\"Late\",\"Pan\",\"Holo\",\"Systolic\",\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\"Diastolic\",\"Soft\",\"Blowing\",\"Harsh\",\"Creshendo-Decreshendo\",\"Mid-Systolic Click\",\"Rumble\",\"Radiating to the\",\"Axilla\",\"Carotids\",\"S3 Gallop\",\"S4\",\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\"Laterally Displaced PMI\",\"Parasternal Heave\",\"Pain to Palpation\",\"Lungs\",\"Clear to Auscultation Bilaterally\",\"Rales\",\"Ronchi\",\"Wheezing\",\"Stridor\",\"Pleural Rub\",\"Left\",\"Right\",\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\"Bilateral\",\"Upper fields\",\"Base\",\"End\",\"Inpiratory\",\"Expiratory\",\"E-A Egophony\",\"Tactile Fremitus\",\"Hyper-Resonant to Percussion\",\"Dull to Percussion\",\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\"Breast Exam\",\"Symmetric\",\"No masses, dimpling, or retraction\",\"Abnormal: see diagram\"\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t],\n\t\t\t\t\t\t\t\t\t\t\t\t\tnormal: [0,1,30,31]},\n\t\t\t\t\t\t\t\t\t\t\t}), kAppSymbol);\n\t\t\t\tend;\n\n\t\t\t\tkSoupEntry := nil;\n\t\t\t\tnewDrug := nil;\n\t\t\t\ttheDrugs := nil;\n\t\t\t\ttheStore := nil;\n\t\tend;\n\n\t\tif not entry then begin\n\t\t\tlocal theSoup := getUnionSoupAlways(\"Medicus User Data\");\n\t\t\tlocal theCursor := theSoup:Query({});\n\t\t\tlocal theEntry := theCursor:Entry();\n\t\t\tlocal theLabs := theEntry.ChemistryArray;\n\n\t\t\tlocal labMap := [];\n\t\t\tlocal mapFrame := {};\n\t\t\tlocal mapToFrame := {};\n\n\n\t\t\tforeach item in theLabs do begin\n\t\t\t\tfor i := 1 to length(item)-1 do begin\n\t\t\t\t\tif index := LSearch(labMap,item[i],0,'|str=|,func(e) e.item) then begin\n\t\t\t\t\t\tmapToFrame.lab := item[0];\n\t\t\t\t\t\tmapToFrame.index := i+1;\n\t\t\t\t\t\taddArraySlot(labMap[index].array,clone(mapToFrame));\n\t\t\t\t\tend;\n\t\t\t\t\telse begin\n\t\t\t\t\t\tlocal arrayItem := [];\n\t\t\t\t\t\tmapFrame.item := item[i];\n\t\t\t\t\t\tmapToFrame.lab := item[0];\n\t\t\t\t\t\tmapToFrame.index := i+1;\n\t\t\t\t\t\tAddArraySlot(arrayItem,clone(mapToFrame));\n\t\t\t\t\t\tmapFrame.array := arrayItem;\n\n\t\t\t\t\t\taddArraySlot(labMap,clone(mapFrame));\n\t\t\t\t\tend;\n\t\t\t\tend;\n\t\t\tend;\n\t\t\ttheEntry.labMap := labMap;\n\t\t\tentryChangeXmit(theEntry,nil);\n\t\tend;\nend;\n\n\n--------------------\n\n\nlocal x := {_proto: protoLabelInputLine};\nlocal y := {_proto: protoInputLine};\n\nprint(x);\nprint(y);",
+   "chars": 21119
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/other/ProMedex.text",
+   "kind": "text",
+   "text": "",
+   "chars": 236003,
+   "textDownload": "unpacked/ad65df9db2b4/ProMedex.txt",
+   "textSize": 236040,
+   "preview": "// Text of project ProMedex written on 3/16/97 at 9:27 AM\n// Beginning of file Label\nbase :=\n    {viewBounds: {left: 0, top: 0, right: 76, bottom: 27},\n     viewFlags: 1,\n     viewFormat: 0,\n     text: nil,\n     viewSetupFormScript:\n       func()\n       begin\n       \tinherited:?viewSetupFormScript();\n       \tlabel.text := text;\n       \tif flags = 'true then entryLine.viewFlags := vVisible + vAnythingAllowed;\n       end,\n     flags: nil,\n     debug: \"base\",\n     viewClass: 74\n    };\n\nlabel :=\n    {text: \"Static Text\",\n     viewBounds: {left: 0, top: 9, right: 34, bottom: 25},\n     viewJustify: "
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/Definitions.f",
+   "kind": "source",
+   "text": "// HandLink 1.1v5\n// Copyright 1995-1999 Jack Starmer\n// Stores patient information for easy retrieval\n\n\n// This program is free software; you can redistribute it and/or\n// modify it under the terms of the GNU General Public License\n// as published by the Free Software Foundation; either version 2\n// of the License, or (at your option) any later version.\n\n// This program is distributed in the hope that it will be useful,\n// but WITHOUT ANY WARRANTY; without even the implied warranty of\n// MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\n// GNU General Public License for more details.\n\n// You should have received a copy of the GNU General Public License\n// along with this program; if not, write to the Free Software\n// Foundation, Inc., 59 Temple Place - Suite 330, Boston, MA  02111-1307, USA.\n\n\nOpenResFile(HOME & \"resources.rsrc\");\nDefConst('kDownArrow,GetPictAsBits(\"expandArrow\",nil));\nDefConst('kUpArrow,GetPictAsBits(\"shrinkArrow\",nil));\nDefConst('kNoneIcon,GetPictAsBits(\"NoneIcon\",nil));\nDefConst('kHighIcon,GetPictAsBits(\"HighIcon\",nil));\nDefConst('kMediumIcon,GetPictAsBits(\"MediumIcon\",nil));\nDefConst('kLowIcon,GetPictAsBits(\"LowIcon\",nil));\n// DefConst ('kMedManButton, GetPictAsBits (\"MedicineManIcon\", nil));\nDefConst ('kCheckedBox, GetPictAsBits (\"CheckedBox\", nil));\nDefConst ('kTrashCan, GetPictAsBits (\"remove\", nil));\nDefConst ('kDateIcon, GetPictAsBits (\"DateView\", nil));\nDefConst ('kNumbersIcon, GetPictAsBits (\"numbers\", nil));\nDefConst ('kUpperLeft, GetPictAsBits (\"upperLeft\", nil));\nDefConst ('kLowerLeft, GetPictAsBits (\"lowerLeft\", nil));\nDefConst ('kRight, GetPictAsBits (\"right\", nil));\nCloseResFile();\n\nconstant kCheckMark := $\\uFC0B;\n\nconstant kDemo := nil;\nconstant kPurchaseSite := \"http://www.unboxed.com/\";\nconstant kVersion := \"1.1v5\";\nconstant kExpireDate := nil;\n\nconstant kLabItem := getlayout(\"LabItem\");\nconstant kLabel := getlayout(\"Label\");\nconstant kCheckoutItem := getlayout(\"CheckoutSummaryTemplate\");\n\nDefConst('kMedicusCheckSum,func native (medicusNumber) begin\n\t\tlocal value := [122538,152789,117130,137241,123383,124397,139269,125411,158535,124397,127608,134875,138255,140283,121862,125580,126087,134537,113919,130819,129636,127439,126425,127270,132847,117637];\n\t\tif SetContains(value,RintToL(medicusNumber)) then return true\n\t\t\telse return nil;\n\tend;\n);\n\n//DefConst('kMedicusCheckSum,func native (medicusNumber) begin\n//\t\tlocal value := [412572,215289,911130,817241,812313,312490,219269,312541,358535,124397,127208,734875,713025,710283,812162,715580,926087,934537,513919,830812,523367,512439,526425,527270,532247,517032];\n//\t\tif SetContains(value,RintToL(medicusNumber)) then return true\n//\t\t\telse return nil;\n//\tend;\n//);\n\n// for tracking hilite in drawn rows\nDefConst('kXORstyle, {penPattern: vfNone, transferMode: modeXor, fillPattern: vfBlack});\n\n//\tApplication and Soup stuff\nconstant kAppTitle := \"HandLink\";\nconstant kSuperSymbol := '|MEDICINEMAN:STARMER|;\t\t// A good idea, generally\nconstant kDataSymbol := '|MEDICINEMAN:STARMER|;\t\t// For single dataDef apps\nconstant kSoupName := \"HandLink\";\n\n// labelcommands for the pickers\nconstant kRaces := '[\"Asian\", \"Black\", \"Hispanic\", \"White\", \"Other\",];\nconstant kSexes := '[\"Female\", \"Male\",];\nconstant kCodes := '[\"DNR\", \"Full Code\",];\n\nconstant kSpecificInfo := '[\"Allergies\", \"Medications\", \"PMHx\", \"PSHx\", \"Problem List\", \"Labs\", \"To Do List\",];\nconstant kSpecificSymb := '[allergies, medicines, pastMedHx, pastSurgHx, problemList, labs, toDoList,];\n\nconstant kMonths := '[\"january\", \"february\", \"march\", \"april\", \"may\", \"june\", \"july\", \"august\", \"september\",\n\t\t\t\t\t\t\"october\", \"november\", \"december\",];\n\nDefConst('kCalculateAge,func(birthDate) begin\n\t\tlocal text := [];\n\t\tlocal currentDate := Time();\n\t\tlocal theBirthDate := date(birthDate);\n\t\tlocal theCurrentDate := date(time());\n\t\tlocal modCurrentDate := time() - (theCurrentDate.hour*60) - theCurrentDate.minute;\n\t\tlocal span := modCurrentDate-birthDate;\n\n\t\tif span > 1578240 then begin\n//\t\t\tlocal IntAge := RintToL((currentDate - birthDate)/(60*24*365.25));\n//\t\t\ttext := [IntAge,\"Years\",\"y/o\"];\n\t\t\tlocal realAge := (currentDate - birthDate)/(60*24*365.25);\n\t\t\ttheText := numberStr(Trunc(realAge));\n\t\t\ttext := [theText,\"Years\",\"y/o\"];\n\t\tend;\n\n\t\tif span <= 1578240 then begin\n\t\t\tlocal baseYear := theBirthDate.year;\n\t\t\tlocal currentYear := theCurrentDate.year;\n\t\t\tlocal yearSpan := currentYear - baseYear;\n\t\t\tlocal addMonths,currentMonthsAway,months,addText;\n\n\t\t\tif theCurrentDate.Date >= theBirthDate.Date then\n\t\t\t\taddMonths := theCurrentDate.month - theBirthDate.month;\n\t\t\telse addMonths := theCurrentDate.month - theBirthDate.month - 1;\n\t\t\tif addMonths < 0 then begin\n\t\t\t\tyearSpan := yearSpan - 1;\n\t\t\t\tcurrentMonthsAway := 12 - theBirthDate.month;\n\t\t\t\taddMonths := currentMonthsAway + theCurrentDate.month;\n\t\t\tend;\n\n\t\t\tmonths := RintToL((yearSpan*12)+addMonths);\n\t\t\tif months = 1 then addText := \"Month\";\n\t\t\telse addText := \"Months\";\n\t\t\ttext := [months,addText,\"month old\"];\n\t\tend;\n\treturn text;\n\tend;\n);",
+   "chars": 4992
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/Install&Remove.f",
+   "kind": "source",
+   "text": "// Portions copyright ©1995 Apple Computer, Inc.  All rights reserved.\n\n// HandLink 1.1v5\n// Copyright 1995-1999 Jack Starmer\n// Stores patient information for easy retrieval\n\n\n// This program is free software; you can redistribute it and/or\n// modify it under the terms of the GNU General Public License\n// as published by the Free Software Foundation; either version 2\n// of the License, or (at your option) any later version.\n\n// This program is distributed in the hope that it will be useful,\n// but WITHOUT ANY WARRANTY; without even the implied warranty of\n// MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\n// GNU General Public License for more details.\n\n// You should have received a copy of the GNU General Public License\n// along with this program; if not, write to the Free Software\n// Foundation, Inc., 59 Temple Place - Suite 330, Boston, MA  02111-1307, USA.\n\n// portions which are copyrighted by Apple Computer, Inc. may not be\n// subject to the GNU General Public License\n\n\nInstallScript := func native (partFrame)\n\tbegin\n/*\tif not kDemo then begin\n\t\tif GlobalFnExists('|GetPkgRefInfoOld:Eggs|) then begin\n\t\t\tUnDefGlobalFn('GetPkgRefInfo);\n\t\t\tDefGlobalFn('GetPkgRefInfo,GetGlobalFn('|GetPkgRefInfoOld:Eggs|));\n\t\t\tUnDefGlobalFn('|GetPkgRefInfoOld:Eggs|);\n\t\tend;\n\n\tlocal redFlag := func(soupName, kAppSymbol, changeType, changeData)\n        begin\n\t\t\tlocal mfn := func() begin\n\t\t\t\tif GlobalFnExists('|GetPkgRefInfoOld:Eggs|) then begin\n\t\t\t\t\tUnDefGlobalFn('GetPkgRefInfo);\n\t\t\t\t\tDefGlobalFn('GetPkgRefInfo,GetGlobalFn('|GetPkgRefInfoOld:Eggs|));\n\t\t\t\t\tUnDefGlobalFn('|GetPkgRefInfoOld:Eggs|);\n\t\t\t\tend;\n\t\t\tend;\n\n\t\t\tAddDeferredCall(mfn,nil);\n        end;\n\n\t\tRegSoupChange(\"Packages\", kAppSymbol, redFlag);\n\n\t\tend; */\n\n\t\tlocal theApp := partFrame.theForm;\n\t\tpartFrame.removeFrame := theApp:NewtInstallScript(theApp);\n\tend;\n\nRemoveScript := func(partFrame)\n\tbegin\n\t\t(partFrame.removeFrame):NewtRemoveScript(removeFrame);\n\n//\t\tUnRegSoupChange(\"Packages\",kAppSymbol);\n\tend;",
+   "chars": 1992
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/ReadMe.txt",
+   "kind": "text",
+   "text": "Morgan Creek Medical, Inc. <http://www.simplemed.com/> is no longer in business.  The executable and the source for this software are being released as freeware under the GNU Public License.  A copy of the license accompanies this download.  The software and all of its componants are being offered without waranty of any kind.  Use the software at your own risk.  Both the source and the executables have been distributed to the Newton archive at AMUG <http://www.amug.org>.\n\nThankyou for your interest in this software.\n\nJack Starmer, MD\njms@vumclib.mc.vanderbilt.edu",
+   "shared": true,
+   "chars": 569
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/GNU_License.txt",
+   "kind": "text",
+   "text": "Path: tw11.nn.bcandid.com!cyc11.nn.bcandid.com!hub22.nn.bcandid.com!hub12.nn.bcandid.com!tw11.nn.bcandid.com.POSTED!jack\nFrom: jack@simplemed.com (Jack Starmer)\nNewsgroups: comp.sys.newton.programmer\nSubject: GNU License\nMessage-ID: <jack-0401000819470001@ts-1-80.nash.voyageronline.net>\nOrganization: Morgan Creek Medical\nX-Newsreader: MT-NewsWatcher 2.4.4\nLines: 12\nNNTP-Posting-Host: 209.42.161.80\nX-Trace: tw11.nn.bcandid.com 946995372 209.42.161.80 (Tue, 04 Jan 2000 07:16:12 MST)\nNNTP-Posting-Date: Tue, 04 Jan 2000 07:16:12 MST\nDate: Tue, 04 Jan 2000 14:16:12 GMT\nXref: hub12.nn.bcandid.com comp.sys.newton.programmer:10201\n\nHello,\n\nDoes anyone here have any experience with releasing source code under the\nGNU license?  I am thinking of releasing the source for a couple of\npackages.  Also, would the best place to release such source be the AMUG\narchive?  The Newton Software company which I helped form has closed its\ndoors and our website will be taken down in a couple of weeks, so\ndistribution from our own site probably won't be an option.\n\nAny help will be appreciated.\n\njack\n\n----------------------------------------------------------------------\n\nPath: tw11.nn.bcandid.com!cyc11.nn.bcandid.com!hub22.nn.bcandid.com!hub12.nn.bcandid.com!gw12.nn.bcandid.com!gate.bCandid.com!gw22.nn.bcandid.com!news.maxwell.syr.edu!isdnet!news-ge.switch.ch!news-fra1.dfn.de!news-ber1.dfn.de!news.uni-hamburg.de!cs.tu-berlin.de!uni-duisburg.de!news.uni-essen.de!not-for-mail\nFrom: Eckhart Koeppen <koeppen@sagumumpsketuck.wi-inf.uni-essen.de>\nNewsgroups: comp.sys.newton.programmer\nSubject: Re: GNU License\nDate: 5 Jan 2000 13:03:14 GMT\nOrganization: University Essen, Germany\nLines: 56\nMessage-ID: <84vfei$b4s22@mx2.hrz.uni-essen.de>\nReferences: <jack-0401000819470001@ts-1-80.nash.voyageronline.net>\nNNTP-Posting-Host: sagumumpsketuck.wi-inf.uni-essen.de\nMime-Version: 1.0\nContent-Type: text/plain; charset=ISO-8859-1\nContent-Transfer-Encoding: quoted-printable\nUser-Agent: tin/1.4-19991113 (\"No Labels\") (UNIX) (Linux/2.2.12 (i686))\nXref: hub12.nn.bcandid.com comp.sys.newton.programmer:10210\n\nJack Starmer <jack@simplemed.com> wrote:\n: Hello,\n\n: Does anyone here have any experience with releasing source code under th=\ne\n: GNU license?  I am thinking of releasing the source for a couple of\n: packages.\n\nI've done this with one package (Project80) and find the GNU licenses\n(GPL and LGPL) quite useful. Two points are important:\n\n- the GNU GPL is quite restrictive with regard to reuse of the GPL'ed\n  code in other projects, i.e. any other project based on GPL'ed code\n  has to be under the GPL as well.\n\n- the GNU LGPL (Library or \"lesser\" GPL) is more suited if your\n  packages might be reused in other programs. It does not put any\n  restrictions on work based on LGPL'ed code. This seems important to me\n  because of the way programs can be coupled together easily on the\n  Newton. More information about the LGPL can be found at:\n  http://www.gnu.org/copyleft/lgpl.html\n\nThe license under which a package is distributed is however just one\npoint. At least in Germany, you can distinguish between the terms of\nusage, copying, and distributing on the one hand (covered for example\nby the GPL and LGPL) and the rights of the author on the other\nhand. The latter are important to protect the author from plagiaristic\nderivations from his work, unauthorized modifications or other means\nof discrediting the author. Usually, the author cedes the rights to\ncopy and distribute software to the company he works for but always\nretains the rights of authorship.\n\n: Also, would the best place to release such source be the AMUG\n: archive?  The Newton Software company which I helped form has closed its\n: doors and our website will be taken down in a couple of weeks, so\n: distribution from our own site probably won't be an option.\n\nThe Newted Community and Info-Newt come to my mind. If you want to\nencourage others to enhance your packages (i.e. making them Open\nSource software), you should check out SourceForge at\nhttp://sourceforge.net/. The most interesting service they offer is\nCVS as a versioning system for your source files. In case you have\nmore questions regarding licensing or publishing your source,\ndon't hesitate to contact me! I really appreciate your intentions and\nwould be very happy if other companies with abandonware considered\nsuch a move.\n\nRegards,\n\nEckhart\n\n--=20\nUniversit=E4t GH Essen - Wirtschaftsinformatik und Softwaretechnik\nUniversit=E4tsstr. 9, D-45141 Essen, Raum R09 R02 H18\nTel.: +49 (0201) 183 4075 Fax: +49 (0201) 183 4073\nEckhart.Koeppen@uni-essen.de http://nestroy.wi-inf.uni-essen.de/Koeppen/",
+   "shared": true,
+   "chars": 4635
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "handlink-project.sit.hqx",
+   "size": 288156,
+   "role": "archive",
+   "download": "unna/applications/medical/HandLink-source/handlink-project.sit.hqx"
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/medicineNotesViewDef",
+   "size": 8149,
+   "role": "other"
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/Registration",
+   "size": 2786,
+   "role": "other"
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/PickerEditView",
+   "size": 5607,
+   "role": "other"
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/EditView",
+   "size": 16608,
+   "role": "other"
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/ToDoListButton",
+   "size": 1165,
+   "role": "other"
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/Icon\r",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/medicineDefaultViewDef",
+   "size": 16542,
+   "role": "other"
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/medicineCCViewDef",
+   "size": 4838,
+   "role": "other"
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/CheckoutSummaryTemplate",
+   "size": 3607,
+   "role": "other"
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/TrendViewer",
+   "size": 1184,
+   "role": "other"
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/baseView",
+   "size": 38527,
+   "role": "other"
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/resources.rsrc",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/PleaseWait",
+   "size": 847,
+   "role": "other"
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/Default Layout",
+   "size": 6361,
+   "role": "other"
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/Label",
+   "size": 1157,
+   "role": "other"
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/TheSplashScreen",
+   "size": 10878,
+   "role": "other"
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/ToDo",
+   "size": 9454,
+   "role": "other"
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/medicineAllergyViewDef",
+   "size": 33802,
+   "role": "other"
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/protoEditLabelInputLine",
+   "size": 2419,
+   "role": "other"
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/Install&Remove.f",
+   "size": 2002,
+   "role": "document",
+   "kind": "source"
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/globalToDoList",
+   "size": 23907,
+   "role": "other"
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/LabViewer",
+   "size": 5872,
+   "role": "other"
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/GNU_License.txt",
+   "size": 4636,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/notePrintFormat",
+   "size": 3498,
+   "role": "other"
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/medicineSummaryViewDef",
+   "size": 33268,
+   "role": "other"
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/Splash.rsrc",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/HandLink",
+   "size": 9244,
+   "role": "other"
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/ReadMe.txt",
+   "size": 571,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/Overview Layout",
+   "size": 8988,
+   "role": "other"
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/notePicker",
+   "size": 2976,
+   "role": "other"
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/LabItem",
+   "size": 104,
+   "role": "other"
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/medicineDataDef",
+   "size": 2524,
+   "role": "other"
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/DrugViewer",
+   "size": 46699,
+   "role": "other"
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/protoDrawnRow",
+   "size": 2271,
+   "role": "other"
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/MedicinePrefs",
+   "size": 14446,
+   "role": "other"
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/listPrintFormat",
+   "size": 8020,
+   "role": "other"
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/Definitions.f",
+   "size": 5010,
+   "role": "document",
+   "kind": "source"
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/Toggle Sort Order",
+   "size": 1342,
+   "role": "other"
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/medicinePrintFormat",
+   "size": 14409,
+   "role": "other"
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/other/Physical Exam Code",
+   "size": 21172,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/other/medicineExamViewDef",
+   "size": 13705,
+   "role": "other"
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/other/protoAdjustoButton",
+   "size": 1148,
+   "role": "other"
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/other/body 72.sit",
+   "size": 9875,
+   "role": "other"
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/other/protoCheckAllButton",
+   "size": 1238,
+   "role": "other"
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/other/ProMedex.text",
+   "size": 239674,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/DrugList Demo Folder/DrugList Builder",
+   "size": 282,
+   "role": "other"
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/DrugList Demo Folder/Base",
+   "size": 72953,
+   "role": "other"
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/DrugList Soup Folder/resources.rsrc",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/DrugList Soup Folder/DrugList Builder",
+   "size": 526,
+   "role": "other"
+  },
+  {
+   "file": "handlink-project.sit.hqx/HandLink Project/DrugList Soup Folder/Base",
+   "size": 145845,
+   "role": "other"
+  }
+ ],
+ "notPackages": []
+}

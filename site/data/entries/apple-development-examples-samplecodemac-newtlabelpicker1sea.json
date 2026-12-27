@@ -1,0 +1,77 @@
+{
+ "id": "apple-development-examples-samplecodemac-newtlabelpicker1sea",
+ "docs": [
+  {
+   "file": "NewtLabelPicker-1.sea.hqx/newtLabelPicker-1/testNewtLabelPicker.text",
+   "kind": "text",
+   "text": "// Text of project testNewtLabelPicker written on 5/22/96 at 5:28 PM\n// Beginning of text file Constants.f\n/*\n**      Newton Developer Technical Support Sample Code\n**\n**      newtLabelPicker, a label picker for newtApps\n**\n**      by Maurice Sharp, Newton Developer Technical Support\n**\n**      Copyright © 1995 by Apple Computer, Inc.  All rights reserved.\n**\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation is 100% yours.  You are not\n**      permitted to modify and redistribute the source as \"DTS Sample Code.\"\n**      If you are going to re-distribute the source, we require that you\n**      make it clear in the source that the code was descended from\n**      Apple-provided sample code, but that you've made changes.\n*/\n\n//------------------------------------------------------------\n// \tApplication wide constants\n//------------------------------------------------------------\n\nDefConst('kSoupName, SPrintObject(kAppSymbol)) ;\nconstant kClassSymbol := kAppSymbol ;\n\nconstant kUserSoupName := kAppName ;\nconstant kSoupDescription := \"Data for the \" & kAppName & \" application.\";\n\n\n//------------------------------------------------------------\n// \tSoup data constants\n//------------------------------------------------------------\n\n// array of choices for popper1 slot\nconstant kPopper1Labels := '[\n\t\"First value\", \"Second value\", \"Another value\", \"Burma!!!!\"] ;\n\n// array for choices for the popper2 slot\nconstant kPopper2Labels := '[\n\t\"The operation\", \"The other operation\", \"The other other operation\"] ;\n\n\n//------------------------------------------------------------\n// \tInstall/Remove Scripts\n//------------------------------------------------------------\n\nInstallScript := func(partFrame)\nbegin\n\tlocal theForm := partFrame.theForm ;\n\tpartFrame.removeFrame := theForm:NewtInstallScript(theForm) ;\nend ;\n\nRemoveScript := func(partFrame)\nbegin\n\tlocal removeFrame := partFrame.removeFrame ;\n\tremoveFrame:NewtRemoveScript(removeFrame) ;\nend ;\n// End of text file Constants.f\n// Beginning of file newtLabelPicker\n\n// Before Script for \"_userproto000\"\n// Copyright ©1996 Apple Computer, Inc. All rights reserved.\n\n\n_userproto000 :=\n    {labelCommands: [\"item 1\",\"item 2\"],\n     text: \"Label\",\n     viewBounds: {left: 9, top: 17, right: 231, bottom: 47},\n     TargetData:\n       // TargetData method - returns either the value from\n       // your data entry or some defaultValue.\n       // it MUST return something that is a string, NIL will cause an exception\n\n       func()\n       begin\n       \tif target AND path then\n       \t\tif target.(path) then\n       \t\t\tClone(target.(path)) ;\n       \t\telse\n       \t\t\tnilValueText ;\n       \telse\n       \t\tdefaultValue;\n       end,\n     defaultValue:\n       // defaultValue slot - the default value for a data entry. It MUST\n       // be a string. Ideally it should correspond to something\n       // on your labelCommands list (as per the protoListPicker).\n\n       \"<NO-VALUE>\"\t\t// This could be a constant in a constant file.\n       \t\t\t\t\t// For this sample, choose not to so this proto\n       \t\t\t\t\t// was a stand alone proto.\n       ,\n     ReTarget:\n       // ReTarget method - updates the labelPicker value based on the\n       // data in the entry or some default value (see TargetData)\n\n       func()\n       begin\n       \tinReTarget := true;\n       \tself:UpdateText(self:TargetData());\n       \tinReTarget := nil;\n       end,\n     inReTarget:\n       // inReTarget slot - used by ReTarget to prevent continual updating\n\n       nil,\n     path:\n       // path slot - used to find the correct slot in a data entry\n\n       'popper // just an default\n       \t\t// whenever this proto is used, a specific path should be selected\n       ,\n     textChanged:\n       // textChanged method - updates the slot in the data entry\n\n       func()\n       begin\n       \tif NOT inReTarget then\n       \tbegin\n       \t\tlocal theValue := Clone(self.entryLine.text) ;\n\n       \t\t// check to see if the target data should be NIL\n       \t\tif StrEqual(theValue, nilValueText) then\n       \t\t\ttheValue := nil ;\n\n       \t\ttarget.(path) := theValue ;\n       \t\t:StartFlush();\n       \tend;\n       end,\n     viewSetupDoneScript:\n       // viewSetupDoneScript method - sets up the initial value for the picker\n\n       func()\n       begin\n       \tinherited:?viewSetupDoneScript();\n       \tself:Retarget();\n       end,\n     JamFromEntry:\n       // jamFromEntry method - used in conjunction with the smart input lines\n\n       func( otherEntry )\n       begin\n       \tif jamSlot then\n       \tbegin\n       \t\ttarget.(path) := nil;\n       \t\tif otherEntry then\n       \t\t\ttarget.(path) := otherEntry.(jamSlot);\n       \tend;\n       end;,\n     jamSlot:\n       // jamSlot slot - used by the jamFromEntry method\n\n       nil\t // just an example, though highly likely\n       ,\n     nilValueText:\n       // text to show if the value of the slot is NIL\n\n       \"<NO-VALUE>\"\t\t// This could be a constant in a constant file.\n       \t\t\t\t\t// For this sample, choose not to so this proto\n       \t\t\t\t\t// was a stand alone proto.\n       ,\n     showNILValue:\n       // boolean to show a NIL value choice in the popup\n       // if TRUE will have a choice in the popup that corresponds to nilValueText\n       true,\n     pickerSetup:\n       func()\n       begin\n       \tif showNILValue then\n       \tbegin\n       \t\tlocal pop := Clone(labelCommands) ;\n       \t\tAddArraySlot(pop, 'pickSeparator) ;\n       \t\tAddArraySlot(pop, nilValueText) ;\n       \t\tlabelCommands := pop ;\n       \tend ;\n\n       \ttrue; // show the popup\n       end ;,\n     _proto: @190\n    };\n\n\nconstant |layout_newtLabelPicker| := _userproto000;\n// End of file newtLabelPicker\n// Beginning of file default.t\n\n// Before Script for \"_view000\"\n// Copyright ©1996 Apple Computer, Inc. All rights reserved.\n\n\n_view000 :=\n    {viewBounds: {left: 0, top: 20, right: 0, bottom: -25},\n     masterSoupSlot: 'Mysoup,\n     name: \"Layout\",\n     viewJustify: 240,\n     _proto: @402\n    };\n\n_view001 :=\n    {viewBounds: {left: 0, top: 0, right: 0, bottom: 0},\n     viewJustify: 240,\n     _proto: @406\n    };\nAddStepForm(_view000, _view001);\n\npopper1Value :=\n    {viewBounds: {left: 9, top: 25, right: 231, bottom: 55},\n     path:\n       // path slot - used to find the correct slot in a data entry\n\n       'popper1,\n     labelCommands: kPopper1Labels,\n     debug: \"popper1Value\",\n     _proto: _userproto000\n    };\nAddStepForm(_view001, popper1Value);\n\n\npopper2Value :=\n    {viewBounds: {left: 9, top: 73, right: 231, bottom: 103},\n     path:\n       // path slot - used to find the correct slot in a data entry\n\n       'popper2,\n     labelCommands: kPopper2Labels,\n     debug: \"popper2Value\",\n     _proto: _userproto000\n    };\nAddStepForm(_view001, popper2Value);\n\n\nconstant |layout_default.t| := _view000;\n// End of file default.t\n// Beginning of file overview.t\n\n// Before Script for \"_view002\"\n// Copyright ©1996 Apple Computer, Inc. All rights reserved.\n\n\n_view002 :=\n    {viewBounds: {left: 0, top: 20, right: 0, bottom: -25},\n     masterSoupSlot: 'Mysoup,\n     name: \"Layout\",\n     Abstract:\n       func(item,bBox)\n       begin\n       \tlocal tempStr := if item.popper1 then item.popper1 else \"<NO-VALUE>\" ;\n       \ttempStr := tempStr && if item.popper2 then item.popper2 else \"<NO-VALUE>\" ;\n\n       \tMakeText(tempStr, bbox.left + 18, bbox.top, bbox.right, bbox.bottom - 18) ;\n       end,\n     _proto: @405\n    };\n\n\nconstant |layout_overview.t| := _view002;\n// End of file overview.t\n// Beginning of file testNewtLabelPicker.t\n\n// Before Script for \"_view003\"\n// Copyright ©1996 Apple Computer, Inc. All rights reserved.\n\n\n_view003 :=\n    {\n     allLayouts:\n       // Must contain at least a default and overview layout.\n       {\n       \tdefault: GetLayout(\"default.t\"),\n       \toverview: GetLayout(\"overview.t\"),\n       },\n     allSoups:\n       {\n       \tmySoup: {\n       \t\t_proto: newtSoup,\n       \t\tsoupName: kSoupName,\n       \t\tsoupIndices: [],\n       \t\tsoupQuery: {},\n\n       \t\t// returns a blank soup entry\n       \t\tCreateBlankEntry: func()\n       \t\t{\n       \t\t\tpopper1: nil,\n       \t\t\tpopper2: nil,\n       \t\t\tclass: kClassSymbol,\n       \t\t\tlabels: nil,\n       \t\t},\n\n       \t\t// make sure soup has a user visible name\n       \t\t// that makes sense\n       \t\tMakeSoup: func(appSymbol)\n       \t\tbegin\n       \t\t\tself.appSymbol := appSymbol ;\n       \t\t\tself.theSoup := RegUnionSoup(appSymbol, {\n       \t\t\t\tname: soupName,\n       \t\t\t\tuserName: kUserSoupName,\n       \t\t\t\townerApp: appSymbol,\n       \t\t\t\tuserDescr: kSoupDescription,\n       \t\t\t\tindexes: soupIndices}) ;\n\n       \t\t\tif Length(theSoup:GetSoupList()) = 0 then\n       \t\t\t\t:FillNewSoup() ;\n       \t\tend,\n       \t}\n       },\n     appAll: \"All Items\",\n     appObject: [\"Item\", \"Items\"],\n     appSymbol: kAppSymbol,\n     title: kAppName,\n     viewBounds: {left: 0, top: 0, right: 0, bottom: 0},\n     viewFlags: 5,\n     viewJustify: 240,\n     _proto: @398\n    };\n\n_view004 := {_proto: @162};\nAddStepForm(_view003, _view004);\n\n\n_view005 :=\n    {menuLeftButtons: [newtInfoButton],\n     menuRightButtons: [newtActionButton, newtFilingButton],\n     _proto: @401\n    };\nAddStepForm(_view003, _view005);\n\n\nconstant |layout_testNewtLabelPicker.t| := _view003;\n// End of file testNewtLabelPicker.t",
+   "shared": true,
+   "chars": 9320
+  },
+  {
+   "file": "NewtLabelPicker-1.sea.hqx/newtLabelPicker-1/Constants.f",
+   "kind": "source",
+   "text": "/*\n**      Newton Developer Technical Support Sample Code\n**\n**      newtLabelPicker, a label picker for newtApps\n**\n**      by Maurice Sharp, Newton Developer Technical Support\n**\n**      Copyright © 1995 by Apple Computer, Inc.  All rights reserved.\n**\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation is 100% yours.  You are not\n**      permitted to modify and redistribute the source as \"DTS Sample Code.\"\n**      If you are going to re-distribute the source, we require that you\n**      make it clear in the source that the code was descended from\n**      Apple-provided sample code, but that you've made changes.\n*/\n\n//------------------------------------------------------------\n// \tApplication wide constants\n//------------------------------------------------------------\n\nDefConst('kSoupName, SPrintObject(kAppSymbol)) ;\nconstant kClassSymbol := kAppSymbol ;\n\nconstant kUserSoupName := kAppName ;\nconstant kSoupDescription := \"Data for the \" & kAppName & \" application.\";\n\n\n//------------------------------------------------------------\n// \tSoup data constants\n//------------------------------------------------------------\n\n// array of choices for popper1 slot\nconstant kPopper1Labels := '[\n\t\"First value\", \"Second value\", \"Another value\", \"Burma!!!!\"] ;\n\n// array for choices for the popper2 slot\nconstant kPopper2Labels := '[\n\t\"The operation\", \"The other operation\", \"The other other operation\"] ;\n\n\n//------------------------------------------------------------\n// \tInstall/Remove Scripts\n//------------------------------------------------------------\n\nInstallScript := func(partFrame)\nbegin\n\tlocal theForm := partFrame.theForm ;\n\tpartFrame.removeFrame := theForm:NewtInstallScript(theForm) ;\nend ;\n\nRemoveScript := func(partFrame)\nbegin\n\tlocal removeFrame := partFrame.removeFrame ;\n\tremoveFrame:NewtRemoveScript(removeFrame) ;\nend ;",
+   "shared": true,
+   "chars": 1988
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "NewtLabelPicker-1.sea.hqx",
+   "size": 50262,
+   "role": "archive",
+   "download": "unna/apple/development/Examples/SampleCodeMac/NewtLabelPicker-1.sea.hqx"
+  },
+  {
+   "file": "NewtLabelPicker-1.sea.hqx/newtLabelPicker-1/testNewtLabelPicker.t",
+   "size": 2554,
+   "role": "other"
+  },
+  {
+   "file": "NewtLabelPicker-1.sea.hqx/newtLabelPicker-1/README.newtLabelPicker",
+   "size": 4375,
+   "role": "other"
+  },
+  {
+   "file": "NewtLabelPicker-1.sea.hqx/newtLabelPicker-1/testNewtLabelPicker",
+   "size": 1392,
+   "role": "other"
+  },
+  {
+   "file": "NewtLabelPicker-1.sea.hqx/newtLabelPicker-1/overview.t",
+   "size": 983,
+   "role": "other"
+  },
+  {
+   "file": "NewtLabelPicker-1.sea.hqx/newtLabelPicker-1/newtLabelPicker",
+   "size": 5779,
+   "role": "other"
+  },
+  {
+   "file": "NewtLabelPicker-1.sea.hqx/newtLabelPicker-1/Constants.f",
+   "size": 1989,
+   "role": "document",
+   "kind": "source"
+  },
+  {
+   "file": "NewtLabelPicker-1.sea.hqx/newtLabelPicker-1/testNewtLabelPicker.pkg",
+   "size": 8076,
+   "role": "package",
+   "download": "unpacked/51dbdd24bbce/testNewtLabelPicker.pkg"
+  },
+  {
+   "file": "NewtLabelPicker-1.sea.hqx/newtLabelPicker-1/testNewtLabelPicker.text",
+   "size": 9479,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "NewtLabelPicker-1.sea.hqx/newtLabelPicker-1/default.t",
+   "size": 1617,
+   "role": "other"
+  }
+ ],
+ "notPackages": []
+}

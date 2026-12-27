@@ -1,0 +1,64 @@
+{
+ "id": "applications-modplayer2-0b1",
+ "docs": [
+  {
+   "file": "modPlayer-readme.txt",
+   "kind": "text",
+   "text": "A ModPlayer for your newton!\n\nV2.0b1\n\n- Works on MP2000/MP2100 and emate.\n- Untested on MP130, but I just added a new button this version,\n\"8Bit\".  If checked, it *might?* work on mp130.  I don't own one to test it.\n\n*** If you own an MP2K or emate, leave the 8bit box UNCHECKED! (that means 16Bit!)\n\n\nI know some of the effects are not working 100% correctly, but\nit works great for a large number of mods.\n\nCurrently supports only 4 channel (protracker and others)\n\nMods can be found all over the internet.  Try searching in Yahoo for \"Mod Music\", and that'll get you started, or find a selection in package form (ready-to-go) at my web-site (see end of file)\n\nTo create a package containing a mod:\n\n- make a project in the NTK.\n- give its' application name anything as long as it has .MOD embedded somewhere in it.  EG.  GuitarSlinger.MOD:SIG\n- Add a clView to the project.\n- set the views' viewBounds to all 0's\n- set the views' viewSetupDoneScript as below:\n\nfunc()\nbegin\n\t// attempt to launch the player and tell it to play this file\n\tif isFrame(GetRoot().|modPlayer:RSM|) then\n\tbegin\n\t\tif call kViewIsOpenFunc with (GetRoot().|modPlayer:RSM|) = nil then\n\t\t\tGetRoot().|modPlayer:RSM|:Open();\n\t\tGetRoot().|modPlayer:RSM|:AutoPlay(kAppSymbol, 'aMod);\n\tend else begin\n\t\t:Notify(kNotifyAlert, kAppSymbol,\n\t\t\t\"Can't play MOD file, ModPlayer Application not installed!\");\n\tend;\n\tAddDeferredSend(self, 'Close, []);\nend\n\nIf using WINDOWS NTK:\n  add a slot to the clView called aMod, and put in it:\n  LoadDataFile(\"mods/\"&kAppName,'modFile);\n\nelse, if using MAC NTK:\n  add a slot to the clView called aMod, and put in it:\n\n  OpenResFile(home&kAppName);\n  a := GetResource(\"MODf\", 0, 'modFile);\n  CloseResFile();\n  a;\n\n  Now, move the MOD file into a resource. Using Resorcerer, Open a\n  _copy_ of the MOD, get info on the data fork, and change the resource\n  type to 'MODf', ID 0. Save the copy in the directory with the\n  project.\n\nthat's it -- good luck!\n\n\nThe ModPlayer looks for packages with .MOD somewhere in the kAppName (Application Name)\nand then scans the slots of the root view for a binary object of class 'modFile.\n\nYou can spawn the modplayer and request it to play a song like this:\n\nGetRoot().|ModPlayer:RSM|:AutoPlayWithCallback(theModBinaryObjectOrVBO,nil,nil);\n- you can pass a view and symbol of a functionname in that view to be called when the song\ncompletes if you want (in place of the nil's), such as base,'songDoneFunc where...\nsongDoneFunc(songState) // located in the base view of your app\nbegin\n\tif songState='songDone then\n\tbegin\n\t\t// song just finished!\n\tend;\nend;\n\n\n- When the newton wakes up from an alarm, it will play the last selected song if possible, or else it'll play any random song it can find.  If still no luck (no mods installed), it will play a system beep\nevery five seconds until the app is closed.\n\nVisit www.geocities.com/SiliconValley/Code/5100/\nfor updates and more documentation.\nroger_milne@geocities.com",
+   "chars": 2955
+  },
+  {
+   "file": "modplayer20b1.zip/modPlayer-readme.txt",
+   "kind": "text",
+   "text": "A ModPlayer for your newton!\n\nV2.0b1\n\n- Works on MP2000/MP2100 and emate.\n- Untested on MP130, but I just added a new button this version,\n\"8Bit\".  If checked, it *might?* work on mp130.  I don't own one to test it.\n\n*** If you own an MP2K or emate, leave the 8bit box UNCHECKED! (that means 16Bit!)\n\n\nI know some of the effects are not working 100% correctly, but\nit works great for a large number of mods.\n\nCurrently supports only 4 channel (protracker and others)\n\nMods can be found all over the internet.  Try searching in Yahoo for \"Mod Music\", and that'll get you started, or find a selection in package form (ready-to-go) at my web-site (see end of file)\n\nTo create a package containing a mod:\n\n- make a project in the NTK.\n- give its' application name anything as long as it has .MOD embedded somewhere in it.  EG.  GuitarSlinger.MOD:SIG\n- Add a clView to the project.\n- set the views' viewBounds to all 0's\n- set the views' viewSetupDoneScript as below:\n\nfunc()\nbegin\n\t// attempt to launch the player and tell it to play this file\n\tif isFrame(GetRoot().|modPlayer:RSM|) then\n\tbegin\n\t\tif call kViewIsOpenFunc with (GetRoot().|modPlayer:RSM|) = nil then\n\t\t\tGetRoot().|modPlayer:RSM|:Open();\n\t\tGetRoot().|modPlayer:RSM|:AutoPlay(kAppSymbol, 'aMod);\n\tend else begin\n\t\t:Notify(kNotifyAlert, kAppSymbol,\n\t\t\t\"Can't play MOD file, ModPlayer Application not installed!\");\n\tend;\n\tAddDeferredSend(self, 'Close, []);\nend\n\nIf using WINDOWS NTK:\n  add a slot to the clView called aMod, and put in it:\n  LoadDataFile(\"mods/\"&kAppName,'modFile);\n\nelse, if using MAC NTK:\n  add a slot to the clView called aMod, and put in it:\n\n  OpenResFile(home&kAppName);\n  a := GetResource(\"MODf\", 0, 'modFile);\n  CloseResFile();\n  a;\n\n  Now, move the MOD file into a resource. Using Resorcerer, Open a\n  _copy_ of the MOD, get info on the data fork, and change the resource\n  type to 'MODf', ID 0. Save the copy in the directory with the\n  project.\n\nthat's it -- good luck!\n\n\nThe ModPlayer looks for packages with .MOD somewhere in the kAppName (Application Name)\nand then scans the slots of the root view for a binary object of class 'modFile.\n\nYou can spawn the modplayer and request it to play a song like this:\n\nGetRoot().|ModPlayer:RSM|:AutoPlayWithCallback(theModBinaryObjectOrVBO,nil,nil);\n- you can pass a view and symbol of a functionname in that view to be called when the song\ncompletes if you want (in place of the nil's), such as base,'songDoneFunc where...\nsongDoneFunc(songState) // located in the base view of your app\nbegin\n\tif songState='songDone then\n\tbegin\n\t\t// song just finished!\n\tend;\nend;\n\n\n- When the newton wakes up from an alarm, it will play the last selected song if possible, or else it'll play any random song it can find.  If still no luck (no mods installed), it will play a system beep\nevery five seconds until the app is closed.\n\nVisit www.geocities.com/SiliconValley/Code/5100/\nfor updates and more documentation.\nroger_milne@geocities.com",
+   "chars": 2955
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "modplayer20b1.zip",
+   "size": 22537,
+   "role": "archive",
+   "download": "unna/applications/ModPlayer2.0b1/modplayer20b1.zip"
+  },
+  {
+   "file": "modPlayer-readme.txt",
+   "size": 2966,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/ModPlayer2.0b1/modPlayer-readme.txt"
+  },
+  {
+   "file": "modPlayer.pkg",
+   "size": 45908,
+   "role": "package",
+   "download": "unna/applications/ModPlayer2.0b1/modPlayer.pkg"
+  },
+  {
+   "file": "modplayer20b1.zip/modPlayer-readme.txt",
+   "size": 3050,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "modplayer20b1.zip/modplayerAsm.pkg",
+   "size": 6924,
+   "role": "package",
+   "download": "unpacked/3a4bf6f50976/modplayerAsm.pkg"
+  },
+  {
+   "file": "modplayer20b1.zip/modPlayer.pkg",
+   "size": 45908,
+   "role": "package",
+   "download": "unpacked/bf54caf7d09c/modPlayer.pkg"
+  },
+  {
+   "file": "modplayerAsm.pkg",
+   "size": 6924,
+   "role": "package",
+   "download": "unna/applications/ModPlayer2.0b1/modplayerAsm.pkg"
+  }
+ ],
+ "notPackages": []
+}

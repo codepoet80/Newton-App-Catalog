@@ -1,0 +1,34 @@
+{
+ "id": "drivers-ethernet-atlan",
+ "docs": [
+  {
+   "file": "atlan8-readme.txt",
+   "kind": "text",
+   "text": "This information copied from:\nhttp://www.ff.iij4u.or.jp/~ngc/eng/newted0e.htm\non October 12 2001\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~`\n\nNewton\nEthernet Driver for miscellaneous cards\n\nDescription\n\n11/01/1999\n\nThis software is a driver for miscellaneous Ethernet cards.\nFor target cards, see the following list.\n\nThis software is unsupported because of some reasons.\nBut, I would like to maintain target cards information.\nIf you have tried this driver, please tell me the result whether worked or not worked.\nList of target cards\n\nThis list is not what guarantees working listed cards.\n\nWorked\n* MELCO LPC-T\n* MELCO LPC2-T\n* LONGSHINE LCS-8534TB (recognized as IBM Ethernet I/II)\n* D-Link DE-650\n* D-Link DE-660/660+\n* CORREGA EtherII PCC-T\n* IBM credit card adaptor Ethernet II\n\nNot worked\n\nUnknown\n* Accton EN2212\n* Accton EN2216\n* IO-DATA PCLA/T\n* IO-DATA PCLA/TE\n* CORREGA Ether PCM-T\n* CORREGA Ether PCC-T\n* Logitec LPM-LN20T\n* NEC PC-9801N-J12\n* ELECOM Laneed LD-CDF\n* IBM Ethernet I/II (maybe works)\n\nHistory\n* 05/21/2001\nadded support for DE-660+. Updated distribution file (rev 8)\n* 08/12/2000\nMELCO LPC-T does work. Updated its status to \"Worked\"\n* 07/30/2000\nUpdated distribution file (rev 7)\n* 12/07/1999\nCORREGA EtherII PCC-T does work. Updated its status to \"Worked\"\n* 12/04/1999 3rd.(rev 4)\nfixed a problem that Newt hangs up with DE-650/660\n* 11/12/1999 2nd.\nfixed a problem(rev 3), updated card list\n* 11/01/1999 1st.\nStarted distributing package",
+   "chars": 1475
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "ATLAN7.pkg",
+   "size": 10792,
+   "role": "package",
+   "download": "unna/drivers/ethernet/atlan/ATLAN7.pkg"
+  },
+  {
+   "file": "ATLANv8.pkg",
+   "size": 10872,
+   "role": "package",
+   "download": "unna/drivers/ethernet/atlan/ATLANv8.pkg"
+  },
+  {
+   "file": "atlan8-readme.txt",
+   "size": 1476,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/drivers/ethernet/atlan/atlan8-readme.txt"
+  }
+ ],
+ "notPackages": []
+}

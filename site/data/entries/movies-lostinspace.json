@@ -1,0 +1,28 @@
+{
+ "id": "movies-lostinspace",
+ "docs": [
+  {
+   "file": "lis_read.txt",
+   "kind": "text",
+   "text": "\"LIS\" Newton Movie\nNewton Movie Player © 1997 Lee Moon.  All Rights Reserved.\n\"LIS\" is freeware and may be freely distributed if this README file is included.\nThis is a standalone Newton Movie which shows the video and audio from the new \"Lost In Space\" movie trailer.\nMovie Statistics: Black and White dithered video, audio/video synch, 55 seconds playing time, 1.6MB file size.\nRequirements: This software is for use on Newton MessagePad 2000 series and eMate 300 computers.  Other than the normal means of loading software on the Newton, no additional software is required.\nFeatures: This version of the Newton Movie Player has the following features/improvements over my earlier movies:\n• The application can now be moved around the screen.\n• Video and audio synchronization.  Video playback automatically adjusts to keep in synch with the audio track.  In the past, the video and audio tracks were independent of each other which could lead to the audio finishing before the video track.  With the new video/audio synching routine, the video will sacrifice frames in order to keep up with the audio portion depending on processor speed, available heap, other multitasking applications, etc.\nFun stuff: If you have the storage space, a great demo is to run several of the Newton Movies simultaneously (only one soundtrack will play).  I've run 4 movies at once - the new audio/video synchronization keeps the movie playback optimized (the older Newton Movies can't do this).Thanks for watching!\nLee Moon\nLeeMoon@aol.comhttp://members.aol.com/Lee\nMoon/",
+   "chars": 1555
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "lis.pkg",
+   "size": 2016632,
+   "role": "package",
+   "download": "unna/movies/LostInSpace/lis.pkg"
+  },
+  {
+   "file": "lis_read.txt",
+   "size": 1543,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/movies/LostInSpace/lis_read.txt"
+  }
+ ],
+ "notPackages": []
+}

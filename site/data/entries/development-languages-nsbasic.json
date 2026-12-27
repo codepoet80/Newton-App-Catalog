@@ -1,0 +1,63 @@
+{
+ "id": "development-languages-nsbasic",
+ "docs": [
+  {
+   "file": "NSBasic2.52Demo.zip/NSBDemo/README.txt",
+   "kind": "text",
+   "text": "This NS BASIC Demo version was originally distributed with the book\n\"BASIC for the Newton\", written by John Schettino (ISBN 012623955X).\nIt has been released by George Henne of NSBASIC for evaluation purposes\nonly.  Thanks, George!\n\nThis version will run on all 1.x and 2.0 Newtons.\n\nThis is a LIMITED VERSION.  In particular, the demo version can only\ncreate a single program, DEMO.BAS.  It also cannot create standalone\npackages, and does not include the runtime module or the Visual\nDesigner.\n\nVersion 3.61 (for OS 2.x) includes many more features.  NSBASIC is\nstill available for purchase.  Please visit the NSBASIC website for\ninformation:\n\nhttp://www.nsbasic.com/\n\n-Victor Rehorst, UNNA.org webmaster\nDecember 20, 2002\n\nBEGIN original README:\n---------------------------------------------------------------------\nUpdate for NS BASIC Demo version 2.52a\n\nThis version is the same as the shipping version 2.5 except for the\nlimitations specified in the book. In addition, it is a bit slower\nthan the full 2.5 version. This version of NS BASIC works with all\nNewton devices including the eMate 300 and MessagePad 2000.\n\n\nUpdate for Newton OS 2.0\n\nThe Demo NS BASIC will not work correctly under Newton 2.0 if a\nkeyboard modifing package is installed. One program that does this is\nKeyMan by Stand Alone Software. You must delete or freeze all such\npackages prior to running NS BASIC.\n\nChanges to the Example Programs for Newton OS 2.0\n\nThe Advanced Topics \"Sending the Current Note\" example on page 301-302\nmust be updated to account for changes made to the Notes application.\n\nThe new way to access the current note in the Notepad is\nnotepad := GETROOT().paperroll\nnote := U.notepad.layout.dataCursor:ENTRY()\n\nHere is the Newton 2.0 version of the program:\n\n10 REM NOTEDUMP.TXT\n20 OPEN noteChan,\"Notes\",timestamp\n30 s0Frame := ENV(\"S0\")\n40 origS0Frame = s0Frame\n50 s0Frame.connect := \"\\n\"\n60 ENVIRON s0=s0Frame\n70 ENVIRON io=\"s0\"\n80 notepad := GETROOT().paperroll\n90 note := U.notepad.layout.dataCursor:ENTRY()\n100 PRINT DATENTIME(note.timestamp)\n110 FOR noteText = 0 TO LENGTH(note.data)-1\n120 PRINT note.data[noteText].text\n130 NEXT noteText\n140 PRINT \"\\n\"\n150 ENVIRON io=\"screen\"\n160 ENVIRON s0=origS0Frame\n170 END\n\n\nNote: the line that changed is line 90.",
+   "chars": 2262
+  },
+  {
+   "file": "NSBasic2.52Demo.zip/NSBDemo/NewRead.Mac",
+   "kind": "source",
+   "text": "Update for NS BASIC Demo version 2.52a\n\nThis version is the same as the shipping version 2.5 except for the\nlimitations specified in the book. In addition, it is a bit slower\nthan the full 2.5 version. This version of NS BASIC works with all\nNewton devices including the eMate 300 and MessagePad 2000.\n\n\nUpdate for Newton OS 2.0\n\nThe Demo NS BASIC will not work correctly under Newton 2.0 if a\nkeyboard modifing package is installed. One program that does this is\nKeyMan by Stand Alone Software. You must delete or freeze all such\npackages prior to running NS BASIC.\n\nChanges to the Example Programs for Newton OS 2.0\n\nThe Advanced Topics \"Sending the Current Note\" example on page 301-302\nmust be updated to account for changes made to the Notes application.\n\nThe new way to access the current note in the Notepad is\nnotepad := GETROOT().paperroll\nnote := U.notepad.layout.dataCursor:ENTRY()\n\nHere is the Newton 2.0 version of the program:\n\n10 REM NOTEDUMP.TXT\n20 OPEN noteChan,\"Notes\",timestamp\n30 s0Frame := ENV(\"S0\")\n40 origS0Frame = s0Frame\n50 s0Frame.connect := \"\\n\"\n60 ENVIRON s0=s0Frame\n70 ENVIRON io=\"s0\"\n80 notepad := GETROOT().paperroll\n90 note := U.notepad.layout.dataCursor:ENTRY()\n100 PRINT DATENTIME(note.timestamp)\n110 FOR noteText = 0 TO LENGTH(note.data)-1\n120 PRINT note.data[noteText].text\n130 NEXT noteText\n140 PRINT \"\\n\"\n150 ENVIRON io=\"screen\"\n160 ENVIRON s0=origS0Frame\n170 END\n\n\nNote: the line that changed is line 90.",
+   "chars": 1443
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "NSBasic2.52Demo.zip",
+   "size": 88834,
+   "role": "archive",
+   "download": "unna/development/languages/NSBasic/NSBasic2.52Demo.zip"
+  },
+  {
+   "file": "CodeSamples_book_120.pkg",
+   "size": 103232,
+   "role": "package",
+   "download": "unna/development/languages/NSBasic/CodeSamples_book_120.pkg"
+  },
+  {
+   "file": "CodeSamples_book_2100.pkg",
+   "size": 99200,
+   "role": "package",
+   "download": "unna/development/languages/NSBasic/CodeSamples_book_2100.pkg"
+  },
+  {
+   "file": "CodeSamples_book_univ.pkg",
+   "size": 117100,
+   "role": "package",
+   "download": "unna/development/languages/NSBasic/CodeSamples_book_univ.pkg"
+  },
+  {
+   "file": "NSBasic2.52Demo.zip/NSBDemo/NSBASIC252DEMO.pkg",
+   "size": 205520,
+   "role": "package",
+   "download": "unpacked/82129922155a/NSBASIC252DEMO.pkg"
+  },
+  {
+   "file": "NSBasic2.52Demo.zip/NSBDemo/README.txt",
+   "size": 2338,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "NSBasic2.52Demo.zip/NSBDemo/NewRead.Mac",
+   "size": 1448,
+   "role": "document",
+   "kind": "source"
+  }
+ ],
+ "notPackages": []
+}

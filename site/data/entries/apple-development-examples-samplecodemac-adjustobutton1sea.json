@@ -1,0 +1,72 @@
+{
+ "id": "apple-development-examples-samplecodemac-adjustobutton1sea",
+ "docs": [
+  {
+   "file": "AdjustoButton-1.sea.hqx/AdjustoButton-1/AdjustoButton.README",
+   "kind": "text",
+   "text": "This sample provides two user protos you can use for buttons that conform to\nthe User Interface Guidelines.\n\nThe user protos are:\n\nprotoAdjustoButton - use for a stand alone button\n\nprotoAdjustoClusterButton - user for a cluster of buttons.\n\n...also included is protoResizeApp, a slight extension to protoApp that\nresizes the base view based on the screen size and max sizes.\n\n\nprotoAdjustoButton\n------------------\n\nYou can use this wherever you would use a normal button. At runtime the button\nwill adjust its size based on the text in the button. If you use SetValue\nto change the text slot, the button will resize to the new text.\n\nNote that the size of the button is calculated relative to the top left\nas specified in the viewBounds.\n\nThe relevant slots and methods are:\n\ntext\n\tThe string to appear in the button (Must be provided)\n\nviewBounds\n\tThe size of the button. Only the top and left values are used.\n\tThe viewBounds will be readjusted at viewSetupFormScript time.\n\tYou must provide a viewBounds.\n\ntextSpacer (optional)\n\tThe total space to leave on each side of the text of the button.\n\tThe default is 8 (4 pixels of white space on either side of the text)\n\nbuttonHeight (optional)\n\tThe height of the button. Currently set to 13 as per the User Interface\n\tGuidelines\n\nviewSetupFormScript\n\tDefined by protoAdjustoButton. This will set the viewBounds to the\n\tnew value.   If you override the viewSetupFormScript, make sure you\n\tcall inherited:?viewSetupFormScript to change the size.\n\nviewChangedScript\n\tDefined by protoAdjustoButton to respond to a change in the text slot.\n\tDoes call the inherited value.\n\n\nprotoAdjustoClusterButton\n-------------------------\n\nThis proto is designed to be used inside an enclosing cluster view (a clView\nworks fine). The first button is a cluster must have a viewBounds specified\nfor it (the alternative is to provide a protoAdjustoFirstClusterButton).\n\nThe proto is based on protoAdjustoButton. The slots and methods are the\nsame as for protoAdjustoButton except for:\n\n\nviewBounds\n\tSet by the proto. You should override the viewBounds of the first button\n\tin the cluster. Change the left value to 4.\n\nviewJustify\n\tSet by the proto to sibling justify the buttons.\n\nviewChangedScript\n\tThis also sends a SyncChildren and Dirty to the parent of the\n\tbutton so that all the buttons maintain the same relationship when a\n\tbutton width changes.",
+   "shared": true,
+   "chars": 2384
+  },
+  {
+   "file": "AdjustoButton-1.sea.hqx/AdjustoButton-1/AdjustoButton.text",
+   "kind": "text",
+   "text": "// Text of project AdjustoButton written on 11/20/95 at 5:49 PM\n// Beginning of file protoResizeApp\n\n// Before Script for \"_userproto000\"\n// Copyright, © 1994 Apple Computer. All rights reserved.\n\n\n_userproto000 :=\n    {maxAppWidth: 240,\n     maxAppHeight: 336,\n     viewSetupFormScript:\n       func()\n       begin\n       \tlocal l := getAppParams();\n       \tviewBounds := RelBounds(l.appAreaLeft, l.appAreaTop,\n       \t\tMIN(l.appAreaWidth, maxAppWidth),\n       \t\tMIN(l.appAreaHeight, maxAppHeight)) ;\n       end,\n     _proto: @157\n    };\n\n\nconstant |layout_protoResizeApp| := _userproto000;\n// End of file protoResizeApp\n// Beginning of file protoAdjustoButton\n\n// Before Script for \"_userproto001\"\n// Copyright, © 1994 Apple Computer. All rights reserved.\n\n\n_userproto001 :=\n    {buttonHeight: 13,\n     textSpacer: 8,\n     viewSetupFormScript:\n       func()\n       begin\n       \tviewBounds := RelBounds(viewBounds.left, viewBounds.top,\n       \t\t\t StrFontWidth(text, viewFont) + textSpacer, buttonHeight) ;\n       end,\n     viewChangedScript:\n       func(slot, view)\n       begin\n       \tinherited:?viewChangedScript(slot, view) ;\n       \tif slot = 'text then\n       \t\t:SyncView();\t\t\t// SyncView causes the viewSetupFormScript to be called again,\n       \t\t\t\t\t\t\t\t\t// which sets the size based on the text.\n       end,\n     _proto: @226\n    };\n\n\nconstant |layout_protoAdjustoButton| := _userproto001;\n// End of file protoAdjustoButton\n// Beginning of file protoAdjustoClusterButton\n\n// Before Script for \"_userproto002\"\n// Copyright, © 1994,1995 Apple Computer. All rights reserved.\n\n\n_userproto002 :=\n    {viewBounds: {left: 8, top: 2, right: 0, bottom: 0},\n     viewJustify: 8389638,\n     viewChangedScript:\n       func(slot, view)\n       begin\n       \tinherited:?viewChangedScript(slot, view) ;\n       \tif slot = 'text then\n       \t\tbegin\n       \t\t\t:Parent():SyncChildren();\n       \t\t\t:Parent():Dirty();\n       \t\tend\n       end,\n     _proto: _userproto001\n    };\n\n\nconstant |layout_protoAdjustoClusterButton| := _userproto002;\n// End of file protoAdjustoClusterButton\n// Beginning of file AdjustoButton.t\n\n// Before Script for \"_view000\"\n// Copyright © 1994 Apple Computer, Inc. All rights reserved.\n\n\n_view000 :=\n    {viewBounds: {top: 0, left: 0, right: 240, bottom: 336},\n     title: \"Adjusto Buttons\",\n     _proto: _userproto000\n    };\n\nAdjusto1 :=\n    {viewFlags: 1,\n     viewFormat: 336,\n     viewBounds: {left: 4, top: 32, right: 235, bottom: 127},\n     debug: \"Adjusto1\",\n     viewClass: 74\n    };\nAddStepForm(_view000, Adjusto1);\n\n\n// Before Script for \"theText\"\n// Copyright, © 1994 Apple Computer. All rights reserved.\n\n\ntheText :=\n    {viewBounds: {left: 2, top: 10, right: 229, bottom: 33},\n     label: \"Button String:\",\n     labelCommands:\n       [\"OK\", \"Cancel\", \"Only Three Words\", \"Suggestive Action Title\"],\n     text: \"Some Initial Value\",\n     debug: \"theText\",\n     _proto: @189\n    };\nAddStepForm(Adjusto1, theText);\nStepDeclare(Adjusto1, theText, 'theText);\n\n\ntheButton :=\n    {viewBounds: {left: 7, top: 71, right: 75, bottom: 83},\n     text: \"AdjustoButton\",\n     debug: \"theButton\",\n     _proto: _userproto001\n    };\nAddStepForm(Adjusto1, theButton);\nStepDeclare(Adjusto1, theButton, 'theButton);\n\n\n_view001 :=\n    {viewBounds: {left: 68, top: 40, right: 148, bottom: 52},\n     text: \"Update Button Text\",\n     buttonClickScript:\n       func()\n       begin\n       \tSetValue(theButton, 'text, theText.entryLine.text) ;\n       end,\n     _proto: _userproto001\n    };\nAddStepForm(Adjusto1, _view001);\n\n\n_view002 :=\n    {text: \"Single Adjusto\",\n     viewBounds: {left: 12, top: 26, right: 88, bottom: 36},\n     viewFormat: 1,\n     viewJustify: 8388614,\n     _proto: @218\n    };\nAddStepForm(_view000, _view002);\n\n\nAdjusto2 :=\n    {viewFlags: 1,\n     viewFormat: 336,\n     viewBounds: {left: 5, top: 141, right: 235, bottom: 303},\n     debug: \"Adjusto2\",\n     viewClass: 74\n    };\nAddStepForm(_view000, Adjusto2);\n\n_view003 :=\n    {viewFlags: 33,\n     viewFormat: nil,\n     viewBounds: {left: 0, top: 143, right: 232, bottom: 163},\n     viewClass: 74\n    };\nAddStepForm(Adjusto2, _view003);\n\nButton1 :=\n    {text: \"Button 1\",\n     viewBounds: {left: 4, top: 2, right: 0, bottom: 0},\n     debug: \"Button1\",\n     _proto: _userproto002\n    };\nAddStepForm(_view003, Button1);\nStepDeclare(Adjusto2, Button1, 'Button1);\n\n\nButton2 := {text: \"Button 2\", debug: \"Button2\", _proto: _userproto002};\nAddStepForm(_view003, Button2);\nStepDeclare(Adjusto2, Button2, 'Button2);\n\n\nButton3 := {text: \"Button 3\", debug: \"Button3\", _proto: _userproto002};\nAddStepForm(_view003, Button3);\nStepDeclare(Adjusto2, Button3, 'Button3);\n\n\n// Before Script for \"Text1\"\n// Copyright, © 1994 Apple Computer. All rights reserved.\n\n\nText1 :=\n    {viewBounds: {left: 4, top: 8, right: 228, bottom: 28},\n     label: \"Button 1 String:\",\n     labelCommands:\n       [\"OK\", \"Cancel\", \"Only Three Words\", \"Suggestive Action Title\"],\n     text: \"Button 1\",\n     debug: \"Text1\",\n     _proto: @189\n    };\nAddStepForm(Adjusto2, Text1);\nStepDeclare(Adjusto2, Text1, 'Text1);\n\n\n_view004 :=\n    {viewBounds: {left: 6, top: 34, right: 86, bottom: 46},\n     text: \"Update Text 1\",\n     buttonClickScript:\n       func()\n       begin\n       \tSetValue(Button1, 'text, Text1.entryLine.text) ;\n       end,\n     _proto: _userproto001\n    };\nAddStepForm(Adjusto2, _view004);\n\n\n// Before Script for \"Text2\"\n// Copyright, © 1994 Apple Computer. All rights reserved.\n\n\nText2 :=\n    {viewBounds: {left: 4, top: 52, right: 228, bottom: 72},\n     label: \"Button 2 String:\",\n     labelCommands:\n       [\"OK\", \"Cancel\", \"Only Three Words\", \"Suggestive Action Title\"],\n     text: \"Button 2\",\n     debug: \"Text2\",\n     _proto: @189\n    };\nAddStepForm(Adjusto2, Text2);\nStepDeclare(Adjusto2, Text2, 'Text2);\n\n\n_view005 :=\n    {viewBounds: {left: 6, top: 78, right: 86, bottom: 90},\n     text: \"Update Text 2\",\n     buttonClickScript:\n       func()\n       begin\n       \tSetValue(Button2, 'text, Text2.entryLine.text) ;\n       end,\n     _proto: _userproto001\n    };\nAddStepForm(Adjusto2, _view005);\n\n\n// Before Script for \"Text3\"\n// Copyright, © 1994 Apple Computer. All rights reserved.\n\n\nText3 :=\n    {viewBounds: {left: 4, top: 96, right: 232, bottom: 116},\n     label: \"Button 3 String:\",\n     labelCommands:\n       [\"OK\", \"Cancel\", \"Only Three Words\", \"Suggestive Action Title\"],\n     text: \"Button 3\",\n     debug: \"Text3\",\n     _proto: @189\n    };\nAddStepForm(Adjusto2, Text3);\nStepDeclare(Adjusto2, Text3, 'Text3);\n\n\n_view006 :=\n    {viewBounds: {left: 6, top: 122, right: 86, bottom: 134},\n     text: \"Update Text 3\",\n     buttonClickScript:\n       func()\n       begin\n       \tSetValue(Button3, 'text, Text3.entryLine.text) ;\n       end,\n     _proto: _userproto001\n    };\nAddStepForm(Adjusto2, _view006);\n\n\n_view007 :=\n    {text: \"Adjusto Cluster\",\n     viewBounds: {left: 13, top: 135, right: 104, bottom: 144},\n     viewFormat: 1,\n     viewJustify: 8388614,\n     _proto: @218\n    };\nAddStepForm(_view000, _view007);\n\n\nconstant |layout_AdjustoButton.t| := _view000;\n// End of file AdjustoButton.t",
+   "shared": true,
+   "chars": 7057
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "AdjustoButton-1.sea.hqx",
+   "size": 45098,
+   "role": "archive",
+   "download": "unna/apple/development/Examples/SampleCodeMac/AdjustoButton-1.sea.hqx"
+  },
+  {
+   "file": "AdjustoButton-1.sea.hqx/AdjustoButton-1/AdjustoButton.text",
+   "size": 7085,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "AdjustoButton-1.sea.hqx/AdjustoButton-1/AdjustoButton.t",
+   "size": 7521,
+   "role": "other"
+  },
+  {
+   "file": "AdjustoButton-1.sea.hqx/AdjustoButton-1/protoAdjustoButton",
+   "size": 1148,
+   "role": "other"
+  },
+  {
+   "file": "AdjustoButton-1.sea.hqx/AdjustoButton-1/AdjustoButton.pkg",
+   "size": 10492,
+   "role": "package",
+   "download": "unpacked/31e1ac751b15/AdjustoButton.pkg"
+  },
+  {
+   "file": "AdjustoButton-1.sea.hqx/AdjustoButton-1/AdjustoButton",
+   "size": 1046,
+   "role": "other"
+  },
+  {
+   "file": "AdjustoButton-1.sea.hqx/AdjustoButton-1/protoAdjustoClusterButton",
+   "size": 979,
+   "role": "other"
+  },
+  {
+   "file": "AdjustoButton-1.sea.hqx/AdjustoButton-1/protoResizeApp",
+   "size": 729,
+   "role": "other"
+  },
+  {
+   "file": "AdjustoButton-1.sea.hqx/AdjustoButton-1/AdjustoButton.README",
+   "size": 2396,
+   "role": "document",
+   "kind": "text"
+  }
+ ],
+ "notPackages": []
+}

@@ -1,0 +1,28 @@
+{
+ "id": "drivers-other-socketpagecard",
+ "docs": [
+  {
+   "file": "PageTran/README.txt",
+   "kind": "text",
+   "text": "Paging Transport for Newton 2.0 is shareware, $10.00 USIt can send and receive alpha text messages via the Socket PageCard (pager) and any of a variety of Newton compatible modems, including cellular and landline basedPC Card modems.This is an extension that installs a communications transport which can be usedwith most paging services (SkyTel, MobileComm, etc..) using Telecator AccessProtocol (TAP).  It can also read messages from the Socket CommunicationsPageCard.  Some of the other features include: \t\t1) The ability to poll the pager for new messages.\t\t2) A backdrop application button (in the status bar) for easy access to\nchecking your messages on the pager.\n3) CardFile (Names) lookup.  When a message comes in with just a phone number,\nthe number is matched against phone number combinations found in the Names\nsoup.  If a match is found, useful information from the Names entry is added\nto the message and displayed.\n4) Page sending and receiving.This transport will allow you to send text messages from any application that1) has an Action (Routing) button, and 2) has text as a dataType for routingpurposes (Names, Notes, Dates, etc.. all do).  The most common application to useis Notes.To send a page to someone: write something on the Notepad (make sure the text isrecognized) then tap the Action button, and select \"Page\", etc..To read pages from your Socket PageCard: insert the pager card into the PCMCIA slot,then go to the InBox application from the extras drawer.  Tap the receive buttonand select \"Page\" from the menu.  Or if you've checked the \"Install Notepad accessbutton\" item on the prefs dialog, tap the envelope icon at in the status bar of thebackdrop application.You can modify some of the PageCard settings in the In/OutBox prefs entry for thepaging transport.  Tap the [i] button in the lower left hand corner of theIn/OutBox window, then select \"Page\" from the menu.Mail Shareware fees to:Ron Flax1892 Preston White DriveReston, VA 22091Inquiries to: ron@afsg.apple.com--This document updated 4/10/96",
+   "chars": 2039
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "PageTran/Page.pkg",
+   "size": 126236,
+   "role": "package",
+   "download": "unna/drivers/other/SocketPageCard/PageTran/Page.pkg"
+  },
+  {
+   "file": "PageTran/README.txt",
+   "size": 2061,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/drivers/other/SocketPageCard/PageTran/README.txt"
+  }
+ ],
+ "notPackages": []
+}

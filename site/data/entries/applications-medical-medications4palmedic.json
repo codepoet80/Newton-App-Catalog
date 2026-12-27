@@ -1,0 +1,33 @@
+{
+ "id": "applications-medical-medications4palmedic",
+ "docs": [
+  {
+   "file": "medications.pi.sit.hqx/medications.pi/Read.Me",
+   "kind": "text",
+   "text": "Medications plug-in v 1.1\nfor Palmedic v 2.0\n\nby J Rick Adams and JRAd consulting, Inc.\n\n\nOverview\n========\n\nThe medications plug-in provides the means to enter medication data into a patient record, including medication name, dose, frequency, route, comments, and start and stop dates. The plug-in allows for the printing and/or faxing of scripts based on entered medication data, and provides a means to log medications with which a patient has been treated. A comprehensive database of over 300 drugs is included with the plug-in to allow for rapid entry of commonly used drugs, including available doses and common routes. The database can be edited by the user from within Palmedic using the medication plug-in module.\n\nThe plug-in provides access to drug information by linking to K2 consultant's LexiDrugs 97 seamlessly. Simply tap on the reference icon in the upper right hand corner of the medication module, and LexiDrugs 97 is automatically opened to that medication entry in its database.\n\nRequirements\n============\n\nPalmedic v 2.0f1 or greater (http://jrad.seagull.net)\n\n\nPlug-in Use\n===========\n\nThe Medications plug-in adds its capabilities to Palmedic, overriding the old medication plug-in if necessary. This plug-in must remain on your Newton in order to be used. For further information, please see the full documentation which can be found at <http//:jrad.seagull.net/PlugIns.html>.\n\n\nMedications plug-in Distribution\n==========================\n\nThe following items are distributed in the Medications plug-in package:\n\nMedication.pi.pkg - the plug-in\nRead.Me - The file you are reading\n\nAny redistribution of the package must contain all of the above in the same form in which they were originally distributed.\n\n\nHistory\n=======\n\nv 1.1 (7/30/97)\n\n• improved integration with K2 consultant's LexiDrugs 97\n\nv 1.0\n\n• first public release with the Palmedic 2.0 beta package\n\n\nHow To Contact the Author\n========================\n\nby email:\tjrad@jrad.seagull.net\n\non the WWW:\thttp://jrad.seagull.net\n\nby fax:\t(616) 349-0991\n\n© 1997 JRAd consulting, Inc. All rights reserved. 30 July 1997.",
+   "chars": 2101
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "medications.pi.sit.hqx",
+   "size": 31321,
+   "role": "archive",
+   "download": "unna/applications/medical/Medications4Palmedic/medications.pi.sit.hqx"
+  },
+  {
+   "file": "medications.pi.sit.hqx/medications.pi/Read.Me",
+   "size": 2104,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "medications.pi.sit.hqx/medications.pi/medication.pi.pkg",
+   "size": 47832,
+   "role": "package",
+   "download": "unpacked/f17d94298588/medication.pi.pkg"
+  }
+ ],
+ "notPackages": []
+}

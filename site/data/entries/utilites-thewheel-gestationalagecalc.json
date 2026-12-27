@@ -1,0 +1,28 @@
+{
+ "id": "utilites-thewheel-gestationalagecalc",
+ "docs": [
+  {
+   "file": "READ_ME.txt",
+   "kind": "text",
+   "text": "THE WHEEL\nbyDonald W. Miller, Jr., M.D., FACOGThis is the new version of The Wheel (a gestational age calculator) designed for the 2.0 Newton Operating System. It will not work on any 1.x OS MessagePad. For those of you who used the previous 1.x version, you'll notice that the interface has changed completely and, in my humble opinion, is more intuitive and user-friendly (but only you folks can tell me if that is really the case). This new interface was actually taken from a Java applet that I developed to replace the other clumsy gestational calculators I found on the Internet.\nIf you enter values for the BPD or FL and the numbers disappear, it simply means that the value you entered was outside of the range of accuracy for the corresponding equation and measurement. If you're wondering why I don't have a CRL (crown-rump length) slot, it's because all you have to do is to take the measurement, add 6.5 to it, and you'll have the age in weeks. You don't need a computer to do that!\nBy the way, clicking on any of the inverse labels will display information about each topic.\nAs a disclaimer, no one (especially layperson types) should rely completely on the results obtained with The Wheel since LMPs are unreliable, the gestational ages generated from the BPDs and FLs depend on what equation or table you use, etc., but The Wheel will get you in the ballpark. Professional clinical judgement and experience rules!\nPlease email any comments, questions, bugs, accolades, or suggestions to:\nDr\nMiller@aol.com",
+   "chars": 1520
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "READ_ME.txt",
+   "size": 1518,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/TheWheel-GestationalAgeCalc/READ_ME.txt"
+  },
+  {
+   "file": "WHEEL2.pkg",
+   "size": 21248,
+   "role": "package",
+   "download": "unna/utilites/TheWheel-GestationalAgeCalc/WHEEL2.pkg"
+  }
+ ],
+ "notPackages": []
+}

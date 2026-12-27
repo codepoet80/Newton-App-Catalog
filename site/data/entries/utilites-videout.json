@@ -1,0 +1,46 @@
+{
+ "id": "utilites-videout",
+ "docs": [
+  {
+   "file": "READ_ME_VO",
+   "kind": "text",
+   "text": "VideOut v1.0:\nCopyright © 1994 Physix Inc., All rights reserved.\nby Tom Giannulli M.D., M.S. tcg@heart.med.uth.tmc.edu\n\nEnv: NTK v1.01\n\nPurpose:\nTo feed screen dumps to NTK/MAC for \"pseudo-simulated\" video output.\n\nUse:\n1) Connect inspector, open and size clipboard on MAC screen, set timer to appropriate interval on VideOut.\n2) To hide VidOut screen, press hide.  To terminate screen dumps, re-select VideOut from extras drawer.\n\nComment: Using an interval less than 5 sec is pointless, as the MAC and Newton will not respond to external input.  Needs turbo-charging, contact above for source if interested.",
+   "chars": 609
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "READ_ME_VO",
+   "size": 610,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/Videout/READ_ME_VO"
+  },
+  {
+   "file": "VideOut",
+   "size": 908,
+   "role": "other",
+   "download": "unna/utilites/Videout/VideOut"
+  },
+  {
+   "file": "VideOut.pkg",
+   "size": 4872,
+   "role": "package",
+   "download": "unna/utilites/Videout/VideOut.pkg"
+  },
+  {
+   "file": "icn",
+   "size": 0,
+   "role": "other",
+   "download": "unna/utilites/Videout/icn"
+  },
+  {
+   "file": "timer",
+   "size": 1477,
+   "role": "other",
+   "download": "unna/utilites/Videout/timer"
+  }
+ ],
+ "notPackages": []
+}

@@ -1,0 +1,28 @@
+{
+ "id": "games-towerofhanoi",
+ "docs": [
+  {
+   "file": "hanoi.htm",
+   "kind": "html",
+   "text": "Describe Tower of Hanoi\nIn the classic \"Tower of Hanoi\" game/puzzle, a stack of disks, sorted by size, appears (on the left). You must move these to another stack (on the right) one at a time.\nHowever, you cannot place a larger disk on top of a smaller one, so you must move disks temporarily to another stack.\nKeywords: Tower of Hanoi, puzzle, recursion\nUse Hanoi\nTap i:Help to view this document as an embedded help book\nSelect a Move Method and/or Number of Disks. Tap Start.\nYou or Newton move disks until puzzle is solved, or you tap Stop.\nMove Method\nuser: you move a disk via gesture -- draw a horizontal line between two stacks\njumpRect: Newton moves disks quickly between stacks\nmoveRect: Newton moves disks slowly between stacks\nprintMove: Newton prints disk moves to NTK or Sloup Inspector\nuserCheat: you move a disk via gesture, but can cheat by placing a larger disk on top of a smaller one\nNumber of Disks\nThe maximum number of disks allowed (from 9 to 17) depends on screen size and orientation. The number you choose depends on your patience (and Newton's battery life)\nMoves: total expected moves until solution: 2n-1\nMove: displays the current number of moves\nHanoi Versions\nNewtonScript version of Hanoi first appeared in 1995 as an example for registered Newt users. This version supports Stop by using an iterative algorithm (from Scheme code by Stancu Radu) instead of recursion.\nHanoi created with NewtDevEnv; it's 1.x/2.x compatible. Help book created from HTML by Newt's Cape. http://members.bellatlantic.net/~sweyer/newton/index.htm\nVersion 1.1 (11 Mar 1998)\nDistribute Hanoi\nHanoi is freeware, and may be distributed freely as long as all of the files are included and unmodified.\nHanoi source is available to registered NewtDevEnv users.\n© Copyright 1995-98, S. Weyer. All Rights Reserved Worldwide.\nContact Author\nSteve Weyer\n17 Timber Knoll Drive\nWashington Crossing, PA 18977-1052\nInternet: weyer@kagi.com\nAmerica Online, Compuserve: SteveWeyer\nhttp://members.bellatlantic.net/~sweyer/newton/index.htm",
+   "chars": 2032
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "hanoi.htm",
+   "size": 3188,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/games/TowerOfHanoi/hanoi.htm"
+  },
+  {
+   "file": "hanoi11.pkg",
+   "size": 27808,
+   "role": "package",
+   "download": "unna/games/TowerOfHanoi/hanoi11.pkg"
+  }
+ ],
+ "notPackages": []
+}

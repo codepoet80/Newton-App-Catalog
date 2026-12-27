@@ -1,0 +1,28 @@
+{
+ "id": "utilites-oztel1-1",
+ "docs": [
+  {
+   "file": "READ_ME.txt",
+   "kind": "text",
+   "text": "Hi OzNUGgers and Newt oneers everywhere,This (version 1.1) is the _third_ version of the first OzNUG group programming project - a program to convert current Australian telephone numbers to Austel's new 8 digit numbering scheme.\nYes, all Australian Telephone numbers are changing to 8 (eight, count 'em!) over the next three or four years, with many areas in the major cities of Sydney & Melbourne changing by July 1995! At the same time, many area codes are changing to a much simplified two-digit code (e.g. all of NSW will be 02, all of Victoria 03 etc).Version 1.1 works for ALL numbers (i.e. it will convert any valid Australian number, as long as it is entered with the both area code and number).It now works for numbers with embedded punctuation e.g (02) 954 0037#.Please use, test, criticise, enjoy - but most of all, give us feedbck!\nNote that OzNUG makes no claims about the completeness, accuracy, efficiency or general neatness of the code: initially it was an attempt to see how quickly we could get it to work (2.5hrs+5hrs). In particular, we are just learning how to write Newton code, and the style, design & methods we have used may not be the best or correct way to do things. If you have a better way, please let us know!\nFuture versions will allow \"Find\"-ing a number from the Names Card File & optionally modifying the number in place. There will also be a settable default area code prefix and a popup for choosing other major prefixes. Anyone with an idea of how to make this app \"float\" over the top of the Names app to update entries in place - please contact us!\nAny other ideas, suggestions, user interface criticisms, more efficient algorithms for choosing the 8-digit eqivalents, etc are most welcome. Please email Craig (Craig_Dunn@aapda.com.au) or or Robin (simmo@geko.com.au). The complete NTK Project folder including the source code is available at:ftp://ftp.geko.com.au/pub/newton/OzNUG/OzTel.*If you write some new code, please email Robin & ftp the new code to:ftp://ftp.geko.com.au/pub/newton/submissionsLegal Stuff\n\nOzTel 8 is copyright OzNUG February 1995. OzTel 8 and its source code are \"FreeWare\" and may be freely distributed providing this READ ME! file is included and no charge is made other than fair costs of reproduction. No Warranties are expressed or implied.\nKnown bugs :-)\n\n•\tthe Kangaroo Island (0844 prefix) conversion does not give the correct result\t\tbecause we don't know how it works. Any ideas (Anyone from Kangaroo Island???\t\tAnyone from Austel??? Any kangaroos with Newtons???).Change History\n\nv1.1 - 22/2/95 (Robin Simps on - simmo@geko.com.au)\n•\tAdded parsing of old number input text to remove embedded punctuation•\tChanged protoInput lines to protoStaticText lines where possible•\tChanged assignment statements on results text slots to setValues•\tGeneral cleanup including commenting out debug lines & removing unneccesary slotsv1.0 - January 1995 (Craig Dunn - Craig_Dunn@aapda.com.au)\n•\tFirst \"Real\" version with complete lookup table of conversion codesv0.9 - December 1994 (Craig Dunn - Craig_Dunn@aapda.com.au)\n•\tOriginal test version with only Sydney codes hard coded•\tOriginal design & code by Craig Dunn",
+   "chars": 3179
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "OzTelv11.pkg",
+   "size": 19184,
+   "role": "package",
+   "download": "unna/utilites/OzTel1.1/OzTelv11.pkg"
+  },
+  {
+   "file": "READ_ME.txt",
+   "size": 3196,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/OzTel1.1/READ_ME.txt"
+  }
+ ],
+ "notPackages": []
+}

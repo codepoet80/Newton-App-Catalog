@@ -1,0 +1,48 @@
+{
+ "id": "apple-development-examples-samplecodemac-inkform1sea",
+ "docs": [
+  {
+   "file": "InkForm-1.sea.hqx/InkForm-1/InkForm.text",
+   "kind": "text",
+   "text": "// Text of project InkForm written on 11/20/95 at 5:33 PM\n// Beginning of file InkForm Layout\n\n// Before Script for \"InkForm\"\n// Newton Developer Technical Support Sample Code\n// InkForm, Ink/Text/RichText example\n// by Bob Ebert & J. Christopher Bell\n// Copyright © 1995 by Apple Computer, Inc.  All rights reserved.\n\n// You may incorporate this sample code into your applications without\n// restriction.  This sample code has been provided \"AS IS\" and the\n// responsibility for its operation is 100% yours.  You are not permitted to\n// modify and redistribute the source as \"DTS Sample Code.\" If you are going\n// to re-distribute the source, we require that you make it clear in the\n// source that the code was descended from Apple-provided sample code, but\n// that you've made changes.\n\n\nInkForm :=\n    {title: \"InkForm\",\n     viewBounds: {top: 0, left: 0, right: 240, bottom: 320},\n     viewFormat: 83951953,\n     viewFlags: 549,\n     viewSetupFormScript:\n       func()\n       \tbegin\n       \t\tlocal b := GetAppParams();\n       \t\tconstant kMaxWidth := 240;\n       \t\tconstant kMaxHeight := 336;\n\n       \t\tviewBounds := RelBounds(b.appAreaLeft, b.appAreaTop,\n       \t\t\t\tMin(b.appAreaWidth, kMaxWidth),\n       \t\t\t\tMin(b.appAreaHeight, kMaxHeight) );\n\n       \tend,\n     RecalcSummary:\n       func()\n       \tbegin\n       \t\tlocal a := one:GetRichString();\n       \t\tlocal b := two:GetRichString();\n       \t\tlocal c := three:GetRichString();  // since it is text only, we could just get the text slot\n\n       \t\tlocal theSum;\n\n       \t\t if StrLen(a&b&c) > 0 then\n       \t\t\ttheSum := a && b && c;\n       \t\telse\n       \t\t\ttheSum := \"Write something in the input areas above.\";\n\n       \t\t// This will handle actually change the text AND styles slots\n       \t\t// based on the data in the rich string.\n       \t\tSetValue(sum, 'text, theSum);\n\n       \t\t// this one does the same thing, but forces a single style\n       \t\tSetValue(plainSum, 'text, theSum);\n       \tend,\n     viewSetupDoneScript:\n       func()\n       \tbegin\n       \t\t:RecalcSummary();\n       \tend,\n     RecognizeAll:\n       func()\n       \tbegin\n       \t\t// this seems to expect an integer for the hilite setting instead of true/nil\n       \t\tif one.text then\n       \t\t\tRecognizePara(one, 0, StrLen(one.text), 1, nil);\n\n       \t\tif two.text then\n       \t\t\tRecognizePara(two, 0, StrLen(two.text), 1, nil);\n\n       \t\tif three.text then\n       \t\t\tRecognizePara(three, 0, StrLen(three.text), 1, nil);\n       \tend,\n     declareSelf: 'base,\n     debug: \"InkForm\",\n     viewClass: 74\n    };\n\n_view000 := {_proto: @229};\nAddStepForm(InkForm, _view000);\n\n\nInkOnlyLabel :=\n    {text: \"Ink words only\",\n     viewBounds: {left: 8, top: 24, right: 224, bottom: 40},\n     debug: \"InkOnlyLabel\",\n     _proto: @218\n    };\nAddStepForm(InkForm, InkOnlyLabel);\n\n\none :=\n    {viewBounds: {left: 9, top: 41, right: 215, bottom: 79},\n     viewFlags: 14881,\n     viewFormat: 12625,\n     viewLineSpacing: 35,\n     recConfig:\n       // Ink Only\n       {\n           doInkWordRecognition: true,                     // accept ink words\n           doRawInkRecognition: nil,                       // disallow raw ink\n       };,\n     viewChangedScript:\n       func(slot, view)\n       begin\n       \tif slot = 'text or slot = 'styles then\n       \t\t:RecalcSummary();\n       \tnil;\n       end,\n     debug: \"one\",\n     viewClass: 81\n    };\nAddStepForm(InkForm, one);\nStepDeclare(InkForm, one, 'one);\n\n\nTextOnlyLabel :=\n    {text: \"Text only\",\n     viewBounds: {left: 8, top: 88, right: 200, bottom: 104},\n     debug: \"TextOnlyLabel\",\n     _proto: @218\n    };\nAddStepForm(InkForm, TextOnlyLabel);\n\n\ntwo :=\n    {viewBounds: {left: 9, top: 105, right: 215, bottom: 143},\n     viewFlags: 14881,\n     viewFormat: 12625,\n     viewLineSpacing: 35,\n     viewChangedScript:\n       func(slot, view)\n       begin\n       \tif slot = 'text or slot = 'styles then\n       \t\t:RecalcSummary();\n       \tnil;\n       end,\n     recConfig:\n       // Text Only\n       {\n       \tinputMask: vClickable+vGesturesAllowed+vCharsAllowed,\n       \tdoInkWordRecognition: nil,                      // disallow ink words\n       \tdoRawInkRecognition: nil,                       // disallow raw ink\n       },\n     debug: \"two\",\n     viewClass: 81\n    };\nAddStepForm(InkForm, two);\nStepDeclare(InkForm, two, 'two);\n\n\ninkOrTextLabel :=\n    {text: \"Ink or Text (use the recToggle button!)\",\n     viewBounds: {left: 8, top: 152, right: 210, bottom: 168},\n     debug: \"inkOrTextLabel\",\n     _proto: @218\n    };\nAddStepForm(InkForm, inkOrTextLabel);\n\n\nthree :=\n    {viewBounds: {left: 9, top: 169, right: 215, bottom: 207},\n     viewFlags: 14881,\n     viewFormat: 12625,\n     viewLineSpacing: 35,\n     recConfig:\n       ROM_RCInkOrText\n\n       /*  RCInkOrText corresponds to this:\n       \t{\n               inputMask: nil,\n               buildInputMask: true,                           // force it to use prefs\n               doShapeRecognition: nil,                        // disallow shapes\n               doFormulaRecognition: nil,                      // disallow formulas\n               doInkWordRecognition: true,                     // accept ink words\n               doRawInkRecognition: nil,                       // disallow raw ink\n               };\n       */,\n     viewChangedScript:\n       func(slot, view)\n       begin\n       \tif slot = 'text or slot = 'styles then\n       \t\t:RecalcSummary();\n       \tnil;\n       end,\n     debug: \"three\",\n     viewClass: 81\n    };\nAddStepForm(InkForm, three);\nStepDeclare(InkForm, three, 'three);\n\n\nsum :=\n    {viewBounds: {left: 10, top: 218, right: 218, bottom: 258},\n     viewFormat: 1,\n     viewFlags: 33,\n     recConfig:\n       // this will prevent automatic recognition of ink\n       // when SetValue is called.  (Experiment with different values!)\n       // You can also prevent it by setting vReadOnly, see plainSum for an example.\n\n       ROM_RCInkOrText,\n     viewLineSpacing: 20,\n     debug: \"sum\",\n     viewClass: 81\n    };\nAddStepForm(InkForm, sum);\nStepDeclare(InkForm, sum, 'sum);\n\n\nplainSum :=\n    {viewBounds: {left: 10, top: 258, right: 218, bottom: 298},\n     viewFont: simpleFont10,\n     viewFormat: 1,\n     viewFlags: 35,\n     textFlags:\n       // force the text to be of a single style\n       vFixedTextStyle + vFixedInkTextStyle;,\n     viewLineSpacing: 13,\n     debug: \"plainSum\",\n     viewClass: 81\n    };\nAddStepForm(InkForm, plainSum);\nStepDeclare(InkForm, plainSum, 'plainSum);\n\n\n_view001 := {_proto: @219};\nAddStepForm(InkForm, _view001);\n\n_view002 :=\n    {\n     _recogPopup:\n       // customize the Recognition Popup menu to only include relavant options.\n\n       [\n       \t'recogText,\n       \t'recogInkText,\n       \t'pickseparator,\n       \t'recToggleSettings,\n       ],\n     _proto: @234\n    };\nAddStepForm(_view001, _view002);\n\n\nRecognize :=\n    {\n     buttonClickScript:\n       func()\n       \tbegin\n       \t\t:RecognizeAll();\n       \tend,\n     text: \"Recognize\",\n     viewBounds: {left: 7, top: 0, right: 64, bottom: 13},\n     viewJustify: 8406054,\n     debug: \"Recognize\",\n     _proto: @226\n    };\nAddStepForm(_view001, Recognize);\n\n\nconstant |layout_InkForm Layout| := InkForm;\n// End of file InkForm Layout",
+   "chars": 7157
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "InkForm-1.sea.hqx",
+   "size": 41787,
+   "role": "archive",
+   "download": "unna/apple/development/Examples/SampleCodeMac/InkForm-1.sea.hqx"
+  },
+  {
+   "file": "InkForm-1.sea.hqx/InkForm-1/InkForm.text",
+   "size": 7268,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "InkForm-1.sea.hqx/InkForm-1/InkForm",
+   "size": 424,
+   "role": "other"
+  },
+  {
+   "file": "InkForm-1.sea.hqx/InkForm-1/InkForm.pkg",
+   "size": 7312,
+   "role": "package",
+   "download": "unpacked/e3d82914d864/InkForm.pkg"
+  },
+  {
+   "file": "InkForm-1.sea.hqx/InkForm-1/InkForm Layout",
+   "size": 9760,
+   "role": "other"
+  },
+  {
+   "file": "InkForm-1.sea.hqx/InkForm-1/README.InkForm",
+   "size": 982,
+   "role": "other"
+  }
+ ],
+ "notPackages": []
+}

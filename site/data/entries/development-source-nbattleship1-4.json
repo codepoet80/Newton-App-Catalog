@@ -1,0 +1,93 @@
+{
+ "id": "development-source-nbattleship1-4",
+ "docs": [
+  {
+   "file": "nBattleship 1.4 Code.sit/nBattleship 1.4 Code/Project Data",
+   "kind": "text",
+   "text": "constant kAppTitle := \"nBattleship 1.4\";\nconstant kHelpTitle := \"nBattleship Help\";\n\n\n\t/*********** Game Messages ***********/\n\nconstant kHelp_About := \"Welcome to the classic game of sink or be sunk, nBattleship for\" &&\n\t\t\t\t\t\t\t\t\"the Newton!\\n\\nThe help view provides information concerning\" &&\n\t\t\t\t\t\t\t\t\"nBattleship's features and controls. Simply choose the topic you\" &&\n\t\t\t\t\t\t\t\t\"wish to view from from the popup above.\";\n\nconstant kHelp_Game := \"1. Human-Computer — Three levels of difficulty.\\n\\n\" &\n\t\t\t\t\t\t\t  \"2. Human-Human — Play using one Newton.\\n\\n\" &\n\t\t\t\t\t\t\t  \"3. Human-Human — Play with two Newtons and an infrared connection!\";\n\nconstant kHelp_Deploy := \"1. Rotating ships — Tap on the ship's icon.\\n\\n\" &\n\t\t\t\t\t\t\t\t \"2. Moving ships — Drag the ships's icon around the map.\\n\\n\" &\n\t\t\t\t\t\t\t\t \"Note: nBattleship rotates ships clockwise from the top-left corner.\" &&\n\t\t\t\t\t\t\t\t \"Ships will not rotate if doing so will make them exceed map borders.\";\n\nconstant kHelp_Play := \"1. While playing, if the game view ever becomes distorted, tap\" &&\n\t\t\t\t\t\t\t  \"on the 'Refresh' button to redraw the maps.\\n\" &\n\t\t\t\t\t\t\t  \"2. Uncheck 'Notify when ships are sunk' for added fear and excitement!\\n\" &\n\t\t\t\t\t\t\t  \"3. Adjust the 'Turn Speed' preference for faster or slower play.\\n\";\n\nconstant kHelp_IR := \"1. Make sure one player has 'yes' selected for the 'Go First' preference\" &&\n\t\t\t\t\t\t\t\"and the other has selected 'no.'\\n\" &\n\t\t\t\t\t\t\t\"2. Keep the Newtons under a meter apart (the closer they are, the more reliable\" &&\n\t\t\t\t\t\t\t\"the connection).\\n\"\n\t\t\t\t\t\t\t\"3. Verify that there are no objects blocking the IR ports during play\\n\" &\n\t\t\t\t\t\t\t\"4. Wait until you see the beam icon appear on the status bar before\" &&\n\t\t\t\t\t\t\t\"attacking your opponent.\";\n\n\n\t/*********** Picture Resources ***********/\n\nOpenResFile(home&\"Resources\");\n\tDefConst('kVCarrierPict, GetNamedResource(\"PICT\", \"vCarrier\", 'picture));\n\tDefConst('kHCarrierPict, GetNamedResource(\"PICT\", \"hCarrier\", 'picture));\n\tDefConst('kVBattleshipPict, GetNamedResource(\"PICT\", \"vBattleship\", 'picture));\n\tDefConst('kHBattleshipPict, GetNamedResource(\"PICT\", \"hBattleship\", 'picture));\n\tDefConst('kVCruiserPict, GetNamedResource(\"PICT\", \"vCruiser\", 'picture));\n\tDefConst('kHCruiserPict, GetNamedResource(\"PICT\", \"hCruiser\", 'picture));\n\tDefConst('kVSubmarinePict, GetNamedResource(\"PICT\", \"vSubmarine\", 'picture));\n\tDefConst('kHSubmarinePict, GetNamedResource(\"PICT\", \"hSubmarine\", 'picture));\n\tDefConst('kVDestroyerPict, GetNamedResource(\"PICT\", \"vDestroyer\", 'picture));\n\tDefConst('kHDestroyerPict, GetNamedResource(\"PICT\", \"hDestroyer\", 'picture));\n\n\tDefConst('kHitSound, GetSound11(\"hit\"));\n\tDefConst('kMissSound, GetSound11(\"miss\"));\nCloseResFile();\n\n\n\t/*********** Ship Constants ***********/\n\nconstant kCarrierLen := 5;\nconstant kBattleshipLen := 4;\nconstant kCruiserLen := 3;\nconstant kSubmarineLen := 3;\nconstant kDestroyerLen := 2;\nconstant kTotalShipLens := 17;\n\nconstant kShipHeight := 11;\nconstant kCarrierWidth := 59;\nconstant kBattleshipWidth := 47;\nconstant kCruiserWidth := 35;\nconstant kSubmarineWidth := 35;\nconstant kDestroyerWidth := 23;\n\nconstant kHorizontal := 0;\nconstant kVertical := 1;\n\n\n\t/*********** Application Constants ***********/\n\nDefConst('kPrefsFrame, {tag: kAppString, numPlayers: 1, goFirst: 0, difficulty: 'medium,  type: 0,\n\t\t\t\t\t\t\t\tdisplaySpeed: 1500, notifySinking: true, date: nil,\n\t\t\t\t\t\t\t\tregCode: nil, ownerName: nil, currentPlayer: 'player,\n\t\t\t\t\t\t\t\tmapType: 'deploy, opponentTurn: nil});\n\nDefConst('kDefaultCoordinate, {visible: nil, opponent: nil,\n\t\t\t\t\t\t\t\t\t\t playerVisible: nil, player: nil});\n\nDefConst('kDefaultShips,{\tcarrier: {type: 'carrier, len: kCarrierLen, sunk: nil },\n\t\t\t\t\t\t\t\t\tbattleship:{type: 'battleship, len: kBattleshipLen, sunk: nil },\n\t\t\t\t\t\t\t\t\tcruiser:{type: 'cruiser, len: kCruiserLen, sunk: nil },\n\t\t\t\t\t\t\t\t\tsubmarine:{ type: 'submarine, len: kSubmarineLen, sunk: nil },\n\t\t\t\t\t\t\t\t\tdestroyer:{ type: 'destroyer, len: kDestroyerLen, sunk: nil }});\n\nDefConst('kDefaultAI, {coordArr: nil, found: nil, currCoord: nil,\n\t\t\t\t\t\t\t  reverse: nil, currDir: nil, index: 0});\n\n\n\t/*********** Map Dimension Constants ***********/\n\nconstant kNumSquares := 10;\nconstant kSquareWidth := 12;\nconstant kMapSize := 121;\n\n\t/*********** Picture Constants ***********/\n\nconstant kVCarrier := 0;\nconstant kHCarrier := 1;\nconstant kVBattleship := 2;\nconstant kHBattleship := 3;\nconstant kVCruiser := 4;\nconstant kHCruiser := 5;\nconstant kVSubmarine := 6;\nconstant kHSubmarine := 7;\nconstant kVDestroyer := 8;\nconstant kHDestroyer := 9;\n\n\n\t/*********** Communication Constants ***********/\n\nconstant kMiss := 0;",
+   "chars": 4585
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "nBattleship 1.4 Code.sit",
+   "size": 69372,
+   "role": "archive",
+   "download": "unna/development/source/nBattleship1.4/nBattleship 1.4 Code.sit"
+  },
+  {
+   "file": "nBattleship 1.4 Code.sit/nBattleship 1.4 Code/about.t",
+   "size": 1857,
+   "role": "other"
+  },
+  {
+   "file": "nBattleship 1.4 Code.sit/nBattleship 1.4 Code/main.t",
+   "size": 53931,
+   "role": "other"
+  },
+  {
+   "file": "nBattleship 1.4 Code.sit/nBattleship 1.4 Code/help.t",
+   "size": 2569,
+   "role": "other"
+  },
+  {
+   "file": "nBattleship 1.4 Code.sit/nBattleship 1.4 Code/map.pt",
+   "size": 6535,
+   "role": "other"
+  },
+  {
+   "file": "nBattleship 1.4 Code.sit/nBattleship 1.4 Code/map.t",
+   "size": 4546,
+   "role": "other"
+  },
+  {
+   "file": "nBattleship 1.4 Code.sit/nBattleship 1.4 Code/Battleship.pkg",
+   "size": 63392,
+   "role": "package",
+   "download": "unpacked/5145ffabcc15/Battleship.pkg"
+  },
+  {
+   "file": "nBattleship 1.4 Code.sit/nBattleship 1.4 Code/PT_ship",
+   "size": 5008,
+   "role": "other"
+  },
+  {
+   "file": "nBattleship 1.4 Code.sit/nBattleship 1.4 Code/Resources",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "nBattleship 1.4 Code.sit/nBattleship 1.4 Code/protoInfoButton",
+   "size": 1902,
+   "role": "other"
+  },
+  {
+   "file": "nBattleship 1.4 Code.sit/nBattleship 1.4 Code/Battleship",
+   "size": 2874,
+   "role": "other"
+  },
+  {
+   "file": "nBattleship 1.4 Code.sit/nBattleship 1.4 Code/Project Data",
+   "size": 4647,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "nBattleship 1.4 Code.sit/nBattleship 1.4 Code/protoInfoButton.rsrc",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "nBattleship 1.4 Code.sit/nBattleship 1.4 Code/gameDialog.t",
+   "size": 5835,
+   "role": "other"
+  },
+  {
+   "file": "nBattleship 1.4 Code.sit/nBattleship 1.4 Code/mapView.t",
+   "size": 10998,
+   "role": "other"
+  }
+ ],
+ "notPackages": []
+}

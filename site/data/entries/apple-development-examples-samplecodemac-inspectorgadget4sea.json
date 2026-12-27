@@ -1,0 +1,49 @@
+{
+ "id": "apple-development-examples-samplecodemac-inspectorgadget4sea",
+ "docs": [
+  {
+   "file": "Inspector Gadget-4.sea.hqx/Inspector Gadget-4/Inspect.text",
+   "kind": "text",
+   "text": "// Text of project Inspect written on 11/21/95 at 2:11 PM\n// Beginning of file Inspect.t\n\n// Before Script for \"Gadget\"\n// Copyright © 1993-1995 by Apple Computer, Inc. All Rights Reserved.\n\n\nGadget :=\n    {title: \"Inspector Gadget\",\n     viewBounds: {top: 0, left: 0, right: 240, bottom: 336},\n     viewJustify: 16,\n     viewSetupFormScript:\n       func()\n       begin\n       \tlocal a := GetAppParams();\n       \tself.viewBounds := RelBounds(a.appAreaLeft, a.appAreaTop, a.appAreaWidth, a.appAreaHeight);\n       end,\n     debug: \"Gadget\",\n     _proto: @157\n    };\n\nexprnLabel :=\n    {text: \"Expression:\",\n     viewBounds: {left: 2, top: 18, right: 122, bottom: 34},\n     debug: \"exprnLabel\"\n     ,\n     _proto: @218\n    };\nAddStepForm(Gadget, exprnLabel);\n\n\nexpression :=\n    {viewBounds: {left: 2, top: 34, right: -2, bottom: 112},\n     text: \"self.text\",\n     viewJustify: 48,\n     viewFlags: 158209,\n     debug: \"expression\",\n     _proto: @185\n    };\nAddStepForm(Gadget, expression);\nStepDeclare(Gadget, expression, 'expression);\n\n\ncontext :=\n    {text: \"context\",\n     viewBounds: {left: 10, top: 122, right: 154, bottom: 138},\n     viewFormat: 337,\n     viewFont: simpleFont9,\n     viewJustify: 8388614,\n     debug: \"context\",\n     _proto: @218\n    };\nAddStepForm(Gadget, context);\nStepDeclare(Gadget, context, 'context);\n\n\n_view000 :=\n    {text: \"Eval!\",\n     viewBounds: {left: 180, top: 119, right: 224, bottom: 139},\n     buttonClickScript:\n       func()\n       begin\n       \t// Compile the the string expression and store the\n       \t// code block. Later show  the result.\n           context.inspectorGadget := compile(expression.text);\n           SetValue(result, 'text, context:inspectorGadget());\n       end,\n     _proto: @226\n    };\nAddStepForm(Gadget, _view000);\n\n\n_view001 :=\n    {text: \"Result:\",\n     viewBounds: {left: 2, top: 146, right: 122, bottom: 162},\n     _proto: @218\n    };\nAddStepForm(Gadget, _view001);\n\n\nresult :=\n    {viewFlags: 1,\n     viewFormat: 337,\n     viewLineSpacing: 20,\n     viewFont: ROM_fontSystem9Bold,\n     viewBounds: {left: 4, top: 163, right: -7, bottom: -79},\n     viewJustify: 240,\n     debug: \"result\",\n     viewClass: 81\n    };\nAddStepForm(Gadget, result);\nStepDeclare(Gadget, result, 'result);\n\n\nmathLabel :=\n    {text: \"WallyMath:\",\n     viewBounds: {left: 2, top: 2, right: 122, bottom: 18},\n     viewJustify: 8396928\n     ,\n     debug: \"mathLabel\",\n     _proto: @218\n    };\nAddStepForm(Gadget, mathLabel);\n\n\n// Before Script for \"wallyMath\"\nnil // Copyright © 1993-1995 Apple Computer Inc.  All rights reserved.\n\n\nwallyMath :=\n    {viewFlags: 133649,\n     viewFormat: 337,\n     viewLineSpacing: 16,\n     viewFont: simpleFont12,\n     viewBounds: {left: 3, top: 0, right: 233, bottom: 30},\n     lastText: \"2 + 2 =\",\n     xFunc:\n       func()\n       begin\n         self.text;\n       end,\n     viewChangedScript:\n       func(slot, view)\n       begin\n         if (slot = 'text) then\n           if EndsWith(self.text, \"=\") then\n           begin\n             try\n                 self.xfunc := Compile(SubStr(self.text, 0, StrLen(self.text) - 1));\n\n             onexception |evt.ex| do  //This should actually also catch div 0 but doesn't\n             begin\n                local e;\n                e := CurrentException();\n                Print(\"Error compiling xFunc...\");\n                :SysBeep();\n                self.lastText := Clone(self.text);\n                return;\n             end;\n\n             try\n                SetValue(self, 'text, NumberStr(Clone(self:xfunc())));\n             onexception |evt.ex| do\n             begin\n                local e;\n                e := CurrentException();\n                Print(\"Error calling xFunc...\");\n                :SysBeep();\n             end;\n\n             self.lastText := Clone(self.text);\n          end;\n       end,\n     viewJustify: 8320,\n     debug: \"wallyMath\",\n     viewClass: 81\n    };\nAddStepForm(Gadget, wallyMath);\n\n\nconstant |layout_Inspect.t| := Gadget;\n// End of file Inspect.t",
+   "shared": true,
+   "chars": 4000
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Inspector Gadget-4.sea.hqx",
+   "size": 38741,
+   "role": "archive",
+   "download": "unna/apple/development/Examples/SampleCodeMac/Inspector Gadget-4.sea.hqx"
+  },
+  {
+   "file": "Inspector Gadget-4.sea.hqx/Inspector Gadget-4/Inspect",
+   "size": 436,
+   "role": "other"
+  },
+  {
+   "file": "Inspector Gadget-4.sea.hqx/Inspector Gadget-4/Inspect.text",
+   "size": 4039,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Inspector Gadget-4.sea.hqx/Inspector Gadget-4/README.Inspector Gadget",
+   "size": 1272,
+   "role": "other"
+  },
+  {
+   "file": "Inspector Gadget-4.sea.hqx/Inspector Gadget-4/Inspect.t",
+   "size": 4883,
+   "role": "other"
+  },
+  {
+   "file": "Inspector Gadget-4.sea.hqx/Inspector Gadget-4/Inspect.pkg",
+   "size": 7120,
+   "role": "package",
+   "download": "unpacked/bdc61bd6b690/Inspect.pkg"
+  }
+ ],
+ "notPackages": []
+}

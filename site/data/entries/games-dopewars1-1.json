@@ -1,0 +1,188 @@
+{
+ "id": "games-dopewars1-1",
+ "docs": [
+  {
+   "file": "Readme.txt",
+   "kind": "text",
+   "text": "ReadMe file for DopeWars for NewtonThis program is a port of the extremely popular DopeWars game that was written for the Palm by Matthew Lee (mail to:mattlee@mit.edu, http://pdaguy.com/dopewars/)Description DopeWars is a game in which the objective is to make money through buying and selling illicit narcotics. There are eight types of drugs and six locations. At each location, five to seven drugs will be commodities. At the beginning of the game, you have a small amount of cash, an empty savings account, and a sizable debt to a loan shark. Police officers, money troubles, and market forces make this strategy game a challenge.\n(From the CNET description of the Palm program)\nInstructions: Install the DopeWars package and the RunTime package. You can also install the DopeWars Manual package if you want.\nYou may need to restart your Newt.\nTo play, see the DopeWars Manual.pkg Version History:0.5  10/12/01  First Release0.6  10/19/01  Added random events and saving/borrowing0.7  10/22/01  Coat, Manual, Help0.8  10/24/01  Trades in units. Interest on Bank and on Shark.0.9  10/25/01  Loads previous game on startup; \"New Game\" button1.0  10/26/01  Icon, $ in Millions1.1  10/30/01  Fix several bugs in buy & travel. Update manual.\nTo Do:- Find more intuitive way of making bank and shark transactions- Test on machines other than 2x00- Cops and Guns- High ScoreThis program is being distributed under the GPL. Source code is included.\nIf you like this program, please send $10 to my PayPal account:\nEric Schneckeschneck@mindspring.com\nThanks, and enjoy.",
+   "chars": 1563
+  },
+  {
+   "file": "DopeWars1.1.sit/DopeWars/Readme.txt",
+   "kind": "text",
+   "text": "ReadMe file for DopeWars for Newton\n\nThis program is a port of the extremely popular DopeWars game that was written\nfor the Palm by Matthew Lee (mailto:mattlee@mit.edu, http://pdaguy.com/dopewars/)\n\n\nDescription\nDopeWars is a game in which the objective is to make money through buying and\nselling illicit narcotics. There are eight types of drugs and six locations. At\neach location, five to seven drugs will be commodities. At the beginning of the\ngame, you have a small amount of cash, an empty savings account, and a sizable\ndebt to a loan shark. Police officers, money troubles, and market forces make\nthis strategy game a challenge.\n(From the CNET description of the Palm program)\n\n\nInstructions:\nInstall the DopeWars package and the RunTime package.\nYou can also install the DopeWars Manual package if you want.\nYou may need to restart your Newt.\nTo play, see the DopeWars Manual.pkg\n\n\nVersion History:\n0.5  10/12/01  First Release\n0.6  10/19/01  Added random events and saving/borrowing\n0.7  10/22/01  Coat, Manual, Help\n0.8  10/24/01  Trades in units. Interest on Bank and on Shark.\n0.9  10/25/01  Loads previous game on startup; \"New Game\" button\n1.0  10/26/01  Icon, $ in Millions\n1.1  10/30/01  Fix several bugs in buy & travel. Update manual.\n\nTo Do:\n\n- Find more intuitive way of making bank and shark transactions\n- Test on machines other than 2x00\n- Cops and Guns\n- High Score\n\n\nThis program is being distributed under the GPL. Source code is included.\n\nIf you like this program, please send $10 to my PayPal account:\n\nEric Schneck\neschneck@mindspring.com\n\nThanks, and enjoy.",
+   "chars": 1591
+  },
+  {
+   "file": "source/manual.txt",
+   "kind": "text",
+   "text": "DopeWars version 0.7 by Eric Schneck (eschneck@mindspring.com)\nWeb page: None yet\nDopeWars is a game where the objective is to getrich through buying and selling drugs. There are 8types of drugs and 6 locations; at each location,5 to 7 drugs will be commodities. At the beginning of the game, you have a small amount of cash, an empty savings account, and a sizeable debt to a loan shark. In addition to money troubles, OfficerHardass patrols the streets, hell-bent on taking you down.\nFor additional help,  read the README file that came with this program.\nThis program is distributed free of charge with source code available. However, donations towards future quality software releases are gladly accepted. Please send money ($10 suggested) to myPayPal account to support future development:eschneck@mindspring.com Cheat Codes:  [NOT IMPLEMENTED]To activate cheat codes, use the Cheat menu or enter the yen symbol (o) and then one of the following codes:\nC - get more cash ($10 million) P - no more cops T- get a huge coat (999 slots) D - erase debt to Loan Shark G - get a free gun L - make the gamelast 365 daysNote that if any of these cheats are activated,you will not be able to save a high score for that game.\nBuySellHelp Tap the entries in the prices column(3rd column) to buy drugs. Tap the entries in the quantity column (1st column) to sell drugs. Your cash, debt, savings, and coat pockets are displayed on the right. You have a limited amount of space in your coat, but you may have a chance to buy a bigger coat during the game. Drugs with a price of None are not commodities at this location, and therefore cannot be bought or sold.\nYour remaining time is below the drug table.  When that time reaches 0, the game is over.\nTravelHelp Select a location to go there.  Each new location is a new day, so make the most of each location.  If you do not want to Jet, tapanywhere else on the screen. The Loan Shark and Bank are located in the Bronx.\nShark\nHelp At the Loan Shark, you can repay debt or borrow money.  It is advisable to repay debt as soon as you are able, because the Loan Shark charges 12.5% interest per day.  If you aren'table to pay back the Loan Shark by the end of thegame, his thugs will most likely break your legs.\nYou start off the game with a $5500 debt to the\nLoan Shark. The Loan Shark will only loan you an amount equal to thirty times your current cash or$5500, whichever is greater.  Additionally, you may only take out one loan a day.\nThe Loan Shark is located in the Bronx.\nBank\nHelp At the Bank, you can withdraw or deposit money into a savings account. Money in a savings account accrues 6.25% interest per day. The Bank is located in the Bronx. CopHelp\n[NOT IMPLEMENTED] When you run into the cops, you have two options:\nRun or Fight You can only fight if you have a gun. During the game, you may have the opportunity to buy a gun. If you run, it is unlikely that thecops will catch you; but if they do, they will seize all your drugs and half of your cash. If you fight, you have the chance of killing off thecops, and not be bothered for the rest of thegame. However, if you fight the cops, it is fairly likely that you will be wounded and caught, and you might even be killed.  It's the risk you haveto take if you decide to protect your livelihood.\nThe cops will not chase you if your coat is empty.\nScoreHelp   [NOT IMPLEMENTED] To submit your high scores, go to the DopeWars Hall of Fame at (No site yet). Enter the information from the Verify High Scores dialog boxinto the web form, and you will be placed on the high score list.\nPorted from Palm version 2.2 which was written by\nMatthew Lee, mattlee@mit.edu",
+   "chars": 3664
+  },
+  {
+   "file": "DopeWars1.1.sit/DopeWars/source/manual.txt",
+   "kind": "text",
+   "text": "DopeWars version 0.7 by Eric Schneck\n(eschneck@mindspring.com)\n\nWeb page: None yet\n\nDopeWars is a game where the objective is to get\nrich through buying and selling drugs. There are 8\ntypes of drugs and 6 locations; at each location,\n5 to 7 drugs will be commodities. At the beginning\nof the game, you have a small amount of cash, an\nempty savings account, and a sizeable debt to a\nloan shark. In addition to money troubles, Officer\nHardass patrols the streets, hell-bent on taking\nyou down.\n\nFor additional help,  read the README file that\ncame with this program.\n\nThis program is distributed free of charge with\nsource code available. However, donations towards\nfuture quality software releases are gladly\naccepted. Please send money ($10 suggested) to my\nPayPal account to support future development:\n\neschneck@mindspring.com\n\nCheat Codes:  [NOT IMPLEMENTED]\n\nTo activate cheat codes, use the Cheat menu or\nenter the yen symbol (o) and then one of the\nfollowing codes:\n\nC - get more cash ($10 million) P - no more cops T\n- get a huge coat (999 slots) D - erase debt to\nLoan Shark G - get a free gun L - make the game\nlast 365 days\n\nNote that if any of these cheats are activated,\nyou will not be able to save a high score for that\ngame.\n\n\nBuySellHelp\nTap the entries in the prices column\n(3rd column) to buy drugs. Tap the entries in the\nquantity column (1st column) to sell drugs. Your\ncash, debt, savings, and coat pockets are\ndisplayed on the right. You have a limited amount\nof space in your coat, but you may have a chance\nto buy a bigger coat during the game. Drugs with a\nprice of None are not commodities at this\nlocation, and therefore cannot be bought or sold.\nYour remaining time is below the drug table.  When\nthat time reaches 0, the game is over.\n\n\nTravelHelp\nSelect a location to go there.  Each\nnew location is a new day, so make the most of\neach location.  If you do not want to Jet, tap\nanywhere else on the screen. The Loan Shark and\nBank are located in the Bronx.\n\n\nSharkHelp\nAt the Loan Shark, you can repay debt or\nborrow money.  It is advisable to repay debt as\nsoon as you are able, because the Loan Shark\ncharges 12.5% interest per day.  If you aren't\nable to pay back the Loan Shark by the end of the\ngame, his thugs will most likely break your legs.\nYou start off the game with a $5500 debt to the\nLoan Shark. The Loan Shark will only loan you an\namount equal to thirty times your current cash or\n$5500, whichever is greater.  Additionally, you\nmay only take out one loan a day.\n\nThe Loan Shark is located in the Bronx.\n\n\nBankHelp\nAt the Bank, you can withdraw or deposit\nmoney into a savings account. Money in a savings\naccount accrues 6.25% interest per day. The Bank\nis located in the Bronx.\n\nCopHelp      [NOT IMPLEMENTED]\nWhen you run into the cops, you have two options:\nRun or Fight You can only fight if you have a gun.\n During the game, you may have the opportunity to\nbuy a gun. If you run, it is unlikely that the\ncops will catch you; but if they do, they will\nseize all your drugs and half of your cash. If you\nfight, you have the chance of killing off the\ncops, and not be bothered for the rest of the\ngame. However, if you fight the cops, it is fairly\nlikely that you will be wounded and caught, and\nyou might even be killed.  It's the risk you have\nto take if you decide to protect your livelihood.\nThe cops will not chase you if your coat is empty.\n\n\nScoreHelp   [NOT IMPLEMENTED]\nTo submit your high scores, go to the DopeWars\nHall of Fame at (No site yet). Enter the\ninformation from the Verify High Scores dialog box\ninto the web form, and you will be placed on the\nhigh score list.\n\n\nPorted from Palm version 2.2 which was written by\nMatthew Lee, mattlee@mit.edu",
+   "chars": 3712
+  }
+ ],
+ "images": [
+  {
+   "file": "DopeWars1.1.sit/DopeWars/Screen Shot 1.GIF",
+   "src": "media/9646e627551b/Screen Shot 1.GIF"
+  },
+  {
+   "file": "DopeWars1.1.sit/DopeWars/source/DopeGuy.PCT",
+   "src": "media/d6091a7b7816/DopeGuy.png"
+  },
+  {
+   "file": "Screen Shot 1.GIF",
+   "src": "media/9646e627551b/Screen Shot 1.GIF"
+  },
+  {
+   "file": "source/DopeGuy.PCT",
+   "src": "media/d6091a7b7816/DopeGuy.png"
+  }
+ ],
+ "files": [
+  {
+   "file": "DopeWars1.1.sit",
+   "size": 111714,
+   "role": "archive",
+   "download": "unna/games/DopeWars1.1/DopeWars1.1.sit"
+  },
+  {
+   "file": "DopeWars Manual.pkg",
+   "size": 17792,
+   "role": "package",
+   "download": "unna/games/DopeWars1.1/DopeWars Manual.pkg"
+  },
+  {
+   "file": "DopeWars1.1.sit/DopeWars/Runtime.pkg",
+   "size": 130388,
+   "role": "package",
+   "download": "unpacked/c9754d9657b1/Runtime.pkg"
+  },
+  {
+   "file": "DopeWars1.1.sit/DopeWars/dopewars.pkg",
+   "size": 76836,
+   "role": "package",
+   "download": "unpacked/8c71157134be/dopewars.pkg"
+  },
+  {
+   "file": "DopeWars1.1.sit/DopeWars/DopeWars Manual.pkg",
+   "size": 17792,
+   "role": "package",
+   "download": "unpacked/15185f5c8d6c/DopeWars Manual.pkg"
+  },
+  {
+   "file": "DopeWars1.1.sit/DopeWars/Screen Shot 1.GIF",
+   "size": 7536,
+   "role": "image",
+   "src": "media/9646e627551b/Screen Shot 1.GIF"
+  },
+  {
+   "file": "DopeWars1.1.sit/DopeWars/Readme.txt",
+   "size": 1598,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "DopeWars1.1.sit/DopeWars/source/Icon\r",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "DopeWars1.1.sit/DopeWars/source/dopewars.nsbasic",
+   "size": 16415,
+   "role": "other"
+  },
+  {
+   "file": "DopeWars1.1.sit/DopeWars/source/DopeWars Manual",
+   "size": 11082,
+   "role": "other"
+  },
+  {
+   "file": "DopeWars1.1.sit/DopeWars/source/setdwicon.nsbasic",
+   "size": 173,
+   "role": "other"
+  },
+  {
+   "file": "DopeWars1.1.sit/DopeWars/source/DopeGuy.PCT",
+   "size": 2292,
+   "role": "image",
+   "src": "media/d6091a7b7816/DopeGuy.png"
+  },
+  {
+   "file": "DopeWars1.1.sit/DopeWars/source/manual.txt",
+   "size": 3722,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Readme.txt",
+   "size": 1547,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/games/DopeWars1.1/Readme.txt"
+  },
+  {
+   "file": "Runtime.pkg",
+   "size": 130388,
+   "role": "package",
+   "download": "unna/games/DopeWars1.1/Runtime.pkg"
+  },
+  {
+   "file": "Screen Shot 1.GIF",
+   "size": 7536,
+   "role": "image",
+   "src": "media/9646e627551b/Screen Shot 1.GIF",
+   "download": "unna/games/DopeWars1.1/Screen Shot 1.GIF"
+  },
+  {
+   "file": "dopewars.pkg",
+   "size": 76836,
+   "role": "package",
+   "download": "unna/games/DopeWars1.1/dopewars.pkg"
+  },
+  {
+   "file": "source/DopeGuy.PCT",
+   "size": 2292,
+   "role": "image",
+   "src": "media/d6091a7b7816/DopeGuy.png",
+   "download": "unna/games/DopeWars1.1/source/DopeGuy.PCT"
+  },
+  {
+   "file": "source/DopeWars Manual",
+   "size": 11082,
+   "role": "other",
+   "download": "unna/games/DopeWars1.1/source/DopeWars Manual"
+  },
+  {
+   "file": "source/Icon",
+   "size": 0,
+   "role": "other",
+   "download": "unna/games/DopeWars1.1/source/Icon"
+  },
+  {
+   "file": "source/dopewars.nsbasic",
+   "size": 16415,
+   "role": "other",
+   "download": "unna/games/DopeWars1.1/source/dopewars.nsbasic"
+  },
+  {
+   "file": "source/manual.txt",
+   "size": 3609,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/games/DopeWars1.1/source/manual.txt"
+  },
+  {
+   "file": "source/setdwicon.nsbasic",
+   "size": 173,
+   "role": "other",
+   "download": "unna/games/DopeWars1.1/source/setdwicon.nsbasic"
+  }
+ ],
+ "notPackages": []
+}

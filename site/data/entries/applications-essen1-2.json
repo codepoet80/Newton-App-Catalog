@@ -1,0 +1,109 @@
+{
+ "id": "applications-essen1-2",
+ "docs": [
+  {
+   "file": "Essen-1.2-src.sit/Essen-1.2/Definitions",
+   "kind": "text",
+   "text": "/*\n**      Newton Developer Technical Support Sample Code\n**\n**      WhoOwesWhom, a Stationery Example\n**\n**      by Bob Ebert & Greg Christie, Newton Developer Technical Support\n**\n**      Copyright © 1995 by Apple Computer, Inc.  All rights reserved.\n**\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation is 100% yours.  You are not\n**      permitted to modify and redistribute the source as \"DTS Sample Code.\"\n**      If you are going to re-distribute the source, we require that you\n**      make it clear in the source that the code was descended from\n**      Apple-provided sample code, but that you've made changes.\n*/\n\n//\tApp stuff\nconstant kSuperSymbol := kAppSymbol;\nconstant kDataSymbol := kAppSymbol;\nconstant kAppTitle := \"Essen\";\nconstant kLineHeight := 16;\nconstant kMX2MIMEType := '|text/x-mx2+xml|;\n\nDefConst ('kUnits, {\n\tpinch: [\"pinch\", \"pinches\"],\n\ttsp: [\"tsp\", \"tsp\", \"teaspoon\", \"teaspoons\"],\n\ttbsp: [\"tbsp\", \"tbsp\", \"tablespoon\", \"tablespoons\"],\n\tcup: [\"cup\", \"cups\"],\n\toz: [\"oz\", \"oz\", \"ounce\", \"ounces\"],\n\tml: [\"ml\", \"ml\", \"milliliter\", \"milliliters\", \"millilitre\", \"millilitres\"],\n\tdl: [\"dl\", \"dl\", \"deciliter\", \"deciliters\", \"decilitre\", \"decilitres\"],\n\tl: [\"l\", \"l\", \"liter\", \"liters\", \"litre\", \"litres\"],\n\tg: [\"g\", \"g\", \"gram\", \"grams\", \"gramm\", \"gramme\", \"grammes\"],\n\tkg: [\"kg\", \"kg\", \"kilogram\", \"kilograms\", \"kilogramm\", \"kilogramme\", \"kilogrammes\"],\n});\n\nDeclareUnit ('|NTox:40Hz|, 1, 0, {\n\tparse: 0\n});",
+   "chars": 1574
+  },
+  {
+   "file": "Essen-1.2-src.sit/Essen-1.2/Install & Remove",
+   "kind": "text",
+   "text": "// Copyright ©1995 Apple Computer, Inc.  All rights reserved.\n\nInstallScript := func(partFrame)\n\tbegin\n\t\tlocal theApp := partFrame.theForm;\n\n\t\tpartFrame.removeFrame := theApp:NewtInstallScript(partFrame.theForm);\n\t\tRegAppClasses (kAppSymbol, [kMX2MIMEType, '|text/plain|]);\n\tend;\n\nRemoveScript := func(partFrame)\n\tbegin\n\t\t(partFrame.removeFrame):NewtRemoveScript(removeFrame);\n\t\tUnRegTheseAppClasses (kAppSymbol, [kMX2MIMEType, '|text/plain|]);\n\tend;",
+   "chars": 450
+  },
+  {
+   "file": "Essen-1.2-src.sit/Essen-1.2/Version",
+   "kind": "text",
+   "text": "constant kVersion := \"1.2\"",
+   "chars": 26
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Essen-1.2-src.sit",
+   "size": 25734,
+   "role": "archive",
+   "download": "unna/applications/Essen1.2/Essen-1.2-src.sit"
+  },
+  {
+   "file": "Essen-1.2-src.sit/Essen-1.2/Essen",
+   "size": 2540,
+   "role": "other"
+  },
+  {
+   "file": "Essen-1.2-src.sit/Essen-1.2/baseView",
+   "size": 19230,
+   "role": "other"
+  },
+  {
+   "file": "Essen-1.2-src.sit/Essen-1.2/Essen.pkg",
+   "size": 20612,
+   "role": "package",
+   "download": "unpacked/7f88e2e16248/Essen.pkg"
+  },
+  {
+   "file": "Essen-1.2-src.sit/Essen-1.2/Resources",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "Essen-1.2-src.sit/Essen-1.2/Default Layout",
+   "size": 1882,
+   "role": "other"
+  },
+  {
+   "file": "Essen-1.2-src.sit/Essen-1.2/Version",
+   "size": 26,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Essen-1.2-src.sit/Essen-1.2/Recipe DataDef",
+   "size": 6551,
+   "role": "other"
+  },
+  {
+   "file": "Essen-1.2-src.sit/Essen-1.2/Overview Layout",
+   "size": 3020,
+   "role": "other"
+  },
+  {
+   "file": "Essen-1.2-src.sit/Essen-1.2/Recipe ViewDef",
+   "size": 5474,
+   "role": "other"
+  },
+  {
+   "file": "Essen-1.2-src.sit/Essen-1.2/Definitions",
+   "size": 1577,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Essen-1.2-src.sit/Essen-1.2/Install & Remove",
+   "size": 453,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Essen-1.2-src.sit/Essen-1.2/defaultEntryView",
+   "size": 1037,
+   "role": "other"
+  },
+  {
+   "file": "Essen1.2.pkg",
+   "size": 20612,
+   "role": "package",
+   "download": "unna/applications/Essen1.2/Essen1.2.pkg"
+  },
+  {
+   "file": "NTox-1.6.pkg",
+   "size": 26300,
+   "role": "package",
+   "download": "unna/applications/Essen1.2/NTox-1.6.pkg"
+  }
+ ],
+ "notPackages": []
+}

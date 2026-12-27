@@ -1,0 +1,61 @@
+{
+ "id": "drivers-ata-atasupport1-0rc5",
+ "docs": [
+  {
+   "file": "Known bugs.txt",
+   "kind": "text",
+   "text": "Please see http://www.kallisys.com/newton/ata/ for the latest list of known bugs.As I write this, there are three known bugs:* The eMate sometimes restarts when it's closed with an ATA card in.* Some cards that worked with beta 14 no longer work since RC1.* Some cards don't work (timeouts, -10059 errors, etc.)Additionally, there is probably a bug in the debugging code that prevents me from installing NewtsCape, the Newton hangs without any reason. Please drop me a line if ever the same behavior happens with a release build.Please report to <pguyot@kallisys.net> any other bug that you might experience. Thank you.",
+   "chars": 619
+  },
+  {
+   "file": "Warning.txt",
+   "kind": "text",
+   "text": "ATA Support is still under development.\nNo complex software can be proved correct. This release passes all my tests,but there seems to be bugs left.\nYOU HAVE BEEN WARNED.If you use this software, it's at your own risk.\nAdditionally, 1.0RC5 hasn't been stress-tested yet. It fixes two data corruption bugs found in earlier releases.\nSee the website for news:http://www.kallisys.com/newton/ata/",
+   "chars": 392
+  },
+  {
+   "file": "Documentation.txt",
+   "kind": "text",
+   "text": "Documentation is being rewritten.Demo package is the demo version, limited to 4 MB.Full package is the full version, it requires a registration code.Please see http://www.kallisys.com/newton/ata/ for more details, including how to test cardsand how to register.",
+   "shared": true,
+   "chars": 261
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "ATA Support-1.0RC5-Demo.pkg",
+   "size": 125480,
+   "role": "package",
+   "download": "unna/drivers/ata/ATASupport1.0RC5/ATA Support-1.0RC5-Demo.pkg"
+  },
+  {
+   "file": "ATA Support-1.0RC5-Full.pkg",
+   "size": 130444,
+   "role": "package",
+   "download": "unna/drivers/ata/ATASupport1.0RC5/ATA Support-1.0RC5-Full.pkg"
+  },
+  {
+   "file": "Documentation.txt",
+   "size": 261,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/drivers/ata/ATASupport1.0RC5/Documentation.txt"
+  },
+  {
+   "file": "Known bugs.txt",
+   "size": 619,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/drivers/ata/ATASupport1.0RC5/Known bugs.txt"
+  },
+  {
+   "file": "Warning.txt",
+   "size": 388,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/drivers/ata/ATASupport1.0RC5/Warning.txt"
+  }
+ ],
+ "notPackages": []
+}

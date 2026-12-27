@@ -1,0 +1,28 @@
+{
+ "id": "utilites-notes-enhancements-rollover2-0",
+ "docs": [
+  {
+   "file": "readme.txt",
+   "kind": "text",
+   "text": "RollOver\nversion 2.0\nby Scott Jenson\nJanuary 12, 1997\nRollOver adds a button to CheckLists in the NotePad. When you tap this button,\nyou get a popup menu of utilites to help you manage the list. The most useful\nfeature is \"RollOver\" which splits the current list into two, one of completed\nitems, and another of the unchecked items. It's very handy if you use the\nCheckList as a \"running todo list\" and each day you want to get rid of the things\nyou've done the previous day.\nRollOver is free but all rights are reserved by Scott Jenson.  It can also be\nfreely distributed as long as this read me file is included with the\nRollOver.pkg file.\nIf you use it, please feed the programmer: send him email at scott@jenson.org\nDon't worry, bugs and comments accepted equally.\nKnown bug:  Load RollOver into internal memory, not onto a card.  If you put it\non a card, and try to eject the card, it will give you the \"grip of death\".  I\nkept the app small (5k) so keeping it internal shouldn't be a problem.\n\nVersion 2.0\n===========\nTurns the button into a popup of meny new features.  You can expand/collapse\nall items, delete all checked items, in addition to the original \"rollover\"\nfeature.\n\nRollOver only works on Newton 2.0 or later.\nall rights are reserved by Scott Jenson.",
+   "chars": 1271
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "RollOver.pkg",
+   "size": 10064,
+   "role": "package",
+   "download": "unna/utilites/notes_enhancements/RollOver2.0/RollOver.pkg"
+  },
+  {
+   "file": "readme.txt",
+   "size": 1273,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/notes_enhancements/RollOver2.0/readme.txt"
+  }
+ ],
+ "notPackages": []
+}

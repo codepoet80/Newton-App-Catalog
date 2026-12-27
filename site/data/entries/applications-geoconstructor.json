@@ -1,0 +1,28 @@
+{
+ "id": "applications-geoconstructor",
+ "docs": [
+  {
+   "file": "geocnstr.htm",
+   "kind": "html",
+   "text": "Describe Geometry Construction Set\nIn GeoCnstr, you draw:\n\t•\tline segments\n\t•\trectangles\n\t•\tsquares\n\t•\ttriangles\n\t•\tcircles\nThen, view information, e.g., perimeter, area, or perform operations, e.g., inscribe circle, bisect side.\nKeywords: education, learning, geometry, construction\nUse GeoCnstr\nTap i:Help to view this document as an embedded help book\nDraw a line segment, rectangle, square, triangle, circle.\nSelect an \"interesting point\" (small square), e.g., vertex, midpoint, to popup information about an object and perform operations, which add \"annotations\".\nSelect/(tag)drag to (copy)move/reshape an object. Scrub to erase: annotations (2.x: if any), then object.\nShapes\nLineSeg\nA LineSeg displays its midpoint and two endpoints.\n\t•\tendpoint: coordinates\n\t•\tmidpoint: coordinates, Length, Slope, Bisect Line command\nNote: currently, y coordinates increase from top to bottom.\nRectangle\nA Rectangle displays:\n\t•\tcorner: Perimeter\n\t•\ttop: Width\n\t•\tside: Height\n\t•\tcenter: Area\nSquare\nA Square is basically a rectangle with equal sides, with several additional items:\n\t•\tcorner: Perimeter; Size\n\t•\tcenter:\n\t◦\tArea\n\t◦\tInscribe Circle: square's size is diameter\n\t◦\tCircumscribe Circle: square's hypoteneuse is diameter\nCircle\nA Circle displays its center:\n\t•\tcoordinates; Area\n\t•\tInscribe, Circumscribe Triangle\n\t•\tInscribe, Circumscribe Square\n\t•\tInscribe, Circumscribe Hexagon\nand a point on the circle:\n\t•\tRadius; Circumference\n\t•\tTangent: line perpendicular to the diameter\nTriangle\nVertex\nA Triangle displays many points. For best results, try to make it large and/or non-symmetric. A vertex displays:\n\t•\tcoordinates\n\t•\tangle°\n\t•\tBisect (Angle): line segment passes through \"InCenter\"\n\t•\tMedian: line segment from vertex to midpoint, passing through \"Centroid\"\n\t•\tAltitude: line through vertex perpendicular to opposite side, passing through \"OrthoCenter\"\nSide\nA side displays its midpoint:\n\t•\tcoordinates\n\t•\tLength\n\t•\tBisect Side: line perpendicular to side, passing through \"CircumCenter\"\nCenter\nA triangle has several \"centers\":\n\t•\tOrthocenter: intersection of altitudes (perpendiculars through vertices)\n\t•\tIncenter: intersection of angle (vertex) bisectors; the center of an \"Incircle\", which fits inside the triangle\n\t•\tCentroid: intersection of medians (lines between vertices and side midpoints)\n\t•\tCircumCenter: intersection of side bisectors; the center of a \"Circumcircle\", which passes thru triangle vertices\nExample\nDraw a large, asymmetric triangle.\nSelect midpoint of each side and bisect; intersection is circumcenter; select circumcenter to draw a circumcircle. Scrub triangle once to erase annotations.\nBisect each angle, draw incircle.\nAdd Medians from each vertex; intersection is centroid.\nAdd Altitudes from each vertex; intersection is orthocenter.\nGeoCnstr Versions\nNewtonScript version of GeoCnstr is based on Smalltalk code for learning environments I wrote in the mid-'1970s .\nGeoCnstr created with NewtDevEnv; it's 1.x/2.x compatible. Help book created from HTML by Newt's Cape. http://members.bellatlantic.net/~sweyer/newton/index.htm\nVersion 1.0 (11 Mar 1998)\nFuture: I may add other operations, objects (trapezoids, ellipses). Implement as stationery?\nDistribute GeoCnstr\nGeoCnstr is freeware, and may be distributed freely as long as all of the files are included and unmodified.\nI may make GeoCnstr source available to registered NewtDevEnv users.\n© Copyright 1997-98, S. Weyer. All Rights Reserved Worldwide.\nContact Author\nSteve Weyer\n17 Timber Knoll Drive\nWashington Crossing, PA 18977-1052\nInternet: weyer@kagi.com\nAmerica Online, Compuserve: SteveWeyer\nhttp://members.bellatlantic.net/~sweyer/newton/index.htm",
+   "chars": 3658
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "geocns10.pkg",
+   "size": 54024,
+   "role": "package",
+   "download": "unna/applications/GeoConstructor/geocns10.pkg"
+  },
+  {
+   "file": "geocnstr.htm",
+   "size": 5452,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/GeoConstructor/geocnstr.htm"
+  }
+ ],
+ "notPackages": []
+}

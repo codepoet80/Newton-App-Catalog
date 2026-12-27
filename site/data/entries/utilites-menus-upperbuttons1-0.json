@@ -1,0 +1,34 @@
+{
+ "id": "utilites-menus-upperbuttons1-0",
+ "docs": [
+  {
+   "file": "UpButtonReadMe.txt",
+   "kind": "text",
+   "text": "Upper Buttons 1.0 Read Me\n\n Shareware: $5\n\nThanks for trying Upper Buttons. This is an app similar in concept to Jesse Devine's StatusBar Buttons (a must have in itself) with a few twistsadded. First off, due to the fact the status bar is getting prettycrowded due to apps like StatusBar Buttons and other apps that tuck a buttondown there, there's not a whole lot of room for new buttons, so I placed themin the folder bar at the top of the note pad. This also means they're smaller,and more can be placed up there (subject to the constraints of the currentfolder label.)\tThe other major difference is that the buttons are configurable, using theseparate app UBConfig. You can add or remove buttons, and change the contentand icons of those you've created. If a button has only one content item, thenno list is popped up, and the content is directly pasted after the insertionpoint. If there are multiple items, then after tapping one, it is pasted after the insertion point. Note that nothing will happen if there is no insertion point (it doesn't have to be blinking, but you must have either entered text into the note or tapped where you want the new text to go.)\tThe buttons are configured using UBConfig, which only needs to be on thenewton (taking up valuable heap and extra drawer space) when you want to change them. Otherwise, it can be removed or archived. It's operation is pretty straightforward: tap on the picker at the top to select one of yourbuttons, or \"New Button\" to create a new button. To assign an icon, tap on the\"Set Icon\" button, and a list of icons will pop up. Tapping \"Delete Button\"will remove the button from your Newton.Tapping \"New Item\" will let you add a content item to the button. You can dragtext in from the clipboard, but no graphics (yet.) Tapping on an item in the listand then tapping \"Remove Item\" will remove that item from the button.\tThis is the first version, and when I resume school in september I plan to enhance it with other features (such as more than 25 items per menu and graphicentries.) It's $5 shareware, and registered owners will receive free upgrades until at _least_version 2.0. It's cost will go up to $10 after the next revision.\tPlease send all bug reports, comments, and suggestions to:\tBen Gottlieb\ngottlb@rpi.edu\t\t\t<\n\n preferred\t708 Forest Ave.\ngottlb@eWorld.com\tEvanston, IL\t60202Thanks a lot,\t\tBen\t\tps.\tIf you liked this, but aren't quite happy with one little feature, let me know, and I'll try and fix it for you. If you need a custom newton application, send me your request and I'll see what I can do.pps.\tHere's a list of other stuff I've done, in case your interested:\t\t\tResistor Calc\nfreeware\t\t\tError Book\nfreeware\t\t\tNotePopper\nshareware $5\t\t\tIcon Editor\nfreeware (v1.0)\n/shareware (v2.0) $10\t\tAnd, coming soon (hopefully...)\nName Selector (a names enhancement)\t\tfreeware\t\t\tComic Collector (database for tracking your favorite titles)\t\t\tNewton Adventure Engine (Roleplaying/Hack-n-slash for the Newton)",
+   "chars": 2982
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "UBConfig.pkg",
+   "size": 21888,
+   "role": "package",
+   "download": "unna/utilites/menus/UpperButtons1.0/UBConfig.pkg"
+  },
+  {
+   "file": "UpButtonReadMe.txt",
+   "size": 3083,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/menus/UpperButtons1.0/UpButtonReadMe.txt"
+  },
+  {
+   "file": "Upper Buttons.pkg",
+   "size": 5880,
+   "role": "package",
+   "download": "unna/utilites/menus/UpperButtons1.0/Upper Buttons.pkg"
+  }
+ ],
+ "notPackages": []
+}

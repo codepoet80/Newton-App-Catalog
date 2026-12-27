@@ -1,0 +1,226 @@
+{
+ "id": "applications-formula",
+ "docs": [
+  {
+   "file": "readme.txt",
+   "kind": "text",
+   "text": "Formula Package & Source Code Release 0.8© 1997-1998 Sine of the Times Developed by As hish MishraExtended  by Robert Lee\n\nLISCENCE AGREEMENTSine of the Times liscences you unlimited use of the included packages and source code free of cost, as long as you do not develop any form of commercial applications from this source material, and retail or distribute them for any form of income.\nSine of the Times releases this package and all associated source code \"as is\",and takes no responsibility in use or misuse.  In addition, we have no obligation to provide support for working with the source code or the package.\nIn any package released that is developed from Sine of the Times source code,you must also provide credit to Sine of the Times within your source code and visible in your application to users.\nThis README file must be included with any distribution of the package you provide.\n\nFormula is a prototype entry system for common mathematical symbols such as integrals, summations, etc.\nIt does NOT recognize handwritten symbols.  It takes text and converts what it can to symbols, and the rest is left as text.\nFormula comes with three packages for your Newton.  One is a stand-alone package(Formula), the other is an extension for Notes (Formula Stationery), and the last,an extension for Newton Works.\nThey are all small (<25 kb) - so you can install them without any major space requirements Formula will run on 2.0 and 2.1 Newtons - however the \"Copy Image\" feature only works on MP 2x00s.The stand-alone package offers two ways to create formulas - the standard input method of text, or with a symbol palette from which you can drag symbols to the formula view.  The text entry at the bottom of the package is converted real-time to the formula.  It is bi-directional.  If you drag a symbol onto the formula from the palette, the text updates accordingly to show you the equation. Using the stationery is simple.  Simple create a Formula in Notes or in Works under the New button.  Write out a formula in text, hilite and drag the text onto the formula view, and a formula will be produced.  With the stationery, you can create dynamic formulas which can be saved and readjusted in size in Newton Notes.\nThe following buttons are in the packages:\nCopy Image:  Copies the graphical formula to the Clipboard.  Once it is on theclipboard, you can copy the formula into any note, works document, or any package which accepts graphical input (including Dates, and Names).  However, this feature only works on MP 2x00s.  Images do print and fax fine in Notes and Works.\nClear:  Clears the formula\nInfo:  Provides information on the package Please note this is a freeware package, so Sine of the Times provides no customer support on using this package.  We value your opinion however, and if you have any comments, criticism, or questions, we would like to hear them.\nPlease direct email to ash@sineware.com.",
+   "chars": 2921
+  },
+  {
+   "file": "index.txt",
+   "kind": "text",
+   "text": "<HTML>\n<HEAD>\n  <META NAME=\"GENERATOR\" CONTENT=\"Adobe PageMill 2.0 Mac\">\n  <META HTTP-EQUIV=\"content-type\" CONTENT=\"text/html;charset=iso-8859-1\">\n  <TITLE>Formula</TITLE>\n</HEAD>\n<BODY TEXT=\"#f5deb3\" BGCOLOR=\"#191970\" LINK=\"#ff6347\" VLINK=\"#b22222\" ALINK=\n\"#ffff00\" BACKGROUND=\"../images/bluebig.gif\">\n\n<P ALIGN=CENTER>&nbsp;</P>\n\n<P><TABLE BORDER=\"0\" CELLSPACING=\"0\" CELLPADDING=\"0\" COLS=\"1\" WIDTH=\"100%\"\nBGCOLOR=\"Black\">\n<TR>\n<TD BGCOLOR=\"#000000\"><P ALIGN=CENTER><B><FONT COLOR=\"#191970\" SIZE=+3>The Power of Visual Mathematics</FONT></B><FONT\n COLOR=\"#191970\"> </FONT></TD></TR>\n</TABLE>\n</P>\n\n<P ALIGN=CENTER>&nbsp;</P>\n\n<P ALIGN=CENTER><B><FONT COLOR=\"#FF8C00\" SIZE=+4>Formula</FONT></B></P>\n\n<P ALIGN=CENTER><B><FONT COLOR=\"#FF6347\" SIZE=+1>Mathematic Expressions</FONT></B></P>\n\n<P ALIGN=CENTER><TABLE BORDER=\"0\" WIDTH=\"90%\" CELLSPACING=\"2\" CELLPADDING=\n\"0\">\n<TR BGCOLOR=\"#DF2072\">\n<TD ALIGN=\"CENTER\" BGCOLOR=\"#000000\"><B><FONT COLOR=\"#191970\" SIZE=+2>Create Formulas on your Newton!</FONT></B></TD></TR>\n</TABLE>\n</P>\n\n<P>&nbsp;</P>\n\n<UL>\n  <P ALIGN=CENTER><B><FONT COLOR=\"#FF6347\" SIZE=+1>Finally, a Newton Equation\n  Entry system is available!</FONT></B>\n  <P>Formula is a set of packages which allows you to create basic equations\n  using text or a drag-n-drop palette of symbols.&nbsp;The results are graphically\n  formatted equations, that can be used in Notes, Works, or any document\n  that allows graphic input.\n  <P>&nbsp;\n</UL>\n\n<P ALIGN=CENTER><TABLE BORDER=\"0\" WIDTH=\"90%\" CELLSPACING=\"2\" CELLPADDING=\n\"0\">\n<TR BGCOLOR=\"#DF2072\">\n<TD ALIGN=\"CENTER\" BGCOLOR=\"#000000\"><B><FONT COLOR=\"#191970\" SIZE=+2>Graphic Symbols!</FONT></B></TD></TR>\n</TABLE>\n</P>\n\n<UL>\n  <P><FONT COLOR=\"#FF6347\"><IMG SRC=\"Formula.gif\" HEIGHT=\"241\" WIDTH=\"298\"\n  ALIGN=\"RIGHT\" NATURALSIZEFLAG=\"0\">Supported Symbols</FONT>\n  <UL>\n    <LI><B><FONT COLOR=\"#F5DEB3\">integrals</FONT></B><FONT COLOR=\"#F5DEB3\">\n    (with limits) </FONT>\n    <LI><B><FONT COLOR=\"#F5DEB3\">summation</FONT></B><FONT COLOR=\"#F5DEB3\">\n    (with boundaries) </FONT>\n    <LI><B><FONT COLOR=\"#F5DEB3\">products</FONT></B><FONT COLOR=\"#F5DEB3\">\n    (with boundaries) </FONT>\n    <LI><B><FONT COLOR=\"#F5DEB3\">limit symbol</FONT></B><FONT COLOR=\"#F5DEB3\">\n    </FONT>\n    <LI><B><FONT COLOR=\"#F5DEB3\">superscripts</FONT></B><FONT COLOR=\"#F5DEB3\">\n    </FONT>\n    <LI><B><FONT COLOR=\"#F5DEB3\">subscripts</FONT></B><FONT COLOR=\"#F5DEB3\">\n    </FONT>\n    <LI><B><FONT COLOR=\"#F5DEB3\">fractions</FONT></B><FONT COLOR=\"#F5DEB3\">\n    </FONT>\n    <LI><B><FONT COLOR=\"#F5DEB3\">dot</FONT></B><FONT COLOR=\"#F5DEB3\"> (for\n    multiplication) </FONT>\n    <LI><B><FONT COLOR=\"#F5DEB3\">pi</FONT></B><FONT COLOR=\"#F5DEB3\"> </FONT>\n    <LI><B><FONT COLOR=\"#F5DEB3\">any other text</FONT></B><FONT COLOR=\"#F5DEB3\">\n    </FONT>\n    <LI><B><FONT COLOR=\"#F5DEB3\">vertical bars</FONT></B><FONT COLOR=\"#F5DEB3\">\n    </FONT>\n  </UL>\n</UL>\n\n<P>&nbsp;</P>\n\n<P ALIGN=CENTER><TABLE BORDER=\"0\" WIDTH=\"90%\" CELLSPACING=\"2\" CELLPADDING=\n\"0\">\n<TR BGCOLOR=\"#DF2072\">\n<TD ALIGN=\"CENTER\" BGCOLOR=\"#000000\"><B><FONT COLOR=\"#191970\" SIZE=+2>Text Input or Drag-n-Drop</FONT></B></TD></TR>\n</TABLE>\n</P>\n\n<P>&nbsp;</P>\n\n<UL>\n  <P><IMG SRC=\"/images/formnotes.gif\" HEIGHT=\"167\" WIDTH=\"436\" ALIGN=\"LEFT\"\n  NATURALSIZEFLAG=\"0\">Formula works by taking text and parsing it to create\n  the formulated expression.&nbsp; For example, the sentence &quot;integrate(a,b)\n  x^2 dx&quot; is converted by Formula into the graphical expression.&nbsp;\n  Although Formula still does not provide hand-written recognition of symbols,\n  this text-entry method is quite flexible and powerful.&nbsp; It supports\n  integrals, summations, superscripts (for exponents), subscripts, and various\n  other symbols.\n  <P>In addition, Formula also offers a palette.&nbsp; The palette display\n  an example of all symbols which you can drag-n-drop onto the Formula view.&nbsp;\n  It is useful for rapid prototyping of equations, because it can generate\n  the basic pattern for the equation.&nbsp; Changing the equation to match\n  yours is simpler, because now all you have to do is change the parameters\n  for each component of the equation.\n</UL>\n\n<P>&nbsp;</P>\n\n<P ALIGN=CENTER><TABLE BORDER=\"0\" WIDTH=\"90%\" CELLSPACING=\"2\" CELLPADDING=\n\"0\">\n<TR BGCOLOR=\"#DF2072\">\n<TD ALIGN=\"CENTER\" BGCOLOR=\"#000000\"><B><FONT COLOR=\"#191970\" SIZE=+2>Works &amp; Notes Packages</FONT></B></TD></TR>\n</TABLE>\n</P>\n\n<P>&nbsp;</P>\n\n<UL>\n  <P>Formula comes with two packages - one is for Newton Works and the other\n  for Notes\n  <P>Both feature:\n  <UL>\n    <LI>a formula view\n    <LI>equations saved in Notes automatically\n    <LI>formulas resizing\n    <LI>formulas copying to the clipboard\n  </UL>\n</UL>\n\n<P>&nbsp;</P>\n\n<P ALIGN=CENTER><TABLE BORDER=\"0\" WIDTH=\"90%\" CELLSPACING=\"2\" CELLPADDING=\n\"0\">\n<TR BGCOLOR=\"#DF2072\">\n<TD ALIGN=\"CENTER\" BGCOLOR=\"#000000\"><B><FONT COLOR=\"#191970\" SIZE=+2>Paste the Formula Anywhere!</FONT></B></TD></TR>\n</TABLE>\n</P>\n\n<P>&nbsp;</P>\n\n<UL>\n  <P><IMG SRC=\"/images/IMPORT.GIF\" HEIGHT=\"322\" WIDTH=\"290\" ALIGN=\"RIGHT\"\n  NATURALSIZEFLAG=\"0\">Formula allows you to take the generated formula and\n  copy it to the Newton's Clipboard.&nbsp; Once it's on the Newton Clipboard,\n  you can place the Formula virtually anywhere - including other Notes or\n  Works documents.\n  <P>For the first time ever, you can actually include formatted equations\n  in documents for printing, faxing, email, and even beaming.&nbsp; Equations\n  will even correctly export as images through NCU to desktop word-processors.\n  <P><B>Note: This feature works only on 2.1 ROMs and higher.</B> <BR>\n  <BR CLEAR=\"BOTH\"><BR>\n\n</UL>\n\n<P ALIGN=CENTER><TABLE BORDER=\"0\" WIDTH=\"90%\" CELLSPACING=\"2\" CELLPADDING=\n\"0\">\n<TR BGCOLOR=\"#DF2072\">\n<TD ALIGN=\"CENTER\" BGCOLOR=\"#000000\"><B><FONT COLOR=\"#191970\" SIZE=+2>The beta package</FONT></B></TD></TR>\n</TABLE>\n</P>\n\n<P>&nbsp;</P>\n\n<UL>\n  <P>Formula is in a prototyping stage at the moment.&nbsp; While progress\n  has been made on the interface, and basic symbols, Formula is <B>not </B>a\n  complete product.&nbsp; Major parts of the package have not been written\n  - such as multi-level embedding of symbols (Formula supports only 2 levels).&nbsp;\n  <P>If you have simple comments, questions, or criticism, please send us\n  <A HREF=\"mailto:ash@sineware.com\">email</A>.&nbsp; Sine of the Times unfortunately\n  does not have the capacity to provide more than basic customer support\n  for this package. <BR>\n\n  <P><TT><FONT SIZE=+2>Read the <A HREF=\"http://www.sineware.com/products/Formula/notes.html\">notes</A>\n  first!</FONT></TT> <BR>\n  <TT><FONT SIZE=+2>Download the </FONT></TT><A HREF=\"formula.hqx\"><FONT\n   SIZE=+2>Formula &amp; Source Code</FONT> </A><BR>\n  <BR>\n\n  <P ALIGN=CENTER><IMG SRC=\"sinelogo.gif\" HEIGHT=\"46\" WIDTH=\"218\" NATURALSIZEFLAG=\n  \"0\" ALIGN=\"BOTTOM\">\n  <P ALIGN=CENTER><B><I>The leading Edge on the Newton Wave</I></B>\n  <P ALIGN=CENTER>&nbsp;\n  <P ALIGN=CENTER>Copyright 1997 Sine of the Times\n</UL>\n</BODY>\n</HTML>",
+   "chars": 6949
+  },
+  {
+   "file": "common_f/definiti.txt",
+   "kind": "text",
+   "text": "//\tCopyright ©1997 Sine of the Times//\tApp stuffconstant kSymbolSignature := kappsymbol;constant kVersion := 1;constant kSymbolClass := '|view.Symbol:SofT| ;constant kDropTypesArray := '[picture, text];constant kSuperSymbol := 'notes;\t\t// paperRoll's SuperSymbolconstant kDataSymbol := kappSymbol;\t\t// our dataDef SymbolDefConst('kFrameFormat, \t{\t_proto: protoFrameFormat,\t\tsymbol: '|FormulaFrameFormat|, \t\ttitle: \"Custom\",\t\t}\t);",
+   "chars": 429
+  },
+  {
+   "file": "common_f/install&.txt",
+   "kind": "text",
+   "text": "// Copyright ©1995 Apple Computer, Inc.  All rights reserved.InstallScript := func(partFrame)\tbegin\t\tlocal theApp := partFrame.theForm;\npartFrame.removeFrame := theApp:NewtInstallScript(partFrame.theForm);\tend;RemoveScript := func(partFrame)\tbegin\t\t(partFrame.removeFrame):NewtRemoveScript(removeFrame);\tend;",
+   "chars": 308
+  },
+  {
+   "file": "common_f/project_.txt",
+   "kind": "text",
+   "text": "/*Came from:**\nNewton Developer Technical Support Sample Code**\nDragonDrop, a drag and drop exampleModified by Ashish MishraSine of the Times*/// drag signatureconstant kSymbolSignature := kappsymbol;// version of this softwareconstant kVersion := 1;// class for the dragon viewconstant kSymbolClass := '|view.Symbol:SofT| ;// drag types acceptedconstant\tkDropTypesArray := '[picture, text];",
+   "chars": 391
+  },
+  {
+   "file": "extend_n/definiti.txt",
+   "kind": "text",
+   "text": "//\tCopyright ©1997 Sine of the Times//\tCore Development: Ashish Mishra// \tSupport: Robert Lee////\tApp stuffconstant kSymbolSignature := kappsymbol;constant kVersion := 1;constant kSymbolClass := '|view.Symbol:SofT| ;constant kDropTypesArray := '[picture, text];constant kSuperSymbol := 'notes;\t\t// paperRoll's SuperSymbolconstant kDataSymbol := kappSymbol;\t\t// our dataDef Symbolconstant kapplication := \"WorksFormula:SofT\";DefConst('kFrameFormat, \t{\t_proto: protoFrameFormat,\t\tsymbol: '|FormulaFrameFormat|, \t\ttitle: \"Custom\",\t\t}\t);\tpartData := {toolInfo: {name: kapplication, path: kappsymbol}};installScript := func(partFrame,removeFrame) begin\ngetroot().newtworks:RegNewtWorksTool(kappSymbol,{item: \"Build Formula\", datatypesymbol: 'paper,\nCmdFunc:\nfunc(viewDefView, newtAppBase)\nbegin\nlocal a:=buildContext(partframe.partData.mainView);\na:Open();\nend}); end;removeScript := func(removeFrame) begin  a := nil; end;",
+   "chars": 918
+  },
+  {
+   "file": "extend_n/install_.txt",
+   "kind": "text",
+   "text": "// Copyright ©1997 Sine of the Times// descended from DragonDrop and Extend Notes apps by PIEDTS, Newton Inc.// modified by Ashish Mishra, Oct, 1997InstallScript := func(partFrame,removeFrame)begin\tlocal dataSym := EnsureInternal(kDataSymbol);\tRegDataDef(dataSym, GetLayout(\"DataDef\"));\tRegisterViewDef(GetLayout(\"DefaultViewDef\"), dataSym);\tRegisterViewDef(kFrameFormat, dataSym);end;RemoveScript := func(removeFrame)begin\tUnRegisterViewDef('default, kDataSymbol);\tUnRegisterViewDef('FormulaFrameFormat, kDataSymbol);\tUnRegDataDef(kDataSymbol);end",
+   "chars": 548
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "floater.lay",
+   "size": 1807,
+   "role": "other",
+   "download": "unna/applications/Formula/floater.lay"
+  },
+  {
+   "file": "formnote",
+   "size": 2470,
+   "role": "other",
+   "download": "unna/applications/Formula/formnote"
+  },
+  {
+   "file": "formnote.pkg",
+   "size": 31632,
+   "role": "package",
+   "download": "unna/applications/Formula/formnote.pkg"
+  },
+  {
+   "file": "formula",
+   "size": 1592,
+   "role": "other",
+   "download": "unna/applications/Formula/formula"
+  },
+  {
+   "file": "formula.pkg",
+   "size": 40884,
+   "role": "package",
+   "download": "unna/applications/Formula/formula.pkg"
+  },
+  {
+   "file": "icon",
+   "size": 0,
+   "role": "other",
+   "download": "unna/applications/Formula/icon"
+  },
+  {
+   "file": "index.txt",
+   "size": 6956,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/Formula/index.txt"
+  },
+  {
+   "file": "readme.txt",
+   "size": 3043,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/Formula/readme.txt"
+  },
+  {
+   "file": "worksfor",
+   "size": 1726,
+   "role": "other",
+   "download": "unna/applications/Formula/worksfor"
+  },
+  {
+   "file": "worksfor.pkg",
+   "size": 41800,
+   "role": "package",
+   "download": "unna/applications/Formula/worksfor.pkg"
+  },
+  {
+   "file": "common_f/baseview",
+   "size": 8289,
+   "role": "other",
+   "download": "unna/applications/Formula/common_f/baseview"
+  },
+  {
+   "file": "common_f/button.pro",
+   "size": 179,
+   "role": "other",
+   "download": "unna/applications/Formula/common_f/button.pro"
+  },
+  {
+   "file": "common_f/datadef",
+   "size": 4759,
+   "role": "other",
+   "download": "unna/applications/Formula/common_f/datadef"
+  },
+  {
+   "file": "common_f/defaultv",
+   "size": 2242,
+   "role": "other",
+   "download": "unna/applications/Formula/common_f/defaultv"
+  },
+  {
+   "file": "common_f/definiti.txt",
+   "size": 429,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/Formula/common_f/definiti.txt"
+  },
+  {
+   "file": "common_f/dragon",
+   "size": 3937,
+   "role": "other",
+   "download": "unna/applications/Formula/common_f/dragon"
+  },
+  {
+   "file": "common_f/dragondr",
+   "size": 12613,
+   "role": "other",
+   "download": "unna/applications/Formula/common_f/dragondr"
+  },
+  {
+   "file": "common_f/formula.pro",
+   "size": 46752,
+   "role": "other",
+   "download": "unna/applications/Formula/common_f/formula.pro"
+  },
+  {
+   "file": "common_f/install&.txt",
+   "size": 311,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/Formula/common_f/install&.txt"
+  },
+  {
+   "file": "common_f/iouprint",
+   "size": 1970,
+   "role": "other",
+   "download": "unna/applications/Formula/common_f/iouprint"
+  },
+  {
+   "file": "common_f/main.lay",
+   "size": 15706,
+   "role": "other",
+   "download": "unna/applications/Formula/common_f/main.lay"
+  },
+  {
+   "file": "common_f/package.lay",
+   "size": 9021,
+   "role": "other",
+   "download": "unna/applications/Formula/common_f/package.lay"
+  },
+  {
+   "file": "common_f/project_.txt",
+   "size": 401,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/Formula/common_f/project_.txt"
+  },
+  {
+   "file": "common_f/resource.rsc",
+   "size": 0,
+   "role": "other",
+   "download": "unna/applications/Formula/common_f/resource.rsc"
+  },
+  {
+   "file": "common_f/taskbar.pro",
+   "size": 3156,
+   "role": "other",
+   "download": "unna/applications/Formula/common_f/taskbar.pro"
+  },
+  {
+   "file": "common_f/test_but.lay",
+   "size": 179,
+   "role": "other",
+   "download": "unna/applications/Formula/common_f/test_but.lay"
+  },
+  {
+   "file": "extend_n/definiti.txt",
+   "size": 968,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/Formula/extend_n/definiti.txt"
+  },
+  {
+   "file": "extend_n/install_.txt",
+   "size": 548,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/Formula/extend_n/install_.txt"
+  }
+ ],
+ "notPackages": []
+}

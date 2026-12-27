@@ -1,0 +1,530 @@
+{
+ "id": "applications-newtgrocery1-0",
+ "docs": [
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/ReadMe.txt",
+   "kind": "text",
+   "text": "Welcome to NewtGrocery!\n\nRequirements\nNewtGrocery is an application for the Newton MessagePads, from Apple. It will work on any MessagePad running the Newton Operating System 2.0 or better. It requires about 70KB for storage.\n\nDescription\nNewtGrocery is the perfect helper in the grocery store. You start by preparing your grocery list, and then you proceed to the store, still with your MessagePad in hand! Since the application was specifically built for shopping in the grocery store, there are a lot of functionalities that will let you cruise the isles of the grocery store much faster, while helping you to make sure that you're buying the most cost effective product.\n\nPrice\nNewtGrocery is provided to you as a shareware. Upon installing it, you will be given a trial period of 30 days. After the 30 days are over, you will be prompted to enter your registration number. You can buy the registration number, or a license, from Kagi <http://order.kagi.com/?CXD> or by using PayPal. My userid on PayPal is nemesys@mac.com. Upon confirmation from Kagi or PayPal of your payment, I will send you your personal registration number. Your registration number will be based on your name, as you entered it in the Owner Info application. It is important that you indicate your email address and your name. Using PayPal should be faster than Kagi, but they only accept Visa or MasterCard, while Kagi is much more flexible.\n\nAlternatively, you can use the included package NewtRegister to enter all the information needed by Kagi. To use NewtRegister, from within NewtGrocery, tap the i menu on the bottom left. A popup menu appears. Tap Buy registration. NewtRegister will open. Tap Program. A popup menu appears with a list of applications installed on your MessagePad. Tap NewtGrocery:NEMESYS. The version number and the price will be filled automatically. Do not select anything for the Disk Type, since NewtGrocery is only distributed electronically. Tap Continue and fill all other informations. Your credit card number will be encripted. Once you're done, you can email these informations to Kagi, so your MessagePad must have the ability to send Internet email.\n\nThe cost of a license is $15.\n\nHistory\nJune 30th, 2000. Initial release.\n\nDistribution\n•NewtGrocery Newton package\n•NewtRegister Newton package\n•Documentation in HTML format\n•ReadMe.txt, this file\n\nContact\nLaurent Daudelin\nNemesys Software\nhttp://home.cox.rr.com/nemesys\nnemesys@cox.rr.com",
+   "chars": 2456
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/NewtGroceryQuickStart.html",
+   "kind": "html",
+   "text": "NewtGrocery User's Guide - Quick Start\nThe basis for an optimal use is to make sure that each item is properly located, according to the store's layout. The location of an item start with the sections. So, when you modify the sections, you have a numeric field called \"Store occurence\". This lets you numerically position the section in the store, depending on the layout. Then, back in the detail view, you have the fields \"Aisle\" and \"Aisle occ.\" (for occurence). The \"Aisle\" is a numeric value to further precisely locate an item within a section. For instance, most grocery stores I've went to have multiple aisles (or isles?) in the Fruit and Veggie section. That's what the \"Aisle\" field is for. Finally, whithin the aisle, you can have multiple items. The \"Aisle occurence\" lets you determine which item comes first when walking in this aisle. All the benefit of this is when you switch to overview. If you carefully represented the store layout using these fields, picking the right sort order will put all the items in the order you will find them, while cruising in the store.\nNow, switch to the overview. Don't forget the little icon to the left of each item, whether it's the \"grocery cart\" or the question mark. This tells you if a given item has been found or not. Initially all items should not be found. You can easily flag them out by tapping the \"All\" button in the overview. Make sure that the first item in the list is flagged as being found (the grocery cart with the check mark on it). Then, go to the routing popup, on the bottom right of the screen, next to the close box. There should be an option in this popup that will be labeled \"Item Not Found\". Selecting this option will flag all the selected items as being not found. Make sure the \"Sort\" popup selected option is \"by Store/Section/Aisle/Occ.\". Then, select \"Items Not Found\" from the \"Show\" popup. Then everytime you find an item, tap the little question mark to the left of the item. The item will disapear from the list, leaving only the items to be found. The cumulative total will also add the price of this item to its running total, at the top of the screen. I'm still talking about the overview here. That's the main part to use when shopping. BTW, if you need to do some management with your items, I suggest you create 2 folders (only in NewtGrocery) for each store you're planning to go. Name the first one with the name of the store, and add active to the name. The other one should have also the name of the store, but with inactive. So, you would end up with something like \"Costco Active\" and \"Costco Inactive\". Move the items you don't need to the inactive folder, and keep the ones you need in the active folder. Do this for any store and you'll be more effective. Finally, don't forget that in the overview, you can change what is displayed in each column, and you can also modify the width of those columns. Tap the header of a given column and you'll see what I mean.\nOwners of 120 and 130 might find the application slow to load. I know and understand your pain. I've tried to tweak the application loading operations as much as I could, and it's pretty much the best I can do at this time. The problem here is the use of the NewtApp framework that I used as the basis of NewtGrocery, coupled with the special manipulation I do of the entries. Everytime you launch NewtGrocery, the sort and show settings are always restored to those in effect the last time you set them. That's one of the factor. Then, there is the cumulative total that needs to compute the price of all the items in the current folder, not only those that are visible. Finally, the overview, and also the detail view, have a fair amount of information to display, which take some time. So, to those that feels the pain harder than the others, don't forget that there is a little option in the \"i\" popup called \"Hide NewtGrocery\". Like the title says, this will hide NewtGrocery, but will keep it loaded. You will have the blinking star at the top of the screen to switch to NewtGrocery again. While in this sleep mode, NewtGrocery doesn't use much memory, so keeping it open shouldn't be a problem.\n\n\n[ Previous Page ] - [ Next Page ]\n\n\n©2000 Nemesys Software. All rights reserved.",
+   "chars": 4255
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/NewtGroceryRef1.html",
+   "kind": "html",
+   "text": "NewtGrocery Reference 1 - Detail View\nWhen you first launch NewtGrocery, you should see the following screen:\nDetail View\n\nThis is the detail view. It shows you all the attributes you can save for a particular item. There are 5 main sections, although 4 are only originally showing if you're using a MP120 or a MP130.\n\n\n[ Previous Page ] - [ Next Page ] - [ Index ]\n\n\n® Copyright 2000 Nemesys Software. All rights reserved.",
+   "chars": 423
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/NewtGroceryRef2.html",
+   "kind": "html",
+   "text": "NewtGrocery Reference 2 - Product Location & Identification\n\nThe first section is called Product Location & Identification. This section should be relatively obvious.\n \nStore\n\nThe Store popup lets you select an already existing store, or create one, using the option Edit Stores.... If you select a store, all sections that were created for that store will be available in the Section popup. You still need to manually select the section where this product can be found. If you select Edit Stores..., you're presented with the following dialog:\n\nUsually, the store selected for the edited product will already be there, ready for modifications. The Edit me popup lets you select which store you want to edit.\n\nPicking a store from this popup will let you edit it. The Remove button will let you remove a store. Once you did modify the name of a store, you need to tap the Modify button. Failing to do so will not save any modification to a store name, even if you tap Save. Also, after modifying the name of a store, you will notice that the label of the Remove button will appropriately change to Add, since the new name isn't in the store list. To add it to the list, tap Add. Obviously, Save will let you save all the changes you did to all the stores. Tapping Cancel or Save will close the dialog and bring you back to the detailed view of the item.\n \nSection\nThe section popup will let you pick the area in the store where the current item can be found. You can also edit the sections in the same way than for the stores. At the end of the Section popup is an option labeled Edit Sections.... When you select this option, the following dialog will appear:\n\nLike for the Stores editor, you have an Edit me popup to select the section to modify. If you modify the section currently displayed, the Remove button changes for a Add button. After editing, you then have the ability to add this new section, or modify it using the Modify button. The difference with the Sections editor from the other editors is that you have this number picker called Store occurence. The store occurence lets you select where, in the store, relatively to other sections, is the current edited section. You could call it its order in the store, or its rank. It is this value that is used whenever you sort your list of items using the section. Tapping the upper or lower part of the 2 digits will let you increase or decrease the value. Once you did modify this value, don't forget to validate it by tapping Modify. You can then tap Save.\n \nAisle (or isle)\nThe aisle popup lets you pick the numeric aisle in the section where the current edited item can be found. Like for the section, the aisle value is used when performing a sort that include the aisle. For instance, a regular grocery section, where all the canned foods are, can have multiple aisles. Like for the stores and sections, you will have an option at the end of the popup to edit the aisle. The editor works like the Stores editor. It's actually the very same editor that is re-used. All aisle are available to all items.\n \nAisle occ. (occurence)\nThe aisle occurence is yet another numeric value that is used to position or locate the item within the aisle. With the store occurence, the aisle and the aisle occurence, you can sort the items quite accurately to the layout of the store. That is one of the strenght of NewtGrocery to let you sort the items exactly in the same order that you will find them in the store.\n \nProduct\nThe Product is where you identify the item. The product should be a description that excludes the brand or the format, since those attributes have specific fields to store them.\n \nBrand\nThe Brand popup is used to help you uniquely identify the item. Like the stores and the aisles, you can edit the brands that are stored in the popup. All brands are available to all items.\n\n\n[ Previous Page ] - [ Next Page ] - [ Index ]\n\n\n® Copyright 2000 Nemesys Software. All rights reserved.",
+   "chars": 3958
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/NewtGroceryRef3.html",
+   "kind": "html",
+   "text": "NewtGrocery Reference 3 - Selling Information\n \nThe next section is the Selling Information. The information in this section relate to the selling format that the store is selling you. Like if the eggs are sold by the dozen, the you would configure your item like the following picture. Suppose that the item is a 16 fl. oz. bottle of maple syrup. You would then enter 16 for the quantity, fl. oz. for the format and the price in the remaining field.\n\nQty\nThe quantity is the number of the unit format that the item is sold in. You can edit the quantities.\n \nFmt\nThe Fmt is the format in which the item is sold. Of the selling format, one item is of particular interest. Selecting the pkg format indicates to NewtGrocery that this item is sold as multiple units in a package, like a dozen of donuts. Sure, you could put 12 units, but it makes more sense 1 package of 12 units. This will determine how the buying information will use the selling information to determine the buying price. It is also useful if you want to compare products that are basically an arbitrary number of units in a single package. Now, suppose that you're buying a bag of bagels and there are 12 in the bag. You would select 12 in the quantity and pkg in the format. The buying info will then use this to determine the price, depending on your quantity and the format. If the items can be bought one by one, then you shouldn't pick the package as the format, as it will just make things harder.\nAs an example, consider that a dozen of eggs are sold $1.20 by the dozen. You could then define this as 12 units or 1 package of 12 units. If you then pick 0.5 in the quantity, you would get a buying price half the selling price, because the eggs are defined as 1 dozen, or as a package of 12.\n \n$\nThat's the selling price. It will be used to determine your final buying price, and the comparison price.\n\n\n[ Previous Page ] - [ Next Page ] - [ Index ]\n\n\n® Copyright 2000 Nemesys Software. All rights reserved.",
+   "chars": 1980
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/NewtGroceryRef4.html",
+   "kind": "html",
+   "text": "NewtGrocery Reference 4 - Buying Information\n \nThe Buying Information section lets you determine how much of the selling product you're buying.\n\nQty\nThe quantity is the number of the unit format that you're buying. You can edit the quantities.\n \nFmt\nThe Fmt is the format in which the item is bought. There's a little particularity when you select unit. When you pick unit, that tells NewtGrocery that you're buying x quantity of whatever unit is defined in the selling section. For example, suppose that the store is selling you a can of 16 fl. oz. on maple syrup. Instead of saying that you buy 16 fl. oz., you would rather pick 1 unit, meaning 1 can of 16 fl. oz. Or suppose that the selling information are defined as 12 units in a package. Selecting 1 unit means that you're buying one package of 12 items. NewtGrocery will then be able to easily display the buying information in the overview.\n \n$\nYou can't edit this field, as it will be calculated from the selling and buying quantities and the formats. If you're buying 1 dz. of water bottles, then the buying price will be 12 * the price of a single bottle. Alternatively, if you define the selling format of the item as 1 dozen of eggs, then selecting 0.5 as the buying quantity will result in a buying price half the selling price. The same goes for packages. If you define 8 bagels as a package, then if you buy 0.5 unit, the buying price will also be half the selling price.\n\n\n[ Previous Page ] - [ Next Page ] - [ Index ]\n\n\n® Copyright 2000 Nemesys Software. All rights reserved.",
+   "chars": 1544
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/NewtGroceryRef5.html",
+   "kind": "html",
+   "text": "NewtGrocery Reference 5 - Comparison Information\n \nThe Comparison Information section lets you determine the unit price of an item, when sold as multiple units, as a package or as a dozen.\n\nThe first popup lets you select the quantity. The second popup allows you to pick a format. As an example, if you're buying a can of 12 fl. oz. of juice, you can easily determine what is the unit price of a single fluid ounce. You could also, like seen in many stores, determine the price for a certain number of units, like the price for 10 fluid ounces. NewtGrocery, based on the selling price will determine the price for the quantity and the format you picked for the comparison. Again, as for the buying information, if you define an item being sold as 10 in a package, selecting one unit in the comparison will give you the price of a single item in the package. NewtGrocery can also make metric conversion, for similar measurement units. You can use the comparison info to determine, for instance, what is the price for a single liter of milk, with the milk being sold as a gallon.\n \n\n\n[ Previous Page ] - [ Next Page ] - [ Index ]\n\n\n® Copyright 2000 Nemesys Software. All rights reserved.",
+   "chars": 1186
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/NewtGroceryRef6.html",
+   "kind": "html",
+   "text": "NewtGrocery Reference 6 - Miscellaneous Information\n \nThe Miscellaneous Information section contains 3 fields that let you further define an item.\n\nFound\nThe Found checkbox allows you to flag an item as being already found, or not.\n \nTax\nThe Tax popup is used to select the rate of tax for this item. Many states have different of sale tax rates, depending on the item being purchased.\n \nUpd\nThe Upd (for update) field allows you to save the last date where you did a modification to that item. This information is to help you determine when was the last time an item was updated.\n \nMemo\nFinally, there is a last text area at the bottom that can be used to write specific information about an item and is called the Memo. This field is for your own usage.\nNote: on the 120 and 130, since the screen is not long enough, the memo field is hidden, and an additional button will appear on your Newton to let you toggle on and off the memo view.\n\n\n[ Previous Page ] - [ Next Page ] - [ Index ]\n\n\n® Copyright 2000 Nemesys Software. All rights reserved.",
+   "chars": 1046
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/NewtGroceryRef7.html",
+   "kind": "html",
+   "text": "NewtGrocery Reference 7 - Overview\nWhen you launch NewtGrocery, one of the two screen you can have displayed is the overview:\n\nThe overview is probably the most important part of NewtGrocery because if you properly located every item according to the layout of the grocery store, using the various attributes offered by NewtGrocery, you will have a nice list that should present the items in the order that you will find them.\n \nMax. Amount\nThe maximum amount is to hold any maximum amount of money you have to spend on the grocery. When you write a number, or pick one from the popup menu, the Total field will change its label for Remain or Short. If the total of the items found is less than the maximum amount, then the remainder of the money you have will be displayed on the right, and will change its label from Total to Remain. If the maximum amount is less than the running total, then the Total label will change to Short, thus indicating that you're missing some money. You can add values to the Max. Amount, like you can add stores and sections to the popup, and NewtGrocery will remember them.\n \nTotal, Remain, Short\nAs explained in the previous item, if no amount is entered in the Max. Amount field, then the cumulative total of all found items in the currently selected folder will be displayed, with Total as the label. If you decide that you need to restrict yourself to a specific maxmimum amount, then write it there, or pick it up from the popup menu. If the Max. Amount is greater than the running total of the found items in the current selected folder, then the Total text label will be replaced with Remain and will show you the amount of money remaining to buy additional items. If, on the other hand, the Max. Amount is smaller than the running total, the Total text label is replaced with Short and the amount of money needed to buy all found items is displayed. If no amount is written in the Max. Amount, then a simple running total is displayed, of all the found items in the current folder. It is assumed that if an item is not found, you're not going to pay for it.\n \nColumn Headers\n\nThe columns header show what kind of information is displayed in that column. You can change the content of a column and/or its width by tapping on the header you want to change. A small dialog like the following one should appear:\n\nIf you tap the Info to display popup menu, you will have the list of all possible information you can display.\n\nThe Store, Section, Aisle, Product, Brand and the Price are straithforward. The Aisle Occurencee is the relative rank of the item in its aisle. The Qty & Fmt is an string that is dependent on the item's format. If the buying format is the same than the selling format, only the buying quantity will be shown. However, if the item is sold as a package made of a certain number of units, then the string displayed will be something like 1.0 X 12 pkg, meaning 1 package of 12 units. Or it could be 1.0 x 32.8 oz, which would mean that the item is sold in container of 32.8 ounces, and you decided to buy 1 unit of this item. The Tax will be determined based on the buying price of the item multiplied by the tax rate you entered for this item. The Price + tax is the buying price plus the amount of tax, as defined by the tax rate you entered for this item.\n \nColumn Width\nYou can change the column width by writing any number or by selecting from the popup. The width is in pixel. If you put a value too large for a column, there might be columns on the right that will disapear off the edge of the screen. You need to reduce the width of a preceding column to get back the disapeared columns.\n \nThe Item List\nThe items shown are those that are in the current folder, that satisfy the show criteria selected in the Show popup. There is a checkbox  on the left of each item that lets you select this item for manipulation from the Filing popup menu and the Routing popup menu . Immediately following the item checkbox is the Found flag. This flag is represented by 2 icons. If the item has been found, a little cart with a checkmark on it will be displayed . If the item hasn't been found, an interrogation mark is displayed . To change the found flag, tap the icon. If the Show popup shows only items that are not found, tapping the icon to change the flag will remove the item from the list. It is not deleted, it's just hidden. You will see later that you can use the Show popup menu to show all items, regardless of their found flag.\nTo modify an item in the Default view, tap the item. To scroll the list, use the scrolling button at the bottom of the screen .\nThe Show popup menu\n\nThis popup allows you to select which items will be displayed in the list. You can select all items, only those that have been found, or the items that haven't been found. This last option is very useful because it removes any item from the list as soon as you change its found flag from not found to found. Alternatively, you can also show only the items that have been found.\n \nThe Sort popup menu\n\nThis lets you select the order of the item in the list. The by product name option is very handy when you're looking for a specific product. The by Store/Section/Aisle/Occ. is probably the most useful because it will sort the items in the order you will find them in the store, proven that you have properly set the required attributes. The first criteria is the store name. The second is the Store Occurence value that was defined for the section, in the section editor. It is not the name of the section, but really the numeric value you did assign to the section using the Store Occurence. The Aisle is the numeric value of the aisle where the item can be found, within the section. Finally, the Occ. is the Aisle Occurence that you set in the default view and represent the order or relative location of this item in the aisle. Since many products can be in a single aisle, it was necessary to have an additional attribute to further determine the sort order. The last option by Store/Aisle/Section/Occ. is basically the same than the previous option, except that it assumes that the store has large aisles in which you have sections. It's not usually used, but is there for your convenience, should you want to classify your items slightly different from the logical classification.\n \nThe New button\n\nThe New button will switch the displayed view to the Default one and will create a brand new item.\n \nThe All button\n\nThe All button is a convenience to select all items displayed at once.\n \nThe Filing popup menu\n\nThe Filling popup menu will let you file the selected items in the folder of your choice. Refer to your Newton documentation for further explanation on how to file an item.\n \nThe Routing popup menu\n\nThis is the standard routing menu, except for the added option called Item Found. This option will flag all selected items in the list, or displayed in the Default view. The option will be labeled Item Found if the first item in the selection is currently not found. Alternatively, the option will be labeled Item Not Found if the first selected item is currently found. So, you need to be careful about the state of the first selected item.\n \nThe preferences menu will be discussed in another page.\n\n\n[ Previous Page ] - [ Next Page ] - [ Index ]\n\n\n® Copyright 2000 Nemesys Software. All rights reserved.",
+   "chars": 7370
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/NewtGroceryRef8.html",
+   "kind": "html",
+   "text": "NewtGrocery Reference 8 - Info Menu\nThe Info Menu displays various options.\n\n \nAbout\n\nThis dialog displays various information on the program and contains contact information.\n \nHelp\nThe Help option displays the standard Newton help book. A NewtGrocery help module should be made available later.\n \nPrefs\n\nThe Prefs option displays the NewtGrocery Preferences. The first setting is the Always store new items internally. When checked, all new items you create in NewtGrocery are saved on the internal store, even if your default store is an external Flash RAM card.\nThe Default Grocery Store popup lets you select which store will be attributed to any new item you create. You can also edit the stores from the popup.\nThe Tax Rate popup allows you to create additional tax rates that you can then apply to the items.\n \nRegister\nThis option is for buying a registration number for NewtGrocery. It will open the Register package if you have installed it. The Register application allows you to send your personal information to the Kagi service for processing.\n \nEnter registration\nOnce you receive your personnalized registration number, you need to enter it to continue using NewtGrocery after the trial period. A window will appear with a field where you can type or write the registration number, and an OK button will let you register your copy. From that point, you won't have to enter that information again. You should nevertheless keep the registration number handy, should you do a hard reset and need to enter it again.\n \nHide NewtGrocery\nThis option is a convenience. When selected, NewtGrocery will be hidden, so that other applications can be brought to the foreground. NewtGrocery will still be loaded, but just hidden from view. The activity icon (the blinking \"star\") will appear in the top center area of the screen. To show NewtGrocery again, tap the star and an item labeled Newt Grocery will appear . Select Newt Grocery and NewtGrocery will reappear.\n\n\n[ Previous Page ] - [ Next Page ] - [ Index ]\n\n\n® Copyright 2000 Nemesys Software. All rights reserved.",
+   "chars": 2076
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/NewtGroceryUserGuide.html",
+   "kind": "html",
+   "text": "NewtGrocery User Guide\nContent\nQuick Start\nUser Reference\nThe Detail View\nProduct Location & Identification\nSelling Information\nBuying Information\nComparison Information\nMiscellaneous Information\nThe Overview\nThe Info Menu\nFAQ\n\n\n®2000 Nemesys Software. All rights reserved.",
+   "chars": 273
+  }
+ ],
+ "images": [
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/NewtGroceryOverview1.gif",
+   "src": "media/a8d04862bf97/NewtGroceryOverview1.gif"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/ItemCheckbox.GIF",
+   "src": "media/ae588f390a16/ItemCheckbox.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/AboutDialog.GIF",
+   "src": "media/07d5588233f2/AboutDialog.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/SellingInfoSection.GIF",
+   "src": "media/aebddc1fa84f/SellingInfoSection.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/Logo_256.GIF",
+   "src": "media/5c9e1b1ebe7d/Logo_256.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/MiscInfoSection.GIF",
+   "src": "media/1c21ec3b7206/MiscInfoSection.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/NewtGroceryIcon.GIF",
+   "src": "media/92b422ee9c20/NewtGroceryIcon.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/NewtGroceryDetail.gif",
+   "src": "media/ae8fe1bf8cb4/NewtGroceryDetail.gif"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/Detail.GIF",
+   "src": "media/f6160a6d6ad5/Detail.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/PreferencesDialog.GIF",
+   "src": "media/77f20fbb7aa3/PreferencesDialog.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/ColumnEditor.GIF",
+   "src": "media/ca4f0d0e9fb6/ColumnEditor.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/CompareInfoSection.GIF",
+   "src": "media/ba8659379be3/CompareInfoSection.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/FoundIcon.GIF",
+   "src": "media/ff148aef9594/FoundIcon.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/StoreEditMe.GIF",
+   "src": "media/5bb8d30ed427/StoreEditMe.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/BuyingInfoSection.GIF",
+   "src": "media/da6c8806b757/BuyingInfoSection.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/ShowMenu.GIF",
+   "src": "media/47259b4e3c39/ShowMenu.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/Formats.GIF",
+   "src": "media/17d8d4c618ad/Formats.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/FilingMenu.GIF",
+   "src": "media/05631a4a1407/FilingMenu.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/ScrolllingButtons.GIF",
+   "src": "media/a6f14d7a68a4/ScrolllingButtons.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/HeaderPopup.GIF",
+   "src": "media/a1d3ed6642f2/HeaderPopup.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/RoutingPopupMenu.GIF",
+   "src": "media/0f9692429104/RoutingPopupMenu.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/NewButton.GIF",
+   "src": "media/891fbfd81eaa/NewButton.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/AllButton.GIF",
+   "src": "media/16adc8d68517/AllButton.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/StorePopUp.GIF",
+   "src": "media/bed771e73ed5/StorePopUp.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/ActivityButton.GIF",
+   "src": "media/fadac71f918f/ActivityButton.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/NotFoundIcon.GIF",
+   "src": "media/b24b6da8cc71/NotFoundIcon.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/AboutMenu.GIF",
+   "src": "media/c9ee54c821e7/AboutMenu.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/InfoMenu.GIF",
+   "src": "media/dd9b81eee4f7/InfoMenu.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/PrefsPanel.GIF",
+   "src": "media/69a5f1a7061d/PrefsPanel.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/SortMenu.GIF",
+   "src": "media/ebe6749f1303/SortMenu.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/RoutingMenu.GIF",
+   "src": "media/911bbe28a9e5/RoutingMenu.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/SectionEditor.GIF",
+   "src": "media/a8de51ce8eae/SectionEditor.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/ColumnHeaders.GIF",
+   "src": "media/72107341f203/ColumnHeaders.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/Overview.GIF",
+   "src": "media/c1913a670521/Overview.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/ProductLocationSection.GIF",
+   "src": "media/cab8bf62e052/ProductLocationSection.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/NewtGroceryEditor.gif",
+   "src": "media/5713631d639a/NewtGroceryEditor.gif"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/RegularEditor.GIF",
+   "src": "media/a9aa5f5ce511/RegularEditor.GIF"
+  }
+ ],
+ "files": [
+  {
+   "file": "NewtGrocery1.0.sit.hqx",
+   "size": 456603,
+   "role": "archive",
+   "download": "unna/applications/NewtGrocery1.0/NewtGrocery1.0.sit.hqx"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/NewtGrocery 1.0.pkg",
+   "size": 100036,
+   "role": "package",
+   "download": "unpacked/1c398cf83c8e/NewtGrocery 1.0.pkg"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/NewtRegister.pkg",
+   "size": 40000,
+   "role": "package",
+   "download": "unpacked/2c9d677235c0/NewtRegister.pkg"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/ReadMe.txt",
+   "size": 2456,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/NewtGroceryQuickStart.html",
+   "size": 4912,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/NewtGroceryRef1.html",
+   "size": 1039,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/NewtGroceryRef6.html",
+   "size": 1827,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/NewtGroceryRef7.html",
+   "size": 10374,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/NewtGroceryRef4.html",
+   "size": 2302,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/NewtGroceryRef8.html",
+   "size": 3258,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/NewtGroceryRef5.html",
+   "size": 1834,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/NewtGroceryRef2.html",
+   "size": 5450,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/NewtGroceryRef3.html",
+   "size": 2727,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/NewtGroceryUserGuide.html",
+   "size": 1428,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/NewtGroceryOverview1.gif",
+   "size": 9447,
+   "role": "image",
+   "src": "media/a8d04862bf97/NewtGroceryOverview1.gif"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/ItemCheckbox.GIF",
+   "size": 56,
+   "role": "image",
+   "src": "media/ae588f390a16/ItemCheckbox.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/AboutDialog.GIF",
+   "size": 7850,
+   "role": "image",
+   "src": "media/07d5588233f2/AboutDialog.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/SellingInfoSection.GIF",
+   "size": 679,
+   "role": "image",
+   "src": "media/aebddc1fa84f/SellingInfoSection.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/Logo_256.GIF",
+   "size": 4648,
+   "role": "image",
+   "src": "media/5c9e1b1ebe7d/Logo_256.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/MiscInfoSection.GIF",
+   "size": 642,
+   "role": "image",
+   "src": "media/1c21ec3b7206/MiscInfoSection.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/NewtGroceryIcon.GIF",
+   "size": 998,
+   "role": "image",
+   "src": "media/92b422ee9c20/NewtGroceryIcon.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/NewtGroceryDetail.gif",
+   "size": 8077,
+   "role": "image",
+   "src": "media/ae8fe1bf8cb4/NewtGroceryDetail.gif"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/Detail.GIF",
+   "size": 9001,
+   "role": "image",
+   "src": "media/f6160a6d6ad5/Detail.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/PreferencesDialog.GIF",
+   "size": 2546,
+   "role": "image",
+   "src": "media/77f20fbb7aa3/PreferencesDialog.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/ColumnEditor.GIF",
+   "size": 2317,
+   "role": "image",
+   "src": "media/ca4f0d0e9fb6/ColumnEditor.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/CompareInfoSection.GIF",
+   "size": 641,
+   "role": "image",
+   "src": "media/ba8659379be3/CompareInfoSection.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/FoundIcon.GIF",
+   "size": 73,
+   "role": "image",
+   "src": "media/ff148aef9594/FoundIcon.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/StoreEditMe.GIF",
+   "size": 1216,
+   "role": "image",
+   "src": "media/5bb8d30ed427/StoreEditMe.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/BuyingInfoSection.GIF",
+   "size": 598,
+   "role": "image",
+   "src": "media/da6c8806b757/BuyingInfoSection.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/ShowMenu.GIF",
+   "size": 522,
+   "role": "image",
+   "src": "media/47259b4e3c39/ShowMenu.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/Formats.GIF",
+   "size": 1864,
+   "role": "image",
+   "src": "media/17d8d4c618ad/Formats.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/FilingMenu.GIF",
+   "size": 85,
+   "role": "image",
+   "src": "media/05631a4a1407/FilingMenu.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/ScrolllingButtons.GIF",
+   "size": 117,
+   "role": "image",
+   "src": "media/a6f14d7a68a4/ScrolllingButtons.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/HeaderPopup.GIF",
+   "size": 2123,
+   "role": "image",
+   "src": "media/a1d3ed6642f2/HeaderPopup.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/RoutingPopupMenu.GIF",
+   "size": 87,
+   "role": "image",
+   "src": "media/0f9692429104/RoutingPopupMenu.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/NewButton.GIF",
+   "size": 107,
+   "role": "image",
+   "src": "media/891fbfd81eaa/NewButton.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/AllButton.GIF",
+   "size": 100,
+   "role": "image",
+   "src": "media/16adc8d68517/AllButton.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/StorePopUp.GIF",
+   "size": 1392,
+   "role": "image",
+   "src": "media/bed771e73ed5/StorePopUp.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/ActivityButton.GIF",
+   "size": 1046,
+   "role": "image",
+   "src": "media/fadac71f918f/ActivityButton.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/NotFoundIcon.GIF",
+   "size": 63,
+   "role": "image",
+   "src": "media/b24b6da8cc71/NotFoundIcon.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/AboutMenu.GIF",
+   "size": 1644,
+   "role": "image",
+   "src": "media/c9ee54c821e7/AboutMenu.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/InfoMenu.GIF",
+   "size": 1643,
+   "role": "image",
+   "src": "media/dd9b81eee4f7/InfoMenu.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/PrefsPanel.GIF",
+   "size": 2613,
+   "role": "image",
+   "src": "media/69a5f1a7061d/PrefsPanel.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/SortMenu.GIF",
+   "size": 1611,
+   "role": "image",
+   "src": "media/ebe6749f1303/SortMenu.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/RoutingMenu.GIF",
+   "size": 1974,
+   "role": "image",
+   "src": "media/911bbe28a9e5/RoutingMenu.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/SectionEditor.GIF",
+   "size": 2734,
+   "role": "image",
+   "src": "media/a8de51ce8eae/SectionEditor.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/ColumnHeaders.GIF",
+   "size": 438,
+   "role": "image",
+   "src": "media/72107341f203/ColumnHeaders.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/Overview.GIF",
+   "size": 11615,
+   "role": "image",
+   "src": "media/c1913a670521/Overview.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/ProductLocationSection.GIF",
+   "size": 1517,
+   "role": "image",
+   "src": "media/cab8bf62e052/ProductLocationSection.GIF"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/NewtGroceryEditor.gif",
+   "size": 9511,
+   "role": "image",
+   "src": "media/5713631d639a/NewtGroceryEditor.gif"
+  },
+  {
+   "file": "NewtGrocery1.0.sit.hqx/NewtGrocery1.0/Documentation/Images/RegularEditor.GIF",
+   "size": 2388,
+   "role": "image",
+   "src": "media/a9aa5f5ce511/RegularEditor.GIF"
+  }
+ ],
+ "notPackages": []
+}

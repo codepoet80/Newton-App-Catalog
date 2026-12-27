@@ -1,0 +1,41 @@
+{
+ "id": "applications-communications-sms141r2",
+ "docs": [
+  {
+   "file": "readme",
+   "kind": "text",
+   "text": "To use SMS Mailer in complete form you need to register. To do that you must send us 5.800 pts if you make the payment from Spain, or 48 USD from any other country. You must also tell us the registration key that appears on screen by using the “Register” option from the “info” button. We will send you a new key, to be introduced in the field below the first key. You can register online in CompuServe (GO SWREG) with the Registration ID #12176.\nAfter doing so the program will work without limits, and the “Registration” option will stop appearing in the “About” screen.\n\nIMPORTANT: SMS Mailer 1.4.1 only runs on Newton MessagePad 120/130/2000 with system 2.0/2.1, and the Nokia 2110 or 8110 GSM phone connected with Nokia Cellular Data Card DTP-2 versions 1 and 2.\n\nYou can contact us at:\n\nCompuServe: 100116,1565\nInternet  : dominique@compuserve.com\nFAX       : +34-09-069643\n\nGeneral terms:\n\nThe program is distributed “as is”, without any warranty, express or implied, about the correct operation or fitness for a particular purpose. Under no circumstances shall CreaTEC Creatividad Tecnológica, S.L. be liable for any damages by malfunction or that resulting from the use or inability to use the software. User don’t get the program, only the license to use it without time limits.\n\nAny reproduction, in whole or in part, using any mechanism, is prohibited. You are entitled to make only one copy for backup purposes. You may not modify, decompile, disassemble, or similar. Each software license, represented by the keyword you get from CreaTEC, is only for a Newton device.\n\n\nCopyright © 1996, 1997 CreaTEC Creatividad Tecnológica, S.L. and its licensors.\nAll rights reserved.\n\nGeneral notes:\n\nYou must save the number of the SMS center to use with your GSM service provider before to use the program. You can obtain the number directly from the provider. You may need to contract the service independently of the voice service, and will be charged in a per message basis. Please contact your GSM service provider to check the availability and conditions to use the SMS service in your area.\n\n\nChanges since version 1.4.1\n\n- Fixed bug with the reset of the radio buttons for the fixed messages.\n- Fixed bug to correctly recalculate the total length of messages when the radio button is unselected.\n\nChanges since version 1.4\n\n- Added option in preferences to clear the Sender and Receiver lists.\n- Added message to the user to inform of received messages.\n- Added message to the user to inform of “message sent succesfully”.\n- Fixed bug to correctly calculate the length of messages when confirmation is requested.\n- Shows the length of message being written (text and total with network controls).\n- Memory used decreased by 11%.\n\nChanges since version 1.3\n\n- Support for the MessagePad 2000 screen size, both portrait and landscape modes.\n- Support for both PC Card slots on the MessagePad 2000.\n- Support for the Nokia Data Card DTP II ver 2.\n- The “From” text appended to messages can be edited.\n- The text for the fixed messages is shown on the screen.\n- Fixed bug in the “From” option to include the sender name.\n\nChanges since version 1.2\n\n- Fixed messages can be edited in Preferences.\n- Enhanced support for the Universal Numbering Format (automatic on foreign calls).\n- Ability to send messages directly writing the phone number (without Names).\n- Fixed bug to correctly update the “radio buttons” when application opens.\n- Fixed bug on message download when there are user messages stored on the phone or SIM .\n- Fixed bug to download correctly received messages on some releases of Data Card DTP-2.\n\nChanges since version 1.1r2\n\n- Added support for the Universal Numbering Format.\n\nChanges since version 1.1\n\n- Corrected timing (50 msec) for some GSM networks.\n- Fixed bug in the preferences slip to update the notification type.\n\nChanges since version 1.0\n\n- Improved character conversion to the 7 bit GSM standard.\n- User feedback during the sending process.\n- Improved error handling on the send process.\n- New preferences form, allowing message confirmation.\n- Ability to configure the message confirmation for each service provider.\n- Able to use the “owner” name card for receiver or sender of message.",
+   "chars": 4228
+  },
+  {
+   "file": "install",
+   "kind": "text",
+   "text": "To install, use the Newton Connection Kit, Newton Connection Utility or the Newton Package Installer, in the usual way (please read the manual of the utility you're using)\n\nYou must install the program in the internal memory on Newton MessagePad 120/130.\n\nThe program can be registered online in CompuServe (GO SWREG) using\nRegistration ID #12176. The upgrade to this version is free for registered users of previous versions.\n\nYou can also pay the registration fee directly with VISA or MasterCard. Please email us for the details, or visit http://ourworld.compuserve.com/homepages/dominique\n\nPlease read the enclosed \"Readme\" file before using SMS Mailer 1.4.1r2.",
+   "chars": 665
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "install",
+   "size": 666,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/communications/SMS141r2/install"
+  },
+  {
+   "file": "readme",
+   "size": 4232,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/communications/SMS141r2/readme"
+  },
+  {
+   "file": "sms141r2.pkg",
+   "size": 126256,
+   "role": "package",
+   "download": "unna/applications/communications/SMS141r2/sms141r2.pkg"
+  }
+ ],
+ "notPackages": []
+}

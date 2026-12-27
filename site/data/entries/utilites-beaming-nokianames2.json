@@ -1,0 +1,28 @@
+{
+ "id": "utilites-beaming-nokianames2",
+ "docs": [
+  {
+   "file": "Readme.txt",
+   "kind": "text",
+   "text": "NokiaNames 2\n\n-What?-\n\nThis Program allows the Newton to receive Nokia Name Cards via the Infrared port, and save\nthem to the Names Application.\n\n-Who?-\n\nPeople with 2.1 Newton devices and Nokia Mobile Phones models 6210 and 7110.\n\n-How?-\n\nAfter opening the program,\n- Tap connect.\n- select a name entry on your phone, push \"Details\", push \"Options\" and select \"Send Card\".\n- The Newton will beep once when it starts receiving data, and a second time when finishes.\n- Now you can Edit the data tapping on the \"Edit\" button or,\n- Discard the received data tapping \"Discard\" or,\n- Tap \"Save\" to save the data to the Names App.\n\n- You can select which kind of Name entry will be created. Choose between \"Person\" or \"Company\".\n\nAfter Saving a name, the program puts itself again to receive mode. This allows you to save many\nnames a bit faster.\n\n-Any Bugs?-\n\nWhen the Newton resets, the IR port is unable to receive anything.  To make it work, you have to\n start beaming anything, a note or a name,  and stop it.\n\nIf you find any other bug, please mail me.\n\n\nThanks.",
+   "chars": 1062
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "NokiaNames.pkg",
+   "size": 21576,
+   "role": "package",
+   "download": "unna/utilites/beaming/NokiaNames2/NokiaNames.pkg"
+  },
+  {
+   "file": "Readme.txt",
+   "size": 1066,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/beaming/NokiaNames2/Readme.txt"
+  }
+ ],
+ "notPackages": []
+}

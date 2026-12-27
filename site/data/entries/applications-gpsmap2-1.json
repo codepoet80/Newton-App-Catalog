@@ -1,0 +1,68 @@
+{
+ "id": "applications-gpsmap2-1",
+ "docs": [
+  {
+   "file": "README.txt",
+   "kind": "text",
+   "text": "GPS Map (Lite) 2.x notes\n========================\n\nThis version is highly optimized for MP2x00.\nAlthough not extensively tested, GPS Map 2.x should run\nwithout problems also on MP130.\nBecause of the limited heap space on MP120 you should use\nversion 1.x instead on this model to avoid problems.\n\nPlease read also the manual supplement included, called\n\"GM20Sup.pdf\" before using this software!",
+   "chars": 393
+  },
+  {
+   "file": "SATNAV.TXT",
+   "kind": "text",
+   "text": "About the Centennial SatNav GPS Card driver...\n            ==============================================\n\n1.  This driver works only with 2.x Newton devices and has only been\n    tested with MP2000\n\n2.  This driver supports only the binary protocol version of the\n    SatNav card. The NMEA version will be supported by GPS Map 2.0.\n    If you have already a NMEA version you may get a 2.0 beta version.\n\n3.  The driver runs only with GPS Map 1.8.5, GPS Map Lite  1.2.5 or later.\n\n4.  The driver installs as a system extension. You must start it\n    by tapping onto its icon for changing the settings. If you are using\n    a GPS Map (Lite) 2.0 beta you may also select and setup the driver\n    through the GPS Map preferences window (Interface settings).\n\n4.1 Select the hardware interface you want to use. The serial option\n    may be of interest for connecting to an external Rockwell receiver.\n\n4.2 Select the desired update rate. One update per second is fine\n    but needs 2 watts of Newton's batteries. One update per five\n    seconds my be enough and reduces the power consumption to around\n    0.75 watts.\n\n4.3 As the receiver itself has no battery buffered realtime clock it\n    must be initialised with the Universal Time (UTC) by the host\n    computer, otherwise it will need up to 15 minutes for getting\n    the first fix. UTC is the time at zero longitude. The driver uses\n    Newton's system time, the offset time at your location as set\n    within the \"Time Zones\" application and the summertime setting\n    for that location for automatically calculating UTC. You may\n    check the calculated offset and in unusual cases you may need\n    to correct it.",
+   "chars": 1668
+  },
+  {
+   "file": "GM20SUP.PDF",
+   "kind": "pdf",
+   "text": "",
+   "download": "unna/applications/GPSMap2.1/GM20SUP.PDF",
+   "chars": 6763,
+   "preview": "GPS Map\nVersion 2.0 Supplement\n\n\nGPS Map Version 2.0 Supplement\n\nPage: 1\n\nIntroduction\nGPS Map 2.0 is a new, NOS2.x savvy version with some new, impressive features.\nThis document describes the added functionality only. For a full overview of\nGPS Map features please also read the standard GPS Map 1.x manual.\n\nPDA Requirements\nGPS Map 2.0 runs only on Newtons running OS version 2.0 or 2.1. It is highly\noptimized for the MessagePad 2x00 family, although it should also run on\nMessagePad 130. The (upgraded) MessagePad 120 has too less heap space for\nrunning the 2.0 version. Use the 1.x version ins"
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "GM20SUP.PDF",
+   "size": 83411,
+   "download": "unna/applications/GPSMap2.1/GM20SUP.PDF",
+   "role": "document",
+   "kind": "pdf"
+  },
+  {
+   "file": "GPS_Map21.pkg",
+   "size": 185444,
+   "role": "package",
+   "download": "unna/applications/GPSMap2.1/GPS_Map21.pkg"
+  },
+  {
+   "file": "GPS_SIM2.PKG",
+   "size": 13492,
+   "role": "package",
+   "download": "unna/applications/GPSMap2.1/GPS_SIM2.PKG"
+  },
+  {
+   "file": "README.txt",
+   "size": 408,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/GPSMap2.1/README.txt"
+  },
+  {
+   "file": "SATNAV.PKG",
+   "size": 41684,
+   "role": "package",
+   "download": "unna/applications/GPSMap2.1/SATNAV.PKG"
+  },
+  {
+   "file": "SATNAV.TXT",
+   "size": 1720,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/GPSMap2.1/SATNAV.TXT"
+  }
+ ],
+ "notPackages": []
+}

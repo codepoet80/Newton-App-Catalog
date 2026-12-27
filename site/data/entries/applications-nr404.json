@@ -1,0 +1,95 @@
+{
+ "id": "applications-nr404",
+ "docs": [
+  {
+   "file": "manual/readme.htm",
+   "kind": "html",
+   "text": "NR404: User Information\n\n\nNR404 is a drum machine/beatbox for the Newton MessagePad. Features include thirteen drum samples, variable tempo, four tracks with individual volume, and several UI shortcuts to commonly used functions.\nThis software is offered without warranty or support. The designers of NR404 (see below) assume no liability for damage resulting from the use or misuse of this product.\nRedistribution via physical media (CDROM, Floppy Disk) requires advance permission from the software designers. Otherwise, this software can be distributed freely via the web, email, and IR beaming.\nComments, questions, suggestions, money, advice, and thanks can be directed to:\nSteve Cronin and Francis Preve.\nEnjoy!\n\n\n \n(1) This pull-down menu selects the Rhythm Instrument to be played. Instruments include: Kick, Snare, Hat, RimShot, Cowbell, Clap, Conga Hi, Conga Lo, Zap, Chord, VL1 Hi, VL1 Lo, and VL1 Snare.\n(2) Checking this box puts the corresponding instrument on every beat of the measure. To erase the pattern and start over, tap \"Silence\".\n(3) This pull-down menu selects the time signature: 4/4, 3/4 (eighth-note triplets), or 2/4 (8 beats per measure).\n(4) Tapping this button begins playing the pattern. The pattern cannot be stopped or paused until all repetitions have completed. The number of repetitions is controlled by (5).\n(5) The number of repetitions can range from 1 to 99. When composing a new pattern, it is best to set this to lower numbers like 1, 2, or 4.\n(6) This turns a Rhythm Instrument on or off for each beat in the measure. Each dot represents a beat [1/16, 1/8T, 1/8, depending on the setting of (3)]. Note: only one instrument at a time can be played, this is a limitation of the Newton OS.\n(7) This sets the volume of each instrument. There are four possible levels.\n(8) This sets the overall tempo of the pattern. At very fast tempos, the pattern sometimes plays erratically. This is another OS limitation and cannot be fixed.\n\n\nKnown Issues\n\t•\tInstrument sounds needed to be under 50ms in duration in order for the Newton to be able to keep accurate time. This is an OS-level issue.\n\t•\tThere is no Save function. If there is sufficient demand, more features and sounds may be added at a future date.\n\n\nSample Drum Patterns\n(use all settings)\n\nHouse\n\n\nSwing\n\n\nDaDaDa\n\n\nElectroBoogie\n\n\n© 1998 F. Preve, S.Cronin -- All Rights Reserved",
+   "chars": 2376
+  }
+ ],
+ "images": [
+  {
+   "file": "manual/images/dadada.gif",
+   "src": "media/9ed3d1e20d56/dadada.gif"
+  },
+  {
+   "file": "manual/images/electro.gif",
+   "src": "media/d465c39fbfe1/electro.gif"
+  },
+  {
+   "file": "manual/images/house.gif",
+   "src": "media/2e290624d4fd/house.gif"
+  },
+  {
+   "file": "manual/images/nwlogo-w.gif",
+   "src": "media/0a42e010c176/nwlogo-w.gif"
+  },
+  {
+   "file": "manual/images/screen.gif",
+   "src": "media/c8dbdb0c719b/screen.gif"
+  },
+  {
+   "file": "manual/images/swing.gif",
+   "src": "media/b590225fee46/swing.gif"
+  }
+ ],
+ "files": [
+  {
+   "file": "nr404-lt.pkg",
+   "size": 72412,
+   "role": "package",
+   "download": "unna/applications/NR404/nr404-lt.pkg"
+  },
+  {
+   "file": "manual/readme.htm",
+   "size": 4342,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/NR404/manual/readme.htm"
+  },
+  {
+   "file": "manual/images/dadada.gif",
+   "size": 3576,
+   "role": "image",
+   "src": "media/9ed3d1e20d56/dadada.gif",
+   "download": "unna/applications/NR404/manual/images/dadada.gif"
+  },
+  {
+   "file": "manual/images/electro.gif",
+   "size": 3585,
+   "role": "image",
+   "src": "media/d465c39fbfe1/electro.gif",
+   "download": "unna/applications/NR404/manual/images/electro.gif"
+  },
+  {
+   "file": "manual/images/house.gif",
+   "size": 3506,
+   "role": "image",
+   "src": "media/2e290624d4fd/house.gif",
+   "download": "unna/applications/NR404/manual/images/house.gif"
+  },
+  {
+   "file": "manual/images/nwlogo-w.gif",
+   "size": 4932,
+   "role": "image",
+   "src": "media/0a42e010c176/nwlogo-w.gif",
+   "download": "unna/applications/NR404/manual/images/nwlogo-w.gif"
+  },
+  {
+   "file": "manual/images/screen.gif",
+   "size": 8041,
+   "role": "image",
+   "src": "media/c8dbdb0c719b/screen.gif",
+   "download": "unna/applications/NR404/manual/images/screen.gif"
+  },
+  {
+   "file": "manual/images/swing.gif",
+   "size": 3429,
+   "role": "image",
+   "src": "media/b590225fee46/swing.gif",
+   "download": "unna/applications/NR404/manual/images/swing.gif"
+  }
+ ],
+ "notPackages": []
+}

@@ -1,0 +1,28 @@
+{
+ "id": "utilites-hwr-enhancements-whitewash",
+ "docs": [
+  {
+   "file": "README.txt",
+   "kind": "text",
+   "text": "Whitewash\nThis package is a replacement for the built-in keyboard on the Newton.  You write in the center box a single character at a time using normal letters styles.  As the letter is recognized it is inserted as text into the view with the flashing insertion caret.  You can choose an alternate letter from the list of characters to the right of the inking box.  When you tap an alternate character the previously inserted character is deleted and the new one replaces it.  Any empty box can be used to type a space.  The \"del\" key can be used to delete characters and the arrow keys are used to move around the line.  The \"carriage return\" button inserts a carriage return.\nThe \"Caps\" button turns on a caps lock.  The \"Num\" button turns on a number lock.  And the \"Punct\" button turns on the punctuation lock.\nThe info button shows information about the package, including the release date.\nFuture enhancements will include the ability to reduce the view to a smaller size when not in use.  Another enhancement will bring the elimination of the close box, making it hard to close the keyboard.\nThis package is free of charge (and for that matter, free of any practical use, see the release date).Jim Baileyjdb@tiac.netApril 1, 1995",
+   "chars": 1236
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "README.txt",
+   "size": 1231,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/hwr_enhancements/Whitewash/README.txt"
+  },
+  {
+   "file": "Whitewash.pkg",
+   "size": 18564,
+   "role": "package",
+   "download": "unna/utilites/hwr_enhancements/Whitewash/Whitewash.pkg"
+  }
+ ],
+ "notPackages": []
+}

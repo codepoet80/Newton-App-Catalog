@@ -1,0 +1,60 @@
+{
+ "id": "internet-inkspot",
+ "docs": [
+  {
+   "file": "readme.txt",
+   "kind": "text",
+   "text": "Quick Setup:\n\nPut your news server name in the \"Connection Info\" preference box,\nfound in the i-menu under \"Preferences\". This is the only piece of\ninformation necessary to connect to your news server and download\nnews. For more documentation about configuration (or Ink Spot in\ngeneral), see our online documentation for Ink Spot at\nhttp://www.martnet.com/~dejavu/Ink. If you do not have access to the\nweb, send us e-mail and request a copy of our documentation.\n\nRegistration:\n\nTo register this application, you will need to install the \"Register\"\napplication provided (unless you plan to register via the web; the web\naddress is below).\n\nYou may register Ink Spot to either be keyed to the owner name for\nyour Newton, or to the hardware serial number for your Newton (if your\nNewton supports hardware serial numbers; at the time of this writing,\nonly the MessagePad 2000 and eMate 300 support this feature). If you\nwould like to register by hardware serial number, you must supply us\nwith this serial number when you register. The serial number can be\nfound in the \"about\" box for Ink Spot, and you must put it in the\n\"comment\" field of the Register application. If you do not supply a\nserial number, we will issue a registration code based upon the owner\nname.\n\nRegistration is US $25, and can be done through kagi. You can order\neither via the Newton Register program, or via the web at:\n\t\thttp://order.kagi.com/?1JE&S\n\nUpdates:\n\nUpdates of Ink Spot are available from\nhttp://www.martnet.com/~dejavu. For questions or information, feel\nfree to send us mail, either at dejavu@martnet.com, or\ndejavu@kagi.com.\n\nRevision history:\n\nThe revision history is now only available via the web. See\nhttp://www.martnet.com/~dejavu/Ink for specific release notes.",
+   "chars": 1755
+  },
+  {
+   "file": "regrel.txt",
+   "kind": "text",
+   "text": "Register 1.0.3 Release Notes\n\nFlash Sheridan\nFlaSheridn@pobox.com\nhttp://pobox.com/~flasheridn/register/\nApril 20, 1997\n\nRegister 1.0.2 and 1.0.3 require Apple's Text Stationery extension,\nwhich is installed by some mail clients and Internet utilities.\nRegister 1.0.3 installs this extension if it is not present; 1.0.2\nusers who have this extension do not need to upgrade.  Users for whom\n1.0.2 does not work can either upgrade to 1.0.3, or install the\nextension Register102Fix.pkg, which is considerably smaller.  All this\nextension does is install the Text Stationery; Register102Fix.pkg may\nbe removed after it has done this.\n\n\nKnown Bugs\n\nBeaming throws an exception on the MP2000 and eMate.\n\n\"Kagi Can't Fax\" notification doesn't come up in Classroom Mode on eMate.\n\n(These two are related, and due to the kludgy nature of getting 1.x\nand 2.x transports to work together.  If I ever do a rewrite of\nRegister, it will be 2.x-only, and won't be based on the original\nApple sample code.)\n\nField tab order is wrong.\n\nI've gotten one report of an Index Out of Bounds error which I can't\nreproduce; it's possible this is fixed in 1.0.3.  If anyone is still\nseeing this, please let me know.",
+   "chars": 1189
+  },
+  {
+   "file": "regstr.txt",
+   "kind": "text",
+   "text": "About Newton Register\n\nNewton Register lets you pay for a shareware program with a credit\ncard via electronic mail.  Your payment will be sent to the Kagi\nShareware clearing house (or another, if you prefer) and forwarded,\nminus a percentage, to the author.  If you have PocketMoney (or any\nNewton application which supports the Financial Package Posting\nStandard), the transaction may be automatically entered into your\nrecords.\n\nRequirements\n\nRegister supports but does not require the ScrollingDoPopup extension;\nif you have the extension installed, you may try to register any\nprogram installed on your Newton, not merely those programs\npre-configured in Registerπs menu.  If you choose a program from\nbeneath the ≥In Your Extras≤ line, see the caveat below.  The\nprogram you are registering gets a chance to react to your\nregistration; for example, if the program has expired, it might extend\nthe expiration date.\n\nPaying for a Program\n\nTo pay for a program, select it from the ≥Program≤ pop-up menu,\nselect the price,* and enter your credit card information.  Then\nselect ≥Mail≤ from the envelope button; Register will look up\nyour name and address and generate the proper form.  Double-check the\nform, then press the ≥Mail≤ button.  *If youπre unsure of the\nprice, enter ≥<≤ followed by the most youπre willing to pay.\nA clearing house which supports this feature (none, as yet) will look\nup the proper amount and bill it if itπs less than or equal to the\nfigure you specified.\n\nSecurity\n\nNote that Register merely sets up a mail message; the responsibility\nfor actually executing it is yours.  In particular, you may not want\nto risk sending your credit card number via email.  If demand\nwarrants, in the future Kagi Shareware may accept PGP encrypted credit\ncard numbers.  The ≥normal≤ encoding method should discourage\ncasual sniffers, but is not as secure as PGP.  Other methods should be\nused only for registration companies other than Kagi.\n\nCredit Card Numbers\n\nFor security reasons, I donπt let you store your credit card\nnumber.  Sorry.  But if youπve stored the number somewhere else,\nyou can enter the entire number (or NetCash certificate) into the\nfirst field.\n\n\nCaveat\n\nIf you try to register one of the programs beneath the ≥In Your\nExtras≤ line, if the author has not given Kagi Shareware permission\nto collect payments, Kagi will try to email you notification that your\nregistration did not succeed.  Authors interested in receiving checks\nfrom Kagi Shareware should send their mailing address and developer\nsignature to shareware@kagi.com.  For use of this program with\nshareware clearing houses other than Kagi Shareware, see below, under\n≥For Programmers.≤\n\nCash and Checks\n\nKagi Shareware can accept checks in US dollars, or cash in many major\ncurrencies.  But please donπt send cash or checks until you have\nreceived a registration number which must accompany your payment.  To\ndo this, select the program you wish to pay for, and send an email\nmessage with the payment method set to ≥Query≤.  You will\nreceive an email reply with further instructions.\n\nFor Programmers\n\nProtoMoneyButton\n\nIf you want to add a registration button to your package, I provide\nsample code to make this almost trivial, available on my home page.\nIn the simplest case, just make sure that the constants kAppSymbol and\nkSharewareFee are defined, add the file MoneyButtonProto to your\nproject, and drag out an instance of a ProtoMoneyButton.  This will\nput a ≥$≤ button on your packageπs status bar.  When the user\npresses the button, Register will be opened with your package and\nshareware fee selected.\n\nSharewareFee slot\n\nI suggest that programmers who donπt want to use a protoMoneyButton\nat least put a slot at the top level of their packages named\nSharewareFee, preferably containing an integer number of US dollars.\nRegister will also report the value of a top level slot named Version\nor VersionString.\n\n\nThe :IPaid() Method\n\nAfter the user has successfully entered his credit card number and\nselected your package, Register will try to call your top-level method\nentitled ≥:IPaid(frame)≤, if it exists.  See the sample code for\ndetails; one possible use is, if you have a nag dialog for\nunregistered users, to disable it for a week or two, presumably until\nyouπve been notified of the userπs registration.\n\nAn Open Standard\n\nThe sample code shows how to do a great deal more customization.  In\nparticular, you donπt have to have your shareware payments sent to\nKagi; you can even use my sample code to call another registration\npackage.  The sample code and the :ExternalRegister(RegFrame) protocol\nare free to be modified and used for any reasonable purpose,\nspecifically including use with competing registration programs and\nshareware clearing houses.  I intend this to be a fully open standard.\n\nOther Clearing Houses\n\nA competing shareware clearing house can even supply its own encoding\nmethod by using the EncodingType and EncodingFunction slots in the\nregistration frame.  The ≥normal≤ encoding scheme is proprietary\nto Kagi; I will supply the decoding algorithm for the ≥minimal≤\nencoding scheme to any clearing house of whose good faith I am\nconvinced.  Note that the supplemental encoding function in the sample\ncode is for illustrative purposes only and may not deter a skilled\ncryptanalyst.\n\nShareware Fee\n\nRegister itself is freely distributable but not free; itπs\nshareware, but with an unusual fee structure.  If your users use it to\nregister your software with Kagi, you donπt have to worry about the\nfee; my 1% royalty will be collected by Kagi.  For use with other\nshareware clearing houses (or if you have the payment sent to you\ndirectly), the shareware fee for using Register (not the sample code)\nis still 1%, payable by the recipient of the payment.\n\n\nWhere to getä\n\nScrollingDoPopup\n\nHardy Maciaπs ScrollingDoPopup extension should be available on\nCompuServe, America OnLine, eWorld, the University of Iowa Newton\nArchive <URL: ftp://newton.uiowa.edu/pub/newton/>, and on my home page\nat <URL: ftp://ftp.rahul.net/pub/flasheridn/\nhardymacia/ScrollingDoPopup.sit.hqx>\n\nFinancial Package Posting Standard\n\nThe specifications for the Financial Package Posting Standard should be in the above places or\n<URL:ftp://ftp.rahul.net/pub/\nflasheridn/hardymacia/\nFinancialPostingStandard.txt>\n\nMy Stuff\n\nThe registration sample code should be at <URL:ftp://ftp.rahul.net/pub/\nflasheridn/developers/\nRegisterSampleCode.sit.hqx>\n\nThe latest version of Register should be at <URL:ftp://ftp.rahul.net/pub/\nflasheridn/Register.sit.hqx>\n\nKagi Shareware\n1442-A Walnut Street #392\nBerkeley, California, 94709-1405 USA\nEmail: shareware@kagi.com\nFAX: +1 510 652 6589\n\nDonπt send checks or money to this address until you have received\nconfirmation that Kagi can accept payment for the program you are\ntrying to register, and a registration number, which must accompany\nyour payment.  Cash received without a confirmation number may be\ndonated to charity, and checks may be shredded.\n\nThe Author\n\nPlease send any comments about this program to FlaSheridn@kagi.com.\n\nFlash Sheridan\n180A Hamilton Avenue #601\nPalo Alto, California 94301-1682\n<URL:ftp://ftp.rahul.net/pub/flasheridn/>\n<URL:http://www.rahul.net/flasheridn/>\n\nCopyright and Acknowledgment\n\nThis program may be freely distributed, and is free to end users;\n©1994 Flash (K.J.) Sheridan.  Programmers and shareware clearing\nhouses should see above for licensing details.\n\nIt was inspired by Peter N Lewisπs Register for the Macintosh, but\nproblems with the Newton version are not his fault.  Thanks to Chris\nOwen for the credit card checking code, and to Hardy Macia and Rob\nBruce for the buttons.\n\nVersion 1.0",
+   "chars": 7686
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "inkspot.pkg",
+   "size": 187484,
+   "role": "package",
+   "download": "unna/internet/InkSpot/inkspot.pkg"
+  },
+  {
+   "file": "readme.txt",
+   "size": 1757,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/internet/InkSpot/readme.txt"
+  },
+  {
+   "file": "regrel.txt",
+   "size": 1193,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/internet/InkSpot/regrel.txt"
+  },
+  {
+   "file": "regstr.pkg",
+   "size": 76740,
+   "role": "package",
+   "download": "unna/internet/InkSpot/regstr.pkg"
+  },
+  {
+   "file": "regstr.txt",
+   "size": 7695,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/internet/InkSpot/regstr.txt"
+  }
+ ],
+ "notPackages": []
+}

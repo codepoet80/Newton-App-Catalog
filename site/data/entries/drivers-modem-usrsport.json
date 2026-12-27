@@ -1,0 +1,28 @@
+{
+ "id": "drivers-modem-usrsport",
+ "docs": [
+  {
+   "file": "readme",
+   "kind": "text",
+   "text": "This folder contains a modem setup for the external USR Sportster modem for use with\nVersion 1.0 (and later?) of the Newton(tm) modem enabler.  It should work with both\nthe PC version and the Mac & Fax version of the modem.  I believe that it will work\nwith the USR Courier modems also but I have no confirmation of that as of yet.  If you\nget it to work with the Courier or the PCMCIA versions of the modem I would\nappreciate some email so that I can update the documentation.\n\nInstall the modem enabler (found at the usual sites somewhere near where you found\nthis file) using the provided instructions.  After the modem enabler is installed you\ncan install various modem setups.  This file contains a setup for the USR Sportster\nmodem and will add a line to the \"Connect with\" and \"Remove Modem Setup\" items in\nthe modem preferences.  Once the setup is installed go to the Modem preference and\nselect the USRSportster item from the \"Connect with\" pop-up.  That's it, now faxing\nand newton email will use your external USR Sportster modem.\n\nIf you re-install the same package, the second time you'll get a confirmation dialog\nasking if you are sure you want to install over the other setup.  Click OK to install.\n\nThis modem setup is freeware and may be freely distributed everywhere without\nrestriction.  I do ask that this README file remain with the package.\n\nTechnical details:\n\nThe faxing and Newton email use one of the entries in the modem profile labeled\ninternally as \"configStrNoEC\".  This stands for no error control.  This is not an accurate\nlabel.  The setup does do error correction, if this isn't desired then you should get the\nModem Mod package documented below.  If it is a big deal I'll do what Apple did with\nthe Hayes setup, one for error control and one without.\n\nThe current incarnation of the Newton doesn't seem to use the other configuration\nstrings with the built-in software.  I don't know if third-party software does or not.\nWith this modem setup package the \"configStrNoEC\", \"configStrECOnly\", and\n\"configStrECAndFallback\" all use the same configuration:\n\n\"AT&FE0F1X4&A0&B1&H1&R2&K1&N0&M4S12=12&C1\"\n\nIf you must know what this does, look it up in your modem manual.  It is probably\npossible to simplify this string but considering I don't own the modem in question I'm\nhesitant to change it.  If someone wants to play around and send me a simpler string\nI'll use it in later version.\n\nSend comments, suggestions, criticisms, bugs, etc to jdb@tiac.net.  If you need a\ndifferent modem enabler let me know and I'll consider building it for you.\n\n\nModem Mod package\n\nThere is a shareware program that will allow you to view and modify installed modem\nsetups.  The package is called Modem Mod, for further info contact:\n\nDavid M. Pompea DMP Systems 62 Brittany Circle Rochester, NY 14618\nemail:  AOL: DPOMPEA   CIS: 74736,172\n\n\n---------------------------------------------------------\nJim Bailey\nSoftware Consulting for Mobile Computing\nInternet: jdb@tiac.net\nNewtonMail: jdb (jdb@eworld.com)",
+   "chars": 3021
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "readme",
+   "size": 3053,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/drivers/modem/usrsport/readme"
+  },
+  {
+   "file": "usrsport.pkg",
+   "size": 5428,
+   "role": "package",
+   "download": "unna/drivers/modem/usrsport/usrsport.pkg"
+  }
+ ],
+ "notPackages": []
+}

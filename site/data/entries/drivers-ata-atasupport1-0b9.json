@@ -1,0 +1,310 @@
+{
+ "id": "drivers-ata-atasupport1-0b9",
+ "docs": [
+  {
+   "file": "Documentation/introduction.html",
+   "kind": "html",
+   "text": "Use ATA Cards with your Newton\n\nTOC | Welcome | Introduction | Installation | Supported Devices | First Contact | Partitionning | Stores | Advanced | Troubleshooting | Demo | Developers | Contact | Change History\n\nWhat is ATA Support?\nATA Support is a software which provides support for ATA cards on NewtonOS. It lets you use such cards to store data as on linear cards (i.e. the cards that normally work in the Newton).\nHowever, it is a little bit more complex to use ATA cards than linear cards because the software lets you partition ATA cards. This feature was provided because when stores are mounted, every software on it is loaded and you may want to not mount a store to save memory on your Newton. Another reason is that we don't know if there was a limit here or there in the system for the size of Newton stores (there is a technical limit for linear cards set to 64 MB), and partitionning would let you use all of your card if it's bigger than this limit. Additionally, although this feature isn't available yet, partitionning could let you use your card partially for NewtonOS-native storage (with Newton Stores) and partially for other OSes storage and exchange data between both (with the card in the Newton).\nNevertheless, efforts have been made to have an interface as Newtonesque as possible.\nWhat is Shareware?\nShareware is a distribution system for software where, in theory, the cost of development is shared among users which means a lower cost for the user. In practice, the sales are just a retribution for the effort put into the software. Besides, the software can be tried, usually with a time-limited or feature-limited version of the software.\nI decided to release ATA Support as a shareware. The price of the full version is 50 EUR, but I don't expect the sales to cover more than one year of development; at least it will cover the hardware I lost when doing development (I killed two MP2x00 US) and help me acquire new hardware to improve the software or for other projects.\nThe software also comes as a demo version for unregistered users. The demo version can be used without any limitation and be distributed provided that the documentation and other files in the archives are not separated from the binaries. It cannot be sold, though. This version doesn't write beyond the 4th MB, but it can mount read-only partitions being larger than this and which were created with the full version. There are other minor limitations, but as a whole, the demo version can let you try the software and test if your card works with it or not.\nGlossary\nBefore using ATA Support, there are some terms which need to be defined. If you look for better definitions for these terms or definitions for terms which I haven't put here, I suggest you to go and read the Newton Glossary.\nATA\nATA means AT-Attachment. It's an interface standard with sectors-based storage devices (usually disks). This standard is defined by the T13, a Technical Commitee, and it's used with a lot of memory cards, among other devices.\nPC Cards\nPC Cards is the new name for PCMCIA. It's a standard for cards. Newtons can use type I and II cards. eMates can use type III cards as well (the type of PC Cards defines their thickness).\nCompactFlash, SmartMedia and MemoryStick\nCompactFlash, SmartMedia and MemoryStick are other standards for cards. These cards can be used as PC Cards with an adapter.\nStore\nStore is a logical storage entity NewtonOS uses where data can be stored to. It's the equivalent of Volumes on MacOS. The internal memory is known as the internal store.\nDefault Store\nThe default store is the store where the Newton stores newly created data (if not specified otherwise in applications preferences). It's also where packages are installed.\nAbout this manual\nThis manual supposes that you know the basis of NewtonOS when it's about basic use of ATA Support. However, some notes may refer to special features of NewtonOS or some notions which you may not be familiar with. If you have any question, don't hesitate to send me a mail at pguyot@kallisys.net.\nAs you probably noticed it, English isn't my mother's tongue. There can be some ideas poorly expressed here, mistakes and other errors. Please correct me and report these problems.\nThe screen shots used in this manual have been taken with my MP2100 US and are therefore in 16 greys and with a US operating system. There can be differences on B&W displays and on German versions of NewtonOS.\n\nATA Support Home Page\nPrevious Index Next\nCopyright © 2001 by Paul Guyot. All rights reserved worldwide.",
+   "chars": 4565
+  },
+  {
+   "file": "Known bugs.txt",
+   "kind": "text",
+   "text": "#\n\n Header\n\n# File:\nKnown bugs# Project:\nATA Support# Written by:\t\t\tPaul Guyot (pguyot@kallisys.net)## Created on:\t\t\t02/27/2001## Copyright:\t\t\t© 2001 by Paul Guyot.#\nAll rights reserved worldwide.#\n\nATA Support 1.0b9* Some users have reported that when there are some packages (such as NetHopper) on an ATA store,\tbad things happen when the Newton goes to sleep and this causes the system to restart.\tI never experienced this which may have been fixed by the new power-management code.* Under some circumstances, the Newton is locked. This includes situations when the 3Com's driver\tis installed or when one installs packages such as NetHopper. I've been able to reproduce the\tlatter, and the Newton loops into a system function (TFrameRelocationGenerator::Update) for\tan unknown reason.* Some cards cannot be written to by the driver. This is why some users experienced problems when partitionning.* The eMate problem which restarts when they're closed hasn't been fixed.* Some modifications are being made to the store management, even if the current release should be rather stable.ATA Support 1.0b8* Some users have reported that when there are some packages (such as NetHopper) on an ATA store,\tbad things happen when the Newton goes to sleep and this causes the system to restart.\tI never experienced this which may have been fixed by the new power-management code.* Under some circumstances, the Newton is locked. This includes situations when the 3Com's driver\tis installed or when one installs packages such as NetHopper. I've been able to reproduce the\tlatter, and the Newton loops into a system function (TFrameRelocationGenerator::Update) for\tan unknown reason.* Some cards cannot be written to by the driver. This is why some users experienced problems when partitionning.ATA Support 1.0b7* Some users have reported that when there are some packages (such as NetHopper) on an ATA store,\tbad things happen when the Newton goes to sleep and this causes the system to restart.\tI never experienced this which may have been fixed by the new power-management code.* Under some circumstances, the Newton is locked. This includes situations when the 3Com's driver\tis installed or when one installs packages such as NetHopper. I've been able to reproduce the\tlatter, and the Newton loops into a system function (TFrameRelocationGenerator::Update) for\tan unknown reason.* Some users reported a weird error when partitionning some ATA cards which are nevertheless recognized by\tthe driver. I never experienced it.* Some users reported an abnormal slow transfer speed of some ATA cards.ATA Support 1.0b6* Some users have reported that when there are some packages (such as NetHopper) on an ATA store,\tbad things happen when the Newton goes to sleep and this causes the system to restart.\tI never experienced this and this new version might have fixed the problem (reports are welcome).* Under some circumstances, the Newton is locked. This includes situations when the 3Com's driver\tis installed or when one installs packages such as NetHopper. I've been able to reproduce the\tlatter, and the system loops into a system function (TFrameRelocationGenerator::Update) for\tan unknown reason.ATA Support 1.0b5* When there are some packages (such as NetHopper) on an ATA store, bad\tthings happen when the Newton goes to sleep and this causes the\tsystem to restart.* There seem to be some incompatibility with the driver of the ethernet\tcard 3C589.* Aesthetic bug: the names of partitions seems to be eaten (y becomes v).ATA Support 1.0b4* When there are some packages (such as NetHopper) on an ATA store, bad\tthings happen when the Newton goes to sleep and this causes the\tsystem to restart.* Stress-testing showed that bad things happen after a transaction hasn't\tbeen cleaned properly.* There seem to be some incompatibility with the driver of the ethernet\tcard 3C589.* Aesthetic bug: the names of partitions seems to be eaten (y becomes v).ATA Support 1.0b3Bugs that I can reproduce:* When the store is full, bad things usually happen.Bugs that I can't reproduce (please send me a log if you experience them)* Under some circumstances, eMates reboots when they're closed.* Under some circumstances, there is an error -10059 when a card is inserted.ATA Support 1.0b2* Erasing a store sometimes lead to an error if the data are corrupted.* When the store is full, bad things usually happen.* Under some circumstances, eMates reboots when they're closed.* Under some circumstances, there is an error -10059 at startup for each\tof the non ATA card inserted (anyone experienced this?)ATA Support 1.0b1* There is no known bugs as I'm writing this.ATA Support 0.1a2* The name of the stores isn't updated properly when the card is initialized. * There surely is at least one bug left in the store model. ##\n\n #### I think there's a world market for about five computers.\n####\n-- attr. Thomas J. Watson (Chairman of the Board, IBM), 1943 ####\n\n ##",
+   "chars": 4936
+  },
+  {
+   "file": "Warning.txt",
+   "kind": "text",
+   "text": "#\n\n Header\n\n# File:\nWarning# Project:\nATA Support# Written by:\t\t\tPaul Guyot (pguyot@kallisys.net)## Created on:\t\t\t01/24/2001# Internal version:\t\t9## Copyright:\t\t\t© 2001 by Paul Guyot.#\nAll rights reserved worldwide.#\n\nATA Support 1.0b9 is still under development. There are still serious limitations.Some data corruption problems have been reported, and the corresponding bugs haven'tbeen fixed. So beware when using this beta.Additionally, I'm in the process of making important modifications to the store engine.I think that the current release is nevertheless stable, but don't try to prove me wrong.YOU HAVE BEEN WARNED.If you use this software, it's at your own risk.See the website for news:http://www.kallisys.com/newton/ata/##\n\n #### Help!  I'm trapped in a Chinese computer factory! ####\n\n ##",
+   "chars": 801
+  },
+  {
+   "file": "Documentation/advanced.html",
+   "kind": "html",
+   "text": "Use ATA Cards with your Newton\n\nTOC | Welcome | Introduction | Installation | Supported Devices | First Contact | Partitionning | Stores | Advanced | Troubleshooting | Demo | Developers | Contact | Change History\n\nAdvanced Operations with the Cards\n\nATA Support Home Page\nPrevious Index Next\nCopyright © 2001 by Paul Guyot. All rights reserved worldwide.",
+   "chars": 354
+  },
+  {
+   "file": "Documentation/contact.html",
+   "kind": "html",
+   "text": "Use ATA Cards with your Newton\n\nTOC | Welcome | Introduction | Installation | Supported Devices | First Contact | Partitionning | Stores | Advanced | Troubleshooting | Demo | Developers | Contact | Change History\n\nContact\n\nATA Support Home Page\nPrevious Index Next\nCopyright © 2001 by Paul Guyot. All rights reserved worldwide.",
+   "chars": 327
+  },
+  {
+   "file": "Documentation/demo.html",
+   "kind": "html",
+   "text": "Use ATA Cards with your Newton\n\nTOC | Welcome | Introduction | Installation | Supported Devices | First Contact | Partitionning | Stores | Advanced | Troubleshooting | Demo | Developers | Contact | Change History\n\nDemo version\n\nATA Support Home Page\nPrevious Index Next\nCopyright © 2001 by Paul Guyot. All rights reserved worldwide.",
+   "chars": 332
+  },
+  {
+   "file": "Documentation/developers.html",
+   "kind": "html",
+   "text": "Use ATA Cards with your Newton\n\nTOC | Welcome | Introduction | Installation | Supported Devices | First Contact | Partitionning | Stores | Advanced | Troubleshooting | Demo | Developers | Contact | Change History\n\nInformations For Developers\n\nATA Support Home Page\nPrevious Index Next\nCopyright © 2001 by Paul Guyot. All rights reserved worldwide.",
+   "chars": 347
+  },
+  {
+   "file": "Documentation/first-contact.html",
+   "kind": "html",
+   "text": "Use ATA Cards with your Newton\n\nTOC | Welcome | Introduction | Installation | Supported Devices | First Contact | Partitionning | Stores | Advanced | Troubleshooting | Demo | Developers | Contact | Change History\n\nFirst Contact with the Card Slip\n\nATA Support Home Page\nPrevious Index Next\nCopyright © 2001 by Paul Guyot. All rights reserved worldwide.",
+   "chars": 352
+  },
+  {
+   "file": "Documentation/index.html",
+   "kind": "html",
+   "text": "Use ATA Cards with your Newton\n\nTOC | Welcome | Introduction | Installation | Supported Devices | First Contact | Partitionning | Stores | Advanced | Troubleshooting | Demo | Developers | Contact | Change History\n\nATA Support 1.0b9\nTable of contents\n\t•\tWelcome to ATA Support\n\t•\tIntroduction\n\t◦\tWhat is ATA Support?\n\t◦\tWhat is Shareware?\n\t◦\tGlossary\n\t◦\tAbout this Manual\n\t•\tInstallation\n\t◦\tWhat do I need?\n\t◦\tWhat's in ATA Support Archive?\n\t◦\tInstalling ATA Support\n\t◦\tRunning ATA Support\n\t•\tSupported Devices\n\t◦\tSupported ATA Cards\n\t◦\tSupported ATA Modes\n\t◦\tSupported Partition Maps & Partitions\n\t•\tFirst Contact with the Card Slip\n\t•\tPartitionning\n\t◦\tThe Partition Slip\n\t◦\tHow to choose the size of the Partitions?\n\t•\tStores on ATA Cards\n\t◦\tThe Card Slip\n\t◦\tThe Store Slip\n\t◦\tStore Operations\n\t◦\tUnmounting Stores\n\t•\tAdvanced Operations with the Cards\n\t◦\tThe Card Infos\n\t◦\tTesting the Card\n\t•\tTroubleshooting\n\t◦\tForcing Initialization of Stores\n\t◦\tPreventing Stores to auto-mount\n\t•\tDemo version\n\t•\n\t•\tInformations for Developers\n\t•\tContact\n\t•\tChange History\n\nATA Support Home Page\nNext\nCopyright © 2001 by Paul Guyot. All rights reserved worldwide.",
+   "chars": 1151
+  },
+  {
+   "file": "Documentation/installation.html",
+   "kind": "html",
+   "text": "Use ATA Cards with your Newton\n\nTOC | Welcome | Introduction | Installation | Supported Devices | First Contact | Partitionning | Stores | Advanced | Troubleshooting | Demo | Developers | Contact | Change History\n\nWhat do I need?\nATA Support can be used with the following Newtons:\n\t•\tNewton MP120 US with NewtonOS 2.0\n\t•\tNewton MP120 D with NewtonOS 2.0\n\t•\tNewton MP130 US\n\t•\tNewton MP130 D\n\t•\tNewton MP2000 US\n\t•\tNewton MP2100 US\n\t•\tNewton MP2100 D\n\t•\teMate 300 US\nIt won't work with any other Newton. ATA Support requires the way NewtonOS 2.x handles stores, and it won't work on NewtonOS 1.x because stores on these systems are too much based on the linearity of linear cards.\nIf you have a Newton with NewtonOS 2.x which isn't one of those listed here (for example a clone) and ATA Support doesn't work with your Newton, contact me, we'll fix the problem.\nWhat's in ATA Support Archive?\nThe archives which you can download from the Kallisys website includes the following elements:\n\t•\tThis documentation in HTML form\n\t•\tATA Support package\nPlease do not distribute the ATA Support demo package without the documentation. Please do not distribute the ATA Support full version package.\nInstalling ATA Support\nIf the default store is the internal store, installing ATA Support requires 300 KB free on the internal store for the installation process. After the installation, ATA Support will only use something like 100 KB on the internal store.\nIf the default store is not the internal store (i.e. some linear card), installing ATA Support requires either 300 KB on the default store and 150 KB on the internal store or 150 KB on the default store and 300 KB on the internal store.\nDo not install the package with ATA cards inserted in your Newton. Having an old copy of ATA Support active on your Newton is not a problem, though, it will be deleted by the installer.\nInstallation process ends with a restart of your Newton, so you'll better close every application you were running. No problem was reported when installing ATA Support except not enough space problems, but if you do have problems, try to deactivate all packages before doing the installation.\n\nATA Support is distributed as an installer package which you need to install first on your Newton (with Newton Package Installer, Newton Connection Utilities, UnixNPI or any other software doing this). Refer to the documentation of your software to learn how to install packages with it.\n\nOnce on your Newton, the installer will ask confirmation to delete a previous version of the software if any. Tapping \"No\" will abort the installation and leave your Newton unchanged.\n\nBecause installation requires to reboot the Newton, the installer will ask confirmation before proceeding. Tapping \"No\" will abort the installation. However, if you had a previous version of ATA Support installed, it has been deleted at this point (because you tapped \"Yes\" to the previous dialog).\n\nThe installer will ask you in which language you want to install ATA Support. Currently, ATA Support only exists in English. Tap the \"Next\" (full version) or \"Proceed\" (demo version) button. If you tap the Cancel button, the installation will be aborted and the Newton will be left unchanged.\n\nIf you're installing the full version, it will also ask you your registration code for the software. You can still abort the installation at this point. Once you've entered the registration code (double-tap to show the keyboard if required), tap the \"Proceed\" button.\n\nJust after having checked that you have enough room left to do the installation, the installer will decompress the ATA Support software.\n\nAnd finally install it.\n\nIf the installation was a success, the installer will reboot the Newton.\nRunning ATA Support\nOnce you installed ATA Support and after the reboot of your Newton, it will be present on your machine. Tapping its icon (normally in the Extensions folder of the Extras Drawer) will show the about box. The preferences are in the \"System Preferences\". These two things are the only interface elements you'll see until you insert an ATA card. There is nothing else to do than inserting an ATA card to start to use the software.\nNote: when no ATA card is inserted, ATA Support memory and CPU requirements are quite low. It doesn't do anything, most of the code is never called. However, a large part of the native code is copied in memory, on the contrary to regular packages. Regular packages uses the virtual memory mechanism, but of course, this isn't possible with packages which can be called by the virtual memory mechanism itself. Since you can have packages on an ATA card, ATA Support is involved in the virtual memory mechanism.\nIf you have a Newton with a low amount of available DRAM (especially the MP2000) and you don't use ATA cards much and you use NIE or experience slow-downs for example with Waba (Sean Luke reported this problem with older versions of the software), I suggest that you freeze ATA Support package when you don't use it. ATA Support package can be frozen any time (when there is no ATA card in of course) and thawed any time as well. When frozen, all memory used is freed.\n\nATA Support Home Page\nPrevious Index Next\nCopyright © 2001 by Paul Guyot. All rights reserved worldwide.",
+   "chars": 5268
+  },
+  {
+   "file": "Documentation/partitionning.html",
+   "kind": "html",
+   "text": "Use ATA Cards with your Newton\n\nTOC | Welcome | Introduction | Installation | Supported Devices | First Contact | Partitionning | Stores | Advanced | Troubleshooting | Demo | Developers | Contact | Change History\n\nPartitionning\n\nATA Support Home Page\nPrevious Index Next\nCopyright © 2001 by Paul Guyot. All rights reserved worldwide.",
+   "chars": 333
+  },
+  {
+   "file": "Documentation/stores.html",
+   "kind": "html",
+   "text": "Use ATA Cards with your Newton\n\nTOC | Welcome | Introduction | Installation | Supported Devices | First Contact | Partitionning | Stores | Advanced | Troubleshooting | Demo | Developers | Contact | Change History\n\nStores on ATA Cards\n\nATA Support Home Page\nPrevious Index Next\nCopyright © 2001 by Paul Guyot. All rights reserved worldwide.",
+   "chars": 339
+  },
+  {
+   "file": "Documentation/supported-devices.html",
+   "kind": "html",
+   "text": "Use ATA Cards with your Newton\n\nTOC | Welcome | Introduction | Installation | Supported Devices | First Contact | Partitionning | Stores | Advanced | Troubleshooting | Demo | Developers | Contact | Change History\n\nSupported ATA Cards\nThere are thousand of ATA cards around, so I can't maintain a full list of compatible cards. And of course, I can't test them all myself.\nThe ATA driver has been tested with various cards by users.\n\nATA Support Home Page\nPrevious Index Next\nCopyright © 2001 by Paul Guyot. All rights reserved worldwide.",
+   "chars": 537
+  },
+  {
+   "file": "Documentation/troubleshooting.html",
+   "kind": "html",
+   "text": "Use ATA Cards with your Newton\n\nTOC | Welcome | Introduction | Installation | Supported Devices | First Contact | Partitionning | Stores | Advanced | Troubleshooting | Demo | Developers | Contact | Change History\n\nTroubleshooting\n\nATA Support Home Page\nPrevious Index Next\nCopyright © 2001 by Paul Guyot. All rights reserved worldwide.",
+   "chars": 335
+  },
+  {
+   "file": "Documentation/welcome.html",
+   "kind": "html",
+   "text": "Use ATA Cards with your Newton\n\nTOC | Welcome | Introduction | Installation | Supported Devices | First Contact | Partitionning | Stores | Advanced | Troubleshooting | Demo | Developers | Contact | Change History\n\nWelcome to ATA Support\nWelcome to ATA Support. This software is the result of more than one year of research and development. It lets you use ATA cards for storage on NewtonOS 2.x more or less like linear cards. Indeed, NewtonOS can only use linear cards natively.\nThe Newton MessagePads can only use SRAM and Linear Flash cards (and only some of them). This is a problem because those cards are harder and harder to find. On the contrary, ATA compatible cards (ATA cards, CompactFlash, Sony MemoryStick and SmartMedia cards with an adapter) are more and more common because of digital cameras and other devices using them. Besides, linear cards are technically limited, because of the PCMCIA interface, to 64 MB (well, there are 128 MB linear cards, but those are incompatible with the drivers in the NewtonOS). On the other hand, there are 1 GB ATA and 2 GB ATA cards on the market.\nApple knew that the exclusive use of linear cards is a major drawback for the Newton. They tried to implement ATA support in the ROM. The development headers refer to ATA error codes and ATA constants. However, it was thought that such a software wasn't possible because it was believed that the Newton accesses data linearly which it doesn't most of the time.\nATA Support software is divided in three parts. There is an ATA driver to interface with the ATA cards, a transactional persistent object store engine to interface with the system and a user interface to interface with you :). The User Interface has been written in NewtonScript (there is no other option on NewtonOS) and everything else has been written in C++ (mostly) and assembly language (some little hacks here and there).\nThe software intensively uses the paradigm of P-Classes to interface with the system (cf the DDK Introduction about P-Classes). However, nothing was really planned in the system to provide support to other storage devices, so there are some limitations due to the hacks used to make it work.\n\nATA Support Home Page\nIndex Next\nCopyright © 2001 by Paul Guyot. All rights reserved worldwide.",
+   "chars": 2277
+  }
+ ],
+ "images": [
+  {
+   "file": "Documentation/images/big-logo.gif",
+   "src": "media/18fbbc013d80/big-logo.gif"
+  },
+  {
+   "file": "Documentation/images/installation-1.gif",
+   "src": "media/02c7e7a15d21/installation-1.gif"
+  },
+  {
+   "file": "Documentation/images/installation-2.gif",
+   "src": "media/a73a34644c46/installation-2.gif"
+  },
+  {
+   "file": "Documentation/images/installation-3.gif",
+   "src": "media/3625abc1341c/installation-3.gif"
+  },
+  {
+   "file": "Documentation/images/installation-4.gif",
+   "src": "media/3c096c04d590/installation-4.gif"
+  },
+  {
+   "file": "Documentation/images/installation-5.gif",
+   "src": "media/3799a55f3113/installation-5.gif"
+  },
+  {
+   "file": "Documentation/images/installation-6.gif",
+   "src": "media/bebade04541f/installation-6.gif"
+  },
+  {
+   "file": "Documentation/images/installation-7.gif",
+   "src": "media/7f50cce2b721/installation-7.gif"
+  },
+  {
+   "file": "Documentation/images/installation-8.gif",
+   "src": "media/9290cd82f2a8/installation-8.gif"
+  }
+ ],
+ "files": [
+  {
+   "file": "ATA Support-1.0b9.pkg",
+   "size": 97296,
+   "role": "package",
+   "download": "unna/drivers/ata/ATASupport1.0b9/ATA Support-1.0b9.pkg"
+  },
+  {
+   "file": "Known bugs.txt",
+   "size": 5165,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/drivers/ata/ATASupport1.0b9/Known bugs.txt"
+  },
+  {
+   "file": "Warning.txt",
+   "size": 940,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/drivers/ata/ATASupport1.0b9/Warning.txt"
+  },
+  {
+   "file": "Documentation/advanced.html",
+   "size": 1587,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/drivers/ata/ATASupport1.0b9/Documentation/advanced.html"
+  },
+  {
+   "file": "Documentation/contact.html",
+   "size": 1550,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/drivers/ata/ATASupport1.0b9/Documentation/contact.html"
+  },
+  {
+   "file": "Documentation/demo.html",
+   "size": 1569,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/drivers/ata/ATASupport1.0b9/Documentation/demo.html"
+  },
+  {
+   "file": "Documentation/developers.html",
+   "size": 1570,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/drivers/ata/ATASupport1.0b9/Documentation/developers.html"
+  },
+  {
+   "file": "Documentation/first-contact.html",
+   "size": 1594,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/drivers/ata/ATASupport1.0b9/Documentation/first-contact.html"
+  },
+  {
+   "file": "Documentation/index.html",
+   "size": 3310,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/drivers/ata/ATASupport1.0b9/Documentation/index.html"
+  },
+  {
+   "file": "Documentation/installation.html",
+   "size": 8194,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/drivers/ata/ATASupport1.0b9/Documentation/installation.html"
+  },
+  {
+   "file": "Documentation/introduction.html",
+   "size": 6282,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/drivers/ata/ATASupport1.0b9/Documentation/introduction.html"
+  },
+  {
+   "file": "Documentation/partitionning.html",
+   "size": 1564,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/drivers/ata/ATASupport1.0b9/Documentation/partitionning.html"
+  },
+  {
+   "file": "Documentation/stores.html",
+   "size": 1572,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/drivers/ata/ATASupport1.0b9/Documentation/stores.html"
+  },
+  {
+   "file": "Documentation/supported-devices.html",
+   "size": 1806,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/drivers/ata/ATASupport1.0b9/Documentation/supported-devices.html"
+  },
+  {
+   "file": "Documentation/troubleshooting.html",
+   "size": 1559,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/drivers/ata/ATASupport1.0b9/Documentation/troubleshooting.html"
+  },
+  {
+   "file": "Documentation/welcome.html",
+   "size": 3736,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/drivers/ata/ATASupport1.0b9/Documentation/welcome.html"
+  },
+  {
+   "file": "Documentation/images/big-logo.gif",
+   "size": 1607,
+   "role": "image",
+   "src": "media/18fbbc013d80/big-logo.gif",
+   "download": "unna/drivers/ata/ATASupport1.0b9/Documentation/images/big-logo.gif"
+  },
+  {
+   "file": "Documentation/images/installation-1.gif",
+   "size": 1068,
+   "role": "image",
+   "src": "media/02c7e7a15d21/installation-1.gif",
+   "download": "unna/drivers/ata/ATASupport1.0b9/Documentation/images/installation-1.gif"
+  },
+  {
+   "file": "Documentation/images/installation-2.gif",
+   "size": 1380,
+   "role": "image",
+   "src": "media/a73a34644c46/installation-2.gif",
+   "download": "unna/drivers/ata/ATASupport1.0b9/Documentation/images/installation-2.gif"
+  },
+  {
+   "file": "Documentation/images/installation-3.gif",
+   "size": 1481,
+   "role": "image",
+   "src": "media/3625abc1341c/installation-3.gif",
+   "download": "unna/drivers/ata/ATASupport1.0b9/Documentation/images/installation-3.gif"
+  },
+  {
+   "file": "Documentation/images/installation-4.gif",
+   "size": 3265,
+   "role": "image",
+   "src": "media/3c096c04d590/installation-4.gif",
+   "download": "unna/drivers/ata/ATASupport1.0b9/Documentation/images/installation-4.gif"
+  },
+  {
+   "file": "Documentation/images/installation-5.gif",
+   "size": 3623,
+   "role": "image",
+   "src": "media/3799a55f3113/installation-5.gif",
+   "download": "unna/drivers/ata/ATASupport1.0b9/Documentation/images/installation-5.gif"
+  },
+  {
+   "file": "Documentation/images/installation-6.gif",
+   "size": 2432,
+   "role": "image",
+   "src": "media/bebade04541f/installation-6.gif",
+   "download": "unna/drivers/ata/ATASupport1.0b9/Documentation/images/installation-6.gif"
+  },
+  {
+   "file": "Documentation/images/installation-7.gif",
+   "size": 2425,
+   "role": "image",
+   "src": "media/7f50cce2b721/installation-7.gif",
+   "download": "unna/drivers/ata/ATASupport1.0b9/Documentation/images/installation-7.gif"
+  },
+  {
+   "file": "Documentation/images/installation-8.gif",
+   "size": 1390,
+   "role": "image",
+   "src": "media/9290cd82f2a8/installation-8.gif",
+   "download": "unna/drivers/ata/ATASupport1.0b9/Documentation/images/installation-8.gif"
+  }
+ ],
+ "notPackages": []
+}

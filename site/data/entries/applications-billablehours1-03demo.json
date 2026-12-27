@@ -1,0 +1,64 @@
+{
+ "id": "applications-billablehours1-03demo",
+ "docs": [
+  {
+   "file": "billablehours-1.03-demo.sit.hqx/BH.DOC",
+   "kind": "text",
+   "text": "",
+   "chars": 37459,
+   "textDownload": "unpacked/5a82935cf7cd/BH.txt",
+   "textSize": 37459,
+   "preview": "Billable Hours 1.03 Docs\n\n-------------------------------------------------------------\n\nRevision history of documentation\n\n03/16/94 Recorded small changes in Revision history of the program section.\n\n03/14/94 Removed portion of Plans for the future section about adding \"kilometers\" option since that's done. Changed text throughout docs to avoid implying that distances always are labeled \"miles\" since they're not any longer.\n\n03/05/94 Added section Revision history of program.\n\n02/27/94 Price and ordering section: mentioned ability to \"upgrade\" from binary-only to binary plus source.\n\n02/24/94"
+  },
+  {
+   "file": "billablehours-1.03-demo.sit.hqx/ProjData",
+   "kind": "text",
+   "text": "constant kMyShortName:=\"Delete Billable Hours Data\";\nconstant kDelSoupName:=\"BillableHours:MONDO\";\nconstant kDelAppSym:='|BillableHours:MONDO|;\nconstant kDelAppShortName:=\"BillableHours\";\nconstant kMyVersion:=\"1.0b1\";",
+   "chars": 217
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "billablehours-1.03-demo.sit.hqx",
+   "size": 71160,
+   "role": "archive",
+   "download": "unna/applications/BillableHours1.03Demo/billablehours-1.03-demo.sit.hqx"
+  },
+  {
+   "file": "billablehours-1.03-demo.sit.hqx/DelData.pkg",
+   "size": 8392,
+   "role": "package",
+   "download": "unpacked/1fc8d94b8dc4/DelData.pkg"
+  },
+  {
+   "file": "billablehours-1.03-demo.sit.hqx/BILLHRS.PKG",
+   "size": 68528,
+   "role": "package",
+   "download": "unpacked/c56e8a9058d9/BILLHRS.PKG"
+  },
+  {
+   "file": "billablehours-1.03-demo.sit.hqx/DlBHData",
+   "size": 420,
+   "role": "other"
+  },
+  {
+   "file": "billablehours-1.03-demo.sit.hqx/delBh.DB",
+   "size": 8394,
+   "role": "other"
+  },
+  {
+   "file": "billablehours-1.03-demo.sit.hqx/BH.DOC",
+   "size": 37462,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "billablehours-1.03-demo.sit.hqx/ProjData",
+   "size": 218,
+   "role": "document",
+   "kind": "text"
+  }
+ ],
+ "notPackages": []
+}

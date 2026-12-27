@@ -1,0 +1,67 @@
+{
+ "id": "apple-development-examples-samplecodemac-dot2dot3sea",
+ "docs": [
+  {
+   "file": "Dot2Dot-3.sea.hqx/Dot2Dot-3/Dot2Dot.text",
+   "kind": "text",
+   "text": "// Text of project Dot2Dot written on 11/20/95 at 5:59 PM\n// Beginning of text file Project Data\n/*\n  Dot2Dot Project Data\n  Copyright: © Apple Computer, Inc. 1993-1995. All Rights Reserved.\n */\n\n\nrefNum := OpenResFileX(\"Dot2Dot.rsrc\");\n  DefConst('kMrT,GetPICTAsBits(\"MrT\",true));\nCloseResFileX(refNum);\n\n42;\n// End of text file Project Data\n// Beginning of file Dot2Dot.t\n\n// Before Script for \"baseView\"\nnil // Copyright © 1993-1995 Apple Computer, Inc.  All rights reserved.\n\n\nbaseView :=\n    {title: \"Dot2Dot\",\n     viewBounds: {top: 0, left: 0, right: 240, bottom: 336},\n     viewEffect: 67083429,\n     viewSetupFormScript:\n       func()\n       begin\n       \t// resize to fit on all \"small\" newtons.\n       \tlocal b := GetAppParams();\n       \tconstant kMaxWidth := 240;\n       \tconstant kMaxHeight := 336;\n       \tself.viewBounds := RelBounds(b.appAreaLeft, b.appAreaTop,\n       \t\t\t\t\t\t\t\t\t\t  MIN(b.appAreaWidth, kMaxWidth),\n       \t\t\t\t\t\t\t\t\t\t  MIN(b.appAreaHeight, kMaxHeight));\n       end,\n     debug: \"baseView\",\n     _proto: @157\n    };\n\ndrawingArea :=\n    {viewFlags: 529,\n     viewFormat: 336,\n     viewBounds: {left: 0, top: 40, right: 230, bottom: 270},\n     viewDrawScript:\n       func() // draw points based on polygon information\n       begin\n\n       // then draw points based on the polygon (pensize 2)\n           :DrawShape(thePolygon, {penSize: 2});\n       end,\n     thePolygon: nil,\n     viewClickScript:\n       func(unit)    // detect clicks and create a polygon based on the clicking\n       begin\n\n       // get global coordinates\n           local temp := :GlobalBox();\n\n       // get pen down locations\n           newX := GetPoint(unitFirstX, unit);\n           newY := GetPoint(unitFirstY, unit);\n\n       // calculate the real values (local coordinates)\n           newX := newX - temp.left;\n           newY := newY - temp.top;\n\n       // store these points into the pointArray\n           pointArray := SetAdd(pointArray, newX, nil);\n           pointArray := SetAdd(pointArray, newY, nil);\n\n       // build a new polygon shape\n          thePolygon := nil;\n          thePolygon := MakePolygon(pointArray);\n\n       If length(pointArray) = 2*14 then\n         SetValue(self,'icon,kMrT);\n\n       // then force redraw\n           :Dirty();\n       end,\n     newX: nil,\n     newY: nil,\n     pointArray: nil,\n     viewSetupFormScript:\n       func()\n       begin\n           pointArray := [];\n           thePolygon := MakePolygon(pointArray);\n       end,\n     eraseArea:\n       func()    // erase the contents of the viewbounds rect\n       begin\n           :DrawShape(MakeRect(viewbounds.top, viewBounds.left, viewBounds.bottom, viewBounds.right),\n                       {fillPattern: 1});\n       end,\n     ZapArray:\n       func()    // zap array to zero, and force a redraw (in other words erase!)\n       begin\n           SetLength(pointArray, 0);\n           thePolygon := MakePolygon(pointArray);\n           :Dirty();\n       end,\n     viewJustify: 16,\n     icon: GetPictAsBits(\"MrT\", 1),\n     debug: \"drawingArea\"\n     ,\n     viewClass: 76\n    };\nAddStepForm(baseView, drawingArea);\nStepDeclare(baseView, drawingArea, 'drawingArea);\n\n\ntheInfo :=\n    {text: \"I pity the fool who connects the dots\",\n     viewBounds: {left: 18, top: 18, right: 218, bottom: 34},\n     debug: \"theInfo\",\n     _proto: @218\n    };\nAddStepForm(baseView, theInfo);\n\n\nwipeOut :=\n    {text: \"Erase Poly\",\n     viewBounds: {left: 0, top: 276, right: 100, bottom: 296},\n     buttonClickScript:\n       func()    // call Erase function inside DrawingArea\n       begin\n           drawingArea:ZapArray();\n           SetValue(drawingArea,'icon,nil);\n       end,\n     viewJustify: 8388630,\n     debug: \"wipeOut\",\n     _proto: @226\n    };\nAddStepForm(baseView, wipeOut);\n\n\nconstant |layout_Dot2Dot.t| := baseView;\n// End of file Dot2Dot.t",
+   "shared": true,
+   "chars": 3812
+  },
+  {
+   "file": "Dot2Dot-3.sea.hqx/Dot2Dot-3/Project Data",
+   "kind": "text",
+   "text": "/*\n  Dot2Dot Project Data\n  Copyright: © Apple Computer, Inc. 1993-1995. All Rights Reserved.\n */\n\n\nrefNum := OpenResFileX(\"Dot2Dot.rsrc\");\n  DefConst('kMrT,GetPICTAsBits(\"MrT\",true));\nCloseResFileX(refNum);\n\n42;",
+   "shared": true,
+   "chars": 212
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Dot2Dot-3.sea.hqx",
+   "size": 49324,
+   "role": "archive",
+   "download": "unna/apple/development/Examples/SampleCodeMac/Dot2Dot-3.sea.hqx"
+  },
+  {
+   "file": "Dot2Dot-3.sea.hqx/Dot2Dot-3/Dot2Dot.rsrc",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "Dot2Dot-3.sea.hqx/Dot2Dot-3/Dot2Dot.pkg",
+   "size": 36656,
+   "role": "package",
+   "download": "unpacked/545f6aa5c8bd/Dot2Dot.pkg"
+  },
+  {
+   "file": "Dot2Dot-3.sea.hqx/Dot2Dot-3/Dot2Dot.text",
+   "size": 3880,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Dot2Dot-3.sea.hqx/Dot2Dot-3/Dot2Dot",
+   "size": 730,
+   "role": "other"
+  },
+  {
+   "file": "Dot2Dot-3.sea.hqx/Dot2Dot-3/Dot2Dot.t",
+   "size": 5442,
+   "role": "other"
+  },
+  {
+   "file": "Dot2Dot-3.sea.hqx/Dot2Dot-3/README.Dot2Dot",
+   "size": 491,
+   "role": "other"
+  },
+  {
+   "file": "Dot2Dot-3.sea.hqx/Dot2Dot-3/Project Data",
+   "size": 213,
+   "role": "document",
+   "kind": "text"
+  }
+ ],
+ "notPackages": []
+}

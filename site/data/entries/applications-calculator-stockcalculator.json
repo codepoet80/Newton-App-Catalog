@@ -1,0 +1,33 @@
+{
+ "id": "applications-calculator-stockcalculator",
+ "docs": [
+  {
+   "file": "stock-calculator-1.1.sit.hqx/ReadMe.txt",
+   "kind": "text",
+   "text": "Stock Calculator 1.1\n(c) Copyright 1998 System Support Products, Inc.\nWritten by Lou Forlini\n\nStock Calculator is the perfect assistant for anyone doing online stock trading!\n\nStock Calculator is a profit/loss and share price calculator application. Stock Calculator is also ideal for performing 'what if' analyses, such as determining what share price a stock needs to attain in order to return a specified profit.\n\nWhen buying stock, Stock Calculator can determine the total cash outlay, per share buying price, or number of shares.\n\nWhen selling stock, Stock Calculator can take the buy information and determine the profit amount or the per share selling price.\n\nFlat rate or percentage commissions can be included in the calculations.\n\nA built-in Stock Fractions table is available for performing at-a-glance conversions between dollar amount share prices and stock fractions in 1/64 increments.\n\nSYSTEM REQUIREMENTS\n\nStock Calculator requires a Newton using Newton OS 1.x or 2.x.\n\nINSTALLATION NOTE\n\nWhen using Stuffit Expander for Windows to decompress the package file, please make sure both of the Cross Platform Options are set to 'Never'.\n\nUSING STOCK CALCULATOR\n\n\"Buy\" transactions. Select the field that you want calculated by tapping the button to the right of the field. Enter values for the remaining fields:\n\no  Share Price is the cost for one share of stock. You can enter the share price as an integer and fraction (10 1/2), or as a decimal number (10.50). When this field is calculated, the result is displayed in the format specified in the Preferences view.\n\no  Number of Shares is the total number of shares for the transaction.\n\no  Cash Outlay is the total cost of the Buy transaction.\n\n\"Sell\" transactions. Select the field that you want calculated by tapping the button to the right of the field. Enter a value for the remaining field (you also need to have the Buy information filled in):\n\no  Sell Price is the selling price for one share of stock. You can enter the share price as an integer and fraction (10 1/2), or as a decimal number (10.50). When this field is calculated, the result is displayed in the format specified in the Preferences view.\n\no  Profit Amount is the total dollar gain or loss on the Buy and Sell transactions.\n\nInclude Commissions. When this checkbox is set, the commission specified in the Preferences view is included in the calculations for both the Buy and Sell transactions.\n\nPreferences. You can show the Preferences view by tapping the Info button and selecting Prefs.\n\no  Price Units. The Price Units setting determines how the Share Price and Sell Price values are shown when they are calculated. You can select either Fractions or Decimals.\n\no  Commission. Set the commission type (Flat Rate or Percentage) and the rate. The commission is applied to the transactions when the Include Commissions checkbox is set in the main view.\n\nNotes\n\no  When you are entering values with fractions, make sure to leave a space between the integer part of the number and the fraction.\n\no  When converting decimal numbers to fraction format, Stock Calculator always rounds up to the next 1/64 increment. For example, .51 is rounded up to 33/64.\n\no  You can show the Stock Fractions conversion table by tapping the Info button and selecting Fractions.\n\no  The contents of calculated fields and Info views (including the Stock Fractions table) can be selected and copied to the clipboard or other applications.\n\nVERSION HISTORY\n\nRelease 1.1\n\no  A new Stock Fractions table allows at-a-glance conversions between dollar amount share prices and stock fractions in 1/64 increments.\n\no  A change has been made to allow the contents of calculated fields and Info views (including the new Stock Fractions table) to be selected and copied to the clipboard or other applications.\n\no  Minor program corrections.\n\nREGISTRATION\n\nPlease register!\n\nThe unregistered version of Stock Calculator will operate for 30 days, and will show the Registration view each time you start the application.\n\nStock Calculator can be registered for US$15 through Kagi Shareware. Kagi accepts credit cards, cash, or checks. If the Newton Register program is installed you can use it by tapping the Register button in the Registration view, or you can register online using Kagi's web site at:\n\nhttp://order.kagi.com/?3SS\n\nIMPORTANT: Your Newton name is used to build your registration code. If your name is different than the one in your Newton, please include your Newton name with your order.\n\nAfter you register, you will receive a registration code by e-mail. To enter your code, go to the Registration view and tap the Enter Code button.\n\nDISCLAIMER\n\nStock Calculator is distributed on an 'as is' basis without warranty of any kind either express or implied, including, but not limited to, implied warranties of merchantability and fitness for a particular purpose.\n\nACKNOWLEDGMENTS\n\nSpecial thanks to Walter Forlini for beta testing on Newton OS 2.x, and to Betty Forlini for program design help.\n\nCONTACT INFORMATION\n\nSystem Support Products, Inc.\n7620 Arlen Street\nAnnandale, VA  22003\n\nTel: (703) 642-8760\nFax: (703) 642-8767\n\nWeb: http://www.netcom.com/~sspi\nE-mail: support@sspi-software.com",
+   "chars": 5218
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "stock-calculator-1.1.sit.hqx",
+   "size": 29925,
+   "role": "archive",
+   "download": "unna/applications/calculator/StockCalculator/stock-calculator-1.1.sit.hqx"
+  },
+  {
+   "file": "stock-calculator-1.1.sit.hqx/Stock Calculator.pkg",
+   "size": 50280,
+   "role": "package",
+   "download": "unpacked/21ffed666dbe/Stock Calculator.pkg"
+  },
+  {
+   "file": "stock-calculator-1.1.sit.hqx/ReadMe.txt",
+   "size": 5328,
+   "role": "document",
+   "kind": "text"
+  }
+ ],
+ "notPackages": []
+}

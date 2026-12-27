@@ -1,0 +1,164 @@
+{
+ "id": "utilites-russdictionary",
+ "docs": [
+  {
+   "file": "RussDict.sit/RussDict/readme-English.txt",
+   "kind": "text",
+   "text": "Small English-Russian Dictionary for Newton for MP 2k.\nThis Dictionary is designed for Newton 2000, 2100 and eMate in Portrait\nscreen orientation. For previous Newton models use the special MP 1x0 version\nof Dictionary.\n\nThe dictionary contains 6000 entries and may be useful for anyone studying\nRussian. It comes in two versions:\n\n\tTranslit - it contains Russian words written in English letters. You should\nuse this version if your Newt is not \"Russified\" and you don't want to\ninstall any additional Cyrillic fonts. Also useful if you don't read\nRussian.\n\n\tCyrillic - it contains Russian words written in Cyrillic. For viewing\nCyrillic characters you'll need either a \"Russified\" Newton, or to install\nCyrillic font on your US or German Newt (the Cyrillic font is included in this\npackage as Fonts.pkg).\n\nThis Dictionary is made from a freeware English-Russian Dictionary for MS Word\n(by Benedict Hopkins)\n\nThe files are in consists of three sub-folders:\n\nCyrillic Dictionary:\nThis sub-folder contains three packages from Anton Balaban <antonbal@mail.ru>:\n\n  EngRus Dict Cyrillic 1x0.pkg\n  EngRus Dict Cyrillic2k.pkg\n    A 6000-word dictionary using Cyrillic (Russian) characters.\n    Install the 2k version or the 1x0 version depending on your Newton.\n    The 2k version will work on any MessagePad 2x00, after installing Fonts.pkg.\n    THE 1X0 PACKAGE WILL ONLY WORK ON A RUSSIAN NEWTON 1x0.\n\n    How to use:  You may use Table of Contents (A to Z) or \"Find\" feature of\n    your Newton to locate a desired word.\n\n\tAll cyrillic words in MP2k version are in MacCyrillic encoding (NOT\n\tUnicode). In 1x0 version all Russian words are in Unicode. If you want to\n\tuse the \"Find\" feature for Russian words you must use a keyboard or other\n\tinput method (such as FreeStyle) which works in the appropriate encoding\n\t(MacCyrillic on MP2k or Unicode on 1x0).\n\n  Fonts.pkg\n    The fonts package is necessary to properly display the dictionary.\n    Install this package if you are using the EngRus Dict Cyrillic2k.pkg\n\n  Cyrillic Kbd.pg\n     Optional. A Cyrillic keyboard that makes it possible to enter Cyrillic\n     text on the Newton.\n\n     Use Preferences->Locale->Keyboard->Russian to select this keyboard.\n     Use the asterisk key to select the Mac encoding for the dictionary.\n     Use the \"E\" key to toggle between English and Cyrillic letters.\n\n     Note that if you want to enter Russian text in the Notepad,\n     you need to use Styles to select one of the RU fonts.\n\nTransliterated Dictionary\nThis folder contains two packages created by Eric Schneck <eschneck@mindspring.com>\n  RussDict 1x0.pkg\n  RussDict2k.pkg\n    The same 6000-word dictionary, but using English letters instead of\n    Cyrillic. Does not require installation of any additional software.\n    The 1x0 package will work on any 1x0 Newton; the 2k package will work\n    on any MessagePad 2x00.\n\n  Source folder\n     A folder with the NewtonPress source for the transliterated dictionaries.\n\n\nMalaslov\n    This folder contains the original materials created by Benny Hopkins.\n    See the readme.doc for more information about his dictionary.\n\n\nThis compilation created by Anton Balaban <antonbal@mail.ru> and\n                            Eric Schneck <eschneck@mindspring.com>",
+   "chars": 3244
+  },
+  {
+   "file": "RussDict.sit/RussDict/Readme-Russian.htm",
+   "kind": "html",
+   "text": "¿Ì„ÎÓ-ÛÒÒÍËÈ ÒÎÓ‚‡¸ ‰Îˇ Õ¸˛ÚÓÌ‡\n›ÚÓÚ ÒÎÓ‚‡¸ ÒÓ‰ÂÊËÚ ÓÍÓÎÓ 6000 ÒÎÓ‚ Ë ‚˚‡ÊÂÌËÈ. ‘‡ÈÎ EngRus Dict Cyrillic2k.pkg ÔÂ‰Ì‡ÁÌ‡˜ÂÌ ‰Îˇ Newton 2000, 2100 Ë eMate 300 ‚ ÔÓÚÂÚÌÓÈ ÓËÂÌÚ‡ˆËË ˝Í‡Ì‡. ƒÎˇ ·ÓÎÂÂ ‡ÌÌËı Õ¸˛ÚÓÌÓ‚ (120, 130, ‡ ‚ÓÁÏÓÊÌÓ Ë ·ÓÎÂÂ ‰Â‚ÌËı) ËÒÔÓÎ¸ÁÛÈÚÂ EngRus Dict Cyrillic 1x0.pkg.\nƒÎˇ ÍÓÂÍÚÌÓ„Ó ÓÚÓ·‡ÊÂÌËˇ ÛÒÒÍËı ·ÛÍ‚ ‚‡¯ Õ¸˛ÚÓÌ ‰ÓÎÊÂÌ ·˚Ú¸ ÛÒËÙËˆËÓ‚‡Ì. ≈ÒÎË ‚˚ ÌÂ ıÓÚËÚÂ ÛÒËÙËˆËÓ‚‡Ú¸ Ò‚ÓÈ Õ¸˛ÚÓÌ, Ì‡ www.unna.org ‰ÓÒÚÛÔÌ‡ ‚ÂÒËˇ ‰‡ÌÌÓ„Ó ÒÎÓ‚‡ˇ ‚ Ú‡ÌÒÎËÚÂ. ÀË·Ó ‚˚ ÏÓÊÂÚÂ ÔÓÒÚ‡‚ËÚ¸ ÛÒÒÍËÂ ¯ËÙÚ˚ (ÔËÎ‡„‡˛ÚÒˇ, Ù‡ÈÎ Fonts.pkg, ÌÓ ÓÌË ÍÓÂÍÚÌÓ ‡·ÓÚ‡˛Ú ÚÓÎ¸ÍÓ Ò MP 2k).\nƒÎˇ ÚÓ„Ó, ˜ÚÓ·˚ Ì‡ÈÚË ÌÛÊÌÓÂ ÒÎÓ‚Ó, ÓÚÍÓÈÚÂ ÒÓ‰ÂÊ‡ÌËÂ ÍÌË„Ë (ÔÓ ·ÛÍ‚‡Ï ‡Î‡Ù‡‚ËÚ‡ A-Z) ÎË·Ó ËÒÔÓÎ¸ÁÛÈÚÂ ÙÛÌÍˆË˛ \"Find\" ‚‡¯Â„Ó Õ¸˛ÚÓÌ‡.\n Ó‰ËÓ‚ÍË\n¬ ‚ÂÒËË ‰Îˇ MP 2k ‚ÂÒ¸ ÛÒÒÍËÈ ÚÂÍÒÚ ÔÂ‰ÒÚ‡‚ÎÂÌ ‚ ÍÓ‰ËÓ‚ÍÂ MacCyrillic\n¬ ‚ÂÒËË ‰Îˇ MP 1x0 ÛÒÒÍËÈ ÚÂÍÒÚ ‚ ÍÓ‰ËÓ‚ÍÂ Unicode\n›ÚÓÚ ÒÎÓ‚‡¸ Ò‰ÂÎ‡Ì ËÁ ·ÂÒÔÎ‡ÚÌÓ„Ó \"¿Ì„ÎÓ-–ÛÒÒÍÓ„Ó —ÎÓ‚‡ˇ ‰Îˇ MS Word\" ¡ÂÌÂ‰ËÍÚ‡ ’ÓÔÍËÌÒ‡ (Benedict Hopkins)\n»‰Âˇ Ë ‚ÂÒËˇ ÒÎÓ‚‡ˇ ‚ Ú‡ÌÒÎËÚÂ - ›ËÍ ÿÌÂÍ (Eric Schneck)\n¬ÂÒËˇ ÒÎÓ‚‡ˇ ‚  ËËÎÎËˆÂ - ¿ÌÚÓÌ ¡‡Î‡·‡Ì",
+   "chars": 1089
+  },
+  {
+   "file": "RussDict.sit/RussDict/MALASLOV Folder/README.DOC",
+   "kind": "word",
+   "text": "Russian-English, English Russian Dictionary\nThis dictionary has 6,000 words. The concept behind it is very simple. I have created a macro built around the search function in Word. By entering an English or a Russian word, the macro will take you to word in question and the translation will be beside it. The dictionary is in English alphabetical order. I will produce another version with the words in Russian alphabetical order soon.\nI could have designed the macro so that the translation would appear in a message box, but by being able to see all the words around the translation, one can see the other words which may include a better translation of the word you are looking for.\nUnfortunately, the search function will find the first instance of the word, which may not necessarily be principal meaning of the word; for example, if you are looking for \"room\", the macro may find the translation of \"boiler room\" first. This is because the dictionary is in alphabetical order and I can't think of any practical way of identifying the principal meaning of a word. A possible way would be to sort the words into two lists; the main words first and the others. But then you would loose the ability to see the related words around the translation. Any ideas to solve this problem would be welcome.\nThere are four ways to active the macro;\n\tby clicking on the macro button at the top of the dictionary\n\tby pressing the F4 key or\n\tby clicking on the\nEMBED PBrush \\s  \\* mergeformat\n button or\n\tby using the menu (press Alt-E, W)\nA dialog box will appear. Type in the word you are looking for (if you are entering a Russian word, then you will have to use the keyboard driver to get the cyrillic to appear).\nThere is an option to search for whole words only or for part of words. This option is particularly useful for Russian words as the ending often depends on the case, gender etc.\nIf the word is not what you are looking for, you can try to find it again\n\tby pressing the F3 key or\n\tby clicking the\nEMBED PBrush \\s  \\* mergeformat\n button or\n\tby using the menu (press Alt-E, R)\nuntil you find the word that you are looking for.\nThat's all there is to it!\n\nTips\nIf you are still unsure about the meaning of a word, try finding other instances of the word by pressing F3 or clicking on the\nEMBED PBrush \\s  \\* mergeformat\n button or Alt-E, R. Sometimes you can get a better understanding of the word in this way.\nIf you are a beginner to Russian and you do not yet know the grammatical endings of Russian words, search for the translation by omitting the last two or more letters of the Russian word and choose the \"Part of word\" option.\n\nLIMITED WARRANTY AND DISCLAIMER OF WARRANTY\n\tTHIS SOFTWARE AND ACCOMPANYING WRITTEN MATERIALS (INCLUDING INSTRUCTIONS FOR USE) ARE PROVIDES \"AS IS\" WITHOUT WARRANTY OF ANY KIND. FURTHER, I, S.A. Benedict HOPKINS (SABH) DO NOT WARRANT, GUARANTEE, OR MAKE ANY REPRESENTATIONS REGARDING THE USE, OR THE RESULTS OF USE, OF THE SOFTWARE OR WRITTEN MATERIALS IN TERMS OF CORRECTNESS, ACCURACY, RELIABILITY,CURRENTNESS, OR OTHERWISE. THE ENTIRE RISK AS TO THE RESULTS AND PERFORMANCE OF THE SOFTWARE IS ASSUMED BY YOU. IF THE SOFTWARE OR WRITTEN MATERIALS ARE DEFECTIVE YOU, AND NOT SABH OR ANYBODY ELSE ASSUME THE ENTIRE COST OF ALL NECESSARY SERVICING, REPAIR, OR CORRECTION.\n\tTHE ABOVE IS THE ONLY WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE, THAT IS MADE BY SABH, ON THIS PRODUCT.\nNO ORAL OR WRITTEN INFORMATION OR ADVICE GIVEN BY SABH, OR ANYBODY ELSE SHALL CREATE A WARRANTY OR IN ANY WAY INCREASE THE SCOPE OF THIS WARRANTY AND YOU MAY NOT RELY ON ANY SUCH INFORMATION OR ADVICE. YOU MAY HAVE OTHER RIGHTS WHICH VARY FROM COUNTRY TO COUNTRY.\n\tNEITHER SABH NOR ANYONE ELSE WHO HAS BEEN INVOLVED IN THE CREATION, PRODUCTION OR DELIVERY OF THIS PRODUCT SHALL BE LIABLE FOR ANY DIRECT, INDIRECT, CONSEQUENTIAL OR INCIDENTAL DAMAGES (INCLUDING DAMAGES FOR LOSS OF BUSINESS PROFITS, BUSINESS INTERRUPTION, LOSS OF BUSINESS INFORMATION, AND THE LIKE) ARISING OUT OF THE USE OR INABILITY TO USE SUCH PRODUCT EVEN IF SABH HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.\n\tThis Limited Warranty shall be governed and construed in accordance with the laws of the European Union.\nACKNOWLEDGEMENT\nBY USING THIS PRODUCT YOU ACKNOWLEDGE THAT YOU HAVE READ THIS LIMITED WARRANTY, UNDERSTAND IT, AND AGREE TO BE BOUND BY ITS' TERMS AND CONDITIONS. YOU ALSO AGREE THAT THE LIMITED WARRANTY IS THE COMPLETE AND EXCLUSIVE STATEMENT OF AGREEMENT BETWEEN THE PARTIES AND SUPERSEDE ALL PROPOSALS OR PRIOR AGREEMENTS, ORAL OR WRITTEN, AND ANY OTHER COMMUNICATIONS BETWEEN THE PARTIES RELATING TO THE SUBJECT MATTER OF THE LIMITED WARRANTY.\n\nInstallation\nEither type \"a:\\install\" at the DOS prompt or install program manually as laid out below.\nNota Bene.\tYou MUST have a keyboard Driver program!\tSee below for details on how to obtain a keyboard driver.\nThere should be the following files in the zip file\n\tmal-slov.doc\tthe dictionary itself\n\tfreeware.dot\tthe template\n\tmsserifec.fon\tthe MS Sans Serif cyrillic font\n\tdialog.fon\tthe cyrillic dialog fonts for Word\nFirst, make a back up of your current Word Dialog font before installing the cyrillic dialog font. It should be in the directory that you have Word installed. e.g. c:\\winword\nThen copy the dialog font into the directory.\nThe template should be installed in the directory where all the Word templates are installed.\nInstall the MS Sans Serif font into the Windows System directory. e.g. c:\\win\\system and install the font through the Control Panel.\nOpen mal-slov.doc and everything should work!\nIf you are using Word 6, initially the macro will not work and the program will ask you if you want to convert the macro to Word 6 format. Press \"OK\" and Word 6 will convert the macro for you and everything should work.\n\nAdvertisement\nIf you want the 66,600 word version of this dictionary, send $15 to\nS.A. Benedict HOPKINS\nRue de la station, 132\nB-1640 Rhode-St-Genese\nBelgium\n\nYou can also register on CompuServe for only $10.00. To order the dictionary through CompuServe, GO SWREG and the registration ID is :  # 8946.\nIf the demand is big enough, I will try to set up an E-cash account on the Internet.\nI also have a Russian-English vocabulary driller available, made up of 2,175 most commonly used Russian words or phrases and 600 verbs. I also have included some grammar tables for easy reference.\nIt is Freeware and is based on an Excel 4 spreadsheet. It is an excellent tool for all beginner students of Russian. Look for rus-dril.zip.\nI have also created a template that includes macros that will transliterate cyrillic text, either CP1251 or KOI8 (Relcom), to latin characters. By transliterating cyrillic characters to Latin, it is possible to communicate to virtually any e-mail system.\nI have also included a template for letters to Russia in the Russian format. This may or may not help your letters to get there. But, if you are inside Russia, you will have to send letters to Russian addresses in this way. Look for rus-tool.zip\n\nLeave your comments/suggestions/problems/ideas by e-mail to\nBenny Hopkins\nCompuServe Mail: 100070,775\nInternet: 100070.775@compuserve.com\n\nPlease visit my Homepage on the WWW at \"http://ourworld.compuserve.com:/homepages/EuroRat/\" for the latest support, information and tips.\nInformation\nThe file is 'read only' so you cannot accidentally delete or change the dictionary.\nNotes\nAnybody that sends me corrections or suggestions will get the full 66,600 word dictionary for free.\nKeyboard Driver Programs\nThe two most common keyboard driver programs are CyrWin and ParaWin.\nCyrWin can be obtained from the following site.\nftp://infomeister.osc.edu/pub/central_eastern_europe/russian/windows/cyrwin/\nParaGraph International who produce ParaWin can be contacted by e-mail at \"www@paragraph.com\" or visit their home page at \"http://www.paragraph.com/welcome.htm\".\nKto-nibud' s adresom ehlektronnoj pochty v SNG poluchit' bezplatnyj bol'shoj slovar'!\nÊòî-íèáóäü ñ àäðåñîì ýëåêòðîííîé ïî÷òû â ÑÍÃ ïîëó÷èòü áåçïëàòíûé áîëüøîé ñëîâàðü!\nCopyright © 1995-1996 S.A.Benedict Hopkins\n\n\nave creat\nãÉ.å¬Açä\nˇˇˇˇˇˇˇˇˇˇˇˇˇˇÛ3ˇ\nwwwwwwwwwww\nwwwwwwwwwww\nààààààààààw\nààààààààààw\nààÄàÄàààw\nààààààààààw\nààààààààààw\nˇˇˇˇˇˇˇˇˇˇ˜\nˇˇˇˇˇˇˇˇˇˇˇˇˇˇˆa-\nààààààààààw\nààˇ∫\nˇˇˇˇˇˇˇˇˇˇˇˇˇˇÒ\nˇˇˇˇˇˇˇˇˇˇˇˇˇˇÒ\nwwwwwwwwwwwpˇÒ\n˜wwwwwwwwwwpˇÒ\n¯àààààààààápˇÒ\n¯àààààààààápˇÒ\n¯àààààààààápˇÒ\n¯àààÄ\nàààápˇÒ\n¯ààÄ\nààápˇÒ\nààápˇ±\nààápˇ±\nàápˇÒ\nàápˇÒ\nàápˇÒ\nˇ¯àà\nààápˇ\nˇ¯àà\nààápˇ\n¯ààààà\nààápˇˇˇ¯ààààà\nààápˇˇˇ¯àààààààààápˇôô¯àààààààààápˇààˇˇˇˇˇˇˇˇˇˇˇpˇ\nˇˇˇˇˇˇˇˇˇˇˇˇˇˇfa-\npˇˇˇ¯ààààà\nààápˇˇˇ¯ààˇ\nˇˇˇˇˇˇˇˇˇˇˇˇˇˇÒ\nˇˇˇˇˇˇˇˇˇˇˇˇˇˇÒ\nwwwwwwwwwwwpˇÒ\n˜wwwwwwwwwwpˇÒ\n¯àààààààààápˇÒ\n¯àààààààààápˇÒ\n¯àààààààààápˇÒ\n¯àààÄ\nàààápˇÒ\n¯ààÄ\nààápˇÒ\nààápˇ±\nààápˇ±\nàápˇÒ\nàápˇÒ\nàápˇÒ\nˇ¯àà\nààápˇ\nˇ¯àà\nààápˇ\n¯ààààà\nààápˇˇˇ¯ààààà\nààápˇˇˇ¯àààààààààápˇôô¯àààààààààápˇààˇˇˇˇˇˇˇˇˇˇˇpˇ\nˇˇˇˇˇˇˇˇˇˇˇˇˇˇfa-\npˇˇˇ¯ààààà\nààápˇˇˇ¯ààÄ\nPBrush\n0 0 29 24\nˇˇˇˇˇˇˇˇˇˇˇˇˇˇ\nwwwwwwwwwww\nwwwwwwwwwww\nààààààààààw\nààààààààààw\nààÄàÄàààw\nààààààààààw\nààààààààààw\nˇˇˇˇˇˇˇˇˇˇ˜\nˇ¯àˇˇˇˇˇˇˇˇˇˇˇˇˇˇÛ3\nMETAFILEPICT\nÖ˝ˇˇà\nˇˇˇˇˇˇˇˇˇˇˇˇˇˇÛ3ˇ\nwwwwwwwwwww\nwwwwwwwwwww\nààààààààààw\nààààààààààw\nààÄàÄàààw\nààààààààààw\nààààààààààw\nˇˇˇˇˇˇˇˇˇˇ˜\nˇˇˇˇˇˇˇˇˇˇˇˇˇˇˆa-\nààààààààààw\nPBrush\n0 0 28 25\nˇˇˇˇˇˇˇˇˇˇˇˇˇˇˇÔˇˇˇˇˇˇˇˇˇˇˇˇˇˇ\nˇ≥3wwwwwwwwwwwpˇ\n˜wwwwwwwwwwpˇfF¯àààààààààápˇ\n¯àààààààààápˇww¯àààààààààápˇˇˇ¯àààÄ\nàààápˇ»Ã¯ààÄ\nààápˇ\nààápˇÃÃ¯àà\nààápˇ33¯àÄ\nàápˇÄà¯àÄ\nàápˇQ\nàápˇˇˇ¯àÄ\nàápˇâπ¯àà\nààápˇ\nààápˇ≥3¯ààààà\nààápˇ\n¯ààààà\nààápˇ\nb¯àààààààààápˇ\n¯àààààààààápˇUUˇˇˇˇˇˇˇˇˇˇˇpˇˇˇˇ\nˇÃÃˇˇˇˇˇˇˇˇˇˇˇˇˇˇ\nMETAFILEPICT\nk˝ˇˇà\nˇˇˇˇˇˇˇˇˇˇˇˇˇˇÒ\nˇˇˇˇˇˇˇˇˇˇˇˇˇˇÒ\nwwwwwwwwwwwpˇÒ\n˜wwwwwwwwwwpˇÒ\n¯àààààààààápˇÒ\n¯àààààààààápˇÒ\n¯àààààààààápˇÒ\n¯àààÄ\nàààápˇÒ\n¯ààÄ\nààápˇÒ\nààápˇ±\nààápˇ±\nàápˇÒ\nàápˇÒ\nàápˇÒ\nˇ¯àà\nààápˇ\nˇ¯àà\nààápˇ\n¯ààààà\nààápˇˇˇ¯ààààà\nààápˇˇˇ¯àààààààààápˇôô¯àààààààààápˇààˇˇˇˇˇˇˇˇˇˇˇpˇ\nˇˇˇˇˇˇˇˇˇˇˇˇˇˇfa-\npˇˇˇ¯ààààà\nààápˇˇˇ¯àà\nPBrush\n0 0 28 25\nˇˇˇˇˇˇˇˇˇˇˇˇˇˇ\nˇˇˇˇˇˇˇˇˇˇˇˇˇˇ\nwwwwwwwwwwwpˇ\n˜wwwwwwwwwwpˇ\n¯àààààààààápˇˇˇ¯àààààààààápˇÔÓ¯àààààààààápˇ\n¯àààÄ\nàààápˇ\nP¯ààÄ\nààápˇ\nààápˇ\nààápˇÄ\nààápˇ\nààápˇ\n¯ààààà\nààápˇ\n¯ààààà\nààápˇ\n¯àààààààààápˇ\n¯àààààààààápˇ\nˇˇˇˇˇˇˇˇˇˇˇpˇ\nˇˇˇˇˇˇˇˇˇˇˇˇˇˇà\nMETAFILEPICT\nk˝ˇˇà\nˇˇˇˇˇˇˇˇˇˇˇˇˇˇÒ\nˇˇˇˇˇˇˇˇˇˇˇˇˇˇÒ\nwwwwwwwwwwwpˇÒ\n˜wwwwwwwwwwpˇÒ\n¯àààààààààápˇÒ\n¯àààààààààápˇÒ\n¯àààààààààápˇÒ\n¯àààÄ\nàààápˇÒ\n¯ààÄ\nààápˇÒ\nààápˇ±\nààápˇ±\nàápˇÒ\nàápˇÒ\nàápˇÒ\nˇ¯àà\nààápˇ\nˇ¯àà\nààápˇ\n¯ààààà\nààápˇˇˇ¯ààààà\nààápˇˇˇ¯àààààààààápˇôô¯àààààààààápˇààˇˇˇˇˇˇˇˇˇˇˇpˇ\nˇˇˇˇˇˇˇˇˇˇˇˇˇˇfa-\npˇˇˇ¯ààààà\nààápˇˇˇ¯àà\n0 0 28 25\n¥∞¥∞¥∞¥∞¥∞¥∞¥\n˚ˆÒÏÁÁÁ‚Á››ÁÁÿÁÁÁÁ˚”ÒŒ…ƒø∫›Œ∫ŒŒ≤Œ¨¨¨Á›ÁÁ›ÁÒÁŒŒ¨¨¨¨Á›ÁŒŒŒŒŒŒ¨¨¨¶\n˙ııÎÎÎÎÎÎÎÊÎÎÎ\nˇˇˇˇˇˇˇˇˇˇˇˇˇ\nPoem(\nˇˇˇˇˇˇˇˇˇˇˇˇˇˇ\nˇˇˇˇˇˇˇˇˇˇˇˇˇˇ\nTimes New Roman\nSymbol\nArial\nMS Sans Serif\nMS SystemEx\n‡å˚•'Ë\nS.A.Benedict Hopkins\nS.A.Benedict Hopkins",
+   "chars": 10845
+  },
+  {
+   "file": "RussDict.sit/RussDict/MALASLOV Folder/FILE_ID.DIZ",
+   "kind": "text",
+   "text": "A simple English-Russian, Russian-English 6,000 word dictionary based on\na Word v2 document. Will also work with Word v6 and Word 95.\nRequires a keyboard driver such as CyrWin or ParaWin to switch from cyrillic\nto latin characters.\n\nA 66,600 word version is available. See slovar.zip\n\nFreeware Copyright © 1995-1996 S.A.Benedict Hopkins\n\nPlease visit my Homepage on the WWW at\n\"http://ourworld.compuserve.com/homepages/EuroRat/\"\nfor the latest support, information and tips.\n\n\nKto-nibud' s adresom ehlektronnoj pochty v SNG poluchit' bezplatnyj\nbol'shoj slovar'!\n\nÊòî-íèáóäü ñ àäðåñîì ýëåêòðîííîé ïî÷òû â ÑÍÃ ïîëó÷èòü áåçïëàòíûé áîëüøîé\nñëîâàðü!",
+   "chars": 645
+  },
+  {
+   "file": "RussDict.sit/RussDict/MALASLOV Folder/MAL-SLOV.DOC",
+   "kind": "word",
+   "text": "",
+   "chars": 163204,
+   "textDownload": "unpacked/ba785953f41b/MAL-SLOV.txt",
+   "textSize": 240453,
+   "preview": "macrobutton Findword Click here to find word - Õ‡ÊÏËÚÂ Á‰ÂÒ¸, ˜ÚÓ·˚ Ì‡ÈÚË ÒÎÓ‚Ó\n\n\nEnglish-Russian, Russian-English Dictionary\n\n   ¿Ì„ÎÓ-–ÛÒÒÍËÈ, –ÛÒÒÍÓ-¿Ì„ÎËÈÒÍËÈ —ÎÓ‚‡¸\n\n-----------------------------------------------------------------------------------------------------------------------------------------------------\nabout\tïðî\nabout (approximately), near, around\tîêîëî\nabout, concerning\tî (îá, îáî)\nabout, the size of\tñ (ñî)\nabove, over\tíàä (íàäî)\nabove, over\tñâåðõ\naccording to\tñîãëàñíî\naccount\tñ÷¸ò\nacross\tïîïåð¸ê\nacross from\tíàïðîòèâ\nactive\tïîäâèæíûé\nactor\tàêò¸ð\nactress\tàêòðèñà\nadhesive tape"
+  },
+  {
+   "file": "RussDict.sit/RussDict/Transliterated Dictionary/Source/RussDict.TXT",
+   "kind": "text",
+   "text": "",
+   "chars": 161542,
+   "textDownload": "unpacked/f18b3db17bdc/RussDict.txt",
+   "textSize": 161542,
+   "preview": "about\tpro\nabout (approximately), near, around\tokolo\nabout, concerning\to (ob, obo)\nabout, the size of\ts (so)\nabove, over\tnad (nado)\nabove, over\tsverkh\naccording to\tsoglasno\naccount\tschet\nacross\tpoperek\nacross from\tnaprotiv\nactive\tpodvizhnyj\nactor\takter\nactress\taktrisa\nadhesive tape\tplastyr`\nadvice\tsovet\naeroplane\tsamolet\nafter\tposle\nafter all\tved`\nafter, upon\tpo\nafterwards, later\tpotom\nagain\topyat`\nagainst (implying shock)\to (ob, obo)\nago\tnazad\nagreed\tsoglasen\nahead (straight ahead)\tpryamo\naid (help)\tpomoshch`\nairline\taviakompaniya\nairmail letter\taviapis`mo\nalarm clock\tbudil`nik\nalcohol\tspirt\na"
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "RussDict.sit",
+   "size": 598272,
+   "role": "archive",
+   "download": "unna/utilites/RussDictionary/RussDict.sit"
+  },
+  {
+   "file": "RussDict.sit/RussDict/readme-English.txt",
+   "size": 3272,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "RussDict.sit/RussDict/Readme-Russian.htm",
+   "size": 1399,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "RussDict.sit/RussDict/Cyrillic Dictionary/Fonts.pkg",
+   "size": 94948,
+   "role": "package",
+   "download": "unpacked/92008fb346b3/Fonts.pkg"
+  },
+  {
+   "file": "RussDict.sit/RussDict/Cyrillic Dictionary/Icon\r",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "RussDict.sit/RussDict/Cyrillic Dictionary/EngRus Dict Cyrillic2k.pkg",
+   "size": 384992,
+   "role": "package",
+   "download": "unpacked/cf4c21d3d321/EngRus Dict Cyrillic2k.pkg"
+  },
+  {
+   "file": "RussDict.sit/RussDict/Cyrillic Dictionary/Cyrillic Kbd.pkg",
+   "size": 11764,
+   "role": "package",
+   "download": "unpacked/a13455a5e4ee/Cyrillic Kbd.pkg"
+  },
+  {
+   "file": "RussDict.sit/RussDict/Cyrillic Dictionary/EngRus Dict Cyrillic 1x0.pkg",
+   "size": 390904,
+   "role": "package",
+   "download": "unpacked/c75aec3a8b68/EngRus Dict Cyrillic 1x0.pkg"
+  },
+  {
+   "file": "RussDict.sit/RussDict/MALASLOV Folder/README.DOC",
+   "size": 18966,
+   "role": "document",
+   "kind": "word"
+  },
+  {
+   "file": "RussDict.sit/RussDict/MALASLOV Folder/MSSERIFC.FON",
+   "size": 135280,
+   "role": "other"
+  },
+  {
+   "file": "RussDict.sit/RussDict/MALASLOV Folder/DIALOG.FON",
+   "size": 50480,
+   "role": "other"
+  },
+  {
+   "file": "RussDict.sit/RussDict/MALASLOV Folder/MAL-SLOV.DOC",
+   "size": 197416,
+   "role": "document",
+   "kind": "word"
+  },
+  {
+   "file": "RussDict.sit/RussDict/MALASLOV Folder/FILE_ID.DIZ",
+   "size": 673,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "RussDict.sit/RussDict/MALASLOV Folder/FREEWARE.DOT",
+   "size": 4491,
+   "role": "other"
+  },
+  {
+   "file": "RussDict.sit/RussDict/Transliterated Dictionary/Icon\r",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "RussDict.sit/RussDict/Transliterated Dictionary/RussDict 1x0.pkg",
+   "size": 363592,
+   "role": "package",
+   "download": "unpacked/897fa2b38ac9/RussDict 1x0.pkg"
+  },
+  {
+   "file": "RussDict.sit/RussDict/Transliterated Dictionary/RussDict2k.pkg",
+   "size": 357120,
+   "role": "package",
+   "download": "unpacked/088b1708a438/RussDict2k.pkg"
+  },
+  {
+   "file": "RussDict.sit/RussDict/Transliterated Dictionary/Source/Icon\r",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "RussDict.sit/RussDict/Transliterated Dictionary/Source/RussDict.TXT",
+   "size": 167831,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "RussDict.sit/RussDict/Transliterated Dictionary/Source/RussDict.Press",
+   "size": 179495,
+   "role": "other"
+  }
+ ],
+ "notPackages": []
+}

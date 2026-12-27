@@ -1,0 +1,54 @@
+{
+ "id": "drivers-ata-atasupport1-0b1",
+ "docs": [
+  {
+   "file": "Changes.txt",
+   "kind": "text",
+   "text": "#\n\n Header\n\n# File:\nChanges# Project:\nATA Support# Written by:\t\t\tPaul Guyot (pguyot@kallisys.net)## Created on:\t\t\t02/27/2001# Internal version:\t\t1## Copyright:\t\t\t© 2001 by Paul Guyot.#\nAll rights reserved worldwide.#\n\n#\n\n Change History\n\n# 02/27/2001\tv1\t[PG]\tCreation of the file#\n\nATA Support 1.0b1* The software can now unmount stores (and the whole mounted store registrar has been redesigned)* The graphical interface is now useful and includes icons by Michael Vac’k.* Several bugs in the driver were fixed. I hope it will work with every card now.* The low level layer of the store has been revamped. This should fix the data corruption bug.* The cache (or rather the caches) have been implemented. There is an interface to change their size.* ATA Support now has preferences (basically for the cache sizes).ATA Support 0.1a2* Seven bugs in the store model (the database engine) have been fixed. * The name of the stores now appear properly (instead of [n/a: error]). * Tapping on the \"Card\" icon now shows all the card slips and generates an error message   only if there is no recognized card. * The ATA card slip can now be moved. * The graphical interface no longer throws -8007 errors (nil view). * The machine type wasn't tested because of a bug (that's why the previous version could   be installed on any 2.x machine) * The software should run on every Newton with NOS 2.x (thanks to Frank GrŸndel, Harri   Hohteri, Carsten Lemmen, Brian McEwen and Konstantinos Xonis) * The core was simplified and is now in one part instead of two (since the core is copied   in RAM, this reduces the both the storage space and the memory space required for the   software). * The interface between the native code called from NewtonScript and the core is now done   via a P-Class (a protocol). This reduces the (rather small) risk of a semaphore   conflict with the virtual memory. * The recognition phase generates a log which can be exported to the notes. ##\n\n #### Fortune suggests uses for YOUR favorite UNIX commands!\n####\n#### Try:\n####\nar t \"God\"\n####\ndrink < bottle; opener\n(Bourne Shell)\n####\ncat \"food in tin cans\"\n(all but 4.[23]BSD)\n####\nHey UNIX!  Got a match?\n(V6 or C shell)\n####\nmkdir matter; cat > matter\n(Bourne Shell)\n####\nrm God\n####\nman: Why did you get a divorce?\n(C shell)\n####\ndate me\n(anything up to 4.3BSD)\n####\nmake \"heads or tails of all this\"\n####\nwho is smart\n####\n(C shell)\n####\nIf I had a ) for every dollar of the national debt, what would I have? ####\nsleep with me\n(anything up to 4.3BSD)\n####\n\n ##",
+   "chars": 2533
+  },
+  {
+   "file": "knownbugs.txt",
+   "kind": "text",
+   "text": "#\n\n Header\n\n# File:\nKnown bugs# Project:\nATA Support# Written by:\t\t\tPaul Guyot (pguyot@kallisys.net)## Created on:\t\t\t02/27/2001# Internal version:\t\t1## Copyright:\t\t\t© 2001 by Paul Guyot.#\nAll rights reserved worldwide.#\n\n#\n\n Change History\n\n# 02/27/2001\tv1\t[PG]\tCreation of the file#\n\nATA Support 1.0b1* There is no known bugs as I'm writing this.ATA Support 0.1a2* The name of the stores isn't updated properly when the card is initialized. * There surely is at least one bug left in the store model. ##\n\n #### I think there's a world market for about five computers.\n####\n-- attr. Thomas J. Watson (Chairman of the Board, IBM), 1943 ####\n\n ##",
+   "chars": 644
+  },
+  {
+   "file": "Warning.txt",
+   "kind": "text",
+   "text": "#\n\n Header\n\n# File:\nWarning# Project:\nATA Support# Written by:\t\t\tPaul Guyot (pguyot@kallisys.net)## Created on:\t\t\t01/24/2001# Internal version:\t\t2## Copyright:\t\t\t© 2001 by Paul Guyot.#\nAll rights reserved worldwide.#\n\n#\n\n Change History\n\n# 07/03/2001\tv3\t[PG]\tUpdated for beta 1.# 02/27/2001\tv2\t[PG]\tUpdated the version number & added a link to my Newton webserver# 01/24/2001\tv1\t[PG]\tCreation of the file#\n\nATA Support 1.0b1 is still under development. There are still serious limitations and probably a couple of serious data corrupting bugs.YOU HAVE BEEN WARNED.If you use this software, it's at your own risk.See the website for news:http://www.kallisys.com/newton/ata/##\n\n #### Help!  I'm trapped in a Chinese computer factory! ####\n\n ##",
+   "chars": 741
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "ATA Support.pkg",
+   "size": 110136,
+   "role": "package",
+   "download": "unna/drivers/ata/ATASupport1.0b1/ATA Support.pkg"
+  },
+  {
+   "file": "Changes.txt",
+   "size": 3543,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/drivers/ata/ATASupport1.0b1/Changes.txt"
+  },
+  {
+   "file": "Warning.txt",
+   "size": 910,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/drivers/ata/ATASupport1.0b1/Warning.txt"
+  },
+  {
+   "file": "knownbugs.txt",
+   "size": 903,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/drivers/ata/ATASupport1.0b1/knownbugs.txt"
+  }
+ ],
+ "notPackages": []
+}

@@ -1,0 +1,53 @@
+{
+ "id": "applications-database-filemakerprocompanion-d31",
+ "docs": [
+  {
+   "file": "FMPC-GRreadme.rtf",
+   "kind": "rtf",
+   "text": "Filemaker Pro Companion\nfor Newton\n\nGoth Release\n\nDocument Date: 28th March 2001 A.D.\n\n\nWithin this File you should find:\n\n\t\t\t\tFMPC-GR.rtf ( This File )\n\t\t\t\tDataFactory.pkg\n\t\t\t\tFWDF.pkg\n\t\t\t\tGothApp.pkg\n\nInstallation:\n\nTo use this program simply install all the packages listed above. Those people using a MP2000 may wish to store the file unfrozen. As it has been known ( at least to me ) that when activated in it's frozen state to crash the MP2000. Other than that it is pretty straight forward.\n\nFeatures:\n\nAs this is a totally unsupported product, no liability is taken by anybody except the person who decides download and use the program. The Goth Release is release d31 and is therefore older than release d51 which is the time expired demo presently located on the web. However, this release does run but is has some limitations which are know ( and some which may not as yet have been found ).\n\nRunning Features:\n\nCreation, Deletion, Duplication and Renaming of Databases.\nCreation, Deletion, Duplication and Renaming of Records.\nAllows for use of Popup’s with Defined Lists.\nAllows for up to four Layouts.\nAllows for searching for a Record\nAllows for Sorting of Records\nBoth Columnar and Normal Views\n\nUnavailable Features:\n\nDatabase Linking and Syncing with a PC/MAC\nPreferences, Help. ( These both show About )\n\nUntested Features:\n\nMaximum Number of Records,Databases or Fields\n\nAs you can see, the Goth Release has the Newton Side of the Database complete. it doesn't however, allow for connection. At least not a successful one. The program will attempt a connection when you ask it to but is never locates the computer on the other end. It appears that it is after an Appletalk Connection ( therefore it may be MAC only ). Now, I was told that there was a plug-in designed for use with this program ( system or Filemaker I'm not sure ). However, the person which supplied this does not have it anymore ( If you were a beta tester and you still have it we would be very grateful). However, I have been working with Sloup to try to overcome this and I believe that it will work, but as I am new to Sloup I haven't been able to make sure.\n\nSloup Connection:\n\nJust follow the instructions with Sloup to setup and make your connection. The FMPC database has three Soups attached to it. They are headed by a number and then one of the following:\n\ninfo:FMPC:Claris\ndata:FMPC:Claris\nlog:FMPC:Claris\n\nNow, to find out the number just type DUMP! at the Terminal prompt. You should see a list of Soups scroll past. Scroll back up and find the Soup to the Database. If you have more than one you will have a number of Soups which match the above listed forms but with different numbers.\n\nNow, the log Soup has no data in it. I believe that this would have been the Soup which contains information about when and where you last synced etc. The info Soup contains what Layouts you have set-up and the fields contained in the database. The data Soup contains the data. You can see the data by using the following commands ( this works for all three soups, I'm using the number 182 ):\n\n182 info:FMPC:Claris\n{}\nDUMP!\n\nThis will Dump all the data in that Soup. This will allow you to export ( with a little work ). Unfortunately, I have been unable to get Sloup to dump just the data by using entryspecs other than the Empty ones. This may however, be my limited experience with Sloup ( and that I'm using an old version and the lasted instructions ). Importing doesn't appear to work, yet. it does create a new record but as my entry spec is wrong I don't get the data in. I'm going to continue working on this and will update when I get it working.\n\nGood Luck and Hope you find it useful.\n\nContact Details:\t\tMichael Schaefer\n\t\t\tmpschaefer@hotmail.com\n\n\nI do not accept any responsibility for the use of this software. I did not write it and only located the software and have made it available. I am willing to answer questions about the software. But, please understand I may not be able to answer them.  I will update this file when new information is available. If you manage to get the connection software working or have the plugin etc. Please contact me so I can add the information for others to use.\n\n   Michael.",
+   "chars": 4219
+  },
+  {
+   "file": "FMPC-GRreadme.txt",
+   "kind": "text",
+   "text": "Filemaker Pro Companion\nfor Newton\n\nGoth Release\n\nDocument Date: 28th March 2001 A.D.\n\n\nWithin this File you should find:\n\n\t\t\t\tFMPC-GR.rtf ( This File )\n\t\t\t\tDataFactory.pkg\n\t\t\t\tFWDF.pkg\n\t\t\t\tGothApp.pkg\n\nInstallation:\n\nTo use this program simply install all the packages listed above. Those people using a MP2000 may wish to store the file unfrozen. As it has been known ( at least to me ) that when activated in it's frozen state to crash the MP2000. Other than that it is pretty straight forward.\n\nFeatures:\n\nAs this is a totally unsupported product, no liability is taken by anybody except the person who decides download and use the program. The Goth Release is release d31 and is therefore older than release d51 which is the time expired demo presently located on the web. However, this release does run but is has some limitations which are know ( and some which may not as yet have been found ).\n\nRunning Features:\n\nCreation, Deletion, Duplication and Renaming of Databases.\nCreation, Deletion, Duplication and Renaming of Records.\nAllows for use of Popup's with Defined Lists.\nAllows for up to four Layouts.\nAllows for searching for a Record\nAllows for Sorting of Records\nBoth Columnar and Normal Views\n\nUnavailable Features:\n\nDatabase Linking and Syncing with a PC/MAC\nPreferences, Help. ( These both show About )\n\nUntested Features:\n\nMaximum Number of Records,Databases or Fields\n\nAs you can see, the Goth Release has the Newton Side of the Database complete. it doesn't however, allow for connection. At least not a successful one. The program will attempt a connection when you ask it to but is never locates the computer on the other end. It appears that it is after an Appletalk Connection ( therefore it may be MAC only ). Now, I was told that there was a plug-in designed for use with this program ( system or Filemaker I'm not sure ). However, the person which supplied this does not have it anymore ( If you were a beta tester and you still have it we would be very grateful). However, I have been working with Sloup to try to overcome this and I believe that it will work, but as I am new to Sloup I haven't been able to make sure.\n\nSloup Connection:\n\nJust follow the instructions with Sloup to setup and make your connection. The FMPC database has three Soups attached to it. They are headed by a number and then one of the following:\n\ninfo:FMPC:Claris\ndata:FMPC:Claris\nlog:FMPC:Claris\n\nNow, to find out the number just type DUMP! at the Terminal prompt. You should see a list of Soups scroll past. Scroll back up and find the Soup to the Database. If you have more than one you will have a number of Soups which match the above listed forms but with different numbers.\n\nNow, the log Soup has no data in it. I believe that this would have been the Soup which contains information about when and where you last synced etc. The info Soup contains what Layouts you have set-up and the fields contained in the database. The data Soup contains the data. You can see the data by using the following commands ( this works for all three soups, I'm using the number 182 ):\n\n182 info:FMPC:Claris\n{}\nDUMP!\n\nThis will Dump all the data in that Soup. This will allow you to export ( with a little work ). Unfortunately, I have been unable to get Sloup to dump just the data by using entryspecs other than the Empty ones. This may however, be my limited experience with Sloup ( and that I'm using an old version and the lasted instructions ). Importing doesn't appear to work, yet. it does create a new record but as my entry spec is wrong I don't get the data in. I'm going to continue working on this and will update when I get it working.\n\nGood Luck and Hope you find it useful.\n\nContact Details:\t\tMichael Schaefer\n\t\t\tmpschaefer@hotmail.com\n\n\nI do not accept any responsibility for the use of this software. I did not write it and only located the software and have made it available. I am willing to answer questions about the software. But, please understand I may not be able to answer them.  I will update this file when new information is available. If you manage to get the connection software working or have the plugin etc. Please contact me so I can add the information for others to use.\n\n   Michael.",
+   "chars": 4219
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "DataFactory.pkg",
+   "size": 199408,
+   "role": "package",
+   "download": "unna/applications/database/FileMakerProCompanion-d31/DataFactory.pkg"
+  },
+  {
+   "file": "FMPC-GRreadme.rtf",
+   "size": 7477,
+   "role": "document",
+   "kind": "rtf",
+   "download": "unna/applications/database/FileMakerProCompanion-d31/FMPC-GRreadme.rtf"
+  },
+  {
+   "file": "FMPC-GRreadme.txt",
+   "size": 4223,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/database/FileMakerProCompanion-d31/FMPC-GRreadme.txt"
+  },
+  {
+   "file": "FMPC-GothApp.pkg",
+   "size": 431684,
+   "role": "package",
+   "download": "unna/applications/database/FileMakerProCompanion-d31/FMPC-GothApp.pkg"
+  },
+  {
+   "file": "FWDF.pkg",
+   "size": 141904,
+   "role": "package",
+   "download": "unna/applications/database/FileMakerProCompanion-d31/FWDF.pkg"
+  }
+ ],
+ "notPackages": []
+}

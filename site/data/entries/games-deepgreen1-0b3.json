@@ -1,0 +1,150 @@
+{
+ "id": "games-deepgreen1-0b3",
+ "docs": [
+  {
+   "file": "docs.htm",
+   "kind": "html",
+   "text": "Copenhagen, Denmark, September 28, 1998\nDocumentation version 3\nDeep Green version 1.0b3\n \n\nContents\n\t1\tLegal Stuff\n\t2\tIntroduction\n\t3\tInstalling Deep Green\n\t4\tUsing Deep Green\n\t5\tKnown Bugs and Limitations\n \n\n1. Legal Stuff\nDeep Green is freeware and may be downloaded for personal, non-commercial use only.Deep Green is Copyright Joachim Bondo and may not be uploaded to or included in any commercial web site, CD-ROM or similar.\n \n\n2. Introduction\nWelcome to version 1.0b3 of Deep Green - the first full-featured Chess playing application for the Newton.\nDeep Green is a joint effort between Scott Ludwig,who ported an existing Unix chess engine to his PocketChess for the PalmPilot, and Jens Bengaard, who ported Scott's chess engine to the Newton using Apple's C++ toolkit for Newton, and myself, who designed and coded the user interface in NewtonScript.\nI've put a great effort into making Deep Green as pleasant a user experience as possible. I hope you'll enjoy playing chess with your Newton using Deep Green. Please mail me any suggestions, bug reports or whatever you feel like. I'd like to hear what you think...\n \n\n3. Installing Deep Green\nDeep Green is installed as any standard software package on your Newton. Please refer tothe manual that came with your Newton for information on the installation process. Deep Green consists of one package and takes up approximately 104 KB when installed.\n\n \n\n4. Using Deep Green\nUsing Deep Green is extremely straightforward. Use it as if you were playing with real chess pieces on a real chess board. The basics of using Deep Green is described very brieflyin the following paragraphs:\nHow Do I...\n\t▪\tStart a New Game\n\t▪\tChange Game Settings\n\t▪\tMove the Pieces\n\t▪\tPlayback a Game\n\t▪\tSetup a Game\n\t▪\tWin\n\t▪\tLearn About the Chess Rules\n\t▪\tHide Deep Green\n\nStart a New Game\nTo start a new game, select New from the Game menu, configure the players in the slip, and tap New:\n\nWhen a player is configured as Deep Green two sliders appear below the radio button. The leftmost is the Concentration slider which has a great impact on the strength ofDeep Green's play. The lower level the worse play. The Think Time slider controls howmuch time Deep Green will allow itself to spend on each move.\nChange Game Settings\nThe game settings can be altered any time during the game by choosing Info from the Game menu. The slip shown above will appear again but without setting up a new game. Swapping sides can be done quickly by tapping either piece graphics in the slip.\nMove the Pieces\nPieces can be moved in two ways: 1) Drag/Drop, and 2) Tap/Tap. Drag/Drop: Tap the piece you want to move, without lifting the pen drag it to the desired destination square, and release the pen. If you regret your move during the drag, just drop the piece where you picked it up. Tap/Tap: Tap the piece you want to move, release the pen without making a drag, tap the destination square and lift the pen within this square to make the move. While making the final tap you can move the pen around before finally releasing it to change the destination.\nTo make a castling just move the king two squares towards the rook, and the rook willautomatically place itself on the opposite side of the king.\nPlayback a Game\nAny time during or after a game you can play it back move by move. This is particularly useful when you want to analyze a game. Choose Playback from the Game menu. The Move button is replaced by 5 VCR-like buttons:\n\nGo to starting position\n\nGo to previous position\n\nAuto-replay moves from current position\n\nGo to next position\n\nGo to last position\n\nWhen Deep Green auto-replays the game, the button is changed to a Pause button. To resume your game in Play mode, choose Resume from the Game menu. You'll have the option to resume the game from the shown position or from where you left it:\n\nHereafter the Playback buttons disappear and the Move button reappears.\nSetup a Game\nIf you want to set up a special position for playing or analyzing select Setup from the Game menu. The Move button is replaced by the Setup button. In Setup mode you can rearrange the pieces as you like. Moving pieces around can only be done using the Drag/Drop method, since tapping a square displays the Piece popup menu:\n\nThe popup menu allows you to place and remove pieces at the desired squares very quickly. Pieces can also be removed from the board by scrubbing them the usual Newton way. If you want to erase the entire board, select Empty Board from the Setup button.\nTo play the game select Play from the Game menu.\n\nNB! There must be exactly 1 king and a maximum of 16 pieces of each color on theboard. Deep Green will alert if that's not the case.\nWin\nWhen Deep Green plays at Full Concentration (see \"Start a New Game\") it's very difficult to beat for most people. Lowering the concentration level makes Deep Green play worse and will be easier to beat. Experiment with the sliders and play the games to find a suitable level.\nLearn About the Chess Rules\nPoint your web browser at IBM's Chess Reference. It also contains links to other chess relevant sites on the Internet. And, of course, you'll find information on Deep Green's \"big brother\", Deep Blue.\nHide Deep Green\nAs a shortcut to quickly free up screen real estate, Deep Green can be temporarily hiddenby choosing Hide from the Info button. This will hide Deep Green and flash the Notification Icon in the top center of the screen. Select Show Deep Green from the flashing star when youwish to continue your chess game. This is a more convenient approach than closing Deep Green and opening it again from the Extras Drawer.\n \n\n5. Known Bugs and Limitations\nThis is the list of known bugs and limitations in version 1.0b3. They will be fixedeventually.\n\t▪\tPromotion\nA pawn will always and automatically be promoted to a queen when reaching the eighth or first rank.\n\t▪\tDeep Green vs. Deep Green games\nIt's not always possible to interrupt a game when Deep Green plays against itself. If the think time is short you might be able to close the application. The only other alternative is to reset your Newton. The problem is that the chess engine is written in C and completely halts the system tasks when running. I'm working on a solution for this...\n\t▪\tOnline help\nThere will be an option for installing a help package.\n\t▪\tMP120/130 in landscape mode\nWhen playing on a MP120 or MP130 in landscape mode the application frame will be cut off partially at the top and bottom due to the small screen size on these devices.\n \n\n \nEnjoy using Deep Green,\nJoachim",
+   "chars": 6546
+  }
+ ],
+ "images": [
+  {
+   "file": "gifs/deepgreenicon.gif",
+   "src": "media/b44a7881bd4c/deepgreenicon.gif"
+  },
+  {
+   "file": "gifs/deepgreenlarge.gif",
+   "src": "media/bb4cedf9e0c6/deepgreenlarge.gif"
+  },
+  {
+   "file": "gifs/newgame.gif",
+   "src": "media/3ddab8c0fa92/newgame.gif"
+  },
+  {
+   "file": "gifs/ppfirst.gif",
+   "src": "media/05e07965164c/ppfirst.gif"
+  },
+  {
+   "file": "gifs/pplast.gif",
+   "src": "media/941df6bf3e11/pplast.gif"
+  },
+  {
+   "file": "gifs/ppnext.gif",
+   "src": "media/6f54a566dce6/ppnext.gif"
+  },
+  {
+   "file": "gifs/ppplay.gif",
+   "src": "media/796d226b5415/ppplay.gif"
+  },
+  {
+   "file": "gifs/ppprev.gif",
+   "src": "media/85389bba5cd7/ppprev.gif"
+  },
+  {
+   "file": "gifs/resume.gif",
+   "src": "media/b433c69aa501/resume.gif"
+  },
+  {
+   "file": "gifs/setup.gif",
+   "src": "media/341f0e865794/setup.gif"
+  },
+  {
+   "file": "gifs/top.gif",
+   "src": "media/75fd53b5e3e5/top.gif"
+  }
+ ],
+ "files": [
+  {
+   "file": "deepgreen10b3.pkg",
+   "size": 105344,
+   "role": "package",
+   "download": "unna/games/DeepGreen1.0b3/deepgreen10b3.pkg"
+  },
+  {
+   "file": "docs.htm",
+   "size": 10528,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/games/DeepGreen1.0b3/docs.htm"
+  },
+  {
+   "file": "gifs/deepgreenicon.gif",
+   "size": 192,
+   "role": "image",
+   "src": "media/b44a7881bd4c/deepgreenicon.gif",
+   "download": "unna/games/DeepGreen1.0b3/gifs/deepgreenicon.gif"
+  },
+  {
+   "file": "gifs/deepgreenlarge.gif",
+   "size": 1237,
+   "role": "image",
+   "src": "media/bb4cedf9e0c6/deepgreenlarge.gif",
+   "download": "unna/games/DeepGreen1.0b3/gifs/deepgreenlarge.gif"
+  },
+  {
+   "file": "gifs/newgame.gif",
+   "size": 2654,
+   "role": "image",
+   "src": "media/3ddab8c0fa92/newgame.gif",
+   "download": "unna/games/DeepGreen1.0b3/gifs/newgame.gif"
+  },
+  {
+   "file": "gifs/ppfirst.gif",
+   "size": 78,
+   "role": "image",
+   "src": "media/05e07965164c/ppfirst.gif",
+   "download": "unna/games/DeepGreen1.0b3/gifs/ppfirst.gif"
+  },
+  {
+   "file": "gifs/pplast.gif",
+   "size": 78,
+   "role": "image",
+   "src": "media/941df6bf3e11/pplast.gif",
+   "download": "unna/games/DeepGreen1.0b3/gifs/pplast.gif"
+  },
+  {
+   "file": "gifs/ppnext.gif",
+   "size": 70,
+   "role": "image",
+   "src": "media/6f54a566dce6/ppnext.gif",
+   "download": "unna/games/DeepGreen1.0b3/gifs/ppnext.gif"
+  },
+  {
+   "file": "gifs/ppplay.gif",
+   "size": 84,
+   "role": "image",
+   "src": "media/796d226b5415/ppplay.gif",
+   "download": "unna/games/DeepGreen1.0b3/gifs/ppplay.gif"
+  },
+  {
+   "file": "gifs/ppprev.gif",
+   "size": 71,
+   "role": "image",
+   "src": "media/85389bba5cd7/ppprev.gif",
+   "download": "unna/games/DeepGreen1.0b3/gifs/ppprev.gif"
+  },
+  {
+   "file": "gifs/resume.gif",
+   "size": 1465,
+   "role": "image",
+   "src": "media/b433c69aa501/resume.gif",
+   "download": "unna/games/DeepGreen1.0b3/gifs/resume.gif"
+  },
+  {
+   "file": "gifs/setup.gif",
+   "size": 4989,
+   "role": "image",
+   "src": "media/341f0e865794/setup.gif",
+   "download": "unna/games/DeepGreen1.0b3/gifs/setup.gif"
+  },
+  {
+   "file": "gifs/top.gif",
+   "size": 144,
+   "role": "image",
+   "src": "media/75fd53b5e3e5/top.gif",
+   "download": "unna/games/DeepGreen1.0b3/gifs/top.gif"
+  }
+ ],
+ "notPackages": []
+}

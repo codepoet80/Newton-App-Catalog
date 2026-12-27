@@ -1,0 +1,144 @@
+{
+ "id": "unix-unixnpi11tar",
+ "docs": [
+  {
+   "file": "unixnpi1.1.tar.gz/unixnpi1.1/template/README",
+   "kind": "text",
+   "text": "Introduction\n\nTo upload a Newton package to your favorite MessagePad, you need a Newton\nPackage Installer. The package installer supplied by Apple can only support\nMacOS and Windows. For Linux users, installing a Newton package is rather\nclumsy, you need to reboot your machine to startup Windows and reboot again\nafter you have finished.\n\nTo enable a user to upload Newton packages under a Linux environment, you can\nuse some communication packages, but these programs cannot give good uploading\nspeed. Therefore I intended to develope a Newton Package Uploader for Linux\nenvironment which target for speed and simple. Also, the package uploader will\nbe ported to varies Unix platforms to benifit others Unix users.\n\nThe advantages to use the UnixNPI is that you do not need to have a\ncommunication package inside your Newton MessagePad. It uses the built in\npackage uploading protocol for uploading. The time need to upload a package\nwill be the same as your Windows or MacOS Package Installer, which is much\nfaster than using other communication packages.\n\n-------------------------------------------------------------------------------\n\nFeatures\n\n   - Easy to use\n   - Fast package uploading\n   - Unlimited Package size (for registered user only)\n   - Use the built in \"Connection\" application\n   - No need for additional software in your Newton\n\n-------------------------------------------------------------------------------\n\nArchive Contents\n\n   unixnpi             binary executable\n   unixnpi.rc          sample configuration file\n   StatueMonitor.pkg   test package for unixnpi\n   README              this file\n\n-------------------------------------------------------------------------------\n\nInstallation\n\n   1. Get the archive for your machine type.\n   2. Unpack the archive.\n   3. Copy the executable \"unixnpi\" to your executable search path.\n   4. Copy the file \"unixnpi.rc\" to your home directory as \".unixnpi.rc\".\n   5. Edit the file \".unixnpi.rc\" to set the path for your Newton Device or\n      create a symbolic link of \"/dev/newton\" for your device.\n   6. If you have \"Ser57600.pkg\", \"Ser115200.pkg\" or \"Ser230400.pkg\" installed,\n      set the speed to 57600, 115200 or 230400 respectively.\n\n-------------------------------------------------------------------------------\n\nUsage\n\n   1. Type \"unixnpi <Newton package filename>\" in your terminal.\n   2. Use the connection utility same as you use the NBU\n      For Newton MP 100, 120 and 130 users:\n         1. Open extra drawer in your Newton MessagePad.\n         2. Tap \"Connection\".\n         3. Select \"Serial\" or \"Serial 57600\" with \"Ser57600.pkg\" installed.\n         4. Tap \"Connect\".\n      For Newton MP2000 users:\n         1. Tap \"Dock\" icon.\n         2. Select \"Serial\", if you have \"Ser57600.pkg\", \"Ser115200.pkg\" or\n            \"Ser230400.pkg\" installed, you can select \"Serial 57600\", \"Serial\n            115200\" or \"Serial 230400\" respectively.\n         3. Select \"Connect\".\n\n-------------------------------------------------------------------------------\n\nRegistration\n\nUnixNPI is a shareware, please register!!\n\nRegisteration fee for UnixNPI is US$11\n\n   Register through Kagi:\n      Please Check homepage of UnixNPI\n\n         www.ee.cityu.edu.hk/~clli/unixnpi.html\n\n-------------------------------------------------------------------------------",
+   "chars": 3326
+  },
+  {
+   "file": "unixnpi1.1.tar.gz/unixnpi1.1/fastserial.nwt",
+   "kind": "text",
+   "text": "Notes\n{labels: 'Newt, viewfont: {family: 'espy, face:0, size:10}}\nBuildFastSerial\nfunc(speed)\nbegin\n\t:DefConst('kSpeed, speed);\n\t:DefConst('kSpdStr, SPrintObject(kSpeed));\n\t:DefConst('kAppSymbol, Intern(\"Serial\" & kSpdStr & \":clli\"));\n\t:DoObj('build, \"FastSerial\");\n\t:SaveApp('FastSerial);\nend\n-----\nFastSerial\n//:BuildFastSerial(57600)\n//:BuildFastSerial(115200)\n//:BuildFastSerial(230400)\n{\n\tviewClass: clView,\n\tappSymbol: kAppSymbol,\n\tviewBounds: RelBounds(0, 0, 10, 10),\n\t_package: {\n\t\ttext: \"Serial \" & kSpdStr,\n\t\tshortTitle: \"Serial \" & kSpdStr,\n\t\tpartData: {}\n\t}\n}\n-----\nFastSerial._package.InstallScript\nfunc(partFrame, removeFrame)\nbegin\n\tRegDesktopConnTransport(kAppSymbol, {name: \"Serial \" & kSpdStr, openOptions: partData.openOptions, useEOP: nil});\nend\n-----\nFastSerial._package.RemoveScript\nfunc(removeFrame)\nbegin\n\tUnregDesktopConnTransport(kAppSymbol)\nend\n-----\nFastSerial._package.TapAction\nfunc() begin\n\tGetRoot():Notify(0, \"Serial \" & kSpdStr, \"\\nThis extension allows docking with \" & kSpdStr & \"bps.\\n\\n\\nby Richard C. L. Li\\nclli@kagi.com\");\n\treturn nil;\nend\n-----\nFastSerial._package.partData.openOptions\nfunc()\nbegin\n\treturn [{label: \"mnps\", type: 'service, opCode: 512},\n\t\t{label: \"siop\", type: 'option, opCode: 256, data: {arglist: [0, 0, 8, kSpeed], typeList: [10, 1, 2, 1, 1]}},\n\t\t{label: \"mnpn\", type: 'option, opCode: 256, data: {arglist: [57600], typeList: [10, 1]}},\n\t\t{label: \"mnpc\", type: 'option, opCode: 512, data: {arglist: [11], typeList: [10, 1]}},\n\t\t{label: \"mnpa\", type: 'option, opCode: 512, data: {arglist: [true], typeList: [10, 5]}},\n\t\t{label: \"eter\", type: 'option, opCode: 256, data: {arglist: [kSpeed], typeList: [10, 1]}}];\nend\n-----\nBYE!",
+   "chars": 1687
+  },
+  {
+   "file": "unixnpi1.1.tar.gz/unixnpi1.1/Makefile",
+   "kind": "text",
+   "text": "CC = gcc\n\nTARGET = unixnpi\n\nSRCS = newtmnp.c encrypt.c unixnpi.c\n\nall: elf\n\ndebug:\n\tcp *.c backup\n\tcp *.h backup\n\t$(CC) -g -m486 -o $(TARGET) $(SRCS)\n\t$(CC) -g -m486 -o regcode regcode.c encrypt.c newtmnp.c\n\nelf:\n\t$(CC) -b i486-linux -o $(TARGET) $(SRCS)\n\naout:\n\t$(CC) -b i486-linuxaout -o $(TARGET) $(SRCS)",
+   "chars": 307
+  },
+  {
+   "file": "unixnpi1.1.tar.gz/unixnpi1.1/template/unixnpi.rc",
+   "kind": "text",
+   "text": "NewtDev = /dev/newton\nSpeed = 38400",
+   "chars": 35
+  },
+  {
+   "file": "unixnpi1.1.tar.gz/unixnpi1.1/encrypt.c",
+   "kind": "source",
+   "text": "#include \"newtmnp.h\"\n\nvoid Encrypt(unsigned char *outStr, const unsigned char *inStr)\n{\n\t// Regcode check deleted\n\treturn;\n}",
+   "chars": 124
+  },
+  {
+   "file": "unixnpi1.1.tar.gz/unixnpi1.1/encrypt.h",
+   "kind": "source",
+   "text": "void Encrypt(unsigned char *outStr, const unsigned char *inStr);",
+   "chars": 64
+  },
+  {
+   "file": "unixnpi1.1.tar.gz/unixnpi1.1/newtmnp.c",
+   "kind": "source",
+   "text": "#include <stdio.h>\n#include <termios.h>\n#include <sys/types.h>\n#include <sys/stat.h>\n#include <fcntl.h>\n#include <signal.h>\n#include \"newtmnp.h\"\n#include \"encrypt.h\"\n\n/* Constants definition */\nuchar FrameStart[] = \"\\x16\\x10\\x02\";\nuchar FrameEnd[] = \"\\x10\\x03\";\nuchar LRFrame[] = {\n\t'\\x17', /* Length of header */\n\t'\\x01', /* Type indication LR frame */\n\t'\\x02', /* Constant parameter 1 */\n\t'\\x01', '\\x06', '\\x01', '\\x00', '\\x00', '\\x00', '\\x00', '\\xff',\n\t\t/* Constant parameter 2 */\n\t'\\x02', '\\x01', '\\x02', /* Octet-oriented framing mode */\n\t'\\x03', '\\x01', '\\x01', /* k = 1 */\n\t'\\x04', '\\x02', '\\x40', '\\x00', /* N401 = 64 */\n\t'\\x08', '\\x01', '\\x03' /* N401 = 256 & fixed LT, LA frames */\n\t};\nuchar LDFrame[] = {\n\t'\\x04', /* Length of header */\n\t'\\x02', /* Type indication LD frame */\n\t'\\x01', '\\x01', '\\xff'\n\t};\n\nint intNewtFd;\n\nint InitNewtDev(NewtDevInfo *newtDevInfo)\n{\n\tint newtFd;\n\tstruct termios newtTty;\n\n\t/*  Install Ctrl-C function */\n\tintNewtFd = -1;\n\tif(signal(SIGINT, SigInt) == SIG_ERR)\n\t\tErrHandler(\"Error in setting up interrupt function!!\");\n\n\t/* Open the Newton device */\n\tif((newtFd = open(newtDevInfo->devName, O_RDWR)) == -1)\n\t\treturn -1;\n\n\t/* Get the current device settings */\n\ttcgetattr(newtFd, &newtTty);\n\n\t/* Change the device settings */\n\tnewtTty.c_iflag = IGNBRK | INPCK;\n\tnewtTty.c_oflag = 0;\n\tnewtTty.c_cflag = CREAD | CLOCAL | CS8 & ~PARENB & ~PARODD & ~CSTOPB;\n\tnewtTty.c_lflag = 0;\n\tnewtTty.c_cc[VMIN] = 1;\n\tnewtTty.c_cc[VTIME] = 0;\n\n\t/* Select the communication speed */\n\tswitch(newtDevInfo->speed) {\n\t\t#ifdef B2400\n\t\tcase 2400:\n\t\t\tcfsetospeed(&newtTty, B2400);\n\t\t\tcfsetispeed(&newtTty, B2400);\n\t\t\tbreak;\n\t\t#endif\n\t\t#ifdef B4800\n\t\tcase 4800:\n\t\t\tcfsetospeed(&newtTty, B4800);\n\t\t\tcfsetispeed(&newtTty, B4800);\n\t\t\tbreak;\n\t\t#endif\n\t\t#ifdef B9600\n\t\tcase 9600:\n\t\t\tcfsetospeed(&newtTty, B9600);\n\t\t\tcfsetispeed(&newtTty, B9600);\n\t\t\tbreak;\n\t\t#endif\n\t\t#ifdef B19200\n\t\tcase 19200:\n\t\t\tcfsetospeed(&newtTty, B19200);\n\t\t\tcfsetispeed(&newtTty, B19200);\n\t\t\tbreak;\n\t\t#endif\n\t\t#ifdef B38400\n\t\tcase 38400:\n\t\t\tcfsetospeed(&newtTty, B38400);\n\t\t\tcfsetispeed(&newtTty, B38400);\n\t\t\tbreak;\n\t\t#endif\n\t\t#ifdef B57600\n\t\tcase 57600:\n\t\t\tcfsetospeed(&newtTty, B57600);\n\t\t\tcfsetispeed(&newtTty, B57600);\n\t\t\tbreak;\n\t\t#endif\n\t\t#ifdef B115200\n\t\tcase 115200:\n\t\t\tcfsetospeed(&newtTty, B115200);\n\t\t\tcfsetispeed(&newtTty, B115200);\n\t\t\tbreak;\n\t\t#endif\n\t\t#ifdef B230400\n\t\tcase 230400:\n\t\t\tcfsetospeed(&newtTty, B230400);\n\t\t\tcfsetispeed(&newtTty, B230400);\n\t\t\tbreak;\n\t\t#endif\n\t\tdefault:\n\t\t\tclose(newtFd);\n\t\t\treturn -1;\n\t\t}\n\n\t/* Flush the device and restarts input and output */\n\ttcflush(newtFd, TCIOFLUSH);\n\ttcflow(newtFd, TCOON);\n\n\t/* Update the new device settings */\n\ttcsetattr(newtFd, TCSANOW, &newtTty);\n\n\t/* Return with file descriptor */\n\tintNewtFd = newtFd;\n\treturn newtFd;\n}\n\nvoid FCSCalc(ushort *fcsWord, unsigned char octet)\n{\n\tint i;\n\tuchar pow;\n\n\tpow = 1;\n\tfor(i = 0; i < 8; i++) {\n\t\tif((((*fcsWord % 256) & 0x01) == 0x01) ^ ((octet & pow) == pow))\n\t\t\t*fcsWord = (*fcsWord / 2) ^ 0xa001;\n\t\telse\n\t\t\t*fcsWord /= 2;\n\t\tpow *= 2;\n\t\t}\n}\n\nvoid SendFrame(int newtFd, uchar *head, uchar *info, int infoLen)\n{\n\tchar errMesg[] = \"Error in writing to Newton device, connection stopped!!\";\n\tint i;\n\tushort fcsWord;\n\tuchar buf;\n\n\t/* Initialize */\n\tfcsWord = 0;\n\n\t/* Send frame start */\n\tif(write(newtFd, FrameStart, 3) < 0)\n\t\tErrHandler(errMesg);\n\n\t/* Send frame head */\n\tfor(i = 0; i <= head[0]; i++) {\n\t\tFCSCalc(&fcsWord, head[i]);\n\t\tif(write(newtFd, &head[i], 1) < 0)\n\t\t\tErrHandler(errMesg);\n\t\tif(head[i] == FrameEnd[0]) {\n\t\t\tif(write(newtFd, &head[i], 1) < 0)\n\t\t\t\tErrHandler(errMesg);\n\t\t\t}\n\t\t}\n\n\t/* Send frame information */\n\tif(info != NULL) {\n\t\tfor(i = 0; i < infoLen; i++) {\n\t\t\tFCSCalc(&fcsWord, info[i]);\n\t\t\tif(write(newtFd, &info[i], 1) < 0)\n\t\t\t\tErrHandler(errMesg);\n\t\t\tif(info[i] == FrameEnd[0]) {\n\t\t\t\tif(write(newtFd, &info[i], 1) < 0)\n\t\t\t\t\tErrHandler(errMesg);\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\n\t/* Send frame end */\n\tif(write(newtFd, FrameEnd, 2) < 0)\n\t\tErrHandler(errMesg);\n\tFCSCalc(&fcsWord, FrameEnd[1]);\n\n\t/* Send FCS */\n\tbuf = fcsWord % 256;\n\tif(write(newtFd, &buf, 1) < 0)\n\t\tErrHandler(errMesg);\n\tbuf = fcsWord / 256;\n\tif(write(newtFd, &buf, 1) < 0)\n\t\tErrHandler(errMesg);\n\n\treturn;\n}\n\nvoid SendLTFrame(int newtFd, uchar seqNo, uchar *info, int infoLen)\n{\n\tuchar ltFrameHead[3] = {\n\t\t'\\x02', /* Length of header */\n\t\t'\\x04', /* Type indication LT frame */\n\t\t};\n\n\tltFrameHead[2] = seqNo;\n\tSendFrame(newtFd, ltFrameHead, info, infoLen);\n\n\treturn;\n}\n\nvoid SendLAFrame(int newtFd, uchar seqNo)\n{\n\tuchar laFrameHead[4] = {\n\t\t'\\x03', /* Length of header */\n\t\t'\\x05', /* Type indication LA frame */\n\t\t'\\x00', /* Sequence number */\n\t\t'\\x01' /* N(k) = 1 */\n\t\t};\n\n\tlaFrameHead[2] = seqNo;\n\tSendFrame(newtFd, laFrameHead, NULL, 0);\n\n\treturn;\n}\n\nint RecvFrame(int newtFd, unsigned char *frame)\n{\n\tchar errMesg[] = \"Error in reading from Newton device, connection stopped!!\";\n\tint state;\n\tunsigned char buf;\n\tunsigned short fcsWord;\n\tint i;\n\n\t/* Initialize */\n\tfcsWord = 0;\n\ti = 0;\n\n\t/* Wait for head */\n\tstate = 0;\n\twhile(state < 3) {\n\t\tif(read(newtFd, &buf, 1) < 0)\n\t\t\tErrHandler(errMesg);\n\t\tswitch(state) {\n\t\t\tcase 0:\n\t\t\t\tif(buf == FrameStart[0])\n\t\t\t\t\tstate++;\n\t\t\t\tbreak;\n\t\t\tcase 1:\n\t\t\t\tif(buf == FrameStart[1])\n\t\t\t\t\tstate++;\n\t\t\t\telse\n\t\t\t\t\tstate = 0;\n\t\t\t\tbreak;\n\t\t\tcase 2:\n\t\t\t\tif(buf == FrameStart[2])\n\t\t\t\t\tstate++;\n\t\t\t\telse\n\t\t\t\t\tstate = 0;\n\t\t\t\tbreak;\n\t\t\t}\n\t\t}\n\n\t/* Wait for tail */\n\tstate = 0;\n\twhile(state < 2) {\n\t\tif(read(newtFd, &buf, 1) < 0)\n\t\t\tErrHandler(errMesg);\n\t\tswitch(state) {\n\t\t\tcase 0:\n\t\t\t\tif(buf == '\\x10')\n\t\t\t\t\tstate++;\n\t\t\t\telse {\n\t\t\t\t\tFCSCalc(&fcsWord, buf);\n\t\t\t\t\tif(i < MaxHeadLen + MaxInfoLen) {\n\t\t\t\t\t\tframe[i] = buf;\n\t\t\t\t\t\ti++;\n\t\t\t\t\t\t}\n\t\t\t\t\telse\n\t\t\t\t\t\treturn -1;\n\t\t\t\t\t}\n\t\t\t\tbreak;\n\t\t\tcase 1:\n\t\t\t\tif(buf == '\\x10') {\n\t\t\t\t\tFCSCalc(&fcsWord, buf);\n\t\t\t\t\tif(i < MaxHeadLen + MaxInfoLen) {\n\t\t\t\t\t\tframe[i] = buf;\n\t\t\t\t\t\ti++;\n\t\t\t\t\t\t}\n\t\t\t\t\telse\n\t\t\t\t\t\treturn -1;\n\t\t\t\t\tstate = 0;\n\t\t\t\t\t}\n\t\t\t\telse {\n\t\t\t\t\tif(buf == '\\x03') {\n\t\t\t\t\t\tFCSCalc(&fcsWord, buf);\n\t\t\t\t\t\tstate++;\n\t\t\t\t\t\t}\n\t\t\t\t\telse\n\t\t\t\t\t\treturn -1;\n\t\t\t\t\t}\n\t\t\t\tbreak;\n\t\t\t}\n\t\t}\n\n\t/* Check FCS */\n\tif(read(newtFd, &buf, 1) < 0)\n\t\tErrHandler(errMesg);\n\tif(fcsWord % 256 != buf)\n\t\treturn -1;\n\tif(read(newtFd, &buf, 1) < 0)\n\t\tErrHandler(errMesg);\n\tif(fcsWord / 256 != buf)\n\t\treturn -1;\n\n\tif(frame[1] == '\\x02')\n\t\tErrHandler(\"Newton device disconnected, connection stopped!!\");\n\treturn 0;\n}\n\nint WaitLAFrame(int newtFd, uchar seqNo)\n{\n\tuchar frame[MaxHeadLen + MaxInfoLen];\n\n\tdo {\n\t\twhile(RecvFrame(newtFd, frame) < 0);\n\t\tif(frame[1] == '\\x04')\n\t\t\tSendLAFrame(newtFd, frame[2]);\n\t\t} while(frame[1] != '\\x05');\n\tif(frame[2] == seqNo)\n\t\treturn 0;\n\telse\n\t\treturn -1;\n}\n\nint WaitLDFrame(int newtFd)\n{\n\tchar errMesg[] = \"Error in reading from Newton device, connection stopped!!\";\n\tint state;\n\tunsigned char buf;\n\tunsigned short fcsWord;\n\tint i;\n\n\t/* Initialize */\n\tfcsWord = 0;\n\ti = 0;\n\n\t/* Wait for head */\n\tstate = 0;\n\twhile(state < 5) {\n\t\tif(read(newtFd, &buf, 1) < 0)\n\t\t\tErrHandler(errMesg);\n\t\tswitch(state) {\n\t\t\tcase 0:\n\t\t\t\tif(buf == FrameStart[0])\n\t\t\t\t\tstate++;\n\t\t\t\tbreak;\n\t\t\tcase 1:\n\t\t\t\tif(buf == FrameStart[1])\n\t\t\t\t\tstate++;\n\t\t\t\telse\n\t\t\t\t\tstate = 0;\n\t\t\t\tbreak;\n\t\t\tcase 2:\n\t\t\t\tif(buf == FrameStart[2])\n\t\t\t\t\tstate++;\n\t\t\t\telse\n\t\t\t\t\tstate = 0;\n\t\t\t\tbreak;\n\t\t\tcase 3:\n\t\t\t\tFCSCalc(&fcsWord, buf);\n\t\t\t\tstate++;\n\t\t\t\tbreak;\n\t\t\tcase 4:\n\t\t\t\tif(buf == '\\x02') {\n\t\t\t\t\tFCSCalc(&fcsWord, buf);\n\t\t\t\t\tstate++;\n\t\t\t\t\t}\n\t\t\t\telse {\n\t\t\t\t\tstate = 0;\n\t\t\t\t\tfcsWord = 0;\n\t\t\t\t\t}\n\t\t\t\tbreak;\n\t\t\t}\n\t\t}\n\n\t/* Wait for tail */\n\tstate = 0;\n\twhile(state < 2) {\n\t\tif(read(newtFd, &buf, 1) < 0)\n\t\t\tErrHandler(errMesg);\n\t\tswitch(state) {\n\t\t\tcase 0:\n\t\t\t\tif(buf == '\\x10')\n\t\t\t\t\tstate++;\n\t\t\t\telse\n\t\t\t\t\tFCSCalc(&fcsWord, buf);\n\t\t\t\tbreak;\n\t\t\tcase 1:\n\t\t\t\tif(buf == '\\x10') {\n\t\t\t\t\tFCSCalc(&fcsWord, buf);\n\t\t\t\t\tstate = 0;\n\t\t\t\t\t}\n\t\t\t\telse {\n\t\t\t\t\tif(buf == '\\x03') {\n\t\t\t\t\t\tFCSCalc(&fcsWord, buf);\n\t\t\t\t\t\tstate++;\n\t\t\t\t\t\t}\n\t\t\t\t\telse\n\t\t\t\t\t\treturn -1;\n\t\t\t\t\t}\n\t\t\t\tbreak;\n\t\t\t}\n\t\t}\n\n\t/* Check FCS */\n\tif(read(newtFd, &buf, 1) < 0)\n\t\tErrHandler(errMesg);\n\tif(fcsWord % 256 != buf)\n\t\treturn -1;\n\tif(read(newtFd, &buf, 1) < 0)\n\t\tErrHandler(errMesg);\n\tif(fcsWord / 256 != buf)\n\t\treturn -1;\n\n\treturn 0;\n}\n\nvoid ErrHandler(char *errMesg)\n{\n\tfprintf(stderr, \"\\n\");\n\tfprintf(stderr, errMesg);\n\tfprintf(stderr, \"\\n\\n\");\n\texit(0);\n}\n\nvoid SigInt(int sigNo)\n{\n\tif(intNewtFd >= 0) {\n\t\t/* Wait for all buffer sent */\n\t\ttcdrain(intNewtFd);\n\n\t\tSendFrame(intNewtFd, LDFrame, NULL, 0);\n\t\t}\n\tErrHandler(\"User interrupted, connection stopped!!\");\n}",
+   "chars": 8415
+  },
+  {
+   "file": "unixnpi1.1.tar.gz/unixnpi1.1/newtmnp.h",
+   "kind": "source",
+   "text": "/* Structure definition */\n#define uchar unsigned char\n#define ushort unsigned short\ntypedef struct {\n\tchar devName[256];\n\tint speed;\n\t} NewtDevInfo;\n\n/* Constants definition */\n#define MaxHeadLen 256\n#define MaxInfoLen 256\nextern uchar LRFrame[];\nextern uchar LDFrame[];\n\n/* Function prototype */\nint InitNewtDev(NewtDevInfo *newtDevInfo);\nvoid FCSCalc(ushort *fcsWord, uchar octet);\nvoid SendFrame(int newtFd, uchar *head, uchar *info, int infoLen);\nvoid SendLTFrame(int newtFd, uchar seqNo, uchar *info, int infoLen);\nvoid SendLAFrame(int newtFd, uchar seqNo);\nint RecvFrame(int newtFd, uchar *frame);\nint WaitLAFrame(int newtFd, uchar seqNo);\nint WaitLDFrame(int newtFd);\nvoid ErrHandler(char *errMesg);\nvoid SigInt(int sigNo);",
+   "chars": 731
+  },
+  {
+   "file": "unixnpi1.1.tar.gz/unixnpi1.1/unixnpi.c",
+   "kind": "source",
+   "text": "/* UnixNPI 1.1 */\n\n#include <stdio.h>\n#include <stdlib.h>\n#include <string.h>\n#include <signal.h>\n#include \"newtmnp.h\"\n\n#define TimeOut 30\n\n/* Function prototype */\nvoid SigAlrm(int sigNo);\n\nvoid main(int argc, char *argv[])\n{\n\tFILE *inFile;\n\tlong inFileLen;\n\tlong tmpFileLen;\n\tuchar sendBuf[MaxHeadLen + MaxInfoLen];\n\tuchar recvBuf[MaxHeadLen + MaxInfoLen];\n\tchar regCode[256];\n\tint regMode1, regMode2;\n\tNewtDevInfo newtDevInfo;\n\tint newtFd;\n\tuchar ltSeqNo;\n\tint i, j;\n\n\t/* Initialization */\n\tregCode[0] = '\\0';\n\tfprintf(stdout, \"\\n\");\n\tfprintf(stdout, \"UnixNPI - a Newton Package Installer for Unix platforms\\n\");\n\tfprintf(stdout, \"   Version 1.1 by Richard C. L. Li\\n\");\n\n\t/* Install time out function */\n\tif(signal(SIGALRM, SigAlrm) == SIG_ERR)\n\t\tErrHandler(\"Error in setting up timeout function!!\");\n\n\t/* Get user configuration */\n\tstrcpy(sendBuf, getenv(\"HOME\"));\n\tstrcat(sendBuf, \"/.unixnpi.rc\");\n\tif((inFile = fopen(sendBuf, \"r\")) == NULL)\n\t\tErrHandler(\"Error in opening configuration file!!\");\n\tfscanf(inFile, \"NewtDev = %s\\n\", newtDevInfo.devName);\n\tfscanf(inFile, \"Speed = %d\\n\", &newtDevInfo.speed);\n\tfscanf(inFile, \"RegCode = %s\\n\", regCode);\n\tfclose(inFile);\n\n\t/* Open package file */\n\tif(argc != 2)\n\t\tErrHandler(\"Usage: unixnpi <Package File Name>\");\n\tif((inFile = fopen(argv[1], \"rb\")) == NULL)\n\t\tErrHandler(\"Error in opening package file!!\");\n\tfseek(inFile, 0, SEEK_END);\n\tinFileLen = ftell(inFile);\n\trewind(inFile);\n\n\t/* Initialize Newton device */\n\tif((newtFd = InitNewtDev(&newtDevInfo)) < 0)\n\t\tErrHandler(\"Error in opening Newton device!!\");\n\tltSeqNo = 0;\n\n\t/* Waiting to connect */\n\tfprintf(stdout, \"\\nWaiting to connect\\n\");\n\tdo {\n\t\twhile(RecvFrame(newtFd, recvBuf) < 0);\n\t\t} while(recvBuf[1] != '\\x01');\n\tfprintf(stdout, \"Connected\\n\");\n\tfprintf(stdout, \"Handshaking\");\n\tfflush(stdout);\n\n\t/* Send LR frame */\n\talarm(TimeOut);\n\tdo {\n\t\tSendFrame(newtFd, LRFrame, NULL, 0);\n\t\t} while(WaitLAFrame(newtFd, ltSeqNo) < 0);\n\tltSeqNo++;\n\tfprintf(stdout, \".\");\n\tfflush(stdout);\n\n\t/* Wait LT frame newtdockrtdk */\n\twhile(RecvFrame(newtFd, recvBuf) < 0 || recvBuf[1] != '\\x04');\n\tSendLAFrame(newtFd, recvBuf[2]);\n\tfprintf(stdout, \".\");\n\tfflush(stdout);\n\n\t/* Send LT frame newtdockdock */\n\talarm(TimeOut);\n\tdo {\n\t\tSendLTFrame(newtFd, ltSeqNo, \"newtdockdock\\0\\0\\0\\4\\0\\0\\0\\4\", 20);\n\t\t} while(WaitLAFrame(newtFd, ltSeqNo) < 0);\n\tltSeqNo++;\n\tfprintf(stdout, \".\");\n\tfflush(stdout);\n\n\t/* Wait LT frame newtdockname */\n\talarm(TimeOut);\n\twhile(RecvFrame(newtFd, recvBuf) < 0 || recvBuf[1] != '\\x04');\n\tSendLAFrame(newtFd, recvBuf[2]);\n\tfprintf(stdout, \".\");\n\tfflush(stdout);\n\n\t/* Get owner name */\n\ti = recvBuf[19] * 256 * 256 * 256 + recvBuf[20] * 256 * 256 + recvBuf[21] *\n\t\t256 + recvBuf[22];\n\ti += 24;\n\tj = 0;\n\twhile(recvBuf[i] != '\\0') {\n\t\tsendBuf[j] = recvBuf[i];\n\t\tj++;\n\t\ti += 2;\n\t\t}\n\tsendBuf[j] = '\\0';\n\n\t/* Check registration */\n\tif((i = strlen(sendBuf)) < 6) {\n\t\tj = 0;\n\t\twhile(i < 6)\n\t\t\tsendBuf[i++] = sendBuf[j++] + 3;\n\t\tsendBuf[i] = '\\0';\n\t\t}\n\tEncrypt(recvBuf, sendBuf);\n\trecvBuf[8] = '\\0';\n\tregMode1 = strcmp(recvBuf, regCode);\n\tregMode2 = ~ strcmp(recvBuf, regCode);\n\n\t/* Send LT frame newtdockstim */\n\talarm(TimeOut);\n\tdo {\n\t\tSendLTFrame(newtFd, ltSeqNo, \"newtdockstim\\0\\0\\0\\4\\0\\0\\0\\x1e\", 20);\n\t\t} while(WaitLAFrame(newtFd, ltSeqNo) < 0);\n\tltSeqNo++;\n\tfprintf(stdout, \".\");\n\tfflush(stdout);\n\n\t/* Wait LT frame newtdockdres */\n\talarm(TimeOut);\n\twhile(RecvFrame(newtFd, recvBuf) < 0 || recvBuf[1] != '\\x04');\n\tSendLAFrame(newtFd, recvBuf[2]);\n\tfprintf(stdout, \".\");\n\tfflush(stdout);\n\n\tregMode1 = 0;\n\tregMode2 = 0;\n\n\t/* Send LT frame newtdocklpkg */\n\talarm(TimeOut);\n\tstrcpy(sendBuf, \"newtdocklpkg\");\n\ttmpFileLen = inFileLen;\n\tif(regMode1 != 0 && inFileLen * 2 + 3 > 32768 * 2 + 3)\n\t\ttmpFileLen = 32768 + 256;\n\tif(~regMode2 != 0 && inFileLen * 3 + 5 > 32768 * 3 + 5)\n\t\ttmpFileLen = 32768 + 256;\n\tfor(i = 15; i >= 12; i--) {\n\t\tsendBuf[i] = tmpFileLen % 256;\n\t\ttmpFileLen /= 256;\n\t\t}\n\tdo {\n\t\tSendLTFrame(newtFd, ltSeqNo, sendBuf, 16);\n\t\t} while(WaitLAFrame(newtFd, ltSeqNo) < 0);\n\tltSeqNo++;\n\tfprintf(stdout, \".\\n\");\n\n\t/* Print unregister screen */\n\tif(regMode1 != 0) {\n\t\tfprintf(stdout, \"\\n\");\n\t\tfprintf(stdout, \"***************************************************\\n\");\n\t\tfprintf(stdout, \"**               Unregistered Copy               **\\n\");\n\t\tfprintf(stdout, \"**   Package size will be limited to 32K bytes   **\\n\");\n\t\tfprintf(stdout, \"**                                               **\\n\");\n\t\tfprintf(stdout, \"**   UnixNPI is a shareware, please register!!   **\\n\");\n\t\tfprintf(stdout, \"***************************************************\\n\");\n\t\tfprintf(stdout, \"\\n\");\n\t\t}\n\n\tfprintf(stdout, \"Sending %d / %d\\r\", 0, inFileLen);\n\tfflush(stdout);\n\n\t/* Send package data */\n\twhile(!feof(inFile)) {\n\t\talarm(TimeOut);\n\t\tif(regMode1 != 0 && ftell(inFile) * 3 + 7 > 32768 * 3 + 7)\n\t\t\tSigInt(0);\n\t\ti = fread(sendBuf, sizeof(uchar), MaxInfoLen, inFile);\n\t\twhile(i % 4 != 0)\n\t\t\tsendBuf[i++] = '\\0';\n\t\tdo {\n\t\t\tSendLTFrame(newtFd, ltSeqNo, sendBuf, i);\n\t\t\t} while(WaitLAFrame(newtFd, ltSeqNo) < 0);\n\t\tltSeqNo++;\n\t\tif(ltSeqNo % 4 == 0) {\n\t\t\tfprintf(stdout, \"Sending %d / %d\\r\", ftell(inFile), inFileLen);\n\t\t\tfflush(stdout);\n\t\t\t}\n\t\tif(~regMode2 != 0 && ftell(inFile) * 2 + 5 > 32768 * 2 + 5)\n\t\t\tSigInt(0);\n\t\t}\n\tfprintf(stdout, \"Sending %d / %d\\n\", inFileLen, inFileLen);\n\n\t/* Wait LT frame newtdockdres */\n\talarm(TimeOut);\n\twhile(RecvFrame(newtFd, recvBuf) < 0 || recvBuf[1] != '\\x04');\n\tSendLAFrame(newtFd, recvBuf[2]);\n\n\t/* Send LT frame newtdockdisc */\n\talarm(TimeOut);\n\tdo {\n\t\tSendLTFrame(newtFd, ltSeqNo, \"newtdockdisc\\0\\0\\0\\0\", 16);\n\t\t} while(WaitLAFrame(newtFd, ltSeqNo) < 0);\n\n\t/* Wait disconnect */\n\talarm(0);\n\tWaitLDFrame(newtFd);\n\tfprintf(stdout, \"Finished!!\\n\\n\");\n\n\tfclose(inFile);\n\tclose(newtFd);\n\treturn;\n}\n\nvoid SigAlrm(int sigNo)\n{\n\tErrHandler(\"Timeout error, connection stopped!!\");\n}",
+   "chars": 5808
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "unixnpi1.1.tar.gz",
+   "size": 13044,
+   "role": "archive",
+   "download": "unna/unix/unixnpi1.1.tar.gz"
+  },
+  {
+   "file": "unixnpi1.1.tar.gz/unixnpi1.1/encrypt.c",
+   "size": 125,
+   "role": "document",
+   "kind": "source"
+  },
+  {
+   "file": "unixnpi1.1.tar.gz/unixnpi1.1/Makefile",
+   "size": 309,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "unixnpi1.1.tar.gz/unixnpi1.1/newtmnp.h",
+   "size": 732,
+   "role": "document",
+   "kind": "source"
+  },
+  {
+   "file": "unixnpi1.1.tar.gz/unixnpi1.1/Ser230400.pkg.gz",
+   "size": 1449,
+   "role": "other"
+  },
+  {
+   "file": "unixnpi1.1.tar.gz/unixnpi1.1/fastserial.nwt",
+   "size": 1689,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "unixnpi1.1.tar.gz/unixnpi1.1/Ser57600.pkg.gz",
+   "size": 1431,
+   "role": "other"
+  },
+  {
+   "file": "unixnpi1.1.tar.gz/unixnpi1.1/unixnpi.c",
+   "size": 5824,
+   "role": "document",
+   "kind": "source"
+  },
+  {
+   "file": "unixnpi1.1.tar.gz/unixnpi1.1/newtmnp.c",
+   "size": 8443,
+   "role": "document",
+   "kind": "source"
+  },
+  {
+   "file": "unixnpi1.1.tar.gz/unixnpi1.1/encrypt.h",
+   "size": 65,
+   "role": "document",
+   "kind": "source"
+  },
+  {
+   "file": "unixnpi1.1.tar.gz/unixnpi1.1/Ser115200.pkg.gz",
+   "size": 1447,
+   "role": "other"
+  },
+  {
+   "file": "unixnpi1.1.tar.gz/unixnpi1.1/template/StatusMonitor.pkg",
+   "size": 4812,
+   "role": "package",
+   "download": "unpacked/9092155bfe6b/StatusMonitor.pkg"
+  },
+  {
+   "file": "unixnpi1.1.tar.gz/unixnpi1.1/template/unixnpi.rc",
+   "size": 36,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "unixnpi1.1.tar.gz/unixnpi1.1/template/README",
+   "size": 3347,
+   "role": "document",
+   "kind": "text"
+  }
+ ],
+ "notPackages": []
+}

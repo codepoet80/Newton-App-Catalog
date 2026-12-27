@@ -1,0 +1,568 @@
+{
+ "id": "apple-development-ntk",
+ "docs": [
+  {
+   "file": "macntk/readme.txt",
+   "kind": "text",
+   "text": "To install NTK 1.6.4:\n~~~~~~~~~~~~~~~~~~~~~\n\n-Download both files (NTK164.sea.hqx and NTKMac164b3.sit.hqx)\n-Expand NTKMac164b3.sit.hqx, follow the instructions therein (dragging the\nappropriate folder)\n-Expand NTK164.sea.hqx, it will contain just one file: an updated Newton\nToolkit executable.  Replace the Newton Toolkit binary in the previous\ndirectory with this new one.",
+   "chars": 374
+  },
+  {
+   "file": "macntk/+LICENSE_READ_ME_FIRST.txt",
+   "kind": "text",
+   "text": "Apple Computer, Inc. Software License Agreement\n\nCopyright 1994, Apple Computer, Inc.\n\nPLEASE READ THIS LICENSE CAREFULLY BEFORE DOWNLOADING THE SOFTWARE.  BY\nDOWNLOADING AND/OR USING THE SOFTWARE, YOU ARE AGREEING TO BE BOUND BY\nTHE TERMS OF THIS LICENSE.  IF YOU DO NOT AGREE TO THE TERMS OF THIS\nLICENSE, YOU ARE NOT AUTHORIZED TO DOWNLOAD THIS SOFTWARE.\n\n1. License.  The application, demonstration, system and other software\naccompanying this License, whether on disk, in read only memory, or on\nany other media (the \"Apple Software\"), the related documentation and\nfonts are licensed to you by Apple. You own the disk on which the Apple\nSoftware and fonts are recorded but Apple and/or Apple's Licensor(s)\nretain title to the Apple Software, related documentation and fonts.\nThis License allows you to use the Apple Software and fonts on a single\nApple computer and make one copy of the Apple Software and fonts in\nmachine-readable form for backup purposes only.  You must reproduce on\nsuch copy the Apple copyright notice and any other proprietary legends\nthat were on the original copy of the Apple Software and fonts. You may\nalso transfer all your license rights in the Apple Software and fonts,\nthe backup copy of the Apple Software and fonts, the related\ndocumentation and a copy of this License to another party, provided the\nother party reads and agrees to accept the terms and conditions of this\nLicense.\n\n2. Restrictions.  The Apple Software contains copyrighted material,\ntrade secrets and other proprietary material and in order to protect\nthem you may not decompile, reverse engineer, disassemble or otherwise\nreduce the Apple Software to a human-perceivable form.  You may not\nmodify, network, rent, lease, loan, distribute or create derivative\nworks based upon the Apple Software in whole or in part.  You may not\nelectronically transmit the Apple Software from one computer to another\nor over a network.\n\n3. Termination.  This License is effective until terminated.  You may\nterminate this License at any time by destroying the Apple Software,\nrelated documentation and fonts and all copies thereof.  This License\nwill terminate immediately without notice from Apple if you fail to\ncomply with any provision of this License.  Upon termination you must\ndestroy the Apple Software, related documentation and fonts and all\ncopies thereof.\n\n4. Export Law Assurances.  You agree and certify that neither the Apple\nSoftware nor any other technical data received from Apple, nor the\ndirect product thereof, will be exported outside the United States\nexcept as authorized and as permitted by the laws and regulations of the\nUnited States. If the Apple Software has been rightfully obtained by you\noutside of the United States, you agree that you will not re-export the\nApple Software nor any other technical data received from Apple, nor the\ndirect product thereof, except as permitted by the laws and regulations\nof the United States and the laws and regulations of the jurisdiction in\nwhich you obtained the Apple Software.\n\n5. Government End Users.  If you are acquiring the Apple Software and\nfonts on behalf of any unit or agency of the United States Government,\nthe following provisions apply.  The Government agrees:\n (i) if the Apple Software and fonts are supplied to the Department of\n  Defense (DoD), the Apple Software and fonts are classified as\n  \"Commercial Computer Software\" and the Government is acquiring only\n  \"restricted rights\" in the Apple Software, its documentation and\n  fonts as that term is defined in Clause 252.227-7013(c)(1) of the\n  DFARS; and\n  (ii) if the Apple Software and fonts are supplied to any unit or\n  agency of t United States Government other than DoD, the Government's\n  rights in the Apple Software, its documentation and fonts will be as\n  defined in Clause 52.227-19(c)(2) of the FAR or, in the case of NASA,\n  in Clause 18-52.227-86(d) of the NASA Supplement to the FAR.\n\n6. Disclaimer of Warranty on Apple Software.  You expressly acknowledge\nand agree that use of the Apple Software and fonts is at your sole risk\nThe Apple Software, related documentation and fonts are provided AS IS\nand without warranty of any kind and Apple and Apple's Licensor(s) (for\nthe purposes of provisions 6 and 7, Apple and Apple's Licensor(s) shall\nbe collectively referred to as \"Apple\") EXPRESSLY DISCLAIM ALL\nWARRANTIES, EXPRESS OR IMPLIED, INCLUDING, BUT NOT LIMITED TO, THE\nIMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR\nPURPOSE.  APPLE DOES NOT WARRANT THAT THE FUNCTIONS CONTAINED IN THE\nAPPLE SOFTWARE WILL MEET YOUR REQUIREMENTS,OR THAT THE OPERATION OF THE\nAPPLE SOFTWARE WILL BE UNINTERRUPTED OR ERROR-FREE, OR THAT DEFECTS IN\nTHE APPLE SOFTWARE AND THE FONTS WILL BE CORRECTED.  FURTHERMORE, APPLE\nDOES NOT WARRANT OR MAKE ANY REPRESENTATIONS REGARDING THE USE OR THE\nRESULTS OF THE USE OF THE APPLE SOFTWARE AND FONTS OR RELATED\nDOCUMENTATION IN TERMS OF THEIR CORRECTNESS, ACCURACY, RELIABILITY, OR\nOTHERWISE.  NO ORAL OR WRITTEN INFORMATION OR ADVICE GIVEN BY APPLE OR\nAN APPLE AUTHORIZED REPRESENTATIVE SHALL CREATE A WARRANTY OR IN ANY WAY\nINCREASE THE SCOPE OF THIS WARRANTY.  SHOULD THE APPLE SOFTWARE PROVE\nDEFECTIVE, YOU (AND NOT APPLE OR AN APPLE AUTHORIZED REPRESENTATIVE)\nASSUME THE ENTIRE COST OF ALL NECESSARY SERVICING, REPAIR OR CORRECTION.\nSOME JURISDICTIONS DO NOT ALLOW THE EXCLUSION OF IMPLIED WARRANTIES, SO\nTHE ABOVE EXCLUSION MAY NOT APPLY TO YOU.\n\n7. Limitation of Liability.  UNDER NO CIRCUMSTANCES INCLUDING\nNEGLIGENCE, SHALL APPLE BE LIABLE FOR ANY INCIDENTAL, SPECIAL OR\nCONSEQUENTIAL DAMAGES THAT RESULT FROM THE USE OR INABILITY TO USE THE\nAPPLE SOFTWARE OR RELATED DOCUMENTATION, EVEN IF APPLE OR AN APPLE\nAUTHORIZED REPRESENTATIVE HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH\nDAMAGES.  SOME JURISDICTIONS DO NOT ALLOW THE LIMITATION OR EXCLUSION OF\nLIABILITY FOR INCIDENTAL OR CONSEQUENTIAL DAMAGES SO THE ABOVE\nLIMITATION OR EXCLUSION MAY NOT APPLY TO YOU. In no event shall Apple's\ntotal liability to you for all damages, losses, and causes of action\n(whether in contract, tort (including negligence) or otherwise) exceed\nthe amount paid by you for the Apple Software and fonts.\n\n8. Controlling Law and Severability.  This License shall be governed by\nand construed in accordance with the laws of the United States and the\nState of California, as applied to agreements entered into and to be\nperformed entirely within California between California residents.  If\nfor any reason a court of competent jurisdiction finds any provision of\nthis License, or portion thereof, to be unenforceable, that provision of\nthe License shall be enforced to the maximum extent permissible so as to\neffect the intent of the parties, and the remainder of this License\nshall continue in full force and effect.\n\n9. Complete Agreement.  This License constitutes the entire agreement\nbetween the parties with respect to the use of the Apple Software,\nrelated documentation and fonts, and supersedes all prior or\ncontemporaneous understandings or agreements, written or oral, regarding\nsuch subject matter. No amendment to or modification of this License\nwill be binding unless in writing and signed by a duly authorized\nrepresentative of Apple.",
+   "chars": 7233
+  },
+  {
+   "file": "macntk/Platform_Files_Release_Notes.txt",
+   "kind": "text",
+   "text": "Contents\n\n\t\tGeneral Information\n\t\tWhere to Find the Latest Platform files\n\t\tNewton 2.0 Release Notes\n\t\tMessagePad Release Notes\n\n\nGeneral Information\n\nThe platform files contain data tailored to different Newton products.\nThey contain a collection of Newton system definitions, proto template\ndefinitions, constants, function help text (which appears at the bottom\nof the evaluate or script slot editors or inspector window when the\nfunction name is typed), a number of utility functions, and definitions\nfor constants that reference the functions. The constant that represents\na function is the function name with the prefix k and the suffix Func\n(that is, kfunctionnameFunc).\n\nThe platform file functions are available at compile time; you can make\nthem available at run time by incorporating them into your application in\none of two ways:\n\n•\tCall the function with the NewtonScript call syntax or the Apply\nfunction. This strategy saves space and time, because it does not require\na slot in the base view and avoids inheritance lookup; it also works in\ncode that doesn’t have access to your base view, such as the remove\nscript. Here is an example of using the call syntax to call a platform\nfile function:\ncall kNewInfoFunc with (arg1, arg2);\n\nThere is a separate document which describes in detail all of the\nfunctions supplied by the platform files.\n\nFor each platform file there is a corresponding \"Defs\" file.  The Defs\nfile is a reference text document which lists the definitions of all of\nthe constants which are defined in the platform file.  Included in these\nconstants are the Magic Pointer  constants which use the @num syntax.\n\nTo update a project that was created with a previous version of a\nparticular platform file do one of the following:\n\n1) replace the previous platform file in the Platforms folder with the\nnew platform file, and give the same name as the previous version.  Then\nstart NTK and open your project.\n\nor\n\n2) put the new platform file in the Platforms folder (with a different\nname then the previous version), start NTK, open the project and change\nplatform files from the project settings dialog from the project menu.\n\n\nWhere to Find the Latest Platform files\n\nSince the platform files contain utility functions and fixes for both the\nNewton ROM and Newton Toolkit itself, they are updated periodically and\nreleased to developers independently of Newton Toolkit.  The latest\nplatform files can be found in the developer areas in the following\nlocations:\n\nAppleLink:\n        Newton, Newton Developer Info\n        (this area is accessible by Newton Partners, Associates, and\nAssociates Plus only)\n\nWorldWide Web:\n        http://dev.apple.info.com/newton\n\nftp:\n        ftp.info.apple.com, Apple_Support_Area, Newton_Development\n\n\nNewton 2.0 Release Notes\n\nSeveral proto templates (and their corresponding Magic Pointer constants)\nhave been renamed since previous versions of the Newton 2.0 platform file\nwere released.  Here is a list of the old and new names along with the\nMagic Pointer constant.\n\nprevious name           new proto name\n------------------      ----------------------\nnewtshowbar          -> newtFolderTab\nnewtclockshowbar     -> newtClockFolderTab\nprotoCancelButton    -> protoLargeClosebox\nprotoRoutingSlip     -> protoActionButton\nprotoShowbar         -> protoFolderTab\nnewtentryviewrouting -> newtEntryViewActionButton\nnewtentryviewfiling  -> newtEntryViewFilingButton\nnewtroutingbutton    -> newtActionButton\nprotonewshowbar      -> protoNewFolderTab\nprotoclockshowbar    -> protoClockFolderTab\n\nHistory of changes since version 1.0:\n\n1.2d2\n\nFix fxStepTime() and fxStepTimeMask.\nMake viewEffect constants and functions more readable.\nEnhance the platformVersion constant.\nAdd help strings and supress compiler warnings for\n\tthese compile time global functions: MeasureString,\nDefineGlobalConstant,\n\tUnDefineGlobalConstant, IsGlobalConstant, StuffHex.\nAdd optional textFlags slot to clParagraphView proto template.\nRenamed the following magic pointer constants to reflect that the protos\nto which they point are deprecated in 2.0:\nprotoCoverPageFormat  ->  protoCoverPageFormatDeprecated :=\t@60\nprotoDateExpando          ->  protoDateExpandoDeprecated        :=\t@170\nprotoExpandoShell         ->  protoExpandoShellDeprecated       :=\t@175\nprotoPhoneExpando        ->  protoPhoneExpandoDeprecated      :=\t@194\nprotoTextExpando          ->  protoTextExpandoDeprecated        :=\t@227\nAdd back the proto templates for these protos (popup menu) but rename\nthem to\n\treflect that they are deprecated. (Note, the \"~\" suffix causes them to\nappear at\n\tthe end of the popup template list.)\n\t~protoPhoneExpandoDeprecated, ~protoDateExpandoDeprecated,\n\t~protoTextExpandoDeprecated, ~protoExpandoShellDeprecated\nAdd help strings and supress compiler warnings for these run time global\nfunctions:\n\tUnionRect, GetEntryDataDef, GetEntryDataView, GetDataView.\nHelp strings for these 1.X global functions now indicate that they have\nbeen deprecated in 2.0:\n\tAddDeferredAction, AddDelayedAction, AddPowerOffHandler, ArrayPos,\nFormattedNumberStr\n\tGetGlobals, RemovePowerOffHandler, SmartStart, SmartConcat, SmartStop,\nStrTruncate,\n\tStrWidth.\nAdd help strings and supress compiler warnings for global function\nStrokeBundleToInkWord.\nAdd help strings and supress compiler warnings for global function\n\tUnRegTheseAppClasses and view methods GetActiveView, GetRouteScripts.\nAdd protoPeoplePicker proto template.\nRemove digitBase slot from protoDigit proto template.\nprotoTransaport proto template: InstallScript takes symbol not item as\nits parameter.\nFixed some slots of protoTextPicker proto template.\nChanges to protoPrefsRollItem proto template.\nAdd newtCheckBox proto template.\nAdd newtEntryPageHeader proto template.\nAdd newtPrefsView proto template.\nAdd newtFalseEntryView proto template.\nAdd kQuietSendAllFunc.\nAdd kSetEventAlarmFunc.\nFix to kGetPartCursorFunc.\nAdd Email/Pager/Phone System registry functions:\n\tkRegEmailSystemFunc, kUnregEmailSystemFunc,\n\tkRegPagerTypeFunc,   kUnregPagerTypeFunc,\n\tkRegPhoneTypeFunc,   kUnregPhoneTypeFunc.\nDelete kNewMailMessageFunc.\n\n1.2d1\n\nMake several Magic Pointer constants private, including the expando MPs.\nMake Magic Pointer constants for protoPhonePad (@676) and\n\tprotoTouchTonePad (@677) public.\nfix kGetPartCursorFunc.\nfix kLaunchPartEntryFunc.\nRemove protoBasicEndpoint proto template from layout popup picker (not a\nview proto).\nprotoEndpoint now has the MessagePad 1.1 fix.  It has a fix to work\ncorrectly with\n\tpre 1.3 MessagePads.  For everything 1.3 or later, it simply uses the\nprotoEndpoint\n\tfrom ROM.  Of course, protoEndpoint has been deprecated, and\nprotoBasicEndpoint\n\tshould be used for Newton 2.0 compatible applications.  protoEndpoint is\nprovided\n\tfor cross-platform developement only.\nAdded kOpenRemoteControlDeprecatedFunc, kCloseRemoteControlDeprecatedFunc\n\n\tkSendRemoteControlCodeDeprecatedFunc, kEnableIRModuleDeprecatedFunc and\n\tkGetSCCSideBDeprecatedFunc which are just renamed versions of the same\n\tfunctions from the MessagePad platform file.\n\n1.1d6\n\nChange protoListView Magic Pointer constant name and make it private.\nInstead, the ListView proto template should use\nUnitReference('ListView,'protoListView).\nMake protoListView proto from the ROM extension (not the ROM proto)\n\tand add its many methods.\nMake several MP's private.\nFix kGetPartEntryDataFunc, kLaunchPartEntryFunc and kSetExtrasInfoFunc.\nAdd newtFolderTab and newtClockFolderTab protos.\nUpdate protoThumbnail proto.\nAdd newtStatusBarNoClose proto.\nAdd protoThumbnailFloater proto.\n\n1.1d5\n\nAdd kInkChar.\nAdd newtEditView proto's optionsFlags slot values:\n\tkNoOptions and kHasScrollersOption.\nRevised list of which Magic Pointers are private or public.\nAdd kGetPartCursorFunc, kGetPartEntryDataFunc, kLaunchPartEntryFunc and\n\tkSetExtrasInfoFunc functions.\nAdd kMissingImportsFunc.\nRemove kRegEmailSystemFunc and kUnRegEmailSystemFunc.\nMake UR and UnitReference will now work with constant folding.\nMake UnitReference & UR build time instead of global functions.\nMake LocObj & GetLayout build time instead of global functions.\nAdd helpString for DoProgress global function.\nAdd 1 argument (unit) to InkOffUnHobbled helpString.\nAdd helpString for Clicker global function.\nAdd helpString for RegisterCardSoup and UnRegisterCardSoup global\nfunctions.\n\t(methods in MessagePad platform file).\nAdd helpString for GetShapeInfo global function.\nAdd helpString for OffsetRect global function.\nAdd helpString for Apply, Perform, PerformIfDefined, ProtoPerform,\n\tProtoPerformIfDefined.\nChange the default viewFont slot for protoInputLine to \"EditFont12\".\nAdd a titleIcon slot to protoTitle.\nAdd Drag and Drop methods to the Methods list.\nDeprecate the Expando protos.\nAdd optional label slot to protoRichLabelInputLine.\nAdd optional statusBarSlot slot to newtApplication.\nAdd view slot defaults to newtStatusBar.\nRemove newtLabelSymbolInputLine, newtQBELabelInputLine, newtQBETextView,\n\tnewtROSymbolView, newtSmartPhoneView and newtSymbolView protos.\nChange the CancelRequest slot of protoTransport to take one argument:\nwhy.\nAdd protoAddressPicker, protoClockFolderTab, protoNewFolderTab,\nprotoCorrectInfo,\n\tprotoWordInfo, protoWordInterp, protoDragger and protoDragNGo protos.\nAdd protoDatePopup, protoDateNTimePopup, protoDateIntervalPopup,\nprotoMultiDatePopup,\n\tprotoYearPopup, protoTimePopup, protoAnalogTimePopup,\nprotoTimeDeltaPopup and\n\tprotoTimeIntervalPopup protos.\nAdd protoPrinterChooserButton proto.\n\n1.1d4\n\nAdd platform file version id information to constants (platformVersion).\nCleaned up the Magic Pointer constant names and capitalization.\nAdd help strings for several functions.\nAdd unit reference functions and help strings: UnitReference, UR,\n\tDeclareUnit, DefineUnit, AliasUnit, AliasUnitSubset.\nRemove Magic Pointer import/export functions and help strings.\nAdd help strings for several functions from Utility Function chapter of\n2.0 NPG.\nAdd help strings for several Entry functions.\nCosmetic changes to existing help strings to match documentation.\nConstant folding functions are defined in the platform file install\nscript\n\tfor now until it is done in NTK.\nFix kUpdateNamesRouteScriptsFunc which is used by both\n\tRegNamesSoupRouteScript and UnRegNamesRouteScript.\nAdd kCardFileSafeRemoveLayoutFunc function.\nRemove Magic Pointer import/export functions: DeclareMagicPtrTable,\n\tPkgMagicPtr, ExportMagicPtrTable.\nAdd kSupplantSoupDefFunc function.\nAdd test for valid packageName to kAddExtraIconFunc.\nReplace the locale-related functions.\nFix default value for protoOverview HitItem slot.\n\n1.1d3\n\nAdded back all Magic Pointers for now.  Non-public ones will be removed\nlater.\nAdd RegNamesSoupRouteScript and UnRegNamesRouteScript APIs.\nAdd RegGlobalKeyboard and UnRegGlobalKeyboard APIs.\nAdd GetCalendarMeetingTypes and GetCalendarMeetingTypeInfo APIs.\nMagic Pointer import/export functions are build time funcs, not consts.\nAdd function help strings for Magic Pointer import/export functions.\nAdd function help strings for GetPartFrameSlot and SetPartFrameSlot.\nChange in the platform file install script.\nAdded icons for the protos in the tool palette.\nFill out bottom row of tool palette by adding protoInfoButton.\nFix protoStatusCloseBox and protoStatusIcon.\nChange default value for superSymbol slots.\nFix some slot default values.\nAdded selected slot for protoSoupOverview.\n\n1.1d2\n\nRemove constants for Magic Pointers that are not public.\nCorrect the capitalization of the Magic Pointer constants.\nAdd Magic Pointer import/export functions: GetPartFrameSlot,\nSetPartFrameSlot,\n\tDeclareMagicPtrTable, PkgMagicPtr, ExportMagicPtrTable.\nAdd emailSystem registry functions.\nAdd AddExtraIcon function.\nAdd ShowBusyBox function.\nSeveral functions are in the platform file because they were not in the\n1.X\n\tROM.  The ones that ARE available in the 2.0 ROM, are still provided,\n\tbut have been renamed to warn the developer that the real function is\n\tavailable in the 2.0 ROM:\n\tkAddAlarmFunc           becomes kAddAlarmDeprecatedFunc\n\tkFlushUserConfigFunc    becomes kFlushUserConfigDeprecatedFunc\n\tkGetAlarmFunc           becomes kGetAlarmDeprecatedFunc\n\tkGetAppAlarmKeysFunc    becomes kGetAppAlarmKeysDeprecatedFunc\n\tkGetDefaultStoreFunc    becomes kGetDefaultStoreDeprecatedFunc\n\tkGetUserConfigFunc      becomes kGetUserConfigDeprecatedFunc\n\tkPtInBitMapFunc         becomes kPtInBitMapDeprecatedFunc\n\tkRegFindAppsFunc        becomes kRegFindAppsDeprecatedFunc\n\tkRegFormulasFunc        becomes kRegFormulasDeprecatedFunc\n\tkRegPrefsFunc           becomes kRegPrefsDeprecatedFunc\n\tkRegisterCardSoupFunc   becomes kRegisterCardSoupDeprecatedFunc\n\tkRemoveAlarmFunc        becomes kRemoveAlarmDeprecatedFunc\n\tkRemoveAppAlarmsFunc    becomes kRemoveAppAlarmsDeprecatedFunc\n\tkSendFunc               becomes kSendDeprecatedFunc\n\tkSetDefaultStoreFunc    becomes kSetDefaultStoreDeprecatedFunc\n\tkSetExtrasInfoFunc      becomes kSetExtrasInfoDeprecatedFunc\n\tkSetUserConfigFunc      becomes kSetUserConfigDeprecatedFunc\n\tkUnRegFindAppsFunc      becomes kUnRegFindAppsDeprecatedFunc\n\tkUnRegFormulasFunc      becomes kUnRegFormulasDeprecatedFunc\n\tkUnRegPrefsFunc         becomes kUnRegPrefsDeprecatedFunc\n\tkUnRegisterCardSoupFunc becomes kUnRegisterCardSoupDeprecatedFunc\n\tkUnionSoupIsNullFunc    becomes kUnionSoupIsNullDeprecatedFunc\n\n1.1d1\n\nUpdated magic pointers.\nPlatform file now includes an installer frame for self intall/remove.\nRemove GetLocalFromStack and GetSelfFromStack which are MessagePad only.\nAdd MakePage and MakeBlock.\nAdd MakeBinary.\nAdd GetLayout.\nChange default value of viewBounds for protoRecToggle.\nText slot is required for protoLabelPicker.\nProtoPrintFormat SetupSlip slot changed to SetupItem.\nAdd comment to the default value for viewQuitScript for\nprotoExpandoShell,\n\tprotoKeyboard and ScriptSlots.\nAdd kMilliSeconds and other time constants.\nSome Magic Pointers should not have \"ROM_\" prefix.\nAdd string constants for companderName argument to VBO methods.\nAdd DeleteTransport.\nAdd one parameter to UnregDesktopConnTransport.\nAdd SubstituteChars.\nChange some slots from required to optional.\nChange defaults for newtApplication and newtStationery of appSymbol and\nsuperSymbol.\nFixed protoRecToggle.\nChange nil defaults for Rect slots.\nFix some font related slots.\nRemove singleSelect slot for protoListPicker.\nAfterScript slot of newtApplication has a default value of nil.\nAdd comment to the default values for ViewQuitScripts.\n\n\nMessagePad Release Notes\n\nHistory of changes since version 1.3:\n\n1.5d2\n\nFix fxStepTime() and fxStepTimeMask.\nMake viewEffect constants and functions more readable.\nEnhance the platformVersion constant.\nAdd help strings and supress compiler warnings for\n\tthese compile time global functions: MeasureString,\nDefineGlobalConstant,\n\tUnDefineGlobalConstant, IsGlobalConstant, StuffHex.\nAdd optional textFlags slot to clParagraphView proto template.\n\n1.5d1\n\nThe pre 1.3 protoEndpoint fix (which worked in 1.1, but stopped\n\tworking after that) works correctly again.\nSimilarly, kOpenRemoteControlFunc, kCloseRemoteControlFunc,\nkSendRemoteControlCodeFunc\n\tkEnableIRModuleFunc and kGetSCCSideBFunc work correctly again.\n\n1.4d5\n\nMake LocObj & GetLayout build time instead of global functions.\nThere was a bug in the pre 1.3 ROMs with protoEndpoint that was fixed in\nMessagePad 1.1.  That fix has not worked properly since 1.1.  The fix was\nremoved from the MessagePad platform file (1.4d5e), but will be added\nback into future versions once it works correctly.  For now, apps that\nuse protoEndpoint must use the 1.1 MessagePad platform file to work\nproperly on pre 1.3 MessagePads.\n\nSimilarly, 5 API functions: kOpenRemoteControlFunc,\nkCloseRemoteControlFunc, kSendRemoteControlCodeFunc, kEnableIRModuleFunc\nand kGetSCCSideBFunc now call their correspond function if it exists in\nROM, else they return nil (or [0,0,0,2,0,1,59,156,0,0,0,0] for\nkGetSCCSideBFunc).  These functions will be fixed to work properly once\nagain in future platform files.\n\n1.4d4\n\nAdd platform file version id information to constants (platformVersion).\nAdd GetPartFrameSlot and SetPartFrameSlot APIs.\nAdd function help strings for GetPartFrameSlot and SetPartFrameSlot.\nChange in the platform file install script.\nAdd floating point exceptions constants.\nFill out bottom row of tool palette by adding protoTextExpando.\nCleaned up the Magic Pointer constant capitalization.\nCosmetic changes to existing help strings to match documentation.\nConstant folding functions are defined in the platform file install\nscript\n\tfor now until it is done in NTK.\n\n1.4d3\n\nAdd MakePage and MakeBlock.\nAdd MakeBinary.\nAdd GetLayout.\nProtoPrintFormat has MessagePad not 2.0 slots.\nText slot is required for protoLabelPicker.\nFix some font related slots.\n\n1.4d2\n\nFix kstdButtonSpacing and ButtonBounds.\nPlatform file now includes an installer frame for self intall/remove.\n\n1.4d1\n\nFixed constants which are in the platform file and also in Constants.f\n(including kInfoDotChar).",
+   "chars": 16961
+  },
+  {
+   "file": "platformfiles/NOTES.TXT",
+   "kind": "text",
+   "text": "Changes in 1.2d6 since 1.2d7.  This change applies to both \"Newton 2.0\"\n\nand \"Newton 2.1\".\n\n\n-- changed textFlags slot type from Number back to Evaluate (as it was before 1.2d5)\n\n\nChanges in 1.2d5 since 1.2d4.  These changes apply to both \"Newton 2.0\"\n\nand \"Newton 2.1\" unless otherwise noted.\n\n\n-- constants\n\n\t-- added\n\n\t\tkPortrait, kLandscape, kPortraitFlip and kLandscapeFlip\n\n\t\tkGestaltArg_HasSoftContrast, kGestaltArg_VolumeInfo, kGestaltArg_Microphone, and kGestaltArg_BuiltIn_Keyboard\n\n\n\t-- some 2.1-specific  constants did not appear in earlier versions of \"Newton 2.1 Defs\", they do now\n\n\n-- prototypes\n\n\t-- fixed viewBounds of all protoâTextPickers\n\n\t-- various other slots fixes\n\n\n-- known global functions\n\n\t-- added\n\n\t\tStrTokenize\n\n\t\tIsPathExpr\n\n\t\tRecognizePara\n\n\t\tIsNativeFunction\n\n\t\tTextBox\n\n\t\tIsHalting\n\n\t-- now available at compile-time\n\n\t\tStdButtonWidth\n\n\n-- more view methods have help strings\n\n\n-- new slots in Methods menu (2.1 only)\n\n\t\tViewKeyDownScript\n\n\t\tViewKeyUpScript\n\n\t\tViewKeyRepeatScript\n\n\t\tViewKeyStringScript\n\n\t\tViewCaretActivateScript\n\n\n-- new slots in Attributes menu (2.1 only)\n\n\ttextFlags\n\n\t_nextKeyView\n\n\n-- new glue functions\n\n\tkGetAllFontsFunc() => array of font description frames\n\n\tkGetCommPortInfoFunc() => array of comm port description frames\n\n\tkGetCorrectInfoFunc() => correct info frame\n\n\n-- new compile-time functions (2.1 only)\n\n\t\tPackRGB(red,green,blue) => packedRGB\n\n\t\tUnpackRGB(red,green,blue) => packedRGB [compile-time only]\n\n\t\tGetRed(packedRGB) => red\n\n\t\tGetGreen(packedRGB) => green\n\n\t\tGetBlue(packedRGB) => blue\n\n\n-- keyboard/keycode support (2.1 only)\n\n\tknown global functions\n\n\t\tIsCommandKeystroke(char, flags)\n\n\t\tHandleKeyEvents(keyEvents)\n\n\t\tIsKeyDown(keyCode,isHardKeyboard)\n\n\t\tCategorizeKeyCommands(keyCommandArray)\n\n\t\tFindKeyCommand(startView,char,flags)\n\n\t\tGatherKeyCommands(startView)\n\n\t\tPressButton(buttonView)\n\n\t\tSendKeyMessage(keyView,keyMessage)\n\n\tglue functions\n\n\t\tkStringToKeyCodesFunc(string) => keyCodeArray\n\n\t\tkDownUpKeyCodesFunc(keyCodeOrArray) => keyCodeArray\n\n\tconstants:\n\n\t\tkShiftKeyCode\n\n\t\tkControlKeyCode\n\n\t\tkOptionKeyCode\n\n\t\tkCommandKeyCode\n\n\t\tkCmdAKeyCodes\n\n\t\tkCmdCKeyCodes\n\n\t\tkCmdEKeyCodes\n\n\t\tkCmdFKeyCodes\n\n\t\tkCmdNKeyCodes\n\n\t\tkCmdOKeyCodes\n\n\t\tkCmdPKeyCodes\n\n\t\tkCmdRKeyCodes\n\n\t\tkCmdSKeyCodes\n\n\t\tkCmdWKeyCodes\n\n\t\tkCRKeyCodes\n\n\t\tkTabKeyCodes\n\n\t\tkDeleteKeyCodes\n\n\t\tkHelpKeyCodes\n\n\n-- IRDA constants (2.1 only)\n\n\t\tkCMSIrDA\n\n\t\tkCMOIrDADiscoveryInformation\n\n\t\tkCMOIrDAConnectInformation\n\n\t\tkCMOIrDAReceiveBuffers\n\n\t\tkCMOIrDALinkDisconnectTimeout\n\n\t\tkCMOIrDAConnectUserData\n\n\t\tkIrDA1ProbeSlot\n\n\t\tkIrDA6ProbeSlot\n\n\t\tkIrDA8ProbeSlot\n\n\t\tkIrDA12ProbeSlot\n\n\t\tkIrDASvcHintPnPCompatible\n\n\t\tkIrDASvcHintPDAPalmtop\n\n\t\tkIrDASvcHintComputer\n\n\t\tkIrDASvcHintPrinter\n\n\t\tkIrDASvcHintModem\n\n\t\tkIrDASvcHintFAX\n\n\t\tkIrDASvcHintLanAccess\n\n\t\tkIrDASvcHintTelephony\n\n\t\tkIrDASvcHintFileServer\n\n\n-- not deprecated\n\n\tcontrary to the assertion earlier Release Notes, ClearSelectionHilites is not deprecated\n\n\nChanges in 1.2d4 since CD #11.  These changes apply to both \"Newton 2.0\"\n\nand \"Newton 2.1\" unless otherwise noted.\n\n\n-- replaced protoNumberPicker with newtStatusBar in the tools pallette\n\n-- added GetTargetInfo to Methods popup\n\n-- incorporated Mail Enabler (English) into the platform file\n\n-- added kGetMaskedPixelFunc (2.1 only)\n\n-- deprecated functions\n\n\tGetSound & GetSound11\n\n\tkSimpleTextHeightFunc\n\n-- DefConst is now defined (for build time) in terms of DefineGlobalConstant if it exists\n\n-- added build-time functions:\n\n\tMakeBinaryFromHex\n\n\tMakeExtrasIcons\n\n\tGetSoundFrame\n\n\tGetSynthSoundFrame (2.1 only)\n\n\tGetSynthSoundFrameSlow (2.1 only)\n\n-- usage strings for many functions changed or added or, in a few cases, removed\n\n-- put the 2.0 ROM Units into the 2.1 file, too\n\n\n-- constants\n\n\t-- renamed\n\n\t\tprotoAlphaKeys to protoAlphaKeyboard\n\n\t\tprotoNumericKeys to protoNumericKeyboard\n\n\t-- added\n\n\t\tlvAdjustTopicBounds\n\n\t\tkGestaltArg_HasBackLight\n\n\t\tkNegativeZero, kInfinity, kNegativeInfinity and kNAN\n\n\t\topInProgress, opSuccess, opFailure, opPartSuccess, opReadOnly, opNotSupported,\n\n\t\topBadOpCode, opNotFound, opTruncated and opPadded\n\n\t-- removed\n\n\t\tkSystemTimeUnits, kMicroSeconds, kMilliSeconds, kSeconds and kMinutes\n\n\n-- prototypes\n\n\t-- added\n\n\t\tnewtNewStationeryButton\n\n\t\tnewtStationeryPopupButton\n\n\t\tnewtShowStationeryButton\n\n\t\tnewtProtoLine\n\n\t\tnewtROLabelInputLine\n\n\t\tnewtROLabelNumInputLine\n\n\t\tnewtROLabelDateInputLine\n\n\t\tnewtROLabelTimeInputLine\n\n\t\tnewtNRLabelTimeInputLine\n\n\t\tnewtNRLabelDateInputLine\n\n\t\tnewtNRLabelDateNTimeInputLine\n\n\t\tprotoAlphaKeyboard\n\n\t\tprotoNumericKeyboard\n\n\t\tprotoRecorderView (2.1 only)\n\n\t\tprotoTXView (2.1 only)\n\n\t-- many changes to existing proto slots",
+   "chars": 4660
+  },
+  {
+   "file": "platformfiles/Platform_Files_Release_Notes.txt",
+   "kind": "text",
+   "text": "Contents\n\n\t\tGeneral Information\n\t\tWhere to Find the Latest Platform files\n\t\tNewton 2.0 Release Notes\n\t\tMessagePad Release Notes\n\n\nGeneral Information\n\nThe platform files contain data tailored to different Newton products.\nThey contain a collection of Newton system definitions, proto template\ndefinitions, constants, function help text (which appears at the bottom\nof the evaluate or script slot editors or inspector window when the\nfunction name is typed), a number of utility functions, and definitions\nfor constants that reference the functions. The constant that represents\na function is the function name with the prefix k and the suffix Func\n(that is, kfunctionnameFunc).\n\nThe platform file functions are available at compile time; you can make\nthem available at run time by incorporating them into your application in\none of two ways:\n\n•\tCall the function with the NewtonScript call syntax or the Apply\nfunction. This strategy saves space and time, because it does not require\na slot in the base view and avoids inheritance lookup; it also works in\ncode that doesn’t have access to your base view, such as the remove\nscript. Here is an example of using the call syntax to call a platform\nfile function:\ncall kNewInfoFunc with (arg1, arg2);\n\nThere is a separate document which describes in detail all of the\nfunctions supplied by the platform files.\n\nFor each platform file there is a corresponding \"Defs\" file.  The Defs\nfile is a reference text document which lists the definitions of all of\nthe constants which are defined in the platform file.  Included in these\nconstants are the Magic Pointer  constants which use the @num syntax.\n\nTo update a project that was created with a previous version of a\nparticular platform file do one of the following:\n\n1) replace the previous platform file in the Platforms folder with the\nnew platform file, and give the same name as the previous version.  Then\nstart NTK and open your project.\n\nor\n\n2) put the new platform file in the Platforms folder (with a different\nname then the previous version), start NTK, open the project and change\nplatform files from the project settings dialog from the project menu.\n\n\nWhere to Find the Latest Platform files\n\nSince the platform files contain utility functions and fixes for both the\nNewton ROM and Newton Toolkit itself, they are updated periodically and\nreleased to developers independently of Newton Toolkit.  The latest\nplatform files can be found in the developer areas in the following\nlocations:\n\nAppleLink:\n        Newton, Newton Developer Info\n        (this area is accessible by Newton Partners, Associates, and\nAssociates Plus only)\n\nWorldWide Web:\n        http://dev.apple.info.com/newton\n\nftp:\n        ftp.info.apple.com, Apple_Support_Area, Newton_Development\n\n\nNewton 2.0 Release Notes\n\nSeveral proto templates (and their corresponding Magic Pointer constants)\nhave been renamed since previous versions of the Newton 2.0 platform file\nwere released.  Here is a list of the old and new names along with the\nMagic Pointer constant.\n\nprevious name           new proto name\n------------------      ----------------------\nnewtshowbar          -> newtFolderTab\nnewtclockshowbar     -> newtClockFolderTab\nprotoCancelButton    -> protoLargeClosebox\nprotoRoutingSlip     -> protoActionButton\nprotoShowbar         -> protoFolderTab\nnewtentryviewrouting -> newtEntryViewActionButton\nnewtentryviewfiling  -> newtEntryViewFilingButton\nnewtroutingbutton    -> newtActionButton\nprotonewshowbar      -> protoNewFolderTab\nprotoclockshowbar    -> protoClockFolderTab\n\nHistory of changes since version 1.0:\n\n1.2d2\n\nFix fxStepTime() and fxStepTimeMask.\nMake viewEffect constants and functions more readable.\nEnhance the platformVersion constant.\nAdd help strings and supress compiler warnings for\n\tthese compile time global functions: MeasureString,\nDefineGlobalConstant,\n\tUnDefineGlobalConstant, IsGlobalConstant, StuffHex.\nAdd optional textFlags slot to clParagraphView proto template.\nRenamed the following magic pointer constants to reflect that the protos\nto which they point are deprecated in 2.0:\nprotoCoverPageFormat  ->  protoCoverPageFormatDeprecated :=\t@60\nprotoDateExpando          ->  protoDateExpandoDeprecated        :=\t@170\nprotoExpandoShell         ->  protoExpandoShellDeprecated       :=\t@175\nprotoPhoneExpando        ->  protoPhoneExpandoDeprecated      :=\t@194\nprotoTextExpando          ->  protoTextExpandoDeprecated        :=\t@227\nAdd back the proto templates for these protos (popup menu) but rename\nthem to\n\treflect that they are deprecated. (Note, the \"~\" suffix causes them to\nappear at\n\tthe end of the popup template list.)\n\t~protoPhoneExpandoDeprecated, ~protoDateExpandoDeprecated,\n\t~protoTextExpandoDeprecated, ~protoExpandoShellDeprecated\nAdd help strings and supress compiler warnings for these run time global\nfunctions:\n\tUnionRect, GetEntryDataDef, GetEntryDataView, GetDataView.\nHelp strings for these 1.X global functions now indicate that they have\nbeen deprecated in 2.0:\n\tAddDeferredAction, AddDelayedAction, AddPowerOffHandler, ArrayPos,\nFormattedNumberStr\n\tGetGlobals, RemovePowerOffHandler, SmartStart, SmartConcat, SmartStop,\nStrTruncate,\n\tStrWidth.\nAdd help strings and supress compiler warnings for global function\nStrokeBundleToInkWord.\nAdd help strings and supress compiler warnings for global function\n\tUnRegTheseAppClasses and view methods GetActiveView, GetRouteScripts.\nAdd protoPeoplePicker proto template.\nRemove digitBase slot from protoDigit proto template.\nprotoTransaport proto template: InstallScript takes symbol not item as\nits parameter.\nFixed some slots of protoTextPicker proto template.\nChanges to protoPrefsRollItem proto template.\nAdd newtCheckBox proto template.\nAdd newtEntryPageHeader proto template.\nAdd newtPrefsView proto template.\nAdd newtFalseEntryView proto template.\nAdd kQuietSendAllFunc.\nAdd kSetEventAlarmFunc.\nFix to kGetPartCursorFunc.\nAdd Email/Pager/Phone System registry functions:\n\tkRegEmailSystemFunc, kUnregEmailSystemFunc,\n\tkRegPagerTypeFunc,   kUnregPagerTypeFunc,\n\tkRegPhoneTypeFunc,   kUnregPhoneTypeFunc.\nDelete kNewMailMessageFunc.\n\n1.2d1\n\nMake several Magic Pointer constants private, including the expando MPs.\nMake Magic Pointer constants for protoPhonePad (@676) and\n\tprotoTouchTonePad (@677) public.\nfix kGetPartCursorFunc.\nfix kLaunchPartEntryFunc.\nRemove protoBasicEndpoint proto template from layout popup picker (not a\nview proto).\nprotoEndpoint now has the MessagePad 1.1 fix.  It has a fix to work\ncorrectly with\n\tpre 1.3 MessagePads.  For everything 1.3 or later, it simply uses the\nprotoEndpoint\n\tfrom ROM.  Of course, protoEndpoint has been deprecated, and\nprotoBasicEndpoint\n\tshould be used for Newton 2.0 compatible applications.  protoEndpoint is\nprovided\n\tfor cross-platform developement only.\nAdded kOpenRemoteControlDeprecatedFunc, kCloseRemoteControlDeprecatedFunc\n\n\tkSendRemoteControlCodeDeprecatedFunc, kEnableIRModuleDeprecatedFunc and\n\tkGetSCCSideBDeprecatedFunc which are just renamed versions of the same\n\tfunctions from the MessagePad platform file.\n\n1.1d6\n\nChange protoListView Magic Pointer constant name and make it private.\nInstead, the ListView proto template should use\nUnitReference('ListView,'protoListView).\nMake protoListView proto from the ROM extension (not the ROM proto)\n\tand add its many methods.\nMake several MP's private.\nFix kGetPartEntryDataFunc, kLaunchPartEntryFunc and kSetExtrasInfoFunc.\nAdd newtFolderTab and newtClockFolderTab protos.\nUpdate protoThumbnail proto.\nAdd newtStatusBarNoClose proto.\nAdd protoThumbnailFloater proto.\n\n1.1d5\n\nAdd kInkChar.\nAdd newtEditView proto's optionsFlags slot values:\n\tkNoOptions and kHasScrollersOption.\nRevised list of which Magic Pointers are private or public.\nAdd kGetPartCursorFunc, kGetPartEntryDataFunc, kLaunchPartEntryFunc and\n\tkSetExtrasInfoFunc functions.\nAdd kMissingImportsFunc.\nRemove kRegEmailSystemFunc and kUnRegEmailSystemFunc.\nMake UR and UnitReference will now work with constant folding.\nMake UnitReference & UR build time instead of global functions.\nMake LocObj & GetLayout build time instead of global functions.\nAdd helpString for DoProgress global function.\nAdd 1 argument (unit) to InkOffUnHobbled helpString.\nAdd helpString for Clicker global function.\nAdd helpString for RegisterCardSoup and UnRegisterCardSoup global\nfunctions.\n\t(methods in MessagePad platform file).\nAdd helpString for GetShapeInfo global function.\nAdd helpString for OffsetRect global function.\nAdd helpString for Apply, Perform, PerformIfDefined, ProtoPerform,\n\tProtoPerformIfDefined.\nChange the default viewFont slot for protoInputLine to \"EditFont12\".\nAdd a titleIcon slot to protoTitle.\nAdd Drag and Drop methods to the Methods list.\nDeprecate the Expando protos.\nAdd optional label slot to protoRichLabelInputLine.\nAdd optional statusBarSlot slot to newtApplication.\nAdd view slot defaults to newtStatusBar.\nRemove newtLabelSymbolInputLine, newtQBELabelInputLine, newtQBETextView,\n\tnewtROSymbolView, newtSmartPhoneView and newtSymbolView protos.\nChange the CancelRequest slot of protoTransport to take one argument:\nwhy.\nAdd protoAddressPicker, protoClockFolderTab, protoNewFolderTab,\nprotoCorrectInfo,\n\tprotoWordInfo, protoWordInterp, protoDragger and protoDragNGo protos.\nAdd protoDatePopup, protoDateNTimePopup, protoDateIntervalPopup,\nprotoMultiDatePopup,\n\tprotoYearPopup, protoTimePopup, protoAnalogTimePopup,\nprotoTimeDeltaPopup and\n\tprotoTimeIntervalPopup protos.\nAdd protoPrinterChooserButton proto.\n\n1.1d4\n\nAdd platform file version id information to constants (platformVersion).\nCleaned up the Magic Pointer constant names and capitalization.\nAdd help strings for several functions.\nAdd unit reference functions and help strings: UnitReference, UR,\n\tDeclareUnit, DefineUnit, AliasUnit, AliasUnitSubset.\nRemove Magic Pointer import/export functions and help strings.\nAdd help strings for several functions from Utility Function chapter of\n2.0 NPG.\nAdd help strings for several Entry functions.\nCosmetic changes to existing help strings to match documentation.\nConstant folding functions are defined in the platform file install\nscript\n\tfor now until it is done in NTK.\nFix kUpdateNamesRouteScriptsFunc which is used by both\n\tRegNamesSoupRouteScript and UnRegNamesRouteScript.\nAdd kCardFileSafeRemoveLayoutFunc function.\nRemove Magic Pointer import/export functions: DeclareMagicPtrTable,\n\tPkgMagicPtr, ExportMagicPtrTable.\nAdd kSupplantSoupDefFunc function.\nAdd test for valid packageName to kAddExtraIconFunc.\nReplace the locale-related functions.\nFix default value for protoOverview HitItem slot.\n\n1.1d3\n\nAdded back all Magic Pointers for now.  Non-public ones will be removed\nlater.\nAdd RegNamesSoupRouteScript and UnRegNamesRouteScript APIs.\nAdd RegGlobalKeyboard and UnRegGlobalKeyboard APIs.\nAdd GetCalendarMeetingTypes and GetCalendarMeetingTypeInfo APIs.\nMagic Pointer import/export functions are build time funcs, not consts.\nAdd function help strings for Magic Pointer import/export functions.\nAdd function help strings for GetPartFrameSlot and SetPartFrameSlot.\nChange in the platform file install script.\nAdded icons for the protos in the tool palette.\nFill out bottom row of tool palette by adding protoInfoButton.\nFix protoStatusCloseBox and protoStatusIcon.\nChange default value for superSymbol slots.\nFix some slot default values.\nAdded selected slot for protoSoupOverview.\n\n1.1d2\n\nRemove constants for Magic Pointers that are not public.\nCorrect the capitalization of the Magic Pointer constants.\nAdd Magic Pointer import/export functions: GetPartFrameSlot,\nSetPartFrameSlot,\n\tDeclareMagicPtrTable, PkgMagicPtr, ExportMagicPtrTable.\nAdd emailSystem registry functions.\nAdd AddExtraIcon function.\nAdd ShowBusyBox function.\nSeveral functions are in the platform file because they were not in the\n1.X\n\tROM.  The ones that ARE available in the 2.0 ROM, are still provided,\n\tbut have been renamed to warn the developer that the real function is\n\tavailable in the 2.0 ROM:\n\tkAddAlarmFunc           becomes kAddAlarmDeprecatedFunc\n\tkFlushUserConfigFunc    becomes kFlushUserConfigDeprecatedFunc\n\tkGetAlarmFunc           becomes kGetAlarmDeprecatedFunc\n\tkGetAppAlarmKeysFunc    becomes kGetAppAlarmKeysDeprecatedFunc\n\tkGetDefaultStoreFunc    becomes kGetDefaultStoreDeprecatedFunc\n\tkGetUserConfigFunc      becomes kGetUserConfigDeprecatedFunc\n\tkPtInBitMapFunc         becomes kPtInBitMapDeprecatedFunc\n\tkRegFindAppsFunc        becomes kRegFindAppsDeprecatedFunc\n\tkRegFormulasFunc        becomes kRegFormulasDeprecatedFunc\n\tkRegPrefsFunc           becomes kRegPrefsDeprecatedFunc\n\tkRegisterCardSoupFunc   becomes kRegisterCardSoupDeprecatedFunc\n\tkRemoveAlarmFunc        becomes kRemoveAlarmDeprecatedFunc\n\tkRemoveAppAlarmsFunc    becomes kRemoveAppAlarmsDeprecatedFunc\n\tkSendFunc               becomes kSendDeprecatedFunc\n\tkSetDefaultStoreFunc    becomes kSetDefaultStoreDeprecatedFunc\n\tkSetExtrasInfoFunc      becomes kSetExtrasInfoDeprecatedFunc\n\tkSetUserConfigFunc      becomes kSetUserConfigDeprecatedFunc\n\tkUnRegFindAppsFunc      becomes kUnRegFindAppsDeprecatedFunc\n\tkUnRegFormulasFunc      becomes kUnRegFormulasDeprecatedFunc\n\tkUnRegPrefsFunc         becomes kUnRegPrefsDeprecatedFunc\n\tkUnRegisterCardSoupFunc becomes kUnRegisterCardSoupDeprecatedFunc\n\tkUnionSoupIsNullFunc    becomes kUnionSoupIsNullDeprecatedFunc\n\n1.1d1\n\nUpdated magic pointers.\nPlatform file now includes an installer frame for self intall/remove.\nRemove GetLocalFromStack and GetSelfFromStack which are MessagePad only.\nAdd MakePage and MakeBlock.\nAdd MakeBinary.\nAdd GetLayout.\nChange default value of viewBounds for protoRecToggle.\nText slot is required for protoLabelPicker.\nProtoPrintFormat SetupSlip slot changed to SetupItem.\nAdd comment to the default value for viewQuitScript for\nprotoExpandoShell,\n\tprotoKeyboard and ScriptSlots.\nAdd kMilliSeconds and other time constants.\nSome Magic Pointers should not have \"ROM_\" prefix.\nAdd string constants for companderName argument to VBO methods.\nAdd DeleteTransport.\nAdd one parameter to UnregDesktopConnTransport.\nAdd SubstituteChars.\nChange some slots from required to optional.\nChange defaults for newtApplication and newtStationery of appSymbol and\nsuperSymbol.\nFixed protoRecToggle.\nChange nil defaults for Rect slots.\nFix some font related slots.\nRemove singleSelect slot for protoListPicker.\nAfterScript slot of newtApplication has a default value of nil.\nAdd comment to the default values for ViewQuitScripts.\n\n\nMessagePad Release Notes\n\nHistory of changes since version 1.3:\n\n1.5d2\n\nFix fxStepTime() and fxStepTimeMask.\nMake viewEffect constants and functions more readable.\nEnhance the platformVersion constant.\nAdd help strings and supress compiler warnings for\n\tthese compile time global functions: MeasureString,\nDefineGlobalConstant,\n\tUnDefineGlobalConstant, IsGlobalConstant, StuffHex.\nAdd optional textFlags slot to clParagraphView proto template.\n\n1.5d1\n\nThe pre 1.3 protoEndpoint fix (which worked in 1.1, but stopped\n\tworking after that) works correctly again.\nSimilarly, kOpenRemoteControlFunc, kCloseRemoteControlFunc,\nkSendRemoteControlCodeFunc\n\tkEnableIRModuleFunc and kGetSCCSideBFunc work correctly again.\n\n1.4d5\n\nMake LocObj & GetLayout build time instead of global functions.\nThere was a bug in the pre 1.3 ROMs with protoEndpoint that was fixed in\nMessagePad 1.1.  That fix has not worked properly since 1.1.  The fix was\nremoved from the MessagePad platform file (1.4d5e), but will be added\nback into future versions once it works correctly.  For now, apps that\nuse protoEndpoint must use the 1.1 MessagePad platform file to work\nproperly on pre 1.3 MessagePads.\n\nSimilarly, 5 API functions: kOpenRemoteControlFunc,\nkCloseRemoteControlFunc, kSendRemoteControlCodeFunc, kEnableIRModuleFunc\nand kGetSCCSideBFunc now call their correspond function if it exists in\nROM, else they return nil (or [0,0,0,2,0,1,59,156,0,0,0,0] for\nkGetSCCSideBFunc).  These functions will be fixed to work properly once\nagain in future platform files.\n\n1.4d4\n\nAdd platform file version id information to constants (platformVersion).\nAdd GetPartFrameSlot and SetPartFrameSlot APIs.\nAdd function help strings for GetPartFrameSlot and SetPartFrameSlot.\nChange in the platform file install script.\nAdd floating point exceptions constants.\nFill out bottom row of tool palette by adding protoTextExpando.\nCleaned up the Magic Pointer constant capitalization.\nCosmetic changes to existing help strings to match documentation.\nConstant folding functions are defined in the platform file install\nscript\n\tfor now until it is done in NTK.\n\n1.4d3\n\nAdd MakePage and MakeBlock.\nAdd MakeBinary.\nAdd GetLayout.\nProtoPrintFormat has MessagePad not 2.0 slots.\nText slot is required for protoLabelPicker.\nFix some font related slots.\n\n1.4d2\n\nFix kstdButtonSpacing and ButtonBounds.\nPlatform file now includes an installer frame for self intall/remove.\n\n1.4d1\n\nFixed constants which are in the platform file and also in Constants.f\n(including kInfoDotChar).",
+   "chars": 16961
+  },
+  {
+   "file": "platformfiles/Release_Notes_2.0_and_2.1.txt",
+   "kind": "text",
+   "text": "Changes in 1.2d6 since 1.2d7.  This change applies to both \"Newton 2.0\"\nand \"Newton 2.1\".\n\n-- changed textFlags slot type from Number back to Evaluate (as it was before 1.2d5)\n\n\nChanges in 1.2d5 since 1.2d4.  These changes apply to both \"Newton 2.0\"\nand \"Newton 2.1\" unless otherwise noted.\n\n-- constants\n\t-- added\n\t\tkPortrait, kLandscape, kPortraitFlip and kLandscapeFlip\n\t\tkGestaltArg_HasSoftContrast, kGestaltArg_VolumeInfo, kGestaltArg_Microphone, and kGestaltArg_BuiltIn_Keyboard\n\n\t-- some 2.1-specific  constants did not appear in earlier versions of \"Newton 2.1 Defs\", they do now\n\n-- prototypes\n\t-- fixed viewBounds of all protoâTextPickers\n\t-- various other slots fixes\n\n\n-- known global functions\n\t-- added\n\t\tStrTokenize\n\t\tIsPathExpr\n\t\tRecognizePara\n\t\tIsNativeFunction\n\t\tTextBox\n\t\tIsHalting\n\t-- now available at compile-time\n\t\tStdButtonWidth\n\n-- more view methods have help strings\n\n-- new slots in Methods menu (2.1 only)\n\t\tViewKeyDownScript\n\t\tViewKeyUpScript\n\t\tViewKeyRepeatScript\n\t\tViewKeyStringScript\n\t\tViewCaretActivateScript\n\n-- new slots in Attributes menu (2.1 only)\n\ttextFlags\n\t_nextKeyView\n\n-- new glue functions\n\tkGetAllFontsFunc() => array of font description frames\n\tkGetCommPortInfoFunc() => array of comm port description frames\n\tkGetCorrectInfoFunc() => correct info frame\n\n-- new compile-time functions (2.1 only)\n\t\tPackRGB(red,green,blue) => packedRGB\n\t\tUnpackRGB(red,green,blue) => packedRGB [compile-time only]\n\t\tGetRed(packedRGB) => red\n\t\tGetGreen(packedRGB) => green\n\t\tGetBlue(packedRGB) => blue\n\n-- keyboard/keycode support (2.1 only)\n\tknown global functions\n\t\tIsCommandKeystroke(char, flags)\n\t\tHandleKeyEvents(keyEvents)\n\t\tIsKeyDown(keyCode,isHardKeyboard)\n\t\tCategorizeKeyCommands(keyCommandArray)\n\t\tFindKeyCommand(startView,char,flags)\n\t\tGatherKeyCommands(startView)\n\t\tPressButton(buttonView)\n\t\tSendKeyMessage(keyView,keyMessage)\n\tglue functions\n\t\tkStringToKeyCodesFunc(string) => keyCodeArray\n\t\tkDownUpKeyCodesFunc(keyCodeOrArray) => keyCodeArray\n\tconstants:\n\t\tkShiftKeyCode\n\t\tkControlKeyCode\n\t\tkOptionKeyCode\n\t\tkCommandKeyCode\n\t\tkCmdAKeyCodes\n\t\tkCmdCKeyCodes\n\t\tkCmdEKeyCodes\n\t\tkCmdFKeyCodes\n\t\tkCmdNKeyCodes\n\t\tkCmdOKeyCodes\n\t\tkCmdPKeyCodes\n\t\tkCmdRKeyCodes\n\t\tkCmdSKeyCodes\n\t\tkCmdWKeyCodes\n\t\tkCRKeyCodes\n\t\tkTabKeyCodes\n\t\tkDeleteKeyCodes\n\t\tkHelpKeyCodes\n\n-- IRDA constants (2.1 only)\n\t\tkCMSIrDA\n\t\tkCMOIrDADiscoveryInformation\n\t\tkCMOIrDAConnectInformation\n\t\tkCMOIrDAReceiveBuffers\n\t\tkCMOIrDALinkDisconnectTimeout\n\t\tkCMOIrDAConnectUserData\n\t\tkIrDA1ProbeSlot\n\t\tkIrDA6ProbeSlot\n\t\tkIrDA8ProbeSlot\n\t\tkIrDA12ProbeSlot\n\t\tkIrDASvcHintPnPCompatible\n\t\tkIrDASvcHintPDAPalmtop\n\t\tkIrDASvcHintComputer\n\t\tkIrDASvcHintPrinter\n\t\tkIrDASvcHintModem\n\t\tkIrDASvcHintFAX\n\t\tkIrDASvcHintLanAccess\n\t\tkIrDASvcHintTelephony\n\t\tkIrDASvcHintFileServer\n\n-- not deprecated\n\tcontrary to the assertion earlier Release Notes, ClearSelectionHilites is not deprecated\n\n\nChanges in 1.2d4 since CD #11.  These changes apply to both \"Newton 2.0\"\nand \"Newton 2.1\" unless otherwise noted.\n\n-- replaced protoNumberPicker with newtStatusBar in the tools pallette\n-- added GetTargetInfo to Methods popup\n-- incorporated Mail Enabler (English) into the platform file\n-- added kGetMaskedPixelFunc (2.1 only)\n-- deprecated functions\n\tGetSound & GetSound11\n\tkSimpleTextHeightFunc\n-- DefConst is now defined (for build time) in terms of DefineGlobalConstant if it exists\n-- added build-time functions:\n\tMakeBinaryFromHex\n\tMakeExtrasIcons\n\tGetSoundFrame\n\tGetSynthSoundFrame (2.1 only)\n\tGetSynthSoundFrameSlow (2.1 only)\n-- usage strings for many functions changed or added or, in a few cases, removed\n-- put the 2.0 ROM Units into the 2.1 file, too\n\n-- constants\n\t-- renamed\n\t\tprotoAlphaKeys to protoAlphaKeyboard\n\t\tprotoNumericKeys to protoNumericKeyboard\n\t-- added\n\t\tlvAdjustTopicBounds\n\t\tkGestaltArg_HasBackLight\n\t\tkNegativeZero, kInfinity, kNegativeInfinity and kNAN\n\t\topInProgress, opSuccess, opFailure, opPartSuccess, opReadOnly, opNotSupported,\n\t\topBadOpCode, opNotFound, opTruncated and opPadded\n\t-- removed\n\t\tkSystemTimeUnits, kMicroSeconds, kMilliSeconds, kSeconds and kMinutes\n\n-- prototypes\n\t-- added\n\t\tnewtNewStationeryButton\n\t\tnewtStationeryPopupButton\n\t\tnewtShowStationeryButton\n\t\tnewtProtoLine\n\t\tnewtROLabelInputLine\n\t\tnewtROLabelNumInputLine\n\t\tnewtROLabelDateInputLine\n\t\tnewtROLabelTimeInputLine\n\t\tnewtNRLabelTimeInputLine\n\t\tnewtNRLabelDateInputLine\n\t\tnewtNRLabelDateNTimeInputLine\n\t\tprotoAlphaKeyboard\n\t\tprotoNumericKeyboard\n\t\tprotoRecorderView (2.1 only)\n\t\tprotoTXView (2.1 only)\n\t-- many changes to existing proto slots",
+   "chars": 4519
+  },
+  {
+   "file": "platformfiles/20PTF.ZIP/20PTF/20DEFS.TXT",
+   "kind": "text",
+   "text": "",
+   "chars": 63570,
+   "textDownload": "unpacked/a335a2b6c46c/20DEFS.txt",
+   "textSize": 63571,
+   "preview": "/*\n Copyright:\t© 1993-1997 by Apple Computer, Inc., all rights reserved.\n\n \"Newton 2.0\" Platform File Version 1.2d6 Constant Definitions\n\n Generated on 1/31/97 at 10:23:53 AM PST\n*/\n\n/* constant */ platformVersion :=\n\t'{\n\tplatformFile:\t|Newton 2.0|,\n\tversion:\t\t|1.2d6|,\n\tbuildDate:\t\t|1/31/97|,\n\tbuildTime:\t\t|10:23:53 AM PST|,\n\ttimeOfBuild:\t48959280        // the \"Time()\" the platform file was generated\n\t}\n/* constant */ protoPeriodicAlarmEditor := @2;\n/* constant */ ROM_alarmWakeup := @4;\n/* constant */ protoAnalogClock := @5;\n/* constant */ ROM_checkBitmaps := @11;\n/* constant */ ROM_priorityIt"
+  },
+  {
+   "file": "platformfiles/21PTF.ZIP/21PTF/21DEFS.TXT",
+   "kind": "text",
+   "text": "",
+   "chars": 67734,
+   "textDownload": "unpacked/f2978ab8c83e/21DEFS.txt",
+   "textSize": 67735,
+   "preview": "/*\n Copyright:\t© 1993-1997 by Apple Computer, Inc., all rights reserved.\n\n \"Newton 2.1\" Platform File Version 1.2d6 Constant Definitions\n\n Generated on 1/31/97 at 10:26:52 AM PST\n*/\n\n/* constant */ platformVersion :=\n\t'{\n\tplatformFile:\t|Newton 2.1|,\n\tversion:\t\t|1.2d6|,\n\tbuildDate:\t\t|1/31/97|,\n\tbuildTime:\t\t|10:26:52 AM PST|,\n\ttimeOfBuild:\t48959280        // the \"Time()\" the platform file was generated\n\t}\n/* constant */ protoPeriodicAlarmEditor := @2;\n/* constant */ ROM_alarmWakeup := @4;\n/* constant */ protoAnalogClock := @5;\n/* constant */ ROM_checkBitmaps := @11;\n/* constant */ ROM_priorityIt"
+  },
+  {
+   "file": "platformfiles/MessagePad Platform File.sea.hqx/MessagePad Platform File/MessagePad Defs",
+   "kind": "text",
+   "text": "",
+   "chars": 47211,
+   "textDownload": "unpacked/a66f22c749fa/MessagePad Defs.txt",
+   "textSize": 47212,
+   "preview": "/*\n Copyright:\t© 1993-1995 by Apple Computer, Inc., all rights reserved.\n\n \"MessagePad\" Platform File Version 1.4 Constant Definitions\n\n Generated on 11/28/95 at 12:00:00 PM\n*/\n\n/* constant */ platformVersion :=\n\t'{\n\tplatformFile:\t|MessagePad|,\n\tversion:\t\t|1.4|\n\t}\n/* constant */ vjLeftH := 0;\n/* constant */ vjRightH := 1;\n/* constant */ vjCenterH := 2;\n/* constant */ vjFullH := 3;\n/* constant */ vjHMask := 3;\n/* constant */ vjTopV := 0*4;\n/* constant */ vjCenterV := 1*4;\n/* constant */ vjBottomV := 2*4;\n/* constant */ vjFullV := 3*4;\n/* constant */ vjVMask := 3*4;\n/* constant */ vjParentLeftH "
+  },
+  {
+   "file": "platformfiles/MsgPad_Platform_File.sea.hqx/MessagePad Platform File/MessagePad Defs",
+   "kind": "text",
+   "text": "",
+   "chars": 47905,
+   "textDownload": "unpacked/29e08d180334/MessagePad Defs.txt",
+   "textSize": 47906,
+   "preview": "/*\n Copyright:\t© 1993-1995 by Apple Computer, Inc., all rights reserved.\n\n \"MessagePad\" Platform File Version 1.5d2 Constant Definitions\n\n Generated on 03/05/96 at 12:00:00 PM\n*/\n\n/* constant */ platformVersion :=\n\t'{\n\tplatformFile:\t|MessagePad|,\n\tversion:\t\t|1.5d2|,\n\tbuildDate:\t\t|03/05/96|,\n\tbuildTime:\t\t|12:00:00 PM|,\n\ttimeOfBuild:\t48481200        // the \"Time()\" the platform file was generated\n\t}\n/* constant */ vjLeftH := 0;\n/* constant */ vjRightH := 1;\n/* constant */ vjCenterH := 2;\n/* constant */ vjFullH := 3;\n/* constant */ vjHMask := 3;\n/* constant */ vjTopV := 0*4;\n/* constant */ vjCent"
+  },
+  {
+   "file": "platformfiles/MSGPDPTF.ZIP/MSGPDPTF/MSGPDFS.TXT",
+   "kind": "text",
+   "text": "",
+   "chars": 47905,
+   "textDownload": "unpacked/29e08d180334/MSGPDFS.txt",
+   "textSize": 47906,
+   "preview": "/*\n Copyright:\t© 1993-1995 by Apple Computer, Inc., all rights reserved.\n\n \"MessagePad\" Platform File Version 1.5d2 Constant Definitions\n\n Generated on 03/05/96 at 12:00:00 PM\n*/\n\n/* constant */ platformVersion :=\n\t'{\n\tplatformFile:\t|MessagePad|,\n\tversion:\t\t|1.5d2|,\n\tbuildDate:\t\t|03/05/96|,\n\tbuildTime:\t\t|12:00:00 PM|,\n\ttimeOfBuild:\t48481200        // the \"Time()\" the platform file was generated\n\t}\n/* constant */ vjLeftH := 0;\n/* constant */ vjRightH := 1;\n/* constant */ vjCenterH := 2;\n/* constant */ vjFullH := 3;\n/* constant */ vjHMask := 3;\n/* constant */ vjTopV := 0*4;\n/* constant */ vjCent"
+  },
+  {
+   "file": "platformfiles/Platform File 2.0 Notes.sea.hqx/Platform File Notes/Platform File Notes",
+   "kind": "text",
+   "text": "",
+   "chars": 81417,
+   "textDownload": "unpacked/dbec7eadf715/Platform File Notes.txt",
+   "textSize": 91284,
+   "preview": "NTK Platform File Functions\n\nNTK Platform File Functions\n\n1\nIntroduction1\nUsing Platform File Functions1\nInfrared Communications1\nOpenRemoteControl2\nCloseRemoteControl2\nSendRemoteControlCode2\nExtras Drawer3\nGetPartCursor3\nGetPartEntryData4\nLaunchPartEntry4\nSetExtrasInfo5\nAddExtraIcon6\nMiscellaneous7\nCardFileSafeRemoveLayout7\nGetCalendarMeetingTypes7\nGetCalendarMeetingTypeInfo7\nGetPrinterName8\nMissingImports8\nRegGlobalKeyboard9\nUnRegGlobalKeyboard10\nRegNamesRouteScript10\nUnRegNamesRouteScript11\nShowBusyBox11\nSupplantSoupDef12\nViewIsOpen12\nSummary of Functions12\nð\tApple Computer, Inc.\n© <$year>,"
+  },
+  {
+   "file": "platformfiles/Platform_File_Notes.sea.hqx/Platform File Notes/Platform File Notes",
+   "kind": "text",
+   "text": "",
+   "chars": 81417,
+   "textDownload": "unpacked/dbec7eadf715/Platform File Notes.txt",
+   "textSize": 91284,
+   "preview": "NTK Platform File Functions\n\nNTK Platform File Functions\n\n1\nIntroduction1\nUsing Platform File Functions1\nInfrared Communications1\nOpenRemoteControl2\nCloseRemoteControl2\nSendRemoteControlCode2\nExtras Drawer3\nGetPartCursor3\nGetPartEntryData4\nLaunchPartEntry4\nSetExtrasInfo5\nAddExtraIcon6\nMiscellaneous7\nCardFileSafeRemoveLayout7\nGetCalendarMeetingTypes7\nGetCalendarMeetingTypeInfo7\nGetPrinterName8\nMissingImports8\nRegGlobalKeyboard9\nUnRegGlobalKeyboard10\nRegNamesRouteScript10\nUnRegNamesRouteScript11\nShowBusyBox11\nSupplantSoupDef12\nViewIsOpen12\nSummary of Functions12\nð\tApple Computer, Inc.\n© <$year>,"
+  },
+  {
+   "file": "winntk/1.6b10/INSTALL.ZIP/SETUP.INI",
+   "kind": "text",
+   "text": "[Startup]\nAppName=Newton Developers Toolkit",
+   "chars": 43
+  },
+  {
+   "file": "macntk/NTK164.pdf",
+   "kind": "pdf",
+   "text": "",
+   "download": "unna/apple/development/NTK/macntk/NTK164.pdf",
+   "chars": 1794,
+   "preview": "NTK 1.6.4 Release Notes\n- Layout and tool palette windows should now appear correctly on multiple\nmonitor systems where the monitors are set to different depths.\n- EOL characters are now correct in \"Export to Text\" output files.\n- The popup menu width in the Layout Size dialog was made wider so that\nyou can distinguish between \"MessagePad 2000\" and \"MessagePad 2000 Landscape\"\nNTK 1.6.4b3 Release Notes\n- NTK's notion (actually MacApp's notion) of the frontmost windows would\nsometimes get out of sync with the Toolbox's notion, causing a problem\nwhere clicking on some background windows wouldn't "
+  },
+  {
+   "file": "platformfiles/FILEFUNC.PDF",
+   "kind": "pdf",
+   "text": "",
+   "download": "unna/apple/development/NTK/platformfiles/FILEFUNC.PDF",
+   "chars": 0,
+   "preview": ""
+  }
+ ],
+ "images": [
+  {
+   "file": "winntk/1.6b10/INSTALL.ZIP/SETUP.BMP",
+   "src": "media/f5419162adba/SETUP.png"
+  }
+ ],
+ "files": [
+  {
+   "file": "macntk/NTK164.sea.hqx",
+   "size": 2575952,
+   "role": "archive",
+   "download": "unna/apple/development/NTK/macntk/NTK164.sea.hqx"
+  },
+  {
+   "file": "macntk/NTKMac164b3.sit.hqx",
+   "size": 4569330,
+   "role": "archive",
+   "download": "unna/apple/development/NTK/macntk/NTKMac164b3.sit.hqx"
+  },
+  {
+   "file": "macntk/+LICENSE_READ_ME_FIRST.txt",
+   "size": 7245,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/apple/development/NTK/macntk/+LICENSE_READ_ME_FIRST.txt"
+  },
+  {
+   "file": "macntk/NTK164.pdf",
+   "size": 7046,
+   "download": "unna/apple/development/NTK/macntk/NTK164.pdf",
+   "role": "document",
+   "kind": "pdf"
+  },
+  {
+   "file": "macntk/NTK164.sea.hqx/Newton Toolkit",
+   "size": 2260019,
+   "role": "other"
+  },
+  {
+   "file": "macntk/NTKMac164b3.sit.hqx/ntk164b3.sit.hqx",
+   "size": 3313220,
+   "role": "other"
+  },
+  {
+   "file": "macntk/Platform_Files_Release_Notes.txt",
+   "size": 17142,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/apple/development/NTK/macntk/Platform_Files_Release_Notes.txt"
+  },
+  {
+   "file": "macntk/readme.txt",
+   "size": 378,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/apple/development/NTK/macntk/readme.txt"
+  },
+  {
+   "file": "platformfiles/20PTF.ZIP",
+   "size": 152720,
+   "role": "archive",
+   "download": "unna/apple/development/NTK/platformfiles/20PTF.ZIP"
+  },
+  {
+   "file": "platformfiles/21PTF.ZIP",
+   "size": 160543,
+   "role": "archive",
+   "download": "unna/apple/development/NTK/platformfiles/21PTF.ZIP"
+  },
+  {
+   "file": "platformfiles/21PTF.ZIP.hqx",
+   "size": 164190,
+   "role": "archive",
+   "download": "unna/apple/development/NTK/platformfiles/21PTF.ZIP.hqx"
+  },
+  {
+   "file": "platformfiles/MSGPDPTF.ZIP",
+   "size": 74834,
+   "role": "archive",
+   "download": "unna/apple/development/NTK/platformfiles/MSGPDPTF.ZIP"
+  },
+  {
+   "file": "platformfiles/MessagePad Platform File.sea.hqx",
+   "size": 120549,
+   "role": "archive",
+   "download": "unna/apple/development/NTK/platformfiles/MessagePad Platform File.sea.hqx"
+  },
+  {
+   "file": "platformfiles/MsgPad_Platform_File.sea.hqx",
+   "size": 136271,
+   "role": "archive",
+   "download": "unna/apple/development/NTK/platformfiles/MsgPad_Platform_File.sea.hqx"
+  },
+  {
+   "file": "platformfiles/Newton 2.0 Platform File.sea.hqx",
+   "size": 201190,
+   "role": "archive",
+   "download": "unna/apple/development/NTK/platformfiles/Newton 2.0 Platform File.sea.hqx"
+  },
+  {
+   "file": "platformfiles/Newton2.1_Platform_File.sea.hqx",
+   "size": 246514,
+   "role": "archive",
+   "download": "unna/apple/development/NTK/platformfiles/Newton2.1_Platform_File.sea.hqx"
+  },
+  {
+   "file": "platformfiles/Platform File 2.0 Notes.sea.hqx",
+   "size": 128869,
+   "role": "archive",
+   "download": "unna/apple/development/NTK/platformfiles/Platform File 2.0 Notes.sea.hqx"
+  },
+  {
+   "file": "platformfiles/Platform_File_Notes.sea.hqx",
+   "size": 128863,
+   "role": "archive",
+   "download": "unna/apple/development/NTK/platformfiles/Platform_File_Notes.sea.hqx"
+  },
+  {
+   "file": "platformfiles/20PTF.ZIP/20PTF/NEWTON20.PTF",
+   "size": 455796,
+   "role": "other"
+  },
+  {
+   "file": "platformfiles/20PTF.ZIP/20PTF/20DEFS.TXT",
+   "size": 65129,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "platformfiles/21PTF.ZIP/21PTF/NEWTON21.PTF",
+   "size": 475357,
+   "role": "other"
+  },
+  {
+   "file": "platformfiles/21PTF.ZIP/21PTF/21DEFS.TXT",
+   "size": 69387,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "platformfiles/21PTF.ZIP.hqx/21PTF.ZIP",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "platformfiles/FILEFUNC.PDF",
+   "size": 264882,
+   "download": "unna/apple/development/NTK/platformfiles/FILEFUNC.PDF",
+   "role": "document",
+   "kind": "pdf"
+  },
+  {
+   "file": "platformfiles/MSGPDPTF.ZIP/MSGPDPTF/MSGPAD.PTF",
+   "size": 198606,
+   "role": "other"
+  },
+  {
+   "file": "platformfiles/MSGPDPTF.ZIP/MSGPDPTF/MSGPDFS.TXT",
+   "size": 49098,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "platformfiles/MessagePad Platform File.sea.hqx/MessagePad Platform File/MessagePad Defs",
+   "size": 47215,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "platformfiles/MessagePad Platform File.sea.hqx/MessagePad Platform File/MessagePad",
+   "size": 181362,
+   "role": "other"
+  },
+  {
+   "file": "platformfiles/MsgPad_Platform_File.sea.hqx/MessagePad Platform File/MessagePad Defs",
+   "size": 47909,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "platformfiles/MsgPad_Platform_File.sea.hqx/MessagePad Platform File/MessagePad",
+   "size": 198606,
+   "role": "other"
+  },
+  {
+   "file": "platformfiles/NOTES.TXT",
+   "size": 4689,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/apple/development/NTK/platformfiles/NOTES.TXT"
+  },
+  {
+   "file": "platformfiles/Newton 2.0 Platform File.sea.hqx/Newton 2.0 Platform File/Newton 2.0",
+   "size": 402993,
+   "role": "other"
+  },
+  {
+   "file": "platformfiles/Newton 2.0 Platform File.sea.hqx/Newton 2.0 Platform File/Newton 2.0 Defs",
+   "size": 62214,
+   "role": "other"
+  },
+  {
+   "file": "platformfiles/Newton2.1_Platform_File.sea.hqx/Newton 2.1",
+   "size": 475357,
+   "role": "other"
+  },
+  {
+   "file": "platformfiles/Newton2.1_Platform_File.sea.hqx/Newton 2.1 Defs",
+   "size": 67736,
+   "role": "other"
+  },
+  {
+   "file": "platformfiles/Platform File 2.0 Notes.sea.hqx/Platform File Notes/Platform File Notes",
+   "size": 114214,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "platformfiles/Platform File 2.0 Notes.sea.hqx/Platform File Notes/Platform File Notes.idx",
+   "size": 86016,
+   "role": "other"
+  },
+  {
+   "file": "platformfiles/Platform_File_Notes.sea.hqx/Platform File Notes/Platform File Notes",
+   "size": 114214,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "platformfiles/Platform_File_Notes.sea.hqx/Platform File Notes/Platform File Notes.idx",
+   "size": 86016,
+   "role": "other"
+  },
+  {
+   "file": "platformfiles/Platform_Files_Release_Notes.txt",
+   "size": 17142,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/apple/development/NTK/platformfiles/Platform_Files_Release_Notes.txt"
+  },
+  {
+   "file": "platformfiles/Release_Notes_2.0_and_2.1.txt",
+   "size": 4522,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/apple/development/NTK/platformfiles/Release_Notes_2.0_and_2.1.txt"
+  },
+  {
+   "file": "rommaps/ROMMap_1.3(445333).sea.hqx",
+   "size": 67159,
+   "role": "archive",
+   "download": "unna/apple/development/NTK/rommaps/ROMMap_1.3(445333).sea.hqx"
+  },
+  {
+   "file": "rommaps/ROMMap_1.3(465333).sea.hqx",
+   "size": 67197,
+   "role": "archive",
+   "download": "unna/apple/development/NTK/rommaps/ROMMap_1.3(465333).sea.hqx"
+  },
+  {
+   "file": "rommaps/ROMMap_2.0(516263).sea.hqx",
+   "size": 141447,
+   "role": "archive",
+   "download": "unna/apple/development/NTK/rommaps/ROMMap_2.0(516263).sea.hqx"
+  },
+  {
+   "file": "rommaps/ROMMap_2.0(526205).sea.hqx",
+   "size": 139395,
+   "role": "archive",
+   "download": "unna/apple/development/NTK/rommaps/ROMMap_2.0(526205).sea.hqx"
+  },
+  {
+   "file": "rommaps/ROMMap_D-2.0(536205).sea.hqx",
+   "size": 139226,
+   "role": "archive",
+   "download": "unna/apple/development/NTK/rommaps/ROMMap_D-2.0(536205).sea.hqx"
+  },
+  {
+   "file": "rommaps/ROMMap_1.3(445333).sea.hqx/1.3 (445333)",
+   "size": 120874,
+   "role": "other"
+  },
+  {
+   "file": "rommaps/ROMMap_1.3(465333).sea.hqx/1.3 (465333)",
+   "size": 120911,
+   "role": "other"
+  },
+  {
+   "file": "rommaps/ROMMap_2.0(516263).sea.hqx/2.0 (516263)",
+   "size": 375754,
+   "role": "other"
+  },
+  {
+   "file": "rommaps/ROMMap_2.0(526205).sea.hqx/2.0 (526205)",
+   "size": 372302,
+   "role": "other"
+  },
+  {
+   "file": "rommaps/ROMMap_D-2.0(536205).sea.hqx/D-2.0 (536205)",
+   "size": 370978,
+   "role": "other"
+  },
+  {
+   "file": "winntk/winntk161.exe",
+   "size": 5739062,
+   "role": "other",
+   "download": "unna/apple/development/NTK/winntk/winntk161.exe"
+  },
+  {
+   "file": "winntk/1.6b10/DOCS.ZIP",
+   "size": 2151351,
+   "role": "archive",
+   "download": "unna/apple/development/NTK/winntk/1.6b10/DOCS.ZIP"
+  },
+  {
+   "file": "winntk/1.6b10/INSTALL.ZIP",
+   "size": 1016762,
+   "role": "archive",
+   "download": "unna/apple/development/NTK/winntk/1.6b10/INSTALL.ZIP"
+  },
+  {
+   "file": "winntk/1.6b10/NTK.ZIP",
+   "size": 2046851,
+   "role": "archive",
+   "download": "unna/apple/development/NTK/winntk/1.6b10/NTK.ZIP"
+  },
+  {
+   "file": "winntk/1.6b10/SAMP31.ZIP",
+   "size": 3535601,
+   "role": "archive",
+   "download": "unna/apple/development/NTK/winntk/1.6b10/SAMP31.ZIP"
+  },
+  {
+   "file": "winntk/1.6b10/SAMP95NT.ZIP",
+   "size": 3532500,
+   "role": "archive",
+   "download": "unna/apple/development/NTK/winntk/1.6b10/SAMP95NT.ZIP"
+  },
+  {
+   "file": "winntk/1.6b10/DOCS.ZIP/DOCS.Z",
+   "size": 2222509,
+   "role": "other"
+  },
+  {
+   "file": "winntk/1.6b10/INSTALL.ZIP/_INST32I.EX_",
+   "size": 306053,
+   "role": "other"
+  },
+  {
+   "file": "winntk/1.6b10/INSTALL.ZIP/SETUP.EXE",
+   "size": 47616,
+   "role": "other"
+  },
+  {
+   "file": "winntk/1.6b10/INSTALL.ZIP/SETUP.BMP",
+   "size": 61078,
+   "role": "image",
+   "src": "media/f5419162adba/SETUP.png"
+  },
+  {
+   "file": "winntk/1.6b10/INSTALL.ZIP/UNINST16.EXE",
+   "size": 246784,
+   "role": "other"
+  },
+  {
+   "file": "winntk/1.6b10/INSTALL.ZIP/SETUP.PKG",
+   "size": 151280,
+   "role": "not a package"
+  },
+  {
+   "file": "winntk/1.6b10/INSTALL.ZIP/SETUP.INS",
+   "size": 66894,
+   "role": "other"
+  },
+  {
+   "file": "winntk/1.6b10/INSTALL.ZIP/SETUP.INI",
+   "size": 46,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "winntk/1.6b10/INSTALL.ZIP/_SETUP.DLL",
+   "size": 10752,
+   "role": "other"
+  },
+  {
+   "file": "winntk/1.6b10/INSTALL.ZIP/_SETUP.LIB",
+   "size": 28191,
+   "role": "other"
+  },
+  {
+   "file": "winntk/1.6b10/INSTALL.ZIP/_ISDEL.EXE",
+   "size": 8192,
+   "role": "other"
+  },
+  {
+   "file": "winntk/1.6b10/INSTALL.ZIP/UNINST.EXE",
+   "size": 283648,
+   "role": "other"
+  },
+  {
+   "file": "winntk/1.6b10/INSTALL.ZIP/_INST16.EX_",
+   "size": 276020,
+   "role": "other"
+  },
+  {
+   "file": "winntk/1.6b10/INSTALL.ZIP/_SETUP32.LIB",
+   "size": 43955,
+   "role": "other"
+  },
+  {
+   "file": "winntk/1.6b10/INSTALL.ZIP/CTL3D.Z",
+   "size": 64529,
+   "role": "other"
+  },
+  {
+   "file": "winntk/1.6b10/NTK.ZIP/NTK.Z",
+   "size": 2062552,
+   "role": "other"
+  },
+  {
+   "file": "winntk/1.6b10/SAMP31.ZIP/SAMP311X.Z",
+   "size": 1731169,
+   "role": "other"
+  },
+  {
+   "file": "winntk/1.6b10/SAMP31.ZIP/SAMP3120.Z",
+   "size": 2168541,
+   "role": "other"
+  },
+  {
+   "file": "winntk/1.6b10/SAMP95NT.ZIP/SAMP95NT.Z",
+   "size": 3919146,
+   "role": "other"
+  }
+ ],
+ "notPackages": [
+  {
+   "file": "winntk/1.6b10/INSTALL.ZIP/SETUP.PKG",
+   "why": "not a Newton package"
+  }
+ ]
+}

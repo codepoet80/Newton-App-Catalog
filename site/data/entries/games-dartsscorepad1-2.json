@@ -1,0 +1,33 @@
+{
+ "id": "games-dartsscorepad1-2",
+ "docs": [
+  {
+   "file": "darts12.zip/DARTS12.DIR/README.TXT",
+   "kind": "text",
+   "text": "Darts Scorepad\n\nDarts Scorepad is the successor to an earlier effort Cricket Scorepad.\nCricket Scorepad was originally written in response to some requests from\nthe readers of the comp.sys.newton newsgroup on the internet. Being a dart\nplayer and Newton owner myself I decided to take a shot at writing a good\nscore keeping program for Cricket - Cricket Scorepad was the result.\n\nAfter using Cricket Scorepad for a while I found it was lacking some obvious\nfeatures and set to upgrading it properly. Darts Scorepad 1.2 is the result.\nFor those who used Cricket Scorepad I'll start by listing the enhancements\nin this version.\n\n   o Undo - Unlimited levels of undo are supported. Unfortunately the\n            system's undo levels (2) were inadequate so I was forced to\n            put an undo button on the status bar. Tapping will undo the\n            last commands one at a time all the way back to the beginning\n            of the game (if you want to.) Trying to undo at the beginning\n            will give the system's Trill beep sound.\n   o 2.0 Style Info Button - All of the functionality that was scattered across\n                             the status bar on different buttons is now put\n                             into a pop-up menu (marked with an I) a-la 2.0\n                             programs.\n   o More Games - Cricket Scorepad scored Cricket and Mickey Mouse but only\n                  for games from Bull to 15. Darts Scorepad will also score\n                  from Bull to 10 for both Cricket and Mickey Mouse giving 4\n                  different games instead of 2.\n\nInstructions\n\nOperation of the program is fairly straightforward. The top of each column\nhas an input line for the player or team names. These are displayed only and\nnot used for saving games (yet) so feel free to leave them as Player A and\nPlayer B if you like.\n\nEach \"point\" 20 - 15 (or 10) and Bull are represented by a row on the scorepad\njust as if you were scoring on a chalkboard. To register a hit click on the '+'\nbutton. 3 hits, 3 clicks. Future versions might have these buttons respond with\npop-up menus for 1-9 hits.\n\nThe scores will automaticly be updated for hits on closed points that the\nopponent still has open.  On the status bar there are 2 buttons: The info\nbutton and the Undo button. The Undo buton supports unlimited levels of undo.\nUnfortunately the system's undo levels (2) were inadequate so I was forced to\nput an undo button on the status bar. Tapping will undo the last commands one\nat a time all the way back to the beginning of the game (if you want to.)\nTrying to undo at the beginning will give the system's Trill beep sound.\n\nThe Info button allows the user to access the \"About\" screen by clicking on the\nAbout menu choice. It also will allow the user to start a new game\nBullseye - 15 or Bullseye to 10 depending on the user's choice. The bottom\nsection of the menu will indicate (with a checkmark) which type of Cricket\nthe user wishes to play: Cricket (Also called American Cricket) or Mickey Mouse\nCricket. To switch to the other game simply click on it. You may even switch\nbetween Cricket and Mickey Mouse during a game, although changes will not be\nretro-active. New clicks will be scored according to the checked game.\n\nThis version of Cricket Scorepad is Coasterware - use it in good health. If\nyou like it - please send a coaster from a beer or brewery local to you\n(please no national brands like Bud, Miller, etc I have most of those already)\nto me at:\n\nAllan Wright\n19 New Road\nNo. Hampton, NH 03862\n\nI hope you enjoy this program, and may you always hit Trebble 20!",
+   "chars": 3606
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "darts12.zip",
+   "size": 8443,
+   "role": "archive",
+   "download": "unna/games/DartsScorepad1.2/darts12.zip"
+  },
+  {
+   "file": "darts12.zip/DARTS12.DIR/DARTS.PKG",
+   "size": 18064,
+   "role": "package",
+   "download": "unpacked/c7d6bd367027/DARTS.PKG"
+  },
+  {
+   "file": "darts12.zip/DARTS12.DIR/README.TXT",
+   "size": 3656,
+   "role": "document",
+   "kind": "text"
+  }
+ ],
+ "notPackages": []
+}

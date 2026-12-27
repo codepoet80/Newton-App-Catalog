@@ -1,0 +1,76 @@
+{
+ "id": "utilites-menus-smallextras2-0-1",
+ "docs": [
+  {
+   "file": "SmallExtras-2.0.1-src.sit/SmallExtras-2.0.1/Definitions",
+   "kind": "text",
+   "text": "DefConst ('kDefaultPreferences, {\n\tlocation: 'topLeft,\n\twidth: 4, height: 4,\n\tcolor: vfFillWhite,\n\tstartupOnBoot: nil,\n});\n\nInstallScript := func(partFrame)\nbegin\n\tif GetAppPrefs (kAppSymbol, kDefaultPreferences).startupOnBoot\n\tthen AddDelayedCall (func () GetRoot().(kAppSymbol):Open(), nil, 10000);\nend;\n\nRemoveScript := func(partFrame)\nbegin\nend;",
+   "chars": 349
+  },
+  {
+   "file": "SmallExtras-2.0.1-src.sit/SmallExtras-2.0.1/Version",
+   "kind": "text",
+   "text": "constant kVersion := \"2.0.1\"",
+   "chars": 28
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "SmallExtras-2.0.1-src.sit",
+   "size": 13615,
+   "role": "archive",
+   "download": "unna/utilites/menus/SmallExtras2.0.1/SmallExtras-2.0.1-src.sit"
+  },
+  {
+   "file": "Small Extras.pkg",
+   "size": 14964,
+   "role": "package",
+   "download": "unna/utilites/menus/SmallExtras2.0.1/Small Extras.pkg"
+  },
+  {
+   "file": "SmallExtras-2.0.1-src.sit/SmallExtras-2.0.1/Preferences View",
+   "size": 6249,
+   "role": "other"
+  },
+  {
+   "file": "SmallExtras-2.0.1-src.sit/SmallExtras-2.0.1/.DS_Store",
+   "size": 6148,
+   "role": "other"
+  },
+  {
+   "file": "SmallExtras-2.0.1-src.sit/SmallExtras-2.0.1/Resources",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "SmallExtras-2.0.1-src.sit/SmallExtras-2.0.1/Main View",
+   "size": 8658,
+   "role": "other"
+  },
+  {
+   "file": "SmallExtras-2.0.1-src.sit/SmallExtras-2.0.1/Version",
+   "size": 28,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "SmallExtras-2.0.1-src.sit/SmallExtras-2.0.1/Small Extras",
+   "size": 2030,
+   "role": "other"
+  },
+  {
+   "file": "SmallExtras-2.0.1-src.sit/SmallExtras-2.0.1/Small Extras.pkg",
+   "size": 14964,
+   "role": "package",
+   "download": "unpacked/864031550e3e/Small Extras.pkg"
+  },
+  {
+   "file": "SmallExtras-2.0.1-src.sit/SmallExtras-2.0.1/Definitions",
+   "size": 350,
+   "role": "document",
+   "kind": "text"
+  }
+ ],
+ "notPackages": []
+}

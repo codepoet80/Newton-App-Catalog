@@ -1,0 +1,93 @@
+{
+ "id": "internet-raissa0-4",
+ "docs": [
+  {
+   "file": "Raissa-0.4-src.sit/Definitions",
+   "kind": "text",
+   "text": "constant kSuperSymbol := kAppSymbol;\nconstant kDataSymbol := kAppSymbol;\nDefConst ('kSoupName, SPrintObject (kAppSymbol));\n\nDefConst ('kNumericDateString, GetDateStringSpec ([[kElementDay, kFormatNumeric],\n\t\t\t\t\t[kElementMonth, kFormatNumeric],\n\t\t\t\t\t[kElementYear, kFormatNumeric]]));\n\nSetLocalizationFrame ({\n\tDeutsch: {\n\t\tallChannels: \"Alle Channels\",\n\t\tchannel: \"Channel\",\n\t\tchannels: \"Channels\",\n\t\toverviewName: \"Übersicht\",\n\t\ttitle: \"Titel\",\n\t\tnew: \"Neu\",\n\t}\n});\n\nDeclareUnit ('|NHttpLib:40Hz|, 2, 0,\n\t{\n\t\tprotoHttpLib: 0,\n\t}\n);\n\nDeclareUnit ('|NTox:40Hz|, 1, 0, {\n\tparse: 0\n});\n\nOpenResFile (home & \"Icons\");\nDefConst ('kUpdateIcon, GetPictAsBits (\"Update\", nil));\nCloseResFile ();",
+   "chars": 686
+  },
+  {
+   "file": "Raissa-0.4-src.sit/Install & Remove",
+   "kind": "text",
+   "text": "InstallScript := func(partFrame)\nbegin\n\tlocal theApp;\n\n\ttheApp := partFrame.theForm;\n\tpartFrame.removeFrame := theApp:NewtInstallScript(theApp);\n\tRegisterViewDef (partFrame.theForm.textFormat, kAppSymbol);\n\tRegisterViewDef (partFrame.theForm.printFormat, kAppSymbol);\nend;\n\nRemoveScript := func(partFrame)\nbegin\n\t(partFrame.removeFrame):NewtRemoveScript(removeFrame);\n\tUnRegisterViewDef ('raissaTextFormat, kAppSymbol);\n\tUnRegisterViewDef ('raissaPrintFormat, kAppSymbol);\nend;",
+   "shared": true,
+   "chars": 477
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Raissa-0.4-src.sit",
+   "size": 12637,
+   "role": "archive",
+   "download": "unna/internet/Raissa0.4/Raissa-0.4-src.sit"
+  },
+  {
+   "file": "NHttpLib.pkg",
+   "size": 14264,
+   "role": "package",
+   "download": "unna/internet/Raissa0.4/NHttpLib.pkg"
+  },
+  {
+   "file": "NTox.pkg",
+   "size": 12124,
+   "role": "package",
+   "download": "unna/internet/Raissa0.4/NTox.pkg"
+  },
+  {
+   "file": "Raissa-0.4-src.sit/Base View",
+   "size": 13373,
+   "role": "other"
+  },
+  {
+   "file": "Raissa-0.4-src.sit/Raissa",
+   "size": 2088,
+   "role": "other"
+  },
+  {
+   "file": "Raissa-0.4-src.sit/Paragraph Proto",
+   "size": 1823,
+   "role": "other"
+  },
+  {
+   "file": "Raissa-0.4-src.sit/Default Layout",
+   "size": 8289,
+   "role": "other"
+  },
+  {
+   "file": "Raissa-0.4-src.sit/Print Format",
+   "size": 309,
+   "role": "other"
+  },
+  {
+   "file": "Raissa-0.4-src.sit/Icons",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "Raissa-0.4-src.sit/Overview Layout",
+   "size": 1501,
+   "role": "other"
+  },
+  {
+   "file": "Raissa-0.4-src.sit/Definitions",
+   "size": 687,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Raissa-0.4-src.sit/Install & Remove",
+   "size": 479,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Raissa.pkg",
+   "size": 19140,
+   "role": "package",
+   "download": "unna/internet/Raissa0.4/Raissa.pkg"
+  }
+ ],
+ "notPackages": []
+}

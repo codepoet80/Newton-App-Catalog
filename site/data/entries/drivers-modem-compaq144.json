@@ -1,0 +1,28 @@
+{
+ "id": "drivers-modem-compaq144",
+ "docs": [
+  {
+   "file": "read_me.txt",
+   "kind": "text",
+   "text": "July 1998Derived this driver from the ModemSetup-2 Sample-Code which comes with the Newton Developer CD.-> Compaq 144 Data Fax Modem Series 570 (from http://www.compaq.com/) !I did test this driver quite thoroughly, and it works well for Data & Fax communication on a MP 2x00 AFAIK !Please use on NOS 2.x systems only !I believe this card uses a Rockwell chipset and hence the driver may well be compatible to other Rockwell chipset PC-Cards ! Does FaxClass1 & 2, Newton seems to prefer Class 1 however !If you experience problems or have questions send a short mail:marcus.schneider@uni-essen.deEnjoy,Marcus (Newton User Group Duesseldorf)Note: You use this software at your own risk, I shall not be liable for any damages incurred !P.S.: I was unable so far to establish a fax-poll call with my MP 2100 and this modem, no matter what settings I chose, Newton wouldn't want to collect :(!I believe this a bug in NewtonOS",
+   "chars": 921
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "compaq_1.pkg",
+   "size": 4960,
+   "role": "package",
+   "download": "unna/drivers/modem/Compaq144/compaq_1.pkg"
+  },
+  {
+   "file": "read_me.txt",
+   "size": 922,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/drivers/modem/Compaq144/read_me.txt"
+  }
+ ],
+ "notPackages": []
+}

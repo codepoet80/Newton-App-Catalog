@@ -1,0 +1,47 @@
+{
+ "id": "games-labyrinth",
+ "docs": [
+  {
+   "file": "labyrinth-readme.txt",
+   "kind": "text",
+   "text": "Labyrinth, v1.1\n\nThis is a maze-solving game in dungeon master style 3d for the MP2000/MP2100.  I believe OS2.1 is required.  This game may work with emates too, but I only own a MP2100, and can not test the program on other machines.\n\nYou must install a total of TWO .pkg files to your newton:\n    LABYRINTH.PKG - the game engine.\n    DATA.PKG - the art and sound effect parts.\n\n\ncontact me at:\nroger_milne@geocities.com\nhttp://www.geocities.com/SiliconValley/Code/5100/\n\ncontact mici@metastasis.net for great artwork!\n\nChanges since V1.0\n- Replaced the \"title\" screen and \"descending stairs\" screens with some very nice artwork provided by mici@metastasis.net\n- Moved the buttons around on the main title screen.\n- Modified the \"About\" box.\n- Gave the application a custom icon.\n- compiled the .pkg's with no debug info, and with compression ON (forgot last time).  This means the .pkg's should take less space inside your newt.\n- (no internal modifications to gameplay)",
+   "chars": 972
+  },
+  {
+   "file": "labyrinth.html",
+   "kind": "html",
+   "text": "Labyrinth, a game for your newton!\n\t•\tQuick Description\nThis is a 3D dungeon style maze-solving game. Collect keys or press buttons to open doors, find the stairs down, find another maze. Kind of a mindless game. I like writing the graphics engine, but loose interest before coming up with much of a game to put behind it. Check it out though! The static art in the game (title screen and walking down stairs screen) are not what I'd like. If anyone feels like drawing me some nicer art (320x320, 16 greys), I'll include them with credits to you. Send me an email if you want to help with this!\n\t•\tFeatures\n\t◦\t3D Dungeon Master style point-of-view.\n\t◦\tSound effects.\n\t◦\t16 color greyscale textures\n\t◦\tRandomly generated mazes (deeper levels increase in complexity by magnitudes)\n\t▪\tRooms\n\t▪\tDoors (some you can see through, some you can't)\n\t▪\tKeys\n\t▪\tPressure Buttons\n\t▪\t2D overhead map which shows only what you've seen.\n\t▪\tJump to any level any time. (The early levels are quite small)\n\t◦\tWorks on MP2100, should also work on stock MP2000's (let me know if it doesn't)\n\t◦\tFree.\n\t•\tBugs/Problems\n\t◦\tIf you go deap enough, you may be able to crash the game as the level gets to be a heap-hog. Do you have the patience to get there? Probably not.\n\t◦\tThe data-package is about 1.2megs. All I can say is, there's a load of art and sound. But I have a 20Meg card, so I don't care :-)\n\t◦\tThe static images in the game (title screen and walking down stairs) are not what I'd like right now. I need to replace them.\n\t◦\tNO SAVE OPTION! (why bother, you can jump to any level)\n\t•\tInstructions\nUse the arrows on the bottom of the view to walk around. There is a small button in the top-right to take you to a map showing where you've been. To leave, simply tap anywhere, any you'll be taken back to the 3D view. A small button in the bottom-left takes you to a preferences screen.\n\t•\tScreen Shots\n(coming soon)\n\t•\tGo To Downloads and try it out!",
+   "chars": 1935
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Data.pkg",
+   "size": 1249132,
+   "role": "package",
+   "download": "unna/games/Labyrinth/Data.pkg"
+  },
+  {
+   "file": "Labyrinth.pkg",
+   "size": 55192,
+   "role": "package",
+   "download": "unna/games/Labyrinth/Labyrinth.pkg"
+  },
+  {
+   "file": "labyrinth-readme.txt",
+   "size": 995,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/games/Labyrinth/labyrinth-readme.txt"
+  },
+  {
+   "file": "labyrinth.html",
+   "size": 2598,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/games/Labyrinth/labyrinth.html"
+  }
+ ],
+ "notPackages": []
+}

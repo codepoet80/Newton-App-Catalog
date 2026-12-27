@@ -1,0 +1,195 @@
+{
+ "id": "games-rushhour",
+ "docs": [
+  {
+   "file": "RushHour-source.zip/Install Script.txt",
+   "kind": "text",
+   "text": "InstallScript := func(partName)\nbegin\n\tAddDeferredCall(\n\t\tfunc()\n\t\tbegin\n\t\t\tGetRoot().(kAppSymbol):SetLevels();\n\t\tend,\n\t\tnil);\nend;",
+   "chars": 131
+  },
+  {
+   "file": "RushHour-source.zip/Rush.txt",
+   "kind": "text",
+   "text": "",
+   "chars": 126155,
+   "textDownload": "unpacked/a5de24182afc/Rush.txt",
+   "textSize": 126155,
+   "preview": "// Text of project\nC:\\Documents and Settings\\Administrator.MEDIACENTER\\My Documents\\My Downloads\\Newton\\Programming\\Newton Projects\\Rush Hour\\Rush.NTK\nwritten on: 02/24/04 14:57:14\n// Beginning of file about.lyt\naboutBox :=\n    {viewBounds: {left: 1, top: 80, right: 174, bottom: 174},\n     debug: \"aboutBox\",\n     _proto: @180\n    };\n\n_view000 := /* child of aboutBox */\n    {\n     text:\n       \"Created by\\nMichael Burks\\ndumbstart@satx.rr.com\\nOriginalGreenTablet \\n at Yahoo Groups\\nJuly 31, 2003\"\n     ,\n     viewBounds: {left: -5, top: 5, bottom: -5, right: 5},\n     viewJustify: 246,\n     _pro"
+  }
+ ],
+ "images": [
+  {
+   "file": "RushHour-source.zip/upmain.bmp",
+   "src": "media/cc83593ba816/upmain.png"
+  },
+  {
+   "file": "RushHour-source.zip/exit.bmp",
+   "src": "media/c6192ecbab18/exit.png"
+  },
+  {
+   "file": "RushHour-source.zip/sidecar.bmp",
+   "src": "media/e4f6e789a770/sidecar.png"
+  },
+  {
+   "file": "RushHour-source.zip/carRight.bmp",
+   "src": "media/1de54a2c1bdf/carRight.png"
+  },
+  {
+   "file": "RushHour-source.zip/back.bmp",
+   "src": "media/4885bbcf8c0b/back.png"
+  },
+  {
+   "file": "RushHour-source.zip/carDown.bmp",
+   "src": "media/d5bed932c702/carDown.png"
+  },
+  {
+   "file": "RushHour-source.zip/upsuv.bmp",
+   "src": "media/12aff04ff5ee/upsuv.png"
+  },
+  {
+   "file": "RushHour-source.zip/sidebus.bmp",
+   "src": "media/61c2454b6231/sidebus.png"
+  },
+  {
+   "file": "RushHour-source.zip/carLeft.bmp",
+   "src": "media/93db439570b7/carLeft.png"
+  },
+  {
+   "file": "RushHour-source.zip/carUp.bmp",
+   "src": "media/91da028ae39d/carUp.png"
+  },
+  {
+   "file": "RushHour-source.zip/uptruck.bmp",
+   "src": "media/481fbe38d9fb/uptruck.png"
+  },
+  {
+   "file": "RushHour-source.zip/icon.bmp",
+   "src": "media/36ceda1c9b38/icon.png"
+  }
+ ],
+ "files": [
+  {
+   "file": "RushHour-source.zip",
+   "size": 62488,
+   "role": "archive",
+   "download": "unna/games/RushHour/RushHour-source.zip"
+  },
+  {
+   "file": "Rush.pkg",
+   "size": 143196,
+   "role": "package",
+   "download": "unna/games/RushHour/Rush.pkg"
+  },
+  {
+   "file": "RushHour-source.zip/Rush.pkg",
+   "size": 143196,
+   "role": "package",
+   "download": "unpacked/e6bdc8092207/Rush.pkg"
+  },
+  {
+   "file": "RushHour-source.zip/help.lyt",
+   "size": 5896,
+   "role": "other"
+  },
+  {
+   "file": "RushHour-source.zip/upmain.bmp",
+   "size": 1518,
+   "role": "image",
+   "src": "media/cc83593ba816/upmain.png"
+  },
+  {
+   "file": "RushHour-source.zip/exit.bmp",
+   "size": 538,
+   "role": "image",
+   "src": "media/c6192ecbab18/exit.png"
+  },
+  {
+   "file": "RushHour-source.zip/sidecar.bmp",
+   "size": 1414,
+   "role": "image",
+   "src": "media/e4f6e789a770/sidecar.png"
+  },
+  {
+   "file": "RushHour-source.zip/Rush Hour.lyt",
+   "size": 217870,
+   "role": "other"
+  },
+  {
+   "file": "RushHour-source.zip/Install Script.txt",
+   "size": 139,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "RushHour-source.zip/carRight.bmp",
+   "size": 738,
+   "role": "image",
+   "src": "media/1de54a2c1bdf/carRight.png"
+  },
+  {
+   "file": "RushHour-source.zip/back.bmp",
+   "size": 45850,
+   "role": "image",
+   "src": "media/4885bbcf8c0b/back.png"
+  },
+  {
+   "file": "RushHour-source.zip/carDown.bmp",
+   "size": 646,
+   "role": "image",
+   "src": "media/d5bed932c702/carDown.png"
+  },
+  {
+   "file": "RushHour-source.zip/about.lyt",
+   "size": 1215,
+   "role": "other"
+  },
+  {
+   "file": "RushHour-source.zip/Rush.NTK",
+   "size": 2514,
+   "role": "other"
+  },
+  {
+   "file": "RushHour-source.zip/upsuv.bmp",
+   "size": 1558,
+   "role": "image",
+   "src": "media/12aff04ff5ee/upsuv.png"
+  },
+  {
+   "file": "RushHour-source.zip/sidebus.bmp",
+   "size": 2078,
+   "role": "image",
+   "src": "media/61c2454b6231/sidebus.png"
+  },
+  {
+   "file": "RushHour-source.zip/carLeft.bmp",
+   "size": 738,
+   "role": "image",
+   "src": "media/93db439570b7/carLeft.png"
+  },
+  {
+   "file": "RushHour-source.zip/carUp.bmp",
+   "size": 646,
+   "role": "image",
+   "src": "media/91da028ae39d/carUp.png"
+  },
+  {
+   "file": "RushHour-source.zip/uptruck.bmp",
+   "size": 2278,
+   "role": "image",
+   "src": "media/481fbe38d9fb/uptruck.png"
+  },
+  {
+   "file": "RushHour-source.zip/icon.bmp",
+   "size": 738,
+   "role": "image",
+   "src": "media/36ceda1c9b38/icon.png"
+  },
+  {
+   "file": "RushHour-source.zip/Rush.txt",
+   "size": 134721,
+   "role": "document",
+   "kind": "text"
+  }
+ ],
+ "notPackages": []
+}

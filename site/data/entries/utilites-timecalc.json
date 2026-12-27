@@ -1,0 +1,28 @@
+{
+ "id": "utilites-timecalc",
+ "docs": [
+  {
+   "file": "TimeCalc Read Me.TXT",
+   "kind": "text",
+   "text": "TimeCalc 0.5Released March 15, 1994Freeware from\nLouis Cappucci\nSugar Beach Software1725 Magnolia AvenuePensacola, FL 32503-5724CIS: 72633,2534AOL: Sugar BeachInternet: Sugar Beach@aol.comINTRODUCTIONTimeCalc is a simple utility that calculates the amount of time between a start time and stop time entered by the user, and formats the result according to the user's preference. It has \"hot buttons\" to insert the current time into the start and stop fields, and rounds off the elapsed time to the nearest minute, tenth of an hour, or quarter of an hour. Please send your comments, bug reports, future upgrade features, etc. to Sugar Beach Software at one of the addresses listed above. We are very interested in hearing from you.\nSugar Beach is also developing Billables™, a shareware Newton database specifically designed for tracking billable hours. If you find you use TimeCalc regularly, and/or would like more features than TimeCalc offers, you might be interested in Billables. Please contact us at one of the addresses listed above for more information.\nTIPS and TECHNIQUESIf you are familiar with the Newton interface, you can probably figure out how to use TimeCalc on your own without any difficulty. The following information may be of interest nevertheless.\n• TimeCalc Start and Stop fields are formatted to accept time input only. It is not necessary to add AM or PM unless you wish to record a period of more than 12 hours. For example, if you enter \"9\" to Start and \"1\" for Stop, TimeCalc will assume you mean a period of 4 hours. If you do actually mean a period of 16 hrs, you will need to specify AM or PM. If you add minutes, be sure to use the \":\" Do not enter the seconds. In general, the recognition of times works very well. Experiment with different formats to find what is easiest for you. • Double-tapping on the Start and Stop fields will bring up a time-entry keyboard.\n• If you have your Newton when you start a project, use the “Now” choice when you tap on the Start label. This will insert the current time. Then close the application. When you reopen TimeCalc, the start time will still be there. When you have completed your task, tap the “Now” choice in the Stop label. TimeCalc will figure out how much time has gone by and fill in the Elapsed and Formatted fields. When the application is closed (or open for that matter), no timing functions are going on, so don’t worry about TimeCalc draining your battery.\n• Tapping on the Formatted label presents three choices as to how the time in that field will be rounded off. Tap on the desired format and TimeCalc will reform at the current entry and remember your preference.\n• If TimeCalc does not get a proper time input from the Start and Stop lines, the Elapsed and Formatted fields will be left blank. TimeCalc is very forgiving as to user input, so if you are getting blank lines, check your Start and Stop fields.\n• Although you can not write in the Elapsed and Formatted Fields, you can still hilight the text in those fields, and then drag them into another application, such as Dates or Notes.\n•\tTo those familiar with the Newton memory and data storage system: TimeCalc does not create any soups of its own, nor any entries in the system soup. It stores the previous Start and Stop times along with your format preference in its base view. If the Newton is reset the input lines will be blank and the default format will be restored.\nVERSION HISTORY\n0.5\tMarch 15,\n1994\tThis is the initial release of TimeCalc. We need your feedback to make it better. Any input is appreciated.\nStandard Disclaimer: TimeCalc © 1994 by Louis J. Cappucci. All rights reserved by the author.  The author assumes no risk in the use of this software. Non-commercial distribution is encouraged. Please include this Read Me file.",
+   "chars": 3798
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Time Calc.pkg",
+   "size": 11420,
+   "role": "package",
+   "download": "unna/utilites/TimeCalc/Time Calc.pkg"
+  },
+  {
+   "file": "TimeCalc Read Me.TXT",
+   "size": 3782,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/TimeCalc/TimeCalc Read Me.TXT"
+  }
+ ],
+ "notPackages": []
+}

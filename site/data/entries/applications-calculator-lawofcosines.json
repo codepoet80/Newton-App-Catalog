@@ -1,0 +1,34 @@
+{
+ "id": "applications-calculator-lawofcosines",
+ "docs": [
+  {
+   "file": "LawOfCosines.readme",
+   "kind": "text",
+   "text": "Law Of Cosines for OS 1.3 or OS 2.0\n\nJuly 31, 1996\n\nCopyright Paul Cimino, Trans Lunar Designs, 1996\nAll rights reserved\n\nAs of this writing, I am not yet releasing this product for OS 1.3 until I have a\nchance to test it myself.  This program does alter the Notes soup, and I only have\na 2.0 machine.\n\nLaw of Cosines calculator is a little demo which you can input two angles or any three known parameters of a triangle, and it will calculate the remaining information.\n\nLOC will then display a picture of the triangle which you can save to the notepad along with all the information about the triangle.\n\nThe triangle displayed is in scale, unless you have the screen rotated into landscape mode on the Newton 2.0\n\n\tUnits picker : Default is degrees, or you can select radians, this defines both the\n\t\tvalues you input, and the values output\n\n\tFields :  Each field for a side's length and the angle opposite that side, diagram labels\n\t\teach corresponding item.  Fill in three of these fields (or two angles)\n\n\tCalculate : Determine the remaining values.\n\n\tReset : Reset the fields\n\n\tSave : Creates a new note in the Unfiled Notes area with the diagram and info\n\n\t<Circular Arrows> Rotate screen between landscape and portrait\n\n\ti <info> : Displays Help or info about Trans Lunar Designs and how to receive\n\t\tsource code",
+   "chars": 1320
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "LawOfCos.OS_1.pkg",
+   "size": 28088,
+   "role": "package",
+   "download": "unna/applications/calculator/LawOfCosines/LawOfCos.OS_1.pkg"
+  },
+  {
+   "file": "LawOfCos.OS_2.pkg",
+   "size": 28840,
+   "role": "package",
+   "download": "unna/applications/calculator/LawOfCosines/LawOfCos.OS_2.pkg"
+  },
+  {
+   "file": "LawOfCosines.readme",
+   "size": 1321,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/calculator/LawOfCosines/LawOfCosines.readme"
+  }
+ ],
+ "notPackages": []
+}

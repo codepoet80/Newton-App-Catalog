@@ -1,0 +1,48 @@
+{
+ "id": "apple-development-examples-samplecodemac-nouveauscroll1sea",
+ "docs": [
+  {
+   "file": "NouveauScroll-1.sea.hqx/NouveauScroll-1/NouveauScroll.text",
+   "kind": "text",
+   "text": "// Text of project NouveauScroll written on 11/25/95 at 5:02 PM\n// Beginning of file NouveauScroll.t\n\n// Before Script for \"myApp\"\n// Copyright ©1994 Apple Computer, Inc. All rights reserved.\n\n\nmyApp :=\n    {title: \"NouveauScroll\",\n     viewBounds: {left: 0, top: 2, right: 236, bottom: 334},\n     viewFormat: 83951953,\n     viewSetupFormScript:\n       func()\n       begin\n       \tlocal l := GetAppParams();\n\n       \tself.viewBounds := RelBounds(l.appAreaLeft, l.appAreaTop,\n       \t\tMIN(l.appAreaWidth, 240), MIN(l.appAreaHeight, 336)) ;\n       end,\n     debug: \"myApp\",\n     _proto: @157\n    };\n\nSimpleScroller :=\n    {viewBounds: {left: 8, top: 32, right: 156, bottom: 156},\n     viewFlags: 1,\n     viewFormat: nil,\n     debug: \"SimpleScroller\",\n     viewClass: 74\n    };\nAddStepForm(myApp, SimpleScroller);\n\nScrollee :=\n    {viewBounds: {left: 1, top: 1, right: 127, bottom: 123},\n     def: protoTableDef,\n     viewSetupFormScript:\n       func()\n       begin\n       \t// first clone off a copy of the table definition to avoid Read only errors\n       \tdef := Clone(def);\n       \t// setup the number of entries in the table\n       \tdef.tabDown := numItems;\n\n       \t//add an array of text values for each of the table entries\n       \tdef.tabValues := Array(numItems, nil) ;\n\n       \tfor i := 1 to numItems do\n       \t\tdef.tabValues[i - 1] := \"item \" & i ;\n\n       \t// now make each entry as wide as the interior of the table\n       \tdef.tabWidths := (viewBounds.right - viewBounds.left) - 2 ;\n\n       \tdef.tabHeights := FontHeight(viewFont) ;\n\n       \t// setup the scroller\n       \tUpDownScroller.ScrollView := self ;\n       end,\n     numItems: 100,\n     ViewScroll2DScript:\n       func(dir, extras)\n       begin\n       \t// scrollAmount says how much to scroll\n       \tscrollAmount := ABS(extras.amount) ;\n\n       \tif extras.amount > 0 then\n       \t\t:viewScrollDownScript() ;\n       \telse\n       \t\t:viewScrollUpScript() ;\n       \tRefreshViews() ;\n       end,\n     debug: \"Scrollee\",\n     _proto: @223\n    };\nAddStepForm(SimpleScroller, Scrollee);\nStepDeclare(SimpleScroller, Scrollee, 'Scrollee);\n\n\nUpDownScroller := {debug: \"UpDownScroller\", _proto: @656};\nAddStepForm(SimpleScroller, UpDownScroller);\nStepDeclare(SimpleScroller, UpDownScroller, 'UpDownScroller);\n\n\nComplexScroller :=\n    {viewBounds: {left: 8, top: 176, right: 156, bottom: 300},\n     viewFlags: 1,\n     viewFormat: nil,\n     debug: \"ComplexScroller\",\n     viewClass: 74\n    };\nAddStepForm(myApp, ComplexScroller);\n\nScrollee :=\n    {viewBounds: {left: 1, top: 1, right: 127, bottom: 123},\n     def: protoTableDef,\n     viewSetupFormScript:\n       func()\n       begin\n       \t// first clone off a copy of the table definition to avoid Read only errors\n       \tdef := Clone(def);\n       \t// setup the number of entries in the table\n       \tdef.tabDown := numItems;\n\n       \t//add an array of text values for each of the table entries\n       \tdef.tabValues := Array(numItems, nil) ;\n\n       \tfor i := 1 to numItems do\n       \t\tdef.tabValues[i - 1] := \"item \" & i ;\n\n       \t// now make each entry as wide as the interior of the table\n       \tdef.tabWidths := (viewBounds.right - viewBounds.left) - 2 ;\n\n       \tdef.tabHeights := FontHeight(viewFont) ;\n\n       \t// setup the scroller\n       \tlocal sRect := SetBounds(0, 0, 0, numItems) ;\n       \tUpDownScroller.ScrollRect := sRect ;\n       \tUpDownScroller.DataRect := sRect ;\n       \tUpDownScroller.ViewRect := SetBounds(0, 0, 0,\n       \t\t((viewBounds.bottom - viewBounds.top) DIV def.tabHeights)) ;\n       \tUpDownScroller.ScrollAmounts := [1, UpDownScroller.ViewRect.bottom - 1, 10] ;\n       \tUpDownScroller.ScrollView := self ;\n       end,\n     numItems: 100,\n     ViewScroll2DScript:\n       func(dir, extras)\n       begin\n       \t// scrollAmount says how much to scroll\n       \tscrollAmount := ABS(extras.amount) ;\n\n       \tif extras.amount > 0 then\n       \t\t:viewScrollDownScript() ;\n       \telse\n       \t\t:viewScrollUpScript() ;\n       \tRefreshViews() ;\n       end,\n     debug: \"Scrollee\",\n     _proto: @223\n    };\nAddStepForm(ComplexScroller, Scrollee);\nStepDeclare(ComplexScroller, Scrollee, 'Scrollee);\n\n\nUpDownScroller := {debug: \"UpDownScroller\", _proto: @656};\nAddStepForm(ComplexScroller, UpDownScroller);\nStepDeclare(ComplexScroller, UpDownScroller, 'UpDownScroller);\n\n\n_view000 :=\n    {text: \"Does not use acceleration or feedback\",\n     viewBounds: {left: 8, top: 16, right: 224, bottom: 32},\n     _proto: @218\n    };\nAddStepForm(myApp, _view000);\n\n\n_view001 :=\n    {text: \"Uses acceleration and feedback\",\n     viewBounds: {left: 8, top: 160, right: 224, bottom: 176},\n     _proto: @218\n    };\nAddStepForm(myApp, _view001);\n\n\nconstant |layout_NouveauScroll.t| := myApp;\n// End of file NouveauScroll.t",
+   "chars": 4733
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "NouveauScroll-1.sea.hqx",
+   "size": 37770,
+   "role": "archive",
+   "download": "unna/apple/development/Examples/SampleCodeMac/NouveauScroll-1.sea.hqx"
+  },
+  {
+   "file": "NouveauScroll-1.sea.hqx/NouveauScroll-1/README.NouveauScroll",
+   "size": 919,
+   "role": "other"
+  },
+  {
+   "file": "NouveauScroll-1.sea.hqx/NouveauScroll-1/NouveauScroll.text",
+   "size": 4852,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "NouveauScroll-1.sea.hqx/NouveauScroll-1/NouveauScroll.pkg",
+   "size": 6444,
+   "role": "package",
+   "download": "unpacked/f1cea631b45b/NouveauScroll.pkg"
+  },
+  {
+   "file": "NouveauScroll-1.sea.hqx/NouveauScroll-1/NouveauScroll",
+   "size": 500,
+   "role": "other"
+  },
+  {
+   "file": "NouveauScroll-1.sea.hqx/NouveauScroll-1/NouveauScroll.t",
+   "size": 6137,
+   "role": "other"
+  }
+ ],
+ "notPackages": []
+}

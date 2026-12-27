@@ -1,0 +1,53 @@
+{
+ "id": "apple-development-examples-samplecodemac-clock2sea",
+ "docs": [
+  {
+   "file": "Clock-2.sea.hqx/Clock-2/Clock.text",
+   "kind": "text",
+   "text": "// Text of project Clock written on 11/20/95 at 5:51 PM\n// Beginning of file Clock.t\n\n// Before Script for \"_view000\"\n// Copyright © 1993, 1994 by Apple Computer, Inc.  All rights reserved.\n\n\n_view000 :=\n    {viewBounds: {left: 0, top: 0, right: 142, bottom: 88},\n     viewJustify: 80,\n     _proto: @180\n    };\n\n\n// Before Script for \"_view001\"\n// Copyright © 1993, 1994 by Apple Computer, Inc.  All rights reserved.\n\n\n_view001 :=\n    {text: \"\",\n     viewBounds: {left: 0, top: 0, right: 0, bottom: 20},\n     viewIdleScript:\n       DefConst('kMyTimeSpec, GetDateStringSpec([[kElementHour, kFormatNumeric],\n                                                [kElementMinute, kFormatNumeric]]));\n\n\n       func()\n       begin\n          // hack out a value for seconds, since Time()\n          // only returns minutes.\n          local seconds := TimeInSeconds() mod 60 ;\n          local secString := if seconds < 10 then \"0\" & seconds else NumberStr(seconds) ;\n\n          // change my text\n          SetValue(self, 'text, TimeStr(Time(), kMyTimeSpec) & \":\" & secString) ;\n\n          // call me again in 1 second\n          1000;\n       end,\n     viewSetupDoneScript:\n       func()\n       begin\n          // setup to call the viewIdleScript after 1 second,\n          // and call the viewIdleScript to get an initial value.\n          :SetupIdle(:viewIdleScript());\n       end,\n     viewFont: fancyFont18+tsBold,\n     viewJustify: 8388726,\n     viewSetupFormScript:\n       func()\n       begin\n          viewBounds := Clone(viewBounds) ;\n          viewbounds.bottom := fontHeight(viewFont);\n       end,\n     _proto: @218\n    };\nAddStepForm(_view000, _view001);\n\n\n// Before Script for \"_view002\"\n// Copyright © 1993, 1994 by Apple Computer, Inc.  All rights reserved.\n\n\n_view002 :=\n    {title: \"Clock!\",\n     viewBounds: {left: -4, top: 8, right: 68, bottom: 24},\n     _proto: @229\n    };\nAddStepForm(_view000, _view002);\n\n\nconstant |layout_Clock.t| := _view000;\n// End of file Clock.t",
+   "chars": 1971
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Clock-2.sea.hqx",
+   "size": 36518,
+   "role": "archive",
+   "download": "unna/apple/development/Examples/SampleCodeMac/Clock-2.sea.hqx"
+  },
+  {
+   "file": "Clock-2.sea.hqx/Clock-2/Clock.pkg",
+   "size": 4596,
+   "role": "package",
+   "download": "unpacked/149ecce482c6/Clock.pkg"
+  },
+  {
+   "file": "Clock-2.sea.hqx/Clock-2/Clock.text",
+   "size": 2007,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Clock-2.sea.hqx/Clock-2/pictures",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "Clock-2.sea.hqx/Clock-2/README.Clock",
+   "size": 1897,
+   "role": "other"
+  },
+  {
+   "file": "Clock-2.sea.hqx/Clock-2/Clock.t",
+   "size": 2819,
+   "role": "other"
+  },
+  {
+   "file": "Clock-2.sea.hqx/Clock-2/Clock",
+   "size": 476,
+   "role": "other"
+  }
+ ],
+ "notPackages": []
+}

@@ -1,0 +1,53 @@
+{
+ "id": "utilites-souped-up",
+ "docs": [
+  {
+   "file": "Read me.txt",
+   "kind": "text",
+   "text": "Souped-Up lets you browse through any Soup entry by entry,independent of the soups structure.\nA few Notes:\n\nBig entries can't be displayed completely because of some problems during concatination (running out of memory). It's mentioned at the bottom of the Entry. any help on this is very welcome !-Some slot cant be displayed and are shown as <Unknown 'Prime Class', 'Class'>.This at least gives you some idea of the content. If you have ideas as how to display them, tell me !-The higher the level, the deeper you dig into a frame or array. But then also the first note applies!-The Soup popups can be pretty long (specially the Card soups), so not all Soups can be selected.\nThese menus can not scroll. The next version probably includes a scrolling list.-I know this tool can be greatly enhanced (like e.g. add a command menu with : delete, duplicate, edit,...), but I will only start doing this if there's enough demand.-Some other Soup tools exist (Slurp, Souper, Pour, StewPot), but I believe this one has it's own value (at least I hope).\n\nThanks to Matthew Dixon Cowles, from whom I borrowed some ideas in his 'Pour' code.\nI hereby give this code away for free, because it might give other developers some help or ideas.\nIf more people would share their code, the whole developer community could benefit from it.\nDon't worry if you doubt your code isn't clean (I'm sure mine isn't), just put it on CIS or AppleLink.\nSome standard legal issues :Beware: this code is not thoroughly tested.\nIt very probably contains serious bugs. Use it at your own risk.\nThis sample code is free. Please play with this code, use ideas from it,and incorporate it into your own projects without any restrictions.\nBut don't distribute Souped-Up modified. If you want things changed, send this info to me,so we both can make Soupep-Up a great tool.\nVers a Versa is a small company in Belgium, getting pretty involved in Newton development. We have already 2 Newton projects assigned to us, and getting along quite well, thanks to the great support for the whole Pie team.\nPlease send remarks, bug reports, suggestions, expressions of praise, and lucrative job offers to Theo Heselmans Vers a Versa Tolstraat 13B-2000 AntwerpBelgiumTel : + 32 3 238 35 70Fax : + 32 3 248 59 35AppleLink : Vers.a.Versa Compuserve : 100276,3325",
+   "chars": 2311
+  },
+  {
+   "file": "Project Data",
+   "kind": "text",
+   "text": "// © Vers a Versa\n// by Theo Heselmans\n// Date :  20 nov 1993\n\nconstant kVersion := \"v. 1.0d2\";\nconstant kTitle := \"Souped-Up\";\n\nconstant kAppSymbol := '|Souped-Up:VaV|;\nconstant kPackageName := \"Souped-Up:VaV\";\nconstant kAppObject := '[\"Souped-Up\",\"Souped-Ups\"];",
+   "chars": 263
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Project Data",
+   "size": 263,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/Souped-Up/Project Data"
+  },
+  {
+   "file": "Read me.txt",
+   "size": 2314,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/Souped-Up/Read me.txt"
+  },
+  {
+   "file": "SU.Picts",
+   "size": 0,
+   "role": "other",
+   "download": "unna/utilites/Souped-Up/SU.Picts"
+  },
+  {
+   "file": "SUAbout",
+   "size": 1724,
+   "role": "other",
+   "download": "unna/utilites/Souped-Up/SUAbout"
+  },
+  {
+   "file": "SUMain",
+   "size": 18006,
+   "role": "other",
+   "download": "unna/utilites/Souped-Up/SUMain"
+  }
+ ],
+ "notPackages": []
+}

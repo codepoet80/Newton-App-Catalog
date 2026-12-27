@@ -1,0 +1,87 @@
+{
+ "id": "development-source-nofx",
+ "docs": [
+  {
+   "file": "noFX.hqx/noFX ƒ/noFX.txt",
+   "kind": "text",
+   "text": "Copyright © 1997 Jeremy Wyld. All rights reserved.\n\n\nnoFX\n\nnoFX is a preferences panel which allows you to turn on or off the individual effect types on the MessagePad 2000 and eMate 300.  This includes the delete, poof, scroll, and view effects.  Each has its own checkbox for turning that respective effect on or off.\n\nBy turning off the delete effect, you will no longer get the crumpling of the paper with the toss into the trash.  The delete will just happen.  Turning off the scrub effect will turn off the poof that happens when you scrub a word, but you will still get the \"poof\" sound.  The scroll effects pertains to the slide effect that happens when you scroll in \"Notes\" or other such applications that use the SlideEffect routine.  Finally, view effects refers to such effects as opening and closing views.\n\n\nInstalling\n\nUse NPI or NBU to install this extension onto your Newton device.  This extension will only work on the MessagePad 2000 and the eMate 300, but will cause no harm if loaded on the MessagePad 120 or the MessagePad 130.  The package will take around 2K of user store space.\n\n\nUsing noFX\n\nTap on the \"Prefs\" icon in the Extras Drawer (usually in the \"Setup\" Folder).  Tap the \"noFX\" preferences item on the slip.\n\nTap on the checkboxes to turn on and off that respective effect.  Close the \"noFX\" slip and the \"Preferences\" application.\n\n\nRolling Your Own\n\nEffects are controlled by the value in the user configuration slot, 'noFX.  This integer is a set of bit fields where each bit affects one effect.  Currently bits 0 through 3 are used.  Other bits should remain as 0.  A bit should be set to 1 if that effect is to be off, 0 otherwise.  The breakdown of bits 0 through 3 is this:\n\nBit\tEffect\n0\t\tview effects\n1\t\tdelete effect\n2\t\tscroll effect\n3\t\tpoof effect\n\nThese constants may be of use in NTK when building your own application.\n\nconstant kNoViewEffectBit := (1 <<  0);\nconstant kNoDeleteEffectBit := (1 << 1);\nconstant kNoScrollEffectBit := (1 << 2);\nconstant kNoPoofEffectBit := (1 << 3);\nconstant kNoEffectsMask := 0x0F;\n\n\nVersion History\n\nv1.0    Public release.\n\n\nAny Ideas Or Requests?\n\nSend email to me, Jeremy Wyld, for any requests or ideas.\njeremy-wyld@postmaster.net",
+   "chars": 2216
+  },
+  {
+   "file": "noFX.hqx/noFX ƒ/noFX.pdf",
+   "kind": "pdf",
+   "text": "",
+   "download": "unpacked/5336e0563ce8/noFX.pdf",
+   "chars": 2244,
+   "preview": "Copyright © 1997 Jeremy Wyld. All rights reserved.\n\nnoFX\nnoFX is a preferences panel which allows you to turn on or off the individual effect types on the\nMessagePad 2000 and eMate 300. This includes the delete, poof, scroll, and view effects. Each\nhas its own checkbox for turning that respective effect on or off.\nBy turning off the delete effect, you will no longer get the crumpling of the paper with the toss into\nthe trash. The delete will just happen. Turning off the scrub effect will turn off the poof that\nhappens when you scrub a word, but you will still get the “poof” sound. The scroll e"
+  },
+  {
+   "file": "noFX.hqx/noFX ƒ/Install:Remove.f",
+   "kind": "source",
+   "text": "/* For best viewing pleasure set the font to: Courier 10pt with 3 space tabs */\n\n\nOpenResFile(HOME & kAppName & \".rsrc\");\n\nSetPartFrameSlot('text, kAppName);\n//SetPartFrameSlot('icon, GetPictAsBits(\"Extras Icon\", NIL));\n\nCloseResFile();\n\n\nInstallScript := func(partFrame, removeFrame) begin\n\n\tRegPrefs(EnsureInternal(kAppSymbol), GetLayout(\"PrefsPanel.t\"));\n\nend;\n\n\nRemoveScript := func(removeFrame) begin\n\n\tUnRegPrefs(kAppSymbol);\n\nend;",
+   "chars": 437
+  },
+  {
+   "file": "noFX.hqx/noFX ƒ/Localization.f",
+   "kind": "source",
+   "text": "/* For best viewing pleasure set the font to: Courier 10pt with 3 space tabs */\n\n\nSetLocalizationFrame({});\n\n\nDefConst('kNoScrubStr, LocObj(\"Turn off scrub effects\", 'strings.noScrub));\nDefConst('kNoDeleteStr, LocObj(\"Turn off delete effects\", 'strings.noDelete));\nDefConst('kNoScrollStr, LocObj(\"Turn off scroll effects\", 'strings.noScroll));\nDefConst('kNoViewStr, LocObj(\"Turn off view effects\", 'strings.noView));",
+   "chars": 416
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "noFX.hqx",
+   "size": 18381,
+   "role": "archive",
+   "download": "unna/development/source/NoFX/noFX.hqx"
+  },
+  {
+   "file": "noFX.hqx/noFX ƒ/Localization.f",
+   "size": 417,
+   "role": "document",
+   "kind": "source"
+  },
+  {
+   "file": "noFX.hqx/noFX ƒ/noFX.pkg",
+   "size": 3588,
+   "role": "package",
+   "download": "unpacked/8725be7ffd9e/noFX.pkg"
+  },
+  {
+   "file": "noFX.hqx/noFX ƒ/noFX",
+   "size": 974,
+   "role": "other"
+  },
+  {
+   "file": "noFX.hqx/noFX ƒ/noFX.rsrc",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "noFX.hqx/noFX ƒ/noFX.pdf",
+   "size": 5104,
+   "download": "unpacked/5336e0563ce8/noFX.pdf",
+   "role": "document",
+   "kind": "pdf"
+  },
+  {
+   "file": "noFX.hqx/noFX ƒ/Install:Remove.f",
+   "size": 438,
+   "role": "document",
+   "kind": "source"
+  },
+  {
+   "file": "noFX.hqx/noFX ƒ/PrefsPanel.t",
+   "size": 14264,
+   "role": "other"
+  },
+  {
+   "file": "noFX.hqx/noFX ƒ/noFX.txt",
+   "size": 2217,
+   "role": "document",
+   "kind": "text"
+  }
+ ],
+ "notPackages": []
+}

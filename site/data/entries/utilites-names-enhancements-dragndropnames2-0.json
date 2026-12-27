@@ -1,0 +1,28 @@
+{
+ "id": "utilites-names-enhancements-dragndropnames2-0",
+ "docs": [
+  {
+   "file": "README.TXT",
+   "kind": "text",
+   "text": "=========================================================================\nDragNDrop Names v2.0 Read Me\n\nFoundation Systems and Adam Tow\nLast Update: June 7, 1998\n\nCopyright (c) 1997-1998. Foundation Systems. All Rights Reserved.\n=========================================================================\n\nAcknowledgements\n=========================================================================\nJeff Piazza (piazza@pobox.com) rewrote the parser for version 2.0.\n\n\nWhat is DragNDrop Names\n=========================================================================\nDragNDrop Names is an enhancement to the Names application that\nmakes adding new names easier. Just drag text onto the Names\nwindow to instantly add new names to your Names soup!\n\n\nWhat's new in DragNDrop Names 2.0?\n=========================================================================\no Significantly enhanced parser.\n\n\nWhat's new in DragNDrop Names 1.2?\n=========================================================================\no When DragNDrop Names creates a new card, it displays the card\n  for further editing.\n\n\nWhat's new in DragNDrop Names 1.1?\n=========================================================================\no If you prefix the first line with \"Co:\", DragNDrop Names will\n  create a company card instead of the usual person card.\n\n\nSystem Requirements\n=========================================================================\nAny Newton running Newt OS 2.x and 7K of storage space.\n\n\nInstallation\n=========================================================================\nInstallation is simple. Install AlarmClock using Newton Backup Utility(tm)\nor any other package downloading utilities.\n\n\nUsage\n=========================================================================\nTo add new names via DragNDrop Names into the Names soup, you simply drag\ntext onto the Names application. The text must be of the following\nformat:\n\nDragNDrop Names syntax is:\n\n        [<Name>]                \\  Note 1\n        [<Company>]             /\n        [<telephone> | <email>]*\n        [<street1>]             \\\n        [<street2>]             |\n        [<city>]                 > Note 2\n        [<state> <zipcode>]     |\n        [<country>]             /\n        [<telephone> | <email>]*\n\nNote 1: Either a name, company, or both may be specified\n\nNote 2: Elements of an address may be combined onto the same line, and\nseparated by commas.  E.g. \"Newton, MA 02165\" has <city> and <state> <zipcode>\nelements.\n\nA <Name> is tested for the more common honorifics: Mr., Ms., Miss, Mrs.,\nDr., Rev.\n\nAny line that begins with \"Co:\" is considered to be a <Company>.\nAdditionally, any line that ends with \"Inc.\", \"Co.\", or \"Ltd.\" will be\nconsidered a <Company>.\n\nAny line with an \"at-sign\" (\"@\") is identified as an email address.\n\nA telephone number may be prefixed by \"h\", \"w\", \"home\", \"work\", \"fax\", or\n\"car\", with an optional colon, to identify the number in the new card.\n\nAny other lines that aren't identified as something else are collected\ntogether and added as a note to the new card.\n\nAfter dragging text onto Names, DragNDrop Names will automatically create\na new name to add into your Names soup!\n\n\nPricing and Availability\n=========================================================================\nDragNDrop Names is FREE\n\nYou can always find the latest version of DragNDrop Names at Foundation System's\nwebsite:\n\n\thttp://www.tow.com/index.html\n\n\nContacting us\n=========================================================================\nFoundation Systems is committed to creating synergy within the\nNewton community. Its products are dedicated to those who become\nsuccessful by helping other people become successful.\n\nIf you have any questions and comments regarding DragNDrop Names, or any\nother product by Foundation Systems, please contact us at:\n\n\tInternet:\tsupport@tow.com\n\n\tWWW:\t\thttp://www.tow.com/\n\n\tMail:\t\tFoundation Systems\n\t\t\t\tPO Box 2330\n\t\t\t\tStanford, CA 94309-2330\n\t\t\t\tUSA",
+   "chars": 3956
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "DNDN20.PKG",
+   "size": 9696,
+   "role": "package",
+   "download": "unna/utilites/names_enhancements/DragNDropNames2.0/DNDN20.PKG"
+  },
+  {
+   "file": "README.TXT",
+   "size": 3965,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/names_enhancements/DragNDropNames2.0/README.TXT"
+  }
+ ],
+ "notPackages": []
+}

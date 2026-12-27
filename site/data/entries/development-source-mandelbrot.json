@@ -1,0 +1,133 @@
+{
+ "id": "development-source-mandelbrot",
+ "docs": [
+  {
+   "file": "Mandelbrot_NCT.sit/Mandelbrot_NCT/Mandelbrot/Final/Mandelbrot/no need to Read Me",
+   "kind": "text",
+   "text": "Mandelbrot\n\n\nTap and drag to zoom in on an area.\nThis program is not as precise as Fractor so you can't zoom in as far (but it is faster).\nPress the Reset button to zoom out to the starting mandelbrot.\n\n\nJolon Faichney\n\nj.faichney@gu.edu.au",
+   "chars": 240
+  },
+  {
+   "file": "Mandelbrot_NCT.sit/Mandelbrot_NCT/Mandelbrot/FilesInBuild",
+   "kind": "text",
+   "text": "# NCT project created on Thursday, 12 February 1998 7:53:20 AM\n#     by Newton C++ Tools\n#NTKCodeModule\n\nLocalFunctionSetFile=\"Mandelbrot.exp\"\n\nLocalLinkOptions=\"-debug\"\n\nLocalARMCppOptions=\"-W -gf \"\n\n# add more lines like those below for other include directories needed by your project source files.\n-i  \"{NCT_Includes}\"\n-ic \"{NCT_Includes}CLibrary\"\n-ic \"{NCT_Includes}Frames\"\n-ic \"{NCT_Includes}Utilities\"\n\n-srcdirs ':'\n\n# add lines here with the names of your source files\n# ARMCpp  \t\twill compile files named with the suffix .cp\n# ARMCpp -ansic   will compile files named with the suffix .c\n# ARMAsm \t\t\twill compile files named with the suffix .a\n\nMandelbrot.cp\n\n\"{Objects-dir}Mandelbrot.exp.o\"\n\"{NCT_Libraries}NewtonInterfaceLib.o\"\n\nMakefile",
+   "chars": 747
+  },
+  {
+   "file": "Mandelbrot_NCT.sit/Mandelbrot_NCT/Mandelbrot/Makefile",
+   "kind": "text",
+   "text": "# This makefile was produced at 7:57:18 AM on Thu, 12 Feb 1998\n# by (PPC) MakeMake 2.0d48 (3/12/1996) by Rick Holzgrafe, scott douglass, Jeff Holcomb.\n\n\nMAKEFILE     = Makefile\nObjects-dir  = :{NCT-ObjectOut}:\nLIB          = {NCT-lib} {NCT-lib-options} {LocalLibOptions}\nLINK         = {NCT-link}\nLINKOPTS     = {NCT-link-options} -rel {LocalLinkOptions}\nAsm          = {NCT-asm} {NCT-asm-options} {LocalAsmOptions}\nCFront       = {NCT-cfront} {NCT-cfront-options} {LocalCFrontOptions}\nCFrontC      = {NCT-cfront-c} {NCT-cfront-c-options} {LocalCfrontCOptions}\nC            = {NCT-ARMc} {NCT-ARMc-options}\nARMCPlus     = {NCT-ARMCpp} {NCT-ARMCpp-options} {LocalARMCppOptions}\nPram         = {NCT-pram} {NCT-pram-options} {LocalPRAMOptions}\nSETFILE      = {NCT-setfile-cmd}\nSETFILEOPTS  =  -a C\nLocalFunctionSetFile = Mandelbrot.exp\nLocalLinkOptions = -debug\nLocalARMCppOptions = -W -gf\nCOUNT        = Count\nCOUNTOPTS    =\nCTAGS        = CTags\nCTAGSOPTS    = -local -update\nDELETE       = Delete\nDELETEOPTS   = -i\nFILES        = Files\nFILESOPTS    = -l\nLIBOPTS      =\nPRINT        = Print\nPRINTOPTS    =\nREZ          = Rez\n\n\n\"{Objects-dir}\"\tƒ :\n\nTARGETS = \"{Objects-dir}Mandelbrot.ntkc\"\n\nOBJS = \"{Objects-dir}Mandelbrot.cp.o\"\n\nLIBS = \"{Objects-dir}Mandelbrot.exp.o\" \"{NCT_Libraries}NewtonInterfaceLib.o\"\n\nEXDEPS = Makefile\n\nAOptions = -i \"{NCT_Includes}\"\n\nCOptions = -i \"{NCT_Includes}\" -i \"{NCT_Includes}CLibrary\" ∂\n\t-i \"{NCT_Includes}Frames\" -i \"{NCT_Includes}Utilities\" ∂\n\t{NCT_DebugSwitch} {LocalCOptions}\n\nPOptions = -i \"{NCT_Includes}\"\n\nROptions = -i \"{NCT_Includes}\" -a\n\n\"{Objects-dir}Mandelbrot.ntkc\"\tƒƒ {OBJS} {LIBS} {EXDEPS}\n\t{LINK} {LINKOPTS} -o {Targ} {OBJS} {LIBS}\n\tRename -y {Targ} \"{Objects-dir}Mandelbrot.sym\"\n\t{NCT-AIFtoNTK} {LocalAIFtoNTKOptions} -via \"{LocalFunctionSetFile}\" -o  {Targ} \"{Objects-dir}Mandelbrot.sym\"\n\tRez \"{NCTTools}NCTIcons.r\" -i \"{RIncludes}\" -append -o {Targ}\n\n\"{Objects-dir}Mandelbrot.ntkc\"\tƒƒ {OBJS} {LIBS} {EXDEPS}\n\t{SETFILE} {SETFILEOPTS} {Targ}\n\n\nclean\tƒ\n\t{DELETE} {DELETEOPTS} {OBJS}\n\nclobber\tƒ clean\n\t{DELETE} {DELETEOPTS} {TARGETS}\n\nfiles\tƒ\n\t{FILES} {FILESOPTS} {TARGETS} {MAKEFILE} \"{NCTTools}NCTBuildMakefile.Post\" ∂\n\t\t{OBJS}\n\nprint\tƒ\n\t{PRINT} {PRINTOPTS} {MAKEFILE} \"{NCTTools}NCTBuildMakefile.Post\"\n\ntags\tƒ\n\t{CTAGS} {CTAGSOPTS} {NewerDeps} -i \"{NCT_Includes}\" ∂\n\t\t-i \"{NCT_Includes}CLibrary\" -i \"{NCT_Includes}Frames\" ∂\n\t\t-i \"{NCT_Includes}Utilities\"\n\n\n\"{Objects-dir}Mandelbrot.cp.o\" ƒ ∂\n\t\tMandelbrot.cp \"{NCT_Includes}Frames:objects.h\" \"{NCT_Includes}Newton.h\" ∂\n\t\t\"{NCT_Includes}CLibrary:stdlib.h\" \"{NCT_Includes}CLibrary:string.h\" ∂\n\t\t\"{NCT_Includes}CLibrary:stddef.h\" \"{NCT_Includes}NewtonTypes.h\" ∂\n\t\t\"{NCT_Includes}NewtonWidgets.h\" \"{NCT_Includes}NewtonMemory.h\" ∂\n\t\t\"{NCT_Includes}NewtonExceptions.h\" \"{NCT_Includes}NewtonDebug.h\" ∂\n\t\t\"{NCT_Includes}CLibrary:stdio.h\" \"{NCT_Includes}NewtonErrors.h\"\n\n\nMakefile \tƒ\tFilesInBuild\n\tAlert \"Sorry, you need to re-build your Makefile because the “FilesInBuild” has been changed.∂nPlease select the “Build Project Makefile” menu item.\" ; Exit 2\n\n\n.cp.o\t\tƒ\t\t.cp\n\t{ARMCPlus}\t{depDir}{Default}.cp {COptions} -o {targDir}{Default}.cp.o\n\n.c.o\t    ƒ\t\t.c\n\t{C} {depDir}{Default}.c -o {targDir}{Default}.c.o {COptions}\n\n.exp.o\t\tƒ\t\t.exp\n\t\"{NCTTools}\"NCTBuildMain  {depDir}{Default}.exp \"{{CPlusScratch}}\"{Default}.exp.a\n\t{Asm}\t\"{{CplusScratch}}\"{Default}.exp.a -o {targDir}{Default}.exp.o ; Delete -i \"{{CPlusScratch}}\"{Default}.exp.a\n\n.a.o\t\tƒ\t\t.a\n\t{Asm}\t{depDir}{Default}.a  -o {targDir}{Default}.a.o {AOptions}\n\n.pf.part \tƒ\t\t.pf\n\t{Pram}\t{depDir}{Default}.pf -o {targDir}{Default}.pf.part",
+   "chars": 3577
+  },
+  {
+   "file": "Mandelbrot_NCT.sit/Mandelbrot_NCT/Mandelbrot/Makeout",
+   "kind": "text",
+   "text": "{NCT-ARMCpp} {NCT-ARMCpp-options} -W -gf\t:Mandelbrot.cp -i \"{NCT_Includes}\" -i \"{NCT_Includes}CLibrary\" -i \"{NCT_Includes}Frames\" -i \"{NCT_Includes}Utilities\" {NCT_DebugSwitch} {LocalCOptions} -o :Objects:Mandelbrot.cp.o\n{NCT-link} {NCT-link-options} -rel -debug -o :Objects:Mandelbrot.ntkc \":{NCT-ObjectOut}:Mandelbrot.cp.o\" \":{NCT-ObjectOut}:Mandelbrot.exp.o\" \"{NCT_Libraries}NewtonInterfaceLib.o\"\nRename -y :Objects:Mandelbrot.ntkc \":{NCT-ObjectOut}:Mandelbrot.sym\"\n{NCT-AIFtoNTK} {LocalAIFtoNTKOptions} -via \"Mandelbrot.exp\" -o  :Objects:Mandelbrot.ntkc \":{NCT-ObjectOut}:Mandelbrot.sym\"\nRez \"{NCTTools}NCTIcons.r\" -i \"{RIncludes}\" -append -o :Objects:Mandelbrot.ntkc\n{NCT-setfile-cmd} -a C :Objects:Mandelbrot.ntkc",
+   "chars": 719
+  },
+  {
+   "file": "Mandelbrot_NCT.sit/Mandelbrot_NCT/Mandelbrot/Mandelbrot.exp",
+   "kind": "text",
+   "text": "Mandelbrot\n; replace the name above with the name of your code module\n; This name will be used in NewtonScript to call your C functions.\n;    e.g. “ Call myModuleName.aFunction(...) ”\n; Below, add one line per function naming each of your NewtonScript interface functions.\nDrawMandelbrot",
+   "chars": 287
+  },
+  {
+   "file": "Mandelbrot_NCT.sit/Mandelbrot_NCT/Mandelbrot/Mandelbrot.cp",
+   "kind": "source",
+   "text": "#include \"NewtonScript.h\"\n\n#include \"fp.h\"\n\n\n/*#define INTPART (x, something)  (x) >> (something)\n\n#define FLOATPART (x, PRECISION)  (x) & 0x00FF\n\n#define MULTIPLY(x , y, PRECISION) \t((INTPART((x), (PRECISION)) * INTPART((y), (PRECISION))) << (PRECISION)) + \\\n\t\t\t\t\t\t\t\t\t((INTPART((x), (PRECISION)) * FLOATPART((y), (PRECISION))) + \\\n\t\t\t\t\t\t\t\t\t((INTPART((y), (PRECISION)) * FLOATPART((x), (PRECISION))) + \\\n\t\t\t\t\t\t\t\t\t(((FLOATPART((x), (PRECISION)) * FLOATPART((y), (PRECISION))) >> (PRECISION))*/\ninline long INTPART (long x, long precision)\n{\n\treturn x >> precision;\n}\n\ninline long FLOATPART (long x, long precision)\n{\n\treturn x & 0x0000FFFF;\n}\n\n\ninline long MULTIPLY (long x, long y, long precision)\n{\n\tlong xi = (x >> precision);\n\tlong xf = x & 0x0000FFFF;\n\tlong yi = (y >> precision);\n\tlong yf = y & 0x0000FFFF;\n\n\treturn ((xi * yi) << precision) + (xi * yf) + (xf * yi) + (((xf * yf) >> precision) & 0x0000FFFF);\n}\n\ninline long SQUARE(long x, long precision)\n{\n\tlong xi = (x >> precision);\n\tlong xf = x & 0x0000FFFF;\n\n\treturn ((xi * xi) << precision) + 2 * (xi * xf) + (((xf * xf) >> precision) & 0x0000FFFF);\n\n}\n\n\n/*\ninline long MULTIPLY (long x, long y, long precision)\n{\n\tlong xi = x >> 16;\n\tlong xf = x & 0x0000FFFF;\n\tlong yi = y >> 16;\n\tlong yf = y & 0x0000FFFF;\n\tlong delta = precision - 16;\n\n\treturn ((xi * yi) << 16 - delta) + ((xi * yf)>>delta) + ((xf * yi)>>delta) + (((xf * yf) >> precision) & 0x0000FFFF);\n}\n\ninline long SQUARE(long x, long precision)\n{\n\tlong xi = x >> precision;\n\tlong xf = x & 0x0000FFFF;\n\tlong delta = precision - 16;\n\n\treturn ((xi * xi) << 16 - delta) + 2 * ((xi * xf)>>delta) + (((xf * xf) >> precision) & 0x0000FFFF);\n\n}\n*/\n\n/*inline long MULTIPLY (long x, long y, long precision)\n{\n\tlong xi = x >> precision;\n\tlong xf = x & 0x00FFFFFF;\n\tlong yi = y >> precision;\n\tlong yf = y & 0x00FFFFFF;\n\n\tlong xfl = xf >> 16;\n\tlong xfh = xf & 0x0000FFFF;\n\tlong yfl = yf >> 16;\n\tlong yfh = yf & 0x0000FFFF;\n\n\tlong xfyf = ((xfl * yfl) << 16) + (xfl * yfh) + (xfh * yfl) + (((xfh * xfh) >> 16) & 0x0000FFFF);\n\n\treturn ((xi * yi) << precision) + (xi * yf) + (xf * yi) + (((xf * yf) >> precision) & 0x00FFFFFF);\n}\n\ninline long SQUARE(long x, long precision)\n{\n\tlong xi = x >> precision;\n\tlong xf = x & 0x00FFFFFF;\n\n\treturn ((xi * xi) << precision) + 2 * (xi * xf) + (((xf * xf) >> precision) & 0x00FFFFFF);\n\n}*/\n\nextern \"C\"\nRef DrawMandelbrot (RefArg receiver, RefArg shapeInfoIn, RefArg rMaxIn, RefArg rMinIn, RefArg iMaxIn, RefArg iMinIn)\n{\n\t// Get the view's bounds\n\tRefVar bounds = GetFrameSlot(shapeInfoIn, SYM(bounds));\n\tlong left = RefToInt(GetFrameSlot(bounds, SYM(left)));\n\tlong right = RefToInt(GetFrameSlot(bounds, SYM(right)));\n\tlong top = RefToInt(GetFrameSlot(bounds, SYM(top)));\n\tlong bottom = RefToInt(GetFrameSlot(bounds, SYM(bottom)));\n\n\tlong xSize = right - left;\n\tlong ySize = bottom - top;\n\n\n\t// Get the minimum and maximum values to display\n\tdouble rMax, rMin, iMax, iMin;\n\n\t// grab the data out of the binary object\n\tWITH_LOCKED_BINARY(rMaxIn, rMaxPtr) {\n\t\trMax = *(double*)rMaxPtr;\n\t} END_WITH_LOCKED_BINARY(rMaxIn);\n\n\t// grab the data out of the binary object\n\tWITH_LOCKED_BINARY(rMinIn, rMinPtr) {\n\t\trMin = *(double*)rMinPtr;\n\t} END_WITH_LOCKED_BINARY(rMinIn);\n\n\t// grab the data out of the binary object\n\tWITH_LOCKED_BINARY(iMaxIn, iMaxPtr) {\n\t\tiMax = *(double*)iMaxPtr;\n\t} END_WITH_LOCKED_BINARY(iMaxIn);\n\n\t// grab the data out of the binary object\n\tWITH_LOCKED_BINARY(iMinIn, iMinPtr) {\n\t\tiMin = *(double*)iMinPtr;\n\t} END_WITH_LOCKED_BINARY(iMinIn);\n\n\n\tRefVar bits = GetFrameSlot(shapeInfoIn, SYM(bits));\n\tlong scanOffset = RefToInt(GetFrameSlot(shapeInfoIn, SYM(scanOffset)));\n\tlong rowBytes = RefToInt(GetFrameSlot(shapeInfoIn, SYM(rowBytes)));\n\n\t// grab the data out of the binary object\n\tWITH_LOCKED_BINARY(bits, bitsPtr)\n\t{\n\t\tchar *screenData = (char*)bitsPtr;\n\n\t\tlong iterMax = 100;\n\t\tlong i;\n\n\t\tlong numColors = 16;\n\n\t\tlong precision = 13;\n\t\t//long precision = 16;\n\t\t//long precision = 24;\n\t\tlong multiplier = (long)(pow(2, precision));\n\n\n\t\tlong zRealInterval = ((rMax - rMin)/(xSize)) * multiplier; // shift left precision bits\n\t\tlong zImageInterval = ((iMax - iMin)/(ySize)) * multiplier; // shift left precision bits\n\t\tlong zRealIncrementor = rMin * multiplier; // shift left precision bits\n\t\tlong zImageIncrementor;\n\t\tlong zReal, zImage, cMReal, cMImage, zRSquared, zISquared;\n\t\tlong zIMinInt = iMin * multiplier; // shift left precision bits\n\t\tlong xIncrementor = 0;\n\t\tlong yIncrementor = 0;\n\t\tlong threshold = 4 *multiplier; // shift left precision bits\n\n\t\tlong x, y;\n\n\t\tlong offSet;\n\n\n\t\tfor (x = 0; x < xSize; x++)\n\t\t{\n\t\t\tzImageIncrementor = zIMinInt;\n\t\t\tyIncrementor = 0;\n\t\t\tfor (y = 0; y < ySize; y++)\n\t\t\t{\n\t\t\t\tzReal = 0;\n\t\t\t\tzImage = 0;\n\t\t\t\tcMReal = zRealIncrementor;\n\t\t\t\tcMImage = zImageIncrementor;\n\n\n\t\t\t\tzRSquared = ((zReal*zReal) >> precision); // shift right precision bits\n\t\t\t\tzISquared = ((zImage*zImage) >> precision); // shift right precision bits\n\t\t\t\ti = 1;\n\t\t\t\twhile (i <= iterMax)\n\t\t\t\t{\n\t\t\t\t\tzImage = 2 * (((zReal * zImage)>>precision)) + cMImage; // shift right precision bits\n\t\t\t\t\tzReal = zRSquared - zISquared + cMReal;\n\t\t\t\t\tzRSquared = ((zReal*zReal) >> precision); // shift right precision bits\n\t\t\t\t\tzISquared = ((zImage*zImage) >> precision); // shift right precision bits\n\t\t\t\t\tif (zRSquared + zISquared > threshold)\n\t\t\t\t\t{\n\t\t\t\t\t\tbreak;\n\t\t\t\t\t}\n\t\t\t\t\ti++;\n\t\t\t\t}\n\n\n\t\t\t\t/*\n\t\t\t\tzRSquared = SQUARE(zReal, precision); // shift right precision bits\n\t\t\t\tzISquared = SQUARE(zImage, precision); // shift right precision bits\n\t\t\t\ti = 1;\n\t\t\t\twhile (i <= iterMax)\n\t\t\t\t{\n\t\t\t\t\tzImage = 2 * (MULTIPLY(zReal, zImage, precision)) + cMImage; // shift right precision bits\n\t\t\t\t\tzReal = zRSquared - zISquared + cMReal;\n\t\t\t\t\tzRSquared = SQUARE(zReal, precision); // shift right precision bits\n\t\t\t\t\tzISquared = SQUARE(zImage, precision); // shift right precision bits\n\t\t\t\t\tif (zRSquared + zISquared > threshold)\n\t\t\t\t\t{\n\t\t\t\t\t\tbreak;\n\t\t\t\t\t}\n\t\t\t\t\ti++;\n\t\t\t\t}\n\t\t\t\t*/\n\n\t\t\t\t//MandelbrotArray[yIncrementor + xIncrementor] = numColors - (i mod numColors) - 1;\n\t\t\t\ti = numColors - (i % numColors) - 1;\n\t\t\t\toffSet = scanOffset + yIncrementor + (x/2);\n\t\t\t\tif (x % 2 == 0)\n\t\t\t\t{\n\t\t\t\t\t// even\n\t\t\t\t\t// must shift to the left\n\t\t\t\t\t// do not OR, this is so that we can clear any previous data that was there\n\t\t\t\t\tscreenData[offSet] = (char)(i << 4);\n\t\t\t\t\t//NSCallGlobalFn(SYM(Print), MakeString(\"even\"));\n\t\t\t\t}\n\t\t\t\telse\n\t\t\t\t{\n\t\t\t\t\t// odd\n\t\t\t\t\tscreenData[offSet] |= (char)(i);\n\t\t\t\t\t//NSCallGlobalFn(SYM(Print), MakeString(\"odd\"));\n\t\t\t\t}\n\n\t\t\t\tzImageIncrementor += zImageInterval;\n\t\t\t\tyIncrementor += rowBytes;\n\t\t\t}\n\t\t\tzRealIncrementor += zRealInterval;\n\t\t\txIncrementor++;\n\n\t\t}\n\n\t}\n\tEND_WITH_LOCKED_BINARY(bits);\t// release screenData\n\n\treturn NILREF;\n}",
+   "chars": 6691
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Mandelbrot_NCT.sit",
+   "size": 45027,
+   "role": "archive",
+   "download": "unna/development/source/Mandelbrot/Mandelbrot_NCT.sit"
+  },
+  {
+   "file": "Mandelbrot_NCT.sit/Mandelbrot_NCT/Mandelbrot/Mandelbrot.RSRC",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "Mandelbrot_NCT.sit/Mandelbrot_NCT/Mandelbrot/Mandelbrot.cp",
+   "size": 6758,
+   "role": "document",
+   "kind": "source"
+  },
+  {
+   "file": "Mandelbrot_NCT.sit/Mandelbrot_NCT/Mandelbrot/Makefile",
+   "size": 3593,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Mandelbrot_NCT.sit/Mandelbrot_NCT/Mandelbrot/PICTs.rsrc",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "Mandelbrot_NCT.sit/Mandelbrot_NCT/Mandelbrot/Mandelbrot.t",
+   "size": 16305,
+   "role": "other"
+  },
+  {
+   "file": "Mandelbrot_NCT.sit/Mandelbrot_NCT/Mandelbrot/Mandelbrot.µ",
+   "size": 954,
+   "role": "other"
+  },
+  {
+   "file": "Mandelbrot_NCT.sit/Mandelbrot_NCT/Mandelbrot/Makeout",
+   "size": 721,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Mandelbrot_NCT.sit/Mandelbrot_NCT/Mandelbrot/Mandelbrot.exp",
+   "size": 290,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Mandelbrot_NCT.sit/Mandelbrot_NCT/Mandelbrot/FilesInBuild",
+   "size": 750,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Mandelbrot_NCT.sit/Mandelbrot_NCT/Mandelbrot/Objects/Mandelbrot.sym",
+   "size": 8404,
+   "role": "other"
+  },
+  {
+   "file": "Mandelbrot_NCT.sit/Mandelbrot_NCT/Mandelbrot/Objects/Mandelbrot.cp.o",
+   "size": 12312,
+   "role": "other"
+  },
+  {
+   "file": "Mandelbrot_NCT.sit/Mandelbrot_NCT/Mandelbrot/Objects/Mandelbrot.ntkc",
+   "size": 1991,
+   "role": "other"
+  },
+  {
+   "file": "Mandelbrot_NCT.sit/Mandelbrot_NCT/Mandelbrot/Objects/Mandelbrot.exp.o",
+   "size": 308,
+   "role": "other"
+  },
+  {
+   "file": "Mandelbrot_NCT.sit/Mandelbrot_NCT/Mandelbrot/Final/Mandelbrot/no need to Read Me",
+   "size": 240,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Mandelbrot_NCT.sit/Mandelbrot_NCT/Mandelbrot/Final/Mandelbrot/Mandelbrot.pkg",
+   "size": 27620,
+   "role": "package",
+   "download": "unpacked/324b1aa0f5d4/Mandelbrot.pkg"
+  }
+ ],
+ "notPackages": []
+}

@@ -1,0 +1,28 @@
+{
+ "id": "applications-financial-discount1-01",
+ "docs": [
+  {
+   "file": "ReadMe.Discount.txt",
+   "kind": "text",
+   "text": "Discounts version 1.0\n=====================\n\nCopyright 1994, William Kearney & The Novanto Group.  All Rights Reserved.\n\nA note to fellow developers:\n\nWell, I've finally gotten a grip on auto parts.  (yeah!)  They're not all that hard\nto use once you really understand a few basic things.  Be sure to thoroughly read\nand understand Mike Engber's \"Newton Still Needs the Card\" article. It's is\nabsolutely necessary you understand EnsureInternal() for this stuff to work.\n\nYou will also need to read his \"Bit Parts\" article.  Both are in PIE Developers mag.\n\nMike, thanks for putting up with my questions!\n\n\nNow for the rest of you...\n\nHave we paid our ShareWare fees?  This one is, again, $5.  Send your fees to:\n\nBill Kearney\nThe Novanto Group\nP.O.Box 201\nLutherville, MD 21093-0201\n\n(410) 235-4574\n\nIf you don't think it's worth $5, then at least send me an e-mail message.\nMy Internet address is:  wkearney@access.digex.net\n\nIf you'd like to post this package on another electronic distribution site or on any\nform of disk libraries, you must get my permission first.  Simply e-mail me a request\nto include it BEFORE you post or include it.  It's my package and I want to know\nwhere it goes.  You may not charge for this package (unless I get piece of the action)\n\nAnd for all the rest of you leeches, I believe the words of Monty Python work well\nhere: (with a heavy French accent)  \"I fart in your general direction!\"\n\n\nWith all the ranting out of the way, here's the details...\n\nThis is a very simple discount calculator.  It allows you to enter a price and two\ndiscount percentages.  It will then show you values of the price less the calculated\npercents.  Sure, I could make it do a lot more, but this was a safe, first try.\n\nAll you need to do is enter your price in the upper right field.  Use the pen or the\nkeyboard, both will work.  Then you can enter one or both percentages.  Bear in mind\nthat these are whole numbers that will be used as percentages.  It's rather difficult\nto get the Newton to recognize a leading period, so I decided against using them.\n\nThe calculations are fully dynamic.  As you type, the sums will recalc.  If you\nscrub out a value, it will blank the sum.\n\nThat's it.\n\nIf you have any additional formula requests, be sure to get in touch with me.\n\nIf you'd like source code to this product, I'll sell it to you for $10.\n\nRegards,\n\nBill Kearney",
+   "chars": 2381
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Discount.pkg",
+   "size": 7416,
+   "role": "package",
+   "download": "unna/applications/financial/Discount1.01/Discount.pkg"
+  },
+  {
+   "file": "ReadMe.Discount.txt",
+   "size": 2389,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/financial/Discount1.01/ReadMe.Discount.txt"
+  }
+ ],
+ "notPackages": []
+}

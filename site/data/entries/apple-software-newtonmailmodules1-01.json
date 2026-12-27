@@ -1,0 +1,52 @@
+{
+ "id": "apple-software-newtonmailmodules1-01",
+ "docs": [
+  {
+   "file": "ReadMeFirst",
+   "kind": "text",
+   "text": "NewtonMail Users,\n\nOver the last several months, many of you asked us for a number of enhancements to NewtonMail.  In order to provide you with an immediate solution to your most frequent requests, we have developed a set of NewtonMail Modules which are enclosed in this folder. These modules give you an immediate upgrade path for NewtonMail which will be supported and integrated within future releases of NewtonMail.\n\nThis document gives an overview of the current functionality of these NewtonMail Modules.  The modules are an addition to the existing mail software that is built into your Newton ROM.   The Newton Connection Kit is required in order to install the modules in this folder.\n\nNEWTONMAIL EXTENSION 1.1 AND FOUR ADDITIONAL MODULES\n\nThe new NewtonMail Modules consist of one new extension and four modules.  The extension is \"NewtonMail Extension 1.1\" and the modules are “NewtonMail 1.2”, “Group Mail 1.0”, “MailMany 1.0”, and “Tymnet/MCI 1.1”.\n\nThe \"NewtonMail Extension 1.1\" is a base extension required for the new modules.  This extension should be installed in the Newton's Internal RAM.\n\nThe new enhancement modules (NewtonMail 1.2, Group Mail 1.0, MailMany 1.0, and Tymnet/MCI 1.1) can be installed on the internal RAM or on a PCMCIA card.  The modules do not appear in the Extras Drawer, nor will they take up a slot in the Extras Drawer.  The modules can be removed via the remove software function.  Since each of the optional modules can operate independently, the user has the flexibility to save space by installing only those modules that are desired.\n\nOVERVIEW OF FUNCTIONALITY:\n\nNewtonMail Extension 1.1 (Size 7.5K)\n\n     This extension, which should be installed in the Internal RAM, is required as a base for the additional modules.  It may also be installed without any additional modules, in which case it will serve to greatly reduce mail truncation problems and provide a simple \"Copy\" button to allow the user to copy basic text notes to the NotePad.\n\nNewton Mail 1.2 (Size 16K)\n\n     Newton Mail 1.2 provides additional functionality via a new action envelope within the in and out boxes.  The following are the main functions that were added:\n     -  Integrates Copy Text to Notes button for documents In/Outbox \t\t\t(including mail\n        \theader information).\n     -  Allows received items to be easily forwarded.\n     -  Allows mail messages to be readdressed while still in the Outbox.\n     -  Allows mail messages to be printed from the In/Outbox.\n     -  Allows the item's text to be faxed from the In/Outbox.\n     -  Leaves additional space to write in the reply message area.\n     -  Offers automatic save the sender's address to names file feature.\n\nGroupMail 1.0 (Size 16K)\n\n     GroupMail adds a “Group Mail” button to the routing slip.\n\n     -  Enables users to send messages to a set of people in the name card\n        \tfile that have Email addresses.\n     -  Provides selection of multiple names  by check boxes.\n     -  Offers automatic creation of mailing lists as Name Card Items.\n\nMail Many 1.0 (Size 12K)\n\n     Mail Many allows users to mail multiple NotePad items.\n\n     -  Offers a list of all the notes in your NotePad via an additional \"Mail \t\tMany\" option on\n        \tthe NotePad action envelope.\n     -  Provides selection of multiple items by check boxes, beginning with \t\tmost recently\n        \tcreated notes.\n\nTymnet/MCI 1.1 (Size 12K)\nA Newton Connection Kit is required to install the module.\n\n     Tymnet/MCI 1.1 is a Mail network script that allows users to connect to NewtonMail via Tymnet/MCI networks.\n\n     -  Offers Tymnet option as a diamond under Network choices in Mail\n        Preferences.\n     -  Changes between version 1.0 and 1.1, include a revision to the script\n        to succesfully connect in Europe as well as the US.\n\nFEEDBACK\n\nFeedback and suggestions regarding these new modules can be sent to the NewtonMail/eWorld address, MAIL.  When you first download the Modules, please send a message to this address to let us know that you have installed the modules, and so that we can easily inform you of future updates.",
+   "chars": 4109
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "GroupMail_1.0.pkg",
+   "size": 14828,
+   "role": "package",
+   "download": "unna/apple/software/NewtonMailModules1.01/GroupMail_1.0.pkg"
+  },
+  {
+   "file": "MailMany_1.0.pkg",
+   "size": 12092,
+   "role": "package",
+   "download": "unna/apple/software/NewtonMailModules1.01/MailMany_1.0.pkg"
+  },
+  {
+   "file": "NewtonMailExtension1.1.pkg",
+   "size": 7932,
+   "role": "package",
+   "download": "unna/apple/software/NewtonMailModules1.01/NewtonMailExtension1.1.pkg"
+  },
+  {
+   "file": "NewtonMail_1.2.pkg",
+   "size": 16104,
+   "role": "package",
+   "download": "unna/apple/software/NewtonMailModules1.01/NewtonMail_1.2.pkg"
+  },
+  {
+   "file": "ReadMeFirst",
+   "size": 4132,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/apple/software/NewtonMailModules1.01/ReadMeFirst"
+  },
+  {
+   "file": "Tymnet-MCI_1.1.pkg",
+   "size": 7168,
+   "role": "package",
+   "download": "unna/apple/software/NewtonMailModules1.01/Tymnet-MCI_1.1.pkg"
+  }
+ ],
+ "notPackages": []
+}

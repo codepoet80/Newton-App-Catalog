@@ -1,0 +1,28 @@
+{
+ "id": "applications-communications-netlook1-01",
+ "docs": [
+  {
+   "file": "ReadMe.txt",
+   "kind": "text",
+   "text": "Netlook 1.0.1\n\nThis release fixes a bug that occurs when you first install the application and it tried to display a nil entry.  Subsequent runs were fine, but I didn't pick it up because I never totally deinstalled the application to test it.  I have also removed the notify that was a remnant of the DTS code.  It really wasn't neccesary.  The mini chooser returns no other interesting information.\n\nThis application and its source are freeware.  You may copy and redistribute as you see fit.  The application is based on the Mini Chooser-1 Sample code from Apple's PIE DTS which was written by by Todd Courtois.  If you want a copy of the source, mail me at the addresses listed below.\n\n• Description\n\nNetlook lets you build a soup of NBP entities you can get the Newton Mini-Chooser to search for.  The entity records can be mailed,beamed,printed or faxed although none of these have yet been tested and probably fail horribly.  There are a couple of other programs that do similar things to Netlook, but I wanted the practice programming and I wanted to make it nice and easy to configure.  There is also a certain amount of use in being able to mail or beam (I hope) the records to other people.\n\n• Adding NBP Entities\n\nThey are not hard to put in.  Some you might like to add are:\n\n  Select Name,Select Plural,NBPEntity\n\n  Laserwriter,Laserwriters,=:Laserwriter@\n  AFP Server, Servers, =:AFPServer@\n  Device,all devices, =:=@\n  CiscoRouter,Routers, =:ciscoRouter@\n  SNMP AGent,Agents, =:SNMP Agent@\n  Quadra 610,610s,=:Macintosh Quadra 610@\n  Workstation,Workstations,=:Workstation@\n  Retrospect, Retrospect Clients,=:Retrospect Remote@\n\nI know it isn't pleasant entering them, but I'll try to add support for the metadata in the Connection Kit Pro, or perhaps an add defaults button somewhere.  Besides, just make sure you're the second person on the block to get it and hopefully people can just mail or beam the ones they've put in to you.\n\n• Warranty\n\nThis program should do what I’ve described in this document.  If it doesn’t, you can simply stop using it.\n\n• Fine Print\n\nCraig Richmond hereby disclaims all warranties relating to this software, whether express or implied, including without limitation any implied warranties of merchantability or fitness for a particular purpose.  Craig Richmond will not be liable for any special, incidental, consequential, indirect or similar damages due to loss of data or any other reason, even if Craig Richmond or an agent of his has been advised of the possibility of such damages.  In no event shall Craig Richmond be liable for any damages, regardless of the form of the claim.  The person using the software bears all risk as to the quality and performance of the software.\n\n• Guilty Concience Part\n\nIf you use this program more than a few times, I ask that you consider sending me a postcard or at the very least send me an email message.  It isn't compulsory, just a nice thing to do.\n\nI can currently be contacted at\n\nCraig Richmond\n195 Margaret Road\nGlen Forrest 6071\nWestern Australia\n\ncraig@ecel.uwa.edu.au\ncraig@ucc.gu.uwa.edu.au (less reliable, but probably more permenant)\n\n• Version History\n\n1.0.1\nFailed to run first time after installing, John Soltys <pg@u.washington.edu>\nPut better checking in for attempts to display nil views.\nSlight reworking of creating the initial blank entry\n\n1.0\nInitial Release\n\n• Todo\n\nAdd support for Undo\nAdd support for Find\nAdd support for IA\nMake the window draggable (Got to stop the protoInputLine dragging too)\nAdd support for Connection Kit Pro meta data format for importing of types\nConcerned about Memory Usage, must learn more about how it works\nHandle (well testing would be a start) card with new soup being inserted",
+   "chars": 3730
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "NetLook.pkg",
+   "size": 26784,
+   "role": "package",
+   "download": "unna/applications/communications/Netlook1.01/NetLook.pkg"
+  },
+  {
+   "file": "ReadMe.txt",
+   "size": 3730,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/communications/Netlook1.01/ReadMe.txt"
+  }
+ ],
+ "notPackages": []
+}

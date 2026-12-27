@@ -1,0 +1,67 @@
+{
+ "id": "apple-development-examples-samplecodemac-soundtricks4sea",
+ "docs": [
+  {
+   "file": "Sound Tricks-4.sea.hqx/Sound Tricks-4/Constants",
+   "kind": "text",
+   "text": "// copyright © 1993-1995 by Apple Computer, Inc.  All rights reserved.\n\nOpenResFile(home & \"resources\");\nDefConst('kOurSound, GetSound11(\"Droplet\"));\nCloseResFile();",
+   "shared": true,
+   "chars": 165
+  },
+  {
+   "file": "Sound Tricks-4.sea.hqx/Sound Tricks-4/SoundTricks.text",
+   "kind": "text",
+   "text": "// Text of project SoundTricks written on 11/21/95 at 8:17 PM\n// Beginning of text file Constants\n// copyright © 1993-1995 by Apple Computer, Inc.  All rights reserved.\n\nOpenResFile(home & \"resources\");\nDefConst('kOurSound, GetSound11(\"Droplet\"));\nCloseResFile();\n// End of text file Constants\n// Beginning of file SoundTricks.t\n\n// Before Script for \"mainView\"\n// copyright © 1993-1995 by Apple Computer, Inc.  All rights reserved.\n\n\nmainView :=\n    {viewBounds: {left: -12, top: 49, right: 106, bottom: 199},\n     viewSetupFormScript:\n       func()\n       begin\n\n          if not originalSound then\n          \toriginalSound := kOurSound;\n\n          if not twiceSpeedSound then\n          begin\n       \t   // Note that there are currently only two allowed rates which you\n       \t   // can import sound resources at...11 and 22 kHz\n       \t   // Anything else will not work.\n       \t   // However, you can manipulate the samplingRate to change pitch dynamically.\n\n       \t\ttwiceSpeedSound := Clone(kOurSound); // Conveniently gets the sound.\n       \t\ttwiceSpeedSound.samplingRate := twiceSpeedSound.samplingRate * 2; // Changes speed and pitch by 2\n          end;\n\n       \t/*\n       \t\t// could set up the backward sound here directly.  Or, could do it in a deferred action\n       \t\t// so that the main view was visible immediately.  However, if we do this, should provide\n       \t\t// some visible indication that there is setting up happening.\n       \t\t// Instead, look at the playBackwardSound button.  (We defer setting up until the sound is\n       \t\t// required the first time...\n\n       \t   if not backWardSound then\n       \t   \tAddDeferredAction(func(context) context:SetupBackwardsSound(), [self]);\n\n       \t*/\n       end,\n     originalSound: nil,\n     twiceSpeedSound: nil,\n     backwardSound: nil,\n     viewFlags: 581,\n     declareSelf: 'base,\n     viewClickScript:\n       func(unit)\n       begin\n            self:Drag(unit,nil);\n            return nil; //We haven't really handled the click\n       end,\n     viewQuitScript:\n       func()\n       begin\n       \t// it's bad form to leave large structures in RAM when\n       \t// the app is closed.  If they must be kept around, stuff\n       \t// them in a soup.  (We'll just nil them out.)\n       \tbackwardSound := nil;\n       \toriginalSound := nil;\n       \ttwiceSpeedSound := nil;\n       end,\n     SetupBackwardsSound:\n       func native ()\n       begin\n       \tlocal int singleSample, place;\n       \tlocal int i;\n\n       \tbackwardSound := DeepClone(kOurSound);\n       \t// In Newton 2.0, the best way to do this is to create the samples object\n       \t// as a Virtual Binary Object to store the data to minimize NewtonScript memory\n       \t// usage. Doing the DeepClone(...) stores it all in NewtonScript memory.\n\n\n       \tlocal int theSize := Length(backwardsound.samples) - 1; // subtract one because loop is 0-based.\n       \tlocal samples := backwardSound.samples;\n\n       \tlocal int timeCount := Ticks();  // gentlemen, start your engines!\n\n       \tplace := theSize;\n       \tfor i := 0 to (theSize div 2) do  // samples are always multiples of 4 bytes long, so div 2 is safe.\n       \tbegin\n       \t\tsingleSample := ExtractByte(samples, i);\n       \t\tStuffByte(samples, i, ExtractByte(samples, place));\n       \t\tStuffByte(samples, place, singleSample);\n       \t\tplace := place - 1;\n       \tend;\n\n       \tPrint(\"Reversing the sound samples took:\" && (Ticks() - timeCount));\n       end,\n     debug: \"mainView\",\n     _proto: @180\n    };\n\n_view000 :=\n    {text: \"Sound Tricks\",\n     viewBounds: {left: 27, top: 16, right: 94, bottom: 34},\n     _proto: @218\n    };\nAddStepForm(mainView, _view000);\n\n\nplayOriginalSoundButton :=\n    {text: \"Play Sound\",\n     viewBounds: {left: 14, top: 42, right: 106, bottom: 62},\n     buttonClickScript:\n       func()\n       begin\n          PlaySound(originalSound);\n       end,\n     debug: \"playOriginalSoundButton\",\n     _proto: @226\n    };\nAddStepForm(mainView, playOriginalSoundButton);\nStepDeclare(mainView, playOriginalSoundButton, 'playOriginalSoundButton);\n\n\nplayTwiceSpeedSoundButton :=\n    {text: \"Play Twice Speed\",\n     viewBounds: {left: 14, top: 74, right: 106, bottom: 94},\n     buttonClickScript:\n       func()\n       begin\n          PlaySound(twiceSpeedSound);\n       end,\n     debug: \"playTwiceSpeedSoundButton\",\n     _proto: @226\n    };\nAddStepForm(mainView, playTwiceSpeedSoundButton);\nStepDeclare(mainView, playTwiceSpeedSoundButton, 'playTwiceSpeedSoundButton);\n\n\nplayBackwardSoundButton :=\n    {text: \"Play Backwards\",\n     viewBounds: {left: 14, top: 106, right: 106, bottom: 126},\n     viewFlags: 515,\n     buttonClickScript:\n       func()\n       begin\n       \tif not backwardSound then\n       \tbegin\n       \t\tSetValue(self, 'text, \"Setting up...\");\n       \t\tRefreshViews();\n       \t\t:Parent():SetupBackwardsSound();\n       \t\tRemoveSlot(self, 'text);\n       \t\t:Dirty();\n       \t\tRefreshViews();\n       \tend;\n\n          PlaySound(backwardSound);\n       end,\n     debug: \"playBackwardSoundButton\",\n     _proto: @226\n    };\nAddStepForm(mainView, playBackwardSoundButton);\nStepDeclare(mainView, playBackwardSoundButton, 'playBackwardSoundButton);\n\n\nconstant |layout_SoundTricks.t| := mainView;\n// End of file SoundTricks.t",
+   "shared": true,
+   "chars": 5229
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Sound Tricks-4.sea.hqx",
+   "size": 53287,
+   "role": "archive",
+   "download": "unna/apple/development/Examples/SampleCodeMac/Sound Tricks-4.sea.hqx"
+  },
+  {
+   "file": "Sound Tricks-4.sea.hqx/Sound Tricks-4/SoundTricks.text",
+   "size": 5341,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Sound Tricks-4.sea.hqx/Sound Tricks-4/README.SoundTricks",
+   "size": 1551,
+   "role": "other"
+  },
+  {
+   "file": "Sound Tricks-4.sea.hqx/Sound Tricks-4/SoundTricks.t",
+   "size": 6944,
+   "role": "other"
+  },
+  {
+   "file": "Sound Tricks-4.sea.hqx/Sound Tricks-4/SoundTricks",
+   "size": 940,
+   "role": "other"
+  },
+  {
+   "file": "Sound Tricks-4.sea.hqx/Sound Tricks-4/Constants",
+   "size": 165,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Sound Tricks-4.sea.hqx/Sound Tricks-4/resources",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "Sound Tricks-4.sea.hqx/Sound Tricks-4/SoundTricks.pkg",
+   "size": 21160,
+   "role": "package",
+   "download": "unpacked/1f9d4f937916/SoundTricks.pkg"
+  }
+ ],
+ "notPackages": []
+}

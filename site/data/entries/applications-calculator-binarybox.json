@@ -1,0 +1,28 @@
+{
+ "id": "applications-calculator-binarybox",
+ "docs": [
+  {
+   "file": "Readme.txt",
+   "kind": "text",
+   "text": "BinaryBox  beta 1    08/03/2002\n\nThis program is an attemp to make a fast binary-decimal-hexadecimal converter for 32 bits numbers.\n\nIt only works in Landscape orientation.\n\nRight now, it only works binary->Hex->Decimal and Hex->binary->decimal, this means that there's no decimal->binary or hex conversion available.\n\nThe binary digits are divided in groups of 8 bits and 4 bits.\n\nAbove every 4 bits group, there are two smaller boxes that will raise/lower that entire group.\n\nBelow every 4 bits group, there's a Hexadecimal box showing the actual conversion for that group.\n\nThe Decimal Box shows the total value converted.\n\nThe on-screen keyboard only works for entering Hexadecimal values.  You have to tap a Hex box to place the caret on it.\n\n\nDaniel Padilla\n\ndaniel.padilla@wanadoo.es",
+   "chars": 790
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "BinaryBox.pkg",
+   "size": 52348,
+   "role": "package",
+   "download": "unna/applications/calculator/BinaryBox/BinaryBox.pkg"
+  },
+  {
+   "file": "Readme.txt",
+   "size": 794,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/calculator/BinaryBox/Readme.txt"
+  }
+ ],
+ "notPackages": []
+}

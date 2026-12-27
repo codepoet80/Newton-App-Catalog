@@ -1,0 +1,71 @@
+{
+ "id": "applications-availworks301",
+ "docs": [
+  {
+   "file": "FuncRef.txt",
+   "kind": "text",
+   "text": "",
+   "chars": 39191,
+   "textDownload": "unpacked/48b782615da4/FuncRef.txt",
+   "textSize": 39431,
+   "preview": "USING FORMULAS AND FUNCTIONS\n\nFORMULA BASICS\nFormulas and functions are among the fundamental building blocks of a spreadsheet. It is important to first understand formulas before going on to using the more complex functions, as formulas are very often combined with functions to achieve your particular desired result.\n\nFormulas always begin with an = sign followed by one or more values or cell references. If more than one cell is referenced, an operator such as + or - is used between the references to define the type of calculation to be performed. Absolute or relative cell references may be u"
+  },
+  {
+   "file": "releasenotes.txt",
+   "kind": "text",
+   "text": "AvailWorks Version 3.0.1\nRelease Notes -- June 4, 1997\n=============================\nThank you for purchasing AvailWorks 3.0.  The disk should include the following files:\n\nMacintosh Filename\t\t\tWindows Filename\tFunction\n\nAvailWks.pkg\t\t\t\tAVAILWKS.PKG\t\tApplication\nClipArt.pkg\t\t\t\t\tCLIPART.PKG\t\t\tClip Art\nClipArtS.pkg\t\t\t\tCLIPARTS.PKG\t\tSample Clip art\nFuncRef.txt\t\t\t\t\tFUNCREF.TXT\t\t\tFunction Reference\n\nNotes about Memory Use\n=====================\n\nCreating complex documents with objects and text requires significant free \"heap\" memory.  This can be particularly troublesome on Apple MessagePad\n120 units, which have only 50% of the heap memory of MessagePad 130 units.\n\nFor optimum performance, we suggest using a freezing utility to freeze all other packages while AvailWorks is in use.  Backdrop and heap \"clean-up\" packages may also be helpful.  Finally, resetting the Newton device between tasks is always a good idea when memory is low.\n\nChanges in 3.0.1\n================\n1. Fixed the Divide-By-Zero error in the spreadsheet.  Now gives a formula error notice.\n2. Fixed the Tab usage in the Label Editor.  Previously, inserting a tab character would move the cursor down to the input line.  Now it correctly inserts a tab at the cursor.\n3. Redesigned the label editor to allow for more viewable text area and a more streamlined interface.\n4. Added the alternate method for selecting \"Edit Selected Object...\".  Simply tap the comment or \"prompt\" text above the toolbar.\n5. Fixed the sizing of several items.  This improves the behavior on MP2000 devices and landscape mode use. (Primary change is in the table editor).\n6. Fixed the behavior of spreadsheet formulas for international users.  The comma character, used as a decimal separator, should now translate correctly.\n\nKnown problems\n==============\n\n1. On some printers text from the text layer may wrap earlier than on the AvailWorks page.  If this is the case but wider margins are needed, the Label tool can also be used to lay out text.\n2. The last page of text cannot be deleted. If you delete all pages, any text that was on the last page deleted will appear on the new, blank page. However, subsequent new pages will not have this problem, so the first page can be ignored.\n\nContacting PelicanWare\n======================\n\nPlease send any feature requests and report any bugs to:\n\nInternet: support@pelicanware.com\nAmerica Online: PelicanInc\nCompuServe: 70540,2422\n\nVisit our WWW page at http://www.pelicanware.com/ for information about product\nupdates, tips, etc. Or, visit our CompuServe forum: GO NEWTVEN.",
+   "chars": 2573
+  },
+  {
+   "file": "AW3Man.pdf",
+   "kind": "pdf",
+   "text": "",
+   "download": "unna/applications/AvailWorks301/AW3Man.pdf",
+   "chars": 108395,
+   "preview": "AvailWorks Manl\n\n8/6/96 4:00 PM\n\nPage 1\n\nAVAIL\n\nWORKS\n\nFOR NEWTON™\n\nTable of Contents\nSection\n\nPage\n\n1\n\nIntroduction and Installation . . . . . . . . .3\n\n2\n\nAv a i l Works Overview and Menus . . . 5\n\n3\n\nWorking with the Drawing T o o l s . .1 5\n\n4\n\nEntering Text and Labels . . . . . . . . . . . .1 7\n\n5\n\nCreating a Spreadsheet . . . . . . . . . . . . . .2 4\n\n6\n\nCharts and Graphs . . . . . . . . . . . . . . . . . . . .3 9\n\n7\n\nFile Management . . . . . . . . . . . . . . . . . . . . . . .4 6\n\n8\n\nI m p o r t / E x p o r t . . . . . . . . . . . . . . . . . . . . . . . . . . . .4 9\n\n9\n\nUsing ClipArt "
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "AW3Man.pdf",
+   "size": 1340695,
+   "download": "unna/applications/AvailWorks301/AW3Man.pdf",
+   "role": "document",
+   "kind": "pdf"
+  },
+  {
+   "file": "AvailWks.pkg",
+   "size": 692968,
+   "role": "package",
+   "download": "unna/applications/AvailWorks301/AvailWks.pkg"
+  },
+  {
+   "file": "ClipArt.pkg",
+   "size": 61092,
+   "role": "package",
+   "download": "unna/applications/AvailWorks301/ClipArt.pkg"
+  },
+  {
+   "file": "ClipArtS.pkg",
+   "size": 118344,
+   "role": "package",
+   "download": "unna/applications/AvailWorks301/ClipArtS.pkg"
+  },
+  {
+   "file": "FuncRef.txt",
+   "size": 39260,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/AvailWorks301/FuncRef.txt"
+  },
+  {
+   "file": "releasenotes.txt",
+   "size": 2585,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/AvailWorks301/releasenotes.txt"
+  }
+ ],
+ "notPackages": []
+}

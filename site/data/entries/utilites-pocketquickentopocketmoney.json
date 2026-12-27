@@ -1,0 +1,33 @@
+{
+ "id": "utilites-pocketquickentopocketmoney",
+ "docs": [
+  {
+   "file": "pquicken-pocketmoney.sit.hqx/PQ_to_PM/Readme.txt",
+   "kind": "text",
+   "text": "PocketQuicken to PocketMoney Translator\n\nAbout\n-----\n\nMAR Software (under contract from Catamount Software) is furnishing a Pocket Quicken™ to Pocket Money™ translator as a result of a large number of requests for a Pocket Quicken™data to Pocket Money data translator.\n\nThe translator will not modify your existing Pocket Quicken data so you can safely translate the data to Pocket Money and try Pocket Money with your existing Pocket Quicken data.\n\n\nRequirements\n------------\n\nPocket Quicken version 1.2\nPocket Money version 2.0f8 or newer\n\n\nUse\n---\n\n1. PocketQuicken should already be installed.\n\n2. Install these packages into your Newton:\n      PQtoPM.pkg,    - the data translator\n      PM.pkg,    - Pocket Money\n\n3. Open PQtoPM.pkg.\n\n4. Tap on \"Send PQ data to PM\" button. This will start the conversion process. If you have  a lot of data in Pocket Quicken this could take a while. When PQtoPM finishes processing proceed to step five.\n\n5. Open Pocket Money.\n\n6. If this is the first time you have opened PocketMoney then Pocket Money will start you out in the Account Prefs screen. You will need to fill in the account information from the accounts you transfered from Pocket Quicken. Close Account Prefs.\n\n7. Tap on the i button and select Prefs.\n\n8. Check the \"Reconstruct popups during Recompute Balances.\" When checked, Pocket Money will add new categories to the category popup when you run the \"Recompute Balances\" utility.\n\n9. Close the Prefs.\n\n10. Tap on the envelope button and select \"Recompute Balances.\" This will add up all of your account balances, and add new categories and payees to the popups. (You can go back into Prefs and uncheck the \"Reconstruct popups during Recompute Balances\" option.)\n\n11. You should be all set to start using Pocket Money with your old Pocket Quicken data.\n\n\nContact Information\n---------------------\n\nHardy Macia\nCatamount Software\nP.O. Box 8276\nEssex VT 05451, USA\n(802) 863-5256\n\ninternet   : hardy@catamount.com\nAOL        : HardyMacia\n\nURL : <http://www.catamount.com>\n\n\nLegal Stuff\n-----------\n\nPocket Money is a trademark of Catamount Software.\nPocket Quicken is a trademark of Intuit.\n\"PQ to PM Translator\" was written by MAR Software for Catamount Software.\n\nMAR Software, creators of Bills To Pay Pro, can be reached at:\n\nMAR Software\n1801 Shore Line Dr\nSuite 233B\nAlameda CA 94501\nemail: info@marsoftware.com\nweb: http://www.marsoftware.com",
+   "chars": 2404
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "pquicken-pocketmoney.sit.hqx",
+   "size": 13115,
+   "role": "archive",
+   "download": "unna/utilites/PocketQuickenToPocketMoney/pquicken-pocketmoney.sit.hqx"
+  },
+  {
+   "file": "pquicken-pocketmoney.sit.hqx/PQ_to_PM/PQtoPM.pkg",
+   "size": 16148,
+   "role": "package",
+   "download": "unpacked/94e33cbd60e9/PQtoPM.pkg"
+  },
+  {
+   "file": "pquicken-pocketmoney.sit.hqx/PQ_to_PM/Readme.txt",
+   "size": 2412,
+   "role": "document",
+   "kind": "text"
+  }
+ ],
+ "notPackages": []
+}

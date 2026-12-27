@@ -1,0 +1,40 @@
+{
+ "id": "drivers-ethernet-proxim",
+ "docs": [
+  {
+   "file": "readme.txt",
+   "kind": "text",
+   "text": "This driver is for the Proxim RangeLAN2 series of wireless network cards.\n\nTo use the card, you must install the special version of Newton Devices as\nwell as the proxim driver.  The ProximExtras package is an auto-remove package\nthat enables more features of the card under the card slip.",
+   "chars": 288
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "ProximExtras.pkg",
+   "size": 936,
+   "role": "package",
+   "download": "unna/drivers/ethernet/proxim/ProximExtras.pkg"
+  },
+  {
+   "file": "newton_d.pkg",
+   "size": 87524,
+   "role": "package",
+   "download": "unna/drivers/ethernet/proxim/newton_d.pkg"
+  },
+  {
+   "file": "proxim.pkg",
+   "size": 80944,
+   "role": "package",
+   "download": "unna/drivers/ethernet/proxim/proxim.pkg"
+  },
+  {
+   "file": "readme.txt",
+   "size": 288,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/drivers/ethernet/proxim/readme.txt"
+  }
+ ],
+ "notPackages": []
+}

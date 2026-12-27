@@ -1,0 +1,136 @@
+{
+ "id": "applications-database-leverage3-1",
+ "docs": [
+  {
+   "file": "LevLink/readme.txt",
+   "kind": "text",
+   "text": "Someday this will be replaced by a real manual, or at least a chapter in\nthe Leverage Reference Manual.\n\nLevLink -- a communications application for transferring data between\nMacintosh computers and Leverage, Balcones Software's database for\nNewton devices such as the Apple MessagePad.\n\nMore information on most of these procedures can be found in the\nLeverage Reference Manual.\n\nOne special note about LevLink: it does not use the file transfer tool.\nWe found a particular dataset that caused the text tool to hang (other\ncommunications apps that used the Communications Toolbox exhibited the\nsame behavior), so transfers are handled by brute force.  If Leverage\never supports protocol transfers we will no doubt return to at least\nallowing the use of the transfer tool.  In the meantime, even though the\nSession menu under Configuration includes a place for configuring the\nfile transfer tool, don't bother using it.\n\nIMPORTING INTO LEVERAGE (i.e., transferring data from a Mac to Leverage)\n------------------------\n\nData Format:\n-----------\ndata must be a tab or comma separated text file (set \"field separator\"\nin Leverage's preferences or in the import dialog if available to agree\nwith the file).  The first line must be a list of field names.\nSubsequent lines are lines of data, one for each record.  For example:\n\ncompany->contact->phone\nBalcones Software->John R. Miller->512/353-7289\nNielsen Motors->Axel Paulsen->407/555-1212\n\nwhere the sequence -> is intended to represent a tab.  Most databases or\nspreadsheets will save in tab separated format if instructed to save as\ntext, but not all will include the first line identifying the field\nnames.  Nevertheless, this line must be present.  Most databases >will<\ninclude such a line if the file is saved in \"merge\" format.  This is\nnormally comma separated, something like:\n\n\"company\",\"contact\",\"phone\"\n\"Balcones Software\",\"John R. Miller\",\"512/353-7289\"\n\"Nielsen Motors\",\"Axel Paulsen\",\"407/555-1212\"\n\nUse whichever is more convenient, however, tab separated has probably\nbeen tested more thoroughly.\n\nIn Leverage:\n----------\nChoose \"Import database\" from the action button.\nChoose the appropriate connection type (probably Serial or LocalTalk)\nTap the Connect button\n\nIf you chose LocalTalk, Leverage will look for servers (i.e., programs\n  to send data to it)\nIf you chose Serial, Leverage will indicate it is connected\n\nOn the Mac:\n----------\nStart LevLink\nCreate a session (either \"New Session\" from the File menu or \"Create\"\n  from the Session menu)\nChoose \"Configure/Connection\" from the Session menu\nSelect the appropriate connection method, AppleTalk ADSP Tool for a\nLocalTalk connection, Serial for a serial connection\n\nIf you chose ADSP:\n- you may want to change the local name.  This is what will appear in\n  the server list on the Newton.\n- Click OK when the configuration is correct\n- choose \"Lurk\" from the Session menu.  This tells LevLink to wait,\n  looking for incoming connections and making itself available as a\n  server.\n\nIf you chose Serial:\n- make the baud rate 9600 (or make it agree with the baud rate you have\n  chosen in Leverage) and make the handshaking XON/XOFF (the other stuff\n  is 8/none/1, but it will probably already be correct)\n- Click OK when the configuration is correct\n- choose \"Open\" from the Session menu.\n\nIn Leverage:\n----------\nIf you chose LocalTalk, the name you chose for \"local name\" above when\n  configuring the connection will appear in the list of servers.  Choose\n  it and tap the connect button.\nIf you chose Serial there is nothing to do in Leverage at this point.\n\nOn the Mac:\n----------\nChoose \"Send File\" from the Session menu.  Choose the file to send when\nthe standard file dialog appears.\n\nIn Leverage:\n----------\nLeverage indicates its progress as it is importing data.  If there is no\nline indicating the database name in the file Leverage will ask you to\nname the database.  It will probably also ask what types to assign to\nthe fields.  These can usually be left as string and changed later, but\nif the database is large it will save time to make the types correct\nwhen it is first imported.  When all the records have been imported (as\nindicate by the number in the status panel in the Leverage import\ndialog) simply close the import dialog.\n\n\nEXPORTING FROM LEVERAGE (i.e., transferring data from Leverage on the Newton to a Mac)\n------------------------\nAs discussed above in the import section, you can export either tab\nseparated or comma separated text.  If your target application accepts\nboth, it is probably prudent to choose tab separated.\n\nWhen exporting from Leverage you have the additional consideration of\nwhether to include supporting information (i.e., detailed field\ndefinitions as well as table, query, and view definitions).  Generally,\nif you're planning on re-importing the data back into Leverage, you\nshould probably include supporting information.  If you're exporting\ndata from Leverage for import into a desktop database, it's unlikely the\ndesktop database would understand the supporting information, so you\nprobably shouldn't include supporting information in that case.  See the\nChapter 13 and the appendix in the reference manual for more details on\nsupporting information.\n\nNotwithstanding the previous paragraph, LocalTalk export should\ncurrently only  be attempted without supporting information.\n\nIn Leverage:\n----------\nChoose \"Export database\" from the action button.\nChoose whether to include supporting information.\nChoose the appropriate connection type (probably Serial or LocalTalk)\nTap the Connect button\n\nIf you chose LocalTalk, Leverage will look for servers (i.e., programs\n  to send data to)\nIf you chose Serial, Leverage will indicate it is connected\n\nOn the Mac:\n----------\nStart LevLink\nCreate a session (either \"New Session\" from the File menu or \"Create\"\n  from the Session menu)\nChoose \"Configure/Connection\" from the Session menu\nSelect the appropriate connection method, AppleTalk ADSP Tool for a\n  LocalTalk connection, Serial for a serial connection\n\nIf you chose ADSP:\n- you may want to change the local name.  This is what will appear in\n  the server list on the Newton.\n- Click OK when the configuration is correct\n- choose \"Lurk\" from the Session menu.  This tells LevLink to wait,\n  looking for incoming connections and making itself available as a\n  server.\n\nIf you chose Serial:\n- make the baud rate 9600 (or make it agree with the baud rate you have\n  chosen in Leverage) and make the handshaking XON/XOFF (the other stuff\n  is 8/none/1, but it will probably already be correct)\n- Click OK when the configuration is correct\n- choose \"Open\" from the Session menu.\n\nIn Leverage:\n----------\nIf you chose LocalTalk, the name you chose for \"local name\" above when\n  configuring the connection will appear in the list of servers.  Choose\n  it and tap the connect button.\nIf you chose Serial there is nothing to do in Leverage at this point.\n\nOn the Mac:\n----------\nChoose \"Capture to file\" from the Session menu.  Name the file to save\nincoming data in when the standard file dialog appears.  If you name an\nexisting file and confirm that you want to replace it, the old file will\nbe erased and a new, empty file created.\n\nIn Leverage:\n----------\nThe Connect button should have changed to read Send.  Tap this button\nand Leverage will start sending exporting data.  The Send button remains\nhighlighted and Leverage indicates its progress as it is exporting.\nWhen all the records have been exported  (indicated when the Send button\nis no longer highlighted) you can switch to another database (without\nclosing the export database dialog) and send its data.  If you are\nthrough, simply close the export dialog.\n\nOn the Mac:\n----------\nChoose \"Capture to file\" from the Session menu again (menu choice should\nchange to something like \"End capture\", but it doesn't yet.)  The text\nfile you captured the data into is now ready for import by a Mac\ndatabase.",
+   "chars": 7938
+  },
+  {
+   "file": "LevLink/LevLink.sit.hqx/LevLinkƒ/Read Me",
+   "kind": "text",
+   "text": "Someday this will be replaced by a real manual, or at least a chapter in the Leverage Reference Manual.\n\nLevLink -- a communications application for transferring data between Macintosh computers and Leverage, Balcones Software's database for Newton devices such as the Apple MessagePad.\n\nMore information on most of these procedures can be found in the Leverage Reference Manual.\n\nOne special note about LevLink: it does not use the file transfer tool.  We found a particular dataset that caused the text tool to hang (other communications apps that used the Communications Toolbox exhibited the same behavior), so transfers are handled by brute force.  If Leverage ever supports protocol transfers we will no doubt return to at least allowing the use of the transfer tool.  In the meantime, even though the Session menu under Configuration includes a place for configuring the file transfer tool, don't bother using it.\n\nIMPORTING INTO LEVERAGE (i.e., transferring data from a Mac to Leverage on the Newton)\n------------------------\n\nData Format:\n-----------\ndata must be a tab or comma separated text file (set \"field separator\" in Leverage's preferences or in the import dialog if available to agree with the file).  The first line must be a list of field names.  Subsequent lines are lines of data, one for each record.  For example:\n\ncompany->contact->phone\nBalcones Software->John R. Miller->512/353-7289\nNielsen Motors->Axel Paulsen->407/555-1212\n\nwhere the sequence -> is intended to represent a tab.  Most databases or spreadsheets will save in tab separated format if instructed to save as text, but not all will include the first line identifying the field names.  Nevertheless, this line must be present.  Most databases >will< include such a line if the file is saved in \"merge\" format.  This is normally comma separated, something like:\n\n\"company\",\"contact\",\"phone\"\n\"Balcones Software\",\"John R. Miller\",\"512/353-7289\"\n\"Nielsen Motors\",\"Axel Paulsen\",\"407/555-1212\"\n\nUse whichever is more convenient, however, tab separated has probably been tested more thoroughly.\n\nIn Leverage:\n----------\nChoose \"Import database\" from the action button.\nChoose the appropriate connection type (probably Serial or LocalTalk)\nTap the Connect button\n\nIf you chose LocalTalk, Leverage will look for servers (i.e., programs to send data to it)\nIf you chose Serial, Leverage will indicate it is connected\n\nOn the Mac:\n----------\nStart LevLink\nCreate a session (either \"New Session\" from the File menu or \"Create\" from the Session menu)\nChoose \"Configure/Connection\" from the Session menu\nSelect the appropriate connection method, AppleTalk ADSP Tool for a LocalTalk connection, Serial for a serial connection\n\nIf you chose ADSP:\n- you may want to change the local name.  This is what will appear in the server list on the Newton.\n- Click OK when the configuration is correct\n- choose \"Lurk\" from the Session menu.  This tells LevLink to wait, looking for incoming connections and making itself available as a server.\n\nIf you chose Serial:\n- make the baud rate 9600 (or make it agree with the baud rate you have chosen in Leverage) and make the handshaking XON/XOFF (the other stuff is 8/none/1, but it will probably already be correct)\n- Click OK when the configuration is correct\n- choose \"Open\" from the Session menu.\n\nIn Leverage:\n----------\nIf you chose LocalTalk, the name you chose for \"local name\" above when configuring the connection will appear in the list of servers.  Choose it and tap the connect button.\nIf you chose Serial there is nothing to do in Leverage at this point.\n\nOn the Mac:\n----------\nChoose \"Send File\" from the Session menu.  Choose the file to send when the standard file dialog appears.\n\nIn Leverage:\n----------\nLeverage indicates its progress as it is importing data.  If there is no line indicating the database name in the file Leverage will ask you to name the database.  It will probably also ask what types to assign to the fields.  These can usually be left as string and changed later, but if the database is large it will save time to make the types correct when it is first imported.  When all the records have been imported (as indicate by the number in the status panel in the Leverage import dialog) simply close the import dialog.\n\n\nEXPORTING FROM LEVERAGE (i.e., transferring data from Leverage on the Newton to a Mac)\n------------------------\nAs discussed above in the import section, you can export either tab separated or comma separated text.  If your target application accepts both, it is probably prudent to choose tab separated.\n\nWhen exporting from Leverage you have the additional consideration of whether to include supporting information (i.e., detailed field definitions as well as table, query, and view definitions).  Generally, if you're planning on re-importing the data back into Leverage, you should probably include supporting information.  If you're exporting data from Leverage for import into a desktop database, it's unlikely the desktop database would understand the supporting information, so you probably shouldn't include supporting information in that case.  See the Chapter 13 and the appendix in the reference manual for more details on supporting information.\n\nNotwithstanding the previous paragraph, LocalTalk export should currently only  be attempted without supporting information.\n\nIn Leverage:\n----------\nChoose \"Export database\" from the action button.\nChoose whether to include supporting information.\nChoose the appropriate connection type (probably Serial or LocalTalk)\nTap the Connect button\n\nIf you chose LocalTalk, Leverage will look for servers (i.e., programs to send data to)\nIf you chose Serial, Leverage will indicate it is connected\n\nOn the Mac:\n----------\nStart LevLink\nCreate a session (either \"New Session\" from the File menu or \"Create\" from the Session menu)\nChoose \"Configure/Connection\" from the Session menu\nSelect the appropriate connection method, AppleTalk ADSP Tool for a LocalTalk connection, Serial for a serial connection\n\nIf you chose ADSP:\n- you may want to change the local name.  This is what will appear in the server list on the Newton.\n- Click OK when the configuration is correct\n- choose \"Lurk\" from the Session menu.  This tells LevLink to wait, looking for incoming connections and making itself available as a server.\n\nIf you chose Serial:\n- make the baud rate 9600 (or make it agree with the baud rate you have chosen in Leverage) and make the handshaking XON/XOFF (the other stuff is 8/none/1, but it will probably already be correct)\n- Click OK when the configuration is correct\n- choose \"Open\" from the Session menu.\n\nIn Leverage:\n----------\nIf you chose LocalTalk, the name you chose for \"local name\" above when configuring the connection will appear in the list of servers.  Choose it and tap the connect button.\nIf you chose Serial there is nothing to do in Leverage at this point.\n\nOn the Mac:\n----------\nChoose \"Capture to file\" from the Session menu.  Name the file to save incoming data in when the standard file dialog appears.  If you name an existing file and confirm that you want to replace it, the old file will be erased and a new, empty file created.\n\nIn Leverage:\n----------\nThe Connect button should have changed to read Send.  Tap this button and Leverage will start sending exporting data.  The Send button remains highlighted and Leverage indicates its progress as it is exporting.  When all the records have been exported  (indicated when the Send button is no longer highlighted) you can switch to another database (without closing the export database dialog) and send its data.  If you are through, simply close the export dialog.\n\nOn the Mac:\n----------\nChoose \"Capture to file\" from the Session menu again (menu choice should change to something like \"End capture\", but it doesn't yet.)  The text file you captured the data into is now ready for import by a Mac database.",
+   "chars": 7917
+  },
+  {
+   "file": "LevLink/Update.txt",
+   "kind": "text",
+   "text": "This is a small update to LevLink (the file version is 0.8.1 or 0.8.01, depending\non how you read it) that increases the size of the internal buffers it uses to\nmatch those used by Leverage.  This addresses a problem seen by some users with\nlarge numbers of fields or long field names, where the field lines created by the\nFMToLev and FMLevSync scripts could be too long for LevLink to handle.\n\nLevLink101 is another small update.  (The file version in Get Info is 1.0.1.  The\nabout box says more like 0.8.01.)  It is intended to interfere with other network\nsoftware less than previous versions when LocalTalk connections are used.",
+   "chars": 632
+  },
+  {
+   "file": "LRM-V3.1-update.pdf",
+   "kind": "pdf",
+   "text": "",
+   "download": "unna/applications/database/Leverage3.1/LRM-V3.1-update.pdf",
+   "chars": 50545,
+   "preview": "1\n.\n3\nn\no\ni\ns\nr\nVe\n\nADDENDUM\n■ Introduction\n■ Enhancements\n■ Requirements\n■ Installation\n■ Duplicate Database\n■ Serial Numbers\n■ Enhanced Queries\n■ Improved Go Slip\n■ Improved Alpha Tabs\n■ Single Record Views\n\nVersion 3.1\n\n■ Prefs Reorganized\n■ Column Alignment\n■ Print Current Record\n■ Enhanced About Slip\n■ Time Fields\n■ Assimilate\n■ Other Enhancements\n■ Bug Fixes\n■ Limitations\n\nAddendum A5-1\n\n\nIntroduction\nThis document provides information on Leverage version 3.1.\nIt is an addendum to the Leverage Reference Manual, which is\nthe primary reference for Leverage. Version 3.1 is a fairly\nsignific"
+  },
+  {
+   "file": "Tutorial-3.0.pdf",
+   "kind": "pdf",
+   "text": "",
+   "download": "unna/applications/database/Leverage3.1/Tutorial-3.0.pdf",
+   "chars": 61348,
+   "preview": "s\nt\nn\ne\nt\nCon\nLEVERAGE TUTORIAL\nUsing this Document .......... 2\nTypographical Conventions 2\nIntroduction ........................ 2\nLimitations .......................... 3\nThe Macintosh Distribution\nDiskette ......................... 4\nThe Windows Distribution\nDiskette ......................... 7\nInstalling Leverage ............. 7\nUsing Leverage ................... 7\nCreating the Tutorial Database ............................. 10\nSingle Record View .......... 11\nData Area .......................... 13\nNavigation ........................ 19\nList View ........................... 20\nRearrangin"
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "LevConnect1.0a4-3.sit.hqx",
+   "size": 384409,
+   "role": "archive",
+   "download": "unna/applications/database/Leverage3.1/LevConnect1.0a4-3.sit.hqx"
+  },
+  {
+   "file": "LRM-V3.1-update.pdf",
+   "size": 129376,
+   "download": "unna/applications/database/Leverage3.1/LRM-V3.1-update.pdf",
+   "role": "document",
+   "kind": "pdf"
+  },
+  {
+   "file": "Lev31.pkg",
+   "size": 464992,
+   "role": "package",
+   "download": "unna/applications/database/Leverage3.1/Lev31.pkg"
+  },
+  {
+   "file": "LevConnect1.0a4-3.sit.hqx/LevConnect1.0a4-3",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "Tutorial-3.0.pdf",
+   "size": 199348,
+   "download": "unna/applications/database/Leverage3.1/Tutorial-3.0.pdf",
+   "role": "document",
+   "kind": "pdf"
+  },
+  {
+   "file": "LevLink/LevLink.sit.hqx",
+   "size": 129719,
+   "role": "archive",
+   "download": "unna/applications/database/Leverage3.1/LevLink/LevLink.sit.hqx"
+  },
+  {
+   "file": "LevLink/LevLink101.sit.hqx",
+   "size": 15717,
+   "role": "archive",
+   "download": "unna/applications/database/Leverage3.1/LevLink/LevLink101.sit.hqx"
+  },
+  {
+   "file": "LevLink/LevLink.sit.hqx/LevLinkﾄ/LevLink",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "LevLink/LevLink.sit.hqx/LevLinkƒ/Read Me",
+   "size": 7917,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "LevLink/LevLink.sit.hqx/LevLinkƒ/Tools for Extensions/Serial Tool",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "LevLink/LevLink.sit.hqx/LevLinkƒ/Tools for Extensions/Text Tool",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "LevLink/LevLink.sit.hqx/LevLinkƒ/Tools for Extensions/TTY Tool",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "LevLink/LevLink.sit.hqx/LevLinkƒ/Tools for Extensions/AppleTalk ADSP Tool",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "LevLink/LevLink101.sit.hqx/LevLink",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "LevLink/Update.txt",
+   "size": 633,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/database/Leverage3.1/LevLink/Update.txt"
+  },
+  {
+   "file": "LevLink/readme.txt",
+   "size": 7942,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/database/Leverage3.1/LevLink/readme.txt"
+  }
+ ],
+ "notPackages": []
+}

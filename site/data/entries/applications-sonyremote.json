@@ -1,0 +1,140 @@
+{
+ "id": "applications-sonyremote",
+ "docs": [
+  {
+   "file": "sony-remote-src.sit/sony-remote-src/ReadMe",
+   "kind": "text",
+   "text": "README for SonyRemote 1.0.1\n\nSony Remote is © August 1994, Craig Richmond.  Portions of this code are the work of Apple PIE DTS staff and copyright accordingly.\n\nSonyRemote 1.0.0 is freeware and its source code is in the public domain.  Future versions of SonyRemote or derivitave products may not  be freeware.  The source code for SonyRemote 1.0.0 will still be public domain should this happen.  You are allowed to use the source code for SonyRemote 1.0.0 for any purpose.\n\nI would appreciate it if you would acknowledge the SonyRemote in any derivitave products you might produce.\n\nPlease report all bugs and send any postcards to:-\n\n  Craig Richmond\n  195 Margaret Road\n  Glen Forrest 6071\n  Western Australia\n\n  craig@ecel.uwa.edu.au\n\nUse this code at your own risk.  I make no guarentees that it works, is bug free or free of patent infringements.  (If you must know I suspect it is impossible to write any program without infringing one patent or another)  No warranty is implied, etc etc.\n\nFor further information regarding programming the Infra Red Remote Control features of the Newton see the document:\n\n  ftp://ftp.apple.com/pie/newton/samples/IR-Remote-Sample.sea.hqx\n\nCraig Richmond\n24 August 1994",
+   "chars": 1212
+  },
+  {
+   "file": "READ_ME.TXT",
+   "kind": "text",
+   "text": "SonyRemote 1.0.1\nCraig Richmond\ncraig@ecel.uwa.edu.au\n\nWhat is SonyRemote?\n\nThis is the first release version of SonyRemote.  SonyRemote is a Newton Compatible application that allows you to use the InfraRed transmitter on a Newton to control some Sony consumer electronics devices.\n\nThe VCR codes control a Sony Beta VCR from the reports I have received.  Most codes from the CD player, Tape Deck, Television, Amplifier and Tuner work, I think the shift is non-functional on the tuner.  I have left it in just in case it works on someone's tuner.  The volume control also appears to behave very slowly (at least for me) on the tuner.\n\nIt should remember the position on the screen and the last used remote between uses.\n\nThanks to\nTom Collins/Innovative Computer Solutions <ics@indirect.com> was kind enough to compile my source to the alpha version so that I could distribute it.\nThe many people who have responded saying how much they like it.\nThe source code for SonyRemote 1.0.1 is in the public domain. It is probably available from the uiowa archives.  Mail me if you find any bugs in it..\nYou are welcome to do further work on it and I would be very happy to see it evolve into a useful product.\n\nIf you really like it, you can send me a postcard.\n\nCraig Richmond\n195 Margaret Road\nGlen Forrest 6071\nWestern Australia\n\nThe Future\n\nI would like to see it evolve into a true Universal remote.  The scheme I envisioned using was a single application that you download to the Newton that comes with no devices installed in it.  You then install a template for a particular device.  e.g. CD player.  This template contains a layout for what to draw on the screen for the device.  Then you get the codes for you specific devices. e.g. a Sony CD player.  The Application sticks these together and builds a list of all possible remotes that can be constructed and lets you use them.\n\n\nThe Plain Text Disclaimer\n\nYou downloaded it, you loaded it onto your Newton, you ran it.  Your problem, not mine.  I am however happy to listen to bug reports.\n\nRevision History\nSonyRemote101\n-This version fixes a bug with certain buttons in SonyRemote100\n-Changed visual look slightly\n\nSonyRemote100\n-Looks like it works properly.  Fixed the known bugs with the Alpha\nversion.\n\nSonyRemoteAlpha\n-Controls most devices.  That's about all I can say about it.  I know\nthis version has bugs.\n\nShare and Enjoy,\n\nCraig Richmond\n24 August 1994",
+   "chars": 2422
+  },
+  {
+   "file": "sony-remote-src.sit/sony-remote-src/Project Data",
+   "kind": "text",
+   "text": "//--------------------------------------------------------------------------------\n// Application Data\n//--------------------------------------------------------------------------------\n\nconstant kAppSymbol   := '|SonyRmt:Flash|;\nconstant kPackageName := \"SonyRmt:Flash\";\n\n//--------------------------------------------------------------------------------\n//          Constants\n//--------------------------------------------------------------------------------\n\nconstant kCDOver10 := 0;\nconstant kCDTrack1 := 1;\nconstant kCDTrack10 := 2;\nconstant kCDTrack11 := 3;\nconstant kCDTrack12 := 4;\nconstant kCDTrack13 := 5;\nconstant kCDTrack14 := 6;\nconstant kCDTrack15 := 7;\nconstant kCDTrack16 := 8;\nconstant kCDTrack17 := 9;\nconstant kCDTrack18 :=10;\nconstant kCDTrack19 := 11;\nconstant kCDTrack2 := 12;\nconstant kCDTrack20 :=13;\nconstant kCDTrack3 := 14;\nconstant kCDTrack4 :=15;\nconstant kCDTrack5 := 16;\nconstant kCDTrack6 := 17;\nconstant kCDTrack7 := 18;\nconstant kCDTrack8 := 19;\nconstant kCDTrack9 :=20;\nconstant kCDPrev := 21;\nconstant kCDNext := 22;\nconstant kCDAutoSpace :=23;\nconstant kCDCheckProgram := 24;\nconstant kCDClearProgram :=25;\nconstant kCDContinue :=26;\nconstant kCDCustomIndex := 27;\nconstant kCDFade := 28;\nconstant kCDFastBwd := 29;\nconstant kCDFastFwd:=30;\nconstant kCDIndexBwd:= 31;\nconstant kCDIndexFwd := 32;\nconstant kCDMusicScan :=33;\nconstant kCDOpenClose :=34;\nconstant kCDPause:=35;\nconstant kCDPlay :=36;\nconstant kCDProgram := 37;\nconstant kCDRepeat1orAll := 38;\nconstant kCDRepeatAB := 39;\nconstant kCDDisc1:=40;\nconstant kCDDisc2:= 41;\nconstant kCDDisc3 := 42;\nconstant kCDDisc4 :=43;\nconstant kCDDisc5 :=44;\nconstant kCDShuffle:=45;\nconstant kCDSlowBwd :=46;\nconstant kCDSlowFwd := 47;\nconstant kCDStop := 48;\nconstant kCDTime := 49;\nconstant kCDVolumeUp:=50;\nconstant kCDVolumeDown:= 51;\n\nconstant kAmpCD := 0;\nconstant kAmpDBFB := 1;\nconstant kAmpDelayTime := 2;\nconstant kAmpDolby := 3;\nconstant kAmpHall := 4;\nconstant kAmpMuting := 5;\nconstant kAmpOff := 6;\nconstant kAmpPhono := 7;\nconstant kAmpPower := 8;\nconstant kAmpRearLvlUp := 9;\nconstant kAmpRearLvlDown := 10;\nconstant kAmpSimulated := 11;\nconstant kAmpTape := 12;\nconstant kAmpTuner := 13;\nconstant kAmpVideo1 := 14;\nconstant kAmpVideo2 := 15;\nconstant kAmpVideo3 := 16;\nconstant kAmpVideo4 := 17;\nconstant kAmpVolumeUp := 18;\nconstant kAmpVolumeDown := 19;\n\nconstant kTunerPresetDown := 0;\nconstant kTunerPresetUp := 1;\nconstant kTunerPresetShift := 2;\n\nconstant kTapeAutoPlay := 0;\nconstant kTapeFF := 1;\nconstant kTapePause := 2;\nconstant kTapePlay := 3;\nconstant kTapeRecord := 4;\nconstant kTapeRecordPause := 5;\nconstant kTapeReversePlay := 6;\nconstant kTapeReverseRecord:= 7;\nconstant kTapeRewind := 8;\nconstant kTapeStop := 9;\n\nconstant kPhonoStart := 0;\nconstant kPhonoStop := 1;\n\nconstant kTVChannel0 := 0;\nconstant kTVChannel1 := 1;\nconstant kTVChannel2 := 2;\nconstant kTVChannel3 := 3;\nconstant kTVChannel4 := 4;\nconstant kTVChannel5 := 5;\nconstant kTVChannel6 := 6;\nconstant kTVChannel7 := 7;\nconstant kTVChannel8 := 8;\nconstant kTVChannel9 := 9;\nconstant kTVBalanceL := 10;\nconstant kTVBalanceR := 11;\nconstant kTVBrightnessUp := 12;\nconstant kTVBrightnessDown := 13;\nconstant kTVChannelUp := 14;\nconstant kTVChannelDown := 15;\nconstant kTVColourUp := 16;\nconstant kTVColourDown := 17;\nconstant kTVEnter := 18;\nconstant kTVHueUp := 19;\nconstant kTVHueDown := 20;\nconstant kTVInputAV := 21;\nconstant kTVInputDigital := 22;\nconstant kTVInputLineA := 23;\nconstant kTVInputLineB := 24;\nconstant kTVInputVTR := 25;\nconstant kTVmute := 26;\nconstant kTVNormalValues := 27;\nconstant kTVPictureUp := 28;\nconstant kTVPictureDown := 29;\nconstant kTVPowerToggle := 30;\nconstant kTVPowerOff := 31;\nconstant kTVPowerOn := 32;\nconstant kTVSharpnessUp := 33;\nconstant kTVSharpnessDown := 34;\nconstant kTVTVorVideo := 35;\nconstant kTVVolumeUp := 36;\nconstant kTVVolumeDown := 37;\n\nconstant kVTRAnt := 0;\nconstant kVTRChannelUp := 1;\nconstant kVTRChannelDown := 2;\nconstant kVTRFF := 3;\nconstant kVTRPause := 4;\nconstant kVTRPlay := 5;\nconstant kVTRPower := 6;\nconstant kVTRRecord := 7;\nconstant kVTRRewind := 8;\nconstant kVTRStop := 9;\n\nrf := OpenResFileX(Home & \"Sony.rsrc\");\n\nsonyAmpCD :=  GetNamedResource(\"IRCD\", \"amp.cd\", 'resource);\nsonyAmpDBFB :=  GetNamedResource(\"IRCD\", \"amp.dbfb\", 'resource);\nsonyAmpDelayTime :=  GetNamedResource(\"IRCD\", \"amp.delay-time\", 'resource);\nsonyAmpDolby :=  GetNamedResource(\"IRCD\", \"amp.dolby\", 'resource);\nsonyAmpHall :=  GetNamedResource(\"IRCD\", \"amp.hall\", 'resource);\nsonyAmpMuting :=  GetNamedResource(\"IRCD\", \"amp.muting\", 'resource);\nsonyAmpOff :=  GetNamedResource(\"IRCD\", \"amp.off\", 'resource);\nsonyAmpPhono :=  GetNamedResource(\"IRCD\", \"amp.phono\", 'resource);\nsonyAmpPower :=  GetNamedResource(\"IRCD\", \"amp.power\", 'resource);\nsonyAmpRearLvlUp :=  GetNamedResource(\"IRCD\", \"amp.rear-lvl+\", 'resource);\nsonyAmpRearLvlDown :=  GetNamedResource(\"IRCD\", \"amp.rear-lvl-\", 'resource);\nsonyAmpSimulated :=  GetNamedResource(\"IRCD\", \"amp.simulated\", 'resource);\nsonyAmpTape :=  GetNamedResource(\"IRCD\", \"amp.tape\", 'resource);\nsonyAmpTuner :=  GetNamedResource(\"IRCD\", \"amp.tuner\", 'resource);\nsonyAmpVideo1 :=  GetNamedResource(\"IRCD\", \"amp.video-1\", 'resource);\nsonyAmpVideo2 :=  GetNamedResource(\"IRCD\", \"amp.video-2\", 'resource);\nsonyAmpVideo3 :=  GetNamedResource(\"IRCD\", \"amp.video-3\", 'resource);\nsonyAmpVideo4 :=  GetNamedResource(\"IRCD\", \"amp.video-4\", 'resource);\nsonyAmpVolumeUp :=  GetNamedResource(\"IRCD\", \"amp.vol+\", 'resource);\nsonyAmpVolumeDown :=  GetNamedResource(\"IRCD\", \"amp.vol-\", 'resource);\nsonyCDOver10 :=  GetNamedResource(\"IRCD\", \"cd.+10\", 'resource);\nsonyCD1 :=  GetNamedResource(\"IRCD\", \"cd.1\", 'resource);\nsonyCD10 :=  GetNamedResource(\"IRCD\", \"cd.10\", 'resource);\nsonyCD11 :=  GetNamedResource(\"IRCD\", \"cd.11\", 'resource);\nsonyCD12 :=  GetNamedResource(\"IRCD\", \"cd.12\", 'resource);\nsonyCD13 :=  GetNamedResource(\"IRCD\", \"cd.13\", 'resource);\nsonyCD14 :=  GetNamedResource(\"IRCD\", \"cd.14\", 'resource);\nsonyCD15 :=  GetNamedResource(\"IRCD\", \"cd.15\", 'resource);\nsonyCD16 :=  GetNamedResource(\"IRCD\", \"cd.16\", 'resource);\nsonyCD17 :=  GetNamedResource(\"IRCD\", \"cd.17\", 'resource);\nsonyCD18 :=  GetNamedResource(\"IRCD\", \"cd.18\", 'resource);\nsonyCD19 :=  GetNamedResource(\"IRCD\", \"cd.19\", 'resource);\nsonyCD2 :=  GetNamedResource(\"IRCD\", \"cd.2\", 'resource);\nsonyCD20 :=  GetNamedResource(\"IRCD\", \"cd.20\", 'resource);\nsonyCD3 :=  GetNamedResource(\"IRCD\", \"cd.3\", 'resource);\nsonyCD4 :=  GetNamedResource(\"IRCD\", \"cd.4\", 'resource);\nsonyCD5 :=  GetNamedResource(\"IRCD\", \"cd.5\", 'resource);\nsonyCD6 :=  GetNamedResource(\"IRCD\", \"cd.6\", 'resource);\nsonyCD7 :=  GetNamedResource(\"IRCD\", \"cd.7\", 'resource);\nsonyCD8 :=  GetNamedResource(\"IRCD\", \"cd.8\", 'resource);\nsonyCD9 :=  GetNamedResource(\"IRCD\", \"cd.9\", 'resource);\nsonyCDAMSBackward :=  GetNamedResource(\"IRCD\", \"cd.AMS-Backward\", 'resource);\nsonyCDAMSForward :=  GetNamedResource(\"IRCD\", \"cd.AMS-Forward\", 'resource);\nsonyCDAutoSpace :=  GetNamedResource(\"IRCD\", \"cd.Auto-space\", 'resource);\nsonyCDCheck :=  GetNamedResource(\"IRCD\", \"cd.Check\", 'resource);\nsonyCDClear :=  GetNamedResource(\"IRCD\", \"cd.Clear\", 'resource);\nsonyCDContinue :=  GetNamedResource(\"IRCD\", \"cd.Continue\", 'resource);\nsonyCDCustomIndex :=  GetNamedResource(\"IRCD\", \"cd.Custom-Index\", 'resource);\nsonyCDFade :=  GetNamedResource(\"IRCD\", \"cd.Fade\", 'resource);\nsonyCDFastSearchBackward :=  GetNamedResource(\"IRCD\", \"cd.Fast-Search-Backward\", 'resource);\nsonyCDFastSearchForward :=  GetNamedResource(\"IRCD\", \"cd.Fast-Search-Forward\", 'resource);\nsonyCDIndexBackward :=  GetNamedResource(\"IRCD\", \"cd.Index-Backward\", 'resource);\nsonyCDIndexForward :=  GetNamedResource(\"IRCD\", \"cd.Index-Forward\", 'resource);\nsonyCDMusicScan :=  GetNamedResource(\"IRCD\", \"cd.Music-scan\", 'resource);\nsonyCDOpenClose :=  GetNamedResource(\"IRCD\", \"cd.Open/Close\", 'resource);\nsonyCDPause :=  GetNamedResource(\"IRCD\", \"cd.Pause\", 'resource);\nsonyCDPlay :=  GetNamedResource(\"IRCD\", \"cd.Play\", 'resource);\nsonyCDProgram :=  GetNamedResource(\"IRCD\", \"cd.Program\", 'resource);\nsonyCDRepeat :=  GetNamedResource(\"IRCD\", \"cd.Repeat-1/All\", 'resource);\nsonyCDRepeatAToB :=  GetNamedResource(\"IRCD\", \"cd.Repeat-A<->B\", 'resource);\nsonyCDSelectDisc1 :=  GetNamedResource(\"IRCD\", \"cd.Select-Disc-1\", 'resource);\nsonyCDSelectDisc2 :=  GetNamedResource(\"IRCD\", \"cd.Select-Disc-2\", 'resource);\nsonyCDSelectDisc3 :=  GetNamedResource(\"IRCD\", \"cd.Select-Disc-3\", 'resource);\nsonyCDSelectDisc4 :=  GetNamedResource(\"IRCD\", \"cd.Select-Disc-4\", 'resource);\nsonyCDSelectDisc5 :=  GetNamedResource(\"IRCD\", \"cd.Select-Disc-5\", 'resource);\nsonyCDShuffle :=  GetNamedResource(\"IRCD\", \"cd.Shuffle\", 'resource);\nsonyCDSlowSearchBackward :=  GetNamedResource(\"IRCD\", \"cd.Slow-Search-Backward\", 'resource);\nsonyCDSlowSearchForward :=  GetNamedResource(\"IRCD\", \"cd.Slow-Search-Forward\", 'resource);\nsonyCDStop :=  GetNamedResource(\"IRCD\", \"cd.Stop\", 'resource);\nsonyCDTime :=  GetNamedResource(\"IRCD\", \"cd.Time\", 'resource);\nsonyCDVolumeDown :=  GetNamedResource(\"IRCD\", \"cd.Volume-Down\", 'resource);\nsonyCDVolumeUp :=  GetNamedResource(\"IRCD\", \"cd.Volume-Up\", 'resource);\nsonyPhonoStart :=  GetNamedResource(\"IRCD\", \"phono.start\", 'resource);\nsonyPhonoStop :=  GetNamedResource(\"IRCD\", \"phono.stop\", 'resource);\nsonyTapeAutoPlay :=  GetNamedResource(\"IRCD\", \"tape.auto-play\", 'resource);\nsonyTapeFF :=  GetNamedResource(\"IRCD\", \"tape.ff\", 'resource);\nsonyTapePause :=  GetNamedResource(\"IRCD\", \"tape.pause\", 'resource);\nsonyTapePlay :=  GetNamedResource(\"IRCD\", \"tape.play\", 'resource);\nsonyTapeRecord :=  GetNamedResource(\"IRCD\", \"tape.rec\", 'resource);\nsonyTapeRecordPause :=  GetNamedResource(\"IRCD\", \"tape.rec-pause\", 'resource);\nsonyTapeReversePlay :=  GetNamedResource(\"IRCD\", \"tape.reverse-play\", 'resource);\nsonyTapeReverseRecord :=  GetNamedResource(\"IRCD\", \"tape.reverse-rec\", 'resource);\nsonyTapeRewind :=  GetNamedResource(\"IRCD\", \"tape.rew\", 'resource);\nsonyTapeStop :=  GetNamedResource(\"IRCD\", \"tape.stop\", 'resource);\nsonyTunerPresetUp :=  GetNamedResource(\"IRCD\", \"tuner.pre+\", 'resource);\nsonyTunerPresetDown :=  GetNamedResource(\"IRCD\", \"tuner.pre-\", 'resource);\nsonyTunerPresetShift :=  GetNamedResource(\"IRCD\", \"tuner.shift\", 'resource);\nsonyTVChannel0 :=  GetNamedResource(\"IRCD\", \"tv.0\", 'resource);\nsonyTVChannel1 :=  GetNamedResource(\"IRCD\", \"tv.1\", 'resource);\nsonyTVChannel2 :=  GetNamedResource(\"IRCD\", \"tv.2\", 'resource);\nsonyTVChannel3 :=  GetNamedResource(\"IRCD\", \"tv.3\", 'resource);\nsonyTVChannel4 :=  GetNamedResource(\"IRCD\", \"tv.4\", 'resource);\nsonyTVChannel5 :=  GetNamedResource(\"IRCD\", \"tv.5\", 'resource);\nsonyTVChannel6 :=  GetNamedResource(\"IRCD\", \"tv.6\", 'resource);\nsonyTVChannel7 :=  GetNamedResource(\"IRCD\", \"tv.7\", 'resource);\nsonyTVChannel8 :=  GetNamedResource(\"IRCD\", \"tv.8\", 'resource);\nsonyTVChannel9 :=  GetNamedResource(\"IRCD\", \"tv.9\", 'resource);\nsonyTVBalanceL :=  GetNamedResource(\"IRCD\", \"tv.balance-L\", 'resource);\nsonyTVBalanceR :=  GetNamedResource(\"IRCD\", \"tv.balance-R\", 'resource);\nsonyTVBrightnessUp :=  GetNamedResource(\"IRCD\", \"tv.brightness+\", 'resource);\nsonyTVBrightnessDown :=  GetNamedResource(\"IRCD\", \"tv.brightness-\", 'resource);\nsonyTVChannelUp :=  GetNamedResource(\"IRCD\", \"tv.ch+\", 'resource);\nsonyTVChannelDown :=  GetNamedResource(\"IRCD\", \"tv.ch-\", 'resource);\nsonyTVColourUp :=  GetNamedResource(\"IRCD\", \"tv.colour+\", 'resource);\nsonyTVColourDown :=  GetNamedResource(\"IRCD\", \"tv.colour-\", 'resource);\nsonyTVEnter :=  GetNamedResource(\"IRCD\", \"tv.enter\", 'resource);\nsonyTVHueUp :=  GetNamedResource(\"IRCD\", \"tv.hue+(purpur)\", 'resource);\nsonyTVHueDown :=  GetNamedResource(\"IRCD\", \"tv.hue-(green)\", 'resource);\nsonyTVInputAV :=  GetNamedResource(\"IRCD\", \"tv.input-AV\", 'resource);\nsonyTVInputDigital :=  GetNamedResource(\"IRCD\", \"tv.input-digital\", 'resource);\nsonyTVInputLineA :=  GetNamedResource(\"IRCD\", \"tv.input-line-A\", 'resource);\nsonyTVInputLineB :=  GetNamedResource(\"IRCD\", \"tv.input-line-B\", 'resource);\nsonyTVInputVTR :=  GetNamedResource(\"IRCD\", \"tv.input-vtr\", 'resource);\nsonyTVMute :=  GetNamedResource(\"IRCD\", \"tv.mute\", 'resource);\nsonyTVNormalValues :=  GetNamedResource(\"IRCD\", \"tv.normal-values\", 'resource);\nsonyTVPictureUp :=  GetNamedResource(\"IRCD\", \"tv.picture+\", 'resource);\nsonyTVPictureDown :=  GetNamedResource(\"IRCD\", \"tv.picture-\", 'resource);\nsonyTVPowerToggle :=  GetNamedResource(\"IRCD\", \"tv.power-(toggle)\", 'resource);\nsonyTVPowerOff :=  GetNamedResource(\"IRCD\", \"tv.power-off\", 'resource);\nsonyTVPowerOn :=  GetNamedResource(\"IRCD\", \"tv.power-on\", 'resource);\nsonyTVSharpnessUp :=  GetNamedResource(\"IRCD\", \"tv.sharpness+\", 'resource);\nsonyTVSharpnessDown :=  GetNamedResource(\"IRCD\", \"tv.sharpness-\", 'resource);\nsonyTVTVorVideo :=  GetNamedResource(\"IRCD\", \"tv.tv/video\", 'resource);\nsonyTVVolumeUp :=  GetNamedResource(\"IRCD\", \"tv.vol+\", 'resource);\nsonyTVVolumeDown :=  GetNamedResource(\"IRCD\", \"tv.vol-\", 'resource);\nsonyVTRAnt :=  GetNamedResource(\"IRCD\", \"vtr.ant\", 'resource);\nsonyVTRChannelUp :=  GetNamedResource(\"IRCD\", \"vtr.ch+\", 'resource);\nsonyVTRChannelDown :=  GetNamedResource(\"IRCD\", \"vtr.ch-\", 'resource);\nsonyVTRFF :=  GetNamedResource(\"IRCD\", \"vtr.ff\", 'resource);\nsonyVTRPause :=  GetNamedResource(\"IRCD\", \"vtr.pause\", 'resource);\nsonyVTRPlay :=  GetNamedResource(\"IRCD\", \"vtr.play\", 'resource);\nsonyVTRPower :=  GetNamedResource(\"IRCD\", \"vtr.power\", 'resource);\nsonyVTRRecord :=  GetNamedResource(\"IRCD\", \"vtr.rec\", 'resource);\nsonyVTRRewind :=  GetNamedResource(\"IRCD\", \"vtr.rew\", 'resource);\nsonyVTRStop :=  GetNamedResource(\"IRCD\", \"vtr.stop\", 'resource);\n\nCloseResFileX(rf);",
+   "chars": 13556
+  },
+  {
+   "file": "sony-remote-src.sit/sony-remote-src/Revision History",
+   "kind": "text",
+   "text": "Revision History\n\nSonyRemote101\nReleased 24 August 1994\n\nRemoved all remaining references to the Toggle Variable.  Cleaned up the code in the process.\nChanged to a protoApp and decided I liked it.\n\nSonyRemote100\nReleased 31 July 1994\n\nProperly Dragable\nRemembers currently selected remote between uses\nRemembers position between uses\nBug fixed for finite times running.  Dragging code was smashing position to negative values\nGoto CD Track 8/9 codes were wrong in docmentation, fixed, but not tested\nnil out all variables upon quit now\nRemoved variable Toggle from base view.  This is reserved by the system (but was included in the DTS sample application)\n\n\nSonyRemoteAlpha\nFirst release to public, July 1994\n\nran finite number of times then ceased running\nnot all codes worked\n\n\nFeatures I would like to add\nFull universal remote with plug in devices and products\ndouble tap on product on Amp screen tells amp to select that input then moves to that remote\nPut handwriting recognition back in for selecting tracks/channels\nAdd DAT and Laserdisc support\nGet Remote codes out of the application and into a Soup.",
+   "chars": 1111
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "sony-remote-src.sit",
+   "size": 32173,
+   "role": "archive",
+   "download": "unna/applications/SonyRemote/sony-remote-src.sit"
+  },
+  {
+   "file": "READ_ME.TXT",
+   "size": 2427,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/SonyRemote/READ_ME.TXT"
+  },
+  {
+   "file": "SONYREMO.PKG",
+   "size": 65752,
+   "role": "package",
+   "download": "unna/applications/SonyRemote/SONYREMO.PKG"
+  },
+  {
+   "file": "sony-remote-src.sit/sony-remote-src/main.t",
+   "size": 17655,
+   "role": "other"
+  },
+  {
+   "file": "sony-remote-src.sit/sony-remote-src/Revision History",
+   "size": 1113,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "sony-remote-src.sit/sony-remote-src/protoOnceButton",
+   "size": 441,
+   "role": "other"
+  },
+  {
+   "file": "sony-remote-src.sit/sony-remote-src/SonyAmp.t",
+   "size": 4884,
+   "role": "other"
+  },
+  {
+   "file": "sony-remote-src.sit/sony-remote-src/Remote.π",
+   "size": 5396,
+   "role": "other"
+  },
+  {
+   "file": "sony-remote-src.sit/sony-remote-src/protoRepeatButton",
+   "size": 478,
+   "role": "other"
+  },
+  {
+   "file": "sony-remote-src.sit/sony-remote-src/SonyPhono.t",
+   "size": 2300,
+   "role": "other"
+  },
+  {
+   "file": "sony-remote-src.sit/sony-remote-src/SonyTuner.t",
+   "size": 2792,
+   "role": "other"
+  },
+  {
+   "file": "sony-remote-src.sit/sony-remote-src/protoRmtSelector",
+   "size": 2857,
+   "role": "other"
+  },
+  {
+   "file": "sony-remote-src.sit/sony-remote-src/ReadMe",
+   "size": 1212,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "sony-remote-src.sit/sony-remote-src/Remote.rsrc",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "sony-remote-src.sit/sony-remote-src/Sony.rsrc",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "sony-remote-src.sit/sony-remote-src/SonyCD.t",
+   "size": 13730,
+   "role": "other"
+  },
+  {
+   "file": "sony-remote-src.sit/sony-remote-src/Project Data",
+   "size": 13558,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "sony-remote-src.sit/sony-remote-src/SonyVTR.t",
+   "size": 8169,
+   "role": "other"
+  },
+  {
+   "file": "sony-remote-src.sit/sony-remote-src/SonyTape.t",
+   "size": 6249,
+   "role": "other"
+  },
+  {
+   "file": "sony-remote-src.sit/sony-remote-src/SonyTV.t",
+   "size": 14401,
+   "role": "other"
+  }
+ ],
+ "notPackages": []
+}

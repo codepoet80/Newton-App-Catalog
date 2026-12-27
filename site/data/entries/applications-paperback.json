@@ -1,0 +1,77 @@
+{
+ "id": "applications-paperback",
+ "docs": [
+  {
+   "file": "paperback-1.02.sit.hqx/readme.txt",
+   "kind": "text",
+   "text": "Announcing...\n    Paperback 1.02 for Macintosh\n       and\n    Paperback 1.00 for Microsoft Windows\n\n  Paperback takes pure text files and generates a Newton Package file from\nthem... allowing you to create Newton books straight from your text,\nwithout the NTK, for free!\n\n  Paperback can be found on newton.uiowa.edu (look first in the /submissions\ndirectory) or on AOL, or eWorld, or CompuServe, or many other places.  It\nis completely free; please don't charge for it, but you may distribute it\nas you like.  I retain all the legal rights to it, of course.\n\nHow to use Paperback:\n  On the Macintosh or using the Windows File Manager, drop a text file on the\nPaperback icon.  A dialog box will appear, letting you choose the name to\nappear in the Extras drawer, the title to appear while reading the book,\nand the unique name of the package.  You can also choose the default font,\nand whether the user is permitted to change the font.  An area to provide\ncontact information or help is also provided; the users can access that\ndialog by pressing the \"?\" button on the status bar while reading the book.\n\n  When you hit \"OK\", you can save the package file wherever you would like,\nand then Paperback quits.  The generated package file is a completely\nstand-alone Newton application, ready to be downloaded using Apple's Newton\nPackage Installer, the Macintosh or Windows Connection Kit, or the\nshareware \"PDA Package Downloader\" utility.\n\n  Paperback is intended to be simple and straightforward, giving the users\nthe ability to create normal Newton books without having to pay $800 for the\nNewton Toolkit, and without having to take the time to mark up their text.  I\nhave used Paperback for the last month to put email and news on my Newton to\nread it on the train while commuting to work; I would never use BookMaker\nfor that purpose.\n\n  While reading the text, the user can change the font from the default\nsetting if they want.  I can read 9 point Simple just fine, but other folks\nprefer 12 point fancy.  No problem, the reader can set it to whatever they\nprefer.  The horizontal slider at the bottom of the screen lets the user\nquickly move around in the document, and gives an indication of how far\nthrough it they are.\n\n\nMore information for techie types:\n  Paperback doesn't (currently) support multiple imbedded fonts or graphics\nor any non-text files.  I may well improve Paperback to support multiple\nfonts in the future, but that depends on the amount of my spare time.  And\nwith a baby due in the next month, well... :-)\n\n  Paperback currently runs on Macintoshes and also on Microsoft Windows.  It\ncould theoretically run on any platform, but it doesn't make much sense on\nplatforms which don't have the applications to download the packages to the\nNewton.\n\n  Paperback does not create \"real\" Newton books like those created with\nApple's BookMaker application.  If the file format of that were made public\nand there was strong demand, I would consider changing Paperback to use it,\nbut for now it does not.  The reader application (i.e. overhead in each\nPaperback book) is about 14k uncompressed, which is not very large as\napplications go.  Converting ASCII into Unicode of course doubles the size\nof the text, which will result in packages over double the size of the\noriginal text.\n\n  And yes, I know the format of Newton Package files.  If you have an\napplication which would benefit from being able to create Newton packages,\nfeel free to contact me.  I'm not going to give the information out\npublicly, but would be quite willing to help software developers who really\nneed to know.\n\n  If you have feature suggestions, bug reports, etc., feel free to contact\nme at fedor@mcs.com.  I'll be glad to hear from you.\n\nI hope you find Paperback useful!\n\n-David Fedor\n\n\nMacintosh version history:\n1.02  Fix problem on 68000 Macs, also fix possible hang on exit of app.\n      Also add 18 point font choices on Newton popup.\n1.01  Fix global Find. In fixing RC1's local Find, I broke 1.0's global find.\n1.0   Initial public release.\n\nWindows version history:\n1.0   Initial public release.",
+   "chars": 4101
+  },
+  {
+   "file": "PaperbackWin_100.zip/README.TXT",
+   "kind": "text",
+   "text": "Announcing...\n    Paperback 1.02 for Macintosh\n       and\n    Paperback 1.00 for Microsoft Windows\n\n  Paperback takes pure text files and generates a Newton Package file from\nthem... allowing you to create Newton books straight from your text,\nwithout the NTK, for free!\n\n  Paperback can be found on newton.uiowa.edu (look first in the /submissions\ndirectory) or on AOL, or eWorld, or CompuServe, or many other places.  It\nis completely free; please don't charge for it, but you may distribute it\nas you like.  I retain all the legal rights to it, of course.\n\nHow to use Paperback:\n  On the Macintosh or using the Windows File Manager, drop a text file on the\nPaperback icon.  A dialog box will appear, letting you choose the name to\nappear in the Extras drawer, the title to appear while reading the book,\nand the unique name of the package.  You can also choose the default font,\nand whether the user is permitted to change the font.  An area to provide\ncontact information or help is also provided; the users can access that\ndialog by pressing the \"?\" button on the status bar while reading the book.\n\n  When you hit \"OK\", you can save the package file wherever you would like,\nand then Paperback quits.  The generated package file is a completely\nstand-alone Newton application, ready to be downloaded using Apple's Newton\nPackage Installer, the Macintosh or Windows Connection Kit, or the\nshareware \"PDA Package Downloader\" utility.\n\n  Paperback is intended to be simple and straightforward, giving the users\nthe ability to create normal Newton books without having to pay $800 for the\nNewton Toolkit, and without having to take the time to mark up their text.  I\nhave used Paperback for the last month to put email and news on my Newton to\nread it on the train while commuting to work; I would never use BookMaker\nfor that purpose.\n\n  While reading the text, the user can change the font from the default\nsetting if they want.  I can read 9 point Simple just fine, but other folks\nprefer 12 point fancy.  No problem, the reader can set it to whatever they\nprefer.  The horizontal slider at the bottom of the screen lets the user\nquickly move around in the document, and gives an indication of how far\nthrough it they are.\n\n\nMore information for techie types:\n  Paperback doesn't (currently) support multiple imbedded fonts or graphics\nor any non-text files.  I may well improve Paperback to support multiple\nfonts in the future, but that depends on the amount of my spare time.  And\nwith a baby due in the next month, well... :-)\n\n  Paperback currently runs on Macintoshes and also on Microsoft Windows.  It\ncould theoretically run on any platform, but it doesn't make much sense on\nplatforms which don't have the applications to download the packages to the\nNewton.\n\n  Paperback does not create \"real\" Newton books like those created with\nApple's BookMaker application.  If the file format of that were made public\nand there was strong demand, I would consider changing Paperback to use it,\nbut for now it does not.  The reader application (i.e. overhead in each\nPaperback book) is about 14k uncompressed, which is not very large as\napplications go.  Converting ASCII into Unicode of course doubles the size\nof the text, which will result in packages over double the size of the\noriginal text.\n\n  And yes, I know the format of Newton Package files.  If you have an\napplication which would benefit from being able to create Newton packages,\nfeel free to contact me.  I'm not going to give the information out\npublicly, but would be quite willing to help software developers who really\nneed to know.\n\n  If you have feature suggestions, bug reports, etc., feel free to contact\nme at fedor@mcs.com.  I'll be glad to hear from you.\n\nI hope you find Paperback useful!\n\n-David Fedor\n\n\nMacintosh version history:\n1.02  Fix problem on 68000 Macs, also fix possible hang on exit of app.\n      Also add 18 point font choices on Newton popup.\n1.01  Fix global Find. In fixing RC1's local Find, I broke 1.0's global find.\n1.0   Initial public release.\n\nWindows version history:\n1.0   Initial public release.",
+   "chars": 4101
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "PaperbackMac_2_0.sit",
+   "size": 22656,
+   "role": "archive",
+   "download": "unna/applications/Paperback/PaperbackMac_2_0.sit"
+  },
+  {
+   "file": "PaperbackWin_100.zip",
+   "size": 18843,
+   "role": "archive",
+   "download": "unna/applications/Paperback/PaperbackWin_100.zip"
+  },
+  {
+   "file": "paperback-1.02.sit.hqx",
+   "size": 29440,
+   "role": "archive",
+   "download": "unna/applications/Paperback/paperback-1.02.sit.hqx"
+  },
+  {
+   "file": "paprbk20.zip",
+   "size": 33620,
+   "role": "archive",
+   "download": "unna/applications/Paperback/paprbk20.zip"
+  },
+  {
+   "file": "PaperbackMac_2_0.sit/Paperback",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "PaperbackWin_100.zip/README.TXT",
+   "size": 4196,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "PaperbackWin_100.zip/PAPERBCK.EXE",
+   "size": 33456,
+   "role": "other"
+  },
+  {
+   "file": "paperback-1.02.sit.hqx/readme.txt",
+   "size": 4196,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "paperback-1.02.sit.hqx/Paperback 1.02",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "paprbk20.zip/PAPRBK20.EXE",
+   "size": 88372,
+   "role": "other"
+  }
+ ],
+ "notPackages": []
+}

@@ -1,0 +1,66 @@
+{
+ "id": "applications-medical-handlink-manual",
+ "docs": [
+  {
+   "file": "handlink-manual.sit.hqx/HandLink Manual/HandLink Manual.pdf",
+   "kind": "pdf",
+   "text": "",
+   "download": "unpacked/1b3817204589/HandLink Manual.pdf",
+   "chars": 28695,
+   "preview": "HandLink™\n\npatient management software that is responsive,\npractical, and easy to use\nWritten for the Newton OS\n\ncopyright © 1996,1997\nMorgan Creek Medical, Inc.\nAll rights reserved\n\n\nContents\n\nTable of Contents...............................................................1\nWelcome............................................................................2\nWhat do I need to run HandLink?......................................2\n1\n\nGetting Started......................................................................3\nInstalling HandLink..........................................................."
+  },
+  {
+   "file": "handlink-manual.sit.hqx/HandLink Manual/ReadMe.txt",
+   "kind": "text",
+   "text": "Morgan Creek Medical, Inc. <http://www.simplemed.com/> is no longer in business.  The executable and the source for this software are being released as freeware under the GNU Public License.  A copy of the license accompanies this download.  The software and all of its componants are being offered without waranty of any kind.  Use the software at your own risk.  Both the source and the executables have been distributed to the Newton archive at AMUG <http://www.amug.org>.\n\nThankyou for your interest in this software.\n\nJack Starmer, MD\njms@vumclib.mc.vanderbilt.edu",
+   "shared": true,
+   "chars": 569
+  },
+  {
+   "file": "handlink-manual.sit.hqx/HandLink Manual/GNU License",
+   "kind": "text",
+   "text": "Path: tw11.nn.bcandid.com!cyc11.nn.bcandid.com!hub22.nn.bcandid.com!hub12.nn.bcandid.com!tw11.nn.bcandid.com.POSTED!jack\nFrom: jack@simplemed.com (Jack Starmer)\nNewsgroups: comp.sys.newton.programmer\nSubject: GNU License\nMessage-ID: <jack-0401000819470001@ts-1-80.nash.voyageronline.net>\nOrganization: Morgan Creek Medical\nX-Newsreader: MT-NewsWatcher 2.4.4\nLines: 12\nNNTP-Posting-Host: 209.42.161.80\nX-Trace: tw11.nn.bcandid.com 946995372 209.42.161.80 (Tue, 04 Jan 2000 07:16:12 MST)\nNNTP-Posting-Date: Tue, 04 Jan 2000 07:16:12 MST\nDate: Tue, 04 Jan 2000 14:16:12 GMT\nXref: hub12.nn.bcandid.com comp.sys.newton.programmer:10201\n\nHello,\n\nDoes anyone here have any experience with releasing source code under the\nGNU license?  I am thinking of releasing the source for a couple of\npackages.  Also, would the best place to release such source be the AMUG\narchive?  The Newton Software company which I helped form has closed its\ndoors and our website will be taken down in a couple of weeks, so\ndistribution from our own site probably won't be an option.\n\nAny help will be appreciated.\n\njack\n\n----------------------------------------------------------------------\n\nPath: tw11.nn.bcandid.com!cyc11.nn.bcandid.com!hub22.nn.bcandid.com!hub12.nn.bcandid.com!gw12.nn.bcandid.com!gate.bCandid.com!gw22.nn.bcandid.com!news.maxwell.syr.edu!isdnet!news-ge.switch.ch!news-fra1.dfn.de!news-ber1.dfn.de!news.uni-hamburg.de!cs.tu-berlin.de!uni-duisburg.de!news.uni-essen.de!not-for-mail\nFrom: Eckhart Koeppen <koeppen@sagumumpsketuck.wi-inf.uni-essen.de>\nNewsgroups: comp.sys.newton.programmer\nSubject: Re: GNU License\nDate: 5 Jan 2000 13:03:14 GMT\nOrganization: University Essen, Germany\nLines: 56\nMessage-ID: <84vfei$b4s22@mx2.hrz.uni-essen.de>\nReferences: <jack-0401000819470001@ts-1-80.nash.voyageronline.net>\nNNTP-Posting-Host: sagumumpsketuck.wi-inf.uni-essen.de\nMime-Version: 1.0\nContent-Type: text/plain; charset=ISO-8859-1\nContent-Transfer-Encoding: quoted-printable\nUser-Agent: tin/1.4-19991113 (\"No Labels\") (UNIX) (Linux/2.2.12 (i686))\nXref: hub12.nn.bcandid.com comp.sys.newton.programmer:10210\n\nJack Starmer <jack@simplemed.com> wrote:\n: Hello,\n\n: Does anyone here have any experience with releasing source code under th=\ne\n: GNU license?  I am thinking of releasing the source for a couple of\n: packages.\n\nI've done this with one package (Project80) and find the GNU licenses\n(GPL and LGPL) quite useful. Two points are important:\n\n- the GNU GPL is quite restrictive with regard to reuse of the GPL'ed\n  code in other projects, i.e. any other project based on GPL'ed code\n  has to be under the GPL as well.\n\n- the GNU LGPL (Library or \"lesser\" GPL) is more suited if your\n  packages might be reused in other programs. It does not put any\n  restrictions on work based on LGPL'ed code. This seems important to me\n  because of the way programs can be coupled together easily on the\n  Newton. More information about the LGPL can be found at:\n  http://www.gnu.org/copyleft/lgpl.html\n\nThe license under which a package is distributed is however just one\npoint. At least in Germany, you can distinguish between the terms of\nusage, copying, and distributing on the one hand (covered for example\nby the GPL and LGPL) and the rights of the author on the other\nhand. The latter are important to protect the author from plagiaristic\nderivations from his work, unauthorized modifications or other means\nof discrediting the author. Usually, the author cedes the rights to\ncopy and distribute software to the company he works for but always\nretains the rights of authorship.\n\n: Also, would the best place to release such source be the AMUG\n: archive?  The Newton Software company which I helped form has closed its\n: doors and our website will be taken down in a couple of weeks, so\n: distribution from our own site probably won't be an option.\n\nThe Newted Community and Info-Newt come to my mind. If you want to\nencourage others to enhance your packages (i.e. making them Open\nSource software), you should check out SourceForge at\nhttp://sourceforge.net/. The most interesting service they offer is\nCVS as a versioning system for your source files. In case you have\nmore questions regarding licensing or publishing your source,\ndon't hesitate to contact me! I really appreciate your intentions and\nwould be very happy if other companies with abandonware considered\nsuch a move.\n\nRegards,\n\nEckhart\n\n--=20\nUniversit=E4t GH Essen - Wirtschaftsinformatik und Softwaretechnik\nUniversit=E4tsstr. 9, D-45141 Essen, Raum R09 R02 H18\nTel.: +49 (0201) 183 4075 Fax: +49 (0201) 183 4073\nEckhart.Koeppen@uni-essen.de http://nestroy.wi-inf.uni-essen.de/Koeppen/",
+   "shared": true,
+   "chars": 4635
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "handlink-manual.sit.hqx",
+   "size": 626924,
+   "role": "archive",
+   "download": "unna/applications/medical/HandLink-manual/handlink-manual.sit.hqx"
+  },
+  {
+   "file": "handlink-manual.sit.hqx/HandLink Manual/HandLink Manual (MW Pro)",
+   "size": 611584,
+   "role": "other"
+  },
+  {
+   "file": "handlink-manual.sit.hqx/HandLink Manual/Icon\r",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "handlink-manual.sit.hqx/HandLink Manual/HandLink Manual.pdf",
+   "size": 182138,
+   "download": "unpacked/1b3817204589/HandLink Manual.pdf",
+   "role": "document",
+   "kind": "pdf"
+  },
+  {
+   "file": "handlink-manual.sit.hqx/HandLink Manual/GNU License",
+   "size": 4636,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "handlink-manual.sit.hqx/HandLink Manual/ReadMe.txt",
+   "size": 570,
+   "role": "document",
+   "kind": "text"
+  }
+ ],
+ "notPackages": []
+}

@@ -1,0 +1,66 @@
+{
+ "id": "applications-dragondemo",
+ "docs": [
+  {
+   "file": "dragon-readme.txt",
+   "kind": "text",
+   "text": "From http://marc.theaimsgroup.com/?l=newtontalk&m=99958532512961&w=2\n\nSubject:  [NTLK] ANNOUNCE Voice recognition software demo now available\nFrom:     Ken Whitcomb <ken@imageguild.com>\nDate:     2001-09-04 6:33:40\n\n\nOkay gang,\n\nI've pulled it off my Newt, and tried to upload to UNNA. Won't let me. What\nthe heck? UNNA's on my server!!!?! (among others). Well, I'm up this late,\nmaybe I'll make a new directory on the Chicago mirror and achieve \"Newton\nPerson of the Year\" status with the exclusive re-release of a really old\npiece of demo-ware that really doesn't accomplish anything but is extremely\ncool to show your friends (especially the palm/visor crowd). ;)\n\nActually, considering the hour and my personal dislike for tinkering with my\ncustomer's directories without their request or permission, I'll just make a\ndirectory for downloading at:\n\nhttp://www.imageguild.com/dragon/\n\nHave fun everyone!\n\nken\n\non 8/29/01 3:06 PM, Ken Whitcomb at ken@imageguild.com wrote:\n\n> The Dragon demo that I have (version 0.030) has 6 choices for type of data\n> that can be spoken.\n> > Digits\n> Zip Code (5 digit)\n> Phone Number (7 digit)\n> Area Code Phone number\n> State Name\n> State Name Zip Code\n> > I've not found a way to copy the text out of the Dragon Demo window into other\n> apps. Hmmm, perhaps on an emate using the keyboard copy command. Something to\n> tinker with in the wee hours (after I've got Tibet talking to my Coolpix\n> 990!).\n> > Pretty cool though in any case.\n> > Ken Whitcomb\n\n\n--\nThis is the Newtontalk mailinglist - http://www.newtontalk.net\nTo unsubscribe or manage: visit the above link or\n\tmailto:newtontalk-request@newtontalk.net?Subject=unsubscribe",
+   "chars": 1671
+  },
+  {
+   "file": "DragonHack-readme.txt",
+   "kind": "text",
+   "text": "Dragon Hack\n\nThis program allows you to select wich input device to use with DragonDemo, the voice recognition software for the newton.\n\nI've found that it works quite well leaving the input gain at 60, speaking at 30 cm with a normal volume.  It won't work if there's noise.\n\nYou have to relaunch the program if you want to change the input Device.\n\nEnjoy!\n\nDaniel Padilla\n\ndpadill@clientes.unicaja.es",
+   "chars": 402
+  },
+  {
+   "file": "DragonHack2-readme.txt",
+   "kind": "text",
+   "text": "Dragon Hack 2\n\nThis program allows you to select wich input device to use with DragonDemo, the voice recognition software for the newton.\n\nI've found that it works quite well leaving the input gain at 60, speaking at 30 cm with a normal volume.  It won't work if there's noise.\n\nYou have to relaunch the program if you want to change the input Device.\n\n(The following from:\nhttp://www.newtontalk.net/archive/newtontalk.2001-10/1487.html)\n\nNow it can be used in landscape and portrait mode.\n\nNow you can have whatever is recognized written to any aplication.\n\nPlace the caret in Notepad and speak!!\n\nIt's at http://perso.wanadoo.es/daniel.padilla/newton/progs.htm\n (please, retry if it fails to load the page).\n\nEnjoy!\n\nDaniel Padilla\n\ndpadill@clientes.unicaja.es",
+   "chars": 762
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "DragonDemo.pkg",
+   "size": 469544,
+   "role": "package",
+   "download": "unna/applications/DragonDemo/DragonDemo.pkg"
+  },
+  {
+   "file": "DragonHack-readme.txt",
+   "size": 402,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/DragonDemo/DragonHack-readme.txt"
+  },
+  {
+   "file": "DragonHack.pkg",
+   "size": 2548,
+   "role": "package",
+   "download": "unna/applications/DragonDemo/DragonHack.pkg"
+  },
+  {
+   "file": "DragonHack2-readme.txt",
+   "size": 762,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/DragonDemo/DragonHack2-readme.txt"
+  },
+  {
+   "file": "DragonHack2.pkg",
+   "size": 3964,
+   "role": "package",
+   "download": "unna/applications/DragonDemo/DragonHack2.pkg"
+  },
+  {
+   "file": "dragon-readme.txt",
+   "size": 1674,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/DragonDemo/dragon-readme.txt"
+  }
+ ],
+ "notPackages": []
+}

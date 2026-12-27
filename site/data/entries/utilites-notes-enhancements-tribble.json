@@ -1,0 +1,28 @@
+{
+ "id": "utilites-notes-enhancements-tribble",
+ "docs": [
+  {
+   "file": "Tribble.txt",
+   "kind": "text",
+   "text": "Tribble is an unobtrusive substitute for the topic buttons on the Newton 2.0 Notepad checklists and outlines.  When you launch Tribble, it puts three symbols (\"+\", \"=\", \"-\") up in the center of the top of the Notepad.\nIf you put the cursor anywhere in a checklist or outline and then tap one of the symbols, the normal topic buttons for that checklist or outline will disappear (if it was visible) and a new topic will be created.  \"+\" creates a new topic that is superior to the current topic, \"=\" creates one that is at the same level, and \"-\" creates one that is inferior by one level.  PLEASE NOTE THAT THESE SYMBOLS APPEAR IN A DIFFERENT ORDER THAN THE NORMAL NEWTON TOPIC BUTTONS. (In the built-in order it would be \"=-+\")To make the normal buttons visible again, scroll the note.\nIf the current selection point is not within a checklist of an outline, tapping a Tribble button does nothing.\nTo close Tribble, open the Extras Drawer and tap it again.\nTribble is freeware.  It is c. 1995 S. Millman(StephenM35@aol.com, StephenM10@eworld.com)",
+   "chars": 1046
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Tribble.pkg",
+   "size": 4664,
+   "role": "package",
+   "download": "unna/utilites/notes_enhancements/Tribble/Tribble.pkg"
+  },
+  {
+   "file": "Tribble.txt",
+   "size": 1042,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/notes_enhancements/Tribble/Tribble.txt"
+  }
+ ],
+ "notPackages": []
+}

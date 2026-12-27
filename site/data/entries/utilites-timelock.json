@@ -1,0 +1,28 @@
+{
+ "id": "utilites-timelock",
+ "docs": [
+  {
+   "file": "ReadMe.txt",
+   "kind": "text",
+   "text": "TimeLock 1.2\n\t\t\t------------\n\n\nAbout\n-----\nTimeLock allows you to set a delay on requiring the entry of your password.\nI took on this project because I wasn't using the builtin password feature\nbecause it was to cumbersome. I would turn off my newton just to remember\none more thing and need to turn it back on again and enter my password.\nWith TimeLock I can set a delay so if I need to turn my newton right back\non again I can without having to re-enter my password.\n\nInstallation\n------------\nBecause it doesn't make sense to install TimeLock onto the card you should\ninstall it into an internal store (memory). If you install it on the card\nyou will get \"Newton still needs the card you removed...\" message, but if\nyou insert the card back in and then eject the card after the message goes\naway you will be able to eject the card without the grip of death.\n\nUse\n---\nTimeLock is installed into the password slip in the prefs. To get to the\npassword slip open tap prefs, tap personal, tap set password. To set the\ndelay just choose one of the predefined time settings. If the next time you\nturn on your Newton is before the last time you turned it off plus your\ndelayed time setting then you will not need to enter the password again.\nOtherwise the Newton will flash on and off and you will need to turn it on\nagain and enter your password.\n\n\nCost\n----\n\nShareware $5.00\n\nCompuserve members can register online (GO: SWREG) for $10.00.\n$10.00 what!! Well, $10 is the minimum amount that the new SWREG\nsetup will allow me to enter. I even tried asking the SWREG people\nand they told be that they can't override the minimum $10.00\nLook for ID # 3460.\n\n\nTo who\n------\n\nHardy Macia\nP.O. Box 8276\nEssex VT 05451, USA\n\ninternet: HardyMacia@eWorld.com\neWorld/NewtonMail: HardyMacia\nAOL: HardyMacia\ncompuserve: 74372,1262\n\n\nThanks\n------\n\nThank you Stefan Powell for the idea for writing TimeLock. You are\nnow immortalized in the Newton world.\n\n\nUser Comments\n-------------\n\"I hope the Newton community likes it as much as I do. I was using both\nthe \"Sleep Aid\" and \"Password\" programs to try to get Newton to work\nsomewhat the way I wanted it to work and TimeLock has replaced them\nboth.  It works great.\" - Stefan Powell\n\n\nVersion History\n---------------\n1.2 - 9/14/94 - bug fix\n\t* the problem with the password not being on when it should\nbe has been fixed\n\t* added the stats... option for my debugging purposes mostly\n\t* I now assume that this will be installed internally and\ndon't worry about the grip of death error. By doing this I\nonly use 1k of heap versus 4-5k.\n\n1.1 - 9/14/94 - cis update\n\t* I added SWREG information for cis users.\n\t* fixed small display bug - if you tapped shareware or thanks in the\npopup they would become checked instead of keeping the time checked.\n\n1.0 - 9/13/94- released version\n\n1.0b4 -9/12/94- accidently released to uiowa. This didn't work.",
+   "chars": 2873
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "ReadMe.txt",
+   "size": 2886,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/TimeLock/ReadMe.txt"
+  },
+  {
+   "file": "TimeLock.pkg",
+   "size": 7584,
+   "role": "package",
+   "download": "unna/utilites/TimeLock/TimeLock.pkg"
+  }
+ ],
+ "notPackages": []
+}

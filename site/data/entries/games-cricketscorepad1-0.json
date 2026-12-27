@@ -1,0 +1,39 @@
+{
+ "id": "games-cricketscorepad1-0",
+ "docs": [
+  {
+   "file": "CricketScorepad1.0.sit/Cricket Scorepad 1.0/README.TXT",
+   "kind": "text",
+   "text": "Cricket Scorepad 1.0\n\n\n   Cricket Scorepad was written by Allan Wright (aew@unh.edu) in response to\nsome requests from the readers of the comp.sys.newton newsgroup on the\ninternet. Being a dart player and Newton owner myself I decided to take a\nshot at writing a good score keeping program for Cricket - Cricket Scorepad\nis the result.\n\n   Operation of the program is fairly straightforward. The top of each column\nhad an input line for the player or team names. These are displayed only and\nnot used for saving games (yet) so feel free to leave them as Player A and\nPlayer B if you like.\n\n   Each \"point\" 20 - 15 and Bull are represented by a row on the scorepad just\nas if you were scoring on a chalkboard. To register a hit click on the '+'\nbutton. 3 hits, 3 clicks. Future versions might have these buttons respond\nwith pop-up menus for 1-9 hits.\n\n   The scores will automaticly be updated for hits on closed points that the\nopponent still has open. On the status bat there are 3 buttons. About opens\nor closes the screen that tells you about the version of the program. New game\nwill reset the scores to 0 and clear all the hits off the scorepad.\n\n   The last button begins saying \"Cricket\" and will cause the game to score\nthe regular game ofricket, also called \"American Cricket\". Clicking on this\nbutton will cause the game to score acording to the rules of \"Mickey Mouse\"\ncricket. In this varriant, any additional hits beyond those necessary to\nclose the point are deducted from your score. Stragety dictates that you should\ntry to close the Bullseye first in this game.\n\n   This version of Cricket Scorepad is Freeware - use it in good health. If you\nlike it - please drop me an E-mail. I am planning a second edition of Cricket\nScorepad if there is enough interest. It will sell fot around $10 and will\ninclude Undo, Additional varriants, the pop-up buttons described above and\nother features. If you think you might be interested in this program please\nE-mail me so that I will know to continue developing it.\n\n   I have included a Newton Book titled \"Cricket Based Dart Games\" which I\nmade by gleaning information off the internet. I'm including it in this archive\nin case anyone is interested. Use it in good health, and may you always hit\nTrebble 20!\n\n-Allan Wright\n(aew@unh.edu)\nhttp://pease1.sr.unh.edu/1/aew\n\nThis and other Newton programs by me at:\n\nhttp://pease1.sr.unh.edu/1/aew/newton",
+   "chars": 2406
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "CricketScorepad1.0.sit",
+   "size": 13034,
+   "role": "archive",
+   "download": "unna/games/CricketScorepad1.0/CricketScorepad1.0.sit"
+  },
+  {
+   "file": "CricketScorepad1.0.sit/Cricket Scorepad 1.0/CRICKBK.PKG",
+   "size": 27352,
+   "role": "package",
+   "download": "unpacked/b214bc4add2a/CRICKBK.PKG"
+  },
+  {
+   "file": "CricketScorepad1.0.sit/Cricket Scorepad 1.0/README.TXT",
+   "size": 2455,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "CricketScorepad1.0.sit/Cricket Scorepad 1.0/CRICKET1.PKG",
+   "size": 10752,
+   "role": "package",
+   "download": "unpacked/412f8c2433f1/CRICKET1.PKG"
+  }
+ ],
+ "notPackages": []
+}

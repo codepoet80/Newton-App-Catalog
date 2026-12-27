@@ -1,0 +1,28 @@
+{
+ "id": "drivers-ethernet-tdk-combocard",
+ "docs": [
+  {
+   "file": "readme.txt",
+   "kind": "text",
+   "text": "This driver will enable the ethernet side of the following TDK combo cards:\n\nTDK DFL5610, DFL3410, DFL3200, DFL9610\n\nFor more information please visit http://www.chuma.org/newton/ethernet/\n\nDriver written by Hirochi Noguchi:\nhttp://www.ff.iij4u.or.jp/~ngc/",
+   "chars": 256
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "readme.txt",
+   "size": 256,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/drivers/ethernet/tdk-combocard/readme.txt"
+  },
+  {
+   "file": "tdk0821.pkg",
+   "size": 10240,
+   "role": "package",
+   "download": "unna/drivers/ethernet/tdk-combocard/tdk0821.pkg"
+  }
+ ],
+ "notPackages": []
+}

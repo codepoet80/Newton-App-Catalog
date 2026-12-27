@@ -1,0 +1,46 @@
+{
+ "id": "utilites-fastserialconn",
+ "docs": [
+  {
+   "file": "FastSerialConn.txt",
+   "kind": "text",
+   "text": "DefineGlobalConstant('kTapActionScript,func()\nbegin\n\tGetRoot():notify(0,kAppName,\"\\nThis extension allows docking with 115200bps.\\n\\n\\n©1997 Filip R. Zawadiak\\nphilz@wasko.gliwice.pl\");\n\tnil;\nend);\nSetPartFrameSlot('tapAction,kTapActionScript);\nSetPartFrameSlot('text,kAppName);\nSetPartFrameSlot('icon,GetBMPasBits(\"icon.bmp\",nil));\n\nInstallScript := func(partFrame, removeFrame)\nbegin\n\tRegDesktopConnTransport(kAppSymbol,{\n\t\tname:\"Fast Serial\",\n\t\tuseEOP:nil,\n\t\topenOptions:func()\n\t\tbegin\n\t\t\t[\n\t\t\t\t{label:\"mnps\",type:'service,opCode:512},\n\t\t\t\t{label:\"siop\",type:'option,opCode:256,data:{\n\t\t\t\t\targlist:[k1StopBits,kNoParity,k8DataBits,k115200bps],\n\t\t\t\t\ttypeList:[10,1,2,1,1]}},\n\t\t\t\t{label:\"mnpn\",type:'option,opCode:256,data:{\n\t\t\t\t\targlist:[230400],\n\t\t\t\t\ttypeList:[10,1]}},\n\t\t\t\t{label:\"mnpc\",type:'option,opCode:512,data:{\n\t\t\t\t\targlist:[11],\n\t\t\t\t\ttypeList:[10,1]}},\n\t\t\t\t{label:\"mnpa\",type:'option,opCode:512,data:{\n\t\t\t\t\targlist:[true],\n\t\t\t\t\ttypeList:[10,5]}},\n\t\t\t\t{label:kCMOMNPDataRate,type:'option,opCode:256,data:{\n\t\t\t\t\targlist:[115200],\n\t\t\t\t\ttypeList:[10,1]}}\n\t\t\t]\n\t\tend\n\t\t});\nend;\n\nRemoveScript := func(removeFrame)\nbegin\n\tUnRegDesktopConnTransport(kAppSymbol);\nend;",
+   "chars": 1170
+  }
+ ],
+ "images": [
+  {
+   "file": "icon.bmp",
+   "src": "media/ddb36aaf779a/icon.png"
+  }
+ ],
+ "files": [
+  {
+   "file": "FastSerialConn.NTK",
+   "size": 1638,
+   "role": "other",
+   "download": "unna/utilites/FastSerialConn/FastSerialConn.NTK"
+  },
+  {
+   "file": "FastSerialConn.pkg",
+   "size": 2836,
+   "role": "package",
+   "download": "unna/utilites/FastSerialConn/FastSerialConn.pkg"
+  },
+  {
+   "file": "FastSerialConn.txt",
+   "size": 1170,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/FastSerialConn/FastSerialConn.txt"
+  },
+  {
+   "file": "icon.bmp",
+   "size": 154,
+   "role": "image",
+   "src": "media/ddb36aaf779a/icon.png",
+   "download": "unna/utilites/FastSerialConn/icon.bmp"
+  }
+ ],
+ "notPackages": []
+}

@@ -1,0 +1,62 @@
+{
+ "id": "apple-development-examples-samplecodemac-peoplepicker1sea",
+ "docs": [
+  {
+   "file": "PeoplePicker-1.sea.hqx/PeoplePicker-1/PeoplePicker.text",
+   "kind": "text",
+   "text": "// Text of project PeoplePicker written on 11/25/95 at 5:03 PM\n// Beginning of text file projectData\n/*\n**      Newton Developer Technical Support Sample Code\n**\n**      PeoplePicker,  Demostrates the basic People picker.\n**\n**      by Stephen Harris, Newton Developer Technical Support\n**\n**      Copyright © 1993-1995 by Apple Computer, Inc.  All rights reserved.\n**\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation is 100% yours.  You are not\n**      permitted to modify and redistribute the source as \"DTS Sample Code.\"\n**      If you are going to re-distribute the source, we require that you\n**      make it clear in the source that the code was descended from\n**      Apple-provided sample code, but that you've made changes.\n*/\n\n/*This PeoplePicker demonstrates the basic peoplePicker.\n*/\n\n\nconstant kAppTitle:= \"The People Picker\";\n\n\n// constants for the type of people picker\n\nconstant kTypePickerArray := '[\n\t{item: \"People\", dataClass: |NameRef.People|},\n\t{item: \"Phone numbers\", dataClass: |NameRef.Phone|},\n\t{item: \"Fax numbers\", dataClass: |NameRef.Fax|},\n\t{item: \"Email addresses\", dataClass: |NameRef.email|},\n\t{item: \"Meeting places\", dataClass: |NameRef.meetingPlace|},\n] ;\n\n// End of text file projectData\n// Beginning of file peoplePicker.t\n\n// Before Script for \"appBase\"\n// ©1993-1995 Apple Computer, Inc.  All rights reserved.\n\n\nappBase :=\n    {viewBounds: {left: 0, top: 0, right: 240, bottom: 336},\n     viewFlags: 1,\n     viewFormat: 0,\n     declareSelf: 'base,\n     title: kAppTitle,\n     viewSetupFormScript:\n       func()\n       begin\n       \t// set up the display\n       \tlocal b:= GetAppParams();\n       \tself.ViewBounds:= RelBounds(b.appAreaLeft,b.appAreaTop,b.appAreaWidth,b.appAreaHeight);\n       end,\n     ReorientToScreen:\n       func()\n       begin\n       \t:syncView();\n       \t:RedoChildren();\n       end,\n     viewQuitScript:\n       func()\n       begin\n       \t//memory reclaim project\n       \tpeoplePicker.selected:= nil;\n       end,\n     debug: \"appBase\",\n     viewClass: 74\n    };\n\n_view000 :=\n    {viewBounds: {left: 0, top: 0, right: 240, bottom: 16}, _proto: @229};\nAddStepForm(appBase, _view000);\n\n\npeoplePicker :=\n    {viewFlags: 1,\n     selected: nil,\n     dataClass:\n       //set this slot to either nameRef.fax, nameRef.people,nameRef.meetingPlace, or nameRef.email\n       '|nameRef.people|,\n     viewBounds: {left: 0, top: 30, right: 0, bottom: -55},\n     suppressCloseBox: true,\n     debug: \"peoplePicker\",\n     viewClass: 74\n    };\nAddStepForm(appBase, peoplePicker);\nStepDeclare(appBase, peoplePicker, 'peoplePicker);\n\n// After Script for \"peoplePicker\"\nthisView := peoplePicker;\n// make the template a peoplePicker\n// NOTE: this is only because the current platform file\n// \t\tdoes not have protoPeoplePicker defined yet\nRemoveSlot(thisView, 'viewClass);\nRemoveSlot(thisView, 'viewFlags);\nthisView._proto:= protoPeoplePicker;\n\n\n_view001 :=\n    {\n     buttonClickScript:\n       func()\n       begin\n       \twhatSelected:open();\n       end,\n     text: \"What is selected\",\n     viewBounds: {left: -100, top: 10, right: -10, bottom: 24},\n     viewJustify: 8396966,\n     _proto: @226\n    };\nAddStepForm(appBase, _view001);\n\n\n_view002 :=\n    {text: \" DataClass\",\n     viewBounds: {left: 10, top: 0, right: 75, bottom: 0},\n     viewFlags: 515,\n     currentType: 0,\n     buttonClickScript:\n       func()\n       begin\n       \tself.popup := Clone(kTypePickerArray) ;\n       \tpopup[currentType] := Clone(popup[currentType]) ;\n       \tpopup[currentType].mark := kCheckMarkChar ;\n\n       \tinherited:ButtonClickScript();\t\t// call the inherited version to unhilite the button\n       end,\n     pickActionScript:\n       func(itemSelected)\n       begin\n       \tcurrentType := itemSelected ;\n\n       \tinherited:?pickActionScript(itemSelected);\t\t// call the inherited version to unhilite the button\n\n       \t// NOTE: the following code will NOT update the cursor\n       \t//\t\t\tfor the listPicker, it will not \"filter\" out\n       \t//\t\t\titems (e.g. changing to meetingPlace will not remove just people)\n\n       \tpeoplePicker:ChangeDataClass(popup[itemSelected].dataClass) ;\n       \tpeoplePicker:Update() ;\n       end,\n     viewJustify: 8401094,\n     _proto: @386\n    };\nAddStepForm(appBase, _view002);\n\n\n_view003 := {_proto: @401};\nAddStepForm(appBase, _view003);\n\n\nwhatSelected :=\n    {viewBounds: {left: -1, top: 72, right: 106, bottom: 188},\n     debug: \"whatSelected\",\n     _proto: @180\n    };\nAddStepForm(appBase, whatSelected);\nStepDeclare(appBase, whatSelected, 'whatSelected);\n\n_view004 :=\n    {\n     buttonClickScript:\n       func(textIndex)\n       begin\n       \tprint(\"selected index \" & textIndex);\n       end,\n     viewBounds: {left: 0, top: 0, right: 0, bottom: 116},\n     viewFont: ROM_fontSystem9,\n     viewLines: 6,\n     viewSetupFormScript:\n       func()\n       begin\n       \t//call the getSelected fucntion with true to return only the items that are currently selected'\n       \t//note: as items are selected nameRef's are created and put in the selected array.  The\n       \t//getSelected function returns an array of the selected items and removes all other nameRef's\n\n       \tlocal myArray := [];\n       \tforeach item in peoplePicker:getSelected(true) do\n       \tbegin\n       \t\tif item.company then\n       \t\t\tAddArraySlot(myArray,(item.company));\n       \t\tif item.name then\n       \t\t\tAddArraySlot(myArray,(item.name.first && item.name.last));\n       \t\tif item.group then\n       \t\t\tAddArraySlot(myArray,(item.group));\n       \tend;\n\n       \tself.listItems := myArray;\n       \t:SetupList();\n       end,\n     listItems: nil,\n     viewJustify: 48,\n     viewFormat: 1,\n     useScrollers: true,\n     _proto: @228\n    };\nAddStepForm(whatSelected, _view004);\n\n\nconstant |layout_peoplePicker.t| := appBase;\n// End of file peoplePicker.t",
+   "shared": true,
+   "chars": 5918
+  },
+  {
+   "file": "PeoplePicker-1.sea.hqx/PeoplePicker-1/projectData",
+   "kind": "text",
+   "text": "/*\n**      Newton Developer Technical Support Sample Code\n**\n**      PeoplePicker,  Demostrates the basic People picker.\n**\n**      by Stephen Harris, Newton Developer Technical Support\n**\n**      Copyright © 1993-1995 by Apple Computer, Inc.  All rights reserved.\n**\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation is 100% yours.  You are not\n**      permitted to modify and redistribute the source as \"DTS Sample Code.\"\n**      If you are going to re-distribute the source, we require that you\n**      make it clear in the source that the code was descended from\n**      Apple-provided sample code, but that you've made changes.\n*/\n\n/*This PeoplePicker demonstrates the basic peoplePicker.\n*/\n\n\nconstant kAppTitle:= \"The People Picker\";\n\n\n// constants for the type of people picker\n\nconstant kTypePickerArray := '[\n\t{item: \"People\", dataClass: |NameRef.People|},\n\t{item: \"Phone numbers\", dataClass: |NameRef.Phone|},\n\t{item: \"Fax numbers\", dataClass: |NameRef.Fax|},\n\t{item: \"Email addresses\", dataClass: |NameRef.email|},\n\t{item: \"Meeting places\", dataClass: |NameRef.meetingPlace|},\n] ;",
+   "shared": true,
+   "chars": 1232
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "PeoplePicker-1.sea.hqx",
+   "size": 42044,
+   "role": "archive",
+   "download": "unna/apple/development/Examples/SampleCodeMac/PeoplePicker-1.sea.hqx"
+  },
+  {
+   "file": "PeoplePicker-1.sea.hqx/PeoplePicker-1/projectData",
+   "size": 1236,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "PeoplePicker-1.sea.hqx/PeoplePicker-1/PeoplePicker.text",
+   "size": 5980,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "PeoplePicker-1.sea.hqx/PeoplePicker-1/README.peoplePicker",
+   "size": 1448,
+   "role": "other"
+  },
+  {
+   "file": "PeoplePicker-1.sea.hqx/PeoplePicker-1/peoplePicker.pkg",
+   "size": 7000,
+   "role": "package",
+   "download": "unpacked/e1375a783316/peoplePicker.pkg"
+  },
+  {
+   "file": "PeoplePicker-1.sea.hqx/PeoplePicker-1/peoplePicker.t",
+   "size": 6324,
+   "role": "other"
+  },
+  {
+   "file": "PeoplePicker-1.sea.hqx/PeoplePicker-1/PeoplePicker",
+   "size": 516,
+   "role": "other"
+  }
+ ],
+ "notPackages": []
+}

@@ -1,0 +1,152 @@
+{
+ "id": "development-debugger-images",
+ "docs": [
+  {
+   "file": "README",
+   "kind": "text",
+   "text": "Debugger Images for Hammer and Newtsbug\n\nIn this directory, you'll find debugger images for the two low-level\ndebuggers of the Newton. Newtsbug needs a ROM image which is the AIF\nmade out of the source of the ROM, with more or less symbols\nexported. Hammer needs the same image plus a high image which is the\nROM Extension 0 of your Newton or very similar (type: rex0,\ncreator: HMR6). Hammer will work with your Newton's REX0.\n\nBoth images are included for 2.1 models and the MP120 US.\n\nYou'll find only the AIF for the MP120 D and the MP130 US here.\nYou can create the high image with Newtsbug. Please note that you\nshould be familiar with Newtsbug to do that.\n\nLook for the last occurrence of RExBlock in the ROM (between 00000000\nand 08000000). Newtsbug only allows you to search a long, so look for\n52457842 ('RExB') and check by displaying the memory that it's\nfollowed by 6C6F636B ('lock').\n\nAlternatively, you can dump the whole ROM (Save Memory from the File\nmenu) and do all that on the Mac with an Hex editor.\n\nThe fifth ULong after this signature is the length of the ROM\nExtension (> 840 KB on the MP2x00 US) (Cf OS600:ROMExtension.h). Just\ndump the whole extension (Save Memory from Newtsbug) and name the\nfile with the same name as the ROM Image but replace 'image' by 'high'.\nPut it next to the AIF. You can set the creator and the type as noticed,\nbut it's not required.",
+   "chars": 1386
+  },
+  {
+   "file": "README.txt",
+   "kind": "text",
+   "text": "Debugger Images for Hammer and Newtsbug\nVersion 2 (20030608)\n\nIn this directory, you'll find debugger images for the two low-level\ndebuggers of the Newton. Newtsbug needs a ROM image which is the AIF\nmade out of the source of the ROM, with more or less symbols\nexported. Hammer needs the same image plus a high image which is the\nROM Extension 0 of your Newton or very similar (type: rex0,\ncreator: HMR6). Hammer will work with your Newton's REX0.\n\nBoth images are included for 2.1 models, the MP120 US and the MP120 D.\n\nYou'll find only the AIF for the MP130 US here. I think that the MP130 D\nhas the same ROM as the MP120 D (I vaguely recall Frank saying so),\nwhich would mean that if you want to debug with a MP130 D, just use the\nMP120 D images.\n\nIf you have a non standard 2.x model such as a Dr. Schlumberger (French\nMP2000), send it my way ;)\nSeriously, debugging with such beasts is possible, but one has to\nextract the ROM file entirely. Usually, when you run Hammer with a ROM\nimage and you connect a Newton with a non matching image, Hammer asks\nyou if you want to re-program the ROM. This does not work with common\nunits, it may work with EVT units around. But I disgress.\n\nIf you want to enjoy the power of Hammer with your MP130 US, you have\ntwo methods:\n- copy the MP120 US or D image and rename it properly so Hammer will use\nit with your MP130. Hammer may give you weird error messages because the\nREX0 doesn't match.\n- connect your MP130 to Newtsbug and dump the Rex0 there.\n\nYou need to find (Memory menu) the last occurrence of RExBlock in the\nROM (between 00000000 and 08000000). Newtsbug only allows you to search\na long, so look for 52457842 ('RExB') and check by displaying the memory\nthat it's followed by 6C6F636B ('lock'). This can be long. The last\noccurrence might be the third one, it's definitely not the first one.\nAnd you cannot search backward. If you run Newtsbug in Classic or\nBasilisk II, you can do other things, but if you do not, you'd better\nhave a good book.\n\nAlternatively, you can dump the whole ROM (Save Memory from the File\nmenu) and do all that on the Mac with an Hex editor.\n\nThe fifth ULong *after* this signature is the length of the ROM\nExtension (> 840 KB on the MP2x00 US).\n\nHere are the first bytes of the MP120 D high image:\n52 45 78 42 6C 6F 63 6B  00 00 1E CE 00 00 00 01\n01 00 00 00 00 02 00 00  00 0E 3F 10 00 00 00 00\n\nThe fifth ULong is 000E3F10. Just to give you an idea of what I mean by\nfifth ULong after the signature.\n\nOn the MP2x00 US, it is:\n52 45 78 42 6C 6F 63 6B  00 00 98 E6 00 00 00 01\n01 00 00 00 00 02 00 00  00 0C E3 FC 00 00 00 00\n\n(just get an Hex editor if you want to know for the other units).\n\nIf you want to know where I learnt about all this, have a look at\nOS600:ROMExtension.h.\n\nYou need to dump the whole extension (Save Memory from Newtsbug) and\nname the file with the same name as the ROM Image but replace 'image' by\n'high'.\nPut it next to the AIF. You can set the creator and the type as noticed,\nbut it's not required (MP120s creators are not set properly).",
+   "chars": 3050
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "MP120D.img.bin",
+   "size": 4395264,
+   "role": "archive",
+   "download": "unna/development/Debugger_Images/MP120D.img.bin"
+  },
+  {
+   "file": "MP120_D.sit",
+   "size": 2767248,
+   "role": "archive",
+   "download": "unna/development/Debugger_Images/MP120_D.sit"
+  },
+  {
+   "file": "MP120_US.sit",
+   "size": 3096366,
+   "role": "archive",
+   "download": "unna/development/Debugger_Images/MP120_US.sit"
+  },
+  {
+   "file": "MP130_US.sit",
+   "size": 2770976,
+   "role": "archive",
+   "download": "unna/development/Debugger_Images/MP130_US.sit"
+  },
+  {
+   "file": "MP2100_D.sit",
+   "size": 3927295,
+   "role": "archive",
+   "download": "unna/development/Debugger_Images/MP2100_D.sit"
+  },
+  {
+   "file": "MP2x00_US.sit",
+   "size": 3888870,
+   "role": "archive",
+   "download": "unna/development/Debugger_Images/MP2x00_US.sit"
+  },
+  {
+   "file": "eMate_300.sit",
+   "size": 3777222,
+   "role": "archive",
+   "download": "unna/development/Debugger_Images/eMate_300.sit"
+  },
+  {
+   "file": "MP120D.img.bin/MP120 D.img",
+   "size": 4394168,
+   "role": "other"
+  },
+  {
+   "file": "MP120_D.sit/MP120 D/Icon\r",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "MP120_D.sit/MP120 D/Newton MP120 (53xxxx)DEU image",
+   "size": 7159948,
+   "role": "other"
+  },
+  {
+   "file": "MP120_US.sit/MP120 US/Newton MP120 (51xxxx) high",
+   "size": 944860,
+   "role": "other"
+  },
+  {
+   "file": "MP120_US.sit/MP120 US/Icon\r",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "MP120_US.sit/MP120 US/Newton MP120 (51xxxx) image",
+   "size": 7107776,
+   "role": "other"
+  },
+  {
+   "file": "MP130_US.sit/MP130 US/Icon\r",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "MP130_US.sit/MP130 US/Newton MP130 (52xxxx) image",
+   "size": 7018384,
+   "role": "other"
+  },
+  {
+   "file": "MP2100_D.sit/MP2100 D/Senior DCirrusNoDebug high",
+   "size": 905644,
+   "role": "other"
+  },
+  {
+   "file": "MP2100_D.sit/MP2100 D/Senior DCirrusNoDebug image",
+   "size": 9137984,
+   "role": "other"
+  },
+  {
+   "file": "MP2x00_US.sit/MP2x00 US/Senior CirrusNoDebug image",
+   "size": 9349820,
+   "role": "other"
+  },
+  {
+   "file": "MP2x00_US.sit/MP2x00 US/Icon\r",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "MP2x00_US.sit/MP2x00 US/Senior CirrusNoDebug high",
+   "size": 844796,
+   "role": "other"
+  },
+  {
+   "file": "README",
+   "size": 1386,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/development/Debugger_Images/README"
+  },
+  {
+   "file": "README.txt",
+   "size": 3052,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/development/Debugger_Images/README.txt"
+  },
+  {
+   "file": "eMate_300.sit/eMate 300/Newt KNoDebug high",
+   "size": 1592316,
+   "role": "other"
+  },
+  {
+   "file": "eMate_300.sit/eMate 300/Newt KNoDebug image",
+   "size": 8337724,
+   "role": "other"
+  }
+ ],
+ "notPackages": []
+}

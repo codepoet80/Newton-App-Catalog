@@ -1,0 +1,60 @@
+{
+ "id": "applications-medical-medicalc1-0",
+ "docs": [
+  {
+   "file": "ReadME.1st",
+   "kind": "text",
+   "text": "Quick start for installing Medicalc:\n\nInstall both Medicalc and MedSoup on your Newton.\n\nRun MedSoup if you want to create a default druglist on the Newton.\nYou can delete MediSoup once it's been run.\n\nNow run Medicalc",
+   "chars": 218
+  },
+  {
+   "file": "Medicalc 1.0 docs.doc",
+   "kind": "word",
+   "text": "Medicalc 1.0\nby Vernon W. Huang, MD\nhuangv@well.sf.ca.us\nCIS: 74127,2023\n\n\nIf you are using a previous version of Medicalc please manually delete it before installing this version.\n\nDISCLAIMER:  This program comes with no warranty or guarantees of performance or accuracy whatsoever.  All calculations that it performs should be double checked using a recognized medical reference.\n\nAll Drug information and calculations should be rechecked with a current drug reference or materials from the manufacturer.  This program may be freely distributed on any bulletin board provided that it is accompanied by this documentation.  It may not be commercially redistributed on floppy disk or CD-ROM without the express written permission of the author.  It may not be bundled with any commercial program without the express written permission of the author.\n\nNOTICE:  This software is released as shareware.  If you find it useful please send $20 ($10 for students) to:\n\nVernon Huang\n130 East Yale Loop\nIrvine, CA 92714\nattn: Medicalc registration.\n\nRegistration entitles you to free upgrades in the 1.xx versions as I increase the numbers of formulas supported.  Registered users will also be able to have more than 25 entries in the Pediatric and Stat Med references.\n\nRegistered users of 1.xx will also receive a discount toward upgrading to version 2.0 which will incorporate the ability to save patient lab values.  I have no idea when 2.0 will be done.\n\nRegistered users will also receive NTK source code adding to the “soups” that medicalc accesses.  With this code and the Newton Toolkit one can use the computer to enter new medications.\n\nWHAT IT DOES:  Medicalc calculates values pertinent to patient care using recognized algorithms.  It can save you time in the hospital and help you to rationalize the purchase of the your Newton MessagePad.\n\nFEATURES:\nChem-7 analysis--calculates osmolality, anion gap, estimated creatinine clearance and, in hypernatremic patients, free water deficit.\n\n1) Osmolality = Na*2 + Glu/18 + BUN/2.8\n2) Anion Gap = Na - (Cl+CO2)\n3) Estimated Creatinine Clearance = [(140-age)(Weight)] / (72 x Creatinine)\n4) Free Water Deficit = 0.6 x Na x Weight / 140\n\n\nBSA--Calculates body surface area.\nBSA = Wt(kg)^0.425 * Ht(cm)^0.725 * 1000\n\nANC--Calculates Absolute Neutrophil Count\nANC = WBC Count * %PMN's\n\nPedsRx and STAT Rx--Accesses two user configurable drug references.  Each of these references shows generic name, trade name, indications, dosing information, formulations and notes.  The users has the choice to view sorted entries by generic or trade name.\n\nThe drug references also let the user set a default guideline for dosing medication based on weight.  Note that the number saved is in mg/kg/dose.\n\nIV CALC:  A handy calculator for figuring out what rate to set an IV at to deliver medication based on mg/min, mg/hr, mg/kg/min, mic/kg/min, etc.  Check it out to see what I’m talking about.\n\nUsing Medicalc:  Using Medicalc is fairly self explanatory.  Simply push on the desired buttons and enter text in the blank lines.  When adding or editing a drug reference I suggest double tapping on the fields in the screen and using the pop up keyboard to enter drug names since these will not be found in the Newton’s dictionary.\n\nNew drug entries are saved in the default user store.  I strongly recommend using Medicalc and storing entries on a PCMIA card.  As Medicalc consumes almost 70k of memory, storage on the Newton’s internal memory is NOT recommended.\n\nOf course the best way to enter new drug information is to become a Newton developer and register Medicalc to receive the MediSoup NTK source code.\n\nMEDISOUP: This Newton app installs a few demo medications that can be accessed from Medicalc.  The information in Medisoup is demonstratory only and comes with no warranties or guarantees of accuracy whatsoever.\nyou can run Medisoup either before or after running Medicalc for the first time.\n\nMedisoup can be deleted from the Newton once it has been run.\n\nFeatures to be added in future versions 1.xx:\n• ACLS and PALS algorithms with pediatric dosage by weight calculated.\n• Pediatric maintenance fluids.\n• Other formulas that users demand that aren’t too hard to implement.\n\nCONTACTING THE AUTHOR:  Please send your comments, complaints, desires to me via e-mail or at the above address.  If you have a database of medications, I would be particularly interested in hearing from you.\n\nENJOY!\nVernon W. Huang, MD\nOctober 30, 1993\nStat Drug InfoS\nDD01DDAP\n®”jÌ®ˆúG\nbç\nStat Drugs\nDD01DDAP\n®”YÍ®¯hÛ\nPD info\n®”jÌ®ˆúG\nÜ˙˙˙˙˙˙ıÎÊı‡‡‡‡‡ÎÎÎÎıÿÿ–ÿ»¿»ªÎÎ∂ªÎÎıÎ\n\"&p&r>0u.\n(ˇ‹ˇ‚\nHˇ‹ˇ‚\n-:WriteMove II\nNew YorkÄ\nMedicalc 1.0 docs\nVernon Huang\nVernon Huang",
+   "chars": 4721
+  },
+  {
+   "file": "Medicalc 1.0 Documentation.txt",
+   "kind": "text",
+   "text": "Medicalc 1.0\nby Vernon W. Huang, MD\nhuangv@well.sf.ca.us\nCIS: 74127,2023If you are using a previous version of Medicalc please manually delete it before installing this version.\nDISCLAIMER:  This program comes with no warranty or guarantees of performance or accuracy whatsoever.  All calculations that it performs should be double checked using a recognized medical reference.  All Drug information and calculations should be rechecked with a current drug reference or materials from the manufacturer.  This program may be freely distributed on any bulletin board provided that it is accompanied by this documentation.  It may not be commercially redistributed on floppy disk or CD-ROM without the express written permission of the author.  It may not be bundled with any commercial program without the express written permission of the author.\nNOTICE:  This software is released as shareware.  If you find it useful please send $20 ($10 for students) to:\nVernon Huang130 East Yale LoopIrvine, CA 92714attn: Medicalc registration.  Registration entitles you to free upgrades in the 1.xx versions as I increase the numbers of formulas supported.  Registered users will also be able to have more than 25 entries in the Pediatric and Stat Med references.\nRegistered users of 1.xx will also receive a discount toward upgrading to version 2.0 which will incorporate the ability to save patient lab values.  I have no idea when 2.0 will be done.\nRegistered users will also receive NTK source code adding to the “soups” that medicalc accesses.  With this code and the Newton Toolkit one can use the computer to enter new medications.\nWHAT IT DOES:  Medicalc calculates values pertinent to patient care using recognized algorithms.  It can save you time in the hospital and help you to rationalize the purchase of the your Newton MessagePad.\nFEATURES: •Chem-7 analysis--calculates osmolality, anion gap, estimated creatinine clearance and, in hypernatremic patients, free water deficit.1) Osmolality = Na*2 + Glu/18 + BUN/2.82) Anion Gap = Na - (Cl+CO2)3) Estimated Creatinine Clearance = [(140-age)\n(Weight)] / (72 x Creatinine)4) Free Water Deficit = 0.6 x Na x Weight / 140•BSA--Calculates body surface area.\nBSA = Wt(kg)^0.425 * Ht(cm)^0.725 * 1000•ANC--Calculates Absolute Neutrophil Count ANC = WBC Count * %PMN's •Peds Rx and STAT Rx--Accesses two user configurable drug references.  Each of these references shows generic name, trade name, indications, dosing information, formulations and notes.  The users has the choice to view sorted entries by generic or trade name.\nThe drug references also let the user set a default guideline for dosing medication based on weight.  Note that the number saved is in mg/kg/dose.\n•IV CALC:  A handy calculator for figuring out what rate to set an IV at to deliver medication based on mg/min, mg/hr, mg/kg/min, mic/kg/min, etc.  Check it out to see what I’m talking about.\nUsing Medicalc:  Using Medicalc is fairly self explanatory.  Simply push on the desired buttons and enter text in the blank lines.  When adding or editing a drug reference I suggest double tapping on the fields in the screen and using the pop up keyboard to enter drug names since these will not be found in the Newton’s dictionary.\nNew drug entries are saved in the default user store.  I strongly recommend using Medicalc and storing entries on a PCMIA card.  As Medicalc consumes almost 70k of memory, storage on the Newton’s internal memory is NOT recommended.\nOf course the best way to enter new drug information is to become a Newton developer and register Medicalc to receive the MediSoup NTK source code.\nMEDISOUP: This Newton app installs a few demo medications that can be accessed from Medicalc.  The information in Medisoup is demonstratory only and comes with no warranties or guarantees of accuracy whatsoever.you can run Medisoup either before or after running Medicalc for the first time.\nMedisoup can be deleted from the Newton once it has been run.\nFeatures to be added in future versions 1.xx:\n• ACLS and PALS algorithms with pediatric dosage by weight calculated.\n• Pediatric maintenance fluids.\n• Other formulas that users demand that aren’t too hard to implement.\nCONTACTING THE AUTHOR:  Please send your comments, complaints, desires to me via e-mail or at the above address.  If you have a database of medications, I would be particularly interested in hearing from you.\nENJOY!Vernon W. Huang, MDOctober 30, 1993",
+   "chars": 4448
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "MediSoup.pkg",
+   "size": 32576,
+   "role": "package",
+   "download": "unna/applications/medical/MediCalc1.0/MediSoup.pkg"
+  },
+  {
+   "file": "Medicalc 1.0 Documentation.txt",
+   "size": 4595,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/medical/MediCalc1.0/Medicalc 1.0 Documentation.txt"
+  },
+  {
+   "file": "Medicalc 1.0 docs.doc",
+   "size": 6656,
+   "role": "document",
+   "kind": "word",
+   "download": "unna/applications/medical/MediCalc1.0/Medicalc 1.0 docs.doc"
+  },
+  {
+   "file": "Medicalc 1.0.pkg",
+   "size": 68040,
+   "role": "package",
+   "download": "unna/applications/medical/MediCalc1.0/Medicalc 1.0.pkg"
+  },
+  {
+   "file": "ReadME.1st",
+   "size": 218,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/medical/MediCalc1.0/ReadME.1st"
+  }
+ ],
+ "notPackages": []
+}

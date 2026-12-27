@@ -1,0 +1,241 @@
+{
+ "id": "apple-development-examples-endpoints-simpleserial",
+ "docs": [
+  {
+   "file": "Simple Serial.sea/Simple Serial/Simple Serial Lab/constants",
+   "kind": "text",
+   "text": "constant kMessage_Disconnected := \"Ready to connect…\";\nconstant kMessage_Listening := \"Waiting for connection...\";\nconstant kMessage_Connecting := \"Connecting...\";\nconstant kMessage_Connected := \"Connected, awaiting disconnect...\";\nconstant kMessage_Disconnecting := \"Disconnecting, please wait...\";\nconstant kMessage_NoPhoneNumber := \"Please specify a phone number to dial.\";\nconstant kMessage_ConnectFailed := \"Connection not established; no response.\";\nconstant kMessage_ConnectECFailed := \"A reliable connection could not be established.\";\nconstant kMessage_BufferOverrun := \"The communications data buffer was overrun and has been reset.\";\nconstant kMessage_LostConnection := \"The connection seems to have dropped.\";\nconstant kMessage_ModemNotResponding := \"The modem is not responding.\";\nconstant kMessage_ModemPhoneLineBusy := \"The line is busy.\";\nconstant kMessage_ModemLineNoAnswer := \"There was no answer.\";\nconstant kMessage_ModemNoDialtone := \"There is no dialtone.\";\nconstant kMessage_ModemNotFound := \"There does not appear to be a modem attached to this unit.\";\nconstant kMessage_Timeout := \"The connection seems to have timed out.\";\nconstant kMessage_PortInUse := \"Another application seems to be using the communications port.\";",
+   "chars": 1245
+  },
+  {
+   "file": "Simple Serial.sea/Simple Serial/Simple Serial Lab/ShortFile",
+   "kind": "text",
+   "text": "Just some text to download to see the contents of one line of a file",
+   "chars": 68
+  },
+  {
+   "file": "Simple Serial.sea/Simple Serial/Simple Serial Solution/constants",
+   "kind": "text",
+   "text": "constant kMessage_Disconnected := \"Ready to connect…\";\nconstant kMessage_Listening := \"Waiting for connection...\";\nconstant kMessage_Connecting := \"Connecting...\";\nconstant kMessage_Connected := \"Connected, awaiting disconnect...\";\nconstant kMessage_Disconnecting := \"Disconnecting, please wait...\";\nconstant kMessage_NoPhoneNumber := \"Please specify a phone number to dial.\";\nconstant kMessage_ConnectFailed := \"Connection not established; no response.\";\nconstant kMessage_ConnectECFailed := \"A reliable connection could not be established.\";\nconstant kMessage_BufferOverrun := \"The communications data buffer was overrun and has been reset.\";\nconstant kMessage_LostConnection := \"The connection seems to have dropped.\";\nconstant kMessage_ModemNotResponding := \"The modem is not responding.\";\nconstant kMessage_ModemPhoneLineBusy := \"The line is busy.\";\nconstant kMessage_ModemLineNoAnswer := \"There was no answer.\";\nconstant kMessage_ModemNoDialtone := \"There is no dialtone.\";\nconstant kMessage_ModemNotFound := \"There does not appear to be a modem attached to this unit.\";\nconstant kMessage_Timeout := \"The connection seems to have timed out.\";\nconstant kMessage_PortInUse := \"Another application seems to be using the communications port.\";",
+   "chars": 1245
+  },
+  {
+   "file": "Simple Serial.sea/Simple Serial/Simple Serial Solution/ShortFile",
+   "kind": "text",
+   "text": "Just some text to download to see the contents of one line of a file",
+   "chars": 68
+  },
+  {
+   "file": "SimpleSerial.sea/Simple Serial/Simple Serial Lab/constants",
+   "kind": "text",
+   "text": "constant kMessage_Disconnected := \"Ready to connect…\";\nconstant kMessage_Listening := \"Waiting for connection...\";\nconstant kMessage_Connecting := \"Connecting...\";\nconstant kMessage_Connected := \"Connected, awaiting disconnect...\";\nconstant kMessage_Disconnecting := \"Disconnecting, please wait...\";\nconstant kMessage_NoPhoneNumber := \"Please specify a phone number to dial.\";\nconstant kMessage_ConnectFailed := \"Connection not established; no response.\";\nconstant kMessage_ConnectECFailed := \"A reliable connection could not be established.\";\nconstant kMessage_BufferOverrun := \"The communications data buffer was overrun and has been reset.\";\nconstant kMessage_LostConnection := \"The connection seems to have dropped.\";\nconstant kMessage_ModemNotResponding := \"The modem is not responding.\";\nconstant kMessage_ModemPhoneLineBusy := \"The line is busy.\";\nconstant kMessage_ModemLineNoAnswer := \"There was no answer.\";\nconstant kMessage_ModemNoDialtone := \"There is no dialtone.\";\nconstant kMessage_ModemNotFound := \"There does not appear to be a modem attached to this unit.\";\nconstant kMessage_Timeout := \"The connection seems to have timed out.\";\nconstant kMessage_PortInUse := \"Another application seems to be using the communications port.\";",
+   "chars": 1245
+  },
+  {
+   "file": "SimpleSerial.sea/Simple Serial/Simple Serial Lab/ShortFile",
+   "kind": "text",
+   "text": "Just some text to download to see the contents of one line of a file",
+   "chars": 68
+  },
+  {
+   "file": "SimpleSerial.sea/Simple Serial/Simple Serial Solution/constants",
+   "kind": "text",
+   "text": "constant kMessage_Disconnected := \"Ready to connect…\";\nconstant kMessage_Listening := \"Waiting for connection...\";\nconstant kMessage_Connecting := \"Connecting...\";\nconstant kMessage_Connected := \"Connected, awaiting disconnect...\";\nconstant kMessage_Disconnecting := \"Disconnecting, please wait...\";\nconstant kMessage_NoPhoneNumber := \"Please specify a phone number to dial.\";\nconstant kMessage_ConnectFailed := \"Connection not established; no response.\";\nconstant kMessage_ConnectECFailed := \"A reliable connection could not be established.\";\nconstant kMessage_BufferOverrun := \"The communications data buffer was overrun and has been reset.\";\nconstant kMessage_LostConnection := \"The connection seems to have dropped.\";\nconstant kMessage_ModemNotResponding := \"The modem is not responding.\";\nconstant kMessage_ModemPhoneLineBusy := \"The line is busy.\";\nconstant kMessage_ModemLineNoAnswer := \"There was no answer.\";\nconstant kMessage_ModemNoDialtone := \"There is no dialtone.\";\nconstant kMessage_ModemNotFound := \"There does not appear to be a modem attached to this unit.\";\nconstant kMessage_Timeout := \"The connection seems to have timed out.\";\nconstant kMessage_PortInUse := \"Another application seems to be using the communications port.\";",
+   "chars": 1245
+  },
+  {
+   "file": "SimpleSerial.sea/Simple Serial/Simple Serial Solution/ShortFile",
+   "kind": "text",
+   "text": "Just some text to download to see the contents of one line of a file",
+   "chars": 68
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Simple Serial.sea",
+   "size": 39724,
+   "role": "archive",
+   "download": "unna/apple/development/Examples/Endpoints/Simple Serial.sea"
+  },
+  {
+   "file": "SimpleSerial.sea",
+   "size": 39724,
+   "role": "archive",
+   "download": "unna/apple/development/Examples/Endpoints/SimpleSerial.sea"
+  },
+  {
+   "file": "Simple Serial.sea/Simple Serial/Simple Serial Solution/ShortFile",
+   "size": 69,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Simple Serial.sea/Simple Serial/Simple Serial Solution/Simple Serial.pkg",
+   "size": 19436,
+   "role": "package",
+   "download": "unpacked/a183b4cd765f/Simple Serial.pkg"
+  },
+  {
+   "file": "Simple Serial.sea/Simple Serial/Simple Serial Solution/constants",
+   "size": 1246,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Simple Serial.sea/Simple Serial/Simple Serial Solution/debugProto",
+   "size": 6412,
+   "role": "other"
+  },
+  {
+   "file": "Simple Serial.sea/Simple Serial/Simple Serial Solution/Comms.rsrc",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "Simple Serial.sea/Simple Serial/Simple Serial Solution/MAC modem",
+   "size": 1865,
+   "role": "other"
+  },
+  {
+   "file": "Simple Serial.sea/Simple Serial/Simple Serial Solution/Main",
+   "size": 16096,
+   "role": "other"
+  },
+  {
+   "file": "Simple Serial.sea/Simple Serial/Simple Serial Solution/Simple Serial",
+   "size": 1734,
+   "role": "other"
+  },
+  {
+   "file": "Simple Serial.sea/Simple Serial/Simple Serial Lab/ShortFile",
+   "size": 69,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Simple Serial.sea/Simple Serial/Simple Serial Lab/Simple Serial.pkg",
+   "size": 19476,
+   "role": "package",
+   "download": "unpacked/ae30d9f23148/Simple Serial.pkg"
+  },
+  {
+   "file": "Simple Serial.sea/Simple Serial/Simple Serial Lab/constants",
+   "size": 1246,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Simple Serial.sea/Simple Serial/Simple Serial Lab/debugProto",
+   "size": 6412,
+   "role": "other"
+  },
+  {
+   "file": "Simple Serial.sea/Simple Serial/Simple Serial Lab/Comms.rsrc",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "Simple Serial.sea/Simple Serial/Simple Serial Lab/MAC modem",
+   "size": 1865,
+   "role": "other"
+  },
+  {
+   "file": "Simple Serial.sea/Simple Serial/Simple Serial Lab/Main",
+   "size": 14314,
+   "role": "other"
+  },
+  {
+   "file": "Simple Serial.sea/Simple Serial/Simple Serial Lab/Simple Serial",
+   "size": 1734,
+   "role": "other"
+  },
+  {
+   "file": "SimpleSerial.sea/Simple Serial/Simple Serial Solution/ShortFile",
+   "size": 69,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "SimpleSerial.sea/Simple Serial/Simple Serial Solution/Simple Serial.pkg",
+   "size": 19436,
+   "role": "package",
+   "download": "unpacked/a183b4cd765f/Simple Serial.pkg"
+  },
+  {
+   "file": "SimpleSerial.sea/Simple Serial/Simple Serial Solution/constants",
+   "size": 1246,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "SimpleSerial.sea/Simple Serial/Simple Serial Solution/debugProto",
+   "size": 6412,
+   "role": "other"
+  },
+  {
+   "file": "SimpleSerial.sea/Simple Serial/Simple Serial Solution/Comms.rsrc",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "SimpleSerial.sea/Simple Serial/Simple Serial Solution/MAC modem",
+   "size": 1865,
+   "role": "other"
+  },
+  {
+   "file": "SimpleSerial.sea/Simple Serial/Simple Serial Solution/Main",
+   "size": 16096,
+   "role": "other"
+  },
+  {
+   "file": "SimpleSerial.sea/Simple Serial/Simple Serial Solution/Simple Serial",
+   "size": 1734,
+   "role": "other"
+  },
+  {
+   "file": "SimpleSerial.sea/Simple Serial/Simple Serial Lab/ShortFile",
+   "size": 69,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "SimpleSerial.sea/Simple Serial/Simple Serial Lab/Simple Serial.pkg",
+   "size": 19476,
+   "role": "package",
+   "download": "unpacked/ae30d9f23148/Simple Serial.pkg"
+  },
+  {
+   "file": "SimpleSerial.sea/Simple Serial/Simple Serial Lab/constants",
+   "size": 1246,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "SimpleSerial.sea/Simple Serial/Simple Serial Lab/debugProto",
+   "size": 6412,
+   "role": "other"
+  },
+  {
+   "file": "SimpleSerial.sea/Simple Serial/Simple Serial Lab/Comms.rsrc",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "SimpleSerial.sea/Simple Serial/Simple Serial Lab/MAC modem",
+   "size": 1865,
+   "role": "other"
+  },
+  {
+   "file": "SimpleSerial.sea/Simple Serial/Simple Serial Lab/Main",
+   "size": 14314,
+   "role": "other"
+  },
+  {
+   "file": "SimpleSerial.sea/Simple Serial/Simple Serial Lab/Simple Serial",
+   "size": 1734,
+   "role": "other"
+  }
+ ],
+ "notPackages": []
+}

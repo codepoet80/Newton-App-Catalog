@@ -1,0 +1,28 @@
+{
+ "id": "utilites-backlight-lightswitch1-2",
+ "docs": [
+  {
+   "file": "README.txt",
+   "kind": "text",
+   "text": "LightSwitch 1.2\n\nThis package adds a small button to the backdrop application that lets you toggle the state of the backlighting on and off.  It is very tiny and very fast and works well with the Power On Backlight control in Power Prefs 2.0.  Note that not all backdrop apps show auxillary buttons.\nRight now this only works on a MP130.  If you install it on a Newton device without a backlight nothing happens.  If you install it on a pre-Newton 2.0 device it will probably display an error.\nYou can install this on a card without getting the \"Remount\" message when you eject but be aware that the extension uses more heap memory this way.  Installed internally it uses less heap.\nRevision History:\nV\n1.2\t12/13/96 - added keyboard shortcut for MP2k\nV1.1  11/06/96 - Tested vs. MP2000V1.0  04/18/96 - MP130 LightSwitch Button This package is free but Copyright 1996 Jim Bailey.\nThis Package can be freely redistributed to electronic sites as long as it is posted in its entirety, including this README.  It can't be sold as a standalone package or as part of commercial package without my written permission.-- Jim Bailey email: <mail to: jdb@shore.net>web: <http://www.tiac.net/users/jdb/index.html>",
+   "chars": 1201
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "LightSwitch.pkg",
+   "size": 3652,
+   "role": "package",
+   "download": "unna/utilites/backlight/LightSwitch1.2/LightSwitch.pkg"
+  },
+  {
+   "file": "README.txt",
+   "size": 1285,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/backlight/LightSwitch1.2/README.txt"
+  }
+ ],
+ "notPackages": []
+}

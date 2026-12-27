@@ -1,0 +1,28 @@
+{
+ "id": "utilites-newtcro",
+ "docs": [
+  {
+   "file": "NewtCRO docs.txt",
+   "kind": "text",
+   "text": "NewtCROThis is a simple use of the Newton to provide the display functions of a C.R.O. It receives 8bit A/D conversions into the serial port and tries to display them as a graph. It was designed to receive 32 samples before it changes the display. Very beta/alpha. Press the•Test button for a sample display.•Send button for a string that can be looped back to the serial port to trigger the display.•CR button sends a <CR> to trigger an A/D converter to send samples.NewtCRO © 1994 Paul B JonesInfo fromPaul B JonesP.O. box 208Moora 6510Western Australia",
+   "chars": 555
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "NewtCRO docs.txt",
+   "size": 555,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/NewtCRO/NewtCRO docs.txt"
+  },
+  {
+   "file": "NewtCRO.pkg",
+   "size": 34764,
+   "role": "package",
+   "download": "unna/utilites/NewtCRO/NewtCRO.pkg"
+  }
+ ],
+ "notPackages": []
+}

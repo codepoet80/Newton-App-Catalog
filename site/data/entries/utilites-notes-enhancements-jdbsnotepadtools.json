@@ -1,0 +1,117 @@
+{
+ "id": "utilites-notes-enhancements-jdbsnotepadtools",
+ "docs": [
+  {
+   "file": "Notepad Tools-README.txt",
+   "kind": "text",
+   "text": "This folder (directory) contains a set of four auto-parts that I wrote for my own use with the Notepad.  Bullet List Button is a fancy bullet list generator that lets you choose between several bullet styles and lets you indent.  It is implemented as a status bar button in the Notepad.\nOtherkey is a simplified alphanumeric keyboard that replaces the built-in version but allows you get to the original keyboard or Graffiti when you need it.  There is a standard size and IMO a more convenient large keyboard that you can choose from (only one can be installed at a time.)  The main feature is that the keyboard doesn't ask you if you want to add the word to the word list.\nSelect\nAll is a set of two actions that are added to the Notepad action button (the envelope attached to each note).  One menu item, Select All, lets you select all of the text in the note (even if it is longer than the screen) and the other menu item, Paste, lets you paste any object to the note even if it is bigger than the screen.\nTimestamper is another action menu item that is added to the Notepad action button that lets you change the timestamp of the note to the current date and time.  This moves the note forward in the notepad so that it is the last item in the notepad roll.\nEach package is pretty small and combined they take up less than 3k of heap when installed.  They all can be installed either internally or on a PCMCIA card without problems.\nRevision History:7/18/95 - New Otherkey, adds Graffiti button7/15/95 - Initial Public Version This package is free but Copyright 1995 Jim Bailey.\nThis group of Packages can be freely redistributed to electronic sites as long as it is posted in its entirety, including this README.  It can't be sold as a standalone package or as part of commercial package without my written permission.-- Jim Bailey\nSoftware Consulting Services for Mobile ComputingInternet: jdb@tiac.net\nNewtonMail: jdb (jdb@eworld.com)",
+   "chars": 1943
+  },
+  {
+   "file": "Bullet List Button/Bullet List Button-README",
+   "kind": "text",
+   "text": "This package adds a button to the status bar of the Notepad that helps you create bullet list outlines.  It has variable tab levels and the ability to choose different bullet list markers.\n\nWhen the button is first installed you see a new button on the status bar in the notepad.  You need to establish an insertion point before you tap the button.  If you hear a beep when you tap the button it means that there is no insertion point.  Tap somewhere on the notepad once, to get a new insertion point at the tap location.  Now, tap (but don't hold) briefly on the button.  A new bullet is placed on the note.\n\nTo change to a different bullet marker, tap the button, but this time hold the pen on the button until you hear a squeak (about 1/2 second) and a pop-up list appears.  To change to a different marker, choose any of the items in the list.  The new marker is placed in the note at the current insertion point.  The button shows the last bullet marker used and now if you tap on the button, the new marker is used.\n\nYou can also tap on the right or left arrows to change the indentation level.  The button keeps track of the marker for each level.  If you haven't reached a particular level before, then the current marker is used until you change it to something else.  The number next to the right arrow is the current indentation level.\n\nThere is a bug (or feature ?) in the current Newton system that occasionally will remove all formatting information and squeeze all of your text together into one paragraph.  This occurs most often when you use letter-by-letter mode but I believe that it can happen under other circumstances also.  It is theoretically possible to make a bullet list generator that isn't susceptable to this problem but I haven't done the work to make that happen, maybe someday in the future.\n\nThis package is an auto-part (no icon in the extras drawer).  It can be installed either internally or on a PCMCIA card.  It takes up about 1400 bytes of heap when installed.\n\nRevision History:\n\n7/15/95 - Updated for UI changes\n\nAdded delayed Popup, now a simple tap uses the last mode\nHolding down the button, pops up the bullet list\nKeeps the status bar button hilited now, as appropriate\nUses a variable size tab array to save heap memory\nGeneral memory cleanup\n\n7/14/95 - Initial Public Version - Updated private version to use NTK 1.5\n\nThis package is free but Copyright 1995 Jim Bailey.\n\nThis Package can be freely redistributed to electronic sites as long as it is posted in its entirety, including this README.  It can't be sold as a standalone package or as part of commercial package without my written permission.\n\n--\nJim Bailey          Software Consulting Services for Mobile Computing\nInternet: jdb@tiac.net      NewtonMail: jdb (jdb@eworld.com)",
+   "chars": 2785
+  },
+  {
+   "file": "SelectAll/Select All-README",
+   "kind": "text",
+   "text": "This package adds two new actions to the action (routing) button on the Notepad called \"Select All\" and \"Paste\".  When you choose \"Select All\" from the pop-up, all of the text on that note is selected and hilited.  This includes text that is currently off the screen.  Once the text is selected you can do the normal move and copy operations or use the Styles button in the extras drawer to change the style of the text.\n\nIf you use the pen to move or copy the text to the side of the screen  but the total selection is larger than the total screen you won't be able to move the text back to the notepad.  This is where Paste comes in handy.  If you select Paste the current clipboard object(s) is (are) pasted to the end of that note.  You can paste anything that is in the clipboard, using the Paste action, not just text captured with \"Select All\".  Once the clipboard object is pasted, it is cleared (i.e. it is an move operation and not a copy.)\n\nApple hasn't provided a way for developers to select graphics objects programmatically.  This means that the Select All action only works on text.  There is a partial workaround to this limitation though.  If the graphics object is on the same page as the Action button you can first use the Select All action to select all of the text, then hilite the graphics object.  The graphics object should then be added to the hilited selection.  You can also try it the other way around, select the graphic first, then use select all.  If neither of these workarounds does the trick, try moving just the graphic to a point a little closer to some text.  This might cause the Newton OS to add the graphic to the hilite selection.\n\nRevision History:\n\n7/15/95 - Initial Version\n\nThis package is free but Copyright 1995 Jim Bailey.\n\nThis Package can be freely redistributed to electronic sites as long as it is posted in its entirety, including this README.  It can't be sold as a standalone package or as part of commercial package without my written permission.\n\n--\nJim Bailey          Software Consulting Services for Mobile Computing\nInternet: jdb@tiac.net      NewtonMail: jdb (jdb@eworld.com)",
+   "chars": 2139
+  },
+  {
+   "file": "Timestamper/Timestamper-README",
+   "kind": "text",
+   "text": "This package adds a new action to the action (routing) button on the Notepad called \"Timestamp\".  When you select Timestamp that note is updated to the current date and time.  This has the effect of moving it forward in the notepad to the last item in the Notepad paper roll.  Tapping undo will put the old timestamp back on the note and the note will return to its previous position in the roll.\n\nThis package is an auto-part and doesn't show up in the extras drawer.  It takes up just about 400 bytes of heap and about 2k of storage.  If the package is put on a card and the card is removed then it clears the ability to undo the most recent timestamps.  Any recent timestamps become permanent.\n\nRevision History:\n\n7/14/95 - Initial Public Version - Updated private version to use NTK 1.5\n\nThis package is free but Copyright 1995 Jim Bailey.\n\nThis Package can be freely redistributed to electronic sites as long as it is posted in its entirety, including this README.  It can't be sold as a standalone package or as part of commercial package without my written permission.\n\n--\nJim Bailey          Software Consulting Services for Mobile Computing\nInternet: jdb@tiac.net      NewtonMail: jdb (jdb@eworld.com)",
+   "chars": 1210
+  },
+  {
+   "file": "Otherkey/larger size/Otherkey (large)-README",
+   "kind": "text",
+   "text": "This package replaces the built-in alphanumeric keyboard with one that doesn't ask to \"Add this word to word list?\" whenever it discovers a new word.  You can tap the small  icon on the left side of the keyboard to get to the original built-in keyboard.  If you have Graffiti from Palm Computing installed, you can tap the small G button to get the Graffiti window. The replacement keyboard is active from everywhere on the Newton.  You get the replacement when you double tap on text fields, the notepad or if you tap the keyboard icon in the notepad.\n\nThis version of the keyboard is a bit larger than the built-in keyboard and the original version of Otherkey.  I personally find this version much easier to use and I'm willing to sacrifice the extra screen real-estate to get bigger buttons.  Other than the size difference this replacement keyboard is the same as the smaller version of Otherkey.\n\nThe package containing the replacement keyboard is an auto-part (that means there is no icon in the extras drawer) and it can be installed either internally or on a card.  If the replacement keyboard is open when you eject the card you will get a dialog that says:\n\n\"The Newton still needs the card you removed.  Please insert it now, or information on the card may be damaged.\"\n\nTo get rid of the dialog, put the card back in, close the switch, and wait for the card dialog.  At this point the keyboard is closed and then you can remove the card (as long as other programs on the card cooperate).  If you close the replacement keyboard before you remove the card, you won't see the message.\n\nIf you tap on the replacement keyboard's small keyboard button, the built-in keyboard pops up and performs its normal functions including asking to add words to the word list.  If you want to go back to the replacement keyboard, close the built-in keyboard and then open the keyboard again.  Every time you open the alphanumeric keyboard you will get the replacement keyboard.\n\nIf you have Graffiti installed on your Newton, you get another button to the left of the small keyboard button.  If you tap on the small G Graffiti button, the Graffiti window pops up and works normally.  If you open the replacement keyboard again and tap the small G button while Graffit is open, the Graffiti Window is closed.  If Graffiti is minimized when you tap on the Graffiti button then the window is opened.\n\nThe replacement keyboard does not just patch the built-in keyboard, but is a complete stand-alone keyboard.  The package is about 5 Kbytes installed and takes about 750 bytes of heap when installed.\n\nIf you can think of additional features that you would like for this keyboard let me know, I'll consider adding them.  I could also do other keyboards if someone wants to tell me what they might find useful.\n\nRevision History:\n\n7/18/95 - Added the Graffiti Button\n7/14/95 - Initial Version\n\nThis package is free but Copyright 1995 Jim Bailey.\n\nThis Package can be freely redistributed to electronic sites as long as it is posted in its entirety, including this README.  It can't be sold as a standalone package or as part of commercial package without my written permission.\n\n--\nJim Bailey          Software Consulting Services for Mobile Computing\nInternet: jdb@tiac.net      NewtonMail: jdb (jdb@eworld.com)",
+   "chars": 3302
+  },
+  {
+   "file": "Otherkey/standard size/Otherkey (standard)-README",
+   "kind": "text",
+   "text": "This package replaces the built-in alphanumeric keyboard with one that doesn't ask to \"Add this word to word list?\" whenever it discovers a new word.  You can tap the small  icon on the left side of the keyboard to get to the original built-in keyboard.  If you have Graffiti from Palm Computing installed, you can tap the small G button to get the Graffiti window.  The replacement keyboard is active from everywhere on the Newton.  You get the replacement when you double tap on text fields, the notepad or if you tap the keyboard icon in the notepad.\n\nThe package containing the replacement keyboard is an auto-part (that means there is no icon in the extras drawer) and it can be installed either internally or on a card.  If the replacement keyboard is open when you eject the card you will get a dialog that says:\n\n\"The Newton still needs the card you removed.  Please insert it now, or information on the card may be damaged.\"\n\nTo get rid of the dialog, put the card back in, close the switch, and wait for the card dialog.  At this point the keyboard is closed and then you can remove the card (as long as other programs on the card cooperate).  If you close the replacement keyboard before you remove the card, you won't see the message.\n\nIf you tap on the replacement keyboard's small keyboard button, the built-in keyboard pops up and performs its normal functions including asking to add words to the word list.  If you want to go back to the replacement keyboard, close the built-in keyboard and then open the keyboard again.  Every time you open the alphanumeric keyboard you will get the replacement keyboard.\n\nIf you have Graffiti installed on your Newton, you get another button to the left of the small keyboard button.  If you tap on the small G Graffiti button, the Graffiti window pops up and works normally.  If you open the replacement keyboard again and tap the small G button while Graffit is open, the Graffiti Window is closed.  If Graffiti is minimized when you tap on the Graffiti button then the window is opened.\n\nThe replacement keyboard does not just patch the built-in keyboard, but is a complete stand-alone keyboard.  The package is about 5 Kbytes installed and takes about 750 bytes of heap when installed.\n\nIf you can think of additional features that you would like for this keyboard let me know, I'll consider adding them.  I could also do other keyboards if someone wants to tell me what they might find useful.\n\nRevision History:\n\n7/18/95 - Added the Graffiti Button\n7/14/95 - Initial Version\n\nThis package is free but Copyright 1995 Jim Bailey.\n\nThis Package can be freely redistributed to electronic sites as long as it is posted in its entirety, including this README.  It can't be sold as a standalone package or as part of commercial package without my written permission.\n\n--\nJim Bailey          Software Consulting Services for Mobile Computing\nInternet: jdb@tiac.net      NewtonMail: jdb (jdb@eworld.com)",
+   "chars": 2954
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Notepad Tools-README.txt",
+   "size": 1949,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/notes_enhancements/JDBsNotepadTools/Notepad Tools-README.txt"
+  },
+  {
+   "file": "Bullet List Button/Bullet List Button-README",
+   "size": 2789,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/notes_enhancements/JDBsNotepadTools/Bullet List Button/Bullet List Button-README"
+  },
+  {
+   "file": "Bullet List Button/BulletListButton.pkg",
+   "size": 8220,
+   "role": "package",
+   "download": "unna/utilites/notes_enhancements/JDBsNotepadTools/Bullet List Button/BulletListButton.pkg"
+  },
+  {
+   "file": "Otherkey/larger size/Otherkey (large)-README",
+   "size": 3303,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/notes_enhancements/JDBsNotepadTools/Otherkey/larger size/Otherkey (large)-README"
+  },
+  {
+   "file": "Otherkey/larger size/otherkey(L).pkg",
+   "size": 6996,
+   "role": "package",
+   "download": "unna/utilites/notes_enhancements/JDBsNotepadTools/Otherkey/larger size/otherkey(L).pkg"
+  },
+  {
+   "file": "Otherkey/standard size/Otherkey (standard)-README",
+   "size": 2955,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/notes_enhancements/JDBsNotepadTools/Otherkey/standard size/Otherkey (standard)-README"
+  },
+  {
+   "file": "Otherkey/standard size/otherkey(S).pkg",
+   "size": 6756,
+   "role": "package",
+   "download": "unna/utilites/notes_enhancements/JDBsNotepadTools/Otherkey/standard size/otherkey(S).pkg"
+  },
+  {
+   "file": "SelectAll/Select All-README",
+   "size": 2141,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/notes_enhancements/JDBsNotepadTools/SelectAll/Select All-README"
+  },
+  {
+   "file": "SelectAll/SelectAll.pkg",
+   "size": 4968,
+   "role": "package",
+   "download": "unna/utilites/notes_enhancements/JDBsNotepadTools/SelectAll/SelectAll.pkg"
+  },
+  {
+   "file": "Timestamper/Timestamper-README",
+   "size": 1212,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/notes_enhancements/JDBsNotepadTools/Timestamper/Timestamper-README"
+  },
+  {
+   "file": "Timestamper/Timestamper.pkg",
+   "size": 2728,
+   "role": "package",
+   "download": "unna/utilites/notes_enhancements/JDBsNotepadTools/Timestamper/Timestamper.pkg"
+  }
+ ],
+ "notPackages": []
+}

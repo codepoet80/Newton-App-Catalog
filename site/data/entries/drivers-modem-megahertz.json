@@ -1,0 +1,34 @@
+{
+ "id": "drivers-modem-megahertz",
+ "docs": [
+  {
+   "file": "XJ1144/read_me.txt",
+   "kind": "text",
+   "text": "July 1998Derived this driver from the ModemSetup-2 Sample-Code which comes with the Newton Developer CD.The drivers inherent AT-codes were chosen for my particular requirements, but are kept very general to apply to any situation !-> Megahertz XJack 1144 !I did test this driver quite thoroughly, and it works well for Data & Fax communication on a MP 2x00 AFAIK !Please use on NOS 2.x systems only !I believe this card uses a Rockwell chipset and hence the driver may well be compatible to other Rockwell chipset PC-Cards ! Does FaxClass1 & 2 !You may also wish try Modem Prefs '14.4  Alternate 2', it worked as well for me ! !If you experience problems or have questions send a short mail:marcus.schneider@uni-essen.deEnjoy,Marcus (Newton User Group Duesseldorf)Note: You use this software at your own risk, I shall not be liable for any damages incurred !P.S.: I was unable so far to establish a fax-poll call with my MP 2100 and this modem, no matter what settings I chose, Newton wouldn't want to collect :(!I believe this a bug in NewtonOS !",
+   "chars": 1047
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "XJ1144/megahert.pkg",
+   "size": 4868,
+   "role": "package",
+   "download": "unna/drivers/modem/Megahertz/XJ1144/megahert.pkg"
+  },
+  {
+   "file": "XJ1144/read_me.txt",
+   "size": 1047,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/drivers/modem/Megahertz/XJ1144/read_me.txt"
+  },
+  {
+   "file": "XJ5560/Megahertz_56K_modem.pkg",
+   "size": 4644,
+   "role": "package",
+   "download": "unna/drivers/modem/Megahertz/XJ5560/Megahertz_56K_modem.pkg"
+  }
+ ],
+ "notPackages": []
+}

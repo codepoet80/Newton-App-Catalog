@@ -1,0 +1,66 @@
+{
+ "id": "apple-development-examples-samplecodemac-soundadvice3sea",
+ "docs": [
+  {
+   "file": "Sound Advice-3.sea.hqx/Sound Advice-3/soundAdvice.text",
+   "kind": "text",
+   "text": "// Text of project soundAdvice written on 11/21/95 at 2:12 PM\n// Beginning of text file Project Data\n// Copyright © 1995 Apple Computer, Inc. All rights reserved.\n\n// Open the resource file that contains the sound, and assign the\n// file ID to a temporary variable rf\n// NOTE: specify the full pathname from your hard drive down...\nrf := OpenResFileX(home & \"resources\");\n\n// Read in the 11KHz sampled sound\nDefConst('kBoingSound, GetSound11(\"Boing\")) ;\n\n// close up any resource files that were opened (VERY important)\nCloseResFileX(rf);\n// End of text file Project Data\n// Beginning of file soundAdvice.t\n\n// Before Script for \"_view000\"\n// Copyright 1993-1994 Apple Computer, Inc. All rights reserved.\n\n\n_view000 :=\n    {title: \"Sound Advice\",\n     viewBounds: {left: 4, top: 42, right: 185, bottom: 151},\n     _proto: @157\n    };\n\n_view001 :=\n    {text: \"Boinggggg\",\n     buttonClickScript:\n       func()\n       begin\n          PlaySound(kBoingSound);\n       end,\n     viewBounds: {left: 43, top: 42, right: 139, bottom: 66},\n     _proto: @226\n    };\nAddStepForm(_view000, _view001);\n\n\nconstant |layout_soundAdvice.t| := _view000;\n// End of file soundAdvice.t",
+   "chars": 1163
+  },
+  {
+   "file": "Sound Advice-3.sea.hqx/Sound Advice-3/Project Data",
+   "kind": "text",
+   "text": "// Copyright © 1995 Apple Computer, Inc. All rights reserved.\n\n// Open the resource file that contains the sound, and assign the\n// file ID to a temporary variable rf\n// NOTE: specify the full pathname from your hard drive down...\nrf := OpenResFileX(home & \"resources\");\n\n// Read in the 11KHz sampled sound\nDefConst('kBoingSound, GetSound11(\"Boing\")) ;\n\n// close up any resource files that were opened (VERY important)\nCloseResFileX(rf);",
+   "shared": true,
+   "chars": 437
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Sound Advice-3.sea.hqx",
+   "size": 52325,
+   "role": "archive",
+   "download": "unna/apple/development/Examples/SampleCodeMac/Sound Advice-3.sea.hqx"
+  },
+  {
+   "file": "Sound Advice-3.sea.hqx/Sound Advice-3/README.Sound Advice",
+   "size": 4142,
+   "role": "other"
+  },
+  {
+   "file": "Sound Advice-3.sea.hqx/Sound Advice-3/soundAdvice.t",
+   "size": 662,
+   "role": "other"
+  },
+  {
+   "file": "Sound Advice-3.sea.hqx/Sound Advice-3/resources",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "Sound Advice-3.sea.hqx/Sound Advice-3/soundAdvice.pkg",
+   "size": 11652,
+   "role": "package",
+   "download": "unpacked/e2dc13e7574a/soundAdvice.pkg"
+  },
+  {
+   "file": "Sound Advice-3.sea.hqx/Sound Advice-3/Project Data",
+   "size": 438,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Sound Advice-3.sea.hqx/Sound Advice-3/soundAdvice.text",
+   "size": 1170,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Sound Advice-3.sea.hqx/Sound Advice-3/soundAdvice",
+   "size": 758,
+   "role": "other"
+  }
+ ],
+ "notPackages": []
+}

@@ -1,0 +1,59 @@
+{
+ "id": "development-source-twovu",
+ "docs": [
+  {
+   "file": "Convert/Readme",
+   "kind": "text",
+   "text": "About Convert\n\nThis is a little demonstration of how to create a pair of editable text views which are linked in a way similar to the units conversions in the built-in formulae.\n\nThis program performs the trivial task of converting degrees C into degrees F, and vice versa.  Write a number into one side, and as soon as it is recognised, it is converted into the text in the other side.  Note the use of flags to decide whether or not to perform the useful code in updateText - without these flags, updateText in one view calls it in the other, and so on, in an infinite loop.\n\nAll the code should be self-explanatory.\n\nThis source code is freely distributable, and must not be sold.  However, it remains Copyright © 1993 EHN & DIJ Oakley, all other rights reserved.  It was developed using the Newton Toolkit, which is Copyright © 1992-1993 Apple Computer, Inc., all rights reserved.  Apple Computer, Inc., accepts no liability or responsibility whatsoever for this product, and so on.  As this is supplied free, EHN & DIJ Oakley accept no responsibility or liability for the product or what it might do to your Newton.  You use it entirely at your own risk!  Newton and most other trade names mentioned above are trademarks of Apple Computer, Inc.\n\nIf you do (amazingly) find a use for any of the code within this, please feel welcome to drop me a little credit somewhere - and/or even better, please send me a copy of your product, to:\nEHN & DIJ Oakley, Brooklands Lodge, Park View Close, Wroxall, Ventnor, Isle of Wight PO38 3EQ, UK.\n\nHoward Oakley, EHN & DIJ Oakley.\nCompuServe 70734,120; AppleLink UK0392; Internet Howard@quercus.demon.co.uk;\nFax +44 983 853253.\nMore fine software from the Isle of Wight, UK!",
+   "chars": 1715
+  },
+  {
+   "file": "FloatBut/Readme",
+   "kind": "text",
+   "text": "About FloatButton\n\nThis is a little demonstration of how to create a movable floating window, and how to call periodic idle events, supplied complete with source.\n\nThis program is completely useless, unless you consider that a draggable window that goes 'plink' every 10 seconds and has a button which makes it *sound* as if the Newton has restarted, is actually useful!\n\nAll the code should be self-explanatory.\n\nThis source code is freely distributable, and must not be sold.  However, it remains Copyright © 1993 EHN & DIJ Oakley, all other rights reserved.  It was developed using the Newton Toolkit, which is Copyright © 1992-1993 Apple Computer, Inc., all rights reserved.  Apple Computer, Inc., accepts no liability or responsibility whatsoever for this product, and so on.  As this is supplied free, EHN & DIJ Oakley accept no responsibility or liability for the product or what it might do to your Newton.  You use it entirely at your own risk!  Newton and most other trade names mentioned above are trademarks of Apple Computer, Inc.\n\nIf you do (amazingly) find a use for any of the code within this, please feel welcome to drop me a little credit somewhere - and/or even better, please send me a copy of your product, to:\nEHN & DIJ Oakley, Brooklands Lodge, Park View Close, Wroxall, Ventnor, Isle of Wight PO38 3EQ, UK.\n\nHoward Oakley, EHN & DIJ Oakley.\nCompuServe 70734,120; AppleLink UK0392; Internet Howard@quercus.demon.co.uk;\nFax +44 983 853253.\nMore fine software from the Isle of Wight, UK!",
+   "chars": 1509
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Convert/Readme",
+   "size": 1716,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/development/source/twovu/Convert/Readme"
+  },
+  {
+   "file": "Convert/converter",
+   "size": 2881,
+   "role": "other",
+   "download": "unna/development/source/twovu/Convert/converter"
+  },
+  {
+   "file": "FloatBut/FloatBut",
+   "size": 232,
+   "role": "other",
+   "download": "unna/development/source/twovu/FloatBut/FloatBut"
+  },
+  {
+   "file": "FloatBut/FloatBut.pkg",
+   "size": 4512,
+   "role": "package",
+   "download": "unna/development/source/twovu/FloatBut/FloatBut.pkg"
+  },
+  {
+   "file": "FloatBut/FloatButton",
+   "size": 1539,
+   "role": "other",
+   "download": "unna/development/source/twovu/FloatBut/FloatButton"
+  },
+  {
+   "file": "FloatBut/Readme",
+   "size": 1510,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/development/source/twovu/FloatBut/Readme"
+  }
+ ],
+ "notPackages": []
+}

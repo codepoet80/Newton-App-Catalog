@@ -1,0 +1,41 @@
+{
+ "id": "games-deepnewt1-0b5",
+ "docs": [
+  {
+   "file": "readme.txt",
+   "kind": "text",
+   "text": "DeepNewt 1.0b5 - a chess game for the Newton. I found the lack of Chess on my Newton appalling. I built this app so that I could have a portable chess board. There's a basic brain interface, and brains are intended to be used as plug-ins to the main app. I need to finish some pieces of the user inferface (like setting up random board layouts). If I ever finish it, my intentions are to make it freeware with a basic (easy to beat) brain. I'll also freely release the specification for brain plug-ins, and anyone that's interested enough to write one can.",
+   "chars": 556
+  },
+  {
+   "file": "DeepNewt release notes.txt",
+   "kind": "text",
+   "text": "DeepNewt(tm) 1.0b5DeepNewt(tm) is TOTALLY FREE (for the moment). Enjoy it. (I do.) Release notes DeepNewt is a chess implementation for the Newton. It is NOS 2.x only; I have no plans to make it 1.x happy. Currently, DeepNewt is only capable of \"moderating\" a game of chess. Plug-in brain support is there, but not final yet. I will probably not have any brains available for some time to come. The brain interface will be freely available; I encourage other people to write plug-in brains. I'm sure that mine won't be the best around.\nBug reports should be sent to <jorj@seas.upenn.edu>. Updates should be available from http://binky.seas.upenn.edu/~jorj/newton.shtml.\nDeepNewt is beta-quality software. This means that I'm not done working on it, and am releasing it to the public for testing, improvement ideas, missed features and the likes. If you think that DeepNewt should have something that it doesn't, it's probably because I haven't gotten that far yet. Check out my web page for information about the current status of DeepNewt, as well as the latest version. Who knows? Maybe it's out of beta by now.\nAddendum\nIt bothers me that so much crappy software costs money nowadays. If you really like this game, tell me so! If you feel that it's really really extra great, send me a token of your appreciation (I love teas from around the world, for example...)It is very likely that I will make DeepNewt shareware for brain plug-in support (or perhaps for brains other than the standard one I provide; I'm not sure yet). I've been working on this project since February 1996, and intend to see it through to completion. However, I'm dedicated to making this a good product before trying to push people into paying for it. I wish other shareware authors would do the Newton community the same courtesy.",
+   "chars": 1808
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "DeepNewt release notes.txt",
+   "size": 1802,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/games/DeepNewt1.0b5/DeepNewt release notes.txt"
+  },
+  {
+   "file": "DeepNewt.pkg",
+   "size": 33080,
+   "role": "package",
+   "download": "unna/games/DeepNewt1.0b5/DeepNewt.pkg"
+  },
+  {
+   "file": "readme.txt",
+   "size": 556,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/games/DeepNewt1.0b5/readme.txt"
+  }
+ ],
+ "notPackages": []
+}

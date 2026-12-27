@@ -1,0 +1,51 @@
+{
+ "id": "drivers-ethernet-ne2k",
+ "docs": [
+  {
+   "file": "drivers.txt",
+   "kind": "text",
+   "text": "What you've got here is a copy of a Proxim RangeLAN2 Wireless PC Card driver and the\nNE2k wired ethernet driver (works with socket and some others - people may\nalready have this from the DDK) and the Newton Devices pkg required to run\nthem (replaces the shipped Newton Devices, users also need to load the\nethernet support pkg shipped with NIE 2.0).  There are a couple of\nbugs with the proxim driver - they don't seem to stop it working except sometimes you get a timeout when using\nAppletalk.",
+   "chars": 494
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "NE2K Plus.pkg",
+   "size": 19752,
+   "role": "package",
+   "download": "unna/drivers/ethernet/ne2k/NE2K Plus.pkg"
+  },
+  {
+   "file": "Newton Devices.pkg",
+   "size": 87524,
+   "role": "package",
+   "download": "unna/drivers/ethernet/ne2k/Newton Devices.pkg"
+  },
+  {
+   "file": "drivers.txt",
+   "size": 495,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/drivers/ethernet/ne2k/drivers.txt"
+  },
+  {
+   "file": "ne2k.pkg",
+   "size": 17088,
+   "role": "package",
+   "download": "unna/drivers/ethernet/ne2k/ne2k.pkg"
+  },
+  {
+   "file": "ne2k_plu.pkg",
+   "size": 412,
+   "role": "not a package",
+   "download": "unna/drivers/ethernet/ne2k/ne2k_plu.pkg"
+  }
+ ],
+ "notPackages": [
+  {
+   "file": "ne2k_plu.pkg",
+   "why": "not a Newton package"
+  }
+ ]
+}

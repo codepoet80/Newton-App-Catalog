@@ -1,0 +1,46 @@
+{
+ "id": "applications-meetingsinhand1-4",
+ "docs": [
+  {
+   "file": "Readme.txt",
+   "kind": "text",
+   "text": "Meetings In HandRelease VersionVersion 1.0.4Thank you for your interest in Meetings In Hand.Installation\n\nThe Meetings In Hand distribution consists of the following Newtonpackages:\nMIH.pkg\n- the Meetings In Hand Newton application\nMIHDoc.pkg\n- Meetings In Hand documentation\nBMGuide.pkg\n- the Better Meetings guide\nUninstall.pkg\n- to remove data and configuration information installed by Meetings In HandPackages should be installed using either the Newton Backup Utilityor Newton Connection Utilities.  Follow the directions included withthese applications.Remember that you can efficiently print documentation in NewtonBook format from your Newton.Fixes Since Beta 2\n\n Now supports LunaSuite- Fixed problem where updating a linked calendar meeting would cause  problems if the time or date was changedFixes Since Beta 1\n\n fix fairly rare calendar linking problem- make sure agenda item printout only allows two lines of text- prevent \"tap through\" on overView views- Don't give message about \"linked meeting has different end time\"   if the meeting duration is 0 (and therefore the calendar duration is 1 hour)- when a meeting is deleted from the overview, refresh the list properly- supports HyperNewt- when creating a new linked meeting, don't put up the notify box if MoreInfo  \tis running (since it prevents their popup from being used and you have to go back \t to MIH and tap Link again)- Fix duration times in emailed agendas- Work around GoFetch mail incompatibility- Fixed MoreFolders incompatibilityKnown Problems\n\n1. Emailing an agenda with with/without notesIf you try to change the format (from the email slip) when emailingan agenda, the changed format specification will not take effect until the next time you select Email from the routing button. 2. Using Meetings In Hand when MoreInfo is installedMoreInfo integrates with the built-in Newton Dates application,and causes some different behavior in the Dates applicationfunctionality.  For this reason, Meetings In Hand behavesdifferently when MoreInfo is installed:\t- No \"Meetings In Hand\" item is added to the meeting edit\t  slip routing picker\t- Invitees and Location are not shared between Dates (with\t  MoreInfo installed) and Meetings In HandContacting Burr Oak Software\n\nUpdates to Meetings In Hand will be available from the Burr OakSoftware web site:\twww.burroak.on.caTo make suggestions or to report problems, please send email to:\tsupport@burroak.on.caThank's for your support!",
+   "chars": 2459
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "BMGuide.pkg",
+   "size": 58272,
+   "role": "package",
+   "download": "unna/applications/MeetingsInHand1.4/BMGuide.pkg"
+  },
+  {
+   "file": "MIH.pkg",
+   "size": 163188,
+   "role": "package",
+   "download": "unna/applications/MeetingsInHand1.4/MIH.pkg"
+  },
+  {
+   "file": "MIHDoc.pkg",
+   "size": 58792,
+   "role": "package",
+   "download": "unna/applications/MeetingsInHand1.4/MIHDoc.pkg"
+  },
+  {
+   "file": "Readme.txt",
+   "size": 2586,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/MeetingsInHand1.4/Readme.txt"
+  },
+  {
+   "file": "Uninstall.pkg",
+   "size": 6372,
+   "role": "package",
+   "download": "unna/applications/MeetingsInHand1.4/Uninstall.pkg"
+  }
+ ],
+ "notPackages": []
+}

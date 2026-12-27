@@ -1,0 +1,60 @@
+{
+ "id": "drivers-other-motorolapm100d",
+ "docs": [
+  {
+   "file": "PM100D v2.0beta Rls Notes.pdf",
+   "kind": "pdf",
+   "text": "",
+   "download": "unna/drivers/other/MotorolaPM100D/PM100D v2.0beta Rls Notes.pdf",
+   "chars": 636,
+   "preview": "Motorola PM100D Driver v2.0beta Release Notes\nThe PM100D driver v2.0beta is a tool that enables developers to create NewtonScript applications to\naccess the DataTAC 4000 (ARDIS) or DataTAC 5000 networks.\nThe driver currently supports the Newton 1.x NewtonScript CommScripting API. 1.x\nCommScripting is supported in the Newton 2.0 OS. For further information, please refer to the\ndeveloper documentation in the file “RPMNative Doc.pdf” accompanying this distribution.\nKnown bugs:\n* Newton resets obtaining modem info (-16019) “Connection end was\nnout bound before use”. If unable to obtain modem info "
+  },
+  {
+   "file": "RPMNative Doc.pdf",
+   "kind": "pdf",
+   "text": "",
+   "download": "unna/drivers/other/MotorolaPM100D/RPMNative Doc.pdf",
+   "chars": 32256,
+   "preview": "Communications\n\nThis Chapter Supplement describes how to develop communication tools for Newton based on the\nMotorola Radio Packet Modem Native Mode Endpoint.\n\nIntroduction\nThe Motorola Radio Packet Modem Native Mode Endpoint provides NewtonScript programmers\nwith Motorola’s radio packet modem (RPM) - facilitated access to DataTAC wireless communications networks.\nThis supplement to the Newton Programmer’s Guide is written assuming that the reader is familiar\nwith NewtonScript programming in general and the Newton Programmer’s Guide, especially Chapter 14, “Communications”, in particular. This"
+  },
+  {
+   "file": "RPMNative Q&A.pdf",
+   "kind": "pdf",
+   "text": "",
+   "download": "unna/drivers/other/MotorolaPM100D/RPMNative Q&A.pdf",
+   "chars": 11926,
+   "preview": "RPMNative Tool, Version 2.0 Q&A\n==========================================================================\nWARNING: Answers are to the best of our current knowledge; please report any problems\nand/or errors that you find.\n—————\nQ1. How does the RPMnativeTool allow access to the Native Mode Power Off info produced by the\nradio ?\nA. [ BACKGROUND:\nThe Native Mode 1.2 Manual (970.0777R1) describes the “Power Off” event on page 4-61, Section\n4.9.6 Hardware (HW_EVENT). The event in question is documented in 4.9.6.2:\nHW_OFF “RPM is shutting down as a result of the user turning the unit off. Device sh"
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "PM100D v2.0beta Rls Notes.pdf",
+   "size": 4230,
+   "download": "unna/drivers/other/MotorolaPM100D/PM100D v2.0beta Rls Notes.pdf",
+   "role": "document",
+   "kind": "pdf"
+  },
+  {
+   "file": "RPMNative Doc.pdf",
+   "size": 46013,
+   "download": "unna/drivers/other/MotorolaPM100D/RPMNative Doc.pdf",
+   "role": "document",
+   "kind": "pdf"
+  },
+  {
+   "file": "RPMNative Q&A.pdf",
+   "size": 16765,
+   "download": "unna/drivers/other/MotorolaPM100D/RPMNative Q&A.pdf",
+   "role": "document",
+   "kind": "pdf"
+  },
+  {
+   "file": "RPMnativeTool.pkg",
+   "size": 32948,
+   "role": "package",
+   "download": "unna/drivers/other/MotorolaPM100D/RPMnativeTool.pkg"
+  }
+ ],
+ "notPackages": []
+}

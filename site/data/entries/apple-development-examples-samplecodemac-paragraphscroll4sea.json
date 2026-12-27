@@ -1,0 +1,49 @@
+{
+ "id": "apple-development-examples-samplecodemac-paragraphscroll4sea",
+ "docs": [
+  {
+   "file": "Paragraph Scroll-4.sea.hqx/Paragraph Scroll-4/ParagraphScroll.text",
+   "kind": "text",
+   "text": "// Text of project ParagraphScroll written on 11/21/95 at 8:04 PM\n// Beginning of file ParagraphScroll.t\n\n// Before Script for \"mainView\"\n// Copyright 1993-1995 Apple Computer. All rights reserved.\n\n\nmainView :=\n    {viewBounds: {left: 10, top: 30, right: 230, bottom: 210},\n     declareSelf: 'base,\n     viewJustify: 0,\n     ReorientToScreen: func() nil;,\n     debug: \"mainView\",\n     _proto: @180\n    };\n\nscrollClipper :=\n    {viewFormat: 337,\n     viewBounds: {left: 0, top: 0, right: 220, bottom: 160},\n     viewSetupDoneScript:\n       func()\n       \t:SetupIdle(1);,\n     viewIdleScript:\n       func()\n       \tbegin\n       \t\tcall kShowBusyBoxFunc with (nil);\t// keep busybox from appearing\n       \t\t:SetOrigin(viewOriginX, viewOriginY + 1);\t//Slide child up by one\n       \t    1;\t\t//This should return the number of milliseconds to delay. NIL if no more idling.\n       \tend,\n     viewOriginX: 0,\n     viewOriginY: 0,\n     viewFlags: 35,\n     debug: \"scrollClipper\",\n     viewClass: 74\n    };\nAddStepForm(mainView, scrollClipper);\nStepDeclare(mainView, scrollClipper, 'scrollClipper);\n\ntheTextView :=\n    {viewFlags: 11,\n     viewFormat: 257,\n     viewLineSpacing: 20,\n     viewFont: ROM_fontSystem14Bold,\n     viewBounds: {left: 0, top: 0, right: 220, bottom: 48},\n     text: \"Text\",\n     viewSetupFormScript:\n       func()\n       \tbegin\n       \t\tif fonts.handwriting then\n       \t\t\tviewFont := '{family: handwriting, face: 0, size: 12};\n       \t\tfor i := 1 to 200 do\n       \t\t\ttext := text && GetRandomWord(4,10);\n       \tend,\n     debug: \"theTextView\",\n     viewClass: 81\n    };\nAddStepForm(scrollClipper, theTextView);\nStepDeclare(scrollClipper, theTextView, 'theTextView);\n\n\nconstant |layout_ParagraphScroll.t| := mainView;\n// End of file ParagraphScroll.t",
+   "shared": true,
+   "chars": 1764
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Paragraph Scroll-4.sea.hqx",
+   "size": 36133,
+   "role": "archive",
+   "download": "unna/apple/development/Examples/SampleCodeMac/Paragraph Scroll-4.sea.hqx"
+  },
+  {
+   "file": "Paragraph Scroll-4.sea.hqx/Paragraph Scroll-4/ParagraphScroll",
+   "size": 444,
+   "role": "other"
+  },
+  {
+   "file": "Paragraph Scroll-4.sea.hqx/Paragraph Scroll-4/README.Paragraph Scroll",
+   "size": 890,
+   "role": "other"
+  },
+  {
+   "file": "Paragraph Scroll-4.sea.hqx/Paragraph Scroll-4/ParagraphScroll.t",
+   "size": 2165,
+   "role": "other"
+  },
+  {
+   "file": "Paragraph Scroll-4.sea.hqx/Paragraph Scroll-4/ParagraphScroll.text",
+   "size": 1772,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Paragraph Scroll-4.sea.hqx/Paragraph Scroll-4/ParagraphScroll.pkg",
+   "size": 4956,
+   "role": "package",
+   "download": "unpacked/971599d11522/ParagraphScroll.pkg"
+  }
+ ],
+ "notPackages": []
+}

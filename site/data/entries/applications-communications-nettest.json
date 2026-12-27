@@ -1,0 +1,28 @@
+{
+ "id": "applications-communications-nettest",
+ "docs": [
+  {
+   "file": "NetTest Doc.txt",
+   "kind": "text",
+   "text": "NetTest v0.5\n\nWhat is NetTest?NetTest is an application for testing an AppleTalk network. This version lists all zones, and all entities in the current zone.\n\nHow to use NetTest1. Start the application by tapping on NetTest in the Extras drawer.2. Tap Open to open the AppleTalk driver.3. Tap Zones? to see if your network has any zones.4. Tap My Zone to see the zone you are connected to.5. Tap Zone List for a list of zones as seen by your Newton.6. Tap Start NBP to start the Name Binding Protocol (NBP) lookup. The Newton will continue sending NBP requests over the network until you tap Stop NBP.7. Tap Count NBP for the current number of entities found.8. Tap NBP List for a list of all names found. Some names may appear more than once when more than one entity on the net have the same name.9. Tap Stop NBP to stop sending NBP requests over the network. The Newton automatically stops sending NBP requests when you quit the application.10. Tap Close to close the AppleTalk driver. The driver is automatically closed when you quit the application.11. Dismiss NetTest by tapping the GoAway [X] button.\n\nNow the typical legal disclaimers.This software is provided with NO warranties expressed or implied. The author DOES NOT warranty this software to be free from errors. You use it at your own risk.NetTest ©1994 Greg Schumacher. This software has been released as “Shareware” and all rights to it are being reserved by the author. NetTest may be freely distributed provided this file accompanies the package. Users groups and on-line services may distribute this software for a resonable service fee. It may not be distributed commercially.\n\nThe ever-present shareware plea.If you find this program useful please send $5.00 to:Greg Schumacher14710 - 32nd Ave NESeattle, WA 98155\n\nSo, you have a better idea?Your comments and suggested are welcome and encouraged. Please send them to:Greg SchumacherMacintosh MinutemenInternet: greg@macmen.wa.comAppleLink: MacMenAOL: MacMenCIS: 75530,1715NewtonMail: Izikware",
+   "chars": 2015
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Appletalknet.pkg",
+   "size": 19036,
+   "role": "package",
+   "download": "unna/applications/communications/NetTest/Appletalknet.pkg"
+  },
+  {
+   "file": "NetTest Doc.txt",
+   "size": 2365,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/communications/NetTest/NetTest Doc.txt"
+  }
+ ],
+ "notPackages": []
+}

@@ -1,0 +1,24 @@
+{
+ "_about": "The home page, edited by hand: the site reads this file as it is, so a change shows on the next reload. intro: the paragraph under the title. hero: the three screenshots in the collage at the top (entry ids; by default the first featured ones with a screenshot). featured and new: entry ids (from the entry's address, #/app/<id>), in the order shown, each a string or {\"id\": ..., \"blurb\": \"...\"} to say something other than the entry's description. An empty new list shows the latest additions (additions.json) instead.",
+ "intro": "Nearly every program, book and font made for Apple's Newton, from the United Network of Newton Archives and from what has turned up since. Each one is described, checked for the Newtons it runs on and, where it would run, opened in an emulator.",
+ "hero": [
+  "games-supernewtris2-0",
+  "games-deepgreen1-0b3",
+  "applications-lathe"
+ ],
+ "featured": [
+  "games-deepgreen1-0b3",
+  "games-supernewtris2-0",
+  "applications-lathe",
+  "applications-nr404",
+  "internet-newtsweather0-9b",
+  "applications-tricorder7",
+  "applications-database-notion1-2",
+  "games-solitaire1-02",
+  "games-chesspro",
+  "internet-web-browsers-pocketweb",
+  "games-mines",
+  "games-patience1-0"
+ ],
+ "new": []
+}

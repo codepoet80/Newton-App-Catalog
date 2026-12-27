@@ -1,0 +1,61 @@
+{
+ "id": "macos-farallonetherwave",
+ "docs": [
+  {
+   "file": "Farallon_etherwave.zip/PC Card Installer 2.2/Diagnostics ReadMe",
+   "kind": "text",
+   "text": "ReadMe\nFarallon EN Diagnostics utility\n\n\nThe Farallon EN Diagnostics utility displays information about the Farallon Ethernet PC Card and can be used to view SNMP statistics. Farallon EN Diagnostics may be used with all MacOS computers except PowerBooks 2400 and 3400. To install and use the Farallon EN Diagnostics utility, follow the procedure below.\n\n1.\tInsert the Farallon EN Installer Disk into your computer.\n\n2.\tDrag the Farallon EN Diagnostics icon from the Farallon EN Installer Disk to the startup disk of your computer. Then eject the Farallon EN Installer Disk.\n\n3.\tDouble-click the Farallon EN Diagnostics icon on your startup disk. The diagnostic utility will search for your Farallon PC Card. If the utility finds the PC Card, the Farallon EN Diagnostics dialog box appears.\n\nNote: If the utility does not find the PC Card, the utility will post a message box describing the problem, quit, and return you to the desktop. If this happens, first verify that the Farallon PC Card software is installed. Then make sure that the card is securely seated in the slot and try again.\n\nThe Farallon EN Diagnostics dialog box contains three information areas: Slots, Device Info, and Tests.\n\nSlots\nNotice that the Farallon EN PC Card is selected in the Slots area of the dialog box. This means that the information displayed under Device Info and Tests pertains to the Farallon PC Card. If another Farallon card or adapter appears in the Slots area you can select it by clicking its name.\n\nDevice Info\nThe Device Info area contains general information about the item that is highlighted in the Slots area. This includes its name, location, Ethernet hardware address, and amount of memory.\n\nTests\nTests are not available for the Farallon Ethernet PC Card.  Note that the Test button is gray.\n\n4.\tThe EN Diagnostics utility can display SNMP statistics for the Farallon PC Card. To see SNMP statistics, click the SNMP button. The SNMP message box appears.\n\nThe first five fields in this message box show general information about the card, including the version of the driver. The next three fields (AdminStatus, OperationalStatus, LastChange) describe the status of the card.\n\nThe last ten fields on the left side of the box (beginning with InOctets) are statistical counters. All of the items on the right side of the window are statistical counters for packets and errors. These counters let you see if the card is transmitting and receiving, and if error counters are incrementing. Certain errors are normal and do not indicate any sort of significant disruption. If there is a problem with the network, however, these counters can help you locate the source.\n\nFor more details about the items in the SNMP message box, see the following documents: RFC 1213, RFC 1284. These technical documents can be obtained from the IEEE (Institute of Electrical and Electronic Engineers).",
+   "chars": 2880
+  },
+  {
+   "file": "Farallon_etherwave.zip/PC Card Installer 2.2/ReadMe",
+   "kind": "text",
+   "text": "Farallon Ethernet PC Card ReadMe\n\nThis ReadMe includes important information that supplements the EtherWave and EtherMac PC Cards for PowerBooks User's Guide. We urge you to read it carefully, along with the user’s guide\n\n\nSystem 7.5.3 required (KanjiTalk 7.5.2)\n\nThe EtherWave and EtherMac PC Cards require that your PowerBook operate under System 7.5.3 or higher. For the Japanese System, KanjiTalk 7.5.2 and Enabler J1–1.2.2 or higher are required.\n\n\nSupport for PowerBook 3400 and Card and Socket Services 3.0\n\nThe installation disk provided in this package now includes a driver to support Card and Socket Services 3.0. The driver will be automatically installed on systems, such as the PowerBook 3400, where Card and Socket Services 3.0 is present.\n\nFarallon recommends using System 7.6.1 or higher with PowerBooks that use Card and Socket Services 3.0.  System 7.6.1 eliminates a number of known problems.  The software for System 7.6.1 can be found on Apple's web site at URL:  <http://support.info.apple.com/ftp/7.6.1/7.6.1pb3400.html>.\n\nNote:  MacIPX is not currently supported on the PowerBook 3400.\n\n\nHardware updates\n\nThe EtherWave and EtherMac PC Cards and connectors have been updated and differ slightly in appearance from the illustrations in the user’s guide. There is no change in functionality, and the instructions in the user’s guide are still valid. The advantage of the new connectors is that their plugs are slimmer, so there is no need to slide back the protective cover as described on page 25 of the user’s guide. Also, the 10Base-T connector plug now has a link LED.\n\n\nSoftware updates\n\nThe Farallon PC Card software has been updated and is now fully compatible with both Open Transport and classic networking. To accommodate this new functionality, we’ve updated the Installer.  To install the PC Card, simply follow the instructions in the manual until you get to page 14, “Configuring the software.” Then substitute the following:\n\nFor Open Transport, open the AppleTalk control panel. For classic networking, open the Network control panel. Select Alternate Ethernet or Farallon Ethernet from the pop-up menu.\n\nFor classic networking, click EtherTalk Alternative. If a message asks you to confirm the change of network connections, click OK.  After the network connection has been changed, you can choose a zone. If zones are available, the Current Zone pop-up menu will be active.\nWhen you are finished, close the control panel. Your PowerBook is now configured for Ethernet.\n\n\nSetting up TCP/IP or MacTCP\n\nUnder Open Transport, set up TCP/IP by selecting \"Alternate Ethernet\" or “Farallon Ethernet” in the TCP/IP control panel.\n\nUnder classic networking, set up MacTCP by selecting the \"Ethernet Built-in\" icon in the MacTCP control panel. The only exception is if you are planning to use a MacIP gateway, in which case select the “EtherTalk” icon in the MacTCP control panel.",
+   "chars": 2911
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Farallon_etherwave.zip",
+   "size": 29258,
+   "role": "archive",
+   "download": "unna/macos/Farallon_etherwave.zip"
+  },
+  {
+   "file": "Farallon_etherwave.dmg",
+   "size": 427520,
+   "role": "other",
+   "download": "unna/macos/Farallon_etherwave.dmg"
+  },
+  {
+   "file": "Farallon_etherwave.zip/PC Card Installer 2.2/Diagnostics ReadMe",
+   "size": 2888,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Farallon_etherwave.zip/PC Card Installer 2.2/ReadMe",
+   "size": 2925,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Farallon_etherwave.zip/PC Card Installer 2.2/For Newton Devices/FarallonEthernet.pkg",
+   "size": 7864,
+   "role": "package",
+   "download": "unpacked/76895f638f2c/FarallonEthernet.pkg"
+  },
+  {
+   "file": "Farallon_etherwave.zip/PC Card Installer 2.2/For CSS 3.0/EN PC Card CSS3.0",
+   "size": 42361,
+   "role": "other"
+  },
+  {
+   "file": "Farallon_etherwave.zip/PC Card Installer 2.2/For CSS 3.0/EN PC Card Enabler",
+   "size": 2673,
+   "role": "other"
+  }
+ ],
+ "notPackages": []
+}

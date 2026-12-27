@@ -1,0 +1,79 @@
+{
+ "id": "utilites-passgenr1-0",
+ "docs": [
+  {
+   "file": "PassGenR.txt",
+   "kind": "text",
+   "text": "PassGenRThis is a small, simple little routine I wrote to generate random passwords.  It is free, use & distribute as you like.  There are no warranties or guarantees associated with this program me.\nInstall it with your favourite installation method.  It should work with any version of Newton that uses NOS 2.0, although I have only tested it on an MP2100 and an eMate.\nWhen you first run it, PassGenR will open defaulted to generate passwords 8 characters long, composed of lower case letters and numbers.  You can toggle the following options on and off:  Upper case characters; lower case characters; numbers; symbols, and dictionary words.  Note that if you select Dictionary Words, the other four options will be ignored. You can set the length of the password to be any size between 4 and 18 (For Dictionary Words, passwords over 12 characters may generate blanks, either keep hitting Generate or select a shorter password length).  You can enter an alphanumeric seed string if you desire.  This will set your Newton's random seed, and you will always get the same password for a given seed value.  Leave 'Seed String' blank for virtually random passwords. When the settings are the way you like them, just tap the Generate! button, and a random password will be displayed.  You can select this and copy it to the clipboard, to paste it into another application if you like.  The Clear button resets the Seed String field and erases the Generated Password field.\nTap on the 'Last 5' button to view the last 5 passwords issued.  They are displayed in descending order, with the most recent password at the top.  Tap on one of the 5 displayed passwords to move it back up into the 'Generated Password' field, where you can then select it if you want to copy & paste it elsewhere.\nUpper case includes all letters except I and O.Lower case includes all letters but l and o.Numerics are 0 - 9.Symbols are ! @ # $ % ^ & - + = ~ . ; :Dictionary Words are chosen randomly from your Newton's internal word list.\nKnown bugs: - Entering certain symbols by themselves in Seed String will generate an error.  Stick to letters and numbers to avoid it.  Version History:1.0\n27 December 2001Released source code, officially 'finished' for now.0.6\n16 December 2001Changes:  'Clip' button was removed.  I can't figure out how to automatically move the value to the clipboard without making it a NOS 2.1 program, and I don't want to abandon users of NOS 2.0 so the feature will be left out.\nKnown Bugs:  Entering a Seed Value consisting of only certain symbols will create an error message.  Just stick to letters and / or numbers for the Seed Value.0.5\n14 December 2001Changes:  Last 5 popup can now be selected to move chosen password into 'Generated Password' field, for selection.0.4\n12 December 2001Changes:  Removed the P->S button. PassGenR now remembers its settings between sessions.  Added Popup button to display last 5 passwords.0.3\n12 December 2001Bugs fixed:  Two bugs relating to the seed text were remedied (symbols-only seeds, and seeds which were erased by any means other than the 'Clear' button would cause error messages when Generating passwords).Other changes:  Added checkbox for dictionary words.  If checked, PassGenR will produce randomly selected words of the required length, selected from the Newton's built-in dictionary.0.2\n12 December 2001Bugs fixed:  When no # characters was selected, Generate! created an error message; fixed this by going to protoNumberPicker.  When first opened, it was almost off the screen; fixed this and changed basic view to protoDragNGo.Other changes:  Some cosmetic changes.  Added Seed Text field.  Added P->S button.  NOS 2.0 required now, I'm afraid.  Use version 0.1 if you use NOS version 1.x.  Also, added a couple new symbols ~ . ; :0.1\n11 December 2001Initial release.\nSend bug reports, suggestions, accolades, or awards, to: steph@maksystems.com Visit http://www.maksystems.com/newton/ for the latest version or for other Newton information and software.",
+   "chars": 4014
+  },
+  {
+   "file": "PassGenR-src.sit/PassGenR/PassGenR.txt",
+   "kind": "text",
+   "text": "PassGenR\n\nThis is a small, simple little routine I wrote to generate random passwords.  It is free, use & distribute as you like.  There are no warranties or guarantees associated with this programme.\n\nInstall it with your favourite installation method.  It should work with any version of Newton that uses NOS 2.0, although I have only tested it on an MP2100 and an eMate.\n\nWhen you first run it, PassGenR will open defaulted to generate passwords 8 characters long, composed of lower case letters and numbers.  You can toggle the following options on and off:  Upper case characters; lower case characters; numbers; symbols, and dictionary words.  Note that if you select Dictionary Words, the other four options will be ignored. You can set the length of the password to be any size between 4 and 18 (For Dictionary Words, passwords over 12 characters may generate blanks, either keep hitting Generate or select a shorter password length).\n\nYou can enter an alphanumeric seed string if you desire.  This will set your Newton's random seed, and you will always get the same password for a given seed value.  Leave 'Seed String' blank for virtually random passwords.\n\nWhen the settings are the way you like them, just tap the Generate! button, and a random password will be displayed.  You can select this and copy it to the clipboard, to paste it into another application if you like.\n\nThe Clear button resets the Seed String field and erases the Generated Password field.\n\nTap on the 'Last 5' button to view the last 5 passwords issued.  They are displayed in descending order, with the most recent password at the top.  Tap on one of the 5 displayed passwords to move it back up into the 'Generated Password' field, where you can then select it if you want to copy & paste it elsewhere.\n\nUpper case includes all letters except I and O.\nLower case includes all letters but l and o.\nNumerics are 0 - 9.\nSymbols are ! @ # $ % ^ & - + = ~ . ; :\nDictionary Words are chosen randomly from your Newton's internal word list.\n\nKnown bugs:\n- Entering certain symbols by themselves in Seed String will generate an error.  Stick to letters and numbers to avoid it.\n\nVersion History:\n1.0     27 December 2001\nReleased source code, officially 'finished' for now.\n\n0.6     16 December 2001\nChanges:  'Clip' button was removed.  I can't figure out how to automatically move the value to the clipboard without making it a NOS 2.1 program, and I don't want to abandon users of NOS 2.0 so the feature will be left out.\nKnown Bugs:  Entering a Seed Value consisting of only certain symbols will create an error message.  Just stick to letters and / or numbers for the Seed Value.\n\n0.5\t\t   14 December 2001\nChanges:  Last 5 popup can now be selected to move chosen password into 'Generated Password' field, for selection.\n\n0.4\t\t\t\t\t12 December 2001\nChanges:  Removed the P->S button. PassGenR now remembers its settings between sessions.  Added Popup button to display last 5 passwords.\n\n0.3     12 December 2001\nBugs fixed:  Two bugs relating to the seed text were remedied (symbols-only seeds, and seeds which were erased by any means other than the 'Clear' button would cause error messages when Generating passwords).\nOther changes:  Added checkbox for dictionary words.  If checked, PassGenR will produce randomly selected words of the required length, selected from the Newton's built-in dictionary.\n\n0.2     12 December 2001\nBugs fixed:  When no # characters was selected, Generate! created an error message; fixed this by going to protoNumberPicker.  When first opened, it was almost off the screen; fixed this and changed basic view to protoDragNGo.\nOther changes:  Some cosmetic changes.  Added Seed Text field.  Added P->S button.  NOS 2.0 required now, I'm afraid.  Use version 0.1 if you use NOS version 1.x.  Also, added a couple new symbols ~ . ; :\n\n0.1     11 December 2001\nInitial release.\n\nSend bug reports, suggestions, accolades, or awards, to: steph@maksystems.com\nVisit http://www.maksystems.com/newton/ for the latest version or for other Newton information and software.",
+   "chars": 4076
+  },
+  {
+   "file": "PassGenR-src.sit/PassGenR/Values",
+   "kind": "text",
+   "text": "// Set prefs\n\nDefConst('kDefaultPrefs, {\n\tupper: nil,\n\tlower: true,\n\tsymbl: nil,\n\tnumbr: true,\n\tdwrds: nil,\n\tchars: 8,\n\tp1: nil,\n\tp2: nil,\n\tp3: nil,\n\tp4: nil,\n\tp5: nil\n\t});\n\nconstant numerics :=\n'[\n\"1\",\n\"2\",\n\"3\",\n\"4\",\n\"5\",\n\"6\",\n\"7\",\n\"8\",\n\"9\",\n\"0\"\n];\n\nconstant symbolics :=\n'[\n\"~\",\n\"!\",\n\"@\",\n\"#\",\n\"$\",\n\"%\",\n\"^\",\n\"&\",\n\"-\",\n\"+\",\n\"=\",\n\".\",\n\":\",\n\";\",\n];\n\nconstant uppers :=\n'[\n\"A\",\n\"B\",\n\"C\",\n\"D\",\n\"E\",\n\"F\",\n\"G\",\n\"H\",\n\"J\",\n\"K\",\n\"L\",\n\"M\",\n\"N\",\n\"P\",\n\"Q\",\n\"R\",\n\"S\",\n\"T\",\n\"U\",\n\"V\",\n\"W\",\n\"X\",\n\"Y\",\n\"Z\"\n];\n\nconstant lowers :=\n'[\n\"a\",\n\"b\",\n\"c\",\n\"d\",\n\"e\",\n\"f\",\n\"g\",\n\"h\",\n\"i\",\n\"j\",\n\"k\",\n\"m\",\n\"n\",\n\"p\",\n\"q\",\n\"r\",\n\"s\",\n\"t\",\n\"u\",\n\"v\",\n\"w\",\n\"x\",\n\"y\",\n\"z\"\n];",
+   "chars": 638
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "PassGenR-src.sit",
+   "size": 12361,
+   "role": "archive",
+   "download": "unna/utilites/PassGenR1.0/PassGenR-src.sit"
+  },
+  {
+   "file": "PassGenR-src.sit/PassGenR/PassGenR.pkg",
+   "size": 12908,
+   "role": "package",
+   "download": "unpacked/06d612faa953/PassGenR.pkg"
+  },
+  {
+   "file": "PassGenR-src.sit/PassGenR/PassGenR.layout",
+   "size": 10593,
+   "role": "other"
+  },
+  {
+   "file": "PassGenR-src.sit/PassGenR/PassGenR",
+   "size": 692,
+   "role": "other"
+  },
+  {
+   "file": "PassGenR-src.sit/PassGenR/Values",
+   "size": 639,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "PassGenR-src.sit/PassGenR/Icon.rsrc",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "PassGenR-src.sit/PassGenR/PassGenR.txt",
+   "size": 4085,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "PassGenR.pkg",
+   "size": 12908,
+   "role": "package",
+   "download": "unna/utilites/PassGenR1.0/PassGenR.pkg"
+  },
+  {
+   "file": "PassGenR.txt",
+   "size": 4033,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/PassGenR1.0/PassGenR.txt"
+  }
+ ],
+ "notPackages": []
+}

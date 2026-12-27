@@ -1,0 +1,76 @@
+{
+ "id": "utilites-notes-enhancements-powernotes1-0e",
+ "docs": [
+  {
+   "file": "README.TXT",
+   "kind": "text",
+   "text": "powerNotespowerNotes is a new application from powerPen which allows you to create your own type of custom note and place it in the Notepad. Newton 2.0 already comes with three built in types of notes: lined paper, the checklist, and the outline. These are accessed by tapping the New button in the Notepad. With powerNotes, you can create your own personal note and modify it until it looks just the way you like. powerNotes is highly exapandable in that it has support for plug-in tools built into it. Newton developers can create their own tools very easily by following the soon to be published powerNotes API. Any developer who is interested should contact powerPen at the email address below.This is the first Beta version of powerPen, so any comments, suggestions, or bug reports are greatly appreciated. Also keep an eye out for more tools being added to our web page. Known Defects:\t- If you have more than around 25 layouts installed in the Notepad, the popup that appears\t\t\tafter hitting the \"New\" button in the Notepad does not scroll down to the bottom.\t- Moving layouts to and from the card sometimes throws an exception.  We have found that\t\t\tif you close the exception and continue everything will be ok, though your layout may have\t\t\tnot been filed.FILESREADME.TXT\nText file you are reading now.pNote10e.PKG\nInstallable powerNotes program. (English)pNoteHlp.PKG\nInstallable documentation as a Newton Book. (English)TOOLS\nVarious installable tools:  checkBox.PKG\nDesign checkboxes in a variety of ways.numCell.PKG\nDesign a cell specifically for numbers.sTxtTool.PKG\nTool to simply add some text to the screenDateTool.PKG\nTool specifically for Dates. Allows a variety of date formatsphoneCell.PKG\nTool that allows you to enter a phone number and dial itTickTock.PKG\nAllows you to display times in a variety of waystxtEntry.PKG\nProvides a container in which to write text.For more information, please consult the powerNotes World-Wide Web page at:http://www.eecs.wsu.edu/~schlimme/newton/powerNotes.shtmlpowerPen@eecs.wsu.edu4 May 1996",
+   "chars": 2049
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "README.TXT",
+   "size": 2146,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/notes_enhancements/PowerNotes1.0E/README.TXT"
+  },
+  {
+   "file": "pNote10e.pkg",
+   "size": 49552,
+   "role": "package",
+   "download": "unna/utilites/notes_enhancements/PowerNotes1.0E/pNote10e.pkg"
+  },
+  {
+   "file": "pNoteHlp.pkg",
+   "size": 32564,
+   "role": "package",
+   "download": "unna/utilites/notes_enhancements/PowerNotes1.0E/pNoteHlp.pkg"
+  },
+  {
+   "file": "Tools/DateTool.pkg",
+   "size": 13380,
+   "role": "package",
+   "download": "unna/utilites/notes_enhancements/PowerNotes1.0E/Tools/DateTool.pkg"
+  },
+  {
+   "file": "Tools/TickTock.pkg",
+   "size": 11252,
+   "role": "package",
+   "download": "unna/utilites/notes_enhancements/PowerNotes1.0E/Tools/TickTock.pkg"
+  },
+  {
+   "file": "Tools/checkBox.pkg",
+   "size": 10296,
+   "role": "package",
+   "download": "unna/utilites/notes_enhancements/PowerNotes1.0E/Tools/checkBox.pkg"
+  },
+  {
+   "file": "Tools/numCell.pkg",
+   "size": 9436,
+   "role": "package",
+   "download": "unna/utilites/notes_enhancements/PowerNotes1.0E/Tools/numCell.pkg"
+  },
+  {
+   "file": "Tools/phoneCel.pkg",
+   "size": 11700,
+   "role": "package",
+   "download": "unna/utilites/notes_enhancements/PowerNotes1.0E/Tools/phoneCel.pkg"
+  },
+  {
+   "file": "Tools/sTxtTool.pkg",
+   "size": 8216,
+   "role": "package",
+   "download": "unna/utilites/notes_enhancements/PowerNotes1.0E/Tools/sTxtTool.pkg"
+  },
+  {
+   "file": "Tools/txtEntry.pkg",
+   "size": 9816,
+   "role": "package",
+   "download": "unna/utilites/notes_enhancements/PowerNotes1.0E/Tools/txtEntry.pkg"
+  }
+ ],
+ "notPackages": []
+}

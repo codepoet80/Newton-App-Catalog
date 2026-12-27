@@ -1,0 +1,107 @@
+{
+ "id": "utilites-menus-gesturelaunchscripts",
+ "docs": [
+  {
+   "file": "ReadMe.Win.txt",
+   "kind": "text",
+   "text": "This scripts.pkg file is for GestureLaunch 2.0.  If you do not have\nGestureLaunch 2.0, you can download it from\n<http://www.newts.com/newton/glaunch.html>.\n\nWe have changed some of the scripts (for example add\nnote/outline/checklist).  To make sure you have the up to date scripts, you\nshould delete the old versions before installing scripts.pkg.  You can do\nthis by going into the Storage section of the Extras Drawer, tap on\nScripts:GestureLaunch:ICS and then tap on delete.\n\nIf you have scripts you want to keep, you will need to manually delete each\nof the ICS scripts using GestureScript.\n\nGesture Scripts\n---------------\n#2 - New Blank Note\n  Opens the notepad if it is not already open and creates a new blank note.\n\n#4 - Goto top of notepad\n  Scroll the notepad to the top.  Only works if the notepad is open.\n\n#5 - Goto bottom of notepad\n  Scroll the notepad to the bottom.  Only works if the notepad is open.\n\n#8 - Sleep\n  Put the Newton to sleep.\n\n#9 - Restart\n  Reboot the Newton (equivalent to hitting the reset button)\n\n#10 - Open NewtCase QuickPicker\n  Open the NewtCase QuickPicker package launcher.  Only works if the\nQuickPicker is installed.\n\n#13 - Heap Status\n  Force a garbage-collection and report the amount of free heap.\n\n#14 - Launch Quicknames\n  Launch the QuickNames app by LandWare, if installed.\n\n#15 - Quicknames Autosearch\n  Activate the QuickNames Autosearch feature, if QuickNames is installed.\n\n#17 - New Checklist\n  Open the notepad if it is not already open, and create a new checklist.\n\n#18 - New Outline\n  Open the notepad if it is not already open, and create a new outline.\n\n#19 - Scroll to top of current note\n  Scroll to the top of the current note in the notepad.  Only works if the\nnotepad is already open.\n\n#20 - Rotate Screen\n  Rotate the Newton screen.  This is equivalent to hitting the rotate\nbutton in the extras drawer.\n\n#21 - Backlight\n  Toggle the backlight on a MessagePad 130.\n\n#46 - Receive X-Port\n  Tell X-Port to receive.  This is equivalent to opening the InBox and\nchoosing Receive/X-Port.  Only works if X-Port is installed.  X-Port need\nnot be open.\n\n#47 - Take screen shot with X-Port\n  Tell X-Port to take a screenshot, and open X-Port.  Only works if X-Port\nis installed.  X-Port need not be open.\n\n#48 - Send all pending X-Ports\n  Tell X-Port to send all X-Ports pending in the outbox.  Only works if\nX-Port is installed.  X-Port need not be open.\n\n#101 - Open Powernames Find Window\n  Opens the PowerNames Find Window, if PowerNames is installed.\n\n#102 - Open MoreInfo New Meeting Slip\n  Opens the MoreInfo New Meeting Slip, if MoreInfo is installed.\n\n#103 - Open MoreInfo New ToDo Slip\n  Opens the MoreInfo New Todo Slip, if MoreInfo is installed.\n\n#104 - Open MoreInfo At a Glance Screen\n  Opens the MoreInfo At a Glance Sceen, if MoreInfo is installed.\n\n#105 - Open Powernames popup names list\n  Opens the PowerNames popup names list, if PowerNames is installed.\n\n#31 - KwikMenu - New Meeting\n#32 - KwikMenu - ToDo\n#33 - KwikMenu - Styles\n#34 - KwikMenu - Edit\n#35 - KwikMenu - Numbers\n#36 - KwikMenu - Actions\n\nFull (registered, or bundled with NewtCase) version only:\n\n#6 - Assist Shell\n  Programming example demonstrating how to use \"Assist\"\n\n#7 - Find Shell\n  Programming example demonstrating how to use \"Find\"\n\n#12 - Launch NSBASIC program Shell\n  Programming example demonstrating how to launch an NSBasic program.\n\n#16 - Open Speed QuickAccess\n  Activate \"SPEED\" QuickAccess function, if SPEED is installed.\n\n#40 - Execute Selected Expression\n  Take the currently selected expression (NewtonScript), compile it,\nexecute it, and replace the selected text with the result.\n\n#41 - Insert current time\n  Insert the current time at the insertion caret.\n\n#42 - Desktop Button bar to front\n  If desktop (part of NewtCase) is installed, \"tear off\" the buttonbar, and\nbring it to the front.\n\n#43 - Popup menu of all scripts\n  Bring up a popup menu of all installed scripts, and launch the selected\nscript.\n\n#44 - Toggle Store\n  Toggle the \"default\" store between Card/Internal\n\n#45 - Start NBU/NCU Connection\n  Equivalent to opening the \"Connection\" app and tapping the \"connect\"\nbutton.  Works only on English-language Newtons, but can be modified to\nwork on others.\n\n#49 - CanDo! By Ron Risley\n  User-submitted script that takes the currently selected text and makes a\nnew Todo item out of it.  Submitted by Ron Risley, rrisley@pobox.com.",
+   "chars": 4410
+  },
+  {
+   "file": "ForwardDelete/ReadMe.txt",
+   "kind": "text",
+   "text": "Great things come in small packages.This little script that will give you a forward delete option script, that can be used by Getsure Launch 3.0 (and probably also by DashBoard)Created by Way-Chung Wong, the creator of other great software like Pimple, Animator, Hilite2000 and more.All these goodies can be found on:http://home.earthlink.net/~firstvln/bytesize.html",
+   "chars": 366
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "ReadMe.Win.txt",
+   "size": 4413,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/menus/GestureLaunchScripts/ReadMe.Win.txt"
+  },
+  {
+   "file": "scripts.pkg",
+   "size": 32248,
+   "role": "package",
+   "download": "unna/utilites/menus/GestureLaunchScripts/scripts.pkg"
+  },
+  {
+   "file": "C.Guhl_Scripts/Calibrate.pkg",
+   "size": 38984,
+   "role": "package",
+   "download": "unna/utilites/menus/GestureLaunchScripts/C.Guhl_Scripts/Calibrate.pkg"
+  },
+  {
+   "file": "C.Guhl_Scripts/Eudora.pkg",
+   "size": 41624,
+   "role": "package",
+   "download": "unna/utilites/menus/GestureLaunchScripts/C.Guhl_Scripts/Eudora.pkg"
+  },
+  {
+   "file": "C.Guhl_Scripts/Lunasuite.pkg",
+   "size": 48864,
+   "role": "package",
+   "download": "unna/utilites/menus/GestureLaunchScripts/C.Guhl_Scripts/Lunasuite.pkg"
+  },
+  {
+   "file": "C.Guhl_Scripts/NPDS.pkg",
+   "size": 41976,
+   "role": "package",
+   "download": "unna/utilites/menus/GestureLaunchScripts/C.Guhl_Scripts/NPDS.pkg"
+  },
+  {
+   "file": "C.Guhl_Scripts/TimeTrax.pkg",
+   "size": 43600,
+   "role": "package",
+   "download": "unna/utilites/menus/GestureLaunchScripts/C.Guhl_Scripts/TimeTrax.pkg"
+  },
+  {
+   "file": "E.Schneck_Scripts/Calibrate.pkg",
+   "size": 38984,
+   "role": "package",
+   "download": "unna/utilites/menus/GestureLaunchScripts/E.Schneck_Scripts/Calibrate.pkg"
+  },
+  {
+   "file": "E.Schneck_Scripts/Eudora.pkg",
+   "size": 41624,
+   "role": "package",
+   "download": "unna/utilites/menus/GestureLaunchScripts/E.Schneck_Scripts/Eudora.pkg"
+  },
+  {
+   "file": "E.Schneck_Scripts/Lunasuite.pkg",
+   "size": 48864,
+   "role": "package",
+   "download": "unna/utilites/menus/GestureLaunchScripts/E.Schneck_Scripts/Lunasuite.pkg"
+  },
+  {
+   "file": "E.Schneck_Scripts/NPDS.pkg",
+   "size": 41976,
+   "role": "package",
+   "download": "unna/utilites/menus/GestureLaunchScripts/E.Schneck_Scripts/NPDS.pkg"
+  },
+  {
+   "file": "E.Schneck_Scripts/all.pkg",
+   "size": 59400,
+   "role": "package",
+   "download": "unna/utilites/menus/GestureLaunchScripts/E.Schneck_Scripts/all.pkg"
+  },
+  {
+   "file": "ForwardDelete/ForwardDelete.pkg",
+   "size": 39016,
+   "role": "package",
+   "download": "unna/utilites/menus/GestureLaunchScripts/ForwardDelete/ForwardDelete.pkg"
+  },
+  {
+   "file": "ForwardDelete/ReadMe.txt",
+   "size": 366,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/menus/GestureLaunchScripts/ForwardDelete/ReadMe.txt"
+  }
+ ],
+ "notPackages": []
+}

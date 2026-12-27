@@ -1,0 +1,2457 @@
+{
+ "id": "development-documentation-prognewtusingwin",
+ "docs": [
+  {
+   "file": "readme.txt",
+   "kind": "text",
+   "text": "These files are from the Programming the Newton using Windows CD-ROM, packaged\nwith the book of the same name by Julie McKeehan and Neil Rhodes.  One file is\nthe NTK for Windows source for each project in the book, and the other files\nare the example movies for each chapter in Quicktime format.",
+   "chars": 295
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/README.TXT",
+   "kind": "text",
+   "text": "What's on this CD\n\nREADME\nThat's this file.\n\nWhereNTK\nThis short file describes how you can download a limited version of Windows NTK from the Internet. It also describes where to find an online version of the Newton Programmer's Guide, and the Newton DTS sample code.\n\nNewtWeb.htm\nOpen this file in a Web browser to navigate to Newton development information on the Internet.\n\nQickTime\nThis folder contains software from Apple to display movies. Copy the appropriate installer executable (16-bit for Windows 3.1, 32-bit for Windows 95 or NT) to your hard disk and execute it.\n\nMovies\nThis folder contains movies for every example and exercise in the book. After installing QuickTime, you can play any of these movies just by opening it from the CD; there is no need to copy the movies to your hard disk before playing them.\n\nThese movies are meant to show how an exercise would be done in real-life. Therefore, you'll find typos and programming errors which lead to runtime errors which must be debugged. The voice-over describes what's happening in these situations. In many cases, you can learn more from watching someone solve an error, than from watching them do it 100% correct in the first place.\n\nIn order to more quickly bring this book to market, the movies for chapters 9, 10, 11, and 12 were done on a Macintosh, rather than in Windows.\n\nProjs\nThis folder contains completed projects for examples and exercises in the book. Note that all the file names in this folder are at most 8 characters long for Windows 3.1 compatability.\n\nProjects.zip\nThis file contains a zipped version of the projects from the book with their (Windows 95/NT compatible) long filenames. Use your favorite zip program to open it.\n\n3rdParty\nThis folder contains demo versions of ViewFrame and Ragout, as well as an order form for PDA Developers. Documentation is in Adobe Acrobat format (PDF files). This folder contains an installer for Adobe Acrobat Reader which can be used to read PDF files.\n\nPromised\nThis folder contains a file containing a picture bitmap file. The book stated that this file would be on the CD and here it is.\n\nIt also contains a project for creating auto-parts, since demo versions of NTK may not allow creating auto-part projects.\n\n\n       Copyright and Licensing Information\n\nQuickTime movies  Copyright 1997 by Neil Rhodes\nCompilation copyright Copyright 1997 by Julie McKeehan and Neil Rhodes\n\nAll rights reserved. Permission is hereby granted, until further notice, to make\none copy of this disc for backup purposes only. Such copy shall not be resold or\notherwise distributed and shall contain the following notice on the disc label:\n(c) 1997 by Julie McKeehan and Neil Rhodes.\n\nThis disc contains a selection of software programs. The programs may be used by\nthe purchaser for personal purposes only; no part of the programs may be used\nfor commercial distribution without permission in writing from the copyright\nowner.\n\nProduced in the United States of America\n\nISBN  0-12-484831-1",
+   "chars": 3001
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/3RDPARTY/ACROBAT/README.WRI",
+   "kind": "word",
+   "text": "Acrobat Reader 2.1 for Windows\n\n\nContents:\n\n              What's New in Acrobat Reader 2.1 for Windows\n              System Requirements\n              Installation Instructions\n              ATM and Fonts\n              Troubleshooting\n\nWhat's New in Acrobat Reader 2.1 for Windows\n\nAcrobat Reader 2.1 now runs under Windows NT 3.5 (or later), Windows 3.1, and Windows 95, as well as OS/2 2.11 or later in Windows compatibility mode.\n\nAdobe's ATM technology for rendering Type 1 fonts has been built into Acrobat Reader 2.1 for Windows so it is no longer necessary to install ATM on Windows systems.\n\nAcrobat Reader 2.1 now accepts some specially enabled plug-ins, such as Weblink and Movie. This allows Acrobat Reader users to take advantage of new capabilities in PDF files created with Acrobat Exchange, for example following World Wide Web (URL) links or viewing QuickTime and AVI (Windows only) movies within a PDF document.\n\nPrinting quality has been improved to non-PostScript printers.\n\nLimitations in printing to some non-Postscript printers with non-square pixels (some fax modems and dot-matrix printers) have been removed.\n\nAcrobat Reader 2.1 generates DSC-compliant PostScript when used with the AdobePS 3.0 (or later) printer driver.\n\nSystem Requirements\n\n              386-, 486-based, or Pentium-based personal computer\n              Microsoft Windows 3.1, Windows 95, or Windows NT 3.5 or greater\n              4 MB application RAM\n              4 MB hard disk space\n              1.44 MB 3.5\" floppy disk drive\n\nInstallation Instructions\n\nThe installation process is controlled by the Acrobat Installer application. This installation will create a program group named \"Adobe Acrobat\" and install the new Acrobat Reader 2.1 application and support files in the c:\\acroread directory.\n\nThe installation process does not install ATM, edit any INI files on your system, and a does not force a restart of Windows after completion.\n\nTo Install Acrobat(TM) Reader 2.1:\n\n        1.From the Windows Program Manager, choose Run from the File menu.\n        2.Type: [drive]:\\acroread.exe\n        3.Follow the instructions on your screen.\n\nInstallation requires approximately 4 MB of free hard disk space.\n\nHow Does The Installer Handle Adobe Type Manager (ATM) and Fonts?\n\nAcrobat Reader 2.1 for Windows does not install ATM.\n\nIf TrueType versions of Times, Helvetica, Courier, Symbol, or Zapf Dingbats are installed on your system, they are not replaced nor moved.\n\nTroubleshooting\n\nIf you experience problems installing or using Acrobat Reader 2.1 for Windows, consider the following:\n\n              If you downloaded the Reader from an online service or internet site, check that the file transferred properly.\n\nErrors During Acrobat Reader Installation\n\n              When launched, the Acrobat Reader installer (ACROREAD.EXE) makes a copy of the ACROREAD.EXE file in the temp directory specified in the AUTOEXEC.BAT file. When the drive and directory listed in the \"Set temp=\" line in the AUTOEXEC.BAT file are invalid or you don't have write access to that drive and directory,or enough space on the\ndrive, the Acrobat Reader installation fails, and returns the errors  \"Cannot load the language library\", \"Cannot load the license agreement\", or \"Not enough free disk space to continue installation\".\n\n              Do one or more of the following:\n\n                           Ensure there is at least 4-8MB free disk space available on the hard drive onto which Acrobat Reader is being installed.\n\n                           Ensure the \"Set temp=\" line in the AUTOEXEC.BAT is valid:\n\n                                  1.Open the AUTOEXEC.BAT file in a text editor that saves as text-only (e.g., Windows Write, Notepad).\n                                  2.Locate the line that reads \"Set temp=\" and verify the drive and directory\nfollowing the equal sign are valid. When the \"Set temp=\" line points to an invalid drive or directory, edit the line to point to a valid drive and directory, then save the file as text-only.\n                                  3.Reboot the computer.\n\n                           Ensure you have write access to the drive where the TEMP directory is located.\n\nWindows 95 Issues\n\n              Acrobat Exchange and Reader 2.1 are Windows 95 compatible applications, but they are not yet Windows 95 logo compliant. This means they will run under Windows 95 but may not meet all of Microsoft's guidelines for complete Windows 95 compliance, such as various user interface elements, long filenames, etc. A Windows 95 logo-compliant verions of Acrobat Reader is scheduled for early 1996.\n\n              Toolbar - If you change the 3D Objects color in the Display Properties dialog (Appearance panel) the activated buttons in the toolbar will not display properly. For best results, use the Windows Standard color scheme.\n\n              n-up Printing - n-up printing from Acrobat Exchange does not work with the standard PostScript printer driver installed by Windows 95. n-up printing is supported by the AdobePS 3.01 (or later) driver.\n\nWeblink Plug-in Issues\n\n              Spyglass Mosaic under Win32s crashes intermittantly when a download is cancelled from Weblink.\n\n              An invalid gopher URL (e.g. gopher://example.com/pub/test.pdf) will download an error message as a text file with the PDF file name. Acrobat Reader will return the message \"There was an error opening this document. File does not begin with %PDF-\".\n\n              If the web browser is busy contacting the host for over one minute, Weblink will return the message \"The web browser has not responded to your request for over 1 minute: terminating request\". The browser may not respond to Weblink's attempt to cancel; use the web browser button in the toolbar to activate the browser and manually cancel the request.\n\nPCL Printing Issues\n\n              The printer drivers shipped with Microsoft Windows 3.1 for the HP LaserJet III, IIID, IIIP, and IIISi printers may not work well with Acrobat Reader (and other applications for that matter). Adobe recommends you use a PCL printer driver based on the Universal Printer Driver V.3.1.2. Here are four ways to get this driver:\n\n                           COMPUSERVE. Type \"GO MSL\" to get to the Microsoft Software Library forum. Download the file named HPPCL5.EXE. Place this file on an empty, formatted DOS diskette then from DOS run the file to extract the driver and installation instructions which are in the file named printer.txt.\n\n                           MICROSOFT'S BULLETIN BOARD. Microsoft's bulletin-board download service can be reached at 206-936-6735. It supports up to 9600 baud and you should set up your modem to use 8-bit, 1 stop bit, and no parity. Once connected, there is a menu-driven bulletin board. Download the file named  \"HPPCL5.EXE\" and follow the same directions as above.\n\n                           MICROSOFT. If you don't have a modem, you may call Microsoft directly at 206-637-7098 or 800-426-9400 and obtain the LaserJet III printer drivers on a diskette.\n\n                           HEWLETT PACKARD. Again, if you don't have a modem, you may call Hewlett Packard directly at 303-353-7650 and obtain the LaserJet III printer drivers on a diskette. You may also use this  number to obtain the latest printer drivers for the HP LaserJet 4, DeskJet, and PaintJet families of printers.\n\n              If you experience problems printing to HP LaserJet printers in the 600-dpi mode try switching back to 300-dpi mode or if it is equipped with a PostScript option, use the PostScript mode for 600-dpi printing. This 600-dpi PCL5 printing problem does not seem specific to Acrobat.\n\n              Documents with various graphic images may not print correctly to the LaserJet 4 in PCL mode at 600 dpi unless the Graphics option in the Windows printer driver setup is set to Raster mode.\n\n              To increase printer performance of documents formatted entirely in landscape orientation to non-PostScript printers the printer driver must be set in landscape orientation in the Windows printer setup.\n\nPostscript Printing Issues\n\n              AdobePS 3.01 driver - For best results when printing to PostScript printers, Adobe recommends you use the AdobePS 3.01 (or later) driver. The driver and installation instructions are included on the Adobe Acrobat 2.1 Sampler CD.\n\n              AdobePS 2.1.1 Driver - You may experience problems when printing from Acrobat Reader 2.1 when using the AdobePS 2.1.1 printer driver. The problems occur in printing certain documents that use TrueType fonts or extended characters, such as typographic quote marks. A PSPrinter 2.1.2 update that fixes both of these problems is available. The AdobePS 2.1.2 update upgrades an installed version of AdobePS 2.1.1 to 2.1.2 is available from the following sources:\n\n                           COMPUSERVE. Type GO ADOBE to get to the Adobe forum.\n\n                           FTP. Adobe's ftp Server is at ftp.adobe.com. The path to the updater is\n                           ftp.adobe.com/pub/adobe/Applications/Drivers/Windows/adobeps.exe\n\n                           WORLD WIDE WEB. Adobe's World Wide Web server is at http://www.adobe.com/\n\n                           PHONE. Call 800-521-1976 to have the AdobePS 2.1.2 update disk sent to you directly. Shipping and handling charges may apply.\n\n              Note: The update is not the complete, standalone AdobePS 2.1.2 driver. It will only update a previously installed version of AdobePS 2.1.1.\n\n              Memory Issues If you encounter problems, such as as VMerror, printing to PostScript Level 1 or 2 printers it may be because the printer has little available memory (for example, a non-upgraded  LaserWriter, LaserWriter Plus, LaserWriter II NT or NTX). There are two potential solutions to this problem:\n\n                           In the General Preferences dialog (select from the Edit/Preferences menu) you may choose to use Serif only or Sans only for font substituion. This frees up additional memory in the printer and chances are your document will print successfully.  The other option is to purchase more memory for your printer.\n\n              Apple Personal LaserWriter NT If you are using an Apple Personal LaserWriter NT printer that has not been upgraded to a Personal LaserWriter NTR, Acrobat Reader won't be able to print substitute fonts. Contact your Apple dealer for information on upgrading your printer.\n\nMiscellaneous Issues\n\n              CANON BJC 800 PRINTER In order to properly print text, graphics, and images to this printer be sure to check the Use Print Manager option in the Printers control panel.\n\n              CANON LBP-8IV Use the printers bitmap mode for best results.\n\n              COMPAQ MGA8.DRV VIDEO DRIVER Using this video driver (installed on Compaq DeskproXL 586 (1024x768, 640x480, 256 colors) with Compaq Qvision 2000 board may cause Acrobat Reader to crash. Solution: Turn off Page Caching in the Edit > Preferences > General dialog.\n\n              HP DESKJET 500C This printer has an unprintable area near the top of the page. Be sure to use the Shrink to Fit option in Acrobat Reader's Print dialog.\n\n              FONT NOT FOUND A font not found error may indicate that ATM did not have enough memory to create a substitute font. See the Improving Performance section of this file for information on how to increase the memory available to ATM (if installed).\n\n              INSTALL Due to problems with some Desktop Managers, during installation the Adobe Acrobat program group and the Acrobat Reader program item may not be created. By default, the program is installed in the directory c:\\acroread and the executable is c:\\acroread\\acroread.exe.\n\n              LOTUS NOTES When you open an embedded PDF file from a Notes database, the Acrobat Reader window  may seem to flicker slightly. This is because Lotus Notes is giving Acrobat Reader OLE instructions to  Show, Hide, then Show the PDF document.\n\n              MACH 32 VIDEO CARD FROM ATI If you are using the MACH 32 ATI card, be sure to use the 256-color  mode with the Color Pallette ON. In other words, do not use the 256-color mode with the color pallette  off. For Acrobat, make sure the Pallette is ON.\n\n              NEC ULTRALITE VERSA LINEAR DRIVER Rotated images may display with artifacts when using the UltraLite Versa Linear 640x480 256 color video driver. Solution: Use the UltraLite Versa 640x480 256 color driver.\n\n              NUMBER 9 VIDEO DRIVER When Acrobat Reader's page caching is enabled, if you experience horizontal lines running across the page try turning off the turbo mode in the #9GXE video driver. This can be done via the Turbo menu in the program -#9GXE Status+ available in the #9 Hawkeye Control Panel.\n\n              PAGE CACHING Page caching is disabled for 16-bit and 24-bit displays and the option is grayed out in the General Preferences dialog.\n\n              PATTERNS Files produced by the Acrobat Distiller containing patterns may display slowly and cause memory shortages. This can often be the case when applications represent patterns as thousands of small Type 3 font characters. If you experience this problem, it is recommended to use color rather than pattern fills.\n\n              PC TOOLS FOR WINDOWS 1.0 No Adobe Acrobat group is created and no program items/icons are created. See INSTALL problem above for description of workaround.\n\n              PHONENET PhoneNet does not properly map Macintosh file names containing upper-ASCII characters. As a result, you will not be able to open any such files in Acrobat Reader. Solution: Don't use special characters in file names to be accessed by both Macintosh and Windows users over a PhoneNet network.\n\n              PRINTING FROM FILE MANAGER Only one PDF file at a time can be selected and printed from the File Manager.\n\n              ROTATED/TRANSFORMED TRUETYPE FONTS You may encounter some problems with displaying or printing rotated or otherwise transformed TrueType fonts. This is a limitation of TrueType and Windows. For best results, we recommend you use Adobe PostScript Type 1 fonts in your documents.\n\n              STANDARD MODE Acrobat Reader 2.1 does not work in standard mode; you must be running Windows 3.1 in enhanced mode.\n\n              SYSHOOK Syshook is an application that patches the system menus of applications; it does not work well with Acrobat Reader.\n\n              TRUE TYPE TrueType fonts cannot be reencoded. Because of this limitation, documents that were created using some special characters in a Type 1 font may not display correctly if a TrueType version of the font with the same name is installed on your system. When this happens, the error message \"Some text in the font and character 'FONTNAME ###' could not be displayed or printed correctly. The font could not be reencoded.\" is displayed. Since the\nAcrobat installers do not replace TrueType versions of Times, Helvetica, and Courier you may get this message with these fonts. Solution: Use the Custom Install option to install a Type 1 version of these fonts.\n\n              WINDOWS FOR WORKGROUPS The Windows for Workgroups Netware extensions (\\windows\\netx.com) have been known to cause problems with Acrobat Reader's Open dialog, as well as other application+s Open dialog. Solution: Contact Microsoft.\n\n              WRONG COLORS If the colors on your monitor seem completely wrong, try the following. In the Acrobat Reader's ini file (c:\\windows\\acroread.ini) try changing the line 'IS8514=4' to 'IS8514=105'.\n\n installed in the director€\n Arial\ndisplaying or printing rotated or otherwise transformed TrueType fonts. This is a limitation of TrueType and Window",
+   "chars": 15727
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/NEWTWEB.HTM",
+   "kind": "html",
+   "text": "Newton Programming Material on the Internet\nWeb sites\nProgramming for the Newton using Windows Home page\nThis contains information on the book including any corrections and additional information.\nApple's Newton Development page\nThis contains Newton development information and tools. It's where you'll find online versions of Newton Programmer's Guide and the DTS Samples.\n\nApple's Newton Toolkit page\nThis is where you'll find a limited (beta or demo) version of Windows NTK.\nApple's World of Newton page\nThis contains all sorts of information from Apple on Newton (including development information).\nThe Ultimate Newton\nThis contains pointers to everything on the Internet having to do with Newton.\nCreative Digital\nThey publish PDA Developers, ViewFrame (a Newton-based Debugger), and Ragout (a soup management utilty).\nOther\nNewton Programmers' newsgroup\nThe Usenet newsgroup comp.sys.newton.programmer has a number of Newton programmers (as well as a surprising number of Apple engineers) discussing Newton programming.\nThe Australian Newton Developer Mailing List\nThe Australian Newton Developer mailing list is a programmers' mailing list that isn't limited to those from down under. To subscribe, send mail with the subject Subscribe to newton-dev@moreinfo.com.au.\ndevelop Magazine\ndevelop, The Apple Technical Journal is a quarterly publication of Apple Computer's Developer Press group. It is published quarterly in March, June, September, and December. develop issues and code are also available on AppleLink. This publication has a monthly Newton Q&A section and occasionally contains Newton programming articles. These articles are always of high quality and well worth reading. Subscriptions to develop can be had from APDA or via e-mail at order.adc@applelink.apple.com.\nUseful FTP site\nThe ftp site newton.sys.uea.ac.uk contains mirrors of many Newton ftp sites around the world.\n\n\nFrom the book Programming for the Newton using Windows , by Julie McKeehan (julie@pobox.com) and Neil Rhodes (neil@pobox.com).\nWeb page by neil@pobox.com.\nLast updated September 4, 1996.",
+   "chars": 2086
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/WHERENTK.WRI",
+   "kind": "word",
+   "text": "You'll find Newton Programmer's Guide, the samples from NewtonDTS, and a limited (demo or beta) version of Windows NTK at Apple's Newton developer Web site at http://devworld.apple.com/dev/newtondev.shtml. Open the file \"NewtWeb.htm\" with your browser to easily navigate to this site.rld.apple.com/dev/newtondev.shtml. Open the file \"NewtWeb.htm\" with your browser to easily navigate Ä\n Arial",
+   "chars": 392
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/QICKTIME/RELNOTES/HTML/GMFIXES.HTM",
+   "kind": "html",
+   "text": "GMFIXES.HTMTEXThscdÖÆSNÁÆSNÁmBINÇÅ j\nFixes in build 57 release candidate 2 (since Beta 2):\n1. Cirrus component workaround for QTVRW bug that caused crashes.\n2. Fixed DHIO_DH problem with multiple apps playing movies simultaneously.\n3. Got rid of \"Library not freed ... call microsoft\" error message. Problem remains.\n4. Added GetMediaSampleReference API.\n5. Fixed \"MC paints once at (0,0), then correctly positions movie\".\n6. Fixed problem opening multiple movies via MCI.\n7. Fixed confusing \"Invalid Data Reference\" message from Movie Player.\n8. Several fixes to Player and Viewer command line parsing.\n9. Fixed bug in Cinepak 0.5x blits to hard-banked displays.\n10. Fixed longstanding bug in sound rate resampling to rates > 32767.\n11. Replaced sample movie with calibration step in installer (32-bit now does it, too).\n12. Updated disk space requirements in installer.\n13. Fixed installer bug where it was deleting the installed copy of itself in some instances.\n14. Installer no longer fails if temp directory already exists.\n15. Control panel/installer updated for better control of automatic audio rate adjustment.\n16. Fixed \"intermittent garbage\" bug in 32-bit QTW's IMA audio playback.\n17. Fixed \"non-1.0 rate playback plays audio at 1.0 rate\" bug.\n18. Fixed GetTrackEnabled (it was returning bogus values).\n19. Rebased all 32-bit DLLs to speed up load time.\n20. QTVHDW/DCI workaround for QTVRW bug that caused control panel crashes.\n21. Fixed the infamous \"DCIMAN.DLL\" error message.\n22. QTVHDW and DCI32 workarounds for 2 separate S3 Trio 64 DCI provider bugs.\n23. Fixed automatic audio rate adjustment to deal with instability due to excessive interrupt activity.\n24. Fixed a crash opening sprite movies (sprites are not yet supported in QTW).\nReturn to Software Page",
+   "chars": 1778
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/QICKTIME/RELNOTES/HTML/GMISSUES.HTM",
+   "kind": "html",
+   "text": "GMISSUES.HTMTEXThscd@ ÔÆSN¬ÆSN¬mBINÇÅ(˝\nKNOWN ISSUES (QTW 2.1.1.57 Release Candidate 2):\n1) 32-bit QuickTime for Windows does not have an MCI driver for Win95. This is because Windows 95 does not support 32-bit MCI drivers. 32-bit applications can still make MCI calls, but they will be serviced by 16-bit QTW. Note that you can install both 16- and 32-bit QTW on your system, and 16-bit QTW will automatically be used to support MCI. A similar but opposite situation exists on Windows NT, where 16-bit MCI drivers are not supported, and 32-bit QTW must be installed to get MCI support for both 16-bit and 32-bit applications.\n2) 32-bit QuickTime for Windows runs on Windows 95 and Windows NT only. It will not run on Windows 3.1, even if you have Win32s installed.\n3) MACE compressed sound is not supported.\n4) QuickTime VR (distributed separately) is currently only a 16-bit component, and therefore only works with 16-bit QuickTime for Windows. As a workaround, you can install both 16- and 32-bit QuickTime for Windows on your system, and use the 16-bit Movie Player when you want to view QTVR scenes or objects.\n5) QuickTime for Windows may set the audio Requested Rate to the rate of the first movie that you play (which will be 22050 Hz if you play the calibration movie during installation). You may want to change Requested Rate on the QTW control panel Audio page. QTW will not change Requested Rate once you have set it.\n6) Sigma Designs' recently released Real Magic MPEG driver (v2.20) is incompatible with QuickTime for Windows. As a workaround on Win31, you can reinstall the older Real Magic driver (v2.01), but on Win95 there is no other version to install. Sigma Designs and Apple are currently working on a solution.\n7) The Cirrus display driver v1.23 (aka Compaq/CL3X v1.23) can cause QTW control panel crashes. Upgrading to v1.24 fixes the problem.\n8) When you are running Windows 95 and you assign a sound to play when a program is launched, you may get a system halt when you launch the 16-bit Movie Player for the very first time. The problem will not recur after the initial system halt and reboot.\n9) The game \"Critical Path\" incorrectly requires MCIQTW.DRV to be in its directory. When you install QuickTime for Windows 2.1.1 and delete the old version, this file is removed. You must copy C:\\{windows\\system}\\MCIQTW.DRV to x:\\CRITPATH\\QTW for the game to work.\n10) The game \"RedShift\" incorrectly requires QTIM.DLL to be in its directory. When you install QuickTime for Windows 2.1.1 and delete the old version, this file is removed. You must copy C:\\{windows\\system}\\QTIM.DLL to x:\\REDSHIFT\\QTW for the game to work.\nReturn to Software Page",
+   "chars": 2669
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/3RDPARTY/PDADEVS.PDF",
+   "kind": "pdf",
+   "text": "",
+   "download": "unpacked/512c6e740ca6/PDADEVS.PDF",
+   "chars": 2689,
+   "preview": "PDA DEVELOPERS\nThe magazine for developers creating PDA products.\nPDA Developers is a bimonthly magazine designed to bring you the most useful, up-to-date PDA-development information available. Now in our third year, we cover all programmable PDAs, such as those based on Newton, GEOS, Magic\nCap, and Pilot platforms, and those manufactured by Apple, Psion, Hewlett Packard, and others. No other magazine\nprovides you with the information you need to stay on top of this rapidly changing industry. Each issue typically includes:\n• News and Product Announcements, including hardware, software, and tec"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/3RDPARTY/RAGOUT/RAGOUT.PDF",
+   "kind": "pdf",
+   "text": "",
+   "download": "unpacked/3ccdf3a16fcd/RAGOUT.PDF",
+   "chars": 19014,
+   "preview": "User Guide\n\nIntroduction\nRagout is a soup browser and editor that lets Newton developers, power users, and\nconsultants inspect and modify soups on the fly. Note that Ragout has several powerful features that can change the contents of a soup. You need to use these with\ncaution. If you are not familiar with soups, we strongly suggest you read “A Brief\nIntroduction to Soups” in Appendix A of this manual. For more detailed information, you should also read Chapter 7 of the Newton Programmer’s Guide.\nDevelopers find themselves performing different types of roles during the\nsoftware development cyc"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/3RDPARTY/VWFRAME/ADDITION.PDF",
+   "kind": "pdf",
+   "text": "",
+   "download": "unpacked/456ecbb26f7f/ADDITION.PDF",
+   "chars": 87260,
+   "preview": "ViewFrame 1.2 Additions\nCopyright © 1995-6 Jason Harper.\nAll rights reserved.\n\nIntroduction...........................................................................................1\nUsing Additions.....................................................................................2\nViewers, Annotations, Commands, Info Pop-up Items\n\nVF+General............................................................................................3\nGet App, (App Icon), Find Methods, Slot Symbols, (NEW) Get Store,\nStore Info, Get Soup, Get Union Soup, Soup Info, Cursor Info,\nObject Size, Make Picture, Book"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/3RDPARTY/VWFRAME/VFDOCS.PDF",
+   "kind": "pdf",
+   "text": "",
+   "download": "unpacked/1ade7bb927ae/VFDOCS.PDF",
+   "chars": 111018,
+   "preview": "User Guide\n\nNotices\nCopyright © 1993-1996 Jason Harper.\nAll rights reserved.\nViewFrame is a trademark of Jason Harper. Apple and Newton are trademarks of\nApple Computer, Inc., registered in the United States and other countries. MessagePad,\nNewtonScript, and Newton Toolkit are trademarks of Apple Computer, Inc.\nViewFrame is capable of being used in ways which might constitute infringement\nof licensing agreements or copyrights belonging to Apple or other parties. ViewFrame\ndoes not enforce any restrictions on the objects that can be viewed. It is entirely the\nresponsibility of the user to deter"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/QICKTIME/RELNOTES/PDF/FIXES.PDF",
+   "kind": "pdf",
+   "text": "",
+   "download": "unpacked/797d43c8c2f1/FIXES.PDF",
+   "chars": 1724,
+   "preview": "Fixes in build 57 release candidate 2 (since Beta 2):\n1. Cirrus component workaround for QTVRW bug that caused crashes.\n2. Fixed DHIO_DH problem with multiple apps playing movies simultaneously.\n3. Got rid of \"Library not freed ... call microsoft\" error message. Problem remains.\n4. Added GetMediaSampleReference API.\n5. Fixed \"MC paints once at (0,0), then correctly positions movie\".\n6. Fixed problem opening multiple movies via MCI.\n7. Fixed confusing \"Invalid Data Reference\" message from Movie Player.\n8. Several fixes to Player and Viewer command line parsing.\n9. Fixed bug in Cinepak 0.5x blit"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/QICKTIME/RELNOTES/PDF/ISSUES.PDF",
+   "kind": "pdf",
+   "text": "",
+   "download": "unpacked/4c96a4973def/ISSUES.PDF",
+   "chars": 2614,
+   "preview": "KNOWN ISSUES (QTW 2.1.1.57 Release Candidate 2):\n1) 32-bit QuickTime for Windows does not have an MCI driver for Win95. This is because\nWindows 95 does not support 32-bit MCI drivers. 32-bit applications can still make MCI\ncalls, but they will be serviced by 16-bit QTW. Note that you can install both 16- and\n32-bit QTW on your system, and 16-bit QTW will automatically be used to support MCI. A\nsimilar but opposite situation exists on Windows NT, where 16-bit MCI drivers are not\nsupported, and 32-bit QTW must be installed to get MCI support for both 16-bit and 32-bit\napplications.\n2) 32-bit Qui"
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "ProgNewtMovie02NTK.zip",
+   "size": 12095476,
+   "role": "archive",
+   "download": "unna/development/documentation/ProgNewtUsingWin/ProgNewtMovie02NTK.zip"
+  },
+  {
+   "file": "ProgNewtMovie03NTSCPT.zip",
+   "size": 17497048,
+   "role": "archive",
+   "download": "unna/development/documentation/ProgNewtUsingWin/ProgNewtMovie03NTSCPT.zip"
+  },
+  {
+   "file": "ProgNewtMovie04INHRIT.zip",
+   "size": 18538438,
+   "role": "archive",
+   "download": "unna/development/documentation/ProgNewtUsingWin/ProgNewtMovie04INHRIT.zip"
+  },
+  {
+   "file": "ProgNewtMovie05VWATTR.zip",
+   "size": 17340156,
+   "role": "archive",
+   "download": "unna/development/documentation/ProgNewtUsingWin/ProgNewtMovie05VWATTR.zip"
+  },
+  {
+   "file": "ProgNewtMovie06VWMSGS.zip",
+   "size": 39022608,
+   "role": "archive",
+   "download": "unna/development/documentation/ProgNewtUsingWin/ProgNewtMovie06VWMSGS.zip"
+  },
+  {
+   "file": "ProgNewtMovie07PROTOS.zip",
+   "size": 13613641,
+   "role": "archive",
+   "download": "unna/development/documentation/ProgNewtUsingWin/ProgNewtMovie07PROTOS.zip"
+  },
+  {
+   "file": "ProgNewtMovie08DEBUG.zip",
+   "size": 16773000,
+   "role": "archive",
+   "download": "unna/development/documentation/ProgNewtUsingWin/ProgNewtMovie08DEBUG.zip"
+  },
+  {
+   "file": "ProgNewtMovie09DTASTR.zip",
+   "size": 46627642,
+   "role": "archive",
+   "download": "unna/development/documentation/ProgNewtUsingWin/ProgNewtMovie09DTASTR.zip"
+  },
+  {
+   "file": "ProgNewtMovie10NWTAPP.zip",
+   "size": 15073931,
+   "role": "archive",
+   "download": "unna/development/documentation/ProgNewtUsingWin/ProgNewtMovie10NWTAPP.zip"
+  },
+  {
+   "file": "ProgNewtMovie11STTNRY.zip",
+   "size": 23238107,
+   "role": "archive",
+   "download": "unna/development/documentation/ProgNewtUsingWin/ProgNewtMovie11STTNRY.zip"
+  },
+  {
+   "file": "ProgNewtMovie12ROUTNG.zip",
+   "size": 3812276,
+   "role": "archive",
+   "download": "unna/development/documentation/ProgNewtUsingWin/ProgNewtMovie12ROUTNG.zip"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip",
+   "size": 6712358,
+   "role": "archive",
+   "download": "unna/development/documentation/ProgNewtUsingWin/ProgNewtUsingWin-NTKsource.zip"
+  },
+  {
+   "file": "ProgNewtMovie02NTK.zip/02NTK/1STPROJ.MOV",
+   "size": 8814195,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie02NTK.zip/02NTK/EXRCISES/1CALCLTR.MOV",
+   "size": 872286,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie02NTK.zip/02NTK/EXRCISES/2BUTTONS.MOV",
+   "size": 7327133,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie03NTSCPT.zip/03NTSCPT/3HLOWRLD.MOV",
+   "size": 4126180,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie03NTSCPT.zip/03NTSCPT/1MIN.MOV",
+   "size": 4055603,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie03NTSCPT.zip/03NTSCPT/2COUNTER.MOV",
+   "size": 1824556,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie03NTSCPT.zip/03NTSCPT/EXRCISES/5DATETME.MOV",
+   "size": 3104798,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie03NTSCPT.zip/03NTSCPT/EXRCISES/3TOTFRME.MOV",
+   "size": 2229090,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie03NTSCPT.zip/03NTSCPT/EXRCISES/4ODD.MOV",
+   "size": 1157791,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie03NTSCPT.zip/03NTSCPT/EXRCISES/2TOTARRY.MOV",
+   "size": 1496142,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie03NTSCPT.zip/03NTSCPT/EXRCISES/1REVERSE.MOV",
+   "size": 4252557,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie04INHRIT.zip/04INHRIT/ACCOUNT.MOV",
+   "size": 3685115,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie04INHRIT.zip/04INHRIT/EXRCISES/3BUTTNS2.MOV",
+   "size": 4657006,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie04INHRIT.zip/04INHRIT/EXRCISES/2RESET.MOV",
+   "size": 1361112,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie04INHRIT.zip/04INHRIT/EXRCISES/1COUNTER.MOV",
+   "size": 4500571,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie04INHRIT.zip/04INHRIT/EXRCISES/5NAMES.MOV",
+   "size": 5751026,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie04INHRIT.zip/04INHRIT/EXRCISES/4BUTTNS4.MOV",
+   "size": 5266661,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie05VWATTR.zip/05VWATTR/CLIPBRD.MOV",
+   "size": 4424371,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie05VWATTR.zip/05VWATTR/EXRCISES/3ZOOM.MOV",
+   "size": 4522693,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie05VWATTR.zip/05VWATTR/EXRCISES/1LRGTEXT.MOV",
+   "size": 2927649,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie05VWATTR.zip/05VWATTR/EXRCISES/4FULSCRN.MOV",
+   "size": 11647949,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie05VWATTR.zip/05VWATTR/EXRCISES/2PHONE.MOV",
+   "size": 2853185,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie06VWMSGS.zip/06VWMSGS/2MINMAX.MOV",
+   "size": 20778643,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie06VWMSGS.zip/06VWMSGS/1AUTOOPN.MOV",
+   "size": 3851069,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie06VWMSGS.zip/06VWMSGS/3SIDESID.MOV",
+   "size": 11859159,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie06VWMSGS.zip/06VWMSGS/EXRCISES/2VWFRMT.MOV",
+   "size": 10767224,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie06VWMSGS.zip/06VWMSGS/EXRCISES/1TIME.MOV",
+   "size": 6607118,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie07PROTOS.zip/07PROTOS/1BEEPBTN.MOV",
+   "size": 8032592,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie07PROTOS.zip/07PROTOS/EXRCISES/2BLDTIME.MOV",
+   "size": 3906895,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie07PROTOS.zip/07PROTOS/EXRCISES/1CURTIME.MOV",
+   "size": 7356687,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie08DEBUG.zip/08DEBUG/1BEEPBTN.MOV",
+   "size": 14622659,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie08DEBUG.zip/08DEBUG/EXRCISES/2RNDWRDS.MOV",
+   "size": 5503556,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie08DEBUG.zip/08DEBUG/EXRCISES/1BUTTONS.MOV",
+   "size": 3048930,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie09DTASTR.zip/09DTASTR/5ALLNMES.MOV",
+   "size": 833006,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie09DTASTR.zip/09DTASTR/8STRMTCH.MOV",
+   "size": 563653,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie09DTASTR.zip/09DTASTR/2CHGENTR.MOV",
+   "size": 891320,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie09DTASTR.zip/09DTASTR/4NOENCHG.MOV",
+   "size": 970154,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie09DTASTR.zip/09DTASTR/3KNAMES.MOV",
+   "size": 1150046,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie09DTASTR.zip/09DTASTR/7RMENTRY.MOV",
+   "size": 502255,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie09DTASTR.zip/09DTASTR/1ADDSLOT.MOV",
+   "size": 744850,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie09DTASTR.zip/09DTASTR/6RMVCARD.MOV",
+   "size": 432011,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie09DTASTR.zip/09DTASTR/EXRCISES/1SOUPAPP.MOV",
+   "size": 53050408,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie09DTASTR.zip/09DTASTR/EXRCISES/2SPDTEST.MOV",
+   "size": 4380965,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie10NWTAPP.zip/10NWTAPP/2SOUPS.MOV",
+   "size": 1384771,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie10NWTAPP.zip/10NWTAPP/5SORTCHK.MOV",
+   "size": 1294693,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie10NWTAPP.zip/10NWTAPP/3DATEFND.MOV",
+   "size": 1650008,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie10NWTAPP.zip/10NWTAPP/6CSTMSLT.MOV",
+   "size": 2444652,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie10NWTAPP.zip/10NWTAPP/4SORTBTN.MOV",
+   "size": 3128428,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie10NWTAPP.zip/10NWTAPP/1NEWTAPP.MOV",
+   "size": 6499581,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie10NWTAPP.zip/10NWTAPP/EXRCISES/2SVSORT.MOV",
+   "size": 1658068,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie10NWTAPP.zip/10NWTAPP/EXRCISES/1MNNWTAP.MOV",
+   "size": 5817152,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie10NWTAPP.zip/10NWTAPP/EXRCISES/3ABTINFO.MOV",
+   "size": 1237466,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie11STTNRY.zip/11STTNRY/7VWRSTAT.MOV",
+   "size": 4155090,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie11STTNRY.zip/11STTNRY/5APP.MOV",
+   "size": 7217328,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie11STTNRY.zip/11STTNRY/2AUGDATA.MOV",
+   "size": 1357546,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie11STTNRY.zip/11STTNRY/6SHOWBTN.MOV",
+   "size": 2704286,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie11STTNRY.zip/11STTNRY/4COLOR.MOV",
+   "size": 4008776,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie11STTNRY.zip/11STTNRY/1TEMP.MOV",
+   "size": 4257761,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie11STTNRY.zip/11STTNRY/3AUGVIEW.MOV",
+   "size": 519872,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie11STTNRY.zip/11STTNRY/EXRCISES/1DFCTSTA.MOV",
+   "size": 6502732,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie11STTNRY.zip/11STTNRY/EXRCISES/2MAGZINE.MOV",
+   "size": 5970128,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie12ROUTNG.zip/12ROUTNG/1FRMROUT.MOV",
+   "size": 1322324,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie12ROUTNG.zip/12ROUTNG/2TXSCRPT.MOV",
+   "size": 1603398,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtMovie12ROUTNG.zip/12ROUTNG/3PRFRMT.MOV",
+   "size": 3209704,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/NEWTWEB.HTM",
+   "size": 3103,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/WHERENTK.WRI",
+   "size": 896,
+   "role": "document",
+   "kind": "word"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/README.TXT",
+   "size": 3066,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/QICKTIME/WIN3_1/QT16.EXE",
+   "size": 2041472,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/QICKTIME/RELNOTES/PDF/ISSUES.PDF",
+   "size": 4480,
+   "download": "unpacked/4c96a4973def/ISSUES.PDF",
+   "role": "document",
+   "kind": "pdf"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/QICKTIME/RELNOTES/PDF/FIXES.PDF",
+   "size": 3712,
+   "download": "unpacked/797d43c8c2f1/FIXES.PDF",
+   "role": "document",
+   "kind": "pdf"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/QICKTIME/RELNOTES/HTML/GMISSUES.HTM",
+   "size": 2944,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/QICKTIME/RELNOTES/HTML/GMFIXES.HTM",
+   "size": 2176,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/QICKTIME/WIN95_NT/QT32.EXE",
+   "size": 2064000,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/BOOKICN.BMP",
+   "size": 384,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/AUTOPROJ.NTK",
+   "size": 1152,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP4/NAMES/MAIN.LYT",
+   "size": 1664,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP4/NAMES/NAMES.NTK",
+   "size": 1280,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP4/NAMES/ORIGPKG/NAMES.PKG",
+   "size": 4736,
+   "role": "package",
+   "download": "unpacked/ad61963f2383/NAMES.PKG"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP4/4BUTTONS/BUTTONS.NTK",
+   "size": 1408,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP4/4BUTTONS/MAIN.LYT",
+   "size": 4224,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP4/4BUTTONS/ORIGPKG/BUTTONS.PKG",
+   "size": 5504,
+   "role": "package",
+   "download": "unpacked/d672d4d6f45c/BUTTONS.PKG"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP4/2BUTTONS/BUTTONS.NTK",
+   "size": 1408,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP4/2BUTTONS/MAIN.LYT",
+   "size": 1664,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP4/2BUTTONS/ORIGPKG/BUTTONS.PKG",
+   "size": 4480,
+   "role": "package",
+   "download": "unpacked/c772af01a21c/BUTTONS.PKG"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP3/DATETIME/DATE.NTK",
+   "size": 1408,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP3/DATETIME/MAIN.LYT",
+   "size": 1280,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP3/DATETIME/ORIGPKG/DATE.PKG",
+   "size": 4096,
+   "role": "package",
+   "download": "unpacked/fc3338769868/DATE.PKG"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP3/HLLOWRLD/MAIN.LYT",
+   "size": 1280,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP3/HLLOWRLD/HLLOWRLD.NTK",
+   "size": 1408,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP3/HLLOWRLD/ORIGPKG/HLLOWRLD.PKG",
+   "size": 3968,
+   "role": "package",
+   "download": "unpacked/180b891c3eca/HLLOWRLD.PKG"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP2/1STPROJ/MYPROJ.NTK",
+   "size": 1408,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP2/1STPROJ/MYLYT.LYT",
+   "size": 1536,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP2/1STPROJ/ORIGPKG/MYPROJ.PKG",
+   "size": 4224,
+   "role": "package",
+   "download": "unpacked/32ab0fe99684/MYPROJ.PKG"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP2/CLUSTER/RADIOS.NTK",
+   "size": 1408,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP2/CLUSTER/MAIN.LYT",
+   "size": 1664,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP2/CLUSTER/ORIGPKG/RADIOS.PKG",
+   "size": 4224,
+   "role": "package",
+   "download": "unpacked/00f5c110bd00/RADIOS.PKG"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP5/ROTATE/MAIN.LYT",
+   "size": 1408,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP5/ROTATE/ROTATE.NTK",
+   "size": 1408,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP5/ROTATE/ORIGPKG/ROTATE.PKG",
+   "size": 3968,
+   "role": "package",
+   "download": "unpacked/3ef7da2c71bc/ROTATE.PKG"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP5/ZOOM/MAIN.LYT",
+   "size": 1024,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP5/ZOOM/ZOOM.NTK",
+   "size": 1280,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP5/ZOOM/ORIGPKG/ZOOM.PKG",
+   "size": 3584,
+   "role": "package",
+   "download": "unpacked/44652c37a3a6/ZOOM.PKG"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP5/PHONNUMS/PHONE.NTK",
+   "size": 1408,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP5/PHONNUMS/MAIN.LYT",
+   "size": 1152,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP5/PHONNUMS/ORIGPKG/PHONE.PKG",
+   "size": 3712,
+   "role": "package",
+   "download": "unpacked/7b1e0bd8286a/PHONE.PKG"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP5/LRGTEXT/LARGE.NTK",
+   "size": 1408,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP5/LRGTEXT/MAIN.LYT",
+   "size": 1280,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP5/LRGTEXT/ORIGPKG/LARGE.PKG",
+   "size": 3840,
+   "role": "package",
+   "download": "unpacked/571e7e53cc11/LARGE.PKG"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP5/COPYCLIP/MAIN.LYT",
+   "size": 1280,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP5/COPYCLIP/STATIC.NTK",
+   "size": 9088,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP5/COPYCLIP/ORIGPKG/STATIC.PKG",
+   "size": 3840,
+   "role": "package",
+   "download": "unpacked/4e147f840f1d/STATIC.PKG"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP11/TEMPSTAT/TEMPDD.LYT",
+   "size": 1920,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP11/TEMPSTAT/TEMPEDVD.LYT",
+   "size": 1920,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP11/TEMPSTAT/TEMP.NTK",
+   "size": 1792,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP11/TEMPSTAT/INSRM.TXT",
+   "size": 640,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP11/TEMPSTAT/CONSTS.TXT",
+   "size": 256,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP11/TEMPSTAT/ORIGPKG/TEMP.PKG",
+   "size": 4608,
+   "role": "package",
+   "download": "unpacked/e0957cf567a1/TEMP.PKG"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP11/EX1/DFCTEDVD.LYT",
+   "size": 1664,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP11/EX1/INSRM.TXT",
+   "size": 512,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP11/EX1/CONSTS.TXT",
+   "size": 256,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP11/EX1/DFCTDD.LYT",
+   "size": 1280,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP11/EX1/DEFECT.NTK",
+   "size": 1664,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP11/EX1/ORIGPKG/DEFECT.PKG",
+   "size": 4480,
+   "role": "package",
+   "download": "unpacked/a738ebbc5308/DEFECT.PKG"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP11/CLRSTAT/CLREDTVD.LYT",
+   "size": 2432,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP11/CLRSTAT/INSRM.TXT",
+   "size": 512,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP11/CLRSTAT/CONSTS.TXT",
+   "size": 256,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP11/CLRSTAT/COLOR.NTK",
+   "size": 1664,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP11/CLRSTAT/ORIGPKG/COLOR.PKG",
+   "size": 3712,
+   "role": "package",
+   "download": "unpacked/bec730df58a7/COLOR.PKG"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP11/EX2/MAGAZINE.NTK",
+   "size": 1664,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP11/EX2/INSRM.TXT",
+   "size": 512,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP11/EX2/CONSTS.TXT",
+   "size": 256,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP11/EX2/MAGEDVD.LYT",
+   "size": 2176,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP11/EX2/MAGDD.LYT",
+   "size": 1920,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP11/EX2/ORIGPKG/MAGAZINE.PKG",
+   "size": 5248,
+   "role": "package",
+   "download": "unpacked/83cb092b0684/MAGAZINE.PKG"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP11/STATAPP/BOOKSTRE.NTK",
+   "size": 2304,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP11/STATAPP/CONSTS.TXT",
+   "size": 384,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP11/STATAPP/BOOKICN.BMP",
+   "size": 384,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP11/STATAPP/DEFAULT.LYT",
+   "size": 1536,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP11/STATAPP/BOOKEDVD.LYT",
+   "size": 3200,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP11/STATAPP/MAIN.LYT",
+   "size": 7296,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP11/STATAPP/MYSLIDER.LYT",
+   "size": 1408,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP11/STATAPP/SORTBTTN.LYT",
+   "size": 2560,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP11/STATAPP/OVERVIEW.LYT",
+   "size": 896,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP11/STATAPP/BOOKDD.LYT",
+   "size": 2304,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP11/STATAPP/NEWTINRM.TXT",
+   "size": 512,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP11/STATAPP/ORIGPKG/BOOKSTRE.PKG",
+   "size": 14720,
+   "role": "package",
+   "download": "unpacked/471bef01ae33/BOOKSTRE.PKG"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP11/BOOKVWR/INSRM.TXT",
+   "size": 512,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP11/BOOKVWR/CONSTS.TXT",
+   "size": 256,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP11/BOOKVWR/BOOKVWR.NTK",
+   "size": 1536,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP11/BOOKVWR/BKVWRVD.LYT",
+   "size": 3072,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP11/BOOKVWR/ORIGPKG/BOOKVWR.PKG",
+   "size": 3840,
+   "role": "package",
+   "download": "unpacked/6e69af737f3a/BOOKVWR.PKG"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP10/EX1/CLASSRMS.NTK",
+   "size": 1664,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP10/EX1/DEFAULT.LYT",
+   "size": 2304,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP10/EX1/MAIN.LYT",
+   "size": 3072,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP10/EX1/OVERVIEW.LYT",
+   "size": 1536,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP10/EX1/NEWTINRM.TXT",
+   "size": 512,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP10/EX1/ORIGPKG/CLASSRMS.PKG",
+   "size": 7936,
+   "role": "package",
+   "download": "unpacked/48a8cc310046/CLASSRMS.PKG"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP10/BOOKSTRE/BOOKSTRE.NTK",
+   "size": 1920,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP10/BOOKSTRE/DEFAULT.LYT",
+   "size": 3200,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP10/BOOKSTRE/MAIN.LYT",
+   "size": 5504,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP10/BOOKSTRE/MYSLIDER.LYT",
+   "size": 1408,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP10/BOOKSTRE/SORTBTTN.LYT",
+   "size": 2560,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP10/BOOKSTRE/OVERVIEW.LYT",
+   "size": 1792,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP10/BOOKSTRE/NEWTINRM.TXT",
+   "size": 512,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP10/BOOKSTRE/ORIGPKG/BOOKSTRE.PKG",
+   "size": 11904,
+   "role": "package",
+   "download": "unpacked/93fd8f4a5fc3/BOOKSTRE.PKG"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP10/EX3/BOOKSTRE.NTK",
+   "size": 1920,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP10/EX3/DEFAULT.LYT",
+   "size": 3200,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP10/EX3/MAIN.LYT",
+   "size": 6784,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP10/EX3/MYSLIDER.LYT",
+   "size": 1408,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP10/EX3/SORTBTTN.LYT",
+   "size": 2560,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP10/EX3/OVERVIEW.LYT",
+   "size": 1792,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP10/EX3/NEWTINRM.TXT",
+   "size": 512,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP10/EX3/ORIGPKG/BOOKSTRE.PKG",
+   "size": 13056,
+   "role": "package",
+   "download": "unpacked/c01551ef3c4f/BOOKSTRE.PKG"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP10/EX2/BOOKSTRE.NTK",
+   "size": 1920,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP10/EX2/DEFAULT.LYT",
+   "size": 3200,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP10/EX2/MAIN.LYT",
+   "size": 6400,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP10/EX2/MYSLIDER.LYT",
+   "size": 1408,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP10/EX2/SORTBTTN.LYT",
+   "size": 2560,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP10/EX2/OVERVIEW.LYT",
+   "size": 1792,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP10/EX2/NEWTINRM.TXT",
+   "size": 512,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP10/EX2/ORIGPKG/BOOKSTRE.PKG",
+   "size": 12544,
+   "role": "package",
+   "download": "unpacked/01b6da657f46/BOOKSTRE.PKG"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP9/DSPLYSPS/MAIN.LYT",
+   "size": 8064,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP9/DSPLYSPS/SOUPS.NTK",
+   "size": 1408,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP9/DSPLYSPS/ORIGPKG/SOUPS.PKG",
+   "size": 9728,
+   "role": "package",
+   "download": "unpacked/1fdd69ba1341/SOUPS.PKG"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP7/BLDTIME/BLDTMPRJ.NTK",
+   "size": 1664,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP7/BLDTIME/BLDTMPRT.LYT",
+   "size": 896,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP7/BLDTIME/MAIN.LYT",
+   "size": 1152,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP7/BLDTIME/ORIGPKG/BLKTMPRJ.PKG",
+   "size": 3840,
+   "role": "package",
+   "download": "unpacked/28aae48b6314/BLKTMPRJ.PKG"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP7/BEEPBUTN/BEEPPROJ.NTK",
+   "size": 1664,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP7/BEEPBUTN/BEEPBUTN.LYT",
+   "size": 896,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP7/BEEPBUTN/MAIN.LYT",
+   "size": 1408,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP7/BEEPBUTN/ORIGPKG/BEEPPROJ.PKG",
+   "size": 4224,
+   "role": "package",
+   "download": "unpacked/6439e716908a/BEEPPROJ.PKG"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP7/TIMPROTO/MAIN.LYT",
+   "size": 1152,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP7/TIMPROTO/CURRTIME.LYT",
+   "size": 1792,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP7/TIMPROTO/TIME.NTK",
+   "size": 1536,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP7/TIMPROTO/ORIGPKG/TIME.PKG",
+   "size": 4608,
+   "role": "package",
+   "download": "unpacked/67e35bcf533e/TIME.PKG"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP6/FMTCHBX/MAIN.LYT",
+   "size": 2048,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP6/FMTCHBX/VWFORMAT.NTK",
+   "size": 1408,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP6/FMTCHBX/ORIGPKG/VWFORMAT.PKG",
+   "size": 4608,
+   "role": "package",
+   "download": "unpacked/b2f50e671e17/VWFORMAT.PKG"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP6/CURRTIME/MAIN.LYT",
+   "size": 2176,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP6/CURRTIME/TIME.NTK",
+   "size": 1408,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP6/CURRTIME/ORIGPKG/TIME.PKG",
+   "size": 4608,
+   "role": "package",
+   "download": "unpacked/8c447d215350/TIME.PKG"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP6/AUTOOPEN/OPEN.NTK",
+   "size": 1408,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP6/AUTOOPEN/AUTOOPEN.TXT",
+   "size": 384,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP6/AUTOOPEN/MAIN.LYT",
+   "size": 896,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP6/AUTOOPEN/ORIGPKG/OPEN.PKG",
+   "size": 3968,
+   "role": "package",
+   "download": "unpacked/0308caf6ff47/OPEN.PKG"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP6/MINMAXSZ/MINMAX.NTK",
+   "size": 1408,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP6/MINMAXSZ/CONSTNTS.TXT",
+   "size": 256,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP6/MINMAXSZ/MAIN.LYT",
+   "size": 3712,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP6/MINMAXSZ/ORIGPKG/MINMAX.PKG",
+   "size": 4992,
+   "role": "package",
+   "download": "unpacked/6b55a099a735/MINMAX.PKG"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP6/SIDBYSID/SIDEBY.NTK",
+   "size": 1408,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP6/SIDBYSID/MAIN.LYT",
+   "size": 2176,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP6/SIDBYSID/ORIGPKG/SIDEBY.PKG",
+   "size": 4352,
+   "role": "package",
+   "download": "unpacked/36f60255fce1/SIDEBY.PKG"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP8/RADIOBTN/WITHBUG/RADIOS.NTK",
+   "size": 1664,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP8/RADIOBTN/WITHBUG/AUTOOPEN.TXT",
+   "size": 384,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP8/RADIOBTN/WITHBUG/MAIN.LYT",
+   "size": 1280,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP8/RADIOBTN/WITHBUG/ORIGPKG/RADIOS.PKG",
+   "size": 4608,
+   "role": "package",
+   "download": "unpacked/a65c06617c5b/RADIOS.PKG"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP8/RADIOBTN/WTHOUTBG/RADIOS.NTK",
+   "size": 1664,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP8/RADIOBTN/WTHOUTBG/AUTOOPEN.TXT",
+   "size": 384,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP8/RADIOBTN/WTHOUTBG/MAIN.LYT",
+   "size": 1280,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP8/RADIOBTN/WTHOUTBG/ORIGPKG/RADIOS.PKG",
+   "size": 4608,
+   "role": "package",
+   "download": "unpacked/b7a76d68d371/RADIOS.PKG"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP8/BEEPBTTN/WITHBUG/LAYOUT.LYT",
+   "size": 1152,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP8/BEEPBTTN/WITHBUG/BEEPBTTN.NTK",
+   "size": 1408,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP8/BEEPBTTN/WITHBUG/ORIGPKG/BEEPBTTN.PKG",
+   "size": 4352,
+   "role": "package",
+   "download": "unpacked/9d2d76ce9190/BEEPBTTN.PKG"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP8/BEEPBTTN/WTHOUTBG/LAYOUT.LYT",
+   "size": 1664,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP8/BEEPBTTN/WTHOUTBG/BEEPBTTN.NTK",
+   "size": 1408,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP8/BEEPBTTN/WTHOUTBG/ORIGPKG/BEEPBTTN.PKG",
+   "size": 4608,
+   "role": "package",
+   "download": "unpacked/da4ddbd79086/BEEPBTTN.PKG"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP8/RANDWRDS/WITHBUG/ONEWORD.LYT",
+   "size": 896,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP8/RANDWRDS/WITHBUG/WORDS.NTK",
+   "size": 1664,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP8/RANDWRDS/WITHBUG/MAIN.LYT",
+   "size": 2048,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP8/RANDWRDS/WITHBUG/ORIGPKG/WORDS.PKG",
+   "size": 4992,
+   "role": "package",
+   "download": "unpacked/e49ebb547906/WORDS.PKG"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP8/RANDWRDS/WTHOUTBG/ONEWORD.LYT",
+   "size": 896,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP8/RANDWRDS/WTHOUTBG/WORDS.NTK",
+   "size": 1664,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP8/RANDWRDS/WTHOUTBG/MAIN.LYT",
+   "size": 2304,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP8/RANDWRDS/WTHOUTBG/ORIGPKG/WORDS.PKG",
+   "size": 4992,
+   "role": "package",
+   "download": "unpacked/3c8a38494d88/WORDS.PKG"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP12/BOOKSTRE/BOOKSTRE.NTK",
+   "size": 2432,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP12/BOOKSTRE/CONSTS.TXT",
+   "size": 384,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP12/BOOKSTRE/BOOKPRVD.LYT",
+   "size": 3584,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP12/BOOKSTRE/BOOKICN.BMP",
+   "size": 384,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP12/BOOKSTRE/DEFAULT.LYT",
+   "size": 1536,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP12/BOOKSTRE/BOOKEDVD.LYT",
+   "size": 3200,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP12/BOOKSTRE/MAIN.LYT",
+   "size": 7808,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP12/BOOKSTRE/MYSLIDER.LYT",
+   "size": 1152,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP12/BOOKSTRE/SORTBTTN.LYT",
+   "size": 2432,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP12/BOOKSTRE/OVERVIEW.LYT",
+   "size": 640,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP12/BOOKSTRE/BOOKDD.LYT",
+   "size": 3200,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP12/BOOKSTRE/NEWTINRM.TXT",
+   "size": 512,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROJS/CHAP12/BOOKSTRE/ORIGPKG/BOOKSTRE.PKG",
+   "size": 14080,
+   "role": "package",
+   "download": "unpacked/f88b46e81953/BOOKSTRE.PKG"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 7/Time Proto/CurrentTime.lyt",
+   "size": 1792,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 7/Time Proto/Main.lyt",
+   "size": 1152,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 7/Time Proto/Time.pkg",
+   "size": 4608,
+   "role": "package",
+   "download": "unpacked/a70c05cb5e46/Time.pkg"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 7/Time Proto/Time.NTK",
+   "size": 1408,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 7/Build Time/Main.lyt",
+   "size": 1152,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 7/Build Time/Build Time.NTK",
+   "size": 1536,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 7/Build Time/Build Time.pkg",
+   "size": 3840,
+   "role": "package",
+   "download": "unpacked/34a6e999e5b3/Build Time.pkg"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 7/Build Time/BuildTime Proto.lyt",
+   "size": 896,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 7/Beeping Button/Beeping Button Project.pkg",
+   "size": 4224,
+   "role": "package",
+   "download": "unpacked/a536be4907cf/Beeping Button Project.pkg"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 7/Beeping Button/Main.lyt",
+   "size": 1536,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 7/Beeping Button/BeepingButton.lyt",
+   "size": 896,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 7/Beeping Button/Beeping Button Project.NTK",
+   "size": 1792,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 9/Display Soups/Soups.pkg",
+   "size": 9728,
+   "role": "package",
+   "download": "unpacked/44e1e8906316/Soups.pkg"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 9/Display Soups/Main.lyt",
+   "size": 8064,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 9/Display Soups/Soups.NTK",
+   "size": 1408,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 8/Beeping Button without bug/LAYOUT.LYT",
+   "size": 1664,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 8/Beeping Button without bug/BeepingButton.NTK",
+   "size": 1408,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 8/Beeping Button without bug/BeepingButton.pkg",
+   "size": 4608,
+   "role": "package",
+   "download": "unpacked/755fcae4fe52/BeepingButton.pkg"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 8/Beeping Button with bug/LAYOUT.LYT",
+   "size": 1152,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 8/Beeping Button with bug/BeepingButton.NTK",
+   "size": 1408,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 8/Beeping Button with bug/BeepingButton.pkg",
+   "size": 4352,
+   "role": "package",
+   "download": "unpacked/9afbabc097e2/BeepingButton.pkg"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 8/Random Words without bug/Words.pkg",
+   "size": 4992,
+   "role": "package",
+   "download": "unpacked/eb43e6f8e613/Words.pkg"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 8/Random Words without bug/ONEWORD.LYT",
+   "size": 896,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 8/Random Words without bug/WORDS.NTK",
+   "size": 1664,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 8/Random Words without bug/MAIN.LYT",
+   "size": 2304,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 8/Radio Buttons without bug/RADIOS.pkg",
+   "size": 4608,
+   "role": "package",
+   "download": "unpacked/9b2ad37f9ebe/RADIOS.pkg"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 8/Radio Buttons without bug/RADIOS.NTK",
+   "size": 1664,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 8/Radio Buttons without bug/MAIN.LYT",
+   "size": 1280,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 8/Radio Buttons without bug/Auto-open install script.tx",
+   "size": 384,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 8/Radio Buttons with bug/RADIOS.pkg",
+   "size": 4608,
+   "role": "package",
+   "download": "unpacked/50be4aac5db5/RADIOS.pkg"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 8/Radio Buttons with bug/RADIOS.NTK",
+   "size": 1664,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 8/Radio Buttons with bug/MAIN.LYT",
+   "size": 1280,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 8/Radio Buttons with bug/Auto-open install script.tx",
+   "size": 384,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 8/Random Words with bug/ONEWORD.LYT",
+   "size": 896,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 8/Random Words with bug/WORDS.NTK",
+   "size": 1664,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 8/Random Words with bug/MAIN.LYT",
+   "size": 2048,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 6/Display Current Time/Main.lyt",
+   "size": 2176,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 6/Display Current Time/Time.pkg",
+   "size": 4608,
+   "role": "package",
+   "download": "unpacked/0e41beace3d4/Time.pkg"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 6/Display Current Time/Time.NTK",
+   "size": 1408,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 6/Side by Side/SideBy.pkg",
+   "size": 4352,
+   "role": "package",
+   "download": "unpacked/1dffc8528273/SideBy.pkg"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 6/Side by Side/SideBy.NTK",
+   "size": 1408,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 6/Side by Side/Main.lyt",
+   "size": 2176,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 6/AutoOpen/Auto-Open InstallScript.txt",
+   "size": 384,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 6/AutoOpen/Open.NTK",
+   "size": 1536,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 6/AutoOpen/Open.pkg",
+   "size": 3968,
+   "role": "package",
+   "download": "unpacked/e3cbb008bb94/Open.pkg"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 6/AutoOpen/Main.lyt",
+   "size": 896,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 6/ViewFormat Checkbox/ViewFormat.pkg",
+   "size": 4608,
+   "role": "package",
+   "download": "unpacked/d4952018fecc/ViewFormat.pkg"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 6/ViewFormat Checkbox/ViewFormat.NTK",
+   "size": 1408,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 6/ViewFormat Checkbox/Main.lyt",
+   "size": 2048,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 6/Min Max App Size/MinMax.NTK",
+   "size": 1536,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 6/Min Max App Size/MinMax.pkg",
+   "size": 4992,
+   "role": "package",
+   "download": "unpacked/155ae0471e31/MinMax.pkg"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 6/Min Max App Size/Main.lyt",
+   "size": 3712,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 6/Min Max App Size/Constants.txt",
+   "size": 256,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 10/Bookstore/Default.lyt",
+   "size": 3200,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 10/Bookstore/Main.lyt",
+   "size": 5504,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 10/Bookstore/Bookstore.pkg",
+   "size": 11904,
+   "role": "package",
+   "download": "unpacked/3717ec3f7d9c/Bookstore.pkg"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 10/Bookstore/MySlider.lyt",
+   "size": 1408,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 10/Bookstore/Overview.lyt",
+   "size": 1792,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 10/Bookstore/NewtApp Standard InstallRem",
+   "size": 512,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 10/Bookstore/Bookstore.NTK",
+   "size": 2048,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 10/Bookstore/SortButton.lyt",
+   "size": 2560,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 10/Exercise 3/Default.lyt",
+   "size": 3200,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 10/Exercise 3/Main.lyt",
+   "size": 6784,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 10/Exercise 3/Bookstore.pkg",
+   "size": 13056,
+   "role": "package",
+   "download": "unpacked/0a1aadf7f059/Bookstore.pkg"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 10/Exercise 3/MySlider.lyt",
+   "size": 1408,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 10/Exercise 3/Overview.lyt",
+   "size": 1792,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 10/Exercise 3/NewtApp Standard InstallRem",
+   "size": 512,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 10/Exercise 3/Bookstore.NTK",
+   "size": 2048,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 10/Exercise 3/SortButton.lyt",
+   "size": 2560,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 10/Exercise 2/Default.lyt",
+   "size": 3200,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 10/Exercise 2/Main.lyt",
+   "size": 6400,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 10/Exercise 2/Bookstore.pkg",
+   "size": 12544,
+   "role": "package",
+   "download": "unpacked/b6ad006320ad/Bookstore.pkg"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 10/Exercise 2/MySlider.lyt",
+   "size": 1408,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 10/Exercise 2/Overview.lyt",
+   "size": 1792,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 10/Exercise 2/NewtApp Standard InstallRem",
+   "size": 512,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 10/Exercise 2/Bookstore.NTK",
+   "size": 2048,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 10/Exercise 2/SortButton.lyt",
+   "size": 2560,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 10/Exercise 1/Default.lyt",
+   "size": 2304,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 10/Exercise 1/Classrooms.pkg",
+   "size": 7040,
+   "role": "package",
+   "download": "unpacked/3023b4ff3a80/Classrooms.pkg"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 10/Exercise 1/Main.lyt",
+   "size": 3072,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 10/Exercise 1/Overview.lyt",
+   "size": 1536,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 10/Exercise 1/NewtApp Standard InstallRem",
+   "size": 512,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 10/Exercise 1/Classrooms.NTK",
+   "size": 1792,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 11/Exercise2/MAGAZINE.NTK",
+   "size": 1920,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 11/Exercise2/Magazine.pkg",
+   "size": 5376,
+   "role": "package",
+   "download": "unpacked/73ae806286d9/Magazine.pkg"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 11/Exercise2/MagazineEditorViewDef.lyt",
+   "size": 2176,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 11/Exercise2/MagazineDataDef.lyt",
+   "size": 1920,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 11/Exercise2/Install and Remove.txt",
+   "size": 512,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 11/Exercise2/Constants.txt",
+   "size": 256,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 11/Color Stationery/ColorEditorViewDef.lyt",
+   "size": 2432,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 11/Color Stationery/Color.pkg",
+   "size": 3712,
+   "role": "package",
+   "download": "unpacked/f0dfb159c1e7/Color.pkg"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 11/Color Stationery/Color.NTK",
+   "size": 1792,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 11/Color Stationery/Install and Remove.txt",
+   "size": 512,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 11/Color Stationery/Constants.txt",
+   "size": 256,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 11/Stationery-based app/BookEditorViewDef.lyt",
+   "size": 3200,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 11/Stationery-based app/Bookicn.bmp",
+   "size": 384,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 11/Stationery-based app/Default.lyt",
+   "size": 1536,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 11/Stationery-based app/Main.lyt",
+   "size": 7424,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 11/Stationery-based app/Bookstore.pkg",
+   "size": 14720,
+   "role": "package",
+   "download": "unpacked/cefa363654fa/Bookstore.pkg"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 11/Stationery-based app/MySlider.lyt",
+   "size": 1408,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 11/Stationery-based app/Overview.lyt",
+   "size": 896,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 11/Stationery-based app/Constants.txt",
+   "size": 384,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 11/Stationery-based app/NewtApp Standard InstallRem",
+   "size": 512,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 11/Stationery-based app/Bookstore.NTK",
+   "size": 2816,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 11/Stationery-based app/BookDataDef.lyt",
+   "size": 2304,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 11/Stationery-based app/SortButton.lyt",
+   "size": 2560,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 11/Exercise1/Software Defect Form.ntk",
+   "size": 1792,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 11/Exercise1/DefectEditorViewDef.lyt",
+   "size": 1664,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 11/Exercise1/Software Defect Form.pkg",
+   "size": 4480,
+   "role": "package",
+   "download": "unpacked/9f9182514495/Software Defect Form.pkg"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 11/Exercise1/Install and Remove.txt",
+   "size": 640,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 11/Exercise1/Constants.txt",
+   "size": 256,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 11/Exercise1/DefectDataDef.lyt",
+   "size": 1280,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 11/Temperature Stationery/Temperature.NTK",
+   "size": 2048,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 11/Temperature Stationery/Install and Remove.txt",
+   "size": 640,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 11/Temperature Stationery/TemperatureViewDefEditor.ly",
+   "size": 1920,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 11/Temperature Stationery/Constants.txt",
+   "size": 256,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 11/Temperature Stationery/TemperatureDataDef.lyt",
+   "size": 1920,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 11/Temperature Stationery/Temperature.pkg",
+   "size": 4736,
+   "role": "package",
+   "download": "unpacked/31a91c5f4e48/Temperature.pkg"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 11/Book viewer/BookViewerViewDef.lyt",
+   "size": 3072,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 11/Book viewer/Install and Remove.txt",
+   "size": 512,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 11/Book viewer/Bookviiewer.pkg",
+   "size": 3840,
+   "role": "package",
+   "download": "unpacked/fc375bc23598/Bookviiewer.pkg"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 11/Book viewer/Constants.txt",
+   "size": 256,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 11/Book viewer/Bookviiewer.ntk",
+   "size": 1664,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 3/Date and Time/Date.pkg",
+   "size": 4096,
+   "role": "package",
+   "download": "unpacked/9f56a3ede6f2/Date.pkg"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 3/Date and Time/Date.NTK",
+   "size": 1408,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 3/Date and Time/Main.lyt",
+   "size": 1280,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 3/Hello World/Main.lyt",
+   "size": 1280,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 3/Hello World/HelloWorld.NTK",
+   "size": 1408,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 3/Hello World/HelloWorld.pkg",
+   "size": 4096,
+   "role": "package",
+   "download": "unpacked/a40cdb25fa58/HelloWorld.pkg"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 4/Names/Main.lyt",
+   "size": 1664,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 4/Names/Names.NTK",
+   "size": 1280,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 4/Names/Names.pkg",
+   "size": 4736,
+   "role": "package",
+   "download": "unpacked/7b3dbda735de/Names.pkg"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 4/Two Text Buttons/Buttons.pkg",
+   "size": 4480,
+   "role": "package",
+   "download": "unpacked/4b7dd6b3bb9e/Buttons.pkg"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 4/Two Text Buttons/Buttons.NTK",
+   "size": 1408,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 4/Two Text Buttons/Main.lyt",
+   "size": 1664,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 4/Four Buttons/Buttons.pkg",
+   "size": 5504,
+   "role": "package",
+   "download": "unpacked/1756a680938a/Buttons.pkg"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 4/Four Buttons/Buttons.NTK",
+   "size": 1408,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 4/Four Buttons/Main.lyt",
+   "size": 4224,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 5/Rotate/Main.lyt",
+   "size": 1408,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 5/Rotate/Rotate.NTK",
+   "size": 1408,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 5/Rotate/Rotate.pkg",
+   "size": 3968,
+   "role": "package",
+   "download": "unpacked/4629d9306304/Rotate.pkg"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 5/Phone Numbers/Phone.pkg",
+   "size": 3712,
+   "role": "package",
+   "download": "unpacked/d9ae613e25b2/Phone.pkg"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 5/Phone Numbers/Phone.NTK",
+   "size": 1408,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 5/Phone Numbers/Main.lyt",
+   "size": 1152,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 5/Large Static Text/Large.NTK",
+   "size": 1408,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 5/Large Static Text/Large.pkg",
+   "size": 3840,
+   "role": "package",
+   "download": "unpacked/cbd94ae0e908/Large.pkg"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 5/Large Static Text/Main.lyt",
+   "size": 1280,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 5/Zoom/Main.lyt",
+   "size": 1024,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 5/Zoom/Zoom.pkg",
+   "size": 3584,
+   "role": "package",
+   "download": "unpacked/1906fd44cb71/Zoom.pkg"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 5/Zoom/Zoom.NTK",
+   "size": 1280,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 5/Copy to Clipboard/Static.pkg",
+   "size": 3840,
+   "role": "package",
+   "download": "unpacked/3135f2c1721b/Static.pkg"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 5/Copy to Clipboard/Main.lyt",
+   "size": 1280,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 5/Copy to Clipboard/Static.NTK",
+   "size": 9088,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 2/Cluster/Radios.pkg",
+   "size": 4224,
+   "role": "package",
+   "download": "unpacked/812bee9746b2/Radios.pkg"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 2/Cluster/Radios.NTK",
+   "size": 1408,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 2/Cluster/Main.lyt",
+   "size": 1664,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 2/First Project/MyLayout.lyt",
+   "size": 1536,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 2/First Project/MyProject.NTK",
+   "size": 1408,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 2/First Project/MyProject.pkg",
+   "size": 4224,
+   "role": "package",
+   "download": "unpacked/eae09687ee64/MyProject.pkg"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 12/Bookstore/BookEditorViewDef.lyt",
+   "size": 3200,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 12/Bookstore/Bookicn.bmp",
+   "size": 384,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 12/Bookstore/DEFAULT.LYT",
+   "size": 1664,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 12/Bookstore/MAIN.LYT",
+   "size": 7808,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 12/Bookstore/Bookstore.pkg",
+   "size": 14080,
+   "role": "package",
+   "download": "unpacked/e3838f907e60/Bookstore.pkg"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 12/Bookstore/MYSLIDER.LYT",
+   "size": 1152,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 12/Bookstore/OVERVIEW.LYT",
+   "size": 640,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 12/Bookstore/Constants.txt",
+   "size": 384,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 12/Bookstore/NewtApp Standard InstallRem",
+   "size": 512,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 12/Bookstore/Bookstore.ntk",
+   "size": 2688,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 12/Bookstore/BookDataDef.lyt",
+   "size": 3200,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 12/Bookstore/SortButton.lyt",
+   "size": 2432,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/Projects (Long File Names)/Chapter 12/Bookstore/BookPrintViewDef.lyt",
+   "size": 3584,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/3RDPARTY/PDADEVS.PDF",
+   "size": 270336,
+   "download": "unpacked/512c6e740ca6/PDADEVS.PDF",
+   "role": "document",
+   "kind": "pdf"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/3RDPARTY/VWFRAME/VFD_FUNC.PKG",
+   "size": 43008,
+   "role": "package",
+   "download": "unpacked/1bbc79b79e22/VFD_FUNC.PKG"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/3RDPARTY/VWFRAME/PKBDDEMO.PKG",
+   "size": 12160,
+   "role": "package",
+   "download": "unpacked/a7ba250f6175/PKBDDEMO.PKG"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/3RDPARTY/VWFRAME/VFDEMO.PKG",
+   "size": 95616,
+   "role": "package",
+   "download": "unpacked/ddf686bf4283/VFDEMO.PKG"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/3RDPARTY/VWFRAME/VFRAMED.TXT",
+   "size": 3840,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/3RDPARTY/VWFRAME/VFDOCS.PDF",
+   "size": 519168,
+   "download": "unpacked/1ade7bb927ae/VFDOCS.PDF",
+   "role": "document",
+   "kind": "pdf"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/3RDPARTY/VWFRAME/ADDITION.PDF",
+   "size": 131328,
+   "download": "unpacked/456ecbb26f7f/ADDITION.PDF",
+   "role": "document",
+   "kind": "pdf"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/3RDPARTY/VWFRAME/VFD_GNRL.PKG",
+   "size": 22528,
+   "role": "package",
+   "download": "unpacked/b33a6c7ed7d2/VFD_GNRL.PKG"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/3RDPARTY/VWFRAME/OS20ONLY/VFD_DNTE.PKG",
+   "size": 18176,
+   "role": "package",
+   "download": "unpacked/7ae589a06500/VFD_DNTE.PKG"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/3RDPARTY/ACROBAT/ACROREAD.EXE",
+   "size": 1528704,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/3RDPARTY/ACROBAT/README.WRI",
+   "size": 18560,
+   "role": "document",
+   "kind": "word"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/3RDPARTY/RAGOUT/RAGOUTD.PKG",
+   "size": 192128,
+   "role": "package",
+   "download": "unpacked/bb4c5e519a3f/RAGOUTD.PKG"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/3RDPARTY/RAGOUT/RAGOUT.TXT",
+   "size": 2944,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/3RDPARTY/RAGOUT/RAGOUT.PDF",
+   "size": 313344,
+   "download": "unpacked/3ccdf3a16fcd/RAGOUT.PDF",
+   "role": "document",
+   "kind": "pdf"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROMISED/BOOKICN.BMP",
+   "size": 384,
+   "role": "other"
+  },
+  {
+   "file": "ProgNewtUsingWin-NTKsource.zip/PROMISED/AUTOPROJ.NTK",
+   "size": 1152,
+   "role": "other"
+  },
+  {
+   "file": "readme.txt",
+   "size": 296,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/development/documentation/ProgNewtUsingWin/readme.txt"
+  }
+ ],
+ "notPackages": []
+}

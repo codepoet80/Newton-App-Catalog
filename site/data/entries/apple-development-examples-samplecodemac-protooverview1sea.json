@@ -1,0 +1,73 @@
+{
+ "id": "apple-development-examples-samplecodemac-protooverview1sea",
+ "docs": [
+  {
+   "file": "protoOverview-1.sea.hqx/protoOverview-1/protoOverview.README",
+   "kind": "text",
+   "text": "/*\n**      Newton Developer Technical Support Sample Code\n**\n**      protoOverview, how to use protoOverview\n**\n**      by Maurice Sharp, Newton Developer Technical Support\n**\n**      Copyright © 1995 by Apple Computer, Inc.  All rights reserved.\n**\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation is 100% yours.  You are not\n**      permitted to modify and redistribute the source as \"DTS Sample Code.\"\n**      If you are going to re-distribute the source, we require that you\n**      make it clear in the source that the code was descended from\n**      Apple-provided sample code, but that you've made changes.\n*/\n\nThis sample shows a working protoOverview. It illustrates the minimal\namount of work you have to do to get one working. See the documentation\n(either Q&A or post beta Newton Programmers Guide - System) for more\ninformation on protoOverview.\n\nAll the useful information is in the protoOverview portion of the\nprotoOverview.t layout. Almost all the slots are important.",
+   "chars": 1126
+  },
+  {
+   "file": "protoOverview-1.sea.hqx/protoOverview-1/protoOverview.text",
+   "kind": "text",
+   "text": "// Text of project protoOverview written on 2/19/96 at 9:17 PM\n// Beginning of text file constants.f\n// Copyright ©1996 by Apple Computer, Inc. All rights reserved.\n\n// total number of items to create\nconstant kNumItems := 40 ;\n\n\n// indent for text in the shape displayed in the overview\nconstant kTextIndent := 5 ;\n// End of text file constants.f\n// Beginning of file protoOverview.t\n\n// Before Script for \"_view000\"\n// Copyright ©1996 by Apple Computer, Inc. All rights reserved.\nnil\n\n_view000 :=\n    {title: \"protoOverview\",\n     viewBounds: {left: 0, top: 0, right: 224, bottom: 310},\n     viewFormat: 83951953,\n     ReorientToScreen: ROM_DefRotateFunc,\n     viewSetupFormScript:\n       func()\n       begin\n       \t// Resize the app to fill the screen.\n       \t// This will look very odd on watch-size or whiteboard-sized Newton\n       \t// devices, but then again this sample isn't exactly useful to a user...\n       \tlocal l := GetAppParams() ;\n       \tself.viewBounds := RelBounds(l.appAreaLeft, l.appAreaTop, l.appAreaWidth, l.appAreaHeight);\n       end,\n     _proto: @157\n    };\n\ntheOverview :=\n    {viewBounds: {left: 5, top: 20, right: -5, bottom: -25},\n     viewFlags: 517,\n     viewJustify: 240,\n     Abstract:\n       // required function\n       // returns the shape to show for an individual item in the overview\n       func(item,bbox)\n       begin\n       \t// this is the basic form of a displayed item, just some text\n       \tlocal result := [MakeText(item.data,\n       \t\t\tbbox.left + kTextIndent, bbox.top, bbox.right,\n       \t\t\tbbox.bottom-8),\n       \t\tMakeRect(bbox.left,bbox.top,bbox.right,bbox.bottom)];\n\n       \tresult;\n       end,\n     viewSetupChildrenScript:\n       // Required\n       // use SetupAbstracts to setup the pictures shown\n       func()\n       begin\n       \t// can get called when a scroll occurs\n       \t// so clone off the cursor and move\n       \t// it so that the first item is the\n       \t// current top of the displayed items\n       \tlocal curs := cursor:Clone();\n\n       \tcurs:Reset();\n       \tcurs:Move(topIndex);\n       \t:SetupAbstracts(curs);\n       end,\n     HitItem:\n       // Required method\n       // called when an item is clicked on.\n       // NOTE: the hitIndex is relative to the top of the list\n       //       i.e., the item at the top is considered to be hitIndex 0.\n       //\t     This func therefore has to compensate for scrolling.\n       func(hitIndex, xcoord, ycoord)\n       begin\n       \t// check if it is a click in the checkbox\n       \tif xcoord < selectIndent then\n       \t\tinherited:HitItem(hitIndex, xcoord, ycoord) ;\n       \telse begin\n\n       \t\t// check hiliting state\n       \t\tif myHilitedIndex <> hitIndex then\n       \t\tbegin\n       \t\t\thilitedIndex := hitIndex ;\n       \t\t\tmyHilitedIndex := hitIndex ;\n       \t\tend ;\n       \t\telse begin\n       \t\t\thilitedIndex := myHilitedIndex := nil ;\n       \t\tend;\n       \t\t:Dirty();\n\n       \t\t// find the actual item hit\n       \t\t// i.e., compensate for any scrolling offset\n       \t\tlocal realIndex := hitIndex + topIndex;\n\n       \t\tprint(\"hit item\" && realIndex & \":\" && cursor:GetIndexEntry(realIndex).data);\n       \tend ;\n       end,\n     Scroller:\n       // Required\n       // This method just updates the savedIndex slot that keeps\n       // track of the real index of the topmost displayed item.\n       //\n       // The viewSetupChildrenScript will refresh the display and put\n       // the item with the topIndex at the top of the displayed items.\n       func(dir)\n       begin\n       \tlocal newIndex := Min(Max(topIndex + dir, 0), kNumItems-1);\n       \tlocal realDir := topIndex - newIndex ;\n\n       \t// can get called when the list is at the top or\n       \t// bottom, so check if we need to do real work\n       \tif realDir <> 0 then\n       \tbegin\n       \t\t// update the index for the item at the top of the display\n       \t\ttopIndex := newIndex ;\n\n       \t\t// update the hilitedIndex if there is one\n       \t\t// use my value since protoOverview tends to\n       \t\t// reset the hilitedIndex when not appropriate\n       \t\tif myHilitedIndex then\n       \t\tbegin\n       \t\t\tmyHilitedIndex := myHilitedIndex + realDir ;\n       \t\t\thilitedIndex := myHilitedIndex ;\n       \t\tend;\n\n       \t\t// let viewSetupChildrenScript do the work\n       \t\t:RedoChildren();\n       \tend ;\n       end,\n     cursor:\n       // this is the encapsulating cursor object\n       // this is required since protoOverivew assumes that a\n       // cursor exists.\n       // The GetIndexEntry method is optional but very useful.\n       {\n       \titems: nil,\n\n       \tindex: 0,\n\n       \tEntry: func()\n       \tbegin\n       \t\tif index < Length(items) then\n       \t\titems[index];\n       \tend,\n\n       \tNext: func()\n       \t\tif index < Length(items)-1 then\n       \t\tbegin\n       \t\t\tindex := index + 1;\n       \t\t\titems[index];\n       \t\tend,\n\n       \tMove: func(delta)\n       \tbegin\n       \t\tindex := Min(Max(index + delta, 0), kNumItems-1) ;\n       \t\titems[index];\n       \tend,\n\n       \tReset: func()\n       \t\tindex := 0,\n\n       \tClone: func()\n       \t\tClone(self),\n\n       \tGetIndexEntry: func(theIndex)\n       \t\titems[theIndex],\n       },\n     SelectItem:\n       // Required\n       // Toggle the selected state of an item\n       func(hitIndex)\n       \tselectedStateArray[hitIndex + topIndex] :=\n       \t\tNOT selectedStateArray[hitIndex + topIndex],\n     IsSelected:\n       // required\n       // Returns true if the particular \"entry\" is selected\n\n       // Simple check. However, this is a really inefficient way of doing things\n       func(entry)\n       \tif selectedStateArray then\n       \t\tselectedStateArray[entry.index],\n     viewSetupFormScript:\n       func()\n       begin\n       \t// only need to setup cursor if not already there\n       \tif IsReadOnly(cursor) then\n       \tbegin\n       \t\tcursor := {_proto: cursor};\n       \t\tlocal array := cursor.items := Array(kNumItems, nil) ;\n\n       \t\tfor i := 0 to kNumItems - 1 do\n       \t\t\tarray[i] := {data: GetRandomWord(5,15), index: nil} ;\n\n       \t\tarray := cursor.items := Sort(array, '|str<|, 'data);\n\n       \t\tfor i := 0 to kNumItems - 1 do\n       \t\t\tarray[i].index := i ;\n\n       \t\tselectedStateArray := Array(kNumItems, nil);\n       \tend;\n       end,\n     selectedStateArray:\n       // An inefficient way to track the selected items\n       nil,\n     myHilitedIndex:\n       // Need to separately track the hilited item since\n       // protoOverview will sometimes clear the hilitedIndex slot\n\n       // This will track the real index of the hilited index. It is updated by scrolling.\n       nil,\n     topIndex:\n       // index of the item that is currently at the top of the displayed items\n       0,\n     debug: \"theOverview\",\n     _proto: @191\n    };\nAddStepForm(_view000, theOverview);\n\n\nconstant |layout_protoOverview.t| := _view000;\n// End of file protoOverview.t",
+   "chars": 6797
+  },
+  {
+   "file": "protoOverview-1.sea.hqx/protoOverview-1/constants.f",
+   "kind": "source",
+   "text": "// Copyright ©1996 by Apple Computer, Inc. All rights reserved.\n\n// total number of items to create\nconstant kNumItems := 40 ;\n\n\n// indent for text in the shape displayed in the overview\nconstant kTextIndent := 5 ;",
+   "shared": true,
+   "chars": 214
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "protoOverview-1.sea.hqx",
+   "size": 44302,
+   "role": "archive",
+   "download": "unna/apple/development/Examples/SampleCodeMac/protoOverview-1.sea.hqx"
+  },
+  {
+   "file": "protoOverview-1.sea.hqx/protoOverview-1/protoOverview.text",
+   "size": 6966,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "protoOverview-1.sea.hqx/protoOverview-1/protoOverview.rsrc",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "protoOverview-1.sea.hqx/protoOverview-1/protoOverview.t",
+   "size": 10344,
+   "role": "other"
+  },
+  {
+   "file": "protoOverview-1.sea.hqx/protoOverview-1/constants.f",
+   "size": 215,
+   "role": "document",
+   "kind": "source"
+  },
+  {
+   "file": "protoOverview-1.sea.hqx/protoOverview-1/protoOverview.README",
+   "size": 1127,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "protoOverview-1.sea.hqx/protoOverview-1/protoOverview",
+   "size": 1272,
+   "role": "other"
+  },
+  {
+   "file": "protoOverview-1.sea.hqx/protoOverview-1/protoOverview.pkg",
+   "size": 6668,
+   "role": "package",
+   "download": "unpacked/f470b246c3d6/protoOverview.pkg"
+  }
+ ],
+ "notPackages": []
+}

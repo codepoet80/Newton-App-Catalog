@@ -1,0 +1,61 @@
+{
+ "id": "drivers-ata-atasupport1-0rc2",
+ "docs": [
+  {
+   "file": "Known bugs.txt",
+   "kind": "text",
+   "text": "Please see http://www.kallisys.com/newton/ata/ for the latest list of known bugs.As I write this, there are five known bugs:* The driver doesn't work with some cards * No Partition is printed twice in some circumstances * The software requires too much RAM.* Under some circumstances, the store gets corrupted (please report that if you experience it as well)* The eMate restarts when it's closed with an ATA card in.Please report any other bug that you might experience. Thank you.",
+   "chars": 482
+  },
+  {
+   "file": "Warning.txt",
+   "kind": "text",
+   "text": "ATA Support 1.0RC2 is still under development.\nNo complex software can be proved correct. This release passes all my tests,but there seems to be bugs left.\nYOU HAVE BEEN WARNED.If you use this software, it's at your own risk.\nSee the website for news:http://www.kallisys.com/newton/ata/",
+   "chars": 286
+  },
+  {
+   "file": "Documentation.txt",
+   "kind": "text",
+   "text": "Documentation is being rewritten.Demo package is the demo version, limited to 4 MB.Full package is the full version, it requires a registration code.Please see http://www.kallisys.com/newton/ata/ for more details, including how to test cardsand how to register.",
+   "shared": true,
+   "chars": 261
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "ATA Support-1.0RC2-Demo.pkg",
+   "size": 113824,
+   "role": "package",
+   "download": "unna/drivers/ata/ATASupport1.0RC2/ATA Support-1.0RC2-Demo.pkg"
+  },
+  {
+   "file": "ATA Support-1.0RC2-Full.pkg",
+   "size": 117672,
+   "role": "package",
+   "download": "unna/drivers/ata/ATASupport1.0RC2/ATA Support-1.0RC2-Full.pkg"
+  },
+  {
+   "file": "Documentation.txt",
+   "size": 261,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/drivers/ata/ATASupport1.0RC2/Documentation.txt"
+  },
+  {
+   "file": "Known bugs.txt",
+   "size": 482,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/drivers/ata/ATASupport1.0RC2/Known bugs.txt"
+  },
+  {
+   "file": "Warning.txt",
+   "size": 283,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/drivers/ata/ATASupport1.0RC2/Warning.txt"
+  }
+ ],
+ "notPackages": []
+}

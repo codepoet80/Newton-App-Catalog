@@ -1,0 +1,228 @@
+{
+ "id": "applications-financial-pocketmoney2-16",
+ "docs": [
+  {
+   "file": "pm-2x/readme.txt",
+   "kind": "text",
+   "text": "PocketMoney 2.1.6\n\n\nPocketMoney Quick Info**\n======================\n\n-----------------------------------------------------\nWhat does PocketMoney do?\n-----------------------------------------------------\n\n\tPocketMoney is an personal financial manager for the Newton. You can\nsetup savings, checking, credit card, loan and frequent flyer accounts.\nImport and Export to your favorite desktop application (Quicken, MYM,\nExcel and more...)\n\n\n-----------------------------------------------------\nDocumentation\n-----------------------------------------------------\n\nThe documentation is available in Adobe Acrobat format.\nYou can download the documentation from our web site.\n\n-----------------------------------------------------\nUpgrading to version 2.0\n-----------------------------------------------------\n\n1. Remove the old PocketMoney:VtHick package\n\t\tIf using Newton OS 1.x - via \"Remove Software\" in\nExtras->Prefs->Memory or Extras->Card.\n\t\tIf using Newton OS 2.0 - scrub the old package out\n\n2. Install the new version.\n\nThat is all you need to do. If PocketMoney needs to update your old data\nit will do so. You will not lose your data because it is stored in a soup\nwhich is separate from the package.\n\nSee the README.TXT in the PLUG-INS folder to determine which plug-ins\nyou should install.\n\n\n-----------------------------------------------------\nExCHANGE/Wildcat\n-----------------------------------------------------\n\nExCHANGE/Wildcat allows you to upload your PocketMoney data to QIF files\non the Macintosh which in turn can be easily imported into Quicken. See\nthe Readme.txt file in ExCHANGE folder for more details.\n\n-----------------------------------------------------\nFAQ\n-----------------------------------------------------\n\nQ: If I have a registration code do I need to get a new one?\nA: The registration code that I gave you will work with the current\nversion of\nPocketMoney. If you are a registered user PocketMoney will not be asked\nfor the\nregistration code again.  But, don't forget to pay the shareware upgrade\nof $10 for version 2.0 if it applies to you.\n\nQ: How do I get PocketMoney data into Quicken?\nA: ExCHANGE and Wildcat will let you upload your data to Quicken and\nother desktop programs. See the Readme file in the ExCHANGE folder.\nNewton Connection Kit will not longer be supported by PocketMoney.\n\nQ: When I tap on the popups I get two menus. What's going on?\nA: If your Newton has Newton OS 2.0 then you have an older version of ScrollMenus\ninstalled. Delete the old version and install the version that is included with\nthis version of PocketMoney.\n\nQ: When I tap on the popups I get an error. What's going on?\nA: If your Newton has Newton OS 2.1 or greater then you have an older version of\nScrollMenus installed. Delete ScrollMenus and replace it with nothing.\nScrollMenus is no longer needed in NOS 2.1 and greater.\n\n\n-----------------------------------------------------\nCost & Registering\n-----------------------------------------------------\n\nShareware $30.00\n\nUpgrades for users who purchased PocketMoney versions 1.0 thru 1.5b1 will cost $10.\nUsers purchasing PocketMoney 1.5 and later do not need to send in an upgrade\nfree..\n\n\nPlease specify your EMAIL ADDRESS!!!\n\n\t* Pay by check, cash, international postal order, or money order to\nthe address below (preferred)\n\n\t* You can pay with a credit card via e-mail using the Newton program\nnamed \"Register\" written by Flash Sheridan. There are also Macintosh and\nWindows versions of Register available if you do not have Newton based\nemail or if you want to Fax your credit card information instead of\nemailing it.\n\n\t* You can pay via my web site. I have a secure page set up for credit\ncard transactions. <http://www.catamount.com/Register.html>\n\n\n-----------------------------------------------------\nContact Information\n-----------------------------------------------------\n\nHardy Macia\nCatamount Software\nP.O. Box 8276\nEssex VT 05451, USA\n(802) 372-9512\n\nemail:  support@catamount.com\n\nURL:  http://www.catamount.com\n\n\n-----------------------------------------------------\nOther Programs By Me\n-----------------------------------------------------\n\nFor Catamount Software's current list of programs visit our web site:\nhttp://www.catamount.com\n\n<<Macintosh users: The little boxes in the left hand column are DOS\nlinefeeds.\nThe linefeeds are embedded so that DOS users can read this file.>>",
+   "chars": 4386
+  },
+  {
+   "file": "pqtopmconvert/readme.txt",
+   "kind": "text",
+   "text": "PocketQuicken to PocketMoney TranslatorAbout\n\nMAR Software (under contract from Catamount Software) is furnishing a Pocket Quicken™ to Pocket Money™ translator as a result of a large number of requests for a Pocket Quicken™data to Pocket Money data translator. The translator will not modify your existing Pocket Quicken data so you can safely translate the data to Pocket Money and try Pocket Money with your existing Pocket Quicken data. Requirements\n\nPocket Quicken version 1.2Pocket Money version 2.0f8 or newerUse---1. PocketQuicken should already be installed.2. Install these packages into your Newton:\nPQtoPM.pkg,\n- the data translator\nPM.pkg,\n- Pocket Money 3. Open PQtoPM.pkg.4. Tap on \"Send PQ data to PM\" button. This will start the conversion process. If you have  a lot of data in Pocket Quicken this could take a while. When PQtoPM finishes processing proceed to step five.5. Open Pocket Money.6. If this is the first time you have opened PocketMoney then Pocket Money will start you out in the Account Prefs screen. You will need to fill in the account information from the accounts you transfered from Pocket Quicken. Close Account Prefs.7. Tap on the i button and select Prefs.8. Check the \"Reconstruct popups during Recompute Balances.\" When checked, Pocket Money will add new categories to the category popup when you run the \"Recompute Balances\" utility.9. Close the Prefs.10. Tap on the envelope button and select \"Recompute Balances.\" This will add up all of your account balances, and add new categories and payees to the popups. (You can go back into Prefs and uncheck the \"Reconstruct popups during Recompute Balances\" option.)11. You should be all set to start using Pocket Money with your old Pocket Quicken data. Contact Information\n\nHardy Macia Catamount SoftwareP.O. Box 8276 Essex VT 05451, USA(802) 863-5256internet   : hardy@catamount.com AOL\n: HardyMacia URL : <http://www.catamount.com>Legal Stuff\n\nPocket Money is a trademark of Catamount Software.Pocket Quicken is a trademark of Intuit.\"PQ to PM Translator\" was written by MAR Software for Catamount Software.MAR Software, creators of Bills To Pay Pro, can be reached at:MAR Software1801 Shore Line DrSuite 233BAlameda CA 94501email: info@marsoftware.comweb: http://www.marsoftware.com",
+   "chars": 2274
+  },
+  {
+   "file": "pm-2x/plug-ins/nos1x/readme.txt",
+   "kind": "text",
+   "text": "PLUG-INS / NOS 1.x\n\nPlug-ins add functionality to PocketMoney. Some plug-ins used to be\nbuilt into PocketMoney, but not everyone used those functions so I took\nthem out thereby reducing the size and memory requirements for\nPocketMoney. These plug-ins only work with Newton OS 1.x.\n\nSDP.pkg (ScrollingDoPopup) allows your popup lists to be longer than the\nscreen. This gives you the ability to have an unlimited number of\naccounts, categories, or payees. When the list is longer than the screen\nthen an arrow button will be installed as the last item in the list.\nTapping the arrow button will show you the next page.\n\nPMButton.pkg is one of the most useful plug-ins in this package -\ninstalls a button in the Notepad status bar. Tapping the button will\nopen a data entry slip for PocketMoney. Holding the button down for 0.5\nseconds will show your account balances.",
+   "chars": 865
+  },
+  {
+   "file": "pm-2x/plug-ins/nos2x/readme.txt",
+   "kind": "text",
+   "text": "PLUG-INS / NOS 2.x\n\nPlug-ins add functionality to PocketMoney. Some plug-ins used to be built into\nPocketMoney, but not everyone used those functions so I took them out thereby\nreducing the size and memory requirements for PocketMoney. These plug-ins only\nwork with Newton OS 2.x.\n\n\nPM * Button.pkg is one of the most useful set of plug-ins for PocketMoney -\ninstalls a button in the Notepad, Names, or Background application's status bar.\nTapping the button will open a data entry slip for PocketMoney. Holding the\nbutton down for 0.5 seconds will show your account balances. You can only install\none of these buttons.",
+   "chars": 619
+  },
+  {
+   "file": "pm-2x/history.txt",
+   "kind": "text",
+   "text": "This is the version history for PocketMoney. It is in a separate file because itis long. Most users will just install the current version and start from there.\n\nVersion History\n\n2.1.6 : 4/21/98\t- fixed the bug ( -48807 (missing variable)) which prevented users from deleting accounts with existing filters2.1.5 : 10/15/97-2/18/98\t- the PocketMoney soup icon \"PM Entries\" is removed when PocketMoney is uninstalled\t- the Payee popup for Category = \"\" doesn't show all payees any longer. It only shows payess associated with \"\" category.\t\tThis also allows the user to edit the blank categoried payees.\t- when an Account is deleted then its custom filter is deleted too\t- finance quick slip is now uses radio buttons to set the transaction type\t- the amount input line in the finance quick slip removes spaces in the numbers2.1.4 : 6/14/97\t- two small changes in the Japanese Localization file2.1.3 : 6/11/97\t- adjusted password screen so it opens over top of PocketMoney when in rotated mode ontheMP2000\t- special cased the HourMinute selection in the Date Popup so for Japanese HourMinute which returns \"11:32am\" instead of \"11:32 am\"2.1.2 : 6/6/97\t- saved to notepad realigns data if off the screen\t- added a japanese translation\t- print works if PocketMoney opens the overview2.1.1 - 5/8/97 \t- several smaller bugs which were created in 2.1 were fixed.2.1 - 4/28/97\t- splits open moved to the top of the category popup\t- better internal support for Japanese and other foreign versions\t- preference to always save data on the internal store\t- ability to use file and move data via the Extras drawer Storage icons\t- using new words (more money oriented) for german withdrawal and deposit\t- finance slip posts a withdraw for atm fees for transfers\t- added support for distributors to have a 30 day demo version\t- \"Include Fee\" updates the running balance correctly.\t- balance window's save to notepad feature trims extra space before copying to the notepad. \t- ExCHANGE 1.2w included with the ability to download data from the desktop\t\t-- it can download QIF transaction files and QIF category files.\t- Separated WildCat from the distribution of PocketMoney so users don't have to download WildCat everytime PocketMoney changes - just when WildCat changes.\t- updated versions of NotifyAssist and ScrollMenus which work on MP2000.2.03 - 12/29/96\t- fiddled with things to make it work with italian PocketMoney better.\t- fixed -48204 bug if the first thing you ever do in PocketMoney is try to reconcile an  account.\t- added <>Balance popup in overview so users can see overall balance when in single line  mode.\t- amount is rounded to the nearest decimal whenever the xrate is changed.\t- accounts should use proper currencies even if not in multicurrency mode.\t- Accounts Prefs>New... automatically creates custom filter for users.2.02 - 12/29/96\t- WildCat 1.01 for Mac \t\t1. Fix AppleTalk bug we discussed.\t\t2. Port list is now dynamic, offering ports user has on his Mac (in the system's language)2.01 - 09/4/96\t- fixed \"Include Fee\" bug in ID popup2.0 - 08/01/96\t- added PocketMoney 2.0 splash screen\t- fixed bug in ExCHANGE related to uploading of data20gm1 - 7/16/96\t- fixed bug when transferring money between accounts of two different currencies\t- using new icon for PocketMoney \t- finance slip is faster20f12 - 6/26/96\t- new check behavior has been modified again\t- ExCHANGE data formatting bugs fixed (account is uploaded in TDF and the date is the transaction date)\t- transfers do not require that the ID be the same on both halves of transfer\t- fixed bugs in exchange rate/amount calculations\t- balance picker hilites when tapped on\t- PocketMoney Button plug ins have separate names so multiple copies can be loaded\t- Wildcat's version has been set to 1.0 (Appletalk name is macintosh name not \"my computer\" and serial connections should work in German)\t- blank account names will not be added to the popup20f11 - 6/17/96\t- fix incompatibility with Bills To Pay\t- fixed printing bugs?? MP120s might still run out of memory so they should restart with packages deactivated\t- fixed bug when displaying total worth for multiple currencies\t- fixed bug...prefs>default>accounts show all accounts again\t- fixed bug...posting from MPG to PocketMoney when the mpg item is filed\t- fixed truncation problem in the account balance screen (accounts will not span more than one line)20f10 - 6/4/96\t- fixed Password screen bug\t- fixed updater bug (account information is copied from 2.0f8 and earlier versions correctly\t- fix check number bug.2.0f9 - 6/2/96 - Account Prefs soup stores account information instead of system soup (faster, less memory) - Balance popup display \"Demo Mode = $xxx\" - Smart Payee entry...if category is picked and only one payee for that category then it is automatically entered - New Check# gives explaination for first check# starting at 0 and tells user to manually enter their check number the first time - New Check only looks at withdrawals and transfers for withdrawals and only at deposits and transfers for deposits (if using from within PocketMoney- does not apply to finance slip) - CheckBalanceLevels happens in FinanceSlip as well as any PostReal() calls - PostConfirm() function added as part of the FPS - The account type will not be reset to blank if it has been updated to 2.0f6 or better already. - Using Class slot to determine type of transaction (PocketMoney:VtHick.withdraw, PocketMoney:VtHick.deposit, PocketMoney:VtHick.transfer). This will allow it to work with Revelar Connection Utilities - IANoDate.pkg and IADate.pkg have been updated to tell PocketMoney to confirm transactions before they are saved to PocketMoney  - Added kCommercial constant to avoid nag screen2.0f8 - 4/21/96 - fixed find from overview bug - filter toDate is inclusive - credit limit & minimum balance based on absolute balance and not cleared balance - PostReal (GetPayeePayer) creates Category soup if needed  - fixed problems with IA.pkg not working on NOS 2.0 - included Windows version of WildCat - fixed exporting of tab delimited files from ExCHANGE.2.0f7 - 3/20/96 - fixed bug in :GetCurrency --- so Post to PM would work for the PQ->PM convertor  - Show button is shaded when filter is active - fixed filing last item in untitled folder bug2.0f6 - 3/14/96 - password screen delays until PM is finished opening - Germans can use Array editor - fixed alignment of Add to Payees in Prefs - fixed New Account label - Rate Editor was corrected. - screen refreshes correctly when scrolling - fixed bug creating new entries from overview - fixed bug -48402 related to upgrading from earlier versions - password screen is shown when the accout balances is shown from PocketButton - password screen is not displayed when PM is the background app - overview view always in preference - fixed Rollup bug - ** ROLLUP ** is added to the notes section of Rollup entries. - new account entry slip goes away if you tap out side of the box.2.0f5 - 2/14/96\t- running balance warning was removed\t- PM_Connect can be used with Mac or Windows and can export TDF or QIF files\t- filter bug -48402 error fixed\t- not yet bug -48406 error fixed (get those registrations in)2.0 - 12/7/95 - \t* split transactions  * multiple currencies  * account preferences  * account limit warnings  * takes advatage of some Newton 2.0 features  * switch overview formats from the overview  * payee's popup based on current category  * editable ID# popup  * expense and account reports  * account and cleared balances calculate total worth for accounts you specify.1.5 - 5/30/95 -\t* created plug-ins for NCK support, Intelligent Assistant support\t* PocketButton 2.0 (Button plug-in) \t\tinstalls in the Notepad and \t\tgives a quick data entry slip\t\table to instantly get your balances\t* added prefs item to \"xxx\" out amounts <this for giving demos> \t\t* added prefs item to open the \"Account Balance\" screen on opening\t* fixed German date editor and 24 hour date editor\t* removed Category index to avoid getting -48025 and -10606 errors\t* supports Letter by Letter everywhere HWR setting in the prefs1.41 - 3/17/95 - \t* fixed obscure Transfer/Date/Move to Card bug\t* other half of transfer is created correctly if can't be found\t* fixed bug in 1.4 where NCK was displaying 0's for the amount\twill not open finance entry slip if category is missing from posts\t\t(this fixes the quick flash that some users experience with QuickPocket)1.4 - 3/7/95 - \t* updated  PM-FPS support\t* fixed bug in Assist code for transfers\t* round numbers when doing a reconcile\t\t1.37 - 1/11/95 -\t* fix bug in importing Quicken data into PM\t* NCK will import Reconciled and Cleared items from QIF files\t* added Register support (can register PM with credit cards)1.36 - 12/22/94 -\t* fix bug in overview\t* fix bug in exporting from PM to Quicken\t* removed debugging message when you moved an entry back and forth between\tstores.1.35 - 12/16/94 -\t* add indexes to one soup at a time\t* If you post from MPG it updates the balance correctly\t* trans from label will update correctly when doing 2 transfers in a row.\t* Date To filter doesn't creap ahead a day at a time anymore\t* -48009 fixed when using Find to delete all found items\t* new transactions default to the filtered category then the prefs category\t* fixed bug in search names\t* fixed bug of overview allowing you to scroll back past the current filtered set\t* fixed bug when trying to remove more than one category\t* FIND from the overview now finds the items, but gives can't display error message. I will fix this in the next version. The Work-around is not to FINDwhen the overview is open, but to go to the entry view and do the find.\t1.34 - 11/29/94 -\t* fixed corrupted popup lists from (1.32)\t* New Feature - when you Recompute Balances all categories found will be added\tto the category popup. This will allow you to import Quicken categories.\t* The Recompute Balance function has been optimized. It is about 10 times faster.\t* Category index added. This speeds up the editing of the category popup.\t* Date Editor am-pm bug fixed\t* Welcome To PM screen will be displayed on first launch of PM after a reset.\t* Search Names Button works again\t* Account Balance will not display balances >$0.005 and < -$0.005.\t1.33 - 11/11/94 -\t* fixed bug (in 1.32) that adds multiply edits to popups\t* New Feature - Sorts Amount Numberically not alphabetically\t1.32 - 11/10/94 - \t* fixed bug that unregistered users where having\t* distributing PocketMoney is 3 separate parts (app, docs, xtras)1.31 - 11/7/94 -\t* I forgot to turn off one of my debugging messages. This version will not\tshow the \"Saved\" message.\n1.3 - 11/7/94 -\t\tI know I said 1.3 was going to have printing (it doesn't), but I \t\tneeded to release it as a bug fix and I could include\t\tenough new features that I didn't think it deserved a 1.24.\t* date editor works with 24 hour clocks (French Canadian and German)\t* pref for use current entry date for new entries\t* new check (id#) will work even if it is not within the current filter.\t* mailing support\t* filing of items mysterious unfiling bug is fixed\t* support for new version of ScrollingDoPopup\t* myLocale.pkg included and supported\t* PocketMoney Search works with partial words1.23 - 8/31/94 -\t* fixed bug in Find All1.22 - 8/30/94 -\t* fixed bug that wouldn't let you export qif files\t* fixed bug that wouldn't let you change the labels in nck\t1.21 - 8/29/94 - \t* added QIF importing support (you can import Quicken files into PM now)\t1.2 - 8/29/94 - (released to public)\t* changed some field widths, plus all beta changes for 1.2\t* add other half of transaction if it is not found\t* to/from popup in filter is sorted and duplicates are removed\t* little find pig icon is fixed\t* moved left side of notes over 5 pixels\t* edit me value will be updated before counting takes place in array editor\t* save the current entry before reconciling accounts\t* Duplicate now scrolls screen & sound instead of using delete sound\t* fixed problem where popups wouldn't work without K2Popup installed\t* hidden functions (goto first, last, and date are now in the action\tbutton)\t* the black diamond will change to a hollow diamond if names are\tfound in a names search\t* updated the manual\t* popup lists scroll\t* Assist support for specific template\t* added [ i ] button\nmoved about, prefs, bals., and  to here \t* added recompute balances to the evelope button \t* made the to/from larger for data entry \t* NCK support builtin \t* password protection added \t* overview can scroll a full page - 1  \t* added Posting Standards support.\t* New Check # - does not look at deposits. Only withdraws and transfers.\t* Added Credit Card# and Debit Card# to id popup.\t* Go to current date instead of the last entry.\t* Store filters in prefs.\t* fixed the date editor not showing up if user clicked on the black diamond\t* amount popup is now editable\t* amount and from/to popup editors do not allow you to change it will \talways  you wish to remove or add the item\t* Intelligent Assist support to be able to work with Assistance by Bill\tKearney\t* added  button - will sum the amounts for all items found works faster\tthan the running balance for calculating\t* Find support added\t* added pocketmoney finder icon1.02 - 7/20/94 - (released on cis)\t* to/from is 2 lines tall\t* do not show accounts with zero balances in the [Bal.] Account Balances\tscreen\t* added name finder icon\t* fixed bugs with the date and transfers\t* message screen tells when it is recalcing running balance\t* can select the first character in the notes field\t1.01 - 6/14/94 - (released on internet)\t* can use either date picker or a date&time picker\t* updates balances when an item is put away after receiving a beam1.0 - 6/12/94- \t* first public release1.0b - 5/13/94\t* first beta release",
+   "chars": 13757
+  },
+  {
+   "file": "pm-2x/exchange/download.txt",
+   "kind": "text",
+   "text": "Special ExCHANGE downloading instructions\n-----------------------------------------------------\n-----------------------------------------------------\n\n\nThis is the non AppleTalk version of ExCHANGE and it now has the ability to download QIF (Quicken Interchange Format) and TDF (Tab Delimited Format) files from the desktop to PocketMoney.\n\nYou will need a terminal program to download data to PocketMoney because WildCat doesn't support downloading yet. If you are a Windows 3.1 or 95 user then you have Terminal included with Windows. If you are a Macintosh user then you will need to download one of the freely available terminal emulators if you do not already have one.\n\n\n-----------------------------------------------------\nSetting up the Terminal Emulator:\n-----------------------------------------------------\n\nIn a preference for the desktop terminal emulator you will need to set these preferences.\n\nBaud: 19200\nParity: None\nDataBits: 8\nStopBits: 1\n\n\n-----------------------------------------------------\nDownloading Data from your desktop to PocketMoney:\n-----------------------------------------------------\n\n1. Create the QIF or TDF export files from Quicken or another program\n2. Open up PocketMoney on the Newton and open ExCHANGE.\n3. In ExCHANGE:\n\ta. Set Format to what you will be importing\n\tb. Set Connection to \"Terminal Emulator\"\n\tc. Set Direction to \"Download\"\n\td. If the Format is QIF then you will need to set Account to the account you wish to import into.\n4. Tap Connect in ExCHANGE\n5. In the File or Transfer menu in the terminal emulator there should be a \"Send Text\" command. Choose this option. Select the file you created to import into PocketMoney.\n6. Just wait for ExCHANGE to stop receiving data. This is a bit tricky because ExCHANGE will not know when the terminal emulator is finished sending data. If the download count doesn't change for over a minute then it is safe to assume that the download is finished.\n\n\n-----------------------------------------------------\nTab Delimited Format\n-----------------------------------------------------\n\nThe order of the columns in the TDF is\n\ndate, account, category, payee,chknum, amount, cleared\n\nIf you are confused then try exporting some data and reimporting it into PocketMoney.\n\n\n-----------------------------------------------------\nQIF\n-----------------------------------------------------\n\nQuicken can export registers (transactions) and category lists in QIF format.\n\nTransactions and Category QIF exports can be imported by ExCHANGE.\n\n\n-----------------------------------------------------\nContact Information\n-----------------------------------------------------\n\nHardy Macia\nCatamount Software\nP.O. Box 8276\nEssex VT 05451, USA\n(802) 372-9512\n\nemail   :  support@catamount.com\n\nURL:  http://www.catamount.com\n\n\n-----------------------------------------------------\nVersion History\n-----------------------------------------------------\n\n1.2 4/28/97\n\t* imports category lists\n\n1.1.1 2/2/97\n\t* Fixed some bugs in the download translation of QIF files.\n\n1.1 1/19/97\n\t* Added support for downloading QIF and TDF data from the desktop\n\n1.0 initial release",
+   "chars": 3140
+  },
+  {
+   "file": "pm-2x/exchange/exchng.txt",
+   "kind": "text",
+   "text": "ExCHANGE and Wildcat\n\nTable of Contents:\n\tWhat does ExCHANGE do?\n\tWhat does Wildcat do?\n\tHow to Use - On Macintosh\n\tHow to Use - On Windows\n\tContact Information\n\n\n-----------------------------------------------------\nWhat does ExCHANGE do?\n-----------------------------------------------------\n\n\tExCHANGE allows you to upload your PocketMoney data to Quicken\nInterchange Formatted (QIF) files or Tab Deliminated Formatted (TDF)\nfiles.\n\n\tQIF files can be imported into Quicken, MSMoney, MacMoney, Managing\nYour Money.\n\n\tTDF files can be imported into Excel, FileMaker, ClarisWorks and\nother spreadsheets or databases.\n\n\n-----------------------------------------------------\nWhat does Wildcat do?\n-----------------------------------------------------\n\n\tWildcat is a program that runs on the desktop that will collect data\nsent to it from ExCHANGE. After it is finished receiving data it will\nprompt you to save the file.\n\n\tWildCat is not bundled with PocketMoney, but it is free and can be\ndownloaded from the same site you downloaded PocketMoney from. This will\nsave download times because you will only need to download WildCat once\nas it is not likely to change as often as PocketMoney. If you cannot\nfind WildCat where you download this file then you can download Wildcat\nfrom the Catamount Software website/ftp site at\n<http://www.catamount.com/PocketMoney.html>\n\tor\n<ftp://www.catamount.com/packages/>\n\n\n-----------------------------------------------------\nHow to Use - On Macintosh\n-----------------------------------------------------\n\n1. Install ExCHANGE.pkg onto the Newton\n\n2. Launch Wildcat on the Macintosh.\n\ta. Select the Port in the Config menu that you will be talking to\nthe Newton thru.\n\tb. The selected Tool MUST be modem. The other options are not\nsupported yet.\n\tc. Click the Upload button.\n\n3. Launch PocketMoney on the Newton.\n\ta. Set the filter to show the transactions you want to upload. This\nshould be set to a specific account because Quicken can only import one\nQIF file per account. For example, set it to your Savings Account,\n\tb. Tap the envelope and select ExCHANGE,\n\tc. Set the Format to \"QIF\" or \"Tab Deliminated\" depending on what\nprogram you are importing this data into on the desktop.\n\td. Set the Connection to \"Wildcat\",\n\te. Tap Upload\n\n4. When Wildcat is finishing reading the transactions uploaded by\nPocketMoney it will ask you to save the file. For example, save it as\n\"savings.qif\".\n\n5. All of the transactions in the currently found set will be uploaded.\nYou can do a couple different things now...\n\ta. nothing - do nothing is you want to keep all of your transactions\nin your Newton\n\tb. delete the PocketMoney entries that you don't need anymore by\ntapping the envelope and selecting Rollup Items. (This will delete all\nof the transactions in the currently found set and replace them with one\ntransaction that was equal to the sum of the deleted transactions...this\nway the balance will still be correct in PocketMoney)\n\n\n-----------------------------------------------------\nHow to Use - On Windows\n-----------------------------------------------------\n\n1a. Install ExCHANGE.pkg onto the Newton\n1b. Install Wildcat.exe, cdil_dll.dll, and fdil_dll.dll onto your\nWindows machine.\n\t\tcdil_dll.dll and fdil_dll.dll should be installed in the /Windows\ndirectory\n\n2. Launch Wildcat in Windows.\n\ta. Set the Comm Port in the Wildcat menu that you will be talking to\nthe Newton thru.\n\tb. Click the Upload button.\n\n3. Launch PocketMoney on the Newton.\n\ta. Set the filter to show the transactions you want to upload. This\nshould be set to a specific account because Quicken can only import one\nQIF file per account. For example, set it to your Savings Account,\n\tb. Tap the envelope and select ExCHANGE,\n\tc. Set the Format to \"QIF\" or \"Tab Deliminated\" depending on what\nprogram you are importing this data into on the desktop.\n\td. Set the Connection to \"Wildcat- Serial (Win)\",\n\te. Tap Upload\n\n4. When Wildcat is finishing reading the transactions uploaded by\nPocketMoney it will ask you to save the file. For example, save it as\n\"savings.qif\".\n\n5. All of the transactions in the currently found set will be uploaded.\nYou can do a couple different things now...\n\ta. nothing - do nothing is you want to keep all of your transactions\nin your Newton\n\tb. delete the PocketMoney entries that you don't need anymore by\ntapping the envelope and selecting Rollup Items. (This will delete all\nof the transactions in the currently found set and replace them with one\ntransaction that was equal to the sum of the deleted transactions...this\nway the balance will still be correct in PocketMoney)\n\n\n-----------------------------------------------------\nHow to Use - With a terminal emulator\n-----------------------------------------------------\n\n1. Install ExCHANGE.pkg onto the Newton\n\n2. Launch Terminal (the communication program) in Windows\n\ta. Set the baud rate to 19,200\n\tb. Set the Parity to None\n\tc. Set the Databits to 8\n\td. Set the Stopbits to 1\n\te. Hook up the serial cable that you use for Newton Connection Kit\nor Newton Backup Utility to your PC and Newton device.\n\tf. Turn on Start Capture of incoming Text (Start Capture, Receive\nText or something similiar)\n* I do not have a Windows machine here to validate the steps right now,\nbut I will by the next version.\n\n3. Launch PocketMoney on the Newton.\n\ta. Set the filter to show the transactions you want to upload. This\nshould be set to a specific account because Quicken can only import one\nQIF file per account. For example, set it to your Savings Account.\n\tb. Tap the envelope and select ExCHANGE.\n\tc. Set the Format to \"QIF\" or \"Tab Deliminated\" depending on what\nprogram you are importing this data into on the desktop.\n\td. Set the Connection to \"Terminal Emulator\"\n\te. Tap Upload\n\n4. When Wildcat is finishing uploading the transactions stop Text\nCapture and save the file as appropriate (for example: \"saving.qif\" if\nyou just finished uploading your Savings account transactions. ** There\ncould be a problem with these files due to the Terminal Emulator\nremoving the Line Feed characters...please let me know ***\n\n5. All of the transactions in the currently found set will be uploaded.\nYou can do a couple different things now...\n\ta. nothing - do nothing is you want to keep all of your transactions\nin your Newton\n\tb. delete the PocketMoney entries that you don't need anymore by\ntapping the envelope and selecting Rollup Items. (This will delete all\nof the transactions in the currently found set and replace them with one\ntransaction that was equal to the sum of the deleted transactions...this\nway the balance will still be correct in PocketMoney)\n\n\n-----------------------------------------------------\nContact Information\n-----------------------------------------------------\n\nHardy Macia\nCatamount Software\nP.O. Box 8276\nEssex VT 05451, USA\n(802) 372-9512\n\ninternet   : support@catamount.com\n\nURL:  http://www.catamount.com/",
+   "chars": 6925
+  },
+  {
+   "file": "pm-2x/plug-ins/plugins.txt",
+   "kind": "text",
+   "text": "PLUG-INS\n\nPlug-ins add functionality to PocketMoney. Some plug-ins used to be\nbuilt into PocketMoney, but not everyone used those functions so I took\nthem out thereby reducing the size and memory requirements for\nPocketMoney. These plug-ins work with either Newton OS 2.0 or Newton OS\n1.x.\n\nThe folders NOS 2x and NOS 1x have plug-ins that are specific to the 2.x\nor 1.x platforms. Please see the readme files in those folders for more\ninfomation on those plug-ins.\n\n\nIA (w/date).pkg adds support for Assist (Intelligent Assistant). IA\n(w/date) allows you to specify the date as the first item in your\nphrase.\n\taction date/account/category/payee/amount/notes\nSee the user manual for directions on using Assist with PocketMoney.\nYou can only install one of the IA packages.\n\nIA (nodate).pkg adds support for Assist (Intelligent Assistant).\n\taction account/category/payee/amount/notes\nSee the user manual for directions on using Assist with PocketMoney.\nYou can only install one of the IA packages.\n\nIGOR.pkg speeds the processing of the Intelligent Assist phrases. You\nshoud install this if you are using the above IA packgaes.\n\nNotifyAssist.pkg, written by Bill Kearney, allows System Alarms to be\nprocessed by Assist. When the Alarms/System dialog box is showing, you\ncan tap the Assist button and the dialog text will be interpreted. This\ncurrent version has been updated by Catamount to work on NOS 2.1\nwith Bill Kearney's permission.\n\n-----------------------------------------------------\nOther PocketMoney supported programs (but not included)\n-----------------------------------------------------\n\nEP-FPS a patch for ExpensePlus to allow you save your ExpensePlus data\nto PocketMoney.\n\nCheckPlease 3.0 calculates tips and splits your restaurant bill and\nallows posting the amount of the bill to PocketMoney.\n\nBills To Pay, written by MAR Software, allows you to track your monthly\nbills. It allows setting of reminder alarms, shows how much you will\nhave left after you pay your bills. Fully supports PocketMoney's\nFinancial Posting Standards. This is a very full featured bill reminder\nprogram.",
+   "chars": 2101
+  },
+  {
+   "file": "pm-2x/reports/reports.txt",
+   "kind": "text",
+   "text": "Reports\n\nReports add printing and faxing functionality to PocketMoney. Not\neveryone prints reports from PocketMoney so I took them out thereby\nreducing the size and memory requirements for PocketMoney. These reports\nwork with either Newton OS 2.0 or Newton OS 1.x\n\nThese reports are accessed by choosing Print or Fax from the PocketMoney\naction popup and switching the format to the appropriate report.\n\nAccount.pkg - a report based showing your balance for each account.\n\nBusiness Check.pkg prints out a check formatted to the standard business\ncheck layout.\n\nCategory.pkg - a report detailing how much money was spent in each\ncategory defined by the current filter setting.\n\nPayee.pkg - a report detailing how much money was spent on each payee\ndefined by the current filter setting.\n\nPersonal Check.pkg prints out a check formatted to the standard personal\ncheck layout.",
+   "chars": 873
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "pm-2x/history.txt",
+   "size": 13802,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/financial/PocketMoney2.16/pm-2x/history.txt"
+  },
+  {
+   "file": "pm-2x/pm.pkg",
+   "size": 193564,
+   "role": "package",
+   "download": "unna/applications/financial/PocketMoney2.16/pm-2x/pm.pkg"
+  },
+  {
+   "file": "pm-2x/readme.txt",
+   "size": 4411,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/financial/PocketMoney2.16/pm-2x/readme.txt"
+  },
+  {
+   "file": "pm-2x/exchange/download.txt",
+   "size": 3147,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/financial/PocketMoney2.16/pm-2x/exchange/download.txt"
+  },
+  {
+   "file": "pm-2x/exchange/exchange.pkg",
+   "size": 41368,
+   "role": "package",
+   "download": "unna/applications/financial/PocketMoney2.16/pm-2x/exchange/exchange.pkg"
+  },
+  {
+   "file": "pm-2x/exchange/exchng.txt",
+   "size": 6943,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/financial/PocketMoney2.16/pm-2x/exchange/exchng.txt"
+  },
+  {
+   "file": "pm-2x/plug-ins/iadate.pkg",
+   "size": 6140,
+   "role": "package",
+   "download": "unna/applications/financial/PocketMoney2.16/pm-2x/plug-ins/iadate.pkg"
+  },
+  {
+   "file": "pm-2x/plug-ins/ianodate.pkg",
+   "size": 6100,
+   "role": "package",
+   "download": "unna/applications/financial/PocketMoney2.16/pm-2x/plug-ins/ianodate.pkg"
+  },
+  {
+   "file": "pm-2x/plug-ins/igor.pkg",
+   "size": 3356,
+   "role": "package",
+   "download": "unna/applications/financial/PocketMoney2.16/pm-2x/plug-ins/igor.pkg"
+  },
+  {
+   "file": "pm-2x/plug-ins/ntfyasst.pkg",
+   "size": 2368,
+   "role": "package",
+   "download": "unna/applications/financial/PocketMoney2.16/pm-2x/plug-ins/ntfyasst.pkg"
+  },
+  {
+   "file": "pm-2x/plug-ins/plugins.txt",
+   "size": 2114,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/financial/PocketMoney2.16/pm-2x/plug-ins/plugins.txt"
+  },
+  {
+   "file": "pm-2x/plug-ins/nos1x/pmbutt.pkg",
+   "size": 5104,
+   "role": "package",
+   "download": "unna/applications/financial/PocketMoney2.16/pm-2x/plug-ins/nos1x/pmbutt.pkg"
+  },
+  {
+   "file": "pm-2x/plug-ins/nos1x/readme.txt",
+   "size": 868,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/financial/PocketMoney2.16/pm-2x/plug-ins/nos1x/readme.txt"
+  },
+  {
+   "file": "pm-2x/plug-ins/nos1x/sdp.pkg",
+   "size": 4884,
+   "role": "package",
+   "download": "unna/applications/financial/PocketMoney2.16/pm-2x/plug-ins/nos1x/sdp.pkg"
+  },
+  {
+   "file": "pm-2x/plug-ins/nos2x/pmbckbut.pkg",
+   "size": 5316,
+   "role": "package",
+   "download": "unna/applications/financial/PocketMoney2.16/pm-2x/plug-ins/nos2x/pmbckbut.pkg"
+  },
+  {
+   "file": "pm-2x/plug-ins/nos2x/pmnambut.pkg",
+   "size": 5308,
+   "role": "package",
+   "download": "unna/applications/financial/PocketMoney2.16/pm-2x/plug-ins/nos2x/pmnambut.pkg"
+  },
+  {
+   "file": "pm-2x/plug-ins/nos2x/pmnotbut.pkg",
+   "size": 5344,
+   "role": "package",
+   "download": "unna/applications/financial/PocketMoney2.16/pm-2x/plug-ins/nos2x/pmnotbut.pkg"
+  },
+  {
+   "file": "pm-2x/plug-ins/nos2x/readme.txt",
+   "size": 622,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/financial/PocketMoney2.16/pm-2x/plug-ins/nos2x/readme.txt"
+  },
+  {
+   "file": "pm-2x/reports/account.pkg",
+   "size": 11128,
+   "role": "package",
+   "download": "unna/applications/financial/PocketMoney2.16/pm-2x/reports/account.pkg"
+  },
+  {
+   "file": "pm-2x/reports/buschk.pkg",
+   "size": 6736,
+   "role": "package",
+   "download": "unna/applications/financial/PocketMoney2.16/pm-2x/reports/buschk.pkg"
+  },
+  {
+   "file": "pm-2x/reports/category.pkg",
+   "size": 12920,
+   "role": "package",
+   "download": "unna/applications/financial/PocketMoney2.16/pm-2x/reports/category.pkg"
+  },
+  {
+   "file": "pm-2x/reports/payee.pkg",
+   "size": 13164,
+   "role": "package",
+   "download": "unna/applications/financial/PocketMoney2.16/pm-2x/reports/payee.pkg"
+  },
+  {
+   "file": "pm-2x/reports/perschk.pkg",
+   "size": 6312,
+   "role": "package",
+   "download": "unna/applications/financial/PocketMoney2.16/pm-2x/reports/perschk.pkg"
+  },
+  {
+   "file": "pm-2x/reports/reports.txt",
+   "size": 875,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/financial/PocketMoney2.16/pm-2x/reports/reports.txt"
+  },
+  {
+   "file": "pqtopmconvert/pqtopm.pkg",
+   "size": 16148,
+   "role": "package",
+   "download": "unna/applications/financial/PocketMoney2.16/pqtopmconvert/pqtopm.pkg"
+  },
+  {
+   "file": "pqtopmconvert/readme.txt",
+   "size": 2338,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/financial/PocketMoney2.16/pqtopmconvert/readme.txt"
+  }
+ ],
+ "notPackages": []
+}

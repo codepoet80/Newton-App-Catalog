@@ -1,0 +1,53 @@
+{
+ "id": "applications-database-homeinventory1-2",
+ "docs": [
+  {
+   "file": "readme.txt",
+   "kind": "text",
+   "text": "Home Inventory 1.2\n===================\n\n\n----------------------------------------\nAbout\n----------------------------------------\nHome Inventory can track all of the data you need to have a complete record of\nwhat you own. After waiting almost 4 years for a Newton based home inventory\nprogram to be released by someone I decided it was finally time I wrote one.\nThere are twenty-five fields which should cover just about everything you need\nto keep track of.\n\n----------------------------------------\nHow To\n----------------------------------------\nInstall Home Inventory.pkg and Home Inventory Manual.pkg on your Newton. See Home\nInventory Manual for help with using Home Inventory.\n\n----------------------------------------\nCost & Registering\n----------------------------------------\nShareware $30.00\n\nPlease specify your EMAIL ADDRESS!!!\n\n\t* Pay by check, cash, or money order to the address below. Include your EMAIL\n\taddress.\n\n\t* You can pay with a credit card via e-mail using the Newton program\n\t\"Register\" written by Flash Sheridan or on our secure website at\n\t<http://order.kagi.com/?HM>\n\n\n----------------------------------------\nContact Information\n----------------------------------------\n\nHardy Macia\nCatamount Software\nP.O. Box 8276\nEssex VT 05451, USA\n\nemail   : homeinventory@catamount.com\n\nURL : <http://www.catamount.com>\n\n\n----------------------------------------\nHistory\n----------------------------------------\n\n1.2 - 11/17/98\n\tAdded Sort by Location, Category\n\tAdded Warranty popup\n\tFixed the column resize bug\n\tSet the price to $30\n\tUndo implemented for Delete Entry\n\n1.1.2 - 1/6/98\n\tFixed bug which prevented the selecting of items from the memory based popup lists\n\tNew items in All Folder are set to nil so they show up in unfiled also\n\n1.1 - 10/12/97\n\tfixed typos\n\tadded Make and Model fields\n\tfixed statistics bug - the amounts total correctly now\n\n1.0 - 7/28/97\n\tfirst released version\n\n\n----------------------------------------\nStandard Disclaimer\n----------------------------------------\nHome Inventory is Copyright © 1997 by Catamount Software. It may\nbe distributed freely for non-commercial purposes with this README.  All\nrights to this software are reserved by Catamount Software. Catamount\nSoftware assumes no risk in the use of this software.",
+   "chars": 2280
+  },
+  {
+   "file": "homeinv.adf",
+   "kind": "text",
+   "text": "// Definition of the Home Inventory program\n// By: Catamount Software\n// <http://www.catamount.com>\n// July 24, 1997\n//\napplication \"HomeInventory:VtHick\" called \"HomeInventory\"\n\nsoup \"HomeInventory:VtHick\" called \"Inventory\" of \"HomeInventory:VtHick\"\n\noverview \"Inventory\" called \"Home Inventory\" of \"HomeInventory:VtHick\" queries \"item\" contains\n\t{\n\tcolumn \"Item\" width 70 is item\n\tcolumn \"Location\" width 70 is location\n\tcolumn \"Category\" width 70 is category\n\t}\n\nclass \"HomeInventory:VtHick\" called \"Inventory\" of \"HomeInventory:VtHick\" contains\n\t{\n\titem:  string called \"Item\"\n\tserialNumber: string called \"Serial Number\"\n\tlocation: string called \"Location\"\n\tcategory: string called \"Category\"\n\tcondition: string called \"Condition\"\n\tquanity: string called \"Quantity\"\n\tpurchasedDate: datetime called \"Purchased Date\"\n\tpurchasedPrice: string called \"Purchase $\"\n\tcurrentPrice: string called \"Current $\"\n\tpurchasedAt:  string called \"Purchased At\"\n\tinsurance: string called \"Insurance\"\n\trecords: string called \"Location of Records\"\n\toriginalReceipt: boolean called \"Original Receipt\"\n\tcancelledCheck:boolean called \"Cancelled Check\"\n\tphotograph: boolean called \"Photograph\"\n\tvideo: boolean called \"Video\"\n\tappraisal: boolean called \"Apprasial\"\n\townersManual:boolean called \"Owner's Manual\"\n\tstatus: string called \"Status\"\n\tloanedTo: string called \"Loaned To\"\n\tloanedDate:datetime called \"Loaned Date\"\n\their:  string called \"Heir\"\n\tNotes:note called \"Notes\"\n\t}",
+   "chars": 1461
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "homeinv.adf",
+   "size": 1465,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/database/HomeInventory1.2/homeinv.adf"
+  },
+  {
+   "file": "homeinv.pkg",
+   "size": 109348,
+   "role": "package",
+   "download": "unna/applications/database/HomeInventory1.2/homeinv.pkg"
+  },
+  {
+   "file": "manual.pkg",
+   "size": 35680,
+   "role": "package",
+   "download": "unna/applications/database/HomeInventory1.2/manual.pkg"
+  },
+  {
+   "file": "readme.txt",
+   "size": 2289,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/database/HomeInventory1.2/readme.txt"
+  },
+  {
+   "file": "register.pkg",
+   "size": 40136,
+   "role": "package",
+   "download": "unna/applications/database/HomeInventory1.2/register.pkg"
+  }
+ ],
+ "notPackages": []
+}

@@ -1,0 +1,52 @@
+{
+ "id": "applications-run1-1",
+ "docs": [
+  {
+   "file": "README.TXT",
+   "kind": "text",
+   "text": "R. U. N. Version 1.1The following list describes features that have been added or bugs removed since the previous version.\nOrgNewt•\tConnecting lines tended to remain locked in space or disappear when scrolling, bug fixed.\n•\tPrint, fax, and mail charts has been added(envelope button at the bottom of the screen).•\tMultiple charts now supported.\n•\tOccasional overlap of boxes bug fixed.\n•\tOverview now shows all boxes and changes when new chart is selected.\nBirthday Reminders•\tUnfiled names preferences have been added.\n•\tPuts preferences in correct PrefsSoup(RUNPrefsSoup:\nCVis).•\tSorts folder list correctly.\nExpense List•\tPrint with format “Expenses” would get a -200 error, bug fixed•\tAbout information box added.\n•\tPer diem editing for categories enabled.\n•\tPer diem total at bottom of expense item editing display.\n•\tCategory may now be changed after creation via popup category menu in item editing display.\n•\tImproved writing space on input fields.\nMiniFlashcards•\tPrinting card sets added.\n•\tBack side of card occasionally wouldn’t save, bug fixed.\n•\tAbout information box added\nShopping List•\tAdd item to any category, not just MISC.•\tAbout information box added.\n•\tProblem with overlap of List Total and List name when run on MP 110 resolved.\nHoliday Reminder•\tHoliday Reminder is a bonus utility that has been added.  It simply adds standard holidays to your calendar.\n•\tUS Government Holidays - Memorial day, Independence day, etc...•\tUS Standard Holidays - Groundhog Day, St. Valentine's Day, etc...•\tUS Misc Holidays - Pearl Harbor Day, Grandparents' Day, etc...•\tChristian Holidays - Easter, Ash Wednesday, etc...•\tJewish Holidays - Rosh Hashanah, Hanukah, etc...",
+   "chars": 1679
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "BirthdayReminders.pkg",
+   "size": 25132,
+   "role": "package",
+   "download": "unna/applications/RUN1.1/BirthdayReminders.pkg"
+  },
+  {
+   "file": "ExpenseList.pkg",
+   "size": 67660,
+   "role": "package",
+   "download": "unna/applications/RUN1.1/ExpenseList.pkg"
+  },
+  {
+   "file": "MiniFlashcards.pkg",
+   "size": 34632,
+   "role": "package",
+   "download": "unna/applications/RUN1.1/MiniFlashcards.pkg"
+  },
+  {
+   "file": "OrgNewt.pkg",
+   "size": 44468,
+   "role": "package",
+   "download": "unna/applications/RUN1.1/OrgNewt.pkg"
+  },
+  {
+   "file": "README.TXT",
+   "size": 1701,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/RUN1.1/README.TXT"
+  },
+  {
+   "file": "ShoppingList.pkg",
+   "size": 41204,
+   "role": "package",
+   "download": "unna/applications/RUN1.1/ShoppingList.pkg"
+  }
+ ],
+ "notPackages": []
+}

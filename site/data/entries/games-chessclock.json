@@ -1,0 +1,33 @@
+{
+ "id": "games-chessclock",
+ "docs": [
+  {
+   "file": "chessclock.sit/chessclock/Readme.txt",
+   "kind": "text",
+   "text": "Chess Clock 2.0\n\nA digital chess clock for the Newton.\n\nFreeware. All rights reserved by author. (c) 1994 Hardy Macia.\n\nWritten by Hardy Macia.\n\nComments can be sent to\n Internet: macia@sinbad.navsses.navy.mil\n NewtonMail: HardyMacia\n\n\nDirections: (I assume you know the basics of using a chess clock)\n-----------\n\n  [Moves] button - hide or show the move counters.\n\n  [Reset] button - set the timers back to the value of Set Clocks.\n\n  [Alert]/[No Alert] - will toggle displaying the times up dialog\n\n  <>Set Clock popup - set the time for the clock - you can only set the time\n  in seconds.\n\n  The big buttons will toggle back and forth between black and white.\n  [big black] button - hit to stop your clock and to start your opponents\n\tclock\n  [big white] button - if both buttons are white this means that everything\n\tis set to start the game. The black player should hit the nearest button.\n\n\nVersion History\n---------------\n\n3/15/94 - 2.0 - will work with many differently sized Newton screens.\n\t\t\t\tfixed how the clocks were running (no longer in idle\n\t\t\t\tloop if neither clock is running)\n\t\t\t\tthe buttons toggle back and forth.\n\n3/10/94 - 1.0 - a basic chess clock",
+   "chars": 1171
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "chessclock.sit",
+   "size": 6338,
+   "role": "archive",
+   "download": "unna/games/ChessClock/chessclock.sit"
+  },
+  {
+   "file": "chessclock.sit/chessclock/Readme.txt",
+   "size": 1208,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "chessclock.sit/chessclock/ChessClock.pkg",
+   "size": 12932,
+   "role": "package",
+   "download": "unpacked/3c1531757c78/ChessClock.pkg"
+  }
+ ],
+ "notPackages": []
+}

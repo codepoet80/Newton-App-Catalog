@@ -1,0 +1,1018 @@
+{
+ "id": "apple-development-nie1-x",
+ "docs": [
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Changes since B4 README",
+   "kind": "text",
+   "text": "NOTES:\n\nPlease be sure that you delete all previous NIE software (including the LinkController package for pre-B4 releases) before installing F1C4.\n\nAlso, remove the LinkSetups soup in the \"Storage\" folder in Extras, as the soup format has changed. Don't forget to print out the setup info, however, so you can easily recreate it using the F1C4 software.\n\n\nNIE 1.0 GM Release Notes (deltas from B4):\n\n• IP nsdu size was increased to the standard 576 bytes, to improve performance and to make sure that we can receive large DNS queries (via UDP).\n\n•  UDP PutFramedBytes/GetFramedBytes will now return error if you specify a buffer size larger than the maxumum UDP packet size (565 bytes), instead of just dropping the data.\n\n•  Fixed bug that caused InetTool failure (out of resources) when app did Open/Bind/Connect/Disconnect/Unbind repeatedly.\n\n•  ServiceID field in T_DISCONNECT event now filled out correctly.\n\n•  Internet Setup app works correctly in Landscape mode, and when changing between Portrait and Landscape modes.\n\n•  Internet Setup user interface changed to be more consistant with Newton model -- Data entry functions have been separated from application functions like routing, etc.\n\n•  More setup templates added to Internet Setup.  A \"(Blank Template)\" added as the way to create a setup from scratch.\n\n•  Help file updated in Internet Setup to match new UI.\n\n•  Fixed Internet Setup - can now use \"done\" to erase lines in login script.\n\n• Fixed some incorrect values in the \"inet errors\" file.\n\n• Fixed bug in DNS code that would cause DNS to fail if a second query was posted before the previous one had totally cleaned up.\n\n• Changed connection slip to update the InetWorksite info more reliably.\n\n• Calling InetOpenConnectionSlip with no link setups caused MessagePad to hang -- this has been fixed.\n\n• NetTest status dialog now displays correct IP address message.\n\n\nSidenote on Worksites in Owner Info:\n\nThere appears to be some bad side effects associated with worksites containing information created with software no longer on your MessagePad. On many newer units, the \"hideE\" package hides the eWorld stationary in Owner Info. If you had previously created a worksite with eWorld information, you may run into problems when you open your Worksite (something you may do to add the Internet Info needed by NIE).\n\nThe are two easy workaround. One is to delete the offending Worksite and recreate it. This definitely fixes the problem by removing the old worksite information.\n\nAlternatively, you may choose to remove the \"hideE\" package from the \"Extensions\" folder in Extras. This fixes the problem by instantiating the stationary needed by the Worksite to display eWorld-related configuration. Please realize, however, that uninstalling the \"hideE\" package will make the eWorld transport visible in your Routing button and In/Out Box. This is cosmetic; simply ignore the eWorld features.",
+   "chars": 2915
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Setup Picker/ NIESetupPicker Read Me",
+   "kind": "text",
+   "text": "Buttons:\n\n[<- // ->]\nDo a hard close.\n\n[Grab]\nMake the currently selected ISP the default setup then establish a connection.\n\n[Release]\nRelease the current connection.\n\n[checkmark]\nMake the currently selected ISP the default setup then close NIE Setup Picker.\n\n[X]\nClose NIE Setup Picker without doing anything.\n\n\nOther views are pretty self-explanatory :)\n\nAs always, send comments/gripes/flames/etc to me hamdy@newton.apple.com\n\nThanks.\n\n=Alex",
+   "chars": 445
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Setup Picker App/ ReadMe-InternetSetupPicker.pdf",
+   "kind": "pdf",
+   "text": "",
+   "download": "unpacked/879979554cb6/ ReadMe-InternetSetupPicker.pdf",
+   "chars": 743,
+   "preview": "Internet Setup Picker\nThis is a simple Newton app that you can use to select an Internet setup and designate\nit as your default ISP. It also allows you to establish a link to an ISP.\n\nTap here to pick\nan ISP setup.\n\n“Hard Close”\nTap here to\nterminate a phone\nconnection.\n\nTap here to set the\ncurrent ISP setup\nas the default.\n\nTap here to establish a link to an ISP\nselected in the Setup picker. This\nbutton turns to \"Release\" once a link\nis established.\n\nTap here to\nrelease the link.\n\nKnown Problems:\n• If you close Internet Setup Picker immediately after tapping the “Release” button\nor do the har"
+  },
+  {
+   "file": "NIE10.ZIP/INSTALL.BAT",
+   "kind": "text",
+   "text": "@echo off\nset destfolder=NIE10\nset productname=\"Newton Internet Enabler 1.0\"\n\nren data. data.exe\nren ask. ask.exe\ndata.exe -cm license.txt\nask \"I agree with the terms of the software license agreement (Y or N) and hit Enter?\" y Y\nif errorlevel 1 goto done\ndata.exe -d C:\\%destfolder%\ndel C:\\%destfolder%\\License.txt\n\necho.\necho.\necho A directory named %destfolder% has been added to the root of your C: drive.\necho You should delete INSTALL.BAT.  Save %destfolder%.EXE\necho for future installs of %productname%.\necho.\necho.\nask \"Press Enter to continue.\"\n\ndel data.exe\ndel ask.exe\ngoto end\n\n:done\nren data.exe data.\nren ask.exe ask.\n\n:end",
+   "chars": 638
+  },
+  {
+   "file": "NIEGOODS.ZIP/INSTALL.BAT",
+   "kind": "text",
+   "text": "@echo off\nset destfolder=NIEGOODS\nset productname=\"Newton Internet Enabler 1.0 Developer Goodies\"\n\nren data. data.exe\nren ask. ask.exe\ndata.exe -cm license.txt\nask \"I agree with the terms of the software license agreement (Y or N) and hit Enter?\" y Y\nif errorlevel 1 goto done\ndata.exe -d C:\\%destfolder%\ndel C:\\%destfolder%\\License.txt\n\necho.\necho.\necho A directory named %destfolder% has been added to the root of your C: drive.\necho You should delete INSTALL.BAT.  Save %destfolder%.EXE\necho for future installs of %productname%.\necho.\necho.\nask \"Press Enter to continue.\"\n\ndel data.exe\ndel ask.exe\ngoto end\n\n:done\nren data.exe data.\nren ask.exe ask.\n\n:end",
+   "chars": 659
+  },
+  {
+   "file": "Newton_Internet_Enabler.sea.hqx/Newton Internet Enabler 1.0/For Developers & Users/NIE User's Guide.word",
+   "kind": "word",
+   "text": "",
+   "chars": 56663,
+   "textDownload": "unpacked/c6259bd53f16/NIE User_s Guide.txt",
+   "textSize": 70974,
+   "preview": "NIE Setup\n\nContents\nIntroduction\nRequirements\nYour ISP Account\nConfiguring an Internet Setup\n\tInstalling the NIE Packages\n\tModem Setup\n\tInternet Setup\n\tAdding a Setup to a Worksite\n\tOverriding the Internet Setup\n\tSending an Internet Setup to Another Newton\nDisconnecting the Phone Line\n\tDisconnect After a Delay\n\tDisconnect Immediately\nTroubleshooting\n\n\nIntroduction\nThis guide provides step-by-step instructions for configuring Newton Internet Enabler (NIE), which allows you to use third-party applications to access the Internet using a Newton MessagePad. You should be familiar with basic Newton "
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Include Files/Inet Constants",
+   "kind": "text",
+   "text": "// Copyright (c) 1994-1996 Apple Computer, Inc.  All rights reserved.\n\n\n// Transport service type constants\n\nconstant kTCP :=\t1;\nconstant kUDP :=\t2;\n\n\n// Utility functions for Internet applications\n\nDefConst(\t'kNumToHostAddr,\n\t\t\t\tfunc(address)\t\t\t\t// Convert a 4 byte array to a \"w.x.y.z\" string\n\t\t\t\tbegin\n\t\t\t\t\tif IsArray(address)\n\t\t\t\t\tand Length(address) = 4 then\n\t\t\t\t\t\tNumberStr(address[0]) & \".\" & NumberStr(address[1]) & \".\" & NumberStr(address[2]) & \".\" & NumberStr(address[3])\n\t\t\t\t\telse\n\t\t\t\t\t\t\"\";\n\t\t\t\tend\t);\n\n\nDefConst(\t'kHostAddrToNum,\n\t\t\t\tfunc(addressStr)\t\t\t// Convert a \"w.x.y.z\" string to a 4 byte address array\n\t\t\t\tbegin\n\t\t\t\t\tlocal result := [0, 0, 0, 0];\n\t\t\t\t\tif IsString(addressStr) then\n\t\t\t\t\t\tbegin\n\t\t\t\t\t\t\tlocal token, closure := StrTokenize(TrimString(Clone(addressStr)), $.);\n\t\t\t\t\t\t\tfor i:=0 to 3 do\n\t\t\t\t\t\t\t\tif token := call closure with () then\n\t\t\t\t\t\t\t\t\tif token := StringToNumber(token) then\n\t\t\t\t\t\t\t\t\t\tresult[i] := Min(Max(RintToL(NearbyInt(token)), 0), 255);\n\t\t\t\t\t\tend;\n\t\t\t\t\tresult;\n\t\t\t\tend\t);\n\n\nDefConst(\t'kIsIPAddr,\n\t\t\t\tfunc(addressStr)\t\t\t// Return True if addressStr is an IP address string of the form \"w.x.y.z\" (as opposed to a domain name string)\n\t\t\t\tbegin\n\t\t\t\t\tIsString(addressStr) and\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t// return True if addressStr is a string\n\t\t\t\t\tStrLen(StringFilter(addressStr, \"0123456789.\", 'rejectAll)) = 0\t\t// and contains only chars 0-9 and period\n\t\t\t\t\tand StrReplace(Clone(addressStr), \".\", \".\", nil) = 3\t\t\t\t\t\t\t// and contains three periods\n\t\t\t\t\tand StrExactCompare(\taddressStr,\t\t\t\t\t\t\t\t\t\t\t\t\t// and converting it to and from array format gives the same address string\n\t\t\t\t\t\t\t\t\t\t\t\t\t\tcall kNumToHostAddr with (call kHostAddrToNum with (addressStr))) = 0;\n\t\t\t\tend\t);\n\n\nDefConst(\t'kGetEndpointConfigOptions,\n\t\t\t\tfunc(linkID, protocol)\t\t// protocol:  1 = TCP, 2 = UDP\n\t\t\t\tbegin\n\t\t\t\t\t[\n\t\t\t\t\t\t{\tlabel:\t\t\"inet\",\n\t\t\t\t\t\t\ttype:\t\t'service,\n\t\t\t\t\t\t\topCode:\t\topSetRequired,\n\t\t\t\t\t\t\tresult:\t\tnil,\t},\n\n\t\t\t\t\t\t{\tlabel:\t\t\"ilid\",\t\t\t// set the link id\n\t\t\t\t\t\t\ttype:\t\t'option,\n\t\t\t\t\t\t\topCode:\t\topSetRequired,\n\t\t\t\t\t\t\tresult:\t\tnil,\n\t\t\t\t\t\t\tform:\t\t'template,\n\t\t\t\t\t\t\tdata:\t\t{\n\t\t\t\t\t\t\t\targlist:\t\t[\n\t\t\t\t\t\t\t\t\tlinkID,\t],\n\t\t\t\t\t\t\t\ttypelist:\t[\t'struct,\n\t\t\t\t\t\t\t\t\t'ulong,\t],\t},\t},\n\n\t\t\t\t\t\t{\tlabel:\t\t\"itsv\",\t\t\t// set the transport protocol (TCP or UDP)\n\t\t\t\t\t\t\ttype:\t\t'option,\n\t\t\t\t\t\t\topCode:\t\topSetRequired,\n\t\t\t\t\t\t\tresult:\t\tnil,\n\t\t\t\t\t\t\tform:\t\t'template,\n\t\t\t\t\t\t\tdata:\t\t{\n\t\t\t\t\t\t\t\targlist:\t\t[\n\t\t\t\t\t\t\t\t\tprotocol,\t],\n\t\t\t\t\t\t\t\ttypelist:\t[\t'struct,\n\t\t\t\t\t\t\t\t\t'ulong,\t],\t},\t},\n\t\t\t\t\t];\n\t\t\t\tend\t);\n\n\nDefConst(\t'kUDPReceiveOptions,\n\t\t\t\t[\n\t\t\t\t\t{\tlabel:\t\t\"iuds\",\t\t\t\t// get the UDP destination socket\n\t\t\t\t\t\ttype:\t\t'option,\n\t\t\t\t\t\topCode:\t\topGetCurrent,\n\t\t\t\t\t\tresult:\t\tnil,\n\t\t\t\t\t\tform:\t\t'template,\n\t\t\t\t\t\tdata:\t\t{\n\t\t\t\t\t\t\targlist:\t\t[\n\t\t\t\t\t\t\t\t[0, 0, 0, 0],\t\t\t\t// IP address\n\t\t\t\t\t\t\t\t0,\t\t],\t\t\t\t\t\t// destination port number\n\t\t\t\t\t\t\ttypelist:\t[\t'struct,\n\t\t\t\t\t\t\t\t['array, 'byte, 4],\n\t\t\t\t\t\t\t\t'short,\t],\t},\t},\n\n\t\t\t\t\t{\tlabel:\t\t\"iuss\",\t\t\t\t// get the UDP source socket\n\t\t\t\t\t\ttype:\t\t'option,\n\t\t\t\t\t\topCode:\t\topGetCurrent,\n\t\t\t\t\t\tresult:\t\tnil,\n\t\t\t\t\t\tform:\t\t'template,\n\t\t\t\t\t\tdata:\t\t{\n\t\t\t\t\t\t\targlist:\t\t[\n\t\t\t\t\t\t\t\t[0, 0, 0, 0],\t\t\t\t// IP address\n\t\t\t\t\t\t\t\t0,\t\t],\t\t\t\t\t\t// destination port number\n\t\t\t\t\t\t\ttypelist:\t[\t'struct,\n\t\t\t\t\t\t\t\t['array, 'byte, 4],\n\t\t\t\t\t\t\t\t'short,\t],\t},\t},\n\t\t\t\t]\t);\n\n\nDefConst(\t'kINetBindOptions,\n\t\t\t\tfunc(localPort, useDefaultPort)\n\t\t\t\t[\n\t\t\t\t\t{\tlabel:\t\t\"ilpt\",\t\t\t\t// set the local port\n\t\t\t\t\t\ttype:\t\t'option,\n\t\t\t\t\t\topCode:\t\topSetRequired,\n\t\t\t\t\t\tresult:\t\tnil,\n\t\t\t\t\t\tform:\t\t'template,\n\t\t\t\t\t\tdata:\t\t{\n\t\t\t\t\t\t\targlist:\t\t[\n\t\t\t\t\t\t\t\tlocalPort,\t\t\t\t\t// local port number\n\t\t\t\t\t\t\t\tuseDefaultPort,\t],\t\t// use default port\n\t\t\t\t\t\t\ttypelist:\t[\t'struct,\n\t\t\t\t\t\t\t\t'short,\n\t\t\t\t\t\t\t\t'boolean,\t],\t},\t},\n\t\t\t\t]\t);\n\n\nDefConst(\t'kTCPConnectOptions,\n\t\t\t\tfunc(remoteAddr, remotePort) begin\n\t\t\t\t[\n\t\t\t\t\t{\tlabel:\t\t\"itrs\",\t\t\t\t// set the TCP remote socket\n\t\t\t\t\t\ttype:\t\t'option,\n\t\t\t\t\t\topCode:\t\topSetRequired,\n\t\t\t\t\t\tresult:\t\tnil,\n\t\t\t\t\t\tform:\t\t'template,\n\t\t\t\t\t\tdata:\t\t{\n\t\t\t\t\t\t\targlist:\t\t[\n\t\t\t\t\t\t\t\tremoteAddr,\n\t\t\t\t\t\t\t\tremotePort,\t],\t\t\t// remote port number\n\t\t\t\t\t\t\ttypelist:\t[\t'struct,\n\t\t\t\t\t\t\t\t['array, 'byte, 4],\n\t\t\t\t\t\t\t\t'short,\t],\t},\t},\n\t\t\t\t]\t);\n\n\nDefConst(\t'kTCPListenOptions,\n\t\t\t\t[\n\t\t\t\t\t{\tlabel:\t\t\"itrs\",\t\t\t\t// get the TCP remote socket\n\t\t\t\t\t\ttype:\t\t'option,\n\t\t\t\t\t\topCode:\t\topGetCurrent,\n\t\t\t\t\t\tresult:\t\tnil,\n\t\t\t\t\t\tform:\t\t'template,\n\t\t\t\t\t\tdata:\t\t{\n\t\t\t\t\t\t\targlist:\t\t[\n\t\t\t\t\t\t\t\t[0, 0, 0, 0],\t\t\t\t// IP address\n\t\t\t\t\t\t\t\t0,\t\t],\t\t\t\t\t\t// destination port number\n\t\t\t\t\t\t\ttypelist:\t[\t'struct,\n\t\t\t\t\t\t\t\t['array, 'byte, 4],\n\t\t\t\t\t\t\t\t'short,\t],\t},\t},\n\t\t\t\t]\t);\n\n\nDefConst(\t'kGetIPAddressesOptions,\n\t\t\t\t[\n\t\t\t\t\t{\tlabel:\t\t\"iprf\",\n\t\t\t\t\t\ttype:\t\t'option,\n\t\t\t\t\t\topCode:\t\topGetCurrent,\n\t\t\t\t\t\tresult:\t\tnil,\n\t\t\t\t\t\tform:\t\t'template,\n\t\t\t\t\t\tdata:\t\t{\n\t\t\t\t\t\t\targlist:\t\t[\n\t\t\t\t\t\t\t\t[0, 0, 0, 0],\n\t\t\t\t\t\t\t\t[0, 0, 0, 0],\t],\n\t\t\t\t\t\t\ttypelist:\t[\t'struct,\n\t\t\t\t\t\t\t\t['array, 'byte, 4],\n\t\t\t\t\t\t\t\t['array, 'byte, 4],\t],\t},\t}\n\t\t\t\t]\t);\n\n\nDefConst(\t'kUDPPutBytesOptions,\n\t\t\t\tfunc(addr, port)\n\t\t\t\t[\n\t\t\t\t\t{\tlabel:\t\t\"iuds\",\t\t\t\t// set the UDP destination socket\n\t\t\t\t\t\ttype:\t\t'option,\n\t\t\t\t\t\topCode:\t\topSetRequired,\n\t\t\t\t\t\tresult:\t\tnil,\n\t\t\t\t\t\tform:\t\t'template,\n\t\t\t\t\t\tdata:\t\t{\n\t\t\t\t\t\t\targlist:\t\t[\n\t\t\t\t\t\t\t\taddr,\n\t\t\t\t\t\t\t\tport,\t],\t\t\t\t\t\t// remote port number\n\t\t\t\t\t\t\ttypelist:\t[\t'struct,\n\t\t\t\t\t\t\t\t['array, 'byte, 4],\n\t\t\t\t\t\t\t\t'short,\t],\t},\t}\n\t\t\t\t]\t);",
+   "chars": 5211
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Include Files/Inet Errors",
+   "kind": "text",
+   "text": "// Copyright (c) 1994-1996 Apple Computer, Inc.  All rights reserved.\n\n\nDefConst(\t'kGetInetErrorStr,\n\t\t\t\tfunc(error)\t\t\t\t// Returns a string for a given error\n\t\t\t\tbegin\t\t\t\t\t\t\t// This routine is NIE 1.0 compatable, though NIE 1.1 English error strings are now used\n\t\t\t\t\tlocal errStr;\n\n\t\t\t\t\t// NIE 1.1 and later\n\t\t\t\t\tif GetGlobalFn('InetGetErrorString) then\n\t\t\t\t\t\terrStr := InetGetErrorString(error);\n\n\t\t\t\t\t// NIE 1.0 compatibility\n\t\t\t\t\telse if not errStr := TableLookup(\t'[\t-60501,\t\t\"No link setup is defined\",\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t-60504,\t\t\"Internet Link disconnected\",\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t-60505,\t\t\"Internet connection failed\",\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t-60057,\t\t\"Connection failure.  The connection to the network may have dropped.  Try reconnecting to the network.\",\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t-60015,\t\t\"Problem connecting. Can't establish a link. PPP Negotiation failed.\",\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t-60797,\t\t\"The host name you requested wasn't located  -- it could be invalid or may not exist. Check/adjust the host name and try again.\",\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t-60814,\t\t\"No response from your current DNS server. The server could be broken. Check your connection and DNS server settings.\",\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t0,\t\t\t\t\tnil,\t// 0-nil pair signals the end of the lookup table\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t], error) then\n\t\t\t\t\t\t\tif not errStr := TableLookup(ROM_ErrorTable, error) then\n\t\t\t\t\t\t\t\terrStr := \"Internet Error \" & NumberStr(error);\n\n\t\t\t\t\terrStr;\n\t\t\t\tend\t);\n\n\nDefConst(\t'kGetExceptionError,\n\t\t\t\tfunc(exception)\t\t\t\t// Return the error number extracted from an exception frame\n\t\t\t\tbegin\n\t\t\t\t\t// NIE 1.1 and later\n\t\t\t\t\tif GetGlobalFn('InetGetExceptionError) then\n\t\t\t\t\t\tInetGetExceptionError(exception)\n\n\t\t\t\t\t// NIE 1.0 compatibility\n\t\t\t\t\telse if IsNumber(exception) then\n\t\t\t\t\t\texception\n\t\t\t\t\telse if IsFrame(exception)\n\t\t\t\t\t\tthen if HasSlot(exception, 'error) then\n\t\t\t\t\t\t\texception.error\n\t\t\t\t\t\telse if IsNumber(exception.data) then\n\t\t\t\t\t\t\texception.data\n\t\t\t\t\t\telse if IsFrame(exception.data) and HasSlot(exception.data, 'errorCode) then\n\t\t\t\t\t\t\texception.data.errorCode\n\t\t\t\t\t\telse\n\t\t\t\t\t\t\t-1\t\t// unknown exception\n\t\t\t\t\telse\n\t\t\t\t\t\t-1;\t\t// invalid exception parameter data type\n\t\t\t\tend\t);",
+   "chars": 2146
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/ISP Templates NTK Project/templates",
+   "kind": "text",
+   "text": "// Copyright (c) 1996 Apple Computer, Inc.  All rights reserved.\n//\n// This file defines an autopackage that can add link templates to the newton\n// Internet setup application. A template can define any standard slot from the\n// link Setups soup entry.\n\n// The order the templates are defined in does not matter since the setups will be\n// displayed alphabetically by title.  Each template must have a unique symbol to\n// define it.\n\n// Any slots not defined in a template will not be modified when the template is\n// selected.\n\n// The available slot names and default values are as follows\n/*\n\tsetupName: \"Untitled Setup\",\n\tphysicalLayer: 'modem,\n    linkLayer: 'PPP,\n    localAddress: [0,0,0,0],\n    localAddressFixed: nil,\n    gatewayAddress: [0,0,0,0],\n  \tgatewayAddressFixed: nil,\n    phoneNumber: \"\",\n \tuserName:  \"\",\n \tpassWord:  \"\",\n    dnsServerAddress: [0,0,0,0],\n    defaultDomain: \".\",\n    loginInfo: {\tinterpreterSymbol: 'Default,\n\t\t\t\t\tloginScriptTimeout: 60,\n        \t\t\tloginInstructions: [],\n        \t\t},\n*/\n\n\nDefConst('kLinkTemplates,{\n\tIlluminati: {\n\t\tsetupName: \"Illuminati\",\n\t\tphoneNumber: \"(512) 448-8988\",\n\t\tgatewayAddress: [0,0,0,0],\n\t\tdnsServerAddress: [199,170,88,29],\n\t\tuserName:  \"<EnterNameHere>\",\n\t\tpassWord:  \"bogusPassword\",\n\t\tdefaultDomain: \"io.com\",\n\t\tloginInfo: {\n\t\t\tinterpreterSymbol: 'default,\n\t\t\tloginScriptTimeout: 60,\n\t\t\tloginInstructions: [\n\t\t\t{ type: 'send, data: \"\\d\\d\" },\n\t\t\t{ type: 'sendCR },\n\t\t\t{ type: 'waitFor, data: \"name:\" },\n\t\t\t{ type: 'userName },\n\t\t\t{ type: 'sendCR },\n\t\t\t{ type: 'waitFor, data: \"word\" },\n\t\t\t{ type: 'password },\n\t\t\t{ type: 'sendCR },\n\t\t\t{ type: 'waitFor, data: \":\" },\n\t\t\t{ type: 'send, data: \"PPP\" },\n\t\t\t{ type: 'sendCR },\n\t\t\t{ type: 'send, data: \"\\d\\d\" },\n\t\t\t{ type: 'sendCR },\n\t\t\t],\n\t\t},\n\t},\n\tSprynet: {\n\t\tsetupName: \"Sprynet\",\n\t\tphoneNumber: \"(408) 980-1044\",\n\t\tlocalAddress: [0,0,0,0],\n\t\tgatewayAddress: [0,0,0,0],\n\t\tdnsServerAddress: [149,174,211,5],\n\t\tuserName:  \"<EnterNameHere>\",\n\t\tpassWord:  \"bogusPassword\",\n\t\tdefaultDomain: \".\",\n\t\tloginInfo: {\n\t\t\tinterpreterSymbol: 'default,\n\t\t\tloginScriptTimeout: 60,\n\t\t\tloginInstructions: [\n\t\t\t{ type: 'sendCR },\n\t\t\t{ type: 'sendCR },\n\t\t\t{ type: 'sendCR },\n\t\t\t{ type: 'waitFor, data: \"ame:\" },\n\t\t\t{ type: 'send, data: \"CIS\" },\n\t\t\t{ type: 'sendCR },\n\t\t\t{ type: 'waitFor, data: \"ID\" },\n\t\t\t{ type: 'userName },\n\t\t\t{ type: 'send, data: \"/GO:PPPCONCEC\" },\n\t\t\t{ type: 'sendCR },\n\t\t\t{ type: 'waitFor, data: \"word:\" },\n\t\t\t{ type: 'password },\n\t\t\t{ type: 'sendCR },\n\t\t\t],\n\t\t},\n\t},\n\tIterservSprintlink: {\n\t\tsetupName: \"Iterserv/Sprintlink\",\n\t\tphoneNumber: \"(800) 240-6689\",\n\t\tlocalAddress: [0,0,0,0],\n\t\tgatewayAddress: [0,0,0,0],\n\t\tdnsServerAddress: [158,252,0,12],\n\t\tuserName:  \"<EnterNameHere>\",\n\t\tpassWord:  \"bogusPassword\",\n\t\tdefaultDomain: \".\",\n\t\tloginInfo: {\n\t\t\tinterpreterSymbol: 'default,\n\t\t\tloginScriptTimeout: 60,\n\t\t\tloginInstructions: [\n\t\t\t{ type: 'sendCR },\n\t\t\t{ type: 'waitFor, data: \"name:\" },\n\t\t\t{ type: 'userName },\n\t\t\t{ type: 'sendCR },\n\t\t\t{ type: 'waitFor, data: \"word:\" },\n\t\t\t{ type: 'password },\n\t\t\t{ type: 'sendCR },\n\t\t\t{ type: 'waitFor, data: \"LINK:\" },\n\t\t\t],\n\t\t},\n\t},\n});\n\nDefConst('kRegLinkTemplate, func(symbol,template) begin\n\tif not GlobalVarExists('linkTemplateRegistry) then\n\t\tDefGlobalVar('linkTemplateRegistry,{});\n\tlinkTemplateRegistry.(ensureInternal(symbol)) := template;\nend);\n\nDefConst('kUnRegLinkTemplate, func(symbol) begin\n\tif GlobalVarExists('linkTemplateRegistry) then\n\t\tremoveSlot(linkTemplateRegistry,symbol);\nend);\n\n\nInstallScript := func(partFrame, removeFrame)\nbegin\n\tremoveFrame.symbols := [];\n\tforeach sym, template in kLinkTemplates do begin\n\t\tcall kRegLinkTemplate with (sym,template);\n\t\taddArraySlot(removeFrame.symbols,sym);\n\tend;\nend;\n\n\nRemoveScript := func(removeFrame)\nbegin\n\tforeach sym in removeFrame.symbols do\n\t\tcall kUnRegLinkTemplate with (sym);\nend;",
+   "chars": 3817
+  },
+  {
+   "file": "Newton_Internet_Enabler.sea.hqx/Newton Internet Enabler 1.0/For Developers Only/Include files/Inet errors",
+   "kind": "text",
+   "text": "//Errors for the newton Internet package\n// Copyright 1995, 1996 Apple Computer, Inc.\n// Alpha release, January 18, 1996\n\n// InetTool Errors\n\nconstant  kInetToolErrBindFailed\t\t\t\t:= -60001;\nconstant  kInetToolErrIPBindFailed\t\t\t\t:= -60002;\nconstant  kInetToolErrPushModule\t\t\t\t:= -60004;\nconstant  kInetToolErrIlink\t\t\t\t\t\t:= -60005;\nconstant  kInetToolErrNetActivateReq\t\t\t:= -60006;\nconstant  kInetToolErrTCPBind\t\t\t\t\t:= -60007;\nconstant  kInetToolErrGetRequest\t\t\t\t:= -60008;\nconstant  kInetToolErrPutRequest\t\t\t\t:= -60009;\nconstant  kInetToolErrConnect\t\t\t\t\t:= -60010;\nconstant  kInetToolErrDlAttach\t\t\t\t\t:= -60011;\nconstant  kInetToolErrBind\t\t\t\t\t\t:= -60012;\nconstant  kInetToolErrOpenLink\t\t\t\t\t:= -60013;\nconstant  kInetToolErrUnlink\t\t\t\t\t\t:= -60014;\nconstant  kInetToolErrOutOfPhase\t\t\t\t:= -60015;\nconstant  kInetToolErrAddRoute\t\t\t\t\t:= -60016;\nconstant  kInetToolErrListen\t\t\t\t\t\t:= -60017;\nconstant  kInetToolErrLinkNotOpened\t\t\t:= -60018;\nconstant  kInetToolErrDriverNotOpened\t\t\t:= -60019;\nconstant  kInetToolErrStreamNotOpened\t\t\t:= -60020;\nconstant  kInetToolErrBindReqFailed\t\t\t:= -60021;\nconstant  kInetToolErrConnResReqFailed\t\t:= -60022;\nconstant  kInetToolErrUnexpectedMgmntEvent\t:= -60058;\n\n// Following errors are mapped to the errors reported from the top of the\n// stack and are reported to the glue code and in some cases to the client\n\nconstant  kInetToolErrMemAlloc\t\t\t\t\t\t\t\t:= -60023;\nconstant  kInetToolErrMsgType\t\t\t\t\t\t\t\t:= -60024;\nconstant  kInetToolErrNoDevice\t\t\t\t\t\t\t\t:= -60025;\nconstant  kInetToolErrllegalOpenOnStream\t\t\t\t\t:= -60026;\nconstant  kInetToolErrReqInInvalidState\t\t\t\t\t:= -60027;\nconstant  kInetToolErrPrimitiveTooSmall\t\t\t\t\t:= -60028;\nconstant  kInetToolErrPrimitiveOutOfRange\t\t\t\t:= -60029;\nconstant  kInetToolErrPrimitiveOnInvalidStr\t\t\t\t:= -60030;\nconstant  kInetToolErrMessageTooLong\t\t\t\t\t\t:= -60031;\nconstant  kInetToolErrNetworkAlreadyActive\t\t\t\t:= -60032;\nconstant  kInetToolErrNetworkNumberInvalid\t\t\t\t:= -60033;\nconstant  kInetToolErrUnsupportedIoctl\t\t\t\t\t:= -60034;\nconstant  kInetToolErrStreamAlreadyAttached\t\t\t\t:= -60035;\nconstant  kInetToolErrUnknownMuxIndex\t\t\t\t\t\t:= -60036;\nconstant  kInetToolErrNetworkIsInactive\t\t\t\t\t:= -60037;\nconstant  kInetToolErrBogusConnection\t\t\t\t\t\t:= -60038;\nconstant  kInetToolErrInvalidBillingMode\t\t\t\t\t:= -60039;\nconstant  kInetToolErrNoTrigSelectedInAlarm\t\t\t\t:= -60040;\nconstant  kInetToolErrInvalidTrigSize\t\t\t\t\t\t:= -60041;\nconstant  kInetToolErrInvalidConnectionRef\t\t\t\t:= -60042;\nconstant  kInetToolErrIlegalMdataInPrim\t\t\t\t\t:= -60043;\nconstant  kInetToolErrMissingMdataInPrim\t\t\t\t\t:= -60044;\nconstant  kInetToolErrInvalidSegmentedPrim\t\t\t\t:= -60045;\nconstant  kInetToolErrInvalidNPIVersion\t\t\t\t\t:= -60046;\nconstant  kInetToolErrInvalidAddress\t\t\t\t\t\t:= -60047;\nconstant  kInetToolErrOutOfTCPPortNumbers\t\t\t\t:= -60048;\nconstant  kInetToolErrSocketInUse\t\t\t\t\t\t\t:= -60049;\nconstant  kInetToolErrReservedPortNumber\t\t\t\t\t:= -60050;\nconstant  kInetToolErrExpDataNotSupported\t\t\t\t:= -60051;\n\n// TPI errors related to UDP\n\nconstant  kInetToolErrRedundentRequest\t\t\t\t\t:= -60052;\n\nconstant  kInetToolErrUnexpectedDLPrim\t\t\t\t\t:= -60053;\nconstant  kInetToolErrUnexpectedTPIPrim\t\t\t\t\t:= -60054;\nconstant  kInetToolErrUnexpectedNPIPrim\t\t\t\t\t:= -60055;\nconstant  kInetToolErrUnknownTPIErrorCode\t\t\t\t:= -60056;\n\n// Events to the client\n\nconstant  kInetErrStreamInoperative\t\t\t\t\t\t:= -60057;\n\n// Errors related to network status events on PPP's management stream\n\nconstant  kInetErrLinkActivationNotCofirmed\t\t\t\t:= -60059;\nconstant  kInetErrLinkDeactivationNotCofirmed\t\t\t:= -60060;\nconstant  kInetErrLinkTerminateAckNotReceived\t\t\t:= -60061;\nconstant  kInetErrNetworkDifferentFromTheReq\t\t\t:= -60062;\nconstant  kInetErrConnLossFromTerminateRequest \t\t:= -60063;\nconstant  kInetErrConnLossFromTerminateAck\t \t\t\t:= -60063;\nconstant  kInetErrConnLossFromConfigureRequest\t\t\t:= -60064;\nconstant  kInetErrConnLossFromConfigureReject\t\t\t:= -60065;\nconstant  kInetErrConnLossFromConfigureAck\t\t\t\t:= -60066;\nconstant  kInetErrConnLossFromConfigureNack\t\t\t\t:= -60067;\nconstant  kInetErrConnLossFromCodeReject\t\t\t\t\t:= -60068;\nconstant  kInetErrConnLossFromMaxSetUpAttempts\t\t\t:= -60069;\nconstant  kInetErrConnLossFromMandatoryFrameSize\t\t:= -60070;\nconstant  kInetErrConnLossFromMandatoryAuthRej\t\t\t:= -60071;\nconstant  kInetErrConnLossFromRemoteInitAuthFail\t\t:= -60072;\nconstant  kInetErrConnLossFromLocalInitAuthFail\t\t:= -60073;\nconstant  kInetErrConnLossFromLowerLinkFailure\t\t\t:= -60074;\nconstant  kInetErrConnLossUnspecifiedReason\t\t\t\t:= -60075;\nconstant  kInetErrConnLossFromMaxRemoteInitAuthFail\t:= -60076;\nconstant  kInetErrConnLossFromMaxLocalInitAuthFail\t:= -60077;\nconstant  kInetErrConnLossFromMngmntDeactivation\t\t:= -60078;\nconstant  kInetErrConnLossFromNoIpAddr\t\t\t\t\t:= -60079;\n\nconstant  kInetToolErrDataLinkLevel\t\t\t\t\t\t:= -60080;\nconstant  kInetToolErrSubsBind\t\t\t\t\t\t\t\t:= -60081;\nconstant  kInetToolErrNetDeActivateReq\t\t\t\t\t:= -60082;\nconstant  kInetToolErrNetworkLevel\t\t\t\t\t\t\t:= -60083;\n\n\n//Link Controller err range: -60500 to -60999\n\nconstant  kInetErrNoSuchLinkID\t\t\t\t:= -60501;\n//constant  kInetErrBadTargetServiceOpt \t\t:= -60502;\n//constant  kInetErrNoUnderlyingTool\t\t\t:=\t-60503;\nconstant  kInetErrLinkDisconnected\t\t\t\t:= -60504;\nconstant  kInetErrConnectLinkFailed \t\t:=\t-60505;\n\n\n//DNSTool err base is -60750 (to 60999)\n\nconstant\t kDNSErrNoAnswerFoundYet \t\t\t:=\t-60751; //no answer to a given question has yet been found\nconstant  kDNSErrInternalErr \t\t\t\t\t:=\t-60752; //some kind of internal DNS tool failure\nconstant  kDNSErrNameSyntaxErr\t\t\t\t:=\t-60791; //bad name in DNS request...\nconstant  kDNSErrNoNameServer\t\t\t\t\t:=\t-60794; //no name server defined with an opt\nconstant\t KDNSErrAuthNameErr\t\t\t\t\t:=\t-60795; //authoritative nonexistent domain error\nconstant  kDNSErrNoAnswerErr\t\t\t\t\t:=\t-60796; //no answers available for request..could be nonexistent domain\nconstant\t kDNSErrNonexistentDomain\t\t\t:=\t-60797; //the domain name give in the request does not exist\nconstant  kDNSErrOutOfMemory\t\t\t\t\t:=\t-60798; //DNS tool ran out of memory\nconstant  kDNSErrCouldNotContactServer\t\t:= -60800; //couldn't connect to the current DNS server\nconstant\t kDNSErrNoServersAvailable\t\t\t:= -60801; //couldn't connect to any of the DNS servers in our list\nconstant  kDNSErrNoResponseFromServer\t\t:=\t-60814; //no response from the current server\nconstant  kDNSErrNoResponseFromAnyServer \t:=\t-60815; //no response from any of the DNS servers we can query // 1355512\n\n\nDefConst('kInetErrorTableEnglish, [\n\tkInetErrNoSuchLinkID,\"No link setup is defined\",\n\tkInetErrLinkDisconnected,\"Internet Link disconnected\",\n\tkInetErrConnectLinkFailed,\"Internet connection failed\",\n\tkInetErrStreamInoperative,\"Remote host disconnected the link\",\n\tkInetToolErrOutOfPhase,\"PPP Negotiation failed\",\n\tkDNSErrNonexistentDomain,\"The domain name does not exist\",\n\tkDNSErrNoResponseFromServer,\"No response from the name server\",\n\t0,nil,\t// must leave this at the end !!\n\t]);\n\n// To localize the error table, you can locObj the whole array and not bother to define all those\n// symbols....\nDefConst('kInetErrorTable,Locobj(kInetErrorTableEnglish,'errorstrings));\n// This requires a localization frame be defined like this: SetLocalizationFrame({english: '{}});\n\n\n// returns a string for a given error\nDefConst('kGetInetErrorStr, func(error)\n\tbegin\n\t\tlocal errStr := TableLookup(kInetErrorTable, error);\n\t\tif not errStr then\n\t\t\terrStr := TableLookup(ROM_errortable, error);\n\t\tif not errStr then\n\t\t\terrStr := \"Internet Error \" & NumberStr(error);   // 1355042 1355899\n\t\terrStr;\n\tend);\n\n// extracts the error number from an exception\nDefConst('kGetExceptionError, func(exception)\n\tbegin\n\t\tlocal errorCode := 0;\n\n\t\tif HasSlot(exception, 'error) then\n\t\t\terrorCode := exception.error;\n\n\t\telse if classof(exception.data) = 'int then\n\t\t\terrorCode := exception.data\n\t\telse if IsFrame(exception.data) and HasSlot(exception.data, 'errorCode) then\n\t\t\terrorCode := exception.data.errorCode;\n\n\t\telse\n\t\t\t// unknown exception\n\t\t\terrorCode := -1;\n\t\treturn errorCode;\n\tend);",
+   "chars": 7912
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/Comms FSM-5/Comms FSM.text",
+   "kind": "text",
+   "text": "",
+   "chars": 52634,
+   "textDownload": "unpacked/f73a41e58ce3/Comms FSM.txt",
+   "textSize": 52638,
+   "preview": "// Text of project Comms FSM written on 12/6/96 at 4:00 PM\n// Beginning of file protoEvent\n\n// Before Script for \"_userproto000\"\n//\tNewton Developer Technical Support Sample Code\n//\tprotoEvent - An NTK Finite State Machine User Proto\n//\tby Jim Schram, Newton Developer Technical Support\n//\tCopyright ©1996 Apple Computer, Inc.  All rights reserved.\n//\n//\tYou may incorporate this sample code into your applications without\n//\trestriction.  This sample code has been provided \"AS IS\" and the\n//\tresponsibility for its operation is 100% yours.  You are not\n//\tpermitted to modify and redistribute the s"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/protoFSM-6/NTJ-FSM Article.word",
+   "kind": "word",
+   "text": "Finite State Machines. A model for Newton Communications.\n\nCommunications between the Newton and other devices  tends to be a complex task. Between managing the endpoint, and handling the interactions with the user there is a lot going on. Modeling the communications using a Finite State Machine provides a way of simplifying the task of designing a communications based application.\n\nWhat exactly is a Finite State Machine\nA Finite State Machine (FSM or simply state machine) is a collection of states, events, actions and transitions between states. Here we see an example of a simple FSM:\n\n\nThis FSM has four states (Start, State1, State2 and End) and responds to two different events (Event1 and Event2). The actions occur when moving from one state to the next. For example, if the FSM is in the Start state and Event1 occurs then Action1 will be performed as the FSM is moving to State1. It is often easier to draw a State Transition Diagram (like Figure 1) than it is to describe in words (and often code) what the actions are.\n\nGiven a State Transition Diagram it is easy to create a State Transition Table like the following:\nEvent\nCurrent State\nEvent1\nEvent2\nStart\n(Action1, State1)\n(Action3, State2)\nState1\n(Action2, End)\nState2\n(Action4, End)\n\nThe State Transition Table is the key to creating FSMs for Newton Communications. With a State Transition Table, NTK and protoFSM, building Finite State Machines is actually quite easy.\n\nprotoFSM\nProtoFSM, protoState and protoEvent are a set of user-prototypes that can be used to easily construct Finite State Machines. The state machine, the states and the events are laid out as if a view was being created. The state machine is the parent, with the states as children. Each state contains event children for each event that the state responds to. The event contains an action function and the symbol of the next state to transition to after the action has completed.\n\nThe state machine itself has a few additional slots. The vars slot is a frame that contains any additional variables that the actions may need to use. An endpoint is a good example of something to put into the vars frame because many of the action procedures will need to access the endpoint in a Communications based state machine. There are also slots that reflect the current state, the current event and the current action procedure.\n\n\nOnce a state machine is set up, using it is simply a matter of calling the doEvent method of the machine. DoEvent takes two parameters. The first is the symbol of the event, the second is an array of additional parameters for the action procedure. The action procedure is invoked in the context of the state machine, with the current state, event and additional parameters passed in. After the action procedure returns the state will be changed according to the nextState defined for the event.\n\nWhy use a state machine?\nMany Newton applications that perform communications have two main ‘tasks’ operating essentially in parallel.\n The main ‘tasks’ of a communications application are user-interface management (and in general the primary operation of the application) and communications management. An example of this separation is the Llama-Talk sample from Newton DTS. This application has user-interface elements to send various kinds of objects over an ADSP connection. The user-interface elements (buttons) queue up requests to send the objects and an idle-script actually performs the communications.\n\nA state-machine runs in a similar fashion. The user-interface elements will typically post events to the state machine based on what the user has requested. This includes things like initiating a connection, disconnecting, sending items, etc. etc. The response to the event (the action procedure) will perform the actual endpoint calls asynchronously with the completion scripts also posting events to indicate the success or failure of the action.\n\nAn Example of a state machine\nTo help illustrate all this, let’s have a look at a state machine for doing simple endpoint setup and tear down. The endpoint will establish a serial connection, send and receive simple items, and do a disconnect in response to a user action, or whenever an error occurs. First we need to draw a State Diagram to show the behavior of the endpoint state machine:\n\n\nThe next step is to construct a State Transition Table from this diagram. Again, for the sake of readability, the table is being presented more as an outline. This helps match the form the state machine will take in NTK.\n∑ Start State:\n∑ Instantiate Event:\n∑ NextState: Instantiated\n∑ Action: Create an endpoint frame in vars, call ep:Instantiate()\n∑ Instantiated State:\n∑ Bind Event:\n∑ NextState: Binding\n∑ Action: call ep:Bind asynchronously, the completionScript will post either Error, or BindComplete\n∑ Dispose Event:\n∑ NextState: Start\n∑ Action: call ep:Dispose() and throw away the endpoint frame.\n∑ Binding State:\n∑ BindComplete Event:\n∑ NextState: Bound\n∑ Action: none\n∑ Error Event:\n∑ NextState: Instantiated\n∑ Action: Post a Notify that an error occurred. Could also post a Dispose event from here!\n∑ Bound State:\n∑ Connect Event:\n∑ NextState: Connecting\n∑ Action: call ep:Connect asynchronously, the completionScript will post either Error or ConnectComplete\n∑ Unbind Event:\n∑ NextState: Unbinding\n∑ Action: call ep:Unbind asynchronously, the completionScript will post either Error or UnbindComplete\n∑ Connecting State:\n∑ ConnectComplete Event:\n∑ NextState: Connected\n∑ Action: Setup the inputSpec. The inputScript will post an InputArrived event, the completionScript will post an InputError event if an error occurs.\n∑ Error Event:\n∑ NextState: Bound\n∑ Action: Post a Notify that an error occurred. Could also post an Unbind event from here!\n∑ Connected State:\n∑ InputArrived Event:\n∑ NextState: Connected.\n∑ Action: Handle the input somehow.\n∑ Output Event:\n∑ NextState: OutputInProgress\n∑ Action: Call ep:Output asynchronously. The completionScript will post either an OutputComplete or an Error event.\n∑ Disconnect Event:\n∑ NextState: Disconnecting\n∑ Action: Call ep:Disconnect with the cancel option selected. The completionScript will post either Error or DisconnectComplete.\n∑ OutputInProgress State:\n∑ OutputComplete Event:\n∑ NextState:  Connected\n∑ Action: none\n∑ InputArrived Event:\n∑ NextState: OutputInProgress\n∑ Action: Handle the input somehow\n∑ Error event:\n∑ NextState: Disconnecting\n∑ Action: Post a Notify that an error occurred. Call ep:Disconnect with the cancel option selected. The completionScript will post either Error or DisconnectComplete.\n∑ Disconnecting State:\n∑ DisconnectComplete Event:\n∑ NextState: Bound\n∑ Action: none\n∑ Error Event:\n∑ NextState: Bound\n∑ Action: Post a Notify that an error occurred. Could also post an Unbind event from here!\n∑ Unbinding State:\n∑ UnbindComplete Event:\n∑ NextState: Instantiated\n∑ Action: none\n∑ Error Event:\n∑ NextState: Instantiated\n∑ Action: Post a Notify that an error occurred. Could also post a Dispose event from here!\n\nFrom this table it is easy to lay out the elements of the state machine in NTK. The final thing worth noting is that you can pass parameters to the action procedure along with the event. For example, the Output event could take an additional parameter: the item to be output. The error event could take an additional parameter: an exception frame, etc. In general it is best to make the actions as simple as reasonably possible, and to try to capture as much of the behavior in the states as possible.\n\nSummary\nFinite State Machines are a simple and elegant way to model the behavior of applications. Referring to a State Diagram it is easy to see if all contingencies have been handled. ProtoFSM provides a nice clean way to specify state machines for Newton applications. Communications protocols are often specified in terms of a state machine. Being able to easily transcribe a protocol definition into a finite state machine conveniently will help reduce the development time, and reduce the complexity of the resulting communications code.\n\nCommunications on the Newton platform is complex enough, using state machines is a clean way of reducing that complexity to a more manageable level. Because state machines lend themselves better to performing communications asynchronously, applications will gain a performance advantage by using state machines. Synchronous communications calls involve a fair amount of overhead.\n ProtoFSM is a Newton DTS Sample that should be available by press time. You can find ProtoFSM and the accompanying sample code on AppleLink and the Newton WWW Site. The next Newton Developer CD will also contain this sample\n The word ‘task’ should not be confused with the idea of any sort of multi-tasking. Though Newton 2.0 OS is a multi-tasking (or more properly multiprogramming ) operating system, this is not available to NewtonScript-based applications.\n\n\nÄˇˇˇˇ\nˇˇˇˇˇˇ\n\nˇ¸ˇ¸\n\"ÛÄÛÄ\nˇˇˇˇˇˇ\n1ˇˇˇˇ\n\tˇˇˇˇˇˇˇˇ\n\nˇÔˇ⁄\n\"ÛÄÛÄ\nˇˇˇˇˇˇ\nQˇ˛ˇ˛\n\tˇˇˇˇˇˇˇˇ\n\tHelvetica\nStart\n\nˇÔˇ⁄\nªªªªªª\n\nˇRˇ3\n\"ÛÄÛÄ\nˇˇˇˇˇˇ\nQˇ˛ˇ˛\n\tˇˇˇˇˇˇˇˇ\n\nˇRˇ3\nªªªªªª\n\nˇÔˇ3\n\"ÛÄÛÄ\nˇˇˇˇˇˇ\nQˇˇˇˇ\n\tˇˇˇˇˇˇˇˇ\nState1\n\nˇRˇ⁄\nˇˇˇˇˇˇ\n\tˇˇˇˇˇˇˇˇ\nState2\nEvent2\nEvent1\nEvent2\nEvent1\nAction2\nAction3\nAction4\nAction1\n\nˇ¸ˇ¸\n\"ÛÄÛÄ\n%Figure 1: Simple Finite State Machine\nDˇˇˇˇ\nˇˇˇˇˇˇ\nˇˇˇˇˇˇ\n\nˇˇˇˇ\n\tˇˇˇˇˇˇˇˇ\nˇˇˇˇˇˇ\n\tˇˇˇˇˇˇˇˇ\nˇˇˇˇˇˇ\n\tˇˇˇˇˇˇˇˇ\nˇˇˇˇˇˇ\n\tˇˇˇˇˇˇˇˇ\nˇˇˇˇˇˇ\n\tˇˇˇˇˇˇˇˇ\nˇˇˇˇˇˇ\n\tˇˇˇˇˇˇˇˇ\n\"ÛÄÛÄ\n\tHelvetica\nStart\nInstantiated\nBinding\n\tUnbinding\nBound\nˇˇˇˇˇˇ\n\nˇˇˇˇ\n\tˇˇˇˇˇˇˇˇ\n\"ÛÄÛÄ\n\nConnecting\nˇˇˇˇˇˇ\n\nˇˇˇˇ\n\tˇˇˇˇˇˇˇˇ\n\"ÛÄÛÄ\nDiscon-\nnecting\nˇˇˇˇˇˇ\n\nˇˇˇˇ\n\tˇˇˇˇˇˇˇˇ\n\"ÛÄÛÄ\n\tConnected\nˇˇˇˇˇˇ\n\nˇˇˇˇ\n\tˇˇˇˇˇˇˇˇ\n\"ÛÄÛÄ\nOutput\nProgress\nInstantiate\nDispose\nError\nUnbind\nComplete\nComplete\nUnbind\n\nDisconnect\nComplete\nConnect\nConnect\nComplete\n\nDisconnect\nInput\nArrived\nOutput\nOutput\nComplete\nError\nError\nInput\nArrived\nError\nError\nThe actions on each\ntransition have been\nleft off for the sake of\nbrevity.\nç\t∆\nS\nç\n¨\t∆\n\n¨\n¨\t∆\nS\t∆\t∆\n9\t∆\t∆\t∆\t∆\nr\t∆\t∆\t∆\t∆\t∆\t∆\t∆\t∆\t∆\t∆\n9\t∆\t∆\n≈˝˙˝Û\n˝˙˝Í˝Í˝Ê˝Í˝Í˝Í˝˙˝‡˝˙˝Ÿ\n÷˝÷˝÷˝÷˝÷˝÷˝÷˝÷˝÷˝÷˝÷˝÷˝÷˝÷˝÷˝÷˝÷˝÷˝÷\n˝˙˝˙˝˙˝˙˝˙˝˙˝˙˝˙˝˙˝˙˝˙˝˙˝˙˝˙˝˙˝˙˝˙˝˙˝˙˝˙˝˙˝˙˝˙˝˙˝˙˝˙˝˙˝˙˝˙˝˙˝˙˝˙˝˙˝˙˝˙˝˙˝˙˝˙˝˙˝˙˝˙˝˙˝˙˝\n?\n˙˜Ù˜\nÕûõïõèâõÙÓõÍÂÂÂ£ÂÂÂ£ÂÂÂ£ÂÂÂ£ÂÂÂ£ÂÂÂ£���–���õ�õè�õÓõèï���\n ¢˚ıÔÈ‰ﬁÈÔﬁÈÈ‰ﬁÈÈﬁÈÿ‰ﬁÈÔﬁÈÔ‰ﬁÈ“ﬁÈÿ‰ﬁÈÈﬁÈÔﬁÈÿ‰ﬁÈÈﬁÈÔﬁÈ“‰ﬁÈÈﬁÈÿ‰ﬁÈÈﬁÈÿÕ»¬ªµ\n#Ò˙ÙÔÔÍÙ\nˇˇˇˇˇˇˇˇˇ\ncaption\nˇˇˇˇˇˇˇˇˇ\nˇˇˇˇˇˇˇˇˇ\nV&p&r*X*ä*ë*ù*Õ*◊2\n2c2d2e2f2g2h2j2á9Ÿ9€:~:£:Ú;œ<\n<s<t<Ä<˙>mR˜\n(ˇ·ˇ‚\n-:LaserWriter 8\nPalatino\nTimes\nCourier\nSymbol\nN9Finite State Machines. A model for Newton Communications.\nBruce Thompson",
+   "chars": 10475
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/Sample ISP Templates/Sample ISP Templates.text",
+   "kind": "text",
+   "text": "// Text of project Sample ISP Templates written on 12/12/96 at 6:05 PM\n// Beginning of text file Sample ISP Templates.f\n// Copyright (c) 1996 Apple Computer, Inc.  All rights reserved.\n//\n// This file defines an autopackage that can add link templates to the newton\n// Internet setup application. A template can define any standard slot in a\n// link setups soup entry.\n//\n// The order in which templates are defined does not matter because the setups\n// will be displayed alphabetically by setupName.  Each template must have a unique\n// symbol to define it.\n//\n// Slots not defined in a template will not be modified when the template is selected.\n//\n// The available slot names and default values are as follows:\n/*\n{\tsetupName:\t\t\t\t\t\"Untitled Setup\",\n\tphysicalLayer:\t\t\t\t'modem,\n    linkLayer:\t\t\t\t\t\t'PPP,\n    localAddress:\t\t\t\t[0, 0, 0, 0],\n    localAddressFixed:\t\tnil,\n    gatewayAddress:\t\t\t[0, 0, 0, 0],\n  \tgatewayAddressFixed:\tnil,\n    phoneNumber:\t\t\t\t\"\",\n \tuserName:\t\t\t\t\t\"\",\n \tpassWord:\t\t\t\t\t\t\"\",\n    dnsServerAddress:\t\t[0, 0, 0, 0],\n    defaultDomain:\t\t\t\t\".\",\n    loginInfo:\t\t\t\t\t{\tinterpreterSymbol:\t'Default,\n\t\t\t\t\t\t\t\t\t\tloginScriptTimeout:\t60,\n\t\t\t\t\t\t\t\t\t\tloginInstructions:\t\t[ ],\t},\t},\n*/\n\n\n// For information on link setup frames see the NIE API documentation.\nDefConst(\t'kLinkSetupTemplates,\n\t\t\t\t{\tSprynet:\n\t\t\t\t\t\t{\tsetupName:\t\t\t\t\"Sprynet\",\n\t\t\t\t\t\t\tphoneNumber:\t\t\t\"(408) 980-1044\",\n\t\t\t\t\t\t\tlocalAddress:\t\t\t[0, 0, 0, 0],\n\t\t\t\t\t\t\tgatewayAddress:\t\t[0, 0, 0, 0],\n\t\t\t\t\t\t\tdnsServerAddress:\t[149, 174, 211, 5],\n\t\t\t\t\t\t\tuserName:\t\t\t\t\"<EnterNameHere>\",\n\t\t\t\t\t\t\tpassWord:\t\t\t\t\t\"bogusPassword\",\n\t\t\t\t\t\t\tdefaultDomain:\t\t\t\".\",\n\t\t\t\t\t\t\tloginInfo:\n\t\t\t\t\t\t\t\t{\tinterpreterSymbol:\t'default,\n\t\t\t\t\t\t\t\t\tloginScriptTimeout:\t60,\n\t\t\t\t\t\t\t\t\tloginInstructions:\t\t[\n\t\t\t\t\t\t\t\t\t\t{\ttype:\t'sendCR\t,\t\t\t\t\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t\t{\ttype:\t'sendCR,\t\t\t\t\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t\t{\ttype:\t'sendCR\t,\t\t\t\t\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t\t{\ttype:\t'waitFor,\t\tdata:\t\t\"ame:\"\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t\t{\ttype:\t'send,\t\t\tdata:\t\t\"CIS\"\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t\t{\ttype:\t'sendCR\t,\t\t\t\t\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t\t{\ttype:\t'waitFor,\t\tdata:\t\t\"ID\"\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t\t{\ttype:\t'userName,\t\t\t\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t\t{\ttype:\t'send,\t\t\tdata:\t\t\"/GO:PPPCONCEC\"\t},\n\t\t\t\t\t\t\t\t\t\t{\ttype:\t'sendCR\t,\t\t\t\t\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t\t{\ttype:\t'waitFor,\t\tdata:\t\t\"word:\"\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t\t{\ttype:\t'password\t,\t\t\t\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t\t{\ttype:\t'sendCR\t,\t\t\t\t\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t],\t},\t},\n\t\t\t\t\tIterservSprintlink:\n\t\t\t\t\t\t{\tsetupName:\t\t\t\t\"Iterserv/Sprintlink\",\n\t\t\t\t\t\t\tphoneNumber:\t\t\t\"(800) 240-6689\",\n\t\t\t\t\t\t\tlocalAddress:\t\t\t[0, 0, 0, 0],\n\t\t\t\t\t\t\tgatewayAddress:\t\t[0, 0, 0, 0],\n\t\t\t\t\t\t\tdnsServerAddress:\t[158, 252, 0, 12],\n\t\t\t\t\t\t\tuserName:\t\t\t\t\"<EnterNameHere>\",\n\t\t\t\t\t\t\tpassWord:\t\t\t\t\t\"bogusPassword\",\n\t\t\t\t\t\t\tdefaultDomain:\t\t\t\".\",\n\t\t\t\t\t\t\tloginInfo:\n\t\t\t\t\t\t\t\t{\tinterpreterSymbol:\t'default,\n\t\t\t\t\t\t\t\t\tloginScriptTimeout:\t60,\n\t\t\t\t\t\t\t\t\tloginInstructions:\t\t[\n\t\t\t\t\t\t\t\t\t\t{\ttype:\t'sendCR,\t\t\t\t\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t\t{\ttype:\t'waitFor,\t\tdata:\t\t\"name:\"\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t\t{\ttype:\t'userName,\t\t\t\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t\t{\ttype:\t'sendCR,\t\t\t\t\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t\t{\ttype:\t'waitFor,\t\tdata:\t\t\"word:\"\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t\t{\ttype:\t'password,\t\t\t\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t\t{\ttype:\t'sendCR\t,\t\t\t\t\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t\t{\ttype:\t'waitFor,\t\tdata:\t\t\"LINK:\"\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t],\t},\t},\t}\t);\n\n\nDefConst(\t'kRegLinkTemplate,\n\t\t\t\tfunc(symbol, template)\n\t\t\t\tbegin\n\t\t\t\t\tif not GlobalVarExists('linkTemplateRegistry) then\n\t\t\t\t\t\tDefGlobalVar('linkTemplateRegistry, EnsureInternal({}));\n\t\t\t\t\tlinkTemplateRegistry.(EnsureInternal(symbol)) := template;\n\t\t\t\tend\t);\n\nDefConst(\t'kUnRegLinkTemplate,\n\t\t\t\tfunc(symbol)\n\t\t\t\tbegin\n\t\t\t\t\tif GlobalVarExists('linkTemplateRegistry) then\n\t\t\t\t\t\tRemoveSlot(linkTemplateRegistry, symbol);\n\t\t\t\tend\t);\n\nInstallScript :=\t\tfunc(partFrame, removeFrame)\n\t\t\t\t\t\t\tbegin\n\t\t\t\t\t\t\t\tremoveFrame.(EnsureInternal('symbols)) := EnsureInternal([]);\n\t\t\t\t\t\t\t\tforeach sym, template in kLinkSetupTemplates do\n\t\t\t\t\t\t\t\t\tbegin\n\t\t\t\t\t\t\t\t\t\tcall kRegLinkTemplate with (sym, template);\n\t\t\t\t\t\t\t\t\t\tAddArraySlot(removeFrame.symbols, EnsureInternal(sym));\n\t\t\t\t\t\t\t\t\tend;\n\t\t\t\t\t\t\tend;\n\nRemoveScript :=\tfunc(removeFrame)\n\t\t\t\t\t\t\tbegin\n\t\t\t\t\t\t\t\tforeach sym in removeFrame.symbols do\n\t\t\t\t\t\t\t\t\tcall kUnRegLinkTemplate with (sym);\n\t\t\t\t\t\t\tend;\n// End of text file Sample ISP Templates.f",
+   "chars": 4166
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/Thumb-7/Thumb.text",
+   "kind": "text",
+   "text": "",
+   "chars": 70640,
+   "textDownload": "unpacked/812ee49a5883/Thumb.txt",
+   "textSize": 70644,
+   "preview": "// Text of project Thumb written on 12/6/96 at 4:00 PM\n// Beginning of file protoEvent\n\n// Before Script for \"_userproto000\"\n//\tNewton Developer Technical Support Sample Code\n//\tprotoEvent - An NTK Finite State Machine User Proto\n//\tby Jim Schram, Newton Developer Technical Support\n//\tCopyright ©1996 Apple Computer, Inc.  All rights reserved.\n//\n//\tYou may incorporate this sample code into your applications without\n//\trestriction.  This sample code has been provided \"AS IS\" and the\n//\tresponsibility for its operation is 100% yours.  You are not\n//\tpermitted to modify and redistribute the sourc"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/NetTest 1.0/Diplomat Constants",
+   "kind": "text",
+   "text": "constant kLinkControllerSym := 'linkControl;\nconstant kDiplomatSymbol := 'diplomat;\n\n\n//Link status constants as defined in InetToolOptions.h\nconstant kLinkClosed := 0;\nconstant kLinkOpen := 1;\nconstant kLinkConnected := 2;\nDefConst('kLinkStatusValues,[kLinkClosed, kLinkOpen,kLinkConnected]);\n\n\nDefConst('kLinkStateStrings,\n[\n\t\"Link Closed\",\n\t\"Link Opened\",\n\t\"Link Connected\",\n\t\"Link Idle\",\n]);\n\n//Link control actions as defined in InetToolOptions.h\nconstant kOpenLink := 1;\nconstant kCloseLink := 2;\nconstant kConnectLink := 3;\nconstant kMarkAsConnectedLink := 4; //# should be removed\nconstant kOpenAsConnectedLink := 4;\nconstant kDisconnectLink := 5;\nconstant kStatusLink := 6;\n\n\nDefConst('kPhysicalLayerTypes,\n[\n'modem,\n'serial,\n]);\n\nDefConst('kPhysicalLayerStrings,\n[\n\"Modem\",\n\"Serial\",\n]);\n\n\nconstant kSLIP := 1;\nconstant kPPP := 2;\n\nDefConst('kLinkProtocolTypes,\n[\nkSLIP,\nkPPP,\n]);\n\nDefConst('kLinkProtocolStrings,\n[\n\"SLIP\",\n\"PPP\",\n]);\n\n//diplomat err range: -60500 to -60999\nconstant kDiplomatErrBase :=  -60500;\nDefConst('kDiplomatErrNoSuchLinkID,kDiplomatErrBase - 1);\nDefConst('kDiplomatErrBadTargetServiceOpt,kDiplomatErrBase  - 2);\nDefConst('kDiplomatErrNoUnderlyingTool,kDiplomatErrBase - 3);\nDefConst('kDiplomatErrOpenLinkFailed, kDiplomatErrBase - 4);\nDefConst('kDiplomatErrConnectLinkFailed, kDiplomatErrBase -5);\n\nDefConst('kDiplomatExDataBadLinkID,{\n\terror: kDiplomatErrNoSuchLinkID\n});\n\nconstant kInetIcon := ROM_phoneBitmap;\n\nDefConst('kInetLinkStatusStrings, {\n\tIdle: \t\"Disconnected\",\n\tInitializing:\t\"Initializing\",\n\tConnecting:\t\t\"Connecting\",\n\tlogin:\t\t\t\"Logging in\",\n\tConnected:\t\t\"Connected\",\n});\n\nDefConst('kInetInfoStrings, {\n\tnone:\t\t\t\t\"\",\n\tdialing:\t\t\t\"Dialing: ^0\",\n\tscriptWaiting: \"Waiting for: ^0\",\n\tscriptSending: \"Sending: ^0\",\n\tlocalAddress:\t\"Waiting for local Address\",\n\tremoteAddress:\t\"Waiting for remote Address\",\n\tbuildStack:\t\t\"Initializing INet\",\n});",
+   "chars": 1888
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/NetTest 1.0/Inet errors",
+   "kind": "text",
+   "text": "//Errors for the newton Internet package\n\n// InetTool Errors\n\nconstant  kInetToolErrBindFailed\t\t\t\t:= -60001;\nconstant  kInetToolErrIPBindFailed\t\t\t\t:= -60002;\nconstant  kInetToolErrPushModule\t\t\t\t:= -60004;\nconstant  kInetToolErrIlink\t\t\t\t\t\t:= -60005;\nconstant  kInetToolErrNetActivateReq\t\t\t:= -60006;\nconstant  kInetToolErrTCPBind\t\t\t\t\t:= -60007;\nconstant  kInetToolErrGetRequest\t\t\t\t:= -60008;\nconstant  kInetToolErrPutRequest\t\t\t\t:= -60009;\nconstant  kInetToolErrConnect\t\t\t\t\t:= -60010;\nconstant  kInetToolErrDlAttach\t\t\t\t\t:= -60011;\nconstant  kInetToolErrBind\t\t\t\t\t\t:= -60012;\nconstant  kInetToolErrOpenLink\t\t\t\t\t:= -60013;\nconstant  kInetToolErrUnlink\t\t\t\t\t\t:= -60014;\nconstant  kInetToolErrOutOfPhase\t\t\t\t:= -60015;\nconstant  kInetToolErrAddRoute\t\t\t\t\t:= -60016;\nconstant  kInetToolErrListen\t\t\t\t\t\t:= -60017;\nconstant  kInetToolErrLinkNotOpened\t\t\t:= -60018;\nconstant  kInetToolErrDriverNotOpened\t\t\t:= -60019;\nconstant  kInetToolErrStreamNotOpened\t\t\t:= -60020;\nconstant  kInetToolErrBindReqFailed\t\t\t:= -60021;\nconstant  kInetToolErrConnResReqFailed\t\t:= -60022;\nconstant  kInetToolErrUnexpectedMgmntEvent\t:= -60058;\n\n// Following errors are mapped to the errors reported from the top of the\n// stack and are reported to the glue code and in some cases to the client\n\nconstant  kInetToolErrMemAlloc\t\t\t\t\t\t\t\t:= -60023;\nconstant  kInetToolErrMsgType\t\t\t\t\t\t\t\t:= -60024;\nconstant  kInetToolErrNoDevice\t\t\t\t\t\t\t\t:= -60025;\nconstant  kInetToolErrllegalOpenOnStream\t\t\t\t\t:= -60026;\nconstant  kInetToolErrReqInInvalidState\t\t\t\t\t:= -60027;\nconstant  kInetToolErrPrimitiveTooSmall\t\t\t\t\t:= -60028;\nconstant  kInetToolErrPrimitiveOutOfRange\t\t\t\t:= -60029;\nconstant  kInetToolErrPrimitiveOnInvalidStr\t\t\t\t:= -60030;\nconstant  kInetToolErrMessageTooLong\t\t\t\t\t\t:= -60031;\nconstant  kInetToolErrNetworkAlreadyActive\t\t\t\t:= -60032;\nconstant  kInetToolErrNetworkNumberInvalid\t\t\t\t:= -60033;\nconstant  kInetToolErrUnsupportedIoctl\t\t\t\t\t:= -60034;\nconstant  kInetToolErrStreamAlreadyAttached\t\t\t\t:= -60035;\nconstant  kInetToolErrUnknownMuxIndex\t\t\t\t\t\t:= -60036;\nconstant  kInetToolErrNetworkIsInactive\t\t\t\t\t:= -60037;\nconstant  kInetToolErrBogusConnection\t\t\t\t\t\t:= -60038;\nconstant  kInetToolErrInvalidBillingMode\t\t\t\t\t:= -60039;\nconstant  kInetToolErrNoTrigSelectedInAlarm\t\t\t\t:= -60040;\nconstant  kInetToolErrInvalidTrigSize\t\t\t\t\t\t:= -60041;\nconstant  kInetToolErrInvalidConnectionRef\t\t\t\t:= -60042;\nconstant  kInetToolErrIlegalMdataInPrim\t\t\t\t\t:= -60043;\nconstant  kInetToolErrMissingMdataInPrim\t\t\t\t\t:= -60044;\nconstant  kInetToolErrInvalidSegmentedPrim\t\t\t\t:= -60045;\nconstant  kInetToolErrInvalidNPIVersion\t\t\t\t\t:= -60046;\nconstant  kInetToolErrInvalidAddress\t\t\t\t\t\t:= -60047;\nconstant  kInetToolErrOutOfTCPPortNumbers\t\t\t\t:= -60048;\nconstant  kInetToolErrSocketInUse\t\t\t\t\t\t\t:= -60049;\nconstant  kInetToolErrReservedPortNumber\t\t\t\t\t:= -60050;\nconstant  kInetToolErrExpDataNotSupported\t\t\t\t:= -60051;\n\n// TPI errors related to UDP\n\nconstant  kInetToolErrRedundentRequest\t\t\t\t\t:= -60052;\n\nconstant  kInetToolErrUnexpectedDLPrim\t\t\t\t\t:= -60053;\nconstant  kInetToolErrUnexpectedTPIPrim\t\t\t\t\t:= -60054;\nconstant  kInetToolErrUnexpectedNPIPrim\t\t\t\t\t:= -60055;\nconstant  kInetToolErrUnknownTPIErrorCode\t\t\t\t:= -60056;\n\n// Events to the client\n\nconstant  kInetErrStreamInoperative\t\t\t\t\t\t:= -60057;\n\n// Errors related to network status events on PPP's management stream\n\nconstant  kInetErrLinkActivationNotCofirmed\t\t\t\t:= -60059;\nconstant  kInetErrLinkDeactivationNotCofirmed\t\t\t:= -60060;\nconstant  kInetErrLinkTerminateAckNotReceived\t\t\t:= -60061;\nconstant  kInetErrNetworkDifferentFromTheReq\t\t\t:= -60062;\nconstant  kInetErrConnLossFromTerminateRequest \t\t:= -60063;\nconstant  kInetErrConnLossFromTerminateAck\t \t\t\t:= -60063;\nconstant  kInetErrConnLossFromConfigureRequest\t\t\t:= -60064;\nconstant  kInetErrConnLossFromConfigureReject\t\t\t:= -60065;\nconstant  kInetErrConnLossFromConfigureAck\t\t\t\t:= -60066;\nconstant  kInetErrConnLossFromConfigureNack\t\t\t\t:= -60067;\nconstant  kInetErrConnLossFromCodeReject\t\t\t\t\t:= -60068;\nconstant  kInetErrConnLossFromMaxSetUpAttempts\t\t\t:= -60069;\nconstant  kInetErrConnLossFromMandatoryFrameSize\t\t:= -60070;\nconstant  kInetErrConnLossFromMandatoryAuthRej\t\t\t:= -60071;\nconstant  kInetErrConnLossFromRemoteInitAuthFail\t\t:= -60072;\nconstant  kInetErrConnLossFromLocalInitAuthFail\t\t:= -60073;\nconstant  kInetErrConnLossFromLowerLinkFailure\t\t\t:= -60074;\nconstant  kInetErrConnLossUnspecifiedReason\t\t\t\t:= -60075;\nconstant  kInetErrConnLossFromMaxRemoteInitAuthFail\t:= -60076;\nconstant  kInetErrConnLossFromMaxLocalInitAuthFail\t:= -60077;\nconstant  kInetErrConnLossFromMngmntDeactivation\t\t:= -60078;\nconstant  kInetErrConnLossFromNoIpAddr\t\t\t\t\t:= -60079;\n\nconstant  kInetToolErrDataLinkLevel\t\t\t\t\t\t:= -60080;\nconstant  kInetToolErrSubsBind\t\t\t\t\t\t\t\t:= -60081;\nconstant  kInetToolErrNetDeActivateReq\t\t\t\t\t:= -60082;\nconstant  kInetToolErrNetworkLevel\t\t\t\t\t\t\t:= -60083;\n\n\n//Link Controller err range: -60500 to -60999\n\nconstant  kInetErrNoSuchLinkID\t\t\t\t:= -60501;\nconstant  kInetErrBadTargetServiceOpt \t\t:= -60502;\nconstant  kInetErrNoUnderlyingTool\t\t\t:=\t-60503;\nconstant  kInetErrOpenLinkFailed\t\t\t\t:= -60504;\nconstant  kInetErrConnectLinkFailed \t\t:=\t-60505;\n\n\n//DNSTool err base is -60750 (to 60999)\n\nconstant\t kDNSErrNoAnswerFoundYet \t\t\t:=\t-60751; //no answer to a given question has yet been found\nconstant  kDNSErrInternalErr \t\t\t\t\t:=\t-60752; //some kind of internal DNS tool failure\nconstant  kDNSErrNameSyntaxErr\t\t\t\t:=\t-60791; //bad name in DNS request...\nconstant  kDNSErrNoNameServer\t\t\t\t\t:=\t-60794; //no name server defined with an opt\nconstant\t KDNSErrAuthNameErr\t\t\t\t\t:=\t-60795; //authoritative nonexistent domain error\nconstant  kDNSErrNoAnswerErr\t\t\t\t\t:=\t-60796; //no answers available for request..could be nonexistent domain\nconstant\t kDNSErrNonexistentDomain\t\t\t:=\t-60797; //the domain name give in the request does not exist\nconstant  kDNSErrOutOfMemory\t\t\t\t\t:=\t-60798; //DNS tool ran out of memory\nconstant  kDNSErrCouldNotContactServer\t\t:= -60800; //couldn't connect to the current DNS server\nconstant\t kDNSErrNoServersAvailable\t\t\t:= -60801; //couldn't connect to any of the DNS servers in our list\nconstant  kDNSErrNoResponseFromServer\t\t:=\t-60814; //no response from the current server\nconstant  kDNSErrNoResponseFromAnyServer \t:=\t-68015; //no response from any of the DNS servers we can query",
+   "chars": 6248
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/NetTest 1.0/InetOptions",
+   "kind": "text",
+   "text": "// Utility functions for Internet applications\n// Copyright (c) 1994-1995 Apple Computer, Inc.  All rights reserved.\n\nDefConst('kNumtoHostAddr,func(addr)\nbegin\n\t// This is the inverse of HostAddrToNum\n\t// It converts a 4 byte array to a \"w.x.y.z\" string.\n\tlocal index, str := \"\";\n\n\t// A sanity check\n\tif Length(addr) <> 4 then begin\n\t\tPrint(\"Array does not have 4 elements\");\n\t\treturn \"O.O.P.S\";\n\tend;\n\n\tfor index := 0 to Length(addr) - 1 do begin\n\t\tstr := str & NumberStr(addr[index]);\n\t\tif index < Length(addr) - 1 then\n\t\t\tstr := str & \".\";\n\tend;\n\n\t//if debugon then\n\t//\tPrint(\"NumToHostAddr returning \" && str);\n\n\treturn str;\nend);\n\nDefConst('kHostAddrToNum,func(str)\nbegin\n\t// This is the inverse of NumToHostAddr\n\t// It converts a \"w.x.y.z\" string to a 4 byte array.\n\t// Actually the separators between the numbers can be any non-digits, except space\n\tlocal index := 0, partCnt := 0;\n\tlocal subNum := 0, digits := \"0123456789 \";\n\tlocal num := [0,0,0,0], processNum;\n\n\tfor index := 0 to StrLen(str) - 1 do begin\n\t\tch := StrPos(digits, SubStr(str, index, 1), 0);\n\t\tif not ch then begin\n\t\t\t// If first character is not a digit then skip junk at beginning\n\t\t\tif index = 0 then processNum := nil;\n\n\t\t\t// Not a digit.  Process number, unless skipping junk\n\t\t\tif processNum then begin\n\t\t\t\t// Truncate numbers greater than 255\n\t\t\t\tif subNum > 255 then subNum := 255;\n\t\t\t\tif partCnt < 4 then\n\t\t\t\t\tnum[partCnt] := subNum;\n\t\t\t\tpartCnt := partCnt + 1;\n\t\t\t\tsubNum := 0;\n\t\t\t\tprocessNum := nil;\n\t\t\tend;\n\t\tend else begin\n\t\t\t// Add the next digit to subNum (unless it was a space)\n\t\t\tif ch < 10 then\n\t\t\t\tsubNum := subNum * 10 + ch;\n\t\t\tprocessNum := true;\n\t\tend;\n\tend;\n\n\t// Truncate numbers greater than 255\n\tif subNum > 255 then subNum := 255;\n\n\t// Do the last part (which usually won't have a trailing .)\n\tif subNum <> 0 and partCnt < 4 then\n\t\tnum[partCnt] := subNum;\n\n\t//if debugon then\n\t//\tPrint(\"HostAddrToNum returning \" && num);\n\n\treturn num;\nend);\n\n\nDefConst('kIsIPAddr,func(str)\nbegin\n\t// This returns true if the string is an IP address (as opposed to a domain name)\n\t// cheap test now just tests if the string ends with a numeric character\n\tlocal digits := \"0123456789\";\n\tlocal len := strLen(str);\n\tif len > 0 and  StrPos(digits, SubStr(str, len - 1, 1), 0) then\n\t\ttrue\n\telse\n\t\tnil;\nend);\n\n\nDefConst('kPortAddrStruct, [\n\t\t'struct,\n\t\t'byte,\n\t\t'byte,\n\t\t'byte,\n\t\t'byte,\n\t\t'short\n\t]);\n\n\nDefConst('kPortAddrData,{\n\targlist:\n\t[\n\t\t0,\t// destination host addr - byte 1\n\t\t0,\t// destination host addr - byte 2\n\t\t0,\t// destination host addr - byte 3\n\t\t0,\t// destination host addr - byte 4\n\t\t0,\t// destination port number\n\n\t],\n\ttypelist: kPortAddrStruct,\n});\n\n\nDefConst('kGetEndpointConfigOptions, func(linkID,protocol)\n\treturn [\n\t\t{\n\t\t\tlabel:\t\"inet\",\n\t\t\ttype:\t\t'service,\n\t\t\topCode:\topSetRequired,\n\t\t\tresult:\tnil,\n\t\t},\n\t\t{\n\t\t\tlabel:\t\"ilid\",\t\t\t// set the link id\n\t\t\ttype:\t\t'option,\n\t\t\topCode:\topSetRequired,\n\t\t\tresult:\tnil,\n\t\t\tform:\t\t'template,\n\t\t\tdata:\n\t\t\t{\n\t\t\t\targlist:\n\t\t\t\t[\n\t\t\t\t\tlinkID\n\t\t\t\t],\n\t\t\t\ttypelist:\n\t\t\t\t[\n\t\t\t\t\t'struct,\n\t\t\t\t\t'ulong\n\t\t\t\t],\n\t\t\t},\n\t\t},\n\t\t{\n\t\t\tlabel:\t\"itsv\",\t\t\t// set the transport protocol (TCP or UCP)\n\t\t\ttype:\t\t'option,\n\t\t\topCode:\topSetRequired,\n\t\t\tresult:\tnil,\n\t\t\tform:\t\t'template,\n\t\t\tdata:\n\t\t\t{\n\t\t\t\targlist:\n\t\t\t\t[\n\t\t\t\t\tprotocol + 1\n\t\t\t\t],\n\t\t\t\ttypelist:\n\t\t\t\t[\n\t\t\t\t\t'struct,\n\t\t\t\t\t'ulong\n\t\t\t\t],\n\t\t\t},\n\t\t},\n\t]);\n\n\nDefConst('kUDPReceiveOptions,\t[\n//\t\t{\n//\t\t\tlabel:\t\"iuds\",\t\t\t// set the UDP destination socket\n//\t\t\ttype:\t\t'option,\n//\t\t\topCode:\topGetCurrent,\n//\t\t\tresult:\tnil,\n//\t\t\tform:\t\t'template,\n//\t\t\tdata: \tkPortAddrData,\n//\t\t},\n\t\t{\n\t\t\tlabel:\t\"iuss\",\t\t\t// get the UDP source socket\n\t\t\ttype:\t\t'option,\n\t\t\topCode:\topGetCurrent,\n\t\t\tresult:\tnil,\n\t\t\tform:\t\t'template,\n\t\t\tdata:\t\tkPortAddrData,\n\t\t},\n\t]);\n\n\nDefConst('kINetBindOptions,func(localPort,useDefaultPort) begin\n\t\treturn [\n\t\t\t{\n\t\t\t\tlabel: \"ilpt\",\t\t\t\t// set the local port\n\t\t\t\ttype: 'option,\n\t\t\t\topCode: opSetRequired,\n\t\t\t\tresult: nil,\n\t\t\t\tform: 'template,\n\t\t\t\tdata:\n\t\t\t\t{\n\t\t\t\t\targlist:\n\t\t\t\t\t[\n\t\t\t\t\t\tlocalPort,\t\t\t// local port number\n\t\t\t\t\t\tuseDefaultPort\t// use default port\n\n\t\t\t\t\t],\n\t\t\t\t\ttypelist:\n\t\t\t\t\t[\n\t\t\t\t\t\t'struct,\n\t\t\t\t\t\t'short,\n\t\t\t\t\t\t'boolean\n\t\t\t\t\t],\n\t\t\t\t},\n\t\t\t},\n\t\t];\nend);\n\nDefConst('kTCPConnectOptions, func(remoteAddr,remotePort) begin\n\t\t\treturn [\n\t\t\t\t{\n\t\t\t\t\tlabel:\t\"itrs\",\t\t\t// set the TCP remote socket\n\t\t\t\t\ttype:\t\t'option,\n\t\t\t\t\topCode:\topSetRequired,\n\t\t\t\t\tresult:\tnil,\n\t\t\t\t\tform:\t\t'template,\n\t\t\t\t\tdata:\n\t\t\t\t\t{\n\t\t\t\t\t\targlist:\n\t\t\t\t\t\t[\n\t\t\t\t\t\t\tremoteAddr[0],\t// remote host addr - byte 1\n\t\t\t\t\t\t\tremoteAddr[1],\t// remote host addr - byte 2\n\t\t\t\t\t\t\tremoteAddr[2],\t// remote host addr - byte 3\n\t\t\t\t\t\t\tremoteAddr[3],\t// remote host addr - byte 4\n\t\t\t\t\t\t\tremotePort,\t\t// remote port number\n\n\t\t\t\t\t\t],\n\t\t\t\t\t\ttypelist: kPortAddrStruct,\n\t\t\t\t\t},\n\t\t\t\t},\n\t\t\t];\n\tend);\n\nDefConst('kTCPListenOptions,\n\t\t\t[\n\t\t\t\t{\n\t\t\t\t\tlabel:\t\"itrs\",\t\t\t// get the TCP remote socket\n\t\t\t\t\ttype:\t\t'option,\n\t\t\t\t\topCode:\topGetCurrent,\n\t\t\t\t\tresult:\tnil,\n\t\t\t\t\tform:\t\t'template,\n\t\t\t\t\tdata:\tkPortAddrData,\n\t\t\t\t},\n\t\t\t];\n\t);\n\n\nDefConst('kUDPPutBytesOptions,func(addr,port) begin\n\t\treturn\t[{\n\t\t\t\tlabel:\t\"iuds\",\t\t\t// set the UDP destination socket\n\t\t\t\ttype:\t\t'option,\n\t\t\t\topCode:\topSetRequired,\n\t\t\t\tresult:\tnil,\n\t\t\t\tform:\t\t'template,\n\t\t\t\tdata:\n\t\t\t\t{\n\t\t\t\t\targlist:\n\t\t\t\t\t[\n\t\t\t\t\t\taddr[0],\t// remote host addr - byte 1\n\t\t\t\t\t\taddr[1],\t// remote host addr - byte 2\n\t\t\t\t\t\taddr[2],\t// remote host addr - byte 3\n\t\t\t\t\t\taddr[3],\t// remote host addr - byte 4\n\t\t\t\t\t\tport,\t\t// remote port number\n\n\t\t\t\t\t],\n\t\t\t\t\ttypelist: kPortAddrStruct,\n\t\t\t\t},\n\t\t\t}];\n\tend);\n\n\n constant kInetErrStreamInoperative  := -60053;\n\n DefConst('protoCommCallback, {\n\tasync: TRUE,\n\tcallbacksym : 'NoProtoCommCallbackSym,\n\tcompletionScript: func(ep, options, err)\n\tbegin\n\t\tPerform(ep,callbacksym,[options,err])\n\tend,\n\treqTimeout: 2*60000, // timeout after 2 minutes\n});",
+   "chars": 5752
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/NetTest 1.0/Project Data",
+   "kind": "text",
+   "text": "// Copyright (c) 1994-1995 Apple Computer, Inc.  All rights reserved.\n\nconstant kTestAppName\t:= \"Net Test\";\n\n//constant kMaxAppWidth\t:= 240;\t\t// original MP width\n//constant kMaxAppHeight\t:= 336;\t\t// original MP height\n\n// Event codes used by system\nconstant kEventToolSpecific\t:= 1;\nconstant kEventDisconnect\t:= 2;\nconstant kEventRelease\t\t:= 3;\n\n// Application state\nconstant kStateIdle\t\t\t:= 0;\nconstant kStateConnected\t:= 1;\n\n// I/O types\nconstant kIOTypeTCPIndex\t\t:= 0;\t\t\t\t\t// i.e. streamed data\nconstant kIOTypeUDPIndex\t\t:= 1;\t\t\t\t\t// i.e. framed data\nDefConst('kDefaultIOTypeChoices, [\"TCP\",\"UDP\"]);\n\n// Defaults for inet endpoint\nconstant kDefaultIOTypeIndex\t:= kIOTypeTCPIndex;\nconstant kDefaultLinkId := 1;\nconstant kDefaultPortNumber := 7;\nconstant kDefaultRemoteHostAddr := \"apple.com\";\t// remote host addr\nconstant kDefaultRemotePortNumber := 7; \t\t\t// remote port number\n\nSetLocalizationFrame({\n\tenglish: '{},\n});\n\n\nconstant kMaxReceiveBufferSize := 8000;  // set arbitrary max buf size...\n\nOpenResFile(LocObj(\"TextStationery.rsrc\", 'mailprotos.resourceFile) );\nDefConst( 'kTextDefs, GetNamedResource( \"pkg \", \"TextStationery\", 'binary ));\nCloseResFile();\n\nInstallScript := func(partFrame)\nbegin\n\tpartFrame.theForm:InstallScript(partFrame);\nend;\n\nRemoveScript := func(removeFrame)\nbegin\nend;",
+   "chars": 1301
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/Thumb-4/Thumb.text",
+   "kind": "text",
+   "text": "",
+   "chars": 73329,
+   "textDownload": "unpacked/f9dc42dc2779/Thumb.txt",
+   "textSize": 73333,
+   "preview": "// Text of project Thumb written on 5/8/96 at 4:25 PM\n// Beginning of file protoEvent\n\n// Before Script for \"_userproto000\"\n//\tNewton Developer Technical Support Sample Code\n//\tprotoEvent - An NTK Finite State Machine User Proto\n//\tby Jim Schram, Newton Developer Technical Support\n//\tCopyright ©1996 Apple Computer, Inc.  All rights reserved.\n//\n//\tYou may incorporate this sample code into your applications without\n//\trestriction.  This sample code has been provided \"AS IS\" and the\n//\tresponsibility for its operation is 100% yours.  You are not\n//\tpermitted to modify and redistribute the source"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/Altered States-5/Using NTK Layout/Altered States.text",
+   "kind": "text",
+   "text": "",
+   "chars": 33750,
+   "textDownload": "unpacked/405766f9b0c0/Altered States.txt",
+   "textSize": 33755,
+   "preview": "// Text of project Altered States written on 12/6/96 at 9:31 PM\n// Beginning of file protoEvent\n\n// Before Script for \"_userproto000\"\n//\tNewton Developer Technical Support Sample Code\n//\tprotoEvent - An NTK Finite State Machine User Proto\n//\tby Jim Schram, Newton Developer Technical Support\n//\tCopyright ©1996 Apple Computer, Inc.  All rights reserved.\n//\n//\tYou may incorporate this sample code into your applications without\n//\trestriction.  This sample code has been provided \"AS IS\" and the\n//\tresponsibility for its operation is 100% yours.  You are not\n//\tpermitted to modify and redistribute "
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/Altered States-5/Using Text Files/Altered States.text",
+   "kind": "text",
+   "text": "// Text of project Altered States written on 12/6/96 at 9:30 PM\n// Beginning of file protoFSM\n\n// Before Script for \"_userproto000\"\n//\tNewton Developer Technical Support Sample Code\n//\tprotoFSM - An NTK Finite State Machine User Proto\n//\tby Jim Schram, Newton Developer Technical Support\n//\tCopyright ©1996 Apple Computer, Inc.  All rights reserved.\n//\n//\tYou may incorporate this sample code into your applications without\n//\trestriction.  This sample code has been provided \"AS IS\" and the\n//\tresponsibility for its operation is 100% yours.  You are not\n//\tpermitted to modify and redistribute the source as \"DTS Sample Code.\"\n//\tIf you are going to re-distribute the source, we require that you\n//\tmake it clear in the source that the code was descended from\n//\tApple-provided sample code, but that you've made changes.\n\n\n//\tkFSMBuildTemplateFunc - compile time only\n//\n//\tFunction to call at compile time to create a FSM from a text file definition or other non-layout source.\n//\tPerforms basic sanity checking, constructs a protoFSM user template, and returns it.\n//\n//\t<compile time - in a project data file or beforeScript, after the protoFSM file has been compiled>\n//\tDefConst\t(\t'kMyFSMTemplate,\n//\t\t\t\t\t\tcall kFSMBuildTemplateFunc with (\t'myFSM,\t\t\t\t\t\t\t// symbol = required name of this FSM\n//\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tnil,\t\t\t\t\t\t\t\t\t// frame or nil = optional context frame\n//\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tHome & \"myFSM.f\",\t\t\t// string or frame = required name of frame definition file to load, or frame definition\n//\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tGetLayout(\"protoFSM\")\t\t// frame = required reference to protoFSM engine, or other engine\n//\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t)\n//\t\t\t\t\t);\n//\n//\t<run time>\n//\tfsm := kMyFSMTemplate:Instantiate();\n//\nkFSMBuildTemplateFunc := func(name, context, definition, engine)\nbegin\n\tlocal fsmSymbol := name;\n\tif not fsmSymbol then\n\t\tbegin\n\t\t\tfsmSymbol := 'unknown;\n\t\t\tprint(\"A protoFSM implementation is unnamed (kFSMBuildTemplateFunc requires the name parameter).\");\n\t\tend;\n\n\tif not engine then\n\t\tbegin\n\t\t\tprint(\"The '|\" & fsmSymbol & \"| protoFSM engine is invalid.\");\n\t\t\treturn;\n\t\tend;\n\n\tdefinitionFrame := if IsInstance(definition, 'string) then Load(definition) else definition;\n\tif not IsInstance(definitionFrame, 'frame) then\n\t\tbegin\n\t\t\tprint(\"The '|\" & fsmSymbol & \"| protoFSM definition is invalid.\");\n\t\t\treturn;\n\t\tend;\n\n\tif not definitionFrame.Genesis then\n\t\tprint(\"The '|\" & fsmSymbol & \"| protoFSM implementation is missing the required '|Genesis| state.\");\n\n\tlocal templateFrame := if IsInstance(context, 'frame) then context else {};\n\n\ttemplateFrame._proto := engine;\n\ttemplateFrame.declareSelf := fsmSymbol;\n\ttemplateFrame.fsm_private_states := definitionFrame;\n\n\tif not kDebugOn then\t\t// GoToState is a debug-only function!\n\t\tbegin\n\t\t\tRemoveSlot(templateFrame._proto, 'GoToState);\n\t\t\tRemoveSlot(templateFrame, 'GoToState);\n\t\tend;\n\n\tRemoveSlot(templateFrame._proto, '_proto);\n\tRemoveSlot(templateFrame._proto, 'viewBounds);\n\n\ttemplateFrame;\nend;\n\n\n//\tkFSMCleanUpFunc - compile time only\n//\n//\tFunction to call in the afterScript of your FSM layout.\n//\tConverts NTK layout data structures into \"pure\" FSM data structures used by protoFSM.\n//\n//\tExample:\n//\n//\t<compile time - afterScript of a FSM layout>\n//\tcall kFSMCleanUpFunc with (thisView);\t\t\t\t// let's assume the filename of this layout is \"myFSM.t\"\n//\n//\t<run time>\n//\tfsm := GetLayout(\"myFSM.t\"):Instantiate();\n//\nkFSMCleanUpFunc := func(fsmFrame)\nbegin\n\tlocal fsmSymbol, stateSymbol, eventSymbol, hasGenesisState;\n\n\tRemoveSlot(fsmFrame._proto, '_proto);\n\tRemoveSlot(fsmFrame._proto, 'viewBounds);\n\tRemoveSlot(fsmFrame, 'viewBounds);\n\tRemoveSlot(fsmFrame, 'viewJustify);\n\n\tfsmFrame.fsm_private_states := {\t};\n\n\tif not fsmSymbol := GetSlot(fsmFrame, 'declareSelf) then\n\t\tbegin\n\t\t\tfsmSymbol := 'unknown;\n\t\t\tprint(\"A protoFSM implementation is unnamed (you forgot the declareSelf slot).\");\n\t\tend;\n\n\tif fsmFrame.stepChildren then\n\t\tforeach stateFrame in fsmFrame.stepChildren do\n\t\t\tbegin\n\t\t\t\tRemoveSlot(stateFrame, '_proto);\n\t\t\t\tRemoveSlot(stateFrame, 'viewBounds);\n\t\t\t\tRemoveSlot(stateFrame, 'viewJustify);\n\n\t\t\t\tif not stateSymbol := GetSlot(stateFrame, 'declareSelf) then\n\t\t\t\t\tbegin\n\t\t\t\t\t\tstateSymbol := 'unknown;\n\t\t\t\t\t\tprint(\"A protoState in the '|\" & fsmSymbol & \"| protoFSM implementation is unnamed (you forgot the declareSelf slot).\");\n\t\t\t\t\tend;\n\t\t\t\tif fsmFrame.fsm_private_states.(stateSymbol) then\n\t\t\t\t\tprint(\"The '|\" & stateSymbol & \"| protoState in the '|\" & fsmSymbol & \"| protoFSM implementation already exists (duplicate declareSelf slot value).\");\n\t\t\t\telse\n\t\t\t\t\tfsmFrame.fsm_private_states.(stateSymbol) := stateFrame;\n\n\t\t\t\tif stateFrame.stepChildren then\n\t\t\t\t\tforeach eventFrame in stateFrame.stepChildren do\n\t\t\t\t\t\tbegin\n\t\t\t\t\t\t\tRemoveSlot(eventFrame, '_proto);\n\t\t\t\t\t\t\tRemoveSlot(eventFrame, 'viewBounds);\n\t\t\t\t\t\t\tRemoveSlot(eventFrame, 'viewJustify);\n\n\t\t\t\t\t\t\tif not eventSymbol := GetSlot(eventFrame, 'declareSelf) then\n\t\t\t\t\t\t\t\tbegin\n\t\t\t\t\t\t\t\t\teventSymbol := 'unknown;\n\t\t\t\t\t\t\t\t\tprint(\"A protoEvent in the '|\" & stateSymbol & \"| state of the '|\" & fsmSymbol & \"| protoFSM implementation is unnamed (you forgot the declareSelf slot).\");\n\t\t\t\t\t\t\t\tend;\n\t\t\t\t\t\t\tif stateFrame.(eventSymbol) then\n\t\t\t\t\t\t\t\tprint(\"The '|\" & eventSymbol & \"| protoEvent in the '|\" & stateSymbol & \"| protoState in the '|\" & fsmSymbol & \"| protoFSM implementation already exists (duplicate declareSelf slot value).\");\n\t\t\t\t\t\t\telse\n\t\t\t\t\t\t\t\tstateFrame.(eventSymbol) := eventFrame;\n\n\t\t\t\t\t\t\tRemoveSlot(eventFrame, 'declareSelf);\n\t\t\t\t\t\tend;\n\n\t\t\t\tRemoveSlot(stateFrame, 'declareSelf);\n\t\t\t\tRemoveSlot(stateFrame, 'stepChildren);\n\n\t\t\t\thasGenesisState := hasGenesisState or stateSymbol = 'Genesis;\n\t\t\tend;\n\n\tif not hasGenesisState then\n\t\tprint(\"The '|\" & fsmSymbol & \"| protoFSM implementation is missing the required '|Genesis| state.\");\n\n\tif not kDebugOn then\t\t// GoToState is a debug-only function!\n\t\tbegin\n\t\t\tRemoveSlot(fsmFrame._proto, 'GoToState);\n\t\t\tRemoveSlot(fsmFrame, 'GoToState);\n\t\tend;\n\tRemoveSlot(fsmFrame, 'stepChildren);\n\n\tnil;\nend\n\n_userproto000 :=\n    {viewBounds: {left: 8, top: 8, right: 232, bottom: 280},\n     DoEvent:\n       func(eventSymbol, paramArray)\t// SELF can be anything that inherits to the finite state machine instance frame\n       begin\n       \tlocal x := :?DoEvent_Check('|protoFSM:DoEvent|);\n       \tif not x then\n       \t\treturn;\n\n       \tif kDebugOn then\n       \t\tif paramArray and PrimClassOf(paramArray) <> 'Array then\n       \t\t\tThrow('|evt.ex.msg|, \"protoFSM:DoEvent 2nd argument must be Nil or Array\");\n\n       \tx.pendingEventQueue:EnQueue(eventSymbol);\n       \tx.pendingParamsQueue:EnQueue(paramArray);\n\n       \tif not x.busy then\n       \t\tbegin\n       \t\t\tx.busy := true;\n       \t\t\tAddDelayedSend(x.fsm, 'DoEvent_Loop, nil, x.turtle);\n       \t\tend;\n\n       \tnil;\n       end,\n     instantiate:\n       //\tSELF is the finite state machine template frame, e.g.:\n       //\n       //\tlocal fsm := GetLayout(\"myFSM\"):Instantiate();\n       //\n       //\t\"myFSM\" is assumed to be a layout based on protoFSM,\n\n       func()\n       begin\n       \tlocal obj := {\t_proto:\t\t\t\t\t\t\tself,\n       \t\t\t\t\t\tfsm:\t\t\t\t\t\t\t\tnil,\n       \t\t\t\t\t\tcurrentStateFrame:\t\tnil,\n       \t\t\t\t\t\tcurrentEventFrame:\t\tnil,\n       \t\t\t\t\t\tfsm_private_context:\t{\tfsm:\t\t\t\t\t\t\t\tnil,\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tturtle:\t\t\t\t\t\t\t1,\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tlevel:\t\t\t\t\t\t\t0,\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tbusy:\t\t\t\t\t\t\tnil,\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\twaitView:\t\t\t\t\t\tnil,\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\twaitAborted:\t\t\t\tnil,\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tisNewPendingState:\t\ttrue,\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tpendingState:\t\t\t\t'Genesis,\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tpendingEventQueue:\t\tQueueTemplate:Instantiate(),\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tpendingParamsQueue:\tQueueTemplate:Instantiate(),\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tcurrentState:\t\t\t\tnil,\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tcurrentEvent:\t\t\t\tnil,\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tcurrentParams:\t\t\tnil,\t},\t};\n       \tobj.currentStateFrame := {\t_proto:\t\tobj.fsm_private_states.Genesis,\n       \t\t\t\t\t\t\t\t\t\t\t\t_parent:\tobj,\t};\n       \tobj.fsm := obj.fsm_private_context.fsm := obj;\n       end,\n     dispose:\n       func()\t// SELF should be the finite state machine instance frame\n       begin\n       \tif not fsm_private_context then\n       \t\treturn;\n\n       \tfsm_private_context.pendingEventQueue:Reset();\n       \tfsm_private_context.pendingParamsQueue:Reset();\n       \tforeach slot, value in fsm_private_context do fsm_private_context.(slot) := nil;\n       \tfsm := currentStateFrame := currentEventFrame := fsm_private_context := nil;\n\n       \tnil;\t// guaranteed to return nil so that the caller can conveniently nil out the FSM container variable\n       end,\n     DoEvent_Loop:\n       func()\t// SELF is the finite state machine instance frame\n       begin\n       \trepeat\n       \t\tlocal x := :?DoEvent_Check('|protoFSM:DoEvent_Loop|);\n       \t\tif not x then\n       \t\t\treturn;\n\n       \t\tlocal ok := nil;\n       \t\tlocal pendingStateFrame := nil;\n\n       \t\tif x.pendingState then\n       \t\t\tif fsm_private_states.(x.pendingState) then\n       \t\t\t\tif fsm_private_states.(x.pendingState).(x.pendingEventQueue:Peek()) then\n       \t\t\t\t\tok := true;\n       \t\t\t\telse\n       \t\t\t\t\tbegin\n       \t\t\t\t\t\tif kDebugOn then :?DebugFSM('UnknownEvent, x.pendingState, x.pendingEventQueue:Peek(), x.pendingParamsQueue:Peek());\t\t\t// ignore if event not programmed\n       \t\t\t\t\tend;\n       \t\t\telse\n       \t\t\t\tbegin\n       \t\t\t\t\tif kDebugOn then :?DebugFSM('UnknownState, x.pendingState, x.pendingEventQueue:Peek(), x.pendingParamsQueue:Peek());\t\t\t// error --> remain in current state\n       \t\t\t\tend;\n       \t\telse\n       \t\t\tbegin\n       \t\t\t\tif kDebugOn then :?DebugFSM('NilState, x.pendingState, x.pendingEventQueue:Peek(), x.pendingParamsQueue:Peek());\t\t\t\t\t// machine halted\n       \t\t\tend;\n\n       \t\tif not ok then\n       \t\t\tbegin\n       \t\t\t\tcurrentStateFrame := nil;\n       \t\t\t\tcurrentEventFrame := nil;\n\n       \t\t\t\tx.isNewPendingState := true;\n\n       \t\t\t\tx.pendingEventQueue:DeQueue();\t\t// there is a problem with this state or event\n       \t\t\t\tx.pendingParamsQueue:DeQueue();\t\t// so remove the offending pending queue elements\n       \t\t\tend;\n       \t\telse\n       \t\t\tbegin\n       \t\t\t\tx.currentState := x.pendingState;\n       \t\t\t\tx.currentEvent := x.pendingEventQueue:DeQueue();\n       \t\t\t\tx.currentParams := x.pendingParamsQueue:DeQueue();\n\n       \t\t\t\tif x.isNewPendingState then\n       \t\t\t\t\tbegin\n       \t\t\t\t\t\tx.isNewPendingState := nil;\n       \t\t\t\t\t\tcurrentStateFrame :=\t{\t_proto:\t\tfsm_private_states.(x.currentState),\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t_parent:\tself,\t};\n       \t\t\t\t\tend;\n\n       \t\t\t\tcurrentEventFrame :=\t{\t_proto:\t\tfsm_private_states.(x.currentState).(x.currentEvent),\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t_parent:\tcurrentStateFrame,\t};\n\n       \t\t\t\tif currentEventFrame.Action then\n       \t\t\t\t\tbegin\n       \t\t\t\t\t\tif kDebugOn then :?TraceFSM('PreAction, x.currentState, x.currentEvent, x.currentParams);\n\n       \t\t\t\t\t\tx.level := x.level + 1;\n       \t\t\t\t\t\ttry\n       \t\t\t\t\t\t\tPerform(currentEventFrame, 'Action, x.currentParams);\n       \t\t\t\t\t\tonexception |evt.ex| do\n       \t\t\t\t\t\t\tbegin\n       \t\t\t\t\t\t\t\ttry\n       \t\t\t\t\t\t\t\t\t:?ExceptionHandler(CurrentException());\n       \t\t\t\t\t\t\t\tonexception |evt.ex| do\n       \t\t\t\t\t\t\t\t\tnil;\n       \t\t\t\t\t\t\tend;\n       \t\t\t\t\t\tx.level := x.level - 1;\n\n       \t\t\t\t\t\tif kDebugOn then :?TraceFSM('PostAction, x.currentState, x.currentEvent, x.currentParams);\n       \t\t\t\t\tend;\n\n       \t\t\t\tif currentEventFrame.nextState then\n       \t\t\t\t\tbegin\n       \t\t\t\t\t\tx.pendingState := currentEventFrame.nextState;\n       \t\t\t\t\t\tx.isNewPendingState := (x.currentState <> x.pendingState);\n       \t\t\t\t\tend;\n\n       \t\t\t\tif kDebugOn then :?TraceFSM('NextState, x.pendingState, x.pendingEventQueue:Peek(), x.pendingParamsQueue:Peek());\n       \t\t\tend;\n\n       \t\tif x.waitView\t\t\t\t\t\t\t\t\t\t\t\t// check for terminal state & exit waitView if necessary\n       \t\tand x.pendingState\n       \t\tand pendingStateFrame := fsm_private_states.(x.pendingState) then\n       \t\t\tif pendingStateFrame.terminal then\n       \t\t\t\tbegin\n       \t\t\t\t\tx.pendingEventQueue:Reset();\n       \t\t\t\t\tx.pendingParamsQueue:Reset();\n       \t\t\t\t\tAddDelayedCall(\tfunc()\n       \t\t\t\t\t\t\t\t\t\t\t\tif x.waitView then\n       \t\t\t\t\t\t\t\t\t\t\t\t\tx.waitView:Close(), nil, 1\t);\n       \t\t\t\tend;\n\n       \t\tx.busy := not x.pendingEventQueue:IsEmpty();\n\n       \tuntil not(x.busy and currentEventFrame and currentEventFrame.nextNoIdle);\n\n       \tif x.busy then\n       \t\tAddDelayedSend(self, 'DoEvent_Loop, nil, x.turtle);\n\n       \tnil;\n       end,\n     SetSpeed:\n       func(newSpeed)\t\t// SELF is the finite state machine instance frame\n       begin\n       \tfsm_private_context.turtle := newSpeed;\n       end,\n     IsBusy:\n       func()\t// SELF is the finite state machine instance frame\n       begin\n       \tfsm_private_context.busy;\n       end,\n     GetSpeed:\n       func()\t// SELF is the finite state machine instance frame\n       begin\n       \tfsm_private_context.turtle;\n       end,\n     GoToState:\n       // SELF is the finite state machine instance frame\n       // This function is for DEBUGGING USE ONLY ! ! !\n       // It is STRIPPED from the resulting package when kDebugOn = nil\n\n       func(newState)\n       begin\n       \tlocal x := fsm_private_context;\n\n       \tx.pendingState := newState;\n       \tx.pendingEventQueue:Reset();\n       \tx.pendingParamsQueue:Reset();\n\n       \tnil;\n       end,\n     QueueTemplate:\n       {\n       \tInstantiate:\t\t\tfunc()\t\t\t\t\t\t\t\t\t// This is a very simple First-In-First-Out queue\n       \t\t\t\t\t\t\t\t{\t_proto:\t\tself,\n       \t\t\t\t\t\t\t\t\tqueue:\t\t[],\t},\n\n       \tReset:\t\t\t\t\tfunc() SetLength(queue, 0),\n\n       \tPeek:\t\t\t\t\tfunc() if Length(queue) > 0 then queue[0],\t\t// else nil\n\n       \tDeQueue:\t\t\t\tfunc()\n       \t\t\t\t\t\t\t\tif Length(queue) > 0 then\t\t// else nil\n       \t\t\t\t\t\t\t\t\tbegin\n       \t\t\t\t\t\t\t\t\t\tlocal data := queue[0];\n       \t\t\t\t\t\t\t\t\t\tRemoveSlot(queue, 0);\n       \t\t\t\t\t\t\t\t\t\tdata;\n       \t\t\t\t\t\t\t\t\tend,\n\n       \tEnQueue:\t\t\t\tfunc(data)\n       \t\t\t\t\t\t\t\tbegin\n       \t\t\t\t\t\t\t\t\tAddArraySlot(queue, data);\n       \t\t\t\t\t\t\t\t\tnil;\n       \t\t\t\t\t\t\t\tend,\n\n       \tGetQueueSize:\t\tfunc() Length(queue),\n\n       \tIsEmpty:\t\t\t\tfunc() Length(queue) = 0,\n       },\n     ProtoClone:\n       func(object)\n       begin\n       \tlocal f :=\n       \t\tfunc native(obj)\n       \t\tbegin\n       \t\t\tif not IsFrame(obj) or IsFunction(obj) then\n       \t\t\t\tThrow('|evt.ex.msg|, \"ProtoClone only works with frames.\");\n\n       \t\t\tlocal new := {_proto: obj};\n       \t\t\tforeach slot, value in obj do\n       \t\t\t\tif IsFrame(value) and not IsFunction(value) then\n       \t\t\t\t\tnew.(slot) := call f with (value);\n       \t\t\tnew;\n       \t\tend;\n\n       \tcall f with (object);\n       end,\n     WaitForTerminal:\n       func(options)\n       begin\n       \tlocal x := fsm_private_context;\n\n       \tif x.waitView\n       \tor x.level <> 0\n       \tor x.pendingEventQueue:IsEmpty() then\n       \t\treturn;\n\n       \tx.waitView := BuildContext(waitViewTemplate);\n       \tx.waitView:SetOwnerContext(x, options);\n       \tx.waitView:ModalDialog();\n       \tx.waitAborted;\t\t// return the value of waitAborted (true = user aborted via the status slip, nil = FSM terminal state was reached normally)\n       end,\n     waitViewTemplate:\n       {\tviewClass:\t\t\t\t\tclView,\n       \tviewFlags:\t\t\t\t\tvVisible,\n       \tviewFormat:\t\t\t\t\tvfNone,\n       \tviewBounds:\t\t\t\t\t{\tleft:\t\t\t0,\n       \t\t\t\t\t\t\t\t\t\t\ttop:\t\t\t0,\n       \t\t\t\t\t\t\t\t\t\t\tright:\t\t0,\n       \t\t\t\t\t\t\t\t\t\t\tbottom:\t\t0,\t},\n\n       \tstatusView:\t\t\t\t\tnil,\n       \tstatusViewOptions:\t\tnil,\n        \tfsmContext:\t\t\t\t\tnil,\n        \taborted:\t\t\t\t\t\tnil,\n\n       \tSetOwnerContext:\t\t\tfunc(owner, options)\n       \t\t\t\t\t\t\t\t\t\tbegin\n       \t\t\t\t\t\t\t\t\t\t\tself.statusView := nil;\n       \t\t\t\t\t\t\t\t\t\t\tself.statusViewOptions := options;\t\t// frame of options the caller of WaitForTerminal is passing us (e.g.  progress messages, etc.)\n       \t\t\t\t\t\t\t\t\t\t\tself.fsmContext := owner;\t\t\t\t// the fsm_private_context slot of the FSM\n       \t\t\t\t\t\t\t\t\t\t\tself.aborted := nil;\n       \t\t\t\t\t\t\t\t\t\tend,\n\n       \tviewIdleScript:\t\t\t\tfunc()\n       \t\t\t\t\t\t\t\t\t\tbegin\n       \t\t\t\t\t\t\t\t\t\t\tstatusView := BuildContext(statusViewTemplate);\n       \t\t\t\t\t\t\t\t\t\t\tstatusView:SetOwnerContext(self, statusViewOptions);\n       \t\t\t\t\t\t\t\t\t\t\tstatusView:ModalDialog();\n       \t\t\t\t\t\t\t\t\t\t\tnil;\n       \t\t\t\t\t\t\t\t\t\tend,\n\n       \tviewSetupDoneScript:\tfunc()\n       \t\t\t\t\t\t\t\t\t\tbegin\n       \t\t\t\t\t\t\t\t\t\t\tinherited:?ViewSetupDoneScript();\n       \t\t\t\t\t\t\t\t\t\t\tif not statusViewOptions then\n       \t\t\t\t\t\t\t\t\t\t\t\t:SetUpIdle(2000);\n       \t\t\t\t\t\t\t\t\t\t\telse if statusViewOptions.delayUntilStatusVisible then\n       \t\t\t\t\t\t\t\t\t\t\t\t:SetUpIdle(if statusViewOptions.delayUntilStatusVisible <= 0 then 1 else statusViewOptions.delayUntilStatusVisible);\n       \t\t\t\t\t\t\t\t\t\tend,\n\n       \tviewQuitScript:\t\t\tfunc()\n       \t\t\t\t\t\t\t\t\t\tbegin\n       \t\t\t\t\t\t\t\t\t\t\tif statusView then\n       \t\t\t\t\t\t\t\t\t\t\t\tstatusView:Close();\n       \t\t\t\t\t\t\t\t\t\t\tfsmContext.waitAborted := aborted;\n       \t\t\t\t\t\t\t\t\t\t\tfsmContext.waitView := nil;\n       \t\t\t\t\t\t\t\t\t\tend,\n\n       \tstatusViewTemplate:\t\t{\t_proto:\t\t\t\t\t\t\t\tprotoStatusTemplate,\n       \t\t\t\t\t\t\t\t\t\t\tinitialSetup:\t\t\t\t\t\tnil,\n       \t\t\t\t\t\t\t\t\t\t\twaitView:\t\t\t\t\t\t\tnil,\n       \t\t\t\t\t\t\t\t\t\t\tdelayUntilAbortTimer:\t\tnil,\n       \t\t\t\t\t\t\t\t\t\t\tdelayUntilAbortVisible:\t\tnil,\n       \t\t\t\t\t\t\t\t\t\t\tabortButtonText:\t\t\t\tnil,\n\n       \t\t\t\t\t\t\t\t\t\t\tviewIdleScript:\t\t\t\t\tfunc()\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tbegin\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tinherited:?viewIdleScript();\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tlocal contents :=\t{\tname:\t\t'vBarber,\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tvalues:\t\t{\tbarber:\t\ttrue,\t},\t};\n\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tif delayUntilAbortVisible then\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tbegin\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tdelayUntilAbortTimer := delayUntilAbortTimer + 300;\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tif delayUntilAbortTimer > delayUntilAbortVisible then\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tbegin\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tdelayUntilAbortVisible := nil;\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tcontents.values.primary := {\ttext:\t\t\tabortButtonText,\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tscript:\t\tfunc()\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tbegin\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\twaitView.aborted := true;\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\twaitView:Close();\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tend,\t};\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tbase:ViewSet(contents);\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\treturn 300;\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tend;\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tend;\n\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tbase:UpdateIndicator(contents);\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t300;\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tend,\n\n       \t\t\t\t\t\t\t\t\t\t\tviewSetupDoneScript:\t\tfunc()\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tbegin\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tinherited:?ViewSetupDoneScript();\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t:SetUpIdle(100);\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tself.delayUntilAbortTimer := 0;\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tend,\n\n       \t\t\t\t\t\t\t\t\t\t\tSetOwnerContext:\t\t\t\tfunc(owner, options)\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tbegin\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tself.waitView := owner;\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tself.delayUntilAbortVisible := if options then options.delayUntilAbortVisible else 8000;\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tself.abortButtonText := if options and options.abortButtonText then options.abortButtonText else \"Abort\";\n       \t\t\t\t\t\t\t\t\t\t\t\t     \t\t\t\t\t\t\t\t\tself.initialSetup := {\tname:\t\t'vBarber,\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tvalues:\t\t{\ticon:\t\t\t\t\tROM_routeUpdateBitmap,\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tstatusText:\t\tif options then options.statusText else \"Please wait...\",\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\ttitleText:\t\t\tif options then options.titleText else nil,\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tbarber:\t\t\t\ttrue,\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tprimary:\t\t\tnil,\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tcloseBox:\t\t\tnil,\t},\t};\n       \t\t\t\t\t\t\t\t\t\t\t\t     \t\t\t\t\t\t\t\tend,\n       \t\t\t\t\t\t\t\t\t\t},\n       },\n     ExceptionHandler:\n       func(exception)\n       begin\n       \tlocal x := fsm_private_context;\n       \tlocal message :=\tif x then\n       \t\t\t\t\t\t\t\t\t\"The following exception occured in event (\"\n       \t\t\t\t\t\t\t\t\t& x.currentEvent\n       \t\t\t\t\t\t\t\t\t& \") of state (\"\n       \t\t\t\t\t\t\t\t\t& x.currentState\n       \t\t\t\t\t\t\t\t\t& \") of finite state machine (\"\n       \t\t\t\t\t\t\t\t\t& x.fsm.declareSelf\n       \t\t\t\t\t\t\t\t\t& \"):  \"\n       \t\t\t\t\t\t\t\telse\n       \t\t\t\t\t\t\t\t\t\"The following exception occured:  \";\n\n       \tlocal exceptionStr := \"<unable to create string representation of exception frame>\";\n       \ttry\n       \t\texceptionStr := :ObjectToString(exception);\n       \tonexception |evt.ex| do\n       \t\tnil;\n\n       \t:ExceptionHandler_Notify(message & exceptionStr);\n       \tnil;\n       end,\n     ObjectToString:\n       // Converts almost any NewtonScript data type into a string representation.\n       // Does NOT handle recursive/self-referencing frames.\n       // Does NOT follow _proto & _parent pointers.\n       // Does NOT check for out-of-memory conditions, bad object refs, et cetera.\n\n       func(obj)\n       begin\n       \tlocal separator := \", \";\n       \tlocal separatorLen := StrLen(separator);\n\n       \tlocal p :=\n       \t\tfunc(s)\n       \t\tif EndsWith(s, separator) then\n       \t\t\tStrMunger(s, StrLen(s) - separatorLen, nil, nil, 0, nil)\n       \t\telse\n       \t\t\ts;\n\n       \tlocal f :=\n       \t\tfunc(obj)\n       \t\tbegin\n       \t\t\t(\tif IsFunction(obj) then\n       \t\t\t\t\t\"func(\" & NumberStr(GetFunctionArgCount(obj)) & (if GetFunctionArgCount(obj) = 1 then \" arg)\" else \" args)\")\n\n       \t\t\t\telse if IsFrame(obj) then\n       \t\t\t\t\tbegin\n       \t\t\t\t\t\tlocal s := \"{\";\n       \t\t\t\t\t\tforeach slot, item in obj do\n       \t\t\t\t\t\t\ts := s & SPrintObject(slot) & \": \" &\n       \t\t\t\t\t\t\t\tif slot = '_parent or slot = '_proto then\n       \t\t\t\t\t\t\t\t\t\"<ignored>\" & separator\n       \t\t\t\t\t\t\t\telse\n       \t\t\t\t\t\t\t\t\tcall f with (item);\n       \t\t\t\t\t\tcall p with (s) & \"}\";\n       \t\t\t\t\tend\n\n       \t\t\t\telse if IsArray(obj) then\n       \t\t\t\t\tbegin\n       \t\t\t\t\t\tlocal s := \"[\";\n       \t\t\t\t\t\tforeach item in obj do\n       \t\t\t\t\t\t\ts := s & call f with (item);\n       \t\t\t\t\t\tcall p with (s) & \"]\";\n       \t\t\t\t\tend\n\n       \t\t\t\telse if IsString(obj) then\n       \t\t\t\t\t$\" & obj & $\"\n\n       \t\t\t\telse if IsSymbol(obj) then\n       \t\t\t\t\t$' & obj\n\n       \t\t\t\telse if IsNumber(obj) or IsInteger(obj) then\n       \t\t\t\t\tNumberStr(obj)\n\n       \t\t\t\telse if IsImmediate(obj) then\n       \t\t\t\t\tif not obj then\n       \t\t\t\t\t\t\"nil\"\n       \t\t\t\t\telse if obj = true then\n       \t\t\t\t\t\t\"true\"\n       \t\t\t\t\telse\n       \t\t\t\t\t\tSPrintObject(obj)\n\n       \t\t\t\telse\n       \t\t\t\t\tSPrintObject(obj)\n\n       \t\t\t) & separator;\n       \t\tend;\n\n       \tcall p with (call f with (obj));\n       end,\n     DoEvent_Check:\n       func(where)\t\t// This routine checks to see if the FSM has been unexpectedly disposed.  That's especially bad if there's a delayed action/call/send about to trigger!\n       begin\n       \tlocal x := fsm_private_context;\n       \tif x then\n       \t\treturn x;\n\n       \tif kDebugOn then\n       \t\t:?ExceptionHandler_Notify(\"An active protoFSM object has mysteriously vanished!  Discovered in \" & SPrintObject(where) & \".  You should consider resetting your Newton device now.\");\n\n       \tnil;\n       end,\n     ExceptionHandler_Notify:\n       func(message)\n       begin\n       \tGetRoot():Notify(kNotifyAlert, kAppName, message);\n\n       \tif kDebugOn then\n       \t\tbegin\n       \t\t\tprint(message);\n       \t\t\tif GetGlobalVar('BreakOnThrows) then\n       \t\t\t\tBreakLoop();\n       \t\tend;\n\n       \tnil;\n       end,\n     _proto: @218\n    };\n\n\nconstant |layout_protoFSM| := _userproto000;\n// End of file protoFSM\n// Beginning of text file ExampleFSM\nDefConst(\t'kExampleFSMContext,\n\t\t\t\t{\tfTheAnswerToTheUltimateQuestionOfLifeTheUniverseAndEverything:\t\tnil,\n\n\t\t\t\t\tDebugFSM:\t\t\t\tfunc(reason, state, event, params)\n\t\t\t\t\t\t\t\t\t\t\t\t\tbegin\n\t\t\t\t\t\t\t\t\t\t\t\t\t\tlocal s :=\t\"Reason = \" & :ObjectToString(reason)\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t& \"\\nState = \" & :ObjectToString(state)\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t& \"\\nEvent = \" & :ObjectToString(event)\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t& \"\\nParams = \" & :ObjectToString(params);\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t:MTrace(s);\n\t\t\t\t\t\t\t\t\t\t\t\t\t\tprint(SubstituteChars(s, \"\\n\", \"\\t\"));\n\t\t\t\t\t\t\t\t\t\t\t\t\tend,\n\n\t\t\t\t\tExceptionHandler:\t\tfunc(exception)\n\t\t\t\t\t\t\t\t\t\t\t\t\tbegin\n\t\t\t\t\t\t\t\t\t\t\t\t\t\tinherited:?ExceptionHandler(exception);\t\t// Implement your own exception handler here, or use the cheesy default one provided by protoFSM.\n\t\t\t\t\t\t\t\t\t\t\t\t\tend,\n\n\t\t\t\t\tMTrace:\t\t\t\t\tfunc(s)\n\t\t\t\t\t\t\t\t\t\t\t\t\tbegin\n\t\t\t\t\t\t\t\t\t\t\t\t\t\tSetValue(GetRoot().(kAppSymbol).vTraceBox, 'text, s);\n\t\t\t\t\t\t\t\t\t\t\t\t\t\tRefreshViews();\n\t\t\t\t\t\t\t\t\t\t\t\t\tend,\n\n\t\t\t\t\tTraceFSM:\t\t\t\tfunc(when, state, event, params)\n\t\t\t\t\t\t\t\t\t\t\t\t\tbegin\n\t\t\t\t\t\t\t\t\t\t\t\t\t\tlocal s :=\t\"When = \" & :ObjectToString(when)\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t& \"\\nState = \" & :ObjectToString(state)\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t& \"\\nEvent = \" & :ObjectToString(event)\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t& \"\\nParams = \" & :ObjectToString(params);\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t:MTrace(s);\n\t\t\t\t\t\t\t\t\t\t\t\t\t\tprint(SubstituteChars(s, \"\\n\", \"\\t\"));\n\t\t\t\t\t\t\t\t\t\t\t\t\tend,\t}\t);\n\nDefConst(\t'kExampleFSM,\n\t\t\t\tcall kFSMBuildTemplateFunc with (\t'ExampleFSM,\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tkExampleFSMContext,\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tHOME & \"ExampleFSM.f\",\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tGetLayout(\"protoFSM\")\t\t)\t);\n\n// See ResetFSM in Main.t for Instantiate syntax.\n// End of text file ExampleFSM\n// Beginning of file Main.t\n\n// Before Script for \"Example FSM\"\n//\tNewton Developer Technical Support Sample Code\n//\tMaint.t - An NTK Finite State Machine Example Implementation\n//\tby Jim Schram, Newton Developer Technical Support\n//\tCopyright ©1996 Apple Computer, Inc.  All rights reserved.\n//\n//\tYou may incorporate this sample code into your applications without\n//\trestriction.  This sample code has been provided \"AS IS\" and the\n//\tresponsibility for its operation is 100% yours.  You are not\n//\tpermitted to modify and redistribute the source as \"DTS Sample Code.\"\n//\tIf you are going to re-distribute the source, we require that you\n//\tmake it clear in the source that the code was descended from\n//\tApple-provided sample code, but that you've made changes.\n\n\nExample FSM :=\n    {title: kAppName & \" (Text Files FSM)\",\n     viewBounds: {left: 0, top: 10, right: 219, bottom: 205},\n     viewFormat: 83952209,\n     viewSetupDoneScript:\n       func()\n       begin\n       \t:ResetFSM();\n       end,\n     FSM: nil,\n     viewQuitScript:\n       // must return the value of inherited:?viewQuitScript();\n       func()\n       begin\n       \tFSM := FSM:Dispose();\n       \tinherited:?viewQuitScript();\t\t// this method is defined internally\n       end,\n     ResetFSM:\n       func()\n       begin\n       \tif FSM then\n       \t\tFSM := FSM:Dispose();\n\n       \tFSM := kExampleFSM:Instantiate();\n\n       \tFSM:DoEvent('Create, [\"The answer to the ultimate question of life the universe and everything is 42.\"]);\n       end,\n     reorienttoscreen: ROM_DefRotateFunc,\n     viewSetupFormScript:\n       func()\n       begin\n       \t// resize to fit on all \"small\" newtons.\n       \tconstant kMaxWidth := 240;\n       \tconstant kMaxHeight := 336;\n\n       \tlocal b := GetAppParams();\n       \tself.viewBounds := RelBounds(b.appAreaLeft, b.appAreaTop,\n       \t\t\t\t\t\t\t\t\t\t  MIN(b.appAreaWidth, kMaxWidth),\n       \t\t\t\t\t\t\t\t\t\t  MIN(b.appAreaHeight, kMaxHeight));\n       end,\n     debug: \"Example FSM\",\n     _proto: @157\n    };\n\nReset :=\n    {\n     buttonClickScript:\n       func()\n       begin\n       \t:ResetFSM();\n       end,\n     text: \"Reset\",\n     viewBounds: {left: 82, top: 26, right: 142, bottom: 46},\n     debug: \"Reset\",\n     _proto: @226\n    };\nAddStepForm(Example FSM, Reset);\n\n\nEvent 1 :=\n    {\n     buttonClickScript:\n       func()\n       begin\n       \tif FSM:IsBusy() then\n       \t\tGetRoot():Notify(kNotifyAlert, kAppName, \"The state machine is busy.  Please try again later.\");\n       \telse\n       \t\tFSM:DoEvent('Event1, nil);\n       end,\n     text: \"Event 1\",\n     viewBounds: {left: 34, top: 58, right: 102, bottom: 78},\n     debug: \"Event 1\",\n     _proto: @226\n    };\nAddStepForm(Example FSM, Event 1);\n\n\nEvent 2 :=\n    {\n     buttonClickScript:\n       func()\n       begin\n       \tif FSM:IsBusy() then\n       \t\tGetRoot():Notify(kNotifyAlert, kAppName, \"The state machine is busy.  Please try again later.\");\n       \telse\n       \t\tFSM:DoEvent('Event2, nil);\n       end,\n     text: \"Event 2\",\n     viewBounds: {left: 122, top: 58, right: 190, bottom: 78},\n     debug: \"Event 2\",\n     _proto: @226\n    };\nAddStepForm(Example FSM, Event 2);\n\n\nvTraceBox :=\n    {text: \"\",\n     viewBounds: {left: 9, top: 89, right: 218, bottom: 170},\n     viewJustify: 0,\n     viewFont: simpleFont9,\n     debug: \"vTraceBox\",\n     _proto: @218\n    };\nAddStepForm(Example FSM, vTraceBox);\nStepDeclare(Example FSM, vTraceBox, 'vTraceBox);\n\n\nconstant |layout_Main.t| := Example FSM;\n// End of file Main.t",
+   "chars": 28358
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/Altered States-5/Using Text Files/ExampleFSM",
+   "kind": "text",
+   "text": "DefConst(\t'kExampleFSMContext,\n\t\t\t\t{\tfTheAnswerToTheUltimateQuestionOfLifeTheUniverseAndEverything:\t\tnil,\n\n\t\t\t\t\tDebugFSM:\t\t\t\tfunc(reason, state, event, params)\n\t\t\t\t\t\t\t\t\t\t\t\t\tbegin\n\t\t\t\t\t\t\t\t\t\t\t\t\t\tlocal s :=\t\"Reason = \" & :ObjectToString(reason)\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t& \"\\nState = \" & :ObjectToString(state)\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t& \"\\nEvent = \" & :ObjectToString(event)\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t& \"\\nParams = \" & :ObjectToString(params);\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t:MTrace(s);\n\t\t\t\t\t\t\t\t\t\t\t\t\t\tprint(SubstituteChars(s, \"\\n\", \"\\t\"));\n\t\t\t\t\t\t\t\t\t\t\t\t\tend,\n\n\t\t\t\t\tExceptionHandler:\t\tfunc(exception)\n\t\t\t\t\t\t\t\t\t\t\t\t\tbegin\n\t\t\t\t\t\t\t\t\t\t\t\t\t\tinherited:?ExceptionHandler(exception);\t\t// Implement your own exception handler here, or use the cheesy default one provided by protoFSM.\n\t\t\t\t\t\t\t\t\t\t\t\t\tend,\n\n\t\t\t\t\tMTrace:\t\t\t\t\tfunc(s)\n\t\t\t\t\t\t\t\t\t\t\t\t\tbegin\n\t\t\t\t\t\t\t\t\t\t\t\t\t\tSetValue(GetRoot().(kAppSymbol).vTraceBox, 'text, s);\n\t\t\t\t\t\t\t\t\t\t\t\t\t\tRefreshViews();\n\t\t\t\t\t\t\t\t\t\t\t\t\tend,\n\n\t\t\t\t\tTraceFSM:\t\t\t\tfunc(when, state, event, params)\n\t\t\t\t\t\t\t\t\t\t\t\t\tbegin\n\t\t\t\t\t\t\t\t\t\t\t\t\t\tlocal s :=\t\"When = \" & :ObjectToString(when)\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t& \"\\nState = \" & :ObjectToString(state)\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t& \"\\nEvent = \" & :ObjectToString(event)\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t& \"\\nParams = \" & :ObjectToString(params);\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t:MTrace(s);\n\t\t\t\t\t\t\t\t\t\t\t\t\t\tprint(SubstituteChars(s, \"\\n\", \"\\t\"));\n\t\t\t\t\t\t\t\t\t\t\t\t\tend,\t}\t);\n\nDefConst(\t'kExampleFSM,\n\t\t\t\tcall kFSMBuildTemplateFunc with (\t'ExampleFSM,\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tkExampleFSMContext,\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tHOME & \"ExampleFSM.f\",\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tGetLayout(\"protoFSM\")\t\t)\t);\n\n// See ResetFSM in Main.t for Instantiate syntax.",
+   "chars": 1564
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/NIE1.1 API.pdf",
+   "kind": "pdf",
+   "text": "",
+   "download": "unpacked/7a71625a37e3/NIE1.1 API.pdf",
+   "chars": 136412,
+   "preview": "ð\n\nNewtonApplication\nDevelopment\n\nNewton Internet Enabler\n\nð\nVersion 1.1\n© Apple Computer, Inc. 1996\n\n\n Apple Computer, Inc.\n© 1996, Apple Computer, Inc.\nAll rights reserved.\nNo part of this publication or the\nsoftware described in it may be\nreproduced, stored in a retrieval\nsystem, or transmitted, in any form\nor by any means, mechanical,\nelectronic, photocopying,\nrecording, or otherwise, without\nprior written permission of Apple\nComputer, Inc., except in the\nnormal use of the software or to\nmake a backup copy of the\nsoftware. The same proprietary\nand copyright notices must be\naffixed to any "
+  },
+  {
+   "file": "Newton_Internet_Enabler.sea.hqx/Newton Internet Enabler 1.0/For Developers Only/NIE API Guide.pdf",
+   "kind": "pdf",
+   "text": "",
+   "download": "unpacked/53c73d1401c0/NIE API Guide.pdf",
+   "chars": 117457,
+   "preview": "ð\n\nNewtonApplication\nDevelopment\n\nNewton Internet Enabler\n\nð\nVersion 1.0\n© Apple Computer, Inc. 1996\n\n\n Apple Computer, Inc.\n© 1996, Apple Computer, Inc.\nAll rights reserved.\nNo part of this publication or the\nsoftware described in it may be\nreproduced, stored in a retrieval\nsystem, or transmitted, in any form\nor by any means, mechanical,\nelectronic, photocopying,\nrecording, or otherwise, without\nprior written permission of Apple\nComputer, Inc., except in the\nnormal use of the software or to\nmake a backup copy of the\nsoftware. The same proprietary\nand copyright notices must be\naffixed to any "
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/protoFSM-6/NTJ-FSM Article.pdf",
+   "kind": "pdf",
+   "text": "",
+   "download": "unpacked/17cc64c20542/NTJ-FSM Article.pdf",
+   "chars": 9399,
+   "preview": "Finite State Machines. A model for Newton Communications.\nCommunications between the Newton and other devices tends to be a\ncomplex task. Between managing the endpoint, and handling the interactions\nwith the user there is a lot going on. Modeling the communications using a\nFinite State Machine provides a way of simplifying the task of designing a\ncommunications based application.\nWhat exactly is a Finite State Machine\nA Finite State Machine (FSM or simply state machine) is a collection of\nstates, events, actions and transitions between states. Here we see an example\nof a simple FSM:\n\nEvent1\nAc"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/Thumb-7/NTJ-FSM Article.pdf",
+   "kind": "pdf",
+   "text": "",
+   "download": "unpacked/17cc64c20542/NTJ-FSM Article.pdf",
+   "chars": 9399,
+   "preview": "Finite State Machines. A model for Newton Communications.\nCommunications between the Newton and other devices tends to be a\ncomplex task. Between managing the endpoint, and handling the interactions\nwith the user there is a lot going on. Modeling the communications using a\nFinite State Machine provides a way of simplifying the task of designing a\ncommunications based application.\nWhat exactly is a Finite State Machine\nA Finite State Machine (FSM or simply state machine) is a collection of\nstates, events, actions and transitions between states. Here we see an example\nof a simple FSM:\n\nEvent1\nAc"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/protoFSM-4/NTJ-FSM Article.pdf",
+   "kind": "pdf",
+   "text": "",
+   "download": "unpacked/17cc64c20542/NTJ-FSM Article.pdf",
+   "chars": 9399,
+   "preview": "Finite State Machines. A model for Newton Communications.\nCommunications between the Newton and other devices tends to be a\ncomplex task. Between managing the endpoint, and handling the interactions\nwith the user there is a lot going on. Modeling the communications using a\nFinite State Machine provides a way of simplifying the task of designing a\ncommunications based application.\nWhat exactly is a Finite State Machine\nA Finite State Machine (FSM or simply state machine) is a collection of\nstates, events, actions and transitions between states. Here we see an example\nof a simple FSM:\n\nEvent1\nAc"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/Thumb-4/NTJ-FSM Article.pdf",
+   "kind": "pdf",
+   "text": "",
+   "download": "unpacked/17cc64c20542/NTJ-FSM Article.pdf",
+   "chars": 9399,
+   "preview": "Finite State Machines. A model for Newton Communications.\nCommunications between the Newton and other devices tends to be a\ncomplex task. Between managing the endpoint, and handling the interactions\nwith the user there is a lot going on. Modeling the communications using a\nFinite State Machine provides a way of simplifying the task of designing a\ncommunications based application.\nWhat exactly is a Finite State Machine\nA Finite State Machine (FSM or simply state machine) is a collection of\nstates, events, actions and transitions between states. Here we see an example\nof a simple FSM:\n\nEvent1\nAc"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/Sample ISP Templates/Sample ISP Templates.f",
+   "kind": "source",
+   "text": "// Copyright (c) 1996 Apple Computer, Inc.  All rights reserved.\n//\n// This file defines an autopackage that can add link templates to the newton\n// Internet setup application. A template can define any standard slot in a\n// link setups soup entry.\n//\n// The order in which templates are defined does not matter because the setups\n// will be displayed alphabetically by setupName.  Each template must have a unique\n// symbol to define it.\n//\n// Slots not defined in a template will not be modified when the template is selected.\n//\n// The available slot names and default values are as follows:\n/*\n{\tsetupName:\t\t\t\t\t\"Untitled Setup\",\n\tphysicalLayer:\t\t\t\t'modem,\n    linkLayer:\t\t\t\t\t\t'PPP,\n    localAddress:\t\t\t\t[0, 0, 0, 0],\n    localAddressFixed:\t\tnil,\n    gatewayAddress:\t\t\t[0, 0, 0, 0],\n  \tgatewayAddressFixed:\tnil,\n    phoneNumber:\t\t\t\t\"\",\n \tuserName:\t\t\t\t\t\"\",\n \tpassWord:\t\t\t\t\t\t\"\",\n    dnsServerAddress:\t\t[0, 0, 0, 0],\n    defaultDomain:\t\t\t\t\".\",\n    loginInfo:\t\t\t\t\t{\tinterpreterSymbol:\t'Default,\n\t\t\t\t\t\t\t\t\t\tloginScriptTimeout:\t60,\n\t\t\t\t\t\t\t\t\t\tloginInstructions:\t\t[ ],\t},\t},\n*/\n\n\n// For information on link setup frames see the NIE API documentation.\nDefConst(\t'kLinkSetupTemplates,\n\t\t\t\t{\tSprynet:\n\t\t\t\t\t\t{\tsetupName:\t\t\t\t\"Sprynet\",\n\t\t\t\t\t\t\tphoneNumber:\t\t\t\"(408) 980-1044\",\n\t\t\t\t\t\t\tlocalAddress:\t\t\t[0, 0, 0, 0],\n\t\t\t\t\t\t\tgatewayAddress:\t\t[0, 0, 0, 0],\n\t\t\t\t\t\t\tdnsServerAddress:\t[149, 174, 211, 5],\n\t\t\t\t\t\t\tuserName:\t\t\t\t\"<EnterNameHere>\",\n\t\t\t\t\t\t\tpassWord:\t\t\t\t\t\"bogusPassword\",\n\t\t\t\t\t\t\tdefaultDomain:\t\t\t\".\",\n\t\t\t\t\t\t\tloginInfo:\n\t\t\t\t\t\t\t\t{\tinterpreterSymbol:\t'default,\n\t\t\t\t\t\t\t\t\tloginScriptTimeout:\t60,\n\t\t\t\t\t\t\t\t\tloginInstructions:\t\t[\n\t\t\t\t\t\t\t\t\t\t{\ttype:\t'sendCR\t,\t\t\t\t\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t\t{\ttype:\t'sendCR,\t\t\t\t\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t\t{\ttype:\t'sendCR\t,\t\t\t\t\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t\t{\ttype:\t'waitFor,\t\tdata:\t\t\"ame:\"\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t\t{\ttype:\t'send,\t\t\tdata:\t\t\"CIS\"\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t\t{\ttype:\t'sendCR\t,\t\t\t\t\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t\t{\ttype:\t'waitFor,\t\tdata:\t\t\"ID\"\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t\t{\ttype:\t'userName,\t\t\t\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t\t{\ttype:\t'send,\t\t\tdata:\t\t\"/GO:PPPCONCEC\"\t},\n\t\t\t\t\t\t\t\t\t\t{\ttype:\t'sendCR\t,\t\t\t\t\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t\t{\ttype:\t'waitFor,\t\tdata:\t\t\"word:\"\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t\t{\ttype:\t'password\t,\t\t\t\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t\t{\ttype:\t'sendCR\t,\t\t\t\t\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t],\t},\t},\n\t\t\t\t\tIterservSprintlink:\n\t\t\t\t\t\t{\tsetupName:\t\t\t\t\"Iterserv/Sprintlink\",\n\t\t\t\t\t\t\tphoneNumber:\t\t\t\"(800) 240-6689\",\n\t\t\t\t\t\t\tlocalAddress:\t\t\t[0, 0, 0, 0],\n\t\t\t\t\t\t\tgatewayAddress:\t\t[0, 0, 0, 0],\n\t\t\t\t\t\t\tdnsServerAddress:\t[158, 252, 0, 12],\n\t\t\t\t\t\t\tuserName:\t\t\t\t\"<EnterNameHere>\",\n\t\t\t\t\t\t\tpassWord:\t\t\t\t\t\"bogusPassword\",\n\t\t\t\t\t\t\tdefaultDomain:\t\t\t\".\",\n\t\t\t\t\t\t\tloginInfo:\n\t\t\t\t\t\t\t\t{\tinterpreterSymbol:\t'default,\n\t\t\t\t\t\t\t\t\tloginScriptTimeout:\t60,\n\t\t\t\t\t\t\t\t\tloginInstructions:\t\t[\n\t\t\t\t\t\t\t\t\t\t{\ttype:\t'sendCR,\t\t\t\t\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t\t{\ttype:\t'waitFor,\t\tdata:\t\t\"name:\"\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t\t{\ttype:\t'userName,\t\t\t\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t\t{\ttype:\t'sendCR,\t\t\t\t\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t\t{\ttype:\t'waitFor,\t\tdata:\t\t\"word:\"\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t\t{\ttype:\t'password,\t\t\t\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t\t{\ttype:\t'sendCR\t,\t\t\t\t\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t\t{\ttype:\t'waitFor,\t\tdata:\t\t\"LINK:\"\t\t\t\t\t\t},\n\t\t\t\t\t\t\t\t\t],\t},\t},\t}\t);\n\n\nDefConst(\t'kRegLinkTemplate,\n\t\t\t\tfunc(symbol, template)\n\t\t\t\tbegin\n\t\t\t\t\tif not GlobalVarExists('linkTemplateRegistry) then\n\t\t\t\t\t\tDefGlobalVar('linkTemplateRegistry, EnsureInternal({}));\n\t\t\t\t\tlinkTemplateRegistry.(EnsureInternal(symbol)) := template;\n\t\t\t\tend\t);\n\nDefConst(\t'kUnRegLinkTemplate,\n\t\t\t\tfunc(symbol)\n\t\t\t\tbegin\n\t\t\t\t\tif GlobalVarExists('linkTemplateRegistry) then\n\t\t\t\t\t\tRemoveSlot(linkTemplateRegistry, symbol);\n\t\t\t\tend\t);\n\nInstallScript :=\t\tfunc(partFrame, removeFrame)\n\t\t\t\t\t\t\tbegin\n\t\t\t\t\t\t\t\tremoveFrame.(EnsureInternal('symbols)) := EnsureInternal([]);\n\t\t\t\t\t\t\t\tforeach sym, template in kLinkSetupTemplates do\n\t\t\t\t\t\t\t\t\tbegin\n\t\t\t\t\t\t\t\t\t\tcall kRegLinkTemplate with (sym, template);\n\t\t\t\t\t\t\t\t\t\tAddArraySlot(removeFrame.symbols, EnsureInternal(sym));\n\t\t\t\t\t\t\t\t\tend;\n\t\t\t\t\t\t\tend;\n\nRemoveScript :=\tfunc(removeFrame)\n\t\t\t\t\t\t\tbegin\n\t\t\t\t\t\t\t\tforeach sym in removeFrame.symbols do\n\t\t\t\t\t\t\t\t\tcall kUnRegLinkTemplate with (sym);\n\t\t\t\t\t\t\tend;",
+   "chars": 4003
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/Altered States-5/Using Text Files/ExampleFSM.f",
+   "kind": "source",
+   "text": "{\tGenesis:\t\t{\tterminal:\tTRUE,\n\t\t\t\t\t\t\tCreate:\t\t{\tnextState:\t'StateStart,\n\t\t\t\t\t\t\t\t\t\t\t\tAction:\t\t\tfunc(answer)\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tbegin\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tfTheAnswerToTheUltimateQuestionOfLifeTheUniverseAndEverything := answer;\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tprint(answer);\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tend,\t},\t},\n\n\tStateStart:\t{\tEvent1:\t\t{\tnextState:\t'State1,\n\t\t\t\t\t\t\t\t\t\t\t\tAction:\t\t\tfunc()\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tbegin\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t:DoEvent('Event2, nil);\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tend,\t},\n\n\t\t\t\t\t\t\tEvent2:\t\t{\tnextState:\t'State2,\n\t\t\t\t\t\t\t\t\t\t\t\tAction:\t\t\tfunc()\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tbegin\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t:DoEvent('Event1, nil);\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tend,\t},\t},\n\n\tState1:\t\t\t{\tEvent2:\t\t{\tnextState:\t'StateEnd,\n\t\t\t\t\t\t\t\t\t\t\t\tAction:\t\t\tfunc()\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tbegin\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t// If there is nothing to do in an Action function, there's really no need to supply the slot.\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t// See \"State 2 / Event 1 Action 4\" for an example of this.\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tend,\t},\t},\n\n\tState2:\t\t\t{\tEvent1:\t\t{\tnextState:\t'StateEnd,\t},\t},\n\n\tStateEnd:\t\t{\tterminal:\tTRUE,\t},\t}",
+   "chars": 1015
+  },
+  {
+   "file": "Newton_Internet_Enabler.sea.hqx/Newton Internet Enabler 1.0/For Developers Only/Include files/Inet Constants",
+   "kind": "text",
+   "text": "// Constants for using the Newton Internet Enabler\n// Copyright (c) 1994-1995 Apple Computer, Inc.  All rights reserved.\n\n\n// Transport service type constants\nconstant kTCP := 1;\nconstant kUDP := 2;\n\n\n// Utility functions for Internet applications\n\nDefConst('kNumtoHostAddr,func(addr)\nbegin\n\t// This is the inverse of HostAddrToNum\n\t// It converts a 4 byte array to a \"w.x.y.z\" string.\n\tlocal index, str := \"\";\n\n\t// A sanity check\n\tif Length(addr) <> 4 then begin\n\t\treturn nil;\n\tend;\n\n\tfor index := 0 to Length(addr) - 1 do begin\n\t\tstr := str & NumberStr(addr[index]);\n\t\tif index < Length(addr) - 1 then\n\t\t\tstr := str & \".\";\n\tend;\n\n\treturn str;\nend);\n\nDefConst('kHostAddrToNum,func(str)\nbegin\n\t// This is the inverse of NumToHostAddr\n\t// It converts a \"w.x.y.z\" string to a 4 byte array.\n\t// Actually the separators between the numbers can be any non-digits, except space\n\tlocal index := 0, partCnt := 0;\n\tlocal subNum := 0, digits := \"0123456789 \";\n\tlocal num := [0,0,0,0], processNum;\n\n\tfor index := 0 to StrLen(str) - 1 do begin\n\t\tch := StrPos(digits, SubStr(str, index, 1), 0);\n\t\tif not ch then begin\n\t\t\t// If first character is not a digit then skip junk at beginning\n\t\t\tif index = 0 then processNum := nil;\n\n\t\t\t// Not a digit.  Process number, unless skipping junk\n\t\t\tif processNum then begin\n\t\t\t\t// Truncate numbers greater than 255\n\t\t\t\tif subNum > 255 then subNum := 255;\n\t\t\t\tif partCnt < 4 then\n\t\t\t\t\tnum[partCnt] := subNum;\n\t\t\t\tpartCnt := partCnt + 1;\n\t\t\t\tsubNum := 0;\n\t\t\t\tprocessNum := nil;\n\t\t\tend;\n\t\tend else begin\n\t\t\t// Add the next digit to subNum (unless it was a space)\n\t\t\tif ch < 10 then\n\t\t\t\tsubNum := subNum * 10 + ch;\n\t\t\tprocessNum := true;\n\t\tend;\n\tend;\n\n\t// Truncate numbers greater than 255\n\tif subNum > 255 then subNum := 255;\n\n\t// Do the last part (which usually won't have a trailing .)\n\tif subNum <> 0 and partCnt < 4 then\n\t\tnum[partCnt] := subNum;\n\n\treturn num;\nend);\n\n\nDefConst('kIsIPAddr,func(str)\nbegin\n\t// This returns true if the string is an IP address (as opposed to a domain name)\n\t// cheap test now just tests if the string ends with a numeric character\n\tlocal digits := \"0123456789\";\n\tlocal len := strLen(str);\n\tif len > 0 and  StrPos(digits, SubStr(str, len - 1, 1), 0) then\n\t\ttrue\n\telse\n\t\tnil;\nend);\n\n\nDefConst('kPortAddrStruct, [\n\t\t'struct,\n\t\t['array,'byte,4],\n\t\t'short\n\t]);\n\n\nDefConst('kPortAddrData,{\n\targlist:\n\t[\n\t\t[0,0,0,0],\n\t\t0,\t// destination port number\n\n\t],\n\ttypelist: kPortAddrStruct,\n});\n\n\n// Use this to get Instantiate options\n// protocol must be kSLIP or kPPP\nDefConst('kGetEndpointConfigOptions, func(linkID,protocol)\n\treturn [\n\t\t{\n\t\t\tlabel:\t\"inet\",\n\t\t\ttype:\t\t'service,\n\t\t\topCode:\topSetRequired,\n\t\t\tresult:\tnil,\n\t\t},\n\t\t{\n\t\t\tlabel:\t\"ilid\",\t\t\t// set the link id\n\t\t\ttype:\t\t'option,\n\t\t\topCode:\topSetRequired,\n\t\t\tresult:\tnil,\n\t\t\tform:\t\t'template,\n\t\t\tdata:\n\t\t\t{\n\t\t\t\targlist:\n\t\t\t\t[\n\t\t\t\t\tlinkID\n\t\t\t\t],\n\t\t\t\ttypelist:\n\t\t\t\t[\n\t\t\t\t\t'struct,\n\t\t\t\t\t'ulong\n\t\t\t\t],\n\t\t\t},\n\t\t},\n\t\t{\n\t\t\tlabel:\t\"itsv\",\t\t\t// set the transport protocol (TCP or UCP)\n\t\t\ttype:\t\t'option,\n\t\t\topCode:\topSetRequired,\n\t\t\tresult:\tnil,\n\t\t\tform:\t\t'template,\n\t\t\tdata:\n\t\t\t{\n\t\t\t\targlist:\n\t\t\t\t[\n\t\t\t\t\tprotocol\n\t\t\t\t],\n\t\t\t\ttypelist:\n\t\t\t\t[\n\t\t\t\t\t'struct,\n\t\t\t\t\t'ulong\n\t\t\t\t],\n\t\t\t},\n\t\t},\n\t]);\n\n\nDefConst('kUDPReceiveOptions,\t[\n\t\t{\n\t\t\tlabel:\t\"iuds\",\t\t\t// get the UDP destination socket\n\t\t\ttype:\t\t'option,\n\t\t\topCode:\topGetCurrent,\n\t\t\tresult:\tnil,\n\t\t\tform:\t\t'template,\n\t\t\tdata: \tkPortAddrData,\n\t\t},\n\t\t{\n\t\t\tlabel:\t\"iuss\",\t\t\t// get the UDP source socket\n\t\t\ttype:\t\t'option,\n\t\t\topCode:\topGetCurrent,\n\t\t\tresult:\tnil,\n\t\t\tform:\t\t'template,\n\t\t\tdata:\t\tkPortAddrData,\n\t\t},\n\t]);\n\n\nDefConst('kINetBindOptions,func(localPort,useDefaultPort) begin\n\t\treturn [\n\t\t\t{\n\t\t\t\tlabel: \"ilpt\",\t\t\t\t// set the local port\n\t\t\t\ttype: 'option,\n\t\t\t\topCode: opSetRequired,\n\t\t\t\tresult: nil,\n\t\t\t\tform: 'template,\n\t\t\t\tdata:\n\t\t\t\t{\n\t\t\t\t\targlist:\n\t\t\t\t\t[\n\t\t\t\t\t\tlocalPort,\t\t\t// local port number\n\t\t\t\t\t\tuseDefaultPort\t// use default port\n\n\t\t\t\t\t],\n\t\t\t\t\ttypelist:\n\t\t\t\t\t[\n\t\t\t\t\t\t'struct,\n\t\t\t\t\t\t'short,\n\t\t\t\t\t\t'boolean\n\t\t\t\t\t],\n\t\t\t\t},\n\t\t\t},\n\t\t];\nend);\n\nDefConst('kTCPConnectOptions, func(remoteAddr,remotePort) begin\n\t\t\treturn [\n\t\t\t\t{\n\t\t\t\t\tlabel:\t\"itrs\",\t\t\t// set the TCP remote socket\n\t\t\t\t\ttype:\t\t'option,\n\t\t\t\t\topCode:\topSetRequired,\n\t\t\t\t\tresult:\tnil,\n\t\t\t\t\tform:\t\t'template,\n\t\t\t\t\tdata:\n\t\t\t\t\t{\n\t\t\t\t\t\targlist:\n\t\t\t\t\t\t[\n\t\t\t\t\t\t\tremoteAddr,\n\t\t\t\t\t\t\tremotePort,\t\t// remote port number\n\n\t\t\t\t\t\t],\n\t\t\t\t\t\ttypelist: kPortAddrStruct,\n\t\t\t\t\t},\n\t\t\t\t},\n\t\t\t];\n\tend);\n\nDefConst('kTCPListenOptions,\n\t\t\t[\n\t\t\t\t{\n\t\t\t\t\tlabel:\t\"itrs\",\t\t\t// get the TCP remote socket\n\t\t\t\t\ttype:\t\t'option,\n\t\t\t\t\topCode:\topGetCurrent,\n\t\t\t\t\tresult:\tnil,\n\t\t\t\t\tform:\t\t'template,\n\t\t\t\t\tdata:\tkPortAddrData,\n\t\t\t\t},\n\t\t\t];\n\t);\n\nDefConst('kGetIPAddressesOptions,\n\t[{\n         type    : 'option,\n         label   : \"iprf\",\n         opCode: opGetCurrent,\n         data    : {\n                  arglist: [\n                  \t\t[0,0,0,0],\n                  \t\t[0,0,0,0],\n                   ],\n                   typelist: [\n                   \t\t'struct,\n                   \t\t['array,'byte,4],\n                   \t\t['array,'byte,4],\n                   ]\n           }\n     }]);\n\n\nDefConst('kUDPPutBytesOptions,func(addr,port) begin\n\t\treturn\t[{\n\t\t\t\tlabel:\t\"iuds\",\t\t\t// set the UDP destination socket\n\t\t\t\ttype:\t\t'option,\n\t\t\t\topCode:\topSetRequired,\n\t\t\t\tresult:\tnil,\n\t\t\t\tform:\t\t'template,\n\t\t\t\tdata:\n\t\t\t\t{\n\t\t\t\t\targlist:\n\t\t\t\t\t[\n\t\t\t\t\t\taddr,\n\t\t\t\t\t\tport,\t\t// remote port number\n\n\t\t\t\t\t],\n\t\t\t\t\ttypelist: kPortAddrStruct,\n\t\t\t\t},\n\t\t\t}];\n\tend);",
+   "shared": true,
+   "chars": 5404
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/Altered States-3/Altered States.text",
+   "kind": "text",
+   "text": "// Text of project Altered States written on 5/8/96 at 4:46 PM\n// Beginning of file protoEvent\n\n// Before Script for \"_userproto000\"\n//\tNewton Developer Technical Support Sample Code\n//\tprotoEvent - An NTK Finite State Machine User Proto\n//\tby Jim Schram, Newton Developer Technical Support\n//\tCopyright ©1996 Apple Computer, Inc.  All rights reserved.\n//\n//\tYou may incorporate this sample code into your applications without\n//\trestriction.  This sample code has been provided \"AS IS\" and the\n//\tresponsibility for its operation is 100% yours.  You are not\n//\tpermitted to modify and redistribute the source as \"DTS Sample Code.\"\n//\tIf you are going to re-distribute the source, we require that you\n//\tmake it clear in the source that the code was descended from\n//\tApple-provided sample code, but that you've made changes.\n\n\n_userproto000 :=\n    {viewBounds: {left: 8, top: 16, right: 96, bottom: 32}, _proto: @218};\n\n\nconstant |layout_protoEvent| := _userproto000;\n// End of file protoEvent\n// Beginning of file protoState\n\n// Before Script for \"_userproto001\"\n//\tNewton Developer Technical Support Sample Code\n//\tprotoState - An NTK Finite State Machine User Proto\n//\tby Jim Schram, Newton Developer Technical Support\n//\tCopyright ©1996 Apple Computer, Inc.  All rights reserved.\n//\n//\tYou may incorporate this sample code into your applications without\n//\trestriction.  This sample code has been provided \"AS IS\" and the\n//\tresponsibility for its operation is 100% yours.  You are not\n//\tpermitted to modify and redistribute the source as \"DTS Sample Code.\"\n//\tIf you are going to re-distribute the source, we require that you\n//\tmake it clear in the source that the code was descended from\n//\tApple-provided sample code, but that you've made changes.\n\n\n_userproto001 :=\n    {viewBounds: {left: 8, top: 16, right: 112, bottom: 56}, _proto: @473};\n\n\nconstant |layout_protoState| := _userproto001;\n// End of file protoState\n// Beginning of file protoFSM\n\n// Before Script for \"_userproto002\"\n//\tNewton Developer Technical Support Sample Code\n//\tprotoFSM - An NTK Finite State Machine User Proto\n//\tby Jim Schram, Newton Developer Technical Support\n//\tCopyright ©1996 Apple Computer, Inc.  All rights reserved.\n//\n//\tYou may incorporate this sample code into your applications without\n//\trestriction.  This sample code has been provided \"AS IS\" and the\n//\tresponsibility for its operation is 100% yours.  You are not\n//\tpermitted to modify and redistribute the source as \"DTS Sample Code.\"\n//\tIf you are going to re-distribute the source, we require that you\n//\tmake it clear in the source that the code was descended from\n//\tApple-provided sample code, but that you've made changes.\n\nkFSMCleanUpFunc := func(fsmFrame)\nbegin\n\tlocal fsmSymbol, stateSymbol, eventSymbol, hasGenesisState;\n\n\tRemoveSlot(fsmFrame._proto, '_proto);\n\tRemoveSlot(fsmFrame._proto, 'viewBounds);\n\tRemoveSlot(fsmFrame, 'viewBounds);\n\n\tfsmFrame.fsm_private_states := {\t};\n\n\tif not fsmSymbol := GetSlot(fsmFrame, 'declareSelf) then\n\t\tbegin\n\t\t\tfsmSymbol := 'unknown;\n\t\t\tprint(\"A protoFSM implementation is unnamed (you forgot the declareSelf slot).\");\n\t\tend;\n\n\tif fsmFrame.stepChildren then\n\t\tforeach stateFrame in fsmFrame.stepChildren do\n\t\t\tbegin\n\t\t\t\tRemoveSlot(stateFrame, '_proto);\n\t\t\t\tRemoveSlot(stateFrame, 'viewBounds);\n\n\t\t\t\tif not stateSymbol := GetSlot(stateFrame, 'declareSelf) then\n\t\t\t\t\tbegin\n\t\t\t\t\t\tstateSymbol := 'unknown;\n\t\t\t\t\t\tprint(\"A protoState in the '|\" & fsmSymbol & \"| protoFSM implementation is unnamed (you forgot the declareSelf slot).\");\n\t\t\t\t\tend;\n\t\t\t\tif fsmFrame.fsm_private_states.(stateSymbol) then\n\t\t\t\t\tprint(\"The '|\" & stateSymbol & \"| protoState in the '|\" & fsmSymbol & \"| protoFSM implementation already exists (duplicate declareSelf slot value).\");\n\t\t\t\telse\n\t\t\t\t\tfsmFrame.fsm_private_states.(stateSymbol) := stateFrame;\n\n\t\t\t\tif stateFrame.stepChildren then\n\t\t\t\t\tforeach eventFrame in stateFrame.stepChildren do\n\t\t\t\t\t\tbegin\n\t\t\t\t\t\t\tRemoveSlot(eventFrame, '_proto);\n\t\t\t\t\t\t\tRemoveSlot(eventFrame, 'viewBounds);\n\n\t\t\t\t\t\t\tif not eventSymbol := GetSlot(eventFrame, 'declareSelf) then\n\t\t\t\t\t\t\t\tbegin\n\t\t\t\t\t\t\t\t\teventSymbol := 'unknown;\n\t\t\t\t\t\t\t\t\tprint(\"A protoEvent in the '|\" & stateSymbol & \"| state of the '|\" & fsmSymbol & \"| protoFSM implementation is unnamed (you forgot the declareSelf slot).\");\n\t\t\t\t\t\t\t\tend;\n\t\t\t\t\t\t\tif stateFrame.(eventSymbol) then\n\t\t\t\t\t\t\t\tprint(\"The '|\" & eventSymbol & \"| protoEvent in the '|\" & stateSymbol & \"| protoState in the '|\" & fsmSymbol & \"| protoFSM implementation already exists (duplicate declareSelf slot value).\");\n\t\t\t\t\t\t\telse\n\t\t\t\t\t\t\t\tstateFrame.(eventSymbol) := eventFrame;\n\n\t\t\t\t\t\t\tRemoveSlot(eventFrame, 'declareSelf);\n\t\t\t\t\t\tend;\n\n\t\t\t\tRemoveSlot(stateFrame, 'declareSelf);\n\t\t\t\tRemoveSlot(stateFrame, 'stepChildren);\n\n\t\t\t\thasGenesisState := hasGenesisState or stateSymbol = 'Genesis;\n\t\t\tend;\n\n\tif not hasGenesisState then\n\t\tprint(\"The '|\" & fsmSymbol & \"| protoFSM implementation is missing the required '|Genesis| state.\");\n\n\tif not kDebugOn then\t\t// GoToState is a debug-only function!\n\t\tbegin\n\t\t\tRemoveSlot(fsmFrame._proto, 'GoToState);\n\t\t\tRemoveSlot(fsmFrame, 'GoToState);\n\t\tend;\n\tRemoveSlot(fsmFrame, 'stepChildren);\nend\n\n_userproto002 :=\n    {viewBounds: {left: 8, top: 8, right: 128, bottom: 72},\n     DoEvent:\n       func(eventSymbol, paramArray)\t// SELF can be anything that inherits to the finite state machine instance frame\n       begin\n       \tlocal x := fsm_private_context;\n       \tif not x then\t\t// this catches the situation where the FSM is disposed before a pending delayed action/call/send executes\n       \t\treturn;\n\n       \tif kDebugOn then\n       \t\tif paramArray and PrimClassOf(paramArray) <> 'Array then\n       \t\t\tThrow('|evt.ex.msg|, \"protoFSM:DoEvent 2nd argument must be Nil or Array\");\n\n       \tx.pendingEventQueue:EnQueue(eventSymbol);\n       \tx.pendingParamsQueue:EnQueue(paramArray);\n\n       \tif not x.busy then\n       \t\tbegin\n       \t\t\tx.busy := true;\n       \t\t\tAddDelayedSend(x.fsm, 'DoEvent_Loop, nil, x.turtle);\n       \t\tend;\n\n       \tnil;\n       end,\n     instantiate:\n       //\tSELF is the finite state machine template frame, e.g.:\n       //\n       //\tlocal fsm := GetLayout(\"myFSM\"):Instantiate();\n       //\n       //\t\"myFSM\" is assumed to be a layout based on protoFSM,\n\n       func()\n       begin\n       \tlocal obj := {\t_proto:\t\t\t\t\t\t\tself,\n       \t\t\t\t\t\tfsm:\t\t\t\t\t\t\t\tnil,\n       \t\t\t\t\t\tcurrentStateFrame:\t\tnil,\n       \t\t\t\t\t\tcurrentEventFrame:\t\tnil,\n       \t\t\t\t\t\tfsm_private_context:\t{\tfsm:\t\t\t\t\t\t\t\tnil,\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tturtle:\t\t\t\t\t\t\t1,\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tlevel:\t\t\t\t\t\t\t0,\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tbusy:\t\t\t\t\t\t\tnil,\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\twaitView:\t\t\t\t\t\tnil,\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\twaitAborted:\t\t\t\tnil,\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tisNewPendingState:\t\ttrue,\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tpendingState:\t\t\t\t'Genesis,\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tpendingEventQueue:\t\tQueueTemplate:Instantiate(),\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tpendingParamsQueue:\tQueueTemplate:Instantiate(),\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tcurrentState:\t\t\t\tnil,\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tcurrentEvent:\t\t\t\tnil,\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tcurrentParams:\t\t\tnil,\t},\t};\n       \tobj.currentStateFrame := {\t_proto:\t\tobj.fsm_private_states.Genesis,\n       \t\t\t\t\t\t\t\t\t\t\t\t_parent:\tobj,\t};\n       \tobj.fsm := obj.fsm_private_context.fsm := obj;\n       end,\n     dispose:\n       func()\t// SELF is the finite state machine instance frame\n       begin\n       \tfsm_private_context.pendingEventQueue:Reset();\n       \tfsm_private_context.pendingParamsQueue:Reset();\n       \tforeach slot in fsm_private_context do fsm_private_context.slot := nil;\n       \tcurrentStateFrame := currentEventFrame := fsm_private_context := nil;\t\t// guaranteed to return nil so that the caller can conveniently nil out the FSM container variable\n       end,\n     DoEvent_Loop:\n       func()\t// SELF is the finite state machine instance frame\n       begin\n       \tlocal x := fsm_private_context;\n       \tif not x then\t\t// this catches the situation where the FSM is disposed before a pending delayed action/call/send executes\n       \t\treturn;\n\n       \tlocal ok;\n       \tlocal pendingStateFrame;\n\n       \tif x.pendingState then\n       \t\tif fsm_private_states.(x.pendingState) then\n       \t\t\tif fsm_private_states.(x.pendingState).(x.pendingEventQueue:Peek()) then\n       \t\t\t\tok := true;\n       \t\t\telse\n       \t\t\t\tbegin\n       \t\t\t\t\tif kDebugOn then :?DebugFSM('UnknownEvent, x.pendingState, x.pendingEventQueue:Peek(), x.pendingParamsQueue:Peek());\t\t\t// ignore if event not programmed\n       \t\t\t\tend;\n       \t\telse\n       \t\t\tbegin\n       \t\t\t\tif kDebugOn then :?DebugFSM('UnknownState, x.pendingState, x.pendingEventQueue:Peek(), x.pendingParamsQueue:Peek());\t\t\t// error --> remain in current state\n       \t\t\tend;\n       \telse\n       \t\tbegin\n       \t\t\tif kDebugOn then :?DebugFSM('NilState, x.pendingState, x.pendingEventQueue:Peek(), x.pendingParamsQueue:Peek());\t\t\t\t\t// machine halted\n       \t\tend;\n\n       \tif not ok then\n       \t\tbegin\n       \t\t\tcurrentStateFrame := nil;\n       \t\t\tcurrentEventFrame := nil;\n\n       \t\t\tx.pendingEventQueue:DeQueue();\t\t// there is a problem with this state or event\n       \t\t\tx.pendingParamsQueue:DeQueue();\t\t// so remove the offending pending queue elements\n       \t\tend;\n       \telse\n       \t\tbegin\n       \t\t\tx.currentState := x.pendingState;\n       \t\t\tx.currentEvent := x.pendingEventQueue:DeQueue();\n       \t\t\tx.currentParams := x.pendingParamsQueue:DeQueue();\n\n       \t\t\tif x.isNewPendingState then\n       \t\t\t\tbegin\n       \t\t\t\t\tx.isNewPendingState := nil;\n       \t\t\t\t\tcurrentStateFrame :=\t{\t_proto:\t\tfsm_private_states.(x.currentState),\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t_parent:\tself,\t};\n       \t\t\t\tend;\n\n       \t\t\tcurrentEventFrame :=\t{\t_proto:\t\tfsm_private_states.(x.currentState).(x.currentEvent),\n       \t\t\t\t\t\t\t\t\t\t\t\t\t_parent:\tcurrentStateFrame,\t};\n\n       \t\t\tif currentEventFrame.Action then\n       \t\t\t\tbegin\n       \t\t\t\t\tif kDebugOn then :?TraceFSM('PreAction, x.currentState, x.currentEvent, x.currentParams);\n\n       \t\t\t\t\tx.level := x.level + 1;\n       \t\t\t\t\ttry\n       \t\t\t\t\t\tPerform(currentEventFrame, 'Action, x.currentParams);\n       \t\t\t\t\tonexception |evt.ex| do\n       \t\t\t\t\t\tbegin\n       \t\t\t\t\t\t\ttry\n       \t\t\t\t\t\t\t\t:?ExceptionHandler(CurrentException());\n       \t\t\t\t\t\t\tonexception |evt.ex| do\n       \t\t\t\t\t\t\t\tnil;\n       \t\t\t\t\t\tend;\n       \t\t\t\t\tx.level := x.level - 1;\n\n       \t\t\t\t\tif kDebugOn then :?TraceFSM('PostAction, x.currentState, x.currentEvent, x.currentParams);\n       \t\t\t\tend;\n\n       \t\t\tif currentEventFrame.nextState then\n       \t\t\t\tbegin\n       \t\t\t\t\tx.pendingState := currentEventFrame.nextState;\n       \t\t\t\t\tx.isNewPendingState := (x.currentState <> x.pendingState);\n       \t\t\t\tend;\n\n       \t\t\tif kDebugOn then :?TraceFSM('NextState, x.pendingState, x.pendingEventQueue:Peek(), x.pendingParamsQueue:Peek());\n       \t\tend;\n\n       \tif x.waitView\t\t\t\t\t\t\t\t\t\t\t\t// check for terminal state & exit waitView if necessary\n       \tand x.pendingState\n       \tand pendingStateFrame := fsm_private_states.(x.pendingState) then\n       \t\tif pendingStateFrame.terminal then\n       \t\t\tbegin\n       \t\t\t\tx.pendingEventQueue:Reset();\n       \t\t\t\tx.pendingParamsQueue:Reset();\n       \t\t\t\tAddDelayedCall(\tfunc()\n       \t\t\t\t\t\t\t\t\t\t\tif x.waitView then\n       \t\t\t\t\t\t\t\t\t\t\t\tx.waitView:Close(), nil, 1\t);\n       \t\t\tend;\n\n       \tif x.pendingEventQueue:IsEmpty() then\n       \t\tx.busy := nil;\n       \telse\n       \t\tAddDelayedSend(self, 'DoEvent_Loop, nil, x.turtle);\n\n       \tnil;\n       end,\n     SetSpeed:\n       func(newSpeed)\t\t// SELF is the finite state machine instance frame\n       begin\n       \tfsm_private_context.turtle := newSpeed;\n       end,\n     IsBusy:\n       func()\t// SELF is the finite state machine instance frame\n       begin\n       \tfsm_private_context.busy;\n       end,\n     GetSpeed:\n       func()\t// SELF is the finite state machine instance frame\n       begin\n       \tfsm_private_context.turtle;\n       end,\n     GoToState:\n       // SELF is the finite state machine instance frame\n       // This function is for DEBUGGING USE ONLY ! ! !\n       // It is STRIPPED from the resulting package when kDebugOn = nil\n\n       func(newState)\n       begin\n       \tlocal x := fsm_private_context;\n\n       \tx.pendingState := newState;\n       \tx.pendingEventQueue:Reset();\n       \tx.pendingParamsQueue:Reset();\n\n       \tnil;\n       end,\n     QueueTemplate:\n       {\n       \tInstantiate:\t\t\tfunc()\t\t\t\t\t\t\t\t\t// This is a very simple First-In-First-Out queue\n       \t\t\t\t\t\t\t\t{\t_proto:\t\tself,\n       \t\t\t\t\t\t\t\t\tqueue:\t\t[],\t},\n\n       \tReset:\t\t\t\t\tfunc() SetLength(queue, 0),\n\n       \tPeek:\t\t\t\t\tfunc() if Length(queue) > 0 then queue[0],\t\t// else nil\n\n       \tDeQueue:\t\t\t\tfunc()\n       \t\t\t\t\t\t\t\tif Length(queue) > 0 then\t\t// else nil\n       \t\t\t\t\t\t\t\t\tbegin\n       \t\t\t\t\t\t\t\t\t\tlocal data := queue[0];\n       \t\t\t\t\t\t\t\t\t\tRemoveSlot(queue, 0);\n       \t\t\t\t\t\t\t\t\t\tdata;\n       \t\t\t\t\t\t\t\t\tend,\n\n       \tEnQueue:\t\t\t\tfunc(data)\n       \t\t\t\t\t\t\t\tbegin\n       \t\t\t\t\t\t\t\t\tAddArraySlot(queue, data);\n       \t\t\t\t\t\t\t\t\tnil;\n       \t\t\t\t\t\t\t\tend,\n\n       \tGetQueueSize:\t\tfunc() Length(queue),\n\n       \tIsEmpty:\t\t\t\tfunc() Length(queue) = 0,\n       },\n     ProtoClone:\n       func(object)\n       begin\n       \tlocal f :=\n       \t\tfunc native(obj)\n       \t\tbegin\n       \t\t\tif not IsFrame(obj) or IsFunction(obj) then\n       \t\t\t\tThrow('|evt.ex.msg|, \"ProtoClone only works with frames.\");\n\n       \t\t\tlocal new := {_proto: obj};\n       \t\t\tforeach slot, value in obj do\n       \t\t\t\tif IsFrame(value) and not IsFunction(value) then\n       \t\t\t\t\tnew.(slot) := call f with (value);\n       \t\t\tnew;\n       \t\tend;\n\n       \tcall f with (object);\n       end,\n     WaitForTerminal:\n       func(options)\n       begin\n       \tlocal x := fsm_private_context;\n\n       \tif x.waitView\n       \tor x.level <> 0\n       \tor x.pendingEventQueue:IsEmpty() then\n       \t\treturn;\n\n       \tx.waitView := BuildContext(waitViewTemplate);\n       \tx.waitView:SetOwnerContext(x, options);\n       \tx.waitView:ModalDialog();\n       \tx.waitAborted;\t\t// return the value of waitAborted (true = user aborted via the status slip, nil = FSM terminal state was reached normally)\n       end,\n     waitViewTemplate:\n       {\tviewClass:\t\t\t\t\tclView,\n       \tviewFlags:\t\t\t\t\tvVisible,\n       \tviewFormat:\t\t\t\t\tvfNone,\n       \tviewBounds:\t\t\t\t\t{\tleft:\t\t\t0,\n       \t\t\t\t\t\t\t\t\t\t\ttop:\t\t\t0,\n       \t\t\t\t\t\t\t\t\t\t\tright:\t\t0,\n       \t\t\t\t\t\t\t\t\t\t\tbottom:\t\t0,\t},\n\n       \tstatusView:\t\t\t\t\tnil,\n       \tstatusViewOptions:\t\tnil,\n        \tfsmContext:\t\t\t\t\tnil,\n        \taborted:\t\t\t\t\t\tnil,\n\n       \tSetOwnerContext:\t\t\tfunc(owner, options)\n       \t\t\t\t\t\t\t\t\t\tbegin\n       \t\t\t\t\t\t\t\t\t\t\tself.statusView := nil;\n       \t\t\t\t\t\t\t\t\t\t\tself.statusViewOptions := options;\t\t// frame of options the caller of WaitForTerminal is passing us (e.g.  progress messages, etc.)\n       \t\t\t\t\t\t\t\t\t\t\tself.fsmContext := owner;\t\t\t\t// the fsm_private_context slot of the FSM\n       \t\t\t\t\t\t\t\t\t\t\tself.aborted := nil;\n       \t\t\t\t\t\t\t\t\t\tend,\n\n       \tviewIdleScript:\t\t\t\tfunc()\n       \t\t\t\t\t\t\t\t\t\tbegin\n       \t\t\t\t\t\t\t\t\t\t\tstatusView := BuildContext(statusViewTemplate);\n       \t\t\t\t\t\t\t\t\t\t\tstatusView:SetOwnerContext(self, statusViewOptions);\n       \t\t\t\t\t\t\t\t\t\t\tstatusView:ModalDialog();\n       \t\t\t\t\t\t\t\t\t\t\tnil;\n       \t\t\t\t\t\t\t\t\t\tend,\n\n       \tviewSetupDoneScript:\tfunc()\n       \t\t\t\t\t\t\t\t\t\tbegin\n       \t\t\t\t\t\t\t\t\t\t\tinherited:?ViewSetupDoneScript();\n       \t\t\t\t\t\t\t\t\t\t\tif not statusViewOptions then\n       \t\t\t\t\t\t\t\t\t\t\t\t:SetUpIdle(2000);\n       \t\t\t\t\t\t\t\t\t\t\telse if statusViewOptions.delayUntilStatusVisible then\n       \t\t\t\t\t\t\t\t\t\t\t\t:SetUpIdle(if statusViewOptions.delayUntilStatusVisible <= 0 then 1 else statusViewOptions.delayUntilStatusVisible);\n       \t\t\t\t\t\t\t\t\t\tend,\n\n       \tviewQuitScript:\t\t\tfunc()\n       \t\t\t\t\t\t\t\t\t\tbegin\n       \t\t\t\t\t\t\t\t\t\t\tif statusView then\n       \t\t\t\t\t\t\t\t\t\t\t\tstatusView:Close();\n       \t\t\t\t\t\t\t\t\t\t\tfsmContext.waitAborted := aborted;\n       \t\t\t\t\t\t\t\t\t\t\tfsmContext.waitView := nil;\n       \t\t\t\t\t\t\t\t\t\tend,\n\n       \tstatusViewTemplate:\t\t{\t_proto:\t\t\t\t\t\t\t\tprotoStatusTemplate,\n       \t\t\t\t\t\t\t\t\t\t\tinitialSetup:\t\t\t\t\t\tnil,\n       \t\t\t\t\t\t\t\t\t\t\twaitView:\t\t\t\t\t\t\tnil,\n       \t\t\t\t\t\t\t\t\t\t\tdelayUntilAbortTimer:\t\tnil,\n       \t\t\t\t\t\t\t\t\t\t\tdelayUntilAbortVisible:\t\tnil,\n       \t\t\t\t\t\t\t\t\t\t\tabortButtonText:\t\t\t\tnil,\n\n       \t\t\t\t\t\t\t\t\t\t\tviewIdleScript:\t\t\t\t\tfunc()\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tbegin\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tinherited:?viewIdleScript();\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tlocal contents :=\t{\tname:\t\t'vBarber,\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tvalues:\t\t{\tbarber:\t\ttrue,\t},\t};\n\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tif delayUntilAbortVisible then\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tbegin\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tdelayUntilAbortTimer := delayUntilAbortTimer + 300;\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tif delayUntilAbortTimer > delayUntilAbortVisible then\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tbegin\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tdelayUntilAbortVisible := nil;\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tcontents.values.primary := {\ttext:\t\t\tabortButtonText,\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tscript:\t\tfunc()\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tbegin\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\twaitView.aborted := true;\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\twaitView:Close();\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tend,\t};\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tbase:ViewSet(contents);\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\treturn 300;\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tend;\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tend;\n\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tbase:UpdateIndicator(contents);\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t300;\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tend,\n\n       \t\t\t\t\t\t\t\t\t\t\tviewSetupDoneScript:\t\tfunc()\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tbegin\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tinherited:?ViewSetupDoneScript();\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t:SetUpIdle(100);\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tself.delayUntilAbortTimer := 0;\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tend,\n\n       \t\t\t\t\t\t\t\t\t\t\tSetOwnerContext:\t\t\t\tfunc(owner, options)\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tbegin\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tself.waitView := owner;\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tself.delayUntilAbortVisible := if options then options.delayUntilAbortVisible else 8000;\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tself.abortButtonText := if options and options.abortButtonText then options.abortButtonText else \"Abort\";\n       \t\t\t\t\t\t\t\t\t\t\t\t     \t\t\t\t\t\t\t\t\tself.initialSetup := {\tname:\t\t'vBarber,\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tvalues:\t\t{\ticon:\t\t\t\t\tROM_routeUpdateBitmap,\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tstatusText:\t\tif options then options.statusText else \"Please wait...\",\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\ttitleText:\t\t\tif options then options.titleText else nil,\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tbarber:\t\t\t\ttrue,\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tprimary:\t\t\tnil,\n       \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tcloseBox:\t\t\tnil,\t},\t};\n       \t\t\t\t\t\t\t\t\t\t\t\t     \t\t\t\t\t\t\t\tend,\n       \t\t\t\t\t\t\t\t\t\t},\n       },\n     ExceptionHandler:\n       func(exception)\n       begin\n       \tlocal x := fsm_private_context;\n       \tlocal message :=\tif x then\n       \t\t\t\t\t\t\t\t\t\"The following exception occured in event (\"\n       \t\t\t\t\t\t\t\t\t& x.currentEvent\n       \t\t\t\t\t\t\t\t\t& \") of state (\"\n       \t\t\t\t\t\t\t\t\t& x.currentState\n       \t\t\t\t\t\t\t\t\t& \") of finite state machine (\"\n       \t\t\t\t\t\t\t\t\t& x.fsm.declareSelf\n       \t\t\t\t\t\t\t\t\t& \"):  \"\n       \t\t\t\t\t\t\t\telse\n       \t\t\t\t\t\t\t\t\t\"The following exception occured:  \";\n\n       \tlocal exceptionStr := \"<unable to create string representation of exception frame>\";\n       \ttry\n       \t\texceptionStr := :ObjectToString(exception);\n       \tonexception |evt.ex| do\n       \t\tnil;\n\n       \tGetRoot():Notify(kNotifyAlert, kAppName, message & exceptionStr);\n\n       \tprint(message);\n       \tprint(exception);\n       \tif GetGlobalVar('BreakOnThrows) then\n       \t\tBreakLoop();\n\n       \tnil;\n       end,\n     ObjectToString:\n       // Converts almost any NewtonScript data type into a string representation.\n       // Does NOT handle recursive/self-referencing frames.\n       // Does NOT follow _proto & _parent pointers.\n       // Does NOT check for out-of-memory conditions, bad object refs, et cetera.\n\n       func(obj)\n       begin\n       \tlocal separator := \", \";\n       \tlocal separatorLen := StrLen(separator);\n\n       \tlocal p :=\n       \t\tfunc(s)\n       \t\tif EndsWith(s, separator) then\n       \t\t\tStrMunger(s, StrLen(s) - separatorLen, nil, nil, 0, nil)\n       \t\telse\n       \t\t\ts;\n\n       \tlocal f :=\n       \t\tfunc(obj)\n       \t\tbegin\n       \t\t\t(\tif IsFunction(obj) then\n       \t\t\t\t\t\"func(\" & NumberStr(GetFunctionArgCount(obj)) & (if GetFunctionArgCount(obj) = 1 then \" arg)\" else \" args)\")\n\n       \t\t\t\telse if IsFrame(obj) then\n       \t\t\t\t\tbegin\n       \t\t\t\t\t\tlocal s := \"{\";\n       \t\t\t\t\t\tforeach slot, item in obj do\n       \t\t\t\t\t\t\ts := s & SPrintObject(slot) & \": \" &\n       \t\t\t\t\t\t\t\tif slot = '_parent or slot = '_proto then\n       \t\t\t\t\t\t\t\t\t\"<ignored>\" & separator\n       \t\t\t\t\t\t\t\telse\n       \t\t\t\t\t\t\t\t\tcall f with (item);\n       \t\t\t\t\t\tcall p with (s) & \"}\";\n       \t\t\t\t\tend\n\n       \t\t\t\telse if IsArray(obj) then\n       \t\t\t\t\tbegin\n       \t\t\t\t\t\tlocal s := \"[\";\n       \t\t\t\t\t\tforeach item in obj do\n       \t\t\t\t\t\t\ts := s & call f with (item);\n       \t\t\t\t\t\tcall p with (s) & \"]\";\n       \t\t\t\t\tend\n\n       \t\t\t\telse if IsString(obj) then\n       \t\t\t\t\t$\" & obj & $\"\n\n       \t\t\t\telse if IsSymbol(obj) then\n       \t\t\t\t\t$' & obj\n\n       \t\t\t\telse if IsNumber(obj) or IsInteger(obj) then\n       \t\t\t\t\tNumberStr(obj)\n\n       \t\t\t\telse if IsImmediate(obj) then\n       \t\t\t\t\tif not obj then\n       \t\t\t\t\t\t\"nil\"\n       \t\t\t\t\telse if obj = true then\n       \t\t\t\t\t\t\"true\"\n       \t\t\t\t\telse\n       \t\t\t\t\t\tSPrintObject(obj)\n\n       \t\t\t\telse\n       \t\t\t\t\tSPrintObject(obj)\n\n       \t\t\t) & separator;\n       \t\tend;\n\n       \tcall p with (call f with (obj));\n       end,\n     _proto: @218\n    };\n\n\nconstant |layout_protoFSM| := _userproto002;\n// End of file protoFSM\n// Beginning of file ExampleFSM\n\n// Before Script for \"Example FSM\"\n//\tNewton Developer Technical Support Sample Code\n//\tExampleFSM - An NTK Finite State Machine User Proto Implementation\n//\tby Jim Schram, Newton Developer Technical Support\n//\tCopyright ©1996 Apple Computer, Inc.  All rights reserved.\n//\n//\tYou may incorporate this sample code into your applications without\n//\trestriction.  This sample code has been provided \"AS IS\" and the\n//\tresponsibility for its operation is 100% yours.  You are not\n//\tpermitted to modify and redistribute the source as \"DTS Sample Code.\"\n//\tIf you are going to re-distribute the source, we require that you\n//\tmake it clear in the source that the code was descended from\n//\tApple-provided sample code, but that you've made changes.\n\n\nExample FSM :=\n    {viewBounds: {left: 8, top: 8, right: 152, bottom: 272},\n     DebugFSM:\n       // If this method is defined it will be called as an aid in debugging your finite state machine.\n       //\n       // reason = one of 'UnknownState, 'UnknownEvent, 'NilState, 'NilNextState\n       // state = the current state symbol\n       // event = the current event symbol\n       // params = the parameter array for the event Action function\n\n       func(reason, state, event, params)\n       begin\n       \tlocal s :=\t\"Reason = \" & :ObjectToString(reason)\n       \t\t\t\t\t& \"\\nState = \" & :ObjectToString(state)\n       \t\t\t\t\t& \"\\nEvent = \" & :ObjectToString(event)\n       \t\t\t\t\t& \"\\nParams = \" & :ObjectToString(params);\n\n       \t:MTrace(s);\n       \tprint(SubstituteChars(s, \"\\n\", \"\\t\"));\n       end,\n     TraceFSM:\n       // If this method is defined it will be called as an aid in debugging your finite state machine.\n       //\n       // when = one of 'PreAction, 'PostAction, 'NextState\n       // state = the current state symbol\n       // event = the current event symbol\n       // params = the parameter array for the event Action function\n\n       func(when, state, event, params)\n       begin\n       \tlocal s :=\t\"When = \" & :ObjectToString(when)\n       \t\t\t\t\t& \"\\nState = \" & :ObjectToString(state)\n       \t\t\t\t\t& \"\\nEvent = \" & :ObjectToString(event)\n       \t\t\t\t\t& \"\\nParams = \" & :ObjectToString(params);\n\n       \t:MTrace(s);\n       \tprint(SubstituteChars(s, \"\\n\", \"\\t\"));\n       end,\n     declareSelf: 'ExampleFSM,\n     ExceptionHandler:\n       func(exception)\n       begin\n       \tinherited:?ExceptionHandler(exception);\t\t// Implement your own exception handler here, or use the cheesy default one provided by protoFSM.\n       end,\n     MTrace:\n       func(s)\n       begin\n       \tSetValue(GetRoot().(kAppSymbol).vTraceBox, 'text, s);\n       \tRefreshViews();\n       end,\n     fTheAnswerToTheUltimateQuestionOfLifeTheUniverseAndEverything: nil,\n     debug: \"Example FSM\",\n     _proto: _userproto002\n    };\n\nGenesis :=\n    {declareSelf: 'Genesis,\n     viewBounds: {left: 8, top: 16, right: 136, bottom: 56},\n     terminal: true,\n     debug: \"Genesis\",\n     _proto: _userproto001\n    };\nAddStepForm(Example FSM, Genesis);\n\nCreate :=\n    {viewBounds: {left: 8, top: 16, right: 120, bottom: 32},\n     nextState: 'StateStart,\n     declareSelf: 'Create,\n     Action:\n       func(answer)\n       begin\n       \tfTheAnswerToTheUltimateQuestionOfLifeTheUniverseAndEverything := answer;\n       \tprint(answer);\n       end,\n     debug: \"Create\",\n     _proto: _userproto000\n    };\nAddStepForm(Genesis, Create);\n\n\nState Start :=\n    {viewBounds: {left: 8, top: 64, right: 136, bottom: 128},\n     declareSelf: 'StateStart,\n     debug: \"State Start\",\n     _proto: _userproto001\n    };\nAddStepForm(Example FSM, State Start);\n\nEvent 1 Action 1 :=\n    {viewBounds: {left: 8, top: 16, right: 120, bottom: 32},\n     Action:\n       func()\n       begin\n       \t:DoEvent('Event2, nil);\n       end,\n     nextState: 'State1,\n     declareSelf: 'Event1,\n     debug: \"Event 1 Action 1\",\n     _proto: _userproto000\n    };\nAddStepForm(State Start, Event 1 Action 1);\n\n\nEvent 2 Action 3 :=\n    {viewBounds: {left: 8, top: 40, right: 120, bottom: 56},\n     Action:\n       func()\n       begin\n       \t:DoEvent('Event1, nil);\n       end,\n     nextState: 'State2,\n     declareSelf: 'Event2,\n     debug: \"Event 2 Action 3\",\n     _proto: _userproto000\n    };\nAddStepForm(State Start, Event 2 Action 3);\n\n\nState 1 :=\n    {viewBounds: {left: 8, top: 136, right: 136, bottom: 176},\n     declareSelf: 'State1,\n     debug: \"State 1\",\n     _proto: _userproto001\n    };\nAddStepForm(Example FSM, State 1);\n\nEvent 2 Action 2 :=\n    {viewBounds: {left: 8, top: 16, right: 120, bottom: 32},\n     nextState: 'StateEnd,\n     declareSelf: 'Event2,\n     Action:\n       func()\n       begin\n       \t// If there is nothing to do in an Action function, there's really no need to supply the slot.\n       \t// See \"State 2 / Event 1 Action 4\" for an example of this.\n       end,\n     debug: \"Event 2 Action 2\",\n     _proto: _userproto000\n    };\nAddStepForm(State 1, Event 2 Action 2);\n\n\nState 2 :=\n    {viewBounds: {left: 8, top: 184, right: 136, bottom: 224},\n     declareSelf: 'State2,\n     debug: \"State 2\",\n     _proto: _userproto001\n    };\nAddStepForm(Example FSM, State 2);\n\nEvent 1 Action 4 :=\n    {viewBounds: {left: 8, top: 16, right: 120, bottom: 32},\n     nextState: 'StateEnd,\n     declareSelf: 'Event1,\n     debug: \"Event 1 Action 4\",\n     _proto: _userproto000\n    };\nAddStepForm(State 2, Event 1 Action 4);\n\n\nState End :=\n    {viewBounds: {left: 8, top: 232, right: 136, bottom: 256},\n     declareSelf: 'StateEnd,\n     terminal: true,\n     debug: \"State End\",\n     _proto: _userproto001\n    };\nAddStepForm(Example FSM, State End);\n\n\n// After Script for \"Example FSM\"\nthisView := Example FSM;\ncall kFSMCleanUpFunc with (thisView);\n\n\nconstant |layout_ExampleFSM| := Example FSM;\n// End of file ExampleFSM\n// Beginning of file Main.t\n\n// Before Script for \"Example FSM\"\n//\tNewton Developer Technical Support Sample Code\n//\tMaint.t - An NTK Finite State Machine Example Implementation\n//\tby Jim Schram, Newton Developer Technical Support\n//\tCopyright ©1996 Apple Computer, Inc.  All rights reserved.\n//\n//\tYou may incorporate this sample code into your applications without\n//\trestriction.  This sample code has been provided \"AS IS\" and the\n//\tresponsibility for its operation is 100% yours.  You are not\n//\tpermitted to modify and redistribute the source as \"DTS Sample Code.\"\n//\tIf you are going to re-distribute the source, we require that you\n//\tmake it clear in the source that the code was descended from\n//\tApple-provided sample code, but that you've made changes.\n\n\nExample FSM :=\n    {title: kAppName,\n     viewBounds: {left: 0, top: 10, right: 219, bottom: 205},\n     viewFormat: 83952209,\n     viewSetupDoneScript:\n       func()\n       begin\n       \t:ResetFSM();\n       end,\n     FSM: nil,\n     viewQuitScript:\n       // must return the value of inherited:?viewQuitScript();\n       func()\n       begin\n       \tFSM := FSM:Dispose();\n       \tinherited:?viewQuitScript();\t\t// this method is defined internally\n       end,\n     ResetFSM:\n       func()\n       begin\n       \tif FSM then\n       \t\tFSM := FSM:Dispose();\n       \tFSM := GetLayout(\"ExampleFSM\"):Instantiate();\n       \tFSM:DoEvent('Create, [\"The answer to the ultimate question of life the universe and everything is 42.\"]);\n       end,\n     reorienttoscreen: ROM_DefRotateFunc,\n     viewSetupFormScript:\n       func()\n       begin\n       \t// resize to fit on all \"small\" newtons.\n       \tconstant kMaxWidth := 240;\n       \tconstant kMaxHeight := 336;\n\n       \tlocal b := GetAppParams();\n       \tself.viewBounds := RelBounds(b.appAreaLeft, b.appAreaTop,\n       \t\t\t\t\t\t\t\t\t\t  MIN(b.appAreaWidth, kMaxWidth),\n       \t\t\t\t\t\t\t\t\t\t  MIN(b.appAreaHeight, kMaxHeight));\n       end,\n     debug: \"Example FSM\",\n     _proto: @157\n    };\n\nReset :=\n    {\n     buttonClickScript:\n       func()\n       begin\n       \t:ResetFSM();\n       end,\n     text: \"Reset\",\n     viewBounds: {left: 82, top: 26, right: 142, bottom: 46},\n     debug: \"Reset\",\n     _proto: @226\n    };\nAddStepForm(Example FSM, Reset);\n\n\nEvent 1 :=\n    {\n     buttonClickScript:\n       func()\n       begin\n       \tif FSM:IsBusy() then\n       \t\tGetRoot():Notify(kNotifyAlert, kAppName, \"The state machine is busy.  Please try again later.\");\n       \telse\n       \t\tFSM:DoEvent('Event1, nil);\n       end,\n     text: \"Event 1\",\n     viewBounds: {left: 34, top: 58, right: 102, bottom: 78},\n     debug: \"Event 1\",\n     _proto: @226\n    };\nAddStepForm(Example FSM, Event 1);\n\n\nEvent 2 :=\n    {\n     buttonClickScript:\n       func()\n       begin\n       \tif FSM:IsBusy() then\n       \t\tGetRoot():Notify(kNotifyAlert, kAppName, \"The state machine is busy.  Please try again later.\");\n       \telse\n       \t\tFSM:DoEvent('Event2, nil);\n       end,\n     text: \"Event 2\",\n     viewBounds: {left: 122, top: 58, right: 190, bottom: 78},\n     debug: \"Event 2\",\n     _proto: @226\n    };\nAddStepForm(Example FSM, Event 2);\n\n\nvTraceBox :=\n    {text: \"\",\n     viewBounds: {left: 9, top: 89, right: 218, bottom: 170},\n     viewJustify: 0,\n     viewFont: simpleFont9,\n     debug: \"vTraceBox\",\n     _proto: @218\n    };\nAddStepForm(Example FSM, vTraceBox);\nStepDeclare(Example FSM, vTraceBox, 'vTraceBox);\n\n\nconstant |layout_Main.t| := Example FSM;\n// End of file Main.t",
+   "shared": true,
+   "chars": 30787
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/Comms FSM-2/Comms FSM.text",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 49256,
+   "textDownload": "unpacked/b0ac58b68655/Comms FSM.txt",
+   "textSize": 49260,
+   "preview": "// Text of project Comms FSM written on 5/8/96 at 3:57 PM\n// Beginning of file protoEvent\n\n// Before Script for \"_userproto000\"\n//\tNewton Developer Technical Support Sample Code\n//\tprotoEvent - An NTK Finite State Machine User Proto\n//\tby Jim Schram, Newton Developer Technical Support\n//\tCopyright ©1996 Apple Computer, Inc.  All rights reserved.\n//\n//\tYou may incorporate this sample code into your applications without\n//\trestriction.  This sample code has been provided \"AS IS\" and the\n//\tresponsibility for its operation is 100% yours.  You are not\n//\tpermitted to modify and redistribute the so"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/NetTest 1.0/Inet Constants",
+   "kind": "text",
+   "text": "// Constants for using the Newton Internet Enabler\n// Copyright (c) 1994-1995 Apple Computer, Inc.  All rights reserved.\n\n\n// Transport service type constants\nconstant kTCP := 1;\nconstant kUDP := 2;\n\n\n// Utility functions for Internet applications\n\nDefConst('kNumtoHostAddr,func(addr)\nbegin\n\t// This is the inverse of HostAddrToNum\n\t// It converts a 4 byte array to a \"w.x.y.z\" string.\n\tlocal index, str := \"\";\n\n\t// A sanity check\n\tif Length(addr) <> 4 then begin\n\t\treturn nil;\n\tend;\n\n\tfor index := 0 to Length(addr) - 1 do begin\n\t\tstr := str & NumberStr(addr[index]);\n\t\tif index < Length(addr) - 1 then\n\t\t\tstr := str & \".\";\n\tend;\n\n\treturn str;\nend);\n\nDefConst('kHostAddrToNum,func(str)\nbegin\n\t// This is the inverse of NumToHostAddr\n\t// It converts a \"w.x.y.z\" string to a 4 byte array.\n\t// Actually the separators between the numbers can be any non-digits, except space\n\tlocal index := 0, partCnt := 0;\n\tlocal subNum := 0, digits := \"0123456789 \";\n\tlocal num := [0,0,0,0], processNum;\n\n\tfor index := 0 to StrLen(str) - 1 do begin\n\t\tch := StrPos(digits, SubStr(str, index, 1), 0);\n\t\tif not ch then begin\n\t\t\t// If first character is not a digit then skip junk at beginning\n\t\t\tif index = 0 then processNum := nil;\n\n\t\t\t// Not a digit.  Process number, unless skipping junk\n\t\t\tif processNum then begin\n\t\t\t\t// Truncate numbers greater than 255\n\t\t\t\tif subNum > 255 then subNum := 255;\n\t\t\t\tif partCnt < 4 then\n\t\t\t\t\tnum[partCnt] := subNum;\n\t\t\t\tpartCnt := partCnt + 1;\n\t\t\t\tsubNum := 0;\n\t\t\t\tprocessNum := nil;\n\t\t\tend;\n\t\tend else begin\n\t\t\t// Add the next digit to subNum (unless it was a space)\n\t\t\tif ch < 10 then\n\t\t\t\tsubNum := subNum * 10 + ch;\n\t\t\tprocessNum := true;\n\t\tend;\n\tend;\n\n\t// Truncate numbers greater than 255\n\tif subNum > 255 then subNum := 255;\n\n\t// Do the last part (which usually won't have a trailing .)\n\tif subNum <> 0 and partCnt < 4 then\n\t\tnum[partCnt] := subNum;\n\n\treturn num;\nend);\n\n\nDefConst('kIsIPAddr,func(str)\nbegin\n\t// This returns true if the string is an IP address (as opposed to a domain name)\n\t// cheap test now just tests if the string ends with a numeric character\n\tlocal digits := \"0123456789\";\n\tlocal len := strLen(str);\n\tif len > 0 and  StrPos(digits, SubStr(str, len - 1, 1), 0) then\n\t\ttrue\n\telse\n\t\tnil;\nend);\n\n\nDefConst('kPortAddrStruct, [\n\t\t'struct,\n\t\t['array,'byte,4],\n\t\t'short\n\t]);\n\n\nDefConst('kPortAddrData,{\n\targlist:\n\t[\n\t\t[0,0,0,0],\n\t\t0,\t// destination port number\n\n\t],\n\ttypelist: kPortAddrStruct,\n});\n\n\n// Use this to get Instantiate options\n// protocol must be kSLIP or kPPP\nDefConst('kGetEndpointConfigOptions, func(linkID,protocol)\n\treturn [\n\t\t{\n\t\t\tlabel:\t\"inet\",\n\t\t\ttype:\t\t'service,\n\t\t\topCode:\topSetRequired,\n\t\t\tresult:\tnil,\n\t\t},\n\t\t{\n\t\t\tlabel:\t\"ilid\",\t\t\t// set the link id\n\t\t\ttype:\t\t'option,\n\t\t\topCode:\topSetRequired,\n\t\t\tresult:\tnil,\n\t\t\tform:\t\t'template,\n\t\t\tdata:\n\t\t\t{\n\t\t\t\targlist:\n\t\t\t\t[\n\t\t\t\t\tlinkID\n\t\t\t\t],\n\t\t\t\ttypelist:\n\t\t\t\t[\n\t\t\t\t\t'struct,\n\t\t\t\t\t'ulong\n\t\t\t\t],\n\t\t\t},\n\t\t},\n\t\t{\n\t\t\tlabel:\t\"itsv\",\t\t\t// set the transport protocol (TCP or UCP)\n\t\t\ttype:\t\t'option,\n\t\t\topCode:\topSetRequired,\n\t\t\tresult:\tnil,\n\t\t\tform:\t\t'template,\n\t\t\tdata:\n\t\t\t{\n\t\t\t\targlist:\n\t\t\t\t[\n\t\t\t\t\tprotocol\n\t\t\t\t],\n\t\t\t\ttypelist:\n\t\t\t\t[\n\t\t\t\t\t'struct,\n\t\t\t\t\t'ulong\n\t\t\t\t],\n\t\t\t},\n\t\t},\n\t]);\n\n\nDefConst('kUDPReceiveOptions,\t[\n\t\t{\n\t\t\tlabel:\t\"iuds\",\t\t\t// get the UDP destination socket\n\t\t\ttype:\t\t'option,\n\t\t\topCode:\topGetCurrent,\n\t\t\tresult:\tnil,\n\t\t\tform:\t\t'template,\n\t\t\tdata: \tkPortAddrData,\n\t\t},\n\t\t{\n\t\t\tlabel:\t\"iuss\",\t\t\t// get the UDP source socket\n\t\t\ttype:\t\t'option,\n\t\t\topCode:\topGetCurrent,\n\t\t\tresult:\tnil,\n\t\t\tform:\t\t'template,\n\t\t\tdata:\t\tkPortAddrData,\n\t\t},\n\t]);\n\n\nDefConst('kINetBindOptions,func(localPort,useDefaultPort) begin\n\t\treturn [\n\t\t\t{\n\t\t\t\tlabel: \"ilpt\",\t\t\t\t// set the local port\n\t\t\t\ttype: 'option,\n\t\t\t\topCode: opSetRequired,\n\t\t\t\tresult: nil,\n\t\t\t\tform: 'template,\n\t\t\t\tdata:\n\t\t\t\t{\n\t\t\t\t\targlist:\n\t\t\t\t\t[\n\t\t\t\t\t\tlocalPort,\t\t\t// local port number\n\t\t\t\t\t\tuseDefaultPort\t// use default port\n\n\t\t\t\t\t],\n\t\t\t\t\ttypelist:\n\t\t\t\t\t[\n\t\t\t\t\t\t'struct,\n\t\t\t\t\t\t'short,\n\t\t\t\t\t\t'boolean\n\t\t\t\t\t],\n\t\t\t\t},\n\t\t\t},\n\t\t];\nend);\n\nDefConst('kTCPConnectOptions, func(remoteAddr,remotePort) begin\n\t\t\treturn [\n\t\t\t\t{\n\t\t\t\t\tlabel:\t\"itrs\",\t\t\t// set the TCP remote socket\n\t\t\t\t\ttype:\t\t'option,\n\t\t\t\t\topCode:\topSetRequired,\n\t\t\t\t\tresult:\tnil,\n\t\t\t\t\tform:\t\t'template,\n\t\t\t\t\tdata:\n\t\t\t\t\t{\n\t\t\t\t\t\targlist:\n\t\t\t\t\t\t[\n\t\t\t\t\t\t\tremoteAddr,\n\t\t\t\t\t\t\tremotePort,\t\t// remote port number\n\n\t\t\t\t\t\t],\n\t\t\t\t\t\ttypelist: kPortAddrStruct,\n\t\t\t\t\t},\n\t\t\t\t},\n\t\t\t];\n\tend);\n\nDefConst('kTCPListenOptions,\n\t\t\t[\n\t\t\t\t{\n\t\t\t\t\tlabel:\t\"itrs\",\t\t\t// get the TCP remote socket\n\t\t\t\t\ttype:\t\t'option,\n\t\t\t\t\topCode:\topGetCurrent,\n\t\t\t\t\tresult:\tnil,\n\t\t\t\t\tform:\t\t'template,\n\t\t\t\t\tdata:\tkPortAddrData,\n\t\t\t\t},\n\t\t\t];\n\t);\n\nDefConst('kGetIPAddressesOptions,\n\t[{\n         type    : 'option,\n         label   : \"iprf\",\n         opCode: opGetCurrent,\n         data    : {\n                  arglist: [\n                  \t\t[0,0,0,0],\n                  \t\t[0,0,0,0],\n                   ],\n                   typelist: [\n                   \t\t'struct,\n                   \t\t['array,'byte,4],\n                   \t\t['array,'byte,4],\n                   ]\n           }\n     }]);\n\n\nDefConst('kUDPPutBytesOptions,func(addr,port) begin\n\t\treturn\t[{\n\t\t\t\tlabel:\t\"iuds\",\t\t\t// set the UDP destination socket\n\t\t\t\ttype:\t\t'option,\n\t\t\t\topCode:\topSetRequired,\n\t\t\t\tresult:\tnil,\n\t\t\t\tform:\t\t'template,\n\t\t\t\tdata:\n\t\t\t\t{\n\t\t\t\t\targlist:\n\t\t\t\t\t[\n\t\t\t\t\t\taddr,\n\t\t\t\t\t\tport,\t\t// remote port number\n\n\t\t\t\t\t],\n\t\t\t\t\ttypelist: kPortAddrStruct,\n\t\t\t\t},\n\t\t\t}];\n\tend);",
+   "shared": true,
+   "chars": 5404
+  },
+  {
+   "file": "NIE_1.1_Packages.sea.hqx/NIE 1.1 Users Guide.pdf",
+   "kind": "pdf",
+   "text": "",
+   "download": "unpacked/22826c7c1aae/NIE 1.1 Users Guide.pdf",
+   "shared": true,
+   "chars": 35004,
+   "preview": "The Newton Internet Enabler (NIE) allows you to access the Internet using a Newton\ndevice with an Internet application program, such as NetHopper. NIE also enables\nyou to access your company intranet (a private network within the company). To use\nNIE, you should be familiar with basic Newton functions (described in the\ndocumentation that came with your Newton device).\nWhat you need\nTo use the Internet from your Newton device, you need the following:\nm an analog phone line, cellular telephone, or wireless connection\nm an Internet access account established through your work, school, or Internet"
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "NIE10.ZIP",
+   "size": 498393,
+   "role": "archive",
+   "download": "unna/apple/development/NIE1.x/NIE10.ZIP"
+  },
+  {
+   "file": "NIEGOODS.ZIP",
+   "size": 156459,
+   "role": "archive",
+   "download": "unna/apple/development/NIE1.x/NIEGOODS.ZIP"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx",
+   "size": 930247,
+   "role": "archive",
+   "download": "unna/apple/development/NIE1.x/NIE_1.1_Developer.sea.hqx"
+  },
+  {
+   "file": "NIE_1.1_Packages.sea.hqx",
+   "size": 1291265,
+   "role": "archive",
+   "download": "unna/apple/development/NIE1.x/NIE_1.1_Packages.sea.hqx"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx",
+   "size": 487419,
+   "role": "archive",
+   "download": "unna/apple/development/NIE1.x/NIE_Developer_Goodies.sea.hqx"
+  },
+  {
+   "file": "Newton_Internet_Enabler.sea.hqx",
+   "size": 823254,
+   "role": "archive",
+   "download": "unna/apple/development/NIE1.x/Newton_Internet_Enabler.sea.hqx"
+  },
+  {
+   "file": "NIE10.ZIP/ASK",
+   "size": 17120,
+   "role": "other"
+  },
+  {
+   "file": "NIE10.ZIP/INSTALL.BAT",
+   "size": 667,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "NIE10.ZIP/DATA",
+   "size": 488608,
+   "role": "other"
+  },
+  {
+   "file": "NIE11.EXE",
+   "size": 1021993,
+   "role": "other",
+   "download": "unna/apple/development/NIE1.x/NIE11.EXE"
+  },
+  {
+   "file": "NIEDVLPR.EXE",
+   "size": 606125,
+   "role": "other",
+   "download": "unna/apple/development/NIE1.x/NIEDVLPR.EXE"
+  },
+  {
+   "file": "NIEGOODS.ZIP/ASK",
+   "size": 17120,
+   "role": "other"
+  },
+  {
+   "file": "NIEGOODS.ZIP/INSTALL.BAT",
+   "size": 688,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "NIEGOODS.ZIP/DATA",
+   "size": 173933,
+   "role": "other"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/NIE1.1 API.pdf",
+   "size": 531072,
+   "download": "unpacked/7a71625a37e3/NIE1.1 API.pdf",
+   "role": "document",
+   "kind": "pdf"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/NIE 1.1 Developer ReadMe",
+   "size": 5908,
+   "role": "other"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Setup Picker App/ ReadMe-InternetSetupPicker.pdf",
+   "size": 4659,
+   "download": "unpacked/879979554cb6/ ReadMe-InternetSetupPicker.pdf",
+   "role": "document",
+   "kind": "pdf"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Setup Picker App/InternetSetupPicker.π.pkg",
+   "size": 12208,
+   "role": "package",
+   "download": "unpacked/1000ec9514da/InternetSetupPicker._.pkg"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Include Files/Inet Errors",
+   "size": 2167,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Include Files/Inet Constants",
+   "size": 5239,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/Comms FSM-5/Main.t",
+   "size": 3719,
+   "role": "other"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/Comms FSM-5/CommsFSM",
+   "size": 33075,
+   "role": "other"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/Comms FSM-5/Comms FSM.text",
+   "size": 53771,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/Comms FSM-5/protoEvent",
+   "size": 1647,
+   "role": "other"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/Comms FSM-5/Comms FSM",
+   "size": 1134,
+   "role": "other"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/Comms FSM-5/protoState",
+   "size": 1651,
+   "role": "other"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/Comms FSM-5/Comms FSM.pkg",
+   "size": 45616,
+   "role": "package",
+   "download": "unpacked/3a63b65b7ab3/Comms FSM.pkg"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/Comms FSM-5/protoFSM",
+   "size": 40930,
+   "role": "other"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/Sample ISP Templates/Sample ISP Templates",
+   "size": 436,
+   "role": "other"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/Sample ISP Templates/Sample ISP Templates.pkg",
+   "size": 3424,
+   "role": "package",
+   "download": "unpacked/17aaf5436508/Sample ISP Templates.pkg"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/Sample ISP Templates/Sample ISP Templates.text",
+   "size": 4190,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/Sample ISP Templates/Sample ISP Templates.f",
+   "size": 4024,
+   "role": "document",
+   "kind": "source"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/Thumb-7/Main.t",
+   "size": 4758,
+   "role": "other"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/Thumb-7/Thumb.rsrc",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/Thumb-7/Thumb",
+   "size": 3074,
+   "role": "other"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/Thumb-7/protoEvent",
+   "size": 1647,
+   "role": "other"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/Thumb-7/ThumbFSM",
+   "size": 49757,
+   "role": "other"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/Thumb-7/Thumb.text",
+   "size": 72147,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/Thumb-7/Thumb.pkg",
+   "size": 58240,
+   "role": "package",
+   "download": "unpacked/44686d6474c2/Thumb.pkg"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/Thumb-7/ThumbResults.t",
+   "size": 1439,
+   "role": "other"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/Thumb-7/NTJ-FSM Article.pdf",
+   "size": 22914,
+   "download": "unpacked/17cc64c20542/NTJ-FSM Article.pdf",
+   "role": "document",
+   "kind": "pdf"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/Thumb-7/protoState",
+   "size": 1651,
+   "role": "other"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/Thumb-7/protoFSM",
+   "size": 40930,
+   "role": "other"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/Altered States-5/Using Text Files/Main.t",
+   "size": 4691,
+   "role": "other"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/Altered States-5/Using Text Files/Altered States.pkg",
+   "size": 32300,
+   "role": "package",
+   "download": "unpacked/e0bf0777bb74/Altered States.pkg"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/Altered States-5/Using Text Files/Altered States",
+   "size": 864,
+   "role": "other"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/Altered States-5/Using Text Files/ExampleFSM",
+   "size": 1613,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/Altered States-5/Using Text Files/ExampleFSM.f",
+   "size": 1027,
+   "role": "document",
+   "kind": "source"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/Altered States-5/Using Text Files/Altered States.text",
+   "size": 29159,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/Altered States-5/Using Text Files/protoFSM",
+   "size": 40930,
+   "role": "other"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/Altered States-5/Using NTK Layout/Main.t",
+   "size": 4715,
+   "role": "other"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/Altered States-5/Using NTK Layout/Altered States.pkg",
+   "size": 32824,
+   "role": "package",
+   "download": "unpacked/e4c246cf3367/Altered States.pkg"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/Altered States-5/Using NTK Layout/protoEvent",
+   "size": 1647,
+   "role": "other"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/Altered States-5/Using NTK Layout/Altered States",
+   "size": 1436,
+   "role": "other"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/Altered States-5/Using NTK Layout/ExampleFSM",
+   "size": 8174,
+   "role": "other"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/Altered States-5/Using NTK Layout/protoState",
+   "size": 1651,
+   "role": "other"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/Altered States-5/Using NTK Layout/Altered States.text",
+   "size": 34552,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/Altered States-5/Using NTK Layout/protoFSM",
+   "size": 40930,
+   "role": "other"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/protoFSM-6/README.protoFSM",
+   "size": 13052,
+   "role": "other"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/protoFSM-6/protoEvent",
+   "size": 1647,
+   "role": "other"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/protoFSM-6/NTJ-FSM Article.pdf",
+   "size": 22914,
+   "download": "unpacked/17cc64c20542/NTJ-FSM Article.pdf",
+   "role": "document",
+   "kind": "pdf"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/protoFSM-6/NTJ-FSM Article.word",
+   "size": 20480,
+   "role": "document",
+   "kind": "word"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/protoFSM-6/protoState",
+   "size": 1651,
+   "role": "other"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Sample Code/protoFSM-6/protoFSM",
+   "size": 40930,
+   "role": "other"
+  },
+  {
+   "file": "NIE_1.1_Developer.sea.hqx/NIE 1.1 Developer Goodies/Other Template Packages/SerialTemplates.pkg",
+   "size": 3752,
+   "role": "package",
+   "download": "unpacked/c30f557d56bf/SerialTemplates.pkg"
+  },
+  {
+   "file": "NIE_1.1_Packages.sea.hqx/NIE 1.1 Users Guide.pdf",
+   "size": 749931,
+   "download": "unpacked/22826c7c1aae/NIE 1.1 Users Guide.pdf",
+   "role": "document",
+   "kind": "pdf"
+  },
+  {
+   "file": "NIE_1.1_Packages.sea.hqx/License/Japanese",
+   "size": 11264,
+   "role": "other"
+  },
+  {
+   "file": "NIE_1.1_Packages.sea.hqx/License/FRANCAIS",
+   "size": 17408,
+   "role": "other"
+  },
+  {
+   "file": "NIE_1.1_Packages.sea.hqx/License/English",
+   "size": 13824,
+   "role": "other"
+  },
+  {
+   "file": "NIE_1.1_Packages.sea.hqx/License/ITALIANO",
+   "size": 9728,
+   "role": "other"
+  },
+  {
+   "file": "NIE_1.1_Packages.sea.hqx/License/SVENSK",
+   "size": 15360,
+   "role": "other"
+  },
+  {
+   "file": "NIE_1.1_Packages.sea.hqx/License/ESPAÑOL",
+   "size": 10240,
+   "role": "other"
+  },
+  {
+   "file": "NIE_1.1_Packages.sea.hqx/License/NEDERLANDS",
+   "size": 10752,
+   "role": "other"
+  },
+  {
+   "file": "NIE_1.1_Packages.sea.hqx/License/DEUTSCH",
+   "size": 11264,
+   "role": "other"
+  },
+  {
+   "file": "NIE_1.1_Packages.sea.hqx/NIE 1.1/InternetSetup.pkg",
+   "size": 67540,
+   "role": "package",
+   "download": "unpacked/b84f796c9a83/InternetSetup.pkg"
+  },
+  {
+   "file": "NIE_1.1_Packages.sea.hqx/NIE 1.1/InternetEnabler.pkg",
+   "size": 270032,
+   "role": "package",
+   "download": "unpacked/968408ad39ae/InternetEnabler.pkg"
+  },
+  {
+   "file": "NIE_1.1_Packages.sea.hqx/NIE 1.1/NIE 1.1 ReadMe",
+   "size": 2400,
+   "role": "other"
+  },
+  {
+   "file": "NIE_1.1_Packages.sea.hqx/NIE 1.1/ISPTemplates.pkg",
+   "size": 13584,
+   "role": "package",
+   "download": "unpacked/5a74cae2d8f1/ISPTemplates.pkg"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Changes since B4 README",
+   "size": 2920,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/ISP Templates NTK Project/ISPTemplates",
+   "size": 438,
+   "role": "other"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/ISP Templates NTK Project/templates",
+   "size": 3849,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Setup Picker/ NIESetupPicker Read Me",
+   "size": 446,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Setup Picker/NIE Setup Picker.π.pkg",
+   "size": 10420,
+   "role": "package",
+   "download": "unpacked/41d76be61447/NIE Setup Picker._.pkg"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/Comms FSM-2/Main.t",
+   "size": 3719,
+   "role": "other"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/Comms FSM-2/CommsFSM",
+   "size": 27364,
+   "role": "other"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/Comms FSM-2/Comms FSM.text",
+   "size": 50212,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/Comms FSM-2/protoEvent",
+   "size": 1571,
+   "role": "other"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/Comms FSM-2/Comms FSM",
+   "size": 1934,
+   "role": "other"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/Comms FSM-2/protoState",
+   "size": 1571,
+   "role": "other"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/Comms FSM-2/Comms FSM.pkg",
+   "size": 42888,
+   "role": "package",
+   "download": "unpacked/eaa4753443b8/Comms FSM.pkg"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/Comms FSM-2/protoFSM",
+   "size": 34091,
+   "role": "other"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/NetTest 1.0/Main.t",
+   "size": 45212,
+   "role": "other"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/NetTest 1.0/Inet errors",
+   "size": 6250,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/NetTest 1.0/TextStationery.rsrc",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/NetTest 1.0/InetOptions",
+   "size": 5837,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/NetTest 1.0/Diplomat Constants",
+   "size": 1895,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/NetTest 1.0/ToolSettings.t",
+   "size": 4486,
+   "role": "other"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/NetTest 1.0/Inet Constants",
+   "size": 5484,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/NetTest 1.0/protoInetStatusTemplate",
+   "size": 4454,
+   "role": "other"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/NetTest 1.0/NetTest.rsrc",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/NetTest 1.0/Project Data",
+   "size": 1305,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/NetTest 1.0/NetTest",
+   "size": 2436,
+   "role": "other"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/NetTest 1.0/NetTest.pkg",
+   "size": 32208,
+   "role": "package",
+   "download": "unpacked/3aec2c0397ef/NetTest.pkg"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/protoFSM-4/README.protoFSM",
+   "size": 9072,
+   "role": "other"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/protoFSM-4/protoEvent",
+   "size": 1571,
+   "role": "other"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/protoFSM-4/NTJ-FSM Article.pdf",
+   "size": 22914,
+   "download": "unpacked/17cc64c20542/NTJ-FSM Article.pdf",
+   "role": "document",
+   "kind": "pdf"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/protoFSM-4/protoState",
+   "size": 1571,
+   "role": "other"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/protoFSM-4/protoFSM",
+   "size": 34091,
+   "role": "other"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/Altered States-3/Main.t",
+   "size": 4663,
+   "role": "other"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/Altered States-3/Altered States.pkg",
+   "size": 31980,
+   "role": "package",
+   "download": "unpacked/8867f1ec24a8/Altered States.pkg"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/Altered States-3/protoEvent",
+   "size": 1571,
+   "role": "other"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/Altered States-3/Altered States",
+   "size": 2076,
+   "role": "other"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/Altered States-3/ExampleFSM",
+   "size": 8389,
+   "role": "other"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/Altered States-3/protoState",
+   "size": 1571,
+   "role": "other"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/Altered States-3/Altered States.text",
+   "size": 31480,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/Altered States-3/protoFSM",
+   "size": 34091,
+   "role": "other"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/Thumb-4/Main.t",
+   "size": 4600,
+   "role": "other"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/Thumb-4/Thumb.rsrc",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/Thumb-4/Thumb",
+   "size": 2654,
+   "role": "other"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/Thumb-4/protoEvent",
+   "size": 1571,
+   "role": "other"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/Thumb-4/ThumbFSM",
+   "size": 48935,
+   "role": "other"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/Thumb-4/Thumb.text",
+   "size": 74648,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/Thumb-4/Thumb.pkg",
+   "size": 59040,
+   "role": "package",
+   "download": "unpacked/6fe6b47fe6bb/Thumb.pkg"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/Thumb-4/ThumbResults.t",
+   "size": 1439,
+   "role": "other"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/Thumb-4/NTJ-FSM Article.pdf",
+   "size": 22914,
+   "download": "unpacked/17cc64c20542/NTJ-FSM Article.pdf",
+   "role": "document",
+   "kind": "pdf"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/Thumb-4/protoState",
+   "size": 1571,
+   "role": "other"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Sample Code/Thumb-4/protoFSM",
+   "size": 34091,
+   "role": "other"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Other Template Packages/ISPTemplates.pkg",
+   "size": 4088,
+   "role": "package",
+   "download": "unpacked/1de47f6c1df7/ISPTemplates.pkg"
+  },
+  {
+   "file": "NIE_Developer_Goodies.sea.hqx/NIE 1.0 Developer Goodies/Other Template Packages/SerialTemplates.pkg",
+   "size": 3308,
+   "role": "package",
+   "download": "unpacked/2b504de2bfef/SerialTemplates.pkg"
+  },
+  {
+   "file": "Newton_Internet_Enabler.sea.hqx/Newton Internet Enabler 1.0/NIE 1.0 License Agreement",
+   "size": 14336,
+   "role": "other"
+  },
+  {
+   "file": "Newton_Internet_Enabler.sea.hqx/Newton Internet Enabler 1.0/NIE Introduction",
+   "size": 7680,
+   "role": "other"
+  },
+  {
+   "file": "Newton_Internet_Enabler.sea.hqx/Newton Internet Enabler 1.0/NIE 1.0 Release Notes",
+   "size": 3410,
+   "role": "other"
+  },
+  {
+   "file": "Newton_Internet_Enabler.sea.hqx/Newton Internet Enabler 1.0/For Developers & Users/InternetSetup.pkg",
+   "size": 59464,
+   "role": "package",
+   "download": "unpacked/ff689a23308c/InternetSetup.pkg"
+  },
+  {
+   "file": "Newton_Internet_Enabler.sea.hqx/Newton Internet Enabler 1.0/For Developers & Users/InternetEnabler.pkg",
+   "size": 250444,
+   "role": "package",
+   "download": "unpacked/d133df2bd3f7/InternetEnabler.pkg"
+  },
+  {
+   "file": "Newton_Internet_Enabler.sea.hqx/Newton Internet Enabler 1.0/For Developers & Users/NIE User's Guide.word",
+   "size": 255488,
+   "role": "document",
+   "kind": "word"
+  },
+  {
+   "file": "Newton_Internet_Enabler.sea.hqx/Newton Internet Enabler 1.0/For Developers Only/NIE API Guide.pdf",
+   "size": 453659,
+   "download": "unpacked/53c73d1401c0/NIE API Guide.pdf",
+   "role": "document",
+   "kind": "pdf"
+  },
+  {
+   "file": "Newton_Internet_Enabler.sea.hqx/Newton Internet Enabler 1.0/For Developers Only/Include files/Inet errors",
+   "size": 7918,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Newton_Internet_Enabler.sea.hqx/Newton Internet Enabler 1.0/For Developers Only/Include files/Inet Constants",
+   "size": 5484,
+   "role": "document",
+   "kind": "text"
+  }
+ ],
+ "notPackages": []
+}

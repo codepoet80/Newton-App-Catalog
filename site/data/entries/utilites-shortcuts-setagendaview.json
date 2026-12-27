@@ -1,0 +1,88 @@
+{
+ "id": "utilites-shortcuts-setagendaview",
+ "docs": [
+  {
+   "file": "readme.txt",
+   "kind": "text",
+   "text": "SetAgendaView.pkg\tMakes certain that your Dates application starts off in the Agenda view.————————————————What it's all about\tI like my MessagePad to show me the day's agenda. But after a reset, it always starts in the Day view, requiring a couple of taps to set aright. I wrote Set24 to make the Newton default to 24-hour style after a reset; why not change this too? Fortunately it's easier and takes less code!————————————————Installing\tYou can install it using the Newton Backup Utility or another package utility. It will work immediately, changing your current Dates screen to the Agenda view when you open it. If your backdrop application is Dates, you won't notice any change right away, but if you reset, you'll get the Agenda view as soon as it opens. (To set Dates as your backdrop, go to the “Extras” drawer and select “Memory Info” under the i button.) Since SetAgendaView is an AutoPart, it will show up in your Extensions folder.\tThe application may be placed on a card without problems. It works with OS 2.0 and has been tested on a MessagePad 120. It will not work on any unit running NOS 1.3 or earlier. I have not had the opportunity to test it on a MessagePad 2000, eMate, or any other NOS 2.1 device; therefore it may or may not work on those units.   The only thing that SetAgendaView does is to change the default Dates screen, and it only does that on a reset. You can change the view to Day, Month, Year, or anything else in the “Show” popup in that application, same as always, and it'll remember that until the next reset.   SetAgendaView may be placed on a card with no problems. Of course, then you change the Dates screen any time you insert that card, and not at startup after a reset. What the hey, keep it internal; it's real small.————————————————Warning: This is a hack\tThe program depends on undocumented variables which may not show up in future Newton OS releases. I don't think that it's harmful, but you use it at your own risk.   Documented source code is included in this archive. Beginning programmers might find it useful. The project file is “SetAgendaView” and it uses “Project Data”; if you're not a programmer you can ignore or discard those files.————————————————Shareware fee\tNothing! It's free! Don't you like hearing that?————————————————Distribution\tSetAgendaView may be distributed freely, as long as [1] this ReadMe file is included and [2] no fee is charged for its distribution. Online services which charge a reasonable hourly rate but do not charge for downloads may place it in their libraries. Distributors of CD-ROMs and other software libraries may include it if prior permission is given; write to the author for details.\tThe author has also released, or will release, a number of other small but useful pieces of shareware and freeware. They're uploaded regularly to the usual sites.\tI can be reached at\t\tSaint John Morrison\t\tPO Box 7352\t\tPhiladelphia PA 19101 USA\t\temail <morrisoj@post.drexel.edu>\t\tweb <http://www.dusers.drexel.edu/~stjohn/>\t\tftp <ftp://ftp.dusers.drexel.edu/pub/stjohn/>————————————————Copyrights\tI doubt if I can copyright something this simple, so I won't.\tApple, the Apple Logo and Newton are trademarks of Apple Computer, Inc., registered in the United States and other countries. MessagePad is a trademark of Apple Computer, Inc.",
+   "chars": 3319
+  },
+  {
+   "file": "setagendaview_sit.hqx/SetAgendaView ƒ/Readme.txt",
+   "kind": "text",
+   "text": "SetAgendaView.pkg\n\n\tMakes certain that your Dates application starts off in the Agenda view.\n\n————————————————What it's all about\n\tI like my MessagePad to show me the day's agenda. But after a reset, it always starts in the Day view, requiring a couple of taps to set aright. I wrote Set24 to make the Newton default to 24-hour style after a reset; why not change this too? Fortunately it's easier and takes less code!\n\n————————————————Installing\n\tYou can install it using the Newton Backup Utility or another package utility. It will work immediately, changing your current Dates screen to the Agenda view when you open it. If your backdrop application is Dates, you won't notice any change right away, but if you reset, you'll get the Agenda view as soon as it opens. (To set Dates as your backdrop, go to the “Extras” drawer and select “Memory Info” under the i button.) Since SetAgendaView is an AutoPart, it will show up in your Extensions folder.\n\tThe application may be placed on a card without problems. It works with OS 2.0 and has been tested on a MessagePad 120. It will not work on any unit running NOS 1.3 or earlier. I have not had the opportunity to test it on a MessagePad 2000, eMate, or any other NOS 2.1 device; therefore it may or may not work on those units.\n   The only thing that SetAgendaView does is to change the default Dates screen, and it only does that on a reset. You can change the view to Day, Month, Year, or anything else in the “Show” popup in that application, same as always, and it'll remember that until the next reset.\n   SetAgendaView may be placed on a card with no problems. Of course, then you change the Dates screen any time you insert that card, and not at startup after a reset. What the hey, keep it internal; it's real small.\n\n————————————————Warning: This is a hack\n\tThe program depends on undocumented variables which may not show up in future Newton OS releases. I don't think that it's harmful, but you use it at your own risk.\n   Documented source code is included in this archive. Beginning programmers might find it useful. The project file is “SetAgendaView” and it uses “Project Data”; if you're not a programmer you can ignore or discard those files.\n\n————————————————Shareware fee\n\tNothing! It's free! Don't you like hearing that?\n\n————————————————Distribution\n\tSetAgendaView may be distributed freely, as long as [1] this ReadMe file is included and [2] no fee is charged for its distribution. Online services which charge a reasonable hourly rate but do not charge for downloads may place it in their libraries. Distributors of CD-ROMs and other software libraries may include it if prior permission is given; write to the author for details.\n\n\tThe author has also released, or will release, a number of other small but useful pieces of shareware and freeware. They're uploaded regularly to the usual sites.\n\n\tI can be reached at\n\t\tSaint John Morrison\n\t\tPO Box 7352\n\t\tPhiladelphia PA 19101 USA\n\n\t\temail <morrisoj@post.drexel.edu>\n\t\tweb <http://www.dusers.drexel.edu/~stjohn/>\n\t\tftp <ftp://ftp.dusers.drexel.edu/pub/stjohn/>\n\n————————————————Copyrights\n\tI doubt if I can copyright something this simple, so I won't.\n\tApple, the Apple Logo and Newton are trademarks of Apple Computer, Inc., registered in the United States and other countries. MessagePad is a trademark of Apple Computer, Inc.",
+   "chars": 3355
+  },
+  {
+   "file": "project_.txt",
+   "kind": "text",
+   "text": "// The InstallScript is the only code in this package.// There is an entry in the calendar frame called \"lastOpenedMainDisplay\".// This is what the \"Show\" popup sets, and it redoes the display// directly afterward. There are also several slots with the names of// the major views: DayView, YearView, and others.// It would be instructive at this point to connect the Inspector and// look at getRoot().calendar for such views. They'll all be NIL,// and have names ending in \"View.\" You can make a different view// the default by changing lastOpenedMainDisplay to its symbol.InstallScript := func(packageFrame, removeframe)getRoot().calendar.lastOpenedMainDisplay := 'AgendaView",
+   "chars": 676
+  },
+  {
+   "file": "setagendaview_sit.hqx/SetAgendaView ƒ/Project Data",
+   "kind": "text",
+   "text": "// The InstallScript is the only code in this package.\n// There is an entry in the calendar frame called \"lastOpenedMainDisplay\".\n// This is what the \"Show\" popup sets, and it redoes the display\n// directly afterward. There are also several slots with the names of\n// the major views: DayView, YearView, and others.\n// It would be instructive at this point to connect the Inspector and\n// look at getRoot().calendar for such views. They'll all be NIL,\n// and have names ending in \"View.\" You can make a different view\n// the default by changing lastOpenedMainDisplay to its symbol.\n\n\nInstallScript := func(packageFrame, removeframe)\ngetRoot().calendar.lastOpenedMainDisplay := 'AgendaView",
+   "chars": 688
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "setagendaview_sit.hqx",
+   "size": 6016,
+   "role": "archive",
+   "download": "unna/utilites/shortcuts/SetAgendaView/setagendaview_sit.hqx"
+  },
+  {
+   "file": "project_.txt",
+   "size": 676,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/shortcuts/SetAgendaView/project_.txt"
+  },
+  {
+   "file": "readme.txt",
+   "size": 3319,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/shortcuts/SetAgendaView/readme.txt"
+  },
+  {
+   "file": "setagend",
+   "size": 470,
+   "role": "other",
+   "download": "unna/utilites/shortcuts/SetAgendaView/setagend"
+  },
+  {
+   "file": "setagend.pkg",
+   "size": 988,
+   "role": "package",
+   "download": "unna/utilites/shortcuts/SetAgendaView/setagend.pkg"
+  },
+  {
+   "file": "setagendaview_sit.hqx/SetAgendaView ƒ/SetAgendaView.pkg",
+   "size": 988,
+   "role": "package",
+   "download": "unpacked/6191d0f88110/SetAgendaView.pkg"
+  },
+  {
+   "file": "setagendaview_sit.hqx/SetAgendaView ƒ/Project Data",
+   "size": 688,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "setagendaview_sit.hqx/SetAgendaView ƒ/Readme.txt",
+   "size": 3355,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "setagendaview_sit.hqx/SetAgendaView ƒ/SetAgendaView",
+   "size": 470,
+   "role": "other"
+  }
+ ],
+ "notPackages": []
+}

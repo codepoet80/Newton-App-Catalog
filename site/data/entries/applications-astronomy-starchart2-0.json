@@ -1,0 +1,57 @@
+{
+ "id": "applications-astronomy-starchart2-0",
+ "docs": [
+  {
+   "file": "index.html",
+   "kind": "html",
+   "text": "StarChart 2.0 for Newton\nStarChart for Newton 130\n\nStarChart for Newton 2x00\n\n\nStarChart 2.0 for Newton is an astronomic star chart, which displays stars, constellations and the planets for any time and place. It is based in main parts on StarChart 1.0 by Shigekazu Kase.\nRequirements\nThere are two versions of StarChart available:\nStarChart for Newton 130 is intended for a Newton 130.\nStarChart for Newton 2x00 is intended for a Newton 2000 and Newton 2100.\nBoth versions might work on an eMate, if you have any experience with it, please email me.\nAccuracy\nThe algorithms for calculation the planetary positions are accurat with an error of no more then 1-2 arcminutes for the 20th and 21st century. But in this release not all the nesserary algorithms are implemented, so at present a much bigger error might result.\nKnown bugs\n\t•\tWhile daylight saving time, the time is one hour wrong. I do not know, how to get the right GMT. It is only possible to get the difference to GMT without daylight saving time. So, if you need a correct display, please set the time to winter time. I do not know, whether it will be fixed in the next release, or not.\n\t•\tThe positions of the planets are not very accurat. That's because not all algorithms for computing the positions are implemented. Will be fixed in one of the next releases.\n\t•\tsome other, minor bugs\nTo Do\n\t•\tmore accurat positions of the planets\n\t•\tmore infos for the planets (e.g. Decl. and RA, Long. and Lat.)\n\t•\tabbility to display abbreviations instead of the full names (especially for the constellations)\nDownloads\nDownload StarChart 2.0 for Newton (You'll need Stuffit Expander to expand the .sit-file)\nVersion history\n2.0\n\t•\tversion for 130 and 2x00 available\n\t•\tplanets added\n\t•\tupdated user interface (e.g. biggest possible chart)\n\t•\tremoved Japanese language (about 70 KB smaller). If you need it, please let me know.\n1.0\n\t•\tinitial release by Shigekazu Kase. Many thanks to him.\nCredits\n\t•\tStarChart 1.0 originally programmed by Shigekazu Kase\n\t•\tMain beta-testing done by Andree Dettmer\n\nMichael Gährken\nAuf dem Kamp 10a\nD-59757 Arnsberg\nGermany\nmgaehrken@gmx.de\nhttp://homepage.mac.com/mgaehrken/starchart/",
+   "chars": 2174
+  }
+ ],
+ "images": [
+  {
+   "file": "starchart130.gif",
+   "src": "media/f97740b24730/starchart130.gif"
+  },
+  {
+   "file": "starchart2k.gif",
+   "src": "media/16630c9de7bd/starchart2k.gif"
+  }
+ ],
+ "files": [
+  {
+   "file": "StarChart for Newton 130.pkg",
+   "size": 154548,
+   "role": "package",
+   "download": "unna/applications/astronomy/StarChart2.0/StarChart for Newton 130.pkg"
+  },
+  {
+   "file": "StarChart for Newton 2x00.pkg",
+   "size": 154864,
+   "role": "package",
+   "download": "unna/applications/astronomy/StarChart2.0/StarChart for Newton 2x00.pkg"
+  },
+  {
+   "file": "index.html",
+   "size": 3599,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/astronomy/StarChart2.0/index.html"
+  },
+  {
+   "file": "starchart130.gif",
+   "size": 5359,
+   "role": "image",
+   "src": "media/f97740b24730/starchart130.gif",
+   "download": "unna/applications/astronomy/StarChart2.0/starchart130.gif"
+  },
+  {
+   "file": "starchart2k.gif",
+   "size": 9464,
+   "role": "image",
+   "src": "media/16630c9de7bd/starchart2k.gif",
+   "download": "unna/applications/astronomy/StarChart2.0/starchart2k.gif"
+  }
+ ],
+ "notPackages": []
+}

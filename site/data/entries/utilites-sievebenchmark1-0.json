@@ -1,0 +1,47 @@
+{
+ "id": "utilites-sievebenchmark1-0",
+ "docs": [
+  {
+   "file": "SieveReadme.txt",
+   "kind": "text",
+   "text": "Sieve 1.00\n\nVer 0.30 - original Newt 2.5/RunNewt version released as sourceVer 1.00 - standalone Newt 3.0 package.Files:Sieve.pkg - Standalone packageSieve.nwt - Sieve Newt 3.0 source code.Sieve.lib - Sieve source code library (see Newt 3.0 docs on installation and use.)What It Is & What It Does:\t\tSieve is a simple app that lets you run the \"standard\" sieve benchmark which \tcalculates a fixed number of prime numbers.\nMy original OMP ran the benchmark in about 143 seconds.\tMy MP 100 runs it in about 65 seconds!\tHow It Was Developed:\tSieve was developed ON my Newton (not on a Macintosh or Windows pc) using\tSteve Weyer's amazingly wonderful Newt 3.0 developement platform.  Newt 3.0 allows\tyou to develop complete NewtonScript applications that produce true Newton packages\ton your MessagePad.  The actual package was then extracted by synchronizing my Newton\tusing the Apple NCK and then pulling the package from it via the shareware\tExtractPackages 1.1.\t\tThis is a non-NTK produced package.\tHow To Use It:\tSieve is very simple to use.  Launch the package from the Extras drawer,\tclick the \"Go\" button.  Sieve will start the benchmark and then display the\telapsed time.  That's all there is to it.\t\t\tHow To Register:\tIf you like it drop me a note.  Sieve is Freeware.\t\tSerg Koren\t485 Brown Briar Cir\tHorsham, PA 19044-1974\t\t\tIf you don't like it drop me a note and tell me why, and I'll see if I can\taccomodate your concerns.\t\tThanks.\tContact Info:\tSerg Koren\t485 Brown Briar Cir\tHorsham, PA 19044-1974\t\tFax: 215-672-8353\t\tSergK@eworld.com\tarchimag@netaxs.com\t70037.1045@compuserve.com\tWizLord@aol.com\tThanks to:\tSteve Weyer for his Newt 3.0 environment and terrific support.\t\tMike Alterman for the Trash Folder idea.\tInfo on Newt 3.0: (Extracted from Newt 3.0 documentation)\tNewt allows you to write your own expressions and methods in NewtonScript for\tdeveloping applications, and execute them directly on your Newton.\tNewtonScript (NS), Newton's built-in, object-oriented (o-o) language, shares\tancestry with dynamic o-o languages like Smalltalk, Self, Common Lisp, and\tObjectLogo. NewtonScript is the same language that is used by Apple's Newton\tToolKit (NTK). For more advanced users, familiarity with o-o concepts and\tconstructs would be useful; for others, Newt should serve as a brief\tintroduction to these ideas.  \tNewt 3.0 provides the ability to create real packages directly on the Newton\t(this requires the NewtPack plug-in -- see packages.txt).\t\tNewt 3.0 is available from all major online services and via ftp from\tftp.amug.org as well as Steve's home page:\t\thttp://www.netaxs.com/~weyer/\t\tor contact Steve for more information at:\t\tSteve Weyer\t17 Timber Knoll Drive\tWashington Crossing, PA 18977-1052\tInternet: weyer@netaxs.com\tAmerica Online/eWorld/NewtonMail: SteveWeyer\tCompuserve: 74603,2051More Info:\tCheck out these Newt www pages:\t\thttp://www.netaxs.com/~weyer\n- Steve Weyer's home page\thttp://www.netaxs.com/~archimag/newt.html\t- my Newt info page\t\tAlso check out my Newton home page with lots of reviews etc.:\t\thttp://www.netaxs.com/~archimagt/Newton.html",
+   "chars": 3086
+  },
+  {
+   "file": "Sieve.nwt",
+   "kind": "text",
+   "text": "Sieve\n// :doObj('add,'Sieve)\n// :doObj('build,'Sieve)\n// :doObj('remove,'Sieve)\n{\n// ---------------------------------------------------------------------------------------\n// Freeware...\n//   The standard sieve benchmark for the Newton.\n//   Info: Runs in about 143 seconds on my OMP.\n//  Runs in about 65 seconds on my MP100.\n//\n//   Thanks to Steve Weyer for explaining a few things\n//   and making some suggestions about the GoBtn object\n//\n// Ver 0.3 9/17/94 -RunNewt\n// Ver 1.0 5/18/95 - Newt 3.0\n// ---------------------------------------------------------------------------------------\n\t_proto: 'protoApp,\n\ttitle: \"Sieve\",\n\tViewBounds: RelBounds(0,10,220,100),\n\t_package: {\n\t\tversion: 100,\n\t\tcopyright: \"©1994,1995 S.Koren.  All rights reserved.\",\n\ticon: :GetIcon(\"Sieve\"),\n\tdevSignature: \"SKoren\",\n},\n\n}\n-----\nSieve+about\n{\n\t\t_proto: 'protoFloatNGo,\n     viewBounds:RelBounds(5,5,200,90),\n}\n\n-----\nSieve+AboutBtn\n{_proto: 'protoTextButton,\n\ttext: \"About...\",\n\tviewBounds: RelBounds(5,5,60,16),\n\tbuttonClickScript:func()\n\t\tabout:open();\n\n}\n\n-----\nSieve+SStatus\n{\n\t\t_proto: 'protoStaticText,\n\t\tviewBounds: RelBounds(20,30,200,16),\n\t\ttext:  \"Prime benchmark.\"\n}\n\n-----\nSieve+Status\n{\n\t\t_proto: 'protoStaticText,\n\t\tviewBounds: RelBounds(20,50,200,16),\n\t\ttext:  \"Calculates primes from\"\n}\n\n-----\nSieve+GoBtn\n{\n\t_proto: 'protoTextButton,\n\ttext: \"Go...\",\n\tviewBounds: RelBounds(150,5,60,16),\n\tbuttonClickScript:func()\n\tbegin\n\t\tSetValue(Status,'text ,  \"\");\n\t\tSetValue(EStatus,'text ,  \"Please wait...\");\n\t\t// SetValue will wait to display until end of buttonClickScript unless...\n\t\tRefreshViews(); // force screen update (use judiciously/minimally)\n\t    local  x, size, i, k, prime, count, iter, long ;\n\t\tsize := 8192;\n\t\tlong := Ticks(); // start timer\n\n\t\tfor iter := 1 to 10 do\n\t\tbegin\n\t\t\tcount := 0;\n\t\t\tx := NIL;  // to avoid memory problem of old&new arrays co-existing for a moment\n\t\t\tx := Array(size+1, 1); // reallocating (with new initial value) seems faster than recycling&filling\n\t\t\tfor i := 1 to size do\n\t\t\t\tif x[i] = 1 then\n\t\t\t\tbegin\n\t\t\t\t\tprime := i + i + 3;\n\t\t\t\t\tfor k := (i+prime) to size by prime do\n\t\t\t\t\t\tx[k] := 0;\n\t\t\t\t\tcount := count + 1;\n\t\t\t\tend;\n\t\tend;\n\n\t\tSetValue(SStatus,'text ,\"Start:\" && long);  // NumberStr optional\n\t\tj := Ticks();\n\t\ti := (j-long) / 60;\n\t\tSetValue(Status,'text , \"End  :\" && j);\n\t\tSetValue(EStatus,'text ,\"Elap.:\" && i && \"sec.\");\n\t\t:Notify(3,EnsureInternal(\"Sieve\"), // avoid later \"grip of death\"\n\t\t    EnsureInternal(\"Num primes:\" & count && \"Time:\" && i));\n\tend;\n}\n\n\n-----\nSieve+EStatus\n{\n\t\t_proto: 'protoStaticText,\n\t\tviewBounds: RelBounds(20,70,200,16),\n\t\ttext:  \"1 to 8192, 10 times.\"\n}\n\n\n-----\nSieve.about+maboutText\n{\n// about text\n\n\tviewclass: 'clParagraphView,\n\ttext: \"by Serg Koren  \\u000D\\u \" & Sieve._package.copyright & \"  \\u000D\\u       SergK@eworld.com \\u000D\\u Freeware.\" ,\n\tviewFlags: 3,\n\tviewBounds: RelBounds(5,20,200,80),\n}\n\n\n-----\nSieve.about+title\n{\n// about title\n\n\t_proto: protoStaticText,\n\tviewBounds: RelBounds ( 20,5 ,150 ,16 ),\n\t// reformat version to x.xx in text\n\ttext: \"Sieve - Ver.\" &&  SubStr(NumberStr(Sieve._package.version),0,1) & \".\" & SubStr(NumberStr(Sieve._package.version),1,2),\n}\n\n-----",
+   "chars": 3174
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Sieve.lib",
+   "size": 9560,
+   "role": "package",
+   "download": "unna/utilites/SieveBenchmark1.0/Sieve.lib"
+  },
+  {
+   "file": "Sieve.nwt",
+   "size": 3318,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/SieveBenchmark1.0/Sieve.nwt"
+  },
+  {
+   "file": "Sieve.pkg",
+   "size": 6808,
+   "role": "package",
+   "download": "unna/utilites/SieveBenchmark1.0/Sieve.pkg"
+  },
+  {
+   "file": "SieveReadme.txt",
+   "size": 3141,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/SieveBenchmark1.0/SieveReadme.txt"
+  }
+ ],
+ "notPackages": []
+}

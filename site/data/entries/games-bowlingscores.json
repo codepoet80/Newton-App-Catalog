@@ -1,0 +1,140 @@
+{
+ "id": "games-bowlingscores",
+ "docs": [
+  {
+   "file": "readme.txt",
+   "kind": "text",
+   "text": "Bowling Scores Version 0.9 Second (final?) public releaseby Tom McDougal <tmcdougal@newted.org>rel. 6 June 2003Description\n\nKeep track of scores for 1-10 players.  -- tap on \"name\" to edit name or to erase the line of scores  -- tap on an individual frame to enter the score for that frameRecords scores for 10 players.If you want to erase everything, quit and relaunch.This program is free, my small gift to the Newton community, especiallythe many helpful people on the newtontalk@newtontalk.net mailing list.Changes from v. 0.4 (first public release)\n\n√ Supports horizontal and vertical scrolling. The program should nowbe useable on any existing MP.√ Quits gracefully if screen isn't large enough (but any MP screenshould now be large enough)√ Warns the user that scores won't be saved on close, with an optionto cancel.√ a better (?) interface for entering scores√ provides for erasing a line of scores (in the player name editor).√ improve the code for calculating and displaying scores.√ use protoFloater instead of protoApp for the application base view.√ allow reorientation (rotation)Known bugs and limitations\n\n no known bugs- Not quite polished enough to call v. 1.0. Doesn't have a proper status bar.- Number of players limited to 10. There isn't much reason it couldn't allow more, but it doesn't seem important.Remaining to-do (probably never)\n\n A proper status line, with the [i] and other buttons._ A button to erase all scores_ Rewrite the playerLineView proto to use the tableLayout function(Attempts so far were not successful.)_ Save scores on close -- only if people really clamor for this_ Support printing -- only if people really want this.If you have comments, detect bugs, or make modifications, please sharethem with me at the address above. Have fun!-Tom McDougal",
+   "chars": 1792
+  },
+  {
+   "file": "bowlingsource.zip/bowlingSource/Auto-open InstallScript",
+   "kind": "text",
+   "text": "// Open the application automatically when it is installed.\n// from Programming the Newton w/ Macintosh\n\n/*\nInstallScript := func(partFrame)\nbegin\n\tAddDeferredCall(\n\t\tfunc()\n\t\tbegin\n\t\t\tGetRoot().(kAppSymbol):Open();\n\t\tend,\n\t\tnil);\nend;\n*/",
+   "chars": 238
+  },
+  {
+   "file": "bowlingsource.zip/bowlingSource/bowling.html",
+   "kind": "html",
+   "text": "Bowling Scores for Newton MessagePad\nby Tom McDougal, tmcdougal AT newted D org\nKeep track of bowling scores for up to 10 players.\nFiles ending in \".cpt\" were compressed with CompactPro. Stuffit should be able to decompress them.\nREADME_0_9, with a description and change history.\nbowlingscores.pkg, the Newton package\nbowlingscores.cpt, package, compressed.\nbowlingSource.cpt, NTK source code, compressed\n, NewtonScript source, as a single text file.",
+   "chars": 451
+  },
+  {
+   "file": "bowlingsource.zip/bowlingSource/bowlingscores.text",
+   "kind": "text",
+   "text": "",
+   "chars": 45747,
+   "textDownload": "unpacked/9ac951af3583/bowlingscores.txt",
+   "textSize": 45747,
+   "preview": "// Text of project bowling scores written on 6/6/03 at 20:58\n// Beginning of text file constants\n// constants\n\nconstant kPlayerNameWidth := 45;\nconstant kScoreSumWidth := 34;   // the view showing total score\n\nconstant kPlayerLineHeight := 33;  // includes 1 pixel border\nconstant kScoreBoxWidth := 31;\nconstant kFrame10BoxWidth := 48;\nconstant kAllFramesWidth := 9*kScoreBoxWidth + kFrame10BoxWidth;\n\n// for the position of the headers/scores view\nconstant kTop := 65;\nconstant kBottom := -40;\nconstant kLRMargin := 4;\nconstant kHeaderHeight := 16;\n\nconstant kMaxPlayers := 12;\n\n// need room for the"
+  },
+  {
+   "file": "bowlingsource.zip/bowlingSource/constants",
+   "kind": "text",
+   "text": "// constants\n\nconstant kPlayerNameWidth := 45;\nconstant kScoreSumWidth := 34;   // the view showing total score\n\nconstant kPlayerLineHeight := 33;  // includes 1 pixel border\nconstant kScoreBoxWidth := 31;\nconstant kFrame10BoxWidth := 48;\nconstant kAllFramesWidth := 9*kScoreBoxWidth + kFrame10BoxWidth;\n\n// for the position of the headers/scores view\nconstant kTop := 65;\nconstant kBottom := -40;\nconstant kLRMargin := 4;\nconstant kHeaderHeight := 16;\n\nconstant kMaxPlayers := 12;\n\n// need room for the player name, the total score,\n// a regular frame box and a frame10frame box, and 2 margins\nconstant kMinWidth  := kPlayerNameWidth + kScoreSumWidth\n\t\t\t+ kScoreBoxWidth + kFrame10BoxWidth + 2*kLRMargin;\nconstant kMinHeight := 150;",
+   "chars": 733
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "bowlingsource.zip",
+   "size": 35143,
+   "role": "archive",
+   "download": "unna/games/BowlingScores/bowlingsource.zip"
+  },
+  {
+   "file": "bowling scores.pkg",
+   "size": 42996,
+   "role": "package",
+   "download": "unna/games/BowlingScores/bowling scores.pkg"
+  },
+  {
+   "file": "bowlingsource.zip/bowlingSource/buttonCluster.t",
+   "size": 6835,
+   "role": "other"
+  },
+  {
+   "file": "bowlingsource.zip/bowlingSource/nameEditor.t",
+   "size": 1744,
+   "role": "other"
+  },
+  {
+   "file": "bowlingsource.zip/bowlingSource/protoPinsInput",
+   "size": 1691,
+   "role": "other"
+  },
+  {
+   "file": "bowlingsource.zip/bowlingSource/constants",
+   "size": 738,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "bowlingsource.zip/bowlingSource/frame10Box.t",
+   "size": 2253,
+   "role": "other"
+  },
+  {
+   "file": "bowlingsource.zip/bowlingSource/bowlingscores.text",
+   "size": 46160,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "bowlingsource.zip/bowlingSource/bowling_scores",
+   "size": 2706,
+   "role": "other"
+  },
+  {
+   "file": "bowlingsource.zip/bowlingSource/frameScoreBox.t",
+   "size": 3156,
+   "role": "other"
+  },
+  {
+   "file": "bowlingsource.zip/bowlingSource/bowling.html",
+   "size": 898,
+   "role": "document",
+   "kind": "html"
+  },
+  {
+   "file": "bowlingsource.zip/bowlingSource/protoButtonCluster",
+   "size": 1214,
+   "role": "other"
+  },
+  {
+   "file": "bowlingsource.zip/bowlingSource/bowlingBase.t",
+   "size": 21022,
+   "role": "other"
+  },
+  {
+   "file": "bowlingsource.zip/bowlingSource/Auto-open InstallScript",
+   "size": 238,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "bowlingsource.zip/bowlingSource/frameScoreEditor.t",
+   "size": 12479,
+   "role": "other"
+  },
+  {
+   "file": "bowlingsource.zip/bowlingSource/bowling.rsc",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "bowlingsource.zip/bowlingSource/playerLineProto.t",
+   "size": 13058,
+   "role": "other"
+  },
+  {
+   "file": "readme.txt",
+   "size": 1858,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/games/BowlingScores/readme.txt"
+  }
+ ],
+ "notPackages": []
+}

@@ -1,0 +1,562 @@
+{
+ "id": "utilites-stationary-cardmedia",
+ "docs": [
+  {
+   "file": "README.TXT",
+   "kind": "text",
+   "text": "CardMedia 1.7Design & Concept: As hish MishraSupport: Robert Lee(C) 1997-1998 Sine of the TimesInstallation:1. install CardMedia.pkg first2. install cards that you want to use Creating new cards:1. go into Names, and select \"New\" from the bottom of Names2. choose the type of card you wish to create3. enter data into the default editor4. you can enter additional information as described belowAdding additional information All cards allow additional information such as Release, Purchase, Current etc.1. select \"Add\" from the bottom of Names and choose what you want to add CiteCard Beta CiteCard can format Books or Articles in the Names application as citations that you can drag onto the clipboard, or create a new Note with.\nIt supports single and multiple card selections.\nTo use CiteCard, simply select books and / or articles in the Names Overview,and choose CiteCard from under the action button.\nCard\nTotalsAllows you to total the release, purchase, and current values of any selected items in the name overview.\nTo use Card\nTotals, simply select the items, and choose Card Totals from under the action button.\nNote: Card\nTotal will only total for those cards which have pricing information.",
+   "chars": 1201
+  },
+  {
+   "file": "CODE.TXT",
+   "kind": "text",
+   "text": "Making a new card for Newton Names\nBy Ashish Mishra, Vice-President, Sine of the Times\n\n\n(C) 1997-1998 Sine of the Times\nParts (C) 1995-1997 Apple Computer, Inc.\nParts (C) 1998 University of Waterloo\n\n\nYou may use the following documention and code with the following conditions:\n\n1. You will not sell this code or documentation.\n2. If you distribute the code, you must include the documentation unchanged.\n3. You are not permitted to commercially or privately retail any products that originate from this source code, or ideas developed in this application.\n4. Sine of the Times will not be held liable for usage of any card.\n5. Sine of the Times will *not* provide support for this code or documentation.  This is an *as is* release and is freely distributed.\n6. For any software that you create using the included documentation or code, you must make it clear that it is a descendant of Sine of the Times code & documentation.\n\n\nPre-Lab:\nIt's pretty easy to add a new card in concept.  In practice there's\nalot of little details.  Here's a run-thru that should\nmake it considerably easier to make a new card.  (I still can't\npromise success on the first compile - but you will be close!)\n\n\nProcedure:\n\nSetting up the files\n1.  Duplicate a project file, and change it's name\n2.  Duplicate a Components directory (like CD or Book) and change it's name\n3.  Open a project in NTK, remove the three layout files\n4.  Add the new layout files to the NTK Project from your new directory\n5.  Make sure Stationery Project Data is the last file to compile\n\nChanging the Project\n1.  Project Settings...\n2.  Change Name, and Symbol to be alphabetically after \"Ca\"\n(they need to install after CardMedia in the case of restart)\n\nChanging the Data Definition\n1.  Open the data_def.layout\n2.  Change the description\n3.  Change the icon (this is for the New Menu)\n4.  Change the Name to your object's Name\n5.  Change the overviewicon (this is for the overview)\n6.  Change StringExtract to output the string you want to see in\nthe overview.\n\n.... else return ParamStr(\"^0\",[entry.<your  slot>]);\n\n<your slot> should typically be like  'name,  'title, 'item,\nyou get the idea - the actual \"name\" of what you're making\n\n7.  Change ViewsToDisplay\n\nThese are the views and their order that will be displayed\nin All Info.\n\nThis is the first place you must identify EVERYTHING that will\nbe part of your card.  Each part of your card that you need to\nrecord, say like Length, will have a slot in the entry, and will\nalso be something a user wants to see in All Info.  Thus stick\nit here.\n\n(A) List all slots your user will need to see in All Info - here.\nYou must have as a minimum: 'default, 'current, 'released, 'purchased, 'custom, 'editNotes\n\nFor example, here's my video stuff:\n['default,'stars,'producer,'story,'music,'studio,'category,'rating,'recording,'length,\n'current,'released,'purchased,'custom,'editNotes]\n\nYou'll probably modify some of the symbols in here later after looking\nat the Stationery Project Data file (next) so leave it open...\n\n\nChanging the Stationery Project Data file\n1.  Open the project data file\n2.  In the installScript, and an else if kAppSymbol='|your symbol|\njust like the rest\n3.  Just copy the statement RegisterViewDefs for as many symbols\nas you have added to your ViewsToDisplay.  You don't need to count\nthe 'default, 'current, 'released, 'purchased, 'custom, or 'editnotes\nThey're already handled for you.\n4.  Wherever possible, if you can find a RegisterViewDef that\ncomes close to what you need, then use it!\n\nFor example, I need a \"type\" slot for Videos - ie. what kind of\nmovie is it?  Is it Action, romance, etc?\n\nSo I look through the RegisterViewDefs, and no \"type\" is found.\nBut, I found this:  CATEGORY\n\nRegisterViewDef(GetViewDefs('|cardMedia:soft|).category,kAppSymbol);\n\nSo I use this instead.  Why?\nFor every unique new slot, we're going to have to create a new viewDef\nfor it.  So if we can re-use something else, we save ourselves\ntime, plus keep the package smaller.\n\nFor a list of all the views we've already got, close this project\nand open the CardMEDIA project.  They're listed as layouts.  If\nyou can use one of these, then try to.\n\nFor example, here's my video stuff:\n\n\telse if kAppSymbol='Video:soft| then begin\n\t\t\tRegisterViewDef(GetViewDefs('|cardMedia:soft|).stars,kAppSymbol);\n\t\t\tRegisterViewDef(GetViewDefs('|cardMedia:soft|).producer,kAppSymbol);\n\t\t\tRegisterViewDef(GetViewDefs('|cardMedia:soft|).story,kAppSymbol);\n\t\t\tRegisterViewDef(GetViewDefs('|cardMedia:soft|).music,kAppSymbol);\n\t\t\tRegisterViewDef(GetViewDefs('|cardMedia:soft|).studio,kAppSymbol);\n\t\t\tRegisterViewDef(GetViewDefs('|cardMedia:soft|).category,kAppSymbol);\n\t\t\tRegisterViewDef(GetViewDefs('|cardMedia:soft|).rating,kAppSymbol);\n\t\t\tRegisterViewDef(GetViewDefs('|cardMedia:soft|).recording,kAppSymbol);\n\t\t\tRegisterViewDef(GetViewDefs('|cardMedia:soft|).length,kAppSymbol);\n\tend;\n\nNow if you do find something close to what you need, make\nsure to update the ViewsToDisplay symbols to match the same\nsymbols you are registering.\n\n8.  Not done yet!\n\nNow we have to ensure that we UnRegister the viewdef if the\nuser decides to remove the package.  (Why would they? :)\n\nSo go to the RemoveScript.  Again, you just need to UnRegister\nyour new slots.   Don't remove any that are already removed.\n\nJust add your removals for UNIQUE viewDefs\n\nIf you're using some viewDefs defined elsewhere (which is likely)\nthen they'll already be removed for you - and you don't need to\ndo them.\n\nSo for the Video slots, I did:\n\n\tUnRegisterViewDef('stars,kAppSymbol);\n\tUnRegisterViewDef('producer,kAppSymbol);\n\tUnRegisterViewDef('story,kAppSymbol);\n\tUnRegisterViewDef('music,kAppSymbol);\n\tUnRegisterViewDef('studio,kAppSymbol);\n\tUnRegisterViewDef('length,kAppSymbol);\n\nCategory, Recording, Rating, Released, Purchased, Current,\nCustom, EditNotes, etc.\nwere already removed for me.\n\n(See this isn't as easy as it appears.  There's a couple of steps\ninvolved!)\n\n9.  Save and close the Stationery Project Data\n(Don't close your project - you're going to be needing it still)\n\n\nCreating the ViewDef Layouts for CardMedia\n1.  For every new symbol you had to create, now you have to add\n a layout for it for CardMedia to retrieve and save as a viewDef\n2.  Lets go to the ViewDefs Folder.\n3.  We're going to make a layout for each new symbol\n4.  Try to find the closest thing in functionality that matches\nyour symbol, and duplicate that file.\n\nFor example, for Stars, the closest thing I could find was\n\nview_authors.layout\n\nSo I duplicated this, and changed it's name to view_stars.layout\n5.  Next open the new layout in NTK\n6.  In the InfoFrame, change the checkPaths, and FormatFunc\nto the symbol you are using.\n\nFor example:\n\n{checkpaths: '[stars],\ncheckPrefix: '[TRUE,nil],\n\n\tformatFunc: func(data) begin\n\t\tParamStr(\"Stars: ^0\", data);\t\t\t\t// return string to show in All Info view\n\tend,\n}\n7.  Change the Name slot to your symbol's name, eg. \"Stars\"\n8.  Change the symbol slot to match your symbol, eg. 'stars\n9.  Click on the NewtLabelInputLine or NewtNumberLine\n10.  Change the Label to match your symbol's name, eg. \"Stars:\"\n11.  If the data being recorded by this slot can be repitious,\nyou'll need a memory slot.  If it's already there, then just change\nit.\n\nFor example, for stars, my memory slot has:\n'|stars:soft|\n\n12.  Lastly, change the path to be the same as your symbol\neg. 'stars\n\nThat's it.  Nasty huh?  You'll have to do steps 3-12 for every\nnew slot.  Now you know why we should try to re-use layouts!\n\n\nUpdating CardMedia Project Data\n1.  So you survived the last step!  Excellent\n2.  Finally, Close your new project and open the CardMedia project\n3.  First thing we have to do, is add the layouts to CardMedia\nSo go to Add File and choose the ViewDefs folder\n4.  Add every file that shows up in the folder\n5.  Don't move the CardMEDIA project data file yet.  We're going\nto use it as a pointer to the file we have to update.\n6.  Instead, open the CardMedia Project Data file\n7.  In the installScript, do a RegisterViewDef for all the new\nlayouts you've just added.\n8.  In the removeScript, do a UnRegisterViewDef for each of\nthe new layouts you've added.  You'll need to specify their\nsymbol\n9.  Now move the CardMedia Project Data file to the bottom of\nthe project\n10.  Save, build, and download to your Newton\n11.  If everything is successful, then reset your Newton\n12.  Close the CardMEDIA Project\n\n\nMaking the Default layout for your Card\n1. Open your project again\n2. Open the default.layout\n3. Let's take a look\n\nThe default layout is the first layout the user sees when they\ntry to make a new card.\n\nAt most your default editor should have 6 entries, just the one's\nmost likely to be used when a user creates a new card.  More than\n6 congests the screen, and confuses them.\n\n4.  the top level CLVIEW has:\n\ninfoframe:\nIn here you must specify the symbols (upto 6) you deem as most\nimportant when creating a new card in the CheckPaths.\n\nFor example, for the Video card, I think users will want to\nenter this information first above anything else\n\ncheckpaths: '[title,stars,producer,studio,category,rating]\n\nAll those other slots we added are secondary information that\nwill show up in the \"Add\" picker.\n\n5.  Change the name slot of the top CLVIEW to \"your editor\"\n6.  Okay, we're done with the top view.\n\n7.  Next thing we need to do is change the names of the\nNewtLabelInputLines\n\nLet's just do a Template Info Command-I  on each, and\nchange their names.\n\n8.  Okay, after changing their names, let's change their contents.\n9.  Click on the first NewtLabelInputLine\n\nChange it's label, path, and memory to match those we specified\nin the actual ViewDef for these\n\nNote that for Title we never had a viewDef - that's because the\n'default view we're working on right now, IS it's viewDef!\n\n10.  That's it.  Close the layout.\n\n\nChanging the Physical Card\n1.  Okay, almost near the end!\n2.  Open the card.layout\n3.  Again, like the default view, we see a max of 6 elements\non and one big picture.  This is the card that the user sees.\nYou want to keep it as uncongested as possible.\n\n4. in the top CLVIEW\nincrement the BizCardNumber (last I used was 2004)\nyou should use 2005 and so on...\n\n5.  Change the Name to \"your card\"\n6.  As we did before in the previous section, let's do a\nTemplate Info on all the other slots, and change their names\nto reflect our card\n\nI recommend leaving release_year, category, and rating as they\nare.\n\n7.  Okay, now we have to go through each of the templates that\nwe changed the names for\n\n8.  Each will have a ViewSetupFormScript - that's all we have to\nchange\n\n9.  For example, for Stars, I would change the ViewSetupFormScript\nto be:\n\nfunc()\n\tbegin\n\t\tself.text := target.stars;\t// get data out of soup entry\n\t\tinherited:?viewSetupFormScript();\n\tend\n\n10.  Do that for all the ones you've changed\n11.  Last thing you'll want to do is create a big picture to stick\nin the pictureView.  This is the fun part!\n\n\nFINALLY!\n1.  Build, and download to your Newton.\n2.  If everything goes fine, you'll be able to add a new card to\nyour Newton Names.\n\n\nCongratulations for Surviving \"Cards 101\"  !\n\n\n(NOTE: Sine of the Times provides no support for this software,\nnor will answer email regarding this application,\nunless you are a registered user of CardMEDIA)",
+   "chars": 11297
+  },
+  {
+   "file": "CartCiteLayouts/CardCite Setup",
+   "kind": "text",
+   "text": "r := OpenResFileX(HOME & \"Icon\");\nDefConst('kcite, GetPictAsBits(\"cite\", nil));\nCloseResFileX(r);\n\n\nInstallScript := func (partFrame)\n  begin\n\tcall kRegNamesRouteScriptFunc with (kAppSymbol,\n\t{\tGetTitle: func(target) begin\n\t\t\tif GetTargetCursor(target, nil):entry() then\n\t\t\t\t\"Cite Card\";\n\t\t\telse\n\t\t\t\tnil;\t// no selections, so don't show in list\n\t\tend,\n\t\ticon: kcite,\n\t\tRouteScript: func(target, targetView) begin\n\t\t\tlocal curs:=GetTargetCursor(target, nil);\n\t\t\tgetroot().(kappSymbol).citeCursor:=clone(curs);\n\t\t\tgetroot().(kappSymbol):open();\n\t\tend\n\t});\n  end;\n\nRemoveScript:=func(partframe)\nbegin\n\tcall kUnRegNamesRouteScriptFunc with (kAppSymbol);\nend;",
+   "chars": 654
+  },
+  {
+   "file": "CartCiteLayouts/CardMedia Stuff",
+   "kind": "text",
+   "text": "curs := tcurs:Entry();\n#C427969  {class: |CM Book:Soft|,\n           current_location: \"Home Library\",\n           postal_code: \"\",\n           cardType: 1,\n           category: \"Computer Science\",\n           current_date: 49257538,\n           title: \"Compilers: Principles, Techniques, Tools\",\n           name: {first: \"\", last: NIL, title: NIL, honorific: NIL},\n           company: \"\",\n           sorton: \"Compilers: Principles, Techniques, Tools\",\n           edition: \"2nd\",\n           authors: \"Alfred V. Aho, Ravi Sethi, Jeffrey Ullman\",\n           version: 2,\n           rating: \"okay\",\n           publisher: \"Addison Wesley\",\n           _uniqueID: 1996,\n           ...}\nb := ClassOf(curs);\n#C40B525  |CM Book:Soft|\nfillit := {class: '|CM Book:Soft|};\n\n#C421781  {class: |CM Book:Soft|}\n\ntsoup := getUnionSoupAlways(\"Names\");\n\n#C41DD45  {_parent: {GetName: <native function, 0 arg(s) #6346E9>,\n                     GetSize: <native function, 0 arg(s) #634701>,\n                     collect: <native function, 1 arg(s) #634719>,\n                     Add: <function, 1 arg(s) #62B321>,\n                     HasTags: <function, 0 arg(s) #6342BD>,\n                     AddToStore: <function, 2 arg(s) #6341A1>,\n                     AddToStoreXmit: <function, 3 arg(s) #634731>,\n                     GetMember: <function, 1 arg(s) #6341FD>,\n                     AddFlushedXmit: <function, 2 arg(s) #634751>,\n                     AddTags: <native function, 1 arg(s) #634771>,\n                     AddTagsXmit: <function, 2 arg(s) #634789>,\n                     AddToStoreFlushedXmit: <function, 3 arg(s) #6347A9>,\n                     AddIndex: <native function, 1 arg(s) #6347C9>,\n                     AddIndexXmit: <function, 2 arg(s) #6347E1>,\n                     GetTags: <native function, 0 arg(s) #634801>,\n                     ModifyTag: <native function, 2 arg(s) #634819>,\n                     ...},\n           class: UnionSoup,\n           soupList: [{#C41E6F1}],\n           theName: \"Names\",\n           cursors: [_weakarray: NIL, NIL, NIL, NIL, NIL, NIL, NIL, NIL]}\ntcurs:=tsoup:Query({indexpath: 'sorton, class: |CM Book:Soft|});\n\n\n\tUndefined variable: CM Book:Soft\n\tevt.ex.fr.intrp;type.ref.frame\n\t-48807\n\n#C41FB59  {_parent: {move: <native function, 1 arg(s) #633E45>,\n                     Goto: <native function, 1 arg(s) #633E5D>,\n                     GotoKey: <native function, 1 arg(s) #633E75>,\n                     Next: <native function, 0 arg(s) #633E8D>,\n                     prev: <native function, 0 arg(s) #633EA5>,\n                     Reset: <native function, 0 arg(s) #633EBD>,\n                     ResetToEnd: <native function, 0 arg(s) #633ED5>,\n                     entry: <native function, 0 arg(s) #633EED>,\n                     clone: <native function, 0 arg(s) #633F05>,\n                     CountEntries: <native function, 0 arg(s) #633F1D>,\n                     WhichEnd: <native function, 0 arg(s) #633F35>,\n                     soup: <native function, 0 arg(s) #633F4D>,\n                     indexPath: <native function, 0 arg(s) #633F65>,\n                     EntryKey: <native function, 0 arg(s) #633F7D>,\n                     status: <native function, 0 arg(s) #633F95>},\n           tcursor: <CObject, length 16>}\n\na:=tcurs:countentries();\n\n#9A8      618\n\tWrong number of args\n\tevt.ex.fr.intrp\n\t-48803\n\tUndefined variable: CM Book:Soft\n\tevt.ex.fr.intrp;type.ref.frame\n\t-48807\n\n\nError in (the Inspector), line 1:\n  \"syntax error--read '\\'', but wanted '}', tokenSYMBOL\"\n#C40B525  |CM Book:Soft|\ntcurs := tsoup:Query({text: \"Compiler\"});\n\n#C428D61  {_parent: {move: <native function, 1 arg(s) #633E45>,\n                     Goto: <native function, 1 arg(s) #633E5D>,\n                     GotoKey: <native function, 1 arg(s) #633E75>,\n                     Next: <native function, 0 arg(s) #633E8D>,\n                     prev: <native function, 0 arg(s) #633EA5>,\n                     Reset: <native function, 0 arg(s) #633EBD>,\n                     ResetToEnd: <native function, 0 arg(s) #633ED5>,\n                     entry: <native function, 0 arg(s) #633EED>,\n                     clone: <native function, 0 arg(s) #633F05>,\n                     CountEntries: <native function, 0 arg(s) #633F1D>,\n                     WhichEnd: <native function, 0 arg(s) #633F35>,\n                     soup: <native function, 0 arg(s) #633F4D>,\n                     indexPath: <native function, 0 arg(s) #633F65>,\n                     EntryKey: <native function, 0 arg(s) #633F7D>,\n                     status: <native function, 0 arg(s) #633F95>},\n           tcursor: <CObject, length 16>}\n\n\ncurs := tcurs:entry();\n\n#C41EB11  {class: |CM Book:Soft|,\n           current_location: \"Home Library\",\n           postal_code: \"\",\n           cardType: 1,\n           category: \"Computer Science\",\n           current_date: 49257538,\n           title: \"Compilers: Principles, Techniques, Tools\",\n           name: {first: \"\", last: NIL, title: NIL, honorific: NIL},\n           company: \"\",\n           sorton: \"Compilers: Principles, Techniques, Tools\",\n           edition: \"2nd\",\n           authors: \"Alfred V. Aho, Ravi Sethi, Jeffrey Ullman\",\n           version: 2,\n           rating: \"okay\",\n           publisher: \"Addison Wesley\",\n           _uniqueID: 1996,\n           ...}\n\n\nc :=tcurs:EntryKey();\n\ntcurs := tsoup:Query({text:\"Compiler\"});\n#C42E459  {_parent: {move: <native function, 1 arg(s) #633E45>,\n                     Goto: <native function, 1 arg(s) #633E5D>,\n                     GotoKey: <native function, 1 arg(s) #633E75>,\n                     Next: <native function, 0 arg(s) #633E8D>,\n                     prev: <native function, 0 arg(s) #633EA5>,\n                     Reset: <native function, 0 arg(s) #633EBD>,\n                     ResetToEnd: <native function, 0 arg(s) #633ED5>,\n                     entry: <native function, 0 arg(s) #633EED>,\n                     clone: <native function, 0 arg(s) #633F05>,\n                     CountEntries: <native function, 0 arg(s) #633F1D>,\n                     WhichEnd: <native function, 0 arg(s) #633F35>,\n                     soup: <native function, 0 arg(s) #633F4D>,\n                     indexPath: <native function, 0 arg(s) #633F65>,\n                     EntryKey: <native function, 0 arg(s) #633F7D>,\n                     status: <native function, 0 arg(s) #633F95>},\n           tcursor: <CObject, length 16>}\ncurs:=tcurs:Entry();\n#C41E785  {class: |CM Book:Soft|,\n           current_location: \"Home Library\",\n           postal_code: \"\",\n           cardType: 1,\n           category: \"Computer Science\",\n           current_date: 49257538,\n           title: \"Compilers: Principles, Techniques, Tools\",\n           name: {first: \"\", last: NIL, title: NIL, honorific: NIL},\n           company: \"\",\n           sorton: \"Compilers: Principles, Techniques, Tools\",\n           edition: \"2nd\",\n           authors: \"Alfred V. Aho, Ravi Sethi, Jeffrey Ullman\",\n           version: 2,\n           rating: \"okay\",\n           publisher: \"Addison Wesley\",\n           _uniqueID: 1996,\n           ...}\ncurs:=tcurs:Next();\n#C4232BD  {class: |CM Book:Soft|,\n           version: 2,\n           sorton: \"Compiler\",\n           _modTime: 49258027,\n           _uniqueID: 1997,\n           cardType: 1,\n           name: {honorific: NIL, first: \"\", last: NIL, title: NIL},\n           company: \"\",\n           postal_code: \"\",\n           title: \"Compiler\"}\n\ntcurs := tsoup:Query({beginKey: '|CM Book:Soft|, endKey: '|CM Book:Soft|});\n\n\n\tKey does not have the type specified in the index\n\tevt.ex.fr.store\n\t-48019\n\n\te := tsoup:gettags();\n\n#C426471  [_ownerNames, personal, |Software Developer|, |Field Contractors|, |RP Employee|, Vendor, Business, |Analytical Laboratory|, |Field Development|, |Contract Report Writer|, |Competitor Contact|, |Processing Laboratories|, |University Contact|, |Field Contractor|, |Analytical Lab|, |Processing Lab|, ...]\nEntering break loop: level 1\n\nPrint(e);\n\n\tUndefined variable: e\n\tevt.ex.fr.intrp;type.ref.frame\n\t-48807\n\tp:=getunionsoupAlways(\"names\")\ntsoup:addindex({type: 'symbol, path: 'class, structure: 'slot});\n\n\n#2        NIL\n\ntcurs:=tsoup:query({indexpath: 'class});\n\n#2        NIL\n#C42B9BD  {_parent: {move: <native function, 1 arg(s) #633E45>,\n                     Goto: <native function, 1 arg(s) #633E5D>,\n                     GotoKey: <native function, 1 arg(s) #633E75>,\n                     Next: <native function, 0 arg(s) #633E8D>,\n                     prev: <native function, 0 arg(s) #633EA5>,\n                     Reset: <native function, 0 arg(s) #633EBD>,\n                     ResetToEnd: <native function, 0 arg(s) #633ED5>,\n                     entry: <native function, 0 arg(s) #633EED>,\n                     clone: <native function, 0 arg(s) #633F05>,\n                     CountEntries: <native function, 0 arg(s) #633F1D>,\n                     WhichEnd: <native function, 0 arg(s) #633F35>,\n                     soup: <native function, 0 arg(s) #633F4D>,\n                     indexPath: <native function, 0 arg(s) #633F65>,\n                     EntryKey: <native function, 0 arg(s) #633F7D>,\n                     status: <native function, 0 arg(s) #633F95>},\n           tcursor: <CObject, length 16>}\n\n#C427699  {_parent: {move: <native function, 1 arg(s) #633E45>,\n                     Goto: <native function, 1 arg(s) #633E5D>,\n                     GotoKey: <native function, 1 arg(s) #633E75>,\n                     Next: <native function, 0 arg(s) #633E8D>,\n                     prev: <native function, 0 arg(s) #633EA5>,\n                     Reset: <native function, 0 arg(s) #633EBD>,\n                     ResetToEnd: <native function, 0 arg(s) #633ED5>,\n                     entry: <native function, 0 arg(s) #633EED>,\n                     clone: <native function, 0 arg(s) #633F05>,\n                     CountEntries: <native function, 0 arg(s) #633F1D>,\n                     WhichEnd: <native function, 0 arg(s) #633F35>,\n                     soup: <native function, 0 arg(s) #633F4D>,\n                     indexPath: <native function, 0 arg(s) #633F65>,\n                     EntryKey: <native function, 0 arg(s) #633F7D>,\n                     status: <native function, 0 arg(s) #633F95>},\n           tcursor: <CObject, length 16>}\n\ntcurs:gotokey('|cm book:soft|);\n\n#C4276AD  {class: |CM Book:Soft|,\n           current_location: \"Home Library\",\n           postal_code: \"\",\n           cardType: 1,\n           category: \"Computer Science\",\n           current_date: 49257538,\n           title: \"Compilers: Principles, Techniques, Tools\",\n           name: {first: \"\", last: NIL, title: NIL, honorific: NIL},\n           company: \"\",\n           sorton: \"Compilers: Principles, Techniques, Tools\",\n           edition: \"2nd\",\n           authors: \"Alfred V. Aho, Ravi Sethi, Jeffrey Ullman\",\n           version: 2,\n           rating: \"okay\",\n           publisher: \"Addison Wesley\",\n           _uniqueID: 1996,\n           ...}\ntsoup:removeindex('class);\n\n#2        NIL\nPrint(tcurs);\n\n{_parent: {move: <native function, 1 arg(s) #633E45>,\n           Goto: <native function, 1 arg(s) #633E5D>,\n           GotoKey: <native function, 1 arg(s) #633E75>,\n           Next: <native function, 0 arg(s) #633E8D>,\n           prev: <native function, 0 arg(s) #633EA5>,\n           Reset: <native function, 0 arg(s) #633EBD>,\n           ResetToEnd: <native function, 0 arg(s) #633ED5>,\n           entry: <native function, 0 arg(s) #633EED>,\n           clone: <native function, 0 arg(s) #633F05>,\n           CountEntries: <native function, 0 arg(s) #633F1D>,\n           WhichEnd: <native function, 0 arg(s) #633F35>,\n           soup: <native function, 0 arg(s) #633F4D>,\n           indexPath: <native function, 0 arg(s) #633F65>,\n           EntryKey: <native function, 0 arg(s) #633F7D>,\n           status: <native function, 0 arg(s) #633F95>},\n tcursor: <CObject, length 16>}\n#2        NIL\ntcurs:gotokey('|CM|);\n\n#C42B9D1  {class: |CM Book:Soft|,\n           current_location: \"Home Library\",\n           postal_code: \"\",\n           cardType: 1,\n           category: \"Computer Science\",\n           current_date: 49257538,\n           title: \"Compilers: Principles, Techniques, Tools\",\n           name: {first: \"\", last: NIL, title: NIL, honorific: NIL},\n           company: \"\",\n           sorton: \"Compilers: Principles, Techniques, Tools\",\n           edition: \"2nd\",\n           authors: \"Alfred V. Aho, Ravi Sethi, Jeffrey Ullman\",\n           version: 2,\n           rating: \"okay\",\n           publisher: \"Addison Wesley\",\n           _uniqueID: 1996,\n           ...}\n\n#C4329A5  {dialingPrefix: NIL,\n           countrySymbol: USA,\n           InetDefaultLink: 17467,\n           mailAccess: [{#C432B99},\n                        {#C432BB1},\n                        {#C432BC9}],\n           id: 121048310,\n           class: worksite,\n           connectionNetwork: \"RLee's Mac:Docker@*\",\n           cityAlias: [\"Raleigh\", 419579530, 53363974],\n           GoFetchShellSetup:Fetch: [alias: NIL, 145500545, 2, \"GoFetchSetups:Fetch\"],\n           T-M-InetPOP3:Lunaware: {fUnique: |48596211:T-M-InetPOP3:Lunaware|,\n                                   fCommunications: {#C432EC5},\n                                   fUserMode: expert,\n                                   fValid: TRUE,\n                                   fEOL: {#C422999},\n                                   fAppSymbol: |T-M-InetPOP3:Lunaware|},\n           postal_code: \"\",\n           cardType: 2,\n           connectionPhone: NIL,\n           areacode: \"919\",\n           country: \"USA\",\n           name: {first: \"\", last: NIL, title: NIL, honorific: NIL},\n           ...}\n\n#C42B9D1  {class: |CM Book:Soft|,\n           current_location: \"Home Library\",\n           postal_code: \"\",\n           cardType: 1,\n           category: \"Computer Science\",\n           current_date: 49257538,\n           title: \"Compilers: Principles, Techniques, Tools\",\n           name: {first: \"\", last: NIL, title: NIL, honorific: NIL},\n           company: \"\",\n           sorton: \"Compilers: Principles, Techniques, Tools\",\n           edition: \"2nd\",\n           authors: \"Alfred V. Aho, Ravi Sethi, Jeffrey Ullman\",\n           version: 2,\n           rating: \"okay\",\n           publisher: \"Addison Wesley\",\n           _uniqueID: 1996,\n           ...}\n\n#C42B9D1  {class: |CM Book:Soft|,\n           current_location: \"Home Library\",\n           postal_code: \"\",\n           cardType: 1,\n           category: \"Computer Science\",\n           current_date: 49257538,\n           title: \"Compilers: Principles, Techniques, Tools\",\n           name: {first: \"\", last: NIL, title: NIL, honorific: NIL},\n           company: \"\",\n           sorton: \"Compilers: Principles, Techniques, Tools\",\n           edition: \"2nd\",\n           authors: \"Alfred V. Aho, Ravi Sethi, Jeffrey Ullman\",\n           version: 2,\n           rating: \"okay\",\n           publisher: \"Addison Wesley\",\n           _uniqueID: 1996,\n           ...}\n\n#C42B9D1  {class: |CM Book:Soft|,\n           current_location: \"Home Library\",\n           postal_code: \"\",\n           cardType: 1,\n           category: \"Computer Science\",\n           current_date: 49257538,\n           title: \"Compilers: Principles, Techniques, Tools\",\n           name: {first: \"\", last: NIL, title: NIL, honorific: NIL},\n           company: \"\",\n           sorton: \"Compilers: Principles, Techniques, Tools\",\n           edition: \"2nd\",\n           authors: \"Alfred V. Aho, Ravi Sethi, Jeffrey Ullman\",\n           version: 2,\n           rating: \"okay\",\n           publisher: \"Addison Wesley\",\n           _uniqueID: 1996,\n           ...}\n\n#C42B9D1  {class: |CM Book:Soft|,\n           current_location: \"Home Library\",\n           postal_code: \"\",\n           cardType: 1,\n           category: \"Computer Science\",\n           current_date: 49257538,\n           title: \"Compilers: Principles, Techniques, Tools\",\n           name: {first: \"\", last: NIL, title: NIL, honorific: NIL},\n           company: \"\",\n           sorton: \"Compilers: Principles, Techniques, Tools\",\n           edition: \"2nd\",\n           authors: \"Alfred V. Aho, Ravi Sethi, Jeffrey Ullman\",\n           version: 2,\n           rating: \"okay\",\n           publisher: \"Addison Wesley\",\n           _uniqueID: 1996,\n           ...}\ntcurs:Next();\n\n#C42C0E9  {class: |CM Book:Soft|,\n           postal_code: \"\",\n           cardType: 1,\n           title: \"Compiler\",\n           name: {first: \"\", last: NIL, title: NIL, honorific: NIL},\n           company: \"\",\n           sorton: \"Compiler\",\n           version: 2,\n           _uniqueID: 1997,\n           _modTime: 49258027}\n#2        NIL\n\tUndefined variable: curs\n\tevt.ex.fr.intrp;type.ref.frame\n\t-48807\n\n\n>----------\n>From: \tAshish Mishra[SMTP:ash@sineware.com]\n>Sent: \tThursday, August 28, 1997 12:44 PM\n>To: \tLee, Robert\n>Subject: \tRe: citeWorks\n>\n>Lee, Robert wrote:\n>>\n>> >Yes - more or less.  I'm not sure on the exact details but I'm sure\n>> >you'll figure it out :)  (Okay, I'll take a look too...)\n>>\n>> Ok, I'll look too. CardMEDIA needs to be the backbone of our new\n>> projects right now and things like citeWORKS (or whatever) needs to\n>> extend it's capabilities.\n>\n>call kRegNamesRouteScriptFunc with ('|EntryDumper:PIEDTS|,\n>{\n>// this shows the action item only if the target has a cursor\n>GetTitle: func(target) begin\n>\tif GetTargetCursor(target, nil):entry() then\n>\t\"Dump entry\";\n>\telse\n>\tnil;// no selections, so don't show in list\n>  end,\n>\n>// this is where we stick our icon\n>icon: nil,\n>\n>// this is the routing script\n>// we could easily call another package from here, and just pass it the\n>data!\n>RouteScript: func(target, targetView)\n>  begin\n>\tlocal curs:=GetTargetCursor(target, nil);\n>\tlocal e := curs:Entry();\n>\twhile e do begin\n>\t\tprint(e);\n>\t\te:=curs:Next();\n>\tend;\n>  end\n>}\n>);\n>\n>This worked!  I just tried it one card, and it dumped it to the\n>inspector.  Then I tried it with 3 cards selected, and it printed ALL\n>three cards to the inspector.\n>\n>Bingo!\n>\n>\n>> Don't forget the work with this 3D stuff as well.\n>\n>Oh yeah..\n>\n>> >Passwords, sites, etc. (yes, I know this competes with passKeep, but not\n>> >really - there's no way I can give it security)\n>\n>probably.  We can do anything now we got the RegNamesRouteScript thing\n>working.\n>\n>>\n>> I'm willing to bet it could actually be linked to passKeep in some way.\n>>\n>> Any other suggestions?\n>>\n>> Just the articles and the medical records at this point. But I'll think\n>> >about it.\n>\n>--\n>___________________________________________________________________\n>|  Ashish Mishra  |     Sine of the Times     |  ash@sineware.com |\n>| VP Engineering  | Innovation is our Passion |  www.sineware.com |\n>~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n>\ncall kUnRegNamesRouteScriptFunc with\n('|EntryDumper:PIEDTS|);",
+   "chars": 18761
+  },
+  {
+   "file": "CartCiteLayouts/Source References",
+   "kind": "text",
+   "text": "In General - there will be references with Magazine, Journals and Books. These are the three primary elements we will be dealing with. Secondly, it will have to be know if it is a reference or part of a bibliography. Lastly, need to compile a list of all of the individual elements for each type of reference.\n\n\nSource Reference Notes\n\na. Business Style\n\n1. Author, book title(i), publisher, place of publication, year of publication, page number [if reference is being made to a specific page]\n\nExample:\n\n1. Michael Heim, The Metaphysics of Virtual Reality, Oxford Univ. Press, New York, 1993, p.43.\n\n\nb. Academic Style\n\n1. Author, book title(i) (place of publication: publisher, year of publication), page number [if reference is being made to a specific page].\n\nExample:\n\n1. Michael Heim, The Metaphysics of Virtual Reality (New York: Oxford Univ. Press, 1993), p.43.\n\n\nc. Book Title with Edition Number\n\n1. Author, book title(i), edition number [if not the first edition], publisher, place, year, page number.\n\nExample:\n\n1. Norma Carr-Ruffino, The Promotional Woman: Advancing Through Leadership Skills, 2d ed., Wadsworth, Belmont, Calif., 1993, p.250.\n\n\nd. Book Title with Subtitle\n\n1. Author, book title(i), edition number[if not the first edition], publisher, place, year, page number.\n\nExample:\n\n1. Gene Marcial, Secrets of the Streets: The Dark Side of Making Money, McGraw-Hill, New York, 1995, p.55.\n\n2. Al Ries and Jack Trout, Positioning: The Battle for Your Mind, 1st ed. rev., McGraw-Hill, New York, 1986, p.46.\n\n\ne. Book Title with Volume Number and Volume Title\n\n1. Author, book title(i), volume number, volume title(i), edition number[if not the first edition], publisher, place year, page number.\n\nExmaple:\n\n1. E. Lipson, The Economic History of England, vol. 1, The Middle Ages, 12th ed., Adam & Charles Black, London, 1959, pp. 511-594.\n\n\nf. Book Title with Volume Number Alone\n\n1. Author, book title(i), edition number[if not the first edition], publisher, place, year, volume number, page number.\n\nExample:\n\n1. Ruth Barnes Moynihan et al., (eds.), Second to None: A Documentary History of American Women, Univ. of Nebraska Press, Lincoln, 1994, Vol. I, p. 146.\n\n\ng. Book title with Chapter Reference\n\n1. Author, book title(i), publisher, place, year, chapter number, \"chapter title\"[if significant], page number.\n\nExample:\n\n1. Will Durant and Ariel Durant, The Age of Napoleon, Simon & Schuster, New York, 1975, Chap. XII, \"Napoleon and the Arts,\" pp. 278-285.\n\n\nh. Selection From Collected Works of One Author\n\n1. Author, \"title of selection,\" book title(i), publisher, place, year, page number.\n\nExample:\n\n1. E. Annie Proulx, \"The Unclouded Day,\" Heart Songs and Other Stories, Scribner, New York, 1995, pp. 105-118.\n\n\ni. Article in Reference Work\n\n1. Author[if known], \"article title,\" name of reference work(i), edition number[if not the first edition], publisher[usually omitted], place[usually omitted], year, page number[may be omitted]\n\nExample:\n\n1. Joel Cracraft, \"Animal Systematics,\" McGraw-Hill Enclyclopedia of Science and Technology, 8th ed., 1997.\n\n\nj. Article in Magazine or Journal\n\na - Article in Magazine\n\n1. Author[if known], \"article title,\" name of magazine(i), date, page number.\n\nb - Article in Profession Journal\n\n1. Author, \"article title,\" title of journal[frequently abbreviated], series number[if given], volume number, issue number[if given], date, page number.\n\nExample:\n\n1. Anne G. Perkins, \"Women in the Workplace: The Ripple Effect,\" Harvard Business Review, Vol. 72, No. 6, November-December 1994, p.15.\n\n\nBibliographies\n\n\nEntries in bibliographies contain the same elements and follow the same style as source reference notes except for two key differences.\n\na) Begin each entry with the name of the author listed in inverted order(last name first). When an entry includes two or more author's names, invert only the first author's name. When an organization is listed as the author, do not invert the name.\n\nb) Include page numbers in bibliography entries only when the material being cited is part of a larger work. In such cases show the page number or numbers on which the material appears.\n\nc) In academic material, bibliographic entries typically follow a slightly different style. In the examples below, note that a period follows each of the three main parts of the entry (author's name, the title and the publishing information) Also note that the parentheses that normally enclose the publishing information in an academic-style footnote or endnote are ommitted in the bibliographic entry.\n\n\nElements of Source Reference Notes:\n\nNames of Authors:\n\na) Type an authors name (first name first) exactly as it appears on the title page of a book or in the heading of an article.\n\nb) When two authors have the same surname, show the surname with each author's listing.\n\nc) When there are three or more authors, list only the first author's name followed by et al. (meaning \"and others\"). Do not italicize or underline et al.\n\nd) When an organization (rather than an individual) is the author of the material, show the organization's anme in the author's position.\n\ne) When a work such as an anthology carries and editor's name rather than an author's name, list the editor's name in the author's position, followed by the abbreviation ed. in parentheses. (Note: if a reference work, such as an encyclopeida, a dictionary, or a directory, carries the name of an editor rather than an author, the editor's nam eis usually omitted.\n\nf) If the author of a work is unknown, begin the note with the title of the work.",
+   "chars": 5574
+  },
+  {
+   "file": "ProjectFiles/Card Media Project Data",
+   "kind": "text",
+   "text": "Installscript:=func(partframe, removeframe)\nbegin\n\n\t// patch the Company Card\n\tRegisterViewDef(GetViewDefs('person).personal, EnsureInternal('company));\n\n\t// these are the views specific for Videos\n\tRegisterViewDef(GetLayout(\"view_length.layout\"),kAppSymbol);\n\tRegisterViewDef(GetLayout(\"view_music.layout\"),kAppSymbol);\n\tRegisterViewDef(GetLayout(\"view_producer.layout\"),kAppSymbol);\n\tRegisterViewDef(GetLayout(\"view_director.layout\"),kAppSymbol);\n\tRegisterViewDef(GetLayout(\"view_stars.layout\"),kAppSymbol);\n\tRegisterViewDef(GetLayout(\"view_story.layout\"),kAppSymbol);\n\tRegisterViewDef(GetLayout(\"view_studio.layout\"),kAppSymbol);\n\n\t// these are the views specific for Books\n\tRegisterViewDef(GetLayout(\"view_publisher.layout\"),kAppSymbol);\n\tRegisterViewDef(GetLayout(\"view_edition.layout\"),kAppSymbol);\n\tRegisterViewDef(GetLayout(\"view_authors.layout\"),kAppSymbol);\n\tRegisterViewDef(GetLayout(\"view_catalog.layout\"),kAppSymbol);\n\tRegisterViewDef(GetLayout(\"view_location.layout\"),kAppSymbol);\n\tRegisterViewDef(GetLayout(\"view_chapter.layout\"),kAppSymbol);\n\n\t// these are the views specific for CDs\n\tRegisterViewDef(GetLayout(\"view_artist.layout\"),kAppSymbol);\n\tRegisterViewDef(GetLayout(\"view_label.layout\"),kAppSymbol);\n\tRegisterViewDef(GetLayout(\"view_recording.layout\"),kAppSymbol);\n\tRegisterViewDef(GetLayout(\"view_track.layout\"),kAppSymbol);\n\n\t// these are for general items (IVY)\n\tRegisterViewDef(GetLayout(\"view_model.layout\"),kAppSymbol);\n\tRegisterViewDef(GetLayout(\"view_make.layout\"),kAppSymbol);\n\tRegisterViewDef(GetLayout(\"view_serial.layout\"),kAppSymbol);\n\n\t// these are the view specific for Articles\n\tRegisterViewDef(GetLayout(\"view_journal.layout\"),kAppSymbol);\n\tRegisterViewDef(GetLayout(\"view_issue.layout\"), kAppSymbol);\n\tRegisterViewDef(GetLayout(\"view_volume.layout\"), kAppSymbol);\n\tRegisterViewDef(GetLayout(\"view_page.layout\"), kAppSymbol);\n\tRegisterViewDef(GetLayout(\"view_date.layout\"), kAppSymbol);\n\tRegisterViewDef(GetLayout(\"view_keywords.layout\"), kAppSymbol);\n\t//RegisterViewDef(GetLayout(\"view_title.layout\"),kAppSymbol);\n\n\n\t// these are for everything\n\tRegisterViewDef(GetLayout(\"view_category.layout\"),kAppSymbol);\n\tRegisterViewDef(GetLayout(\"view_rating.layout\"),kAppSymbol);\n\tRegisterViewDef(GetLayout(\"view_released.layout\"),kAppSymbol);\n\tRegisterViewDef(GetLayout(\"view_purchased.layout\"),kAppSymbol);\n\tRegisterViewDef(GetLayout(\"view_current.layout\"),kAppSymbol);\n\nend;\n\nRemoveScript:=func(removeFrame)\nbegin\n\n\t// for Video\n\tUnRegisterViewDef('length,kAppSymbol);\n\tUnRegisterViewDef('music,kAppSymbol);\n\tUnRegisterViewDef('producer,kAppSymbol);\n\tUnRegisterViewDef('stars,kAppSymbol);\n\tUnRegisterViewDef('story,kAppSymbol);\n\tUnRegisterViewDef('studio,kAppSymbol);\n\n\t// for IVY\n\tUnRegisterViewDef('make,kAppSymbol);\n\tUnRegisterViewDef('model,kAppSymbol);\n\tUnRegisterViewDef('serial,kAppSymbol);\n\n\t// for Books\n\tUnRegisterViewDef('authors,kAppSymbol);\n\tUnRegisterViewDef('publisher,kAppSymbol);\n\tUnRegisterViewDef('edition,kAppSymbol);\n\tUnRegisterViewDef('isbn,kAppSymbol);\n\tUnRegisterViewDef('location,kAppSymbol);\n\tUnregisterViewDef('chapter,kAppSymbol);\n\n\t// for CDs\n\tUnRegisterViewDef('artist,kAppSymbol);\n\tUnRegisterViewDef('label,kAppSymbol);\n\tUnRegisterViewDef('recording,kAppSymbol);\n\n\t//for Articles\n\tUnRegisterViewDef('page,kAppSymbol);\n\tUnRegisterViewDef('volume,kAppSymbol);\n\tUnRegisterViewDef('issue,kAppSymbol);\n\tUnregisterViewDef('journal,kAppSymbol);\n\tUnregisterViewDef('date,kAppSymbol);\n\tUnregisterViewDef('keywords,kAppSymbol);\n\n\t// for everything\n\n\tUnRegisterViewDef('category,kAppSymbol);\n\tUnRegisterViewDef('rating,kAppSymbol);\n\n\tUnRegisterViewDef('released,kAppSymbol);\n\tUnRegisterViewDef('purchased,kAppSymbol);\n\tUnRegisterViewDef('current,kAppSymbol);\n\nend;",
+   "chars": 3719
+  },
+  {
+   "file": "ProjectFiles/Stationery Project Data",
+   "kind": "text",
+   "text": "SetPartFrameSlot('DoNotInstall, func()\n\tbegin\n\t\tflag:=nil;\n\t\tforeach store in getstores() do\n\t\t\tif getpkgref(\"cardmedia:soft\",store) then flag:=true;\n\n\t\tif not flag then getroot():notify(knotifyalert,kappname,\"Cannot install.  CardMedia package needs to be installed first.\");\n\n\t\treturn not(flag);\n\tend;\n\t);\n\n\nInstallscript:=func(partframe,RemoveFrame)\nbegin\n\n\t// this is the data definition\n\tprint (kappSymbol);\n\n\tif kAppSymbol='|CD:soft| then begin\n\t\t\tRegisterViewDef(GetViewDefs('|cardMedia:soft|).artist,kAppSymbol);\n\t\t\tRegisterViewDef(GetViewDefs('|cardMedia:soft|).label,kAppSymbol);\n\t\t\t//  RegisterViewDef(GetViewDefs('|cardMedia:soft|).track,kAppSymbol);\n\t\t\tRegisterViewDef(GetViewDefs('|cardMedia:soft|).recording,kAppSymbol);\n\tend;\n\telse if kAppSymbol='|CM Book:soft| then begin\n\t\t\tRegisterViewDef(GetViewDefs('|cardMedia:soft|).authors,kAppSymbol);\n\t\t\tRegisterViewDef(GetViewDefs('|cardMedia:soft|).publisher,kAppSymbol);\n\t\t\tRegisterViewDef(GetViewDefs('|cardMedia:soft|).edition,kAppSymbol);\n\t\t\tRegisterViewDef(GetViewDefs('|cardMedia:soft|).volume,kAppSymbol);\n\t\t\tRegisterViewDef(GetViewDefs('|cardMedia:soft|).chapter,kAppSymbol);\n\t\t\tRegisterViewDef(GetViewDefs('|cardMedia:soft|).page,kAppSymbol);\n\t\t\tRegisterViewDef(GetViewDefs('|cardMedia:soft|).date,kAppSymbol);\n\t\t\tRegisterViewDef(GetViewDefs('|cardMedia:soft|).keywords,kAppSymbol);\n\t\t\tRegisterViewDef(GetViewDefs('|cardMedia:soft|).catalog,kAppSymbol);\n\t\t\tRegisterViewDef(GetViewDefs('|cardMedia:soft|).location,kAppSymbol);\n\tend;\n\telse if kAppSymbol='|CM Ivy:soft| then begin\n\t\t\tRegisterViewDef(GetViewDefs('|cardMedia:soft|).make,kAppSymbol);\n\t\t\tRegisterViewDef(GetViewDefs('|cardMedia:soft|).model,kAppSymbol);\n\t\t\tRegisterViewDef(GetViewDefs('|cardMedia:soft|).serial,kAppSymbol);\n\n\tend;\n\telse if kAppSymbol='|cM Video:soft| then begin\n\t\t\tRegisterViewDef(GetViewDefs('|cardMedia:soft|).stars,kAppSymbol);\n\t\t\tRegisterViewDef(GetViewDefs('|cardMedia:soft|).producer,kAppSymbol);\n\t\t\tRegisterViewDef(GetViewDefs('|cardMedia:soft|).director,kAppSymbol);\n\t\t\tRegisterViewDef(GetViewDefs('|cardMedia:soft|).story,kAppSymbol);\n\t\t\tRegisterViewDef(GetViewDefs('|cardMedia:soft|).music,kAppSymbol);\n\t\t\tRegisterViewDef(GetViewDefs('|cardMedia:soft|).studio,kAppSymbol);\n\n\t\t\tRegisterViewDef(GetViewDefs('|cardMedia:soft|).recording,kAppSymbol);\n\t\t\tRegisterViewDef(GetViewDefs('|cardMedia:soft|).length,kAppSymbol);\n\tend;\n\telse if kAppSymbol = '|CM Article:Soft| then begin\n\t\t\tRegisterViewDef(GetViewDefs('|cardMedia:soft|).authors,kAppSymbol);\n\t\t\tRegisterViewDef(GetViewDefs('|cardMedia:soft|).journal,kAppSymbol);\n\t\t\tRegisterViewDef(GetViewDefs('|cardMedia:soft|).volume,kAppSymbol);\n\t\t\tRegisterViewDef(GetViewDefs('|cardMedia:soft|).issue,kAppSymbol);\n\t\t\tRegisterViewDef(GetViewDefs('|cardMedia:soft|).page,kAppSymbol);\n\t\t\tRegisterViewDef(GetViewDefs('|cardMedia:soft|).date,kAppSymbol);\n\t\t\tRegisterViewDef(GetViewDefs('|cardMedia:soft|).keywords,kAppSymbol);\n\t\t\tRegisterViewDef(GetViewDefs('|cardMedia:soft|).catalog,kAppSymbol);\n\tend;\n\n\t// these are the views specific for each card\n\tRegDataDef(kAppSymbol, GetLayout(\"data_def.layout\"));\n\tRegisterViewDef(GetLayout(\"default.layout\"),kAppSymbol);\n\tRegisterViewDef(GetLayout(\"card.layout\"),kAppSymbol);\n\tRegisterViewDef(GetViewDefs('|cardMedia:soft|).purchased,kAppSymbol);\n\tRegisterViewDef(GetViewDefs('|cardMedia:soft|).released,kAppSymbol);\n\tRegisterViewDef(GetViewDefs('|cardMedia:soft|).current,kAppSymbol);\n\tRegisterViewDef(GetViewDefs('|cardMedia:soft|).category,kAppSymbol);\n\tRegisterViewDef(GetViewDefs('|cardMedia:soft|).rating,kAppSymbol);\n\n\n\t// steal some layouts for routing, printing, faxing, etc.\n\tRegisterViewDef(GetViewDefs('person).cardFileRouteFormat, kAppSymbol);\n\tRegisterViewDef(GetViewDefs('person).cfCardsNNotesFormat, kAppSymbol);\n\tRegisterViewDef(GetViewDefs('person).cfCardsFormat, kAppSymbol);\n\tRegisterViewDef(GetViewDefs('person).cfAllFieldsFormat, kAppSymbol);\n\tRegisterViewDef(GetViewDefs('person).cfSingleFormat, kAppSymbol);\n\tRegisterViewDef(GetViewDefs('person).allInfo, kAppSymbol);\n\tRegisterViewDef(GetViewDefs('person).custom, kAppSymbol);\n\tRegisterViewDef(GetViewDefs('person).style, kAppSymbol);\n\tRegisterViewDef(GetViewDefs('person).editnotes, kAppSymbol);\nend;\n\nRemoveScript:=func(removeFrame)\nbegin\n\tUnRegisterViewDef('default,kAppSymbol);\n\tUnRegisterViewDef('bizcard,kAppSymbol);\n\n\tUnRegisterViewDef('stars,kAppSymbol);\n\tUnRegisterViewDef('producer,kAppSymbol);\n\tUnRegisterViewDef('director,kAppSymbol);\n\tUnRegisterViewDef('story,kAppSymbol);\n\tUnRegisterViewDef('music,kAppSymbol);\n\tUnRegisterViewDef('studio,kAppSymbol);\n\tUnRegisterViewDef('length,kAppSymbol);\n\n\tUnRegisterViewDef('artist,kAppSymbol);\n\tUnRegisterViewDef('label,kAppSymbol);\n\tUnRegisterViewDef('track,kAppSymbol);\n\tUnRegisterViewDef('authors,kAppSymbol);\n\tUnRegisterViewDef('publisher,kAppSymbol);\n\tUnRegisterViewDef('location,kAppSymbol);\n\tUnRegisterViewDef('edition,kAppSymbol);\n\tUnRegisterViewDef('catalog,kAppSymbol);\n\tUnRegisterViewDef('chapter,kAppSymbol);\n\n\tUnRegisterViewDef('make,kAppSymbol);\n\tUnRegisterViewDef('model,kAppSymbol);\n\tUnRegisterViewDef('serial,kAppSymbol);\n\n\tUnRegisterViewDef('category,kAppSymbol);\n\tUnRegisterViewDef('rating,kAppSymbol);\n\tUnRegisterViewDef('recording,kAppSymbol);\n\n\tUnRegisterViewDef('purchased,kAppSymbol);\n\tUnRegisterViewDef('released,kAppSymbol);\n\n\tUnRegisterViewDef('journal,kAppSymbol);\n\tUnRegisterViewDef('issue,kAppSymbol);\n\tUnRegisterViewDef('volume,kAppSymbol);\n\tUnRegisterViewDef('date,kAppSymbol);\n\tUnRegisterViewDef('page,kAppSymbol);\n\tUnRegisterViewDef('keywords,kAppSymbol);\n\n\n\tUnRegisterViewDef('cardFileRouteFormat,kAppSymbol);\n\tUnRegisterViewDef('cfCardsNNotesFormat,kAppSymbol);\n\tUnRegisterViewDef('cfCardsFormat,kAppSymbol);\n\tUnRegisterViewDef('cfAllFieldsFormat,kAppSymbol);\n\tUnRegisterViewDef('cfSingleFormat,kAppSymbol);\n\tUnRegisterViewDef('custom,kAppSymbol);\n\tUnRegisterViewDef('style,kAppSymbol);\n\tUnRegisterViewDef('editnotes,kAppSymbol);\n\tUnRegisterViewDef('allinfo,kAppSymbol);\n\n\tUnRegDataDef(kAppSymbol);\nend;",
+   "chars": 6004
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "ArticleCard",
+   "size": 1342,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/ArticleCard"
+  },
+  {
+   "file": "ArticleCard.pkg",
+   "size": 17860,
+   "role": "package",
+   "download": "unna/utilites/stationary/CardMEDIA/ArticleCard.pkg"
+  },
+  {
+   "file": "BookCard",
+   "size": 1322,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/BookCard"
+  },
+  {
+   "file": "BookCard.pkg",
+   "size": 26120,
+   "role": "package",
+   "download": "unna/utilites/stationary/CardMEDIA/BookCard.pkg"
+  },
+  {
+   "file": "CDCard",
+   "size": 1310,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/CDCard"
+  },
+  {
+   "file": "CDCard.pkg",
+   "size": 27628,
+   "role": "package",
+   "download": "unna/utilites/stationary/CardMEDIA/CDCard.pkg"
+  },
+  {
+   "file": "CODE.TXT",
+   "size": 11310,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/stationary/CardMEDIA/CODE.TXT"
+  },
+  {
+   "file": "CardCite",
+   "size": 780,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/CardCite"
+  },
+  {
+   "file": "CardCite.pkg",
+   "size": 16084,
+   "role": "package",
+   "download": "unna/utilites/stationary/CardMEDIA/CardCite.pkg"
+  },
+  {
+   "file": "CardMedia",
+   "size": 8698,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/CardMedia"
+  },
+  {
+   "file": "CardMedia.pkg",
+   "size": 26132,
+   "role": "package",
+   "download": "unna/utilites/stationary/CardMEDIA/CardMedia.pkg"
+  },
+  {
+   "file": "CardTotals",
+   "size": 784,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/CardTotals"
+  },
+  {
+   "file": "CardTotals.pkg",
+   "size": 11044,
+   "role": "package",
+   "download": "unna/utilites/stationary/CardMEDIA/CardTotals.pkg"
+  },
+  {
+   "file": "Icon",
+   "size": 0,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/Icon"
+  },
+  {
+   "file": "Icon_1",
+   "size": 0,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/Icon_1"
+  },
+  {
+   "file": "IvyCard",
+   "size": 1318,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/IvyCard"
+  },
+  {
+   "file": "IvyCard.pkg",
+   "size": 12024,
+   "role": "package",
+   "download": "unna/utilites/stationary/CardMEDIA/IvyCard.pkg"
+  },
+  {
+   "file": "README.TXT",
+   "size": 1185,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/stationary/CardMEDIA/README.TXT"
+  },
+  {
+   "file": "VideoCard",
+   "size": 1330,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/VideoCard"
+  },
+  {
+   "file": "VideoCard.pkg",
+   "size": 22856,
+   "role": "package",
+   "download": "unna/utilites/stationary/CardMEDIA/VideoCard.pkg"
+  },
+  {
+   "file": "Article/Icon",
+   "size": 0,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/Article/Icon"
+  },
+  {
+   "file": "Article/card.layout",
+   "size": 4342,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/Article/card.layout"
+  },
+  {
+   "file": "Article/data_def.layout",
+   "size": 4000,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/Article/data_def.layout"
+  },
+  {
+   "file": "Article/default.layout",
+   "size": 4739,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/Article/default.layout"
+  },
+  {
+   "file": "Book/Icon",
+   "size": 0,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/Book/Icon"
+  },
+  {
+   "file": "Book/card.layout",
+   "size": 5649,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/Book/card.layout"
+  },
+  {
+   "file": "Book/data_def.layout",
+   "size": 3944,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/Book/data_def.layout"
+  },
+  {
+   "file": "Book/default.layout",
+   "size": 4890,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/Book/default.layout"
+  },
+  {
+   "file": "CD/Icon",
+   "size": 0,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/CD/Icon"
+  },
+  {
+   "file": "CD/card.layout",
+   "size": 5849,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/CD/card.layout"
+  },
+  {
+   "file": "CD/data_def.layout",
+   "size": 5179,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/CD/data_def.layout"
+  },
+  {
+   "file": "CD/default.layout",
+   "size": 4790,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/CD/default.layout"
+  },
+  {
+   "file": "CartCiteLayouts/CardCite Setup",
+   "size": 655,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/stationary/CardMEDIA/CartCiteLayouts/CardCite Setup"
+  },
+  {
+   "file": "CartCiteLayouts/CardCite.layout",
+   "size": 28916,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/CartCiteLayouts/CardCite.layout"
+  },
+  {
+   "file": "CartCiteLayouts/CardMedia Stuff",
+   "size": 19069,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/stationary/CardMEDIA/CartCiteLayouts/CardMedia Stuff"
+  },
+  {
+   "file": "CartCiteLayouts/Icon",
+   "size": 0,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/CartCiteLayouts/Icon"
+  },
+  {
+   "file": "CartCiteLayouts/Source References",
+   "size": 5580,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/stationary/CardMEDIA/CartCiteLayouts/Source References"
+  },
+  {
+   "file": "Ivy/Icon",
+   "size": 0,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/Ivy/Icon"
+  },
+  {
+   "file": "Ivy/card.layout",
+   "size": 4956,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/Ivy/card.layout"
+  },
+  {
+   "file": "Ivy/data_def.layout",
+   "size": 3824,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/Ivy/data_def.layout"
+  },
+  {
+   "file": "Ivy/default.layout",
+   "size": 4623,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/Ivy/default.layout"
+  },
+  {
+   "file": "ProjectFiles/Card Media Project Data",
+   "size": 3730,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/stationary/CardMEDIA/ProjectFiles/Card Media Project Data"
+  },
+  {
+   "file": "ProjectFiles/Icon",
+   "size": 0,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/ProjectFiles/Icon"
+  },
+  {
+   "file": "ProjectFiles/Stationery Project Data",
+   "size": 6022,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/stationary/CardMEDIA/ProjectFiles/Stationery Project Data"
+  },
+  {
+   "file": "Totals/Icon",
+   "size": 0,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/Totals/Icon"
+  },
+  {
+   "file": "Totals/Totals.layout",
+   "size": 5158,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/Totals/Totals.layout"
+  },
+  {
+   "file": "Totals/Totals.setup",
+   "size": 1606,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/Totals/Totals.setup"
+  },
+  {
+   "file": "Totals/show totals.layout",
+   "size": 218,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/Totals/show totals.layout"
+  },
+  {
+   "file": "Video/Icon",
+   "size": 0,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/Video/Icon"
+  },
+  {
+   "file": "Video/card.layout",
+   "size": 5875,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/Video/card.layout"
+  },
+  {
+   "file": "Video/data_def.layout",
+   "size": 3962,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/Video/data_def.layout"
+  },
+  {
+   "file": "Video/default.layout",
+   "size": 4663,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/Video/default.layout"
+  },
+  {
+   "file": "ViewDefs/Icon",
+   "size": 0,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/ViewDefs/Icon"
+  },
+  {
+   "file": "ViewDefs/view_artist.layout",
+   "size": 1282,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/ViewDefs/view_artist.layout"
+  },
+  {
+   "file": "ViewDefs/view_authors.layout",
+   "size": 1333,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/ViewDefs/view_authors.layout"
+  },
+  {
+   "file": "ViewDefs/view_catalog.layout",
+   "size": 1544,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/ViewDefs/view_catalog.layout"
+  },
+  {
+   "file": "ViewDefs/view_category.layout",
+   "size": 1310,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/ViewDefs/view_category.layout"
+  },
+  {
+   "file": "ViewDefs/view_chapter.layout",
+   "size": 1589,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/ViewDefs/view_chapter.layout"
+  },
+  {
+   "file": "ViewDefs/view_current.layout",
+   "size": 5029,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/ViewDefs/view_current.layout"
+  },
+  {
+   "file": "ViewDefs/view_date.layout",
+   "size": 1324,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/ViewDefs/view_date.layout"
+  },
+  {
+   "file": "ViewDefs/view_director.layout",
+   "size": 1310,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/ViewDefs/view_director.layout"
+  },
+  {
+   "file": "ViewDefs/view_edition.layout",
+   "size": 1296,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/ViewDefs/view_edition.layout"
+  },
+  {
+   "file": "ViewDefs/view_issue.layout",
+   "size": 1234,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/ViewDefs/view_issue.layout"
+  },
+  {
+   "file": "ViewDefs/view_journal.layout",
+   "size": 1296,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/ViewDefs/view_journal.layout"
+  },
+  {
+   "file": "ViewDefs/view_keywords.layout",
+   "size": 1339,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/ViewDefs/view_keywords.layout"
+  },
+  {
+   "file": "ViewDefs/view_label.layout",
+   "size": 1268,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/ViewDefs/view_label.layout"
+  },
+  {
+   "file": "ViewDefs/view_length.layout",
+   "size": 1282,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/ViewDefs/view_length.layout"
+  },
+  {
+   "file": "ViewDefs/view_location.layout",
+   "size": 1358,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/ViewDefs/view_location.layout"
+  },
+  {
+   "file": "ViewDefs/view_make.layout",
+   "size": 1254,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/ViewDefs/view_make.layout"
+  },
+  {
+   "file": "ViewDefs/view_model.layout",
+   "size": 1268,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/ViewDefs/view_model.layout"
+  },
+  {
+   "file": "ViewDefs/view_music.layout",
+   "size": 1268,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/ViewDefs/view_music.layout"
+  },
+  {
+   "file": "ViewDefs/view_page.layout",
+   "size": 1220,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/ViewDefs/view_page.layout"
+  },
+  {
+   "file": "ViewDefs/view_producer.layout",
+   "size": 1310,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/ViewDefs/view_producer.layout"
+  },
+  {
+   "file": "ViewDefs/view_publisher.layout",
+   "size": 1356,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/ViewDefs/view_publisher.layout"
+  },
+  {
+   "file": "ViewDefs/view_purchased.layout",
+   "size": 5027,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/ViewDefs/view_purchased.layout"
+  },
+  {
+   "file": "ViewDefs/view_rating.layout",
+   "size": 1282,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/ViewDefs/view_rating.layout"
+  },
+  {
+   "file": "ViewDefs/view_recording.layout",
+   "size": 1324,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/ViewDefs/view_recording.layout"
+  },
+  {
+   "file": "ViewDefs/view_released.layout",
+   "size": 1901,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/ViewDefs/view_released.layout"
+  },
+  {
+   "file": "ViewDefs/view_serial.layout",
+   "size": 1246,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/ViewDefs/view_serial.layout"
+  },
+  {
+   "file": "ViewDefs/view_stars.layout",
+   "size": 1280,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/ViewDefs/view_stars.layout"
+  },
+  {
+   "file": "ViewDefs/view_story.layout",
+   "size": 1268,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/ViewDefs/view_story.layout"
+  },
+  {
+   "file": "ViewDefs/view_studio.layout",
+   "size": 1282,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/ViewDefs/view_studio.layout"
+  },
+  {
+   "file": "ViewDefs/view_track.layout",
+   "size": 1558,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/ViewDefs/view_track.layout"
+  },
+  {
+   "file": "ViewDefs/view_volume.layout",
+   "size": 1569,
+   "role": "other",
+   "download": "unna/utilites/stationary/CardMEDIA/ViewDefs/view_volume.layout"
+  }
+ ],
+ "notPackages": []
+}

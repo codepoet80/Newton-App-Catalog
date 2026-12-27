@@ -1,0 +1,28 @@
+{
+ "id": "utilites-system-enhancements-extra-extras",
+ "docs": [
+  {
+   "file": "ExtraExtras README.txt",
+   "kind": "text",
+   "text": "ExtraExtras v1.2\n\ncopyright 1997 Brian Sulcer <bsulcer@hyprmynd.com>About ExtraExtras\n\nExtraExtras adds new functionality to the Extras Drawer by adding three newactions to the Extras Drawer's action button: \"Get Info\", \"Freeze\" and\"Thaw\".  The \"Get Info\" action opens a view containing information aboutthe selected package.  The \"Freeze\" action freezes, or deactivates, theselected package(s).  When a package is frozen it does not use any heapmemory, but any functionality that it may provide will not be available.The \"Thaw\" action will thaw, or reactivate, the selected package(s).Using ExtraExtras\n\nWARNING: this package is know to conflict with packages that providesimilar functionality, such as Standalone's Freeze Utils.  You shouldfreeze or remove such packages before installing ExtraExtras.Once ExtraExtras is installed, three new options will appear in the actionbutton popup of the Extras Drawer: \"Get Info\", \"Freeze\" and \"Thaw\".  To getpackage information, select a single package in the Extras Drawer andchoose the \"Get Info\" option from the action button popup.  To freeze orthaw packages, select the packages in the Extras Drawer and select the\"Freeze\" or \"Thaw\" option from the action button popup.Registration Info\n\nThis package is freeware.Contacting HyprMynd\n\nPlease send all comments, questions and bug reports tobsulcer@hyprmynd.com.  Visit http://www.hyprmynd.com/ to get the latestrelease of this and other Newton software.Revision History\n\n1.2 (06 Sep 1997):\n+ Optimized some functions\n+ Added a new picker icon for \"Get Info\"\n+ Completely redesigned the package info view1.1 (01 May 1997):\n+ Fixed a compatibility problem with units running the 2.1 OS.\n+ Added an about box on tapping the Extras Drawer icon1.0 (19 Apr 1997):\n+ Initial release Thanks to the Xsf Collective for their help in developing and testing thisand other Newton packages.",
+   "chars": 1873
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "ExtraExtras README.txt",
+   "size": 2015,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/system_enhancements/Extra-Extras/ExtraExtras README.txt"
+  },
+  {
+   "file": "ExtraExtras.pkg",
+   "size": 9360,
+   "role": "package",
+   "download": "unna/utilites/system_enhancements/Extra-Extras/ExtraExtras.pkg"
+  }
+ ],
+ "notPackages": []
+}

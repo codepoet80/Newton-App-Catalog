@@ -1,0 +1,49 @@
+{
+ "id": "apple-development-examples-samplecodemac-wordarray2sea",
+ "docs": [
+  {
+   "file": "WordArray-2.sea.hqx/WordArray-2/WordArray.text",
+   "kind": "text",
+   "text": "// Text of project WordArray written on 11/21/95 at 6:32 PM\n// Beginning of file WordArray Layout\n\n// Before Script for \"_view000\"\n// Copyright 1993-1995 Apple Computer, Inc. All rights reserved.\n\n\n_view000 :=\n    {title: \"WordArray\",\n     viewBounds: {left: 0, top: 2, right: 236, bottom: 326},\n     viewFormat: 83951953,\n     viewSetupFormScript:\n       func()\n       begin\n       \tlocal b := GetAppParams();\n       \tconstant kMaxWidth := 240;\n       \tconstant kMaxHeight := 336;\n\n       \tviewBounds := RelBounds(b.appAreaLeft, b.appAreaTop,\n       \t\t\t\t\t\t\tMin(b.appAreaWidth, kMaxWidth),\n       \t\t\t\t\t\t\tMin(b.appAreaHeight, kMaxHeight) );\n       end,\n     _proto: @157\n    };\n\ninstructions :=\n    {viewFlags: 1,\n     viewFormat: 257,\n     viewLineSpacing: 10,\n     viewFont: simpleFont9,\n     viewBounds: {left: 24, top: 24, right: 216, bottom: 72},\n     text:\n       \"Write somewhere below this text. In the viewWordScript, the GetWordArray() and GetScoresArray() functions retrieve the recognition information: words and their 'confidence scores' (lower is better)\"\n     ,\n     debug: \"instructions\",\n     viewClass: 81\n    };\nAddStepForm(_view000, instructions);\n\n\nwriteHere :=\n    {viewFlags: 114177,\n     viewFormat: 8528,\n     viewBounds: {left: 2, top: 80, right: 238, bottom: 300},\n     viewWordScript:\n       func(unit)\n       begin\n       \tourWords := GetWordArray(unit);\t\t// list of likely words\n       \tourScores := GetScoreArray(unit);\t// list of 'confidence' scores\n\n       \t:Dirty();\t// clear our view and eventually redraw our new words\n\n       \ttrue;\t//This should return TRUE if you handled the word\n       end,\n     ourWords: nil,\n     viewDrawScript:\n       func()\n       begin\n       \tlocal item, index;\n       \tlocal vertical := 0;\n\n       \tif ourWords then\n       \t\tforeach index, item in ourWords do\n       \t\tbegin\n       \t\t\t:DrawShape(MakeText(item && \":  \" && ourScores[index], 10, vertical, 200, vertical + 20), nil);\n       \t\t\tvertical := vertical + 20;\n       \t\tend;\n\n       end,\n     ourScores: nil,\n     viewLineSpacing: 20,\n     debug: \"writeHere\",\n     viewClass: 74\n    };\nAddStepForm(_view000, writeHere);\n\n\nconstant |layout_WordArray Layout| := _view000;\n// End of file WordArray Layout",
+   "shared": true,
+   "chars": 2223
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "WordArray-2.sea.hqx",
+   "size": 37059,
+   "role": "archive",
+   "download": "unna/apple/development/Examples/SampleCodeMac/WordArray-2.sea.hqx"
+  },
+  {
+   "file": "WordArray-2.sea.hqx/WordArray-2/WordArray",
+   "size": 430,
+   "role": "other"
+  },
+  {
+   "file": "WordArray-2.sea.hqx/WordArray-2/WordArray.text",
+   "size": 2268,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "WordArray-2.sea.hqx/WordArray-2/WordArray.pkg",
+   "size": 5712,
+   "role": "package",
+   "download": "unpacked/016b11540ec2/WordArray.pkg"
+  },
+  {
+   "file": "WordArray-2.sea.hqx/WordArray-2/README.WordArray",
+   "size": 1336,
+   "role": "other"
+  },
+  {
+   "file": "WordArray-2.sea.hqx/WordArray-2/WordArray Layout",
+   "size": 3142,
+   "role": "other"
+  }
+ ],
+ "notPackages": []
+}

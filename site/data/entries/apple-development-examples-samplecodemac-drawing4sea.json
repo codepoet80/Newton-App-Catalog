@@ -1,0 +1,49 @@
+{
+ "id": "apple-development-examples-samplecodemac-drawing4sea",
+ "docs": [
+  {
+   "file": "Drawing-4.sea.hqx/Drawing-4/Drawing.text",
+   "kind": "text",
+   "text": "// Text of project Drawing written on 11/20/95 at 5:53 PM\n// Beginning of file Draw.t\n\n// Before Script for \"_view000\"\n/*\n**      Newton Developer Technical Support Sample Code\n**\n**      Drawing, Shows how to use shapes\n**\n**      by Bob Ebert, Newton Developer Technical Support\n**\n**      Copyright © 1993-1995 by Apple Computer, Inc.  All rights reserved.\n**\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation is 100% yours.  You are not\n**      permitted to modify and redistribute the source as \"DTS Sample Code.\"\n**      If you are going to re-distribute the source, we require that you\n**      make it clear in the source that the code was descended from\n**      Apple-provided sample code, but that you've made changes.\n*/\n\n\nnil;\t// result of beforeScript\n\n\n_view000 :=\n    {title: \"Drawing Examples\",\n     viewBounds: {left: -1, top: 0, right: 236, bottom: 325},\n     viewDrawScript:\n       func()\n       begin\n           :DrawMe();\t// just draw all the shapes\n       end,\n     myLine: nil,\n     myRect: nil,\n     myRoundRect: nil,\n     myOval: nil,\n     myWedge: nil,\n     myPolygon: nil,\n     myShape: nil,\n     myRegion: nil,\n     myPict: nil,\n     myText: nil,\n     myScaledPict: nil,\n     myStyle: nil,\n     DrawMe:\n       func()\n       begin\n       /*\tThere are two ways to pass shapes to DrawShape, either\n       \tindividual shape objects, or all of them inside an Array.\n       \tWe show both techniques in this sample.\n\n       \t:DrawShape(myLine, myStyle);\n       \t:DrawShape(myRect, myStyle);\n       \t:DrawShape(myRoundRect, myStyle);\n       \t:DrawShape(myOval, myStyle);\n       \t:DrawShape(myWedge, myStyle);\n       \t:DrawShape(myPolygon, myStyle);\n       \t:DrawShape(myRegion, myStyle);\n       \t:DrawShape(myText, myStyle);\n       \t:DrawShape(myPict, myStyle);\n       \t:DrawShape(myScaledPict, myStyle);\n       */\n       \t// Draw BASIC shapes\n       \t:DrawShape([myLine, myRect, myRoundRect, myOval, myWedge, myPolygon, myRegion, myText], myStyle);\n\n       \t// Draw OFFSET PICTURE shape\n       \t:DrawShape(myPict, myStyle);\n\n       \t// Draw SCALED PICTURE\n       \t:DrawShape(myScaledPict, myStyle);\n\n       end,\n     viewSetupDoneScript:\n       func()\n       begin\n       \t// Create all the example BASIC shape objects.\n       \tmyLine := MakeLine(0,10, 20, 30);\n       \tmyRect := MakeRect(0,40,20,60);\n       \tmyRoundRect := MakeRoundRect(0, 70, 20, 90, 10);\n       \tmyOval := MakeOval(0, 100, 20, 120);\n       \tmyWedge := MakeWedge(0, 130, 20, 150, 0, 90);\n       \tmyPolygon := MakePolygon([0, 160, 20, 180, 20, 160]);\n\n       \tlocal rectangle := MakeRect(0, 220, 30, 240);\n       \tlocal oval := MakeOval(0, 230, 30, 250);\n       \tmyRegion := MakeRegion([rectangle, oval,]);\n       \tmyText := MakeText(\"Bob\", 0, 260, 55, 280);\n\n\n       \t// Create the example PICTURE shape object and then OFFSET it\n       \tmyPict := MakePict([myLine, myRect, myRoundRect, myOval, myWedge,\n       \t\t\t\t\t\t\t\tmyPolygon, myRegion, myText], myStyle);\n       \tOffsetShape(myPict, 40, 5);\n\n\n       \t// Create the example SCALED PICTURE shape object\n       \tmyScaledPict := DeepClone(myPict);\n       \tlocal startRect := ShapeBounds(myScaledPict);\n       \tlocal endRect := {left: 80, top: 10, right: 150, bottom: 150,};\n       \tScaleShape(myScaledPict, startRect, endRect);\n       end,\n     viewSetupFormScript:\n       func()\n       begin\n       \tlocal a := GetAppParams();\n          self.viewBounds := RelBounds(a.appAreaLeft, a.appAreaTop, a.appAreaWidth, a.appAreaHeight);\n       end,\n     viewQuitScript:\n       func()\n       begin\n       \t// NIL out all the shapes to reclaim some space.\n       \tmyLine := nil;\n       \tmyRect := nil;\n       \tmyRoundRect := nil;\n       \tmyOval := nil;\n       \tmyWedge := nil;\n       \tmyPolygon := nil;\n       \tmyRegion := nil;\n       \tmyText := nil;\n       \tmyPict := nil;\n       \tmyScaledPict := nil;\n       \tmyStyle := nil;\n       end,\n     _proto: @157\n    };\n\n_view001 :=\n    {viewFlags: 545,\n     viewFormat: 336,\n     viewBounds: {left: 122, top: 18, right: 234, bottom: 138},\n     viewClickScript:\n       func(unit)\n       begin\n       \t// Normally, all drawing will just happen in the viewDrawScript. If something\n       \t// needs to be changed, the :dirty() message could be called to update the screen.\n       \t// In some cases, you need to draw at a time other than the viewDrawScript\n       \t// Don't just use DrawShape directly...use :DoDrawing to properly set up the\n       \t// CLIPPING region. Remember that if the shapes will stay on the screen, you will\n       \t// need to save enough info so that your viewDrawScript can draw it again!\n           //\n           // The LockScreen call prevents the user from seeing the shapes AS they draw.\n\n           :LockScreen(true);\n           :DoDrawing('DrawMe, nil);\n           :LockScreen(nil);\n\n       \twhile not StrokeDone(unit) do\n       \t\tSleep(20);\t// don't stay in really tight loops in NewtonScript; it drains the battery!\n\n       \t:Dirty();\t// clear and/or redraw this view as appropriate\n       end,\n     viewClass: 74\n    };\nAddStepForm(_view000, _view001);\n\n\nconstant |layout_Draw.t| := _view000;\n// End of file Draw.t",
+   "shared": true,
+   "chars": 5260
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Drawing-4.sea.hqx",
+   "size": 40855,
+   "role": "archive",
+   "download": "unna/apple/development/Examples/SampleCodeMac/Drawing-4.sea.hqx"
+  },
+  {
+   "file": "Drawing-4.sea.hqx/Drawing-4/Drawing.text",
+   "size": 5376,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Drawing-4.sea.hqx/Drawing-4/Drawing",
+   "size": 416,
+   "role": "other"
+  },
+  {
+   "file": "Drawing-4.sea.hqx/Drawing-4/Drawing.pkg",
+   "size": 6812,
+   "role": "package",
+   "download": "unpacked/b1c5efa9304a/Drawing.pkg"
+  },
+  {
+   "file": "Drawing-4.sea.hqx/Drawing-4/README.Drawing",
+   "size": 1197,
+   "role": "other"
+  },
+  {
+   "file": "Drawing-4.sea.hqx/Drawing-4/Draw.t",
+   "size": 8780,
+   "role": "other"
+  }
+ ],
+ "notPackages": []
+}

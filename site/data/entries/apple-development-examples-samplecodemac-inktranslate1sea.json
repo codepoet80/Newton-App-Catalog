@@ -1,0 +1,49 @@
+{
+ "id": "apple-development-examples-samplecodemac-inktranslate1sea",
+ "docs": [
+  {
+   "file": "InkTranslate-1.sea.hqx/InkTranslate-1/InkTranslate.text",
+   "kind": "text",
+   "text": "// Text of project InkTranslate written on 11/21/95 at 3:14 PM\n// Beginning of file InkTranslate Layout\n\n// Before Script for \"InkTranslate\"\n// Copyright ©1995 Apple Computer, Inc.  All rights reserved.\n\n\nInkTranslate :=\n    {title: \"InkTranslate\",\n     viewBounds: {left: 0, top: 0, right: 240, bottom: 320},\n     viewFormat: 83951953,\n     points: nil,\n     viewFlags: 517,\n     Translate:\n       func()\n       begin\n       \tlocal stroke, child, num, strokeBundle;\n       \tlocal children := source:childviewFrames();\n       \tpoints := [];\n\n       \tif kDebugOn then print(\"There are\" && length(children) && \"children.\");\n\n       \tif children and length(children) > 0 then begin\n       \t\tforeach child in children do\n       \t\t\tif child.ink exists then begin\n       \t\t\t\tstrokeBundle := ExpandInk(child, 0);\n\n       \t\t\t\t// one stroke bundle can have more than one stroke.\n       \t\t\t\t// For instance, a \"t\" character would have two strokes for one\n       \t\t\t\t// character, but both strokes are in the same stroke bundle\n       \t\t\t\tnum := CountStrokes(strokeBundle);\n       \t\t\t\tif kDebugOn then print(\"Processing bundle of\" && num && \"strokes.\");\n\n       \t\t\t\tfor i := 0 to num-1 do begin\n       \t\t\t\t\tstroke := GetStroke(strokeBundle, i);\n\n       \t\t\t\t\t// we get the points for each stroke (each pen-down) and then we\n       \t\t\t\t\t// must reverse the order of the x,y pairs, because it returns the\n       \t\t\t\t\t// values in y, x order, but we need them in x,y for using with MakePolygon()...\n       \t\t\t\t\t// The '0' paramater to GetStrokePoitnsArray means \"screen resolution, filter duplicates\"\n       \t\t\t\t\tAddArraySlot(points, :ReverseEntries(GetStrokePointsArray(stroke, 0)));\n       \t\t\t\tend;\n       \t\t\tend else\n       \t\t\t\tif kDebugOn then print(\"No ink slot in this child! Skipping it...\");\n       \t\tend\n       \telse\n       \t\t:Notify(kNotifyAlert, \"InkTranslate\", \"Draw something in the upper input area.\");\n\n       \tdestination:Dirty(); \t\t\t// Make its viewDrawScript be called\n       end,\n     ReverseEntries:\n       func native (array a)\n       \tbegin\n       \t\t// switch x, y coords in the array\n       \t\tlocal int temp;\n\n       \t\tfor i := 0 to length(a) - 1 by 2 do\n       \t\t\tbegin\n       \t\t\t\ttemp := a[i];\n       \t\t\t\ta[i] := a[i+1];\n       \t\t\t\ta[i+1] := temp;\n       \t\t\tend;\n\n       \t\ta;\n       \tend,\n     viewSetupFormScript:\n       func()\n       begin\n\n       // adjust to the screen size\n       local b := GetAppParams();\n       constant kMaxWidth := 240;\n       constant kMaxHeight := 336;\n\n       viewBounds := RelBounds(b.appAreaLeft, b.appAreaTop,\n       \t\tMin(b.appAreaWidth, kMaxWidth),\n       \t\tMin(b.appAreaHeight, kMaxHeight) );\n\n       end,\n     debug: \"InkTranslate\",\n     _proto: @157\n    };\n\nsource :=\n    {viewFlags: 2593,\n     viewFormat: 8529,\n     viewBounds: {left: 11, top: 27, right: 225, bottom: 145},\n     viewLineSpacing: 20,\n     debug: \"source\",\n     viewClass: 77\n    };\nAddStepForm(InkTranslate, source);\nStepDeclare(InkTranslate, source, 'source);\n\n\ndestination :=\n    {viewBounds: {left: 10, top: 178, right: 226, bottom: 298},\n     viewFlags: 1,\n     viewFormat: 561,\n     viewDrawScript:\n       func()\n       \tbegin\n       \t\t// points is created in the base view when you tap the \"Translate\" button\n       \t\tif points then\n       \t\t\tbegin\n       \t\t\t\tlocal shapeArray := foreach pointSet in points collect MakePolygon(pointSet);\n       \t\t\t\t:DrawShape(shapeArray, nil);\n       \t\t\tend;\n       \tend\n\n       // Note:  There is a design bug here!\n       // Polygons made with only one coordinate pair (just a single point) don't\n       // show up.  So \"strokes\" of only one point won't be shown in the destination.\n       // This could be fixed by detecting the case when generating the points array\n       // and duplicating the coordinates†.  We didn't do it because it tarnishes the\n       // purity of the stroke->points translation code.  :)\n\n\n       /*\n\n       †Oh, OK.  Twist my arm.  Here's one way to do it.\n\n       \t\t\t\tlocal shapeArray := foreach pointSet in points collect\n       \t\t\t\t\tif length(pointSet) = 2 then\n       \t\t\t\t\t\tMakePolygon([pointSet[0], pointSet[1], pointSet[0], pointSet[1]]);\n       \t\t\t\t\telse\n       \t\t\t\t\t\tMakePolygon(pointSet);\n       */,\n     debug: \"destination\",\n     viewClass: 74\n    };\nAddStepForm(InkTranslate, destination);\nStepDeclare(InkTranslate, destination, 'destination);\n\n\ntranslateButton :=\n    {\n     buttonClickScript:\n       func()\n       \tbegin\n       \t\t:Translate();\n       \tend,\n     text: \"Translate\",\n     viewBounds: {left: 68, top: 156, right: 176, bottom: 169},\n     debug: \"translateButton\",\n     _proto: @226\n    };\nAddStepForm(InkTranslate, translateButton);\n\n\nconstant |layout_InkTranslate Layout| := InkTranslate;\n// End of file InkTranslate Layout",
+   "shared": true,
+   "chars": 4736
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "InkTranslate-1.sea.hqx",
+   "size": 46283,
+   "role": "archive",
+   "download": "unna/apple/development/Examples/SampleCodeMac/InkTranslate-1.sea.hqx"
+  },
+  {
+   "file": "InkTranslate-1.sea.hqx/InkTranslate-1/InkTranslate.text",
+   "size": 4880,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "InkTranslate-1.sea.hqx/InkTranslate-1/README.InkTranslate",
+   "size": 1119,
+   "role": "other"
+  },
+  {
+   "file": "InkTranslate-1.sea.hqx/InkTranslate-1/InkTranslate",
+   "size": 438,
+   "role": "other"
+  },
+  {
+   "file": "InkTranslate-1.sea.hqx/InkTranslate-1/InkTranslate Layout",
+   "size": 6987,
+   "role": "other"
+  },
+  {
+   "file": "InkTranslate-1.sea.hqx/InkTranslate-1/InkTranslate.pkg",
+   "size": 17212,
+   "role": "package",
+   "download": "unpacked/8b22bb661db0/InkTranslate.pkg"
+  }
+ ],
+ "notPackages": []
+}

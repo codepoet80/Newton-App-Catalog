@@ -1,0 +1,53 @@
+{
+ "id": "applications-calculator-writerscalc1-01",
+ "docs": [
+  {
+   "file": "ReadMe.txt",
+   "kind": "text",
+   "text": "Writer's Calc 1.01AboutI demonstrated a Newton PDA to my friend his first question was, \"Can it do math?\n\"Of course, Writer's Calc allows you to enter an expression anywhere that accepts text input and compute the answer by tapping the Assist button.  Try it!\nHow To\nThe valid Assist verbs are '=' and 'calc'. Try writing one of the examples below in the Notepad and tap Assist.\tSome examples are for use with the Assist button: \t\t2+2 = \t\tcalc 3/6 \t\tsin(45) =\t\tcalc max(4+3,4*2) \t\t(log(12.4)-log(5.6))/(12.0 - 2.0) =\t\t* Please note, that for the Newton Intelligent Assistant to interpret the expression you MUST have a SPACE between the verb and the expression.* Some users have found that they can execute other Newton internal functions. If you do this you do so at your own risk. Some of these functions can really screw up your Newton. Please only use the documented functions.  Because you can use Newton script you can do the following:  \tx := 1;  \ty := 2;  \t(x-y)/(x+y) calc  This can be usefull if you have an expression that you want to plug multiple values into to find a bunch of answers. You only need to change 'x' in one place and then recalculate.\nErrors\nThe following text might also appear as an answer:\t“Did not compute” - you might see this if the expression you entered can not be interpretted. \t\t- check for  mispelled formulas,\t\t- check for 2 numbers with out an operator in between them. For example “4 + 5 5 + 2” - you will need to scrub out the space between the 5’s or you will need to insert an operator, or\t\t- check for decimals that do not start with 0.  You will need to enter “.2” as “0.2”\t“Not A Number” - square root of negative numbers will generate this answer.\t“positive infinity” or “negative infinity” - for instances of +/- ∞\t“Division by zero” - you divided by zero.\nFunctions\nThe following definitions are taken from the Newton Programmer's Guide.\tTrigometric Functions: \t\tacos(x) - arccosine of x\t\tasin(x) - arcsine of x\t\tatan(x) - arctangent of x\t\tcos(x) - cosine of x\t\tcosh(x) - hyperbolic cosine of x\t\tsin(x) - sine of x\t\tsinh(x) - hyperbolic sine of x\t\ttan(x) - tangent of x\t\ttanh(x) - hyperbolic tangent of x\t\thypot(x,y) - square root of the sum of the squares of x and y\t\t* the sin(),cos(),tan() ... functions want parameters in radians. To convert\t\tdegrees to radians multiply the degrees by pi/180.\tMiscellaneous Functions:\t\texp(x) - e to the x power\t\tlog(x) - log base-e of x\t\tlog10(x) - log base-10 of x\t\tpow(x,y) - x raised to the y power\t\tsqrt(x) - square root of x\t\tgamma(x) - gamma of x\t\tlgamma(x) - base-e logarithm of the absolute value of the gamma of x\t\tmax(a,b) - returns the maximum value either a or b\t\tmin(a,b) - returns the minimum value either a or b\t\tceiling(x) - rounds real numbers up to an integer\t\tfloor(x) - rounds down  real numbers to an integer\t\tFinacial Functions:\t\t\tannuity(rate, periods) - calculates the present value factore of an annuity at a given interest rate of the specified number of periods.\t\tcompound(rate,period) - compounded interest factor over the specified number of periods Current Problems in Newton OS 2.01. You can have more than 15 words in a string passed to ParseUtter or you get\"\nThe Assistant cannot interpret this.\n\"2. 10 word expressions take an unbearably long time when you have 1000+ names due to how IA tries to be intelligent.\nTO FIX the Current Problems in Newton OS 2.0Install IGOR.pkg. IGOR is freeware developed by Catamount Software to fix the above problems.\nEmail Name Card\nIf you have the ability to email from your Newton (for example: Aloha users on AOL or Newton Mail users on eWorld) then please send your name card to \"HardyMacia@aol.com\". This will speed up the processing of your registration.\nCreating a name card:\t- Create a new entry in Names\t- Fill out your information (especially your email address)\t- Use the Action button to email it to \"HardyMacia@aol.com\"\nCost & RegisteringShareware $10.00Please specify your EMAIL ADDRESS!!! \t* Pay by check, cash, or money order to the address below\t* Register on CompuServe GO:SWREG look for ID# xxxx\t* You can pay with a credit card via e-mail using the Newton program named\t\"Register\" written by Flash Sheridan.\nCS-Reg.pkg\nUse CS-Reg.pkg to enter your registration code:\t1. Install CS-Reg.pkg onto your Newton\t2. Run CS-Reg.pkg\t3. Select Writer's Calc from the \"Application\" popup\t4. Enter your registration code\t5. Tap \"Register\"\tContact Information Hardy Macia Catamount Software P.O. Box 8276 Essex VT 05451, USA(802) 863-5256internet   : hardy@catamount.com eWorld\n: Hardy Macia\nAOL\n: HardyMacia URL : <http://www.together.net/~hardy>Standard Disclaimer Writer's Calc is Copyright © 1993-95 by Catamount Software. It may  be distributed freely for non-commercial purposes with this README.  All rights to this software are reserved by the Catamount Software. The Catamount Software assumes no risk in the use of this software.",
+   "chars": 4904
+  },
+  {
+   "file": "Igor/ReadMe.txt",
+   "kind": "text",
+   "text": "IGOR 1.0AboutIGOR speeds up Intelligent Assistant and removes the 15 word limitation on a phrase.Newton Intelligent Assistant is a good idea, but the performance under 1.x of the Newton OS was unbearable.  Newton OS 2.0 fixes some problems, but there are still a few things that can be improved. IGOR was written to overcome these problems. Only applications that register with IGOR will see the performance improvement. How ToInstall IGOR.pkgInstall packages that are IGOR aware. (Writer's Calc, Expansion, PM-IA are a few programs that take advantage of IGOR)Email Name CardIf you have the ability to email from your Newton (for example: Aloha users onAOL or NewtonMail users on eWorld) then please send your name cardto \"HardyMacia@aol.com\". This will speed up the processing of your registration.Creating a name card:\t- Create a new entry in Names\t- Fill out your information (especially your email address)\t- Use the Action button to email it to \"HardyMacia@aol.com\"Cost & RegisteringFreeware $0.00Contact InformationHardy Macia Catamount SoftwareP.O. Box 8276 Essex VT 05451, USA(802) 863-5256internet   : hardy@catamount.com eWorld\n: Hardy MaciaAOL\n: HardyMacia URL : <http://www.together.net/~hardy>Standard DisclaimerIGOR is Copyright © 1995 by Catamount Software. It may  be distributed freely for non-commercial purposes with this README.  All rights to this software are reserved by the Catamount Software. The Catamount Software assumes no risk in the use of this software.",
+   "chars": 1486
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "CS-Reg.pkg",
+   "size": 13412,
+   "role": "package",
+   "download": "unna/applications/calculator/WritersCalc1.01/CS-Reg.pkg"
+  },
+  {
+   "file": "ReadMe.txt",
+   "size": 4892,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/calculator/WritersCalc1.01/ReadMe.txt"
+  },
+  {
+   "file": "Writer's Calc.pkg",
+   "size": 7068,
+   "role": "package",
+   "download": "unna/applications/calculator/WritersCalc1.01/Writer's Calc.pkg"
+  },
+  {
+   "file": "Igor/IGOR.pkg",
+   "size": 3356,
+   "role": "package",
+   "download": "unna/applications/calculator/WritersCalc1.01/Igor/IGOR.pkg"
+  },
+  {
+   "file": "Igor/ReadMe.txt",
+   "size": 1498,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/calculator/WritersCalc1.01/Igor/ReadMe.txt"
+  }
+ ],
+ "notPackages": []
+}

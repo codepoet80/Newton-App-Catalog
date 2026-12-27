@@ -1,0 +1,49 @@
+{
+ "id": "apple-development-examples-samplecodemac-whereintheworld1sea",
+ "docs": [
+  {
+   "file": "WhereInTheWorld-1.sea.hqx/WhereInTheWorld-1/WhereInTheWorld.text",
+   "kind": "text",
+   "text": "// Text of project WhereInTheWorld written on 11/21/95 at 4:05 PM\n// Beginning of file WhereInTheWorld Layout\n\n// Before Script for \"WhereInTheWorld\"\n// Copyright 1995 Apple Computer, Inc.\n// Written by J. Christopher Bell\n\n\nWhereInTheWorld :=\n    {title: \"WhereInTheWorld\",\n     viewBounds: {left: 0, top: 2, right: 236, bottom: 318},\n     viewFormat: 83951953,\n     startWith: 'world,\n     debug: \"WhereInTheWorld\",\n     _proto: @157\n    };\n\npickers :=\n    {viewBounds: {left: 0, top: 50, right: 0, bottom: 200},\n     viewFlags: 513,\n     viewFormat: 0,\n     Select:\n       func(symbol)\n       \tbegin\n       \t\tworld:close();\n       \t\tcountry:close();\n       \t\tstate:close();\n       \t\tprovince:close();\n       \t\tself.(symbol):open();\n       \tend,\n     viewSetupChildrenScript:\n       func()\n       \tbegin\n       \t\t// turn on visible bit of default value\n       \t\tself.(startWith).viewFlags := BOR(self.(startWith).viewFlags, vVisible);\n       \tend,\n     viewJustify: 48,\n     debug: \"pickers\",\n     viewClass: 74\n    };\nAddStepForm(WhereInTheWorld, pickers);\nStepDeclare(WhereInTheWorld, pickers, 'pickers);\n\nworld :=\n    {viewBounds: {left: 0, top: 0, right: 0, bottom: 0},\n     PickWorld:\n       func(locInfo)\n       \tbegin\n       \t\tif kDebugOn then print(locInfo);\n\n       \t\twhere:WeAreAt(locInfo.name);\n       \tend,\n     viewJustify: 240,\n     viewFlags: 545,\n     autoClose: nil,\n     debug: \"world\",\n     _proto: @455\n    };\nAddStepForm(pickers, world);\nStepDeclare(pickers, world, 'world);\n\n\ncountry :=\n    {viewBounds: {left: 0, top: 0, right: 0, bottom: 0},\n     PickWorld:\n       func(locInfo)\n       \tbegin\n       \t\tif kDebugOn then print(locInfo);\n\n       \t\twhere:WeAreAt(locInfo.name);\n       \tend,\n     viewJustify: 240,\n     viewFlags: 544,\n     autoClose: nil,\n     debug: \"country\",\n     _proto: @458\n    };\nAddStepForm(pickers, country);\nStepDeclare(pickers, country, 'country);\n\n\nstate :=\n    {viewBounds: {left: 0, top: 0, right: 0, bottom: 0},\n     PickWorld:\n       func(locInfo)\n       \tbegin\n       \t\tif kDebugOn then print(locInfo);\n\n       \t\twhere:WeAreAt(locInfo.name);\n       \tend,\n     viewJustify: 240,\n     viewFlags: 544,\n     autoClose: nil,\n     debug: \"state\",\n     _proto: @456\n    };\nAddStepForm(pickers, state);\nStepDeclare(pickers, state, 'state);\n\n\nprovince :=\n    {viewBounds: {left: 0, top: 0, right: 0, bottom: 0},\n     PickWorld:\n       func(locInfo)\n       \tbegin\n       \t\tif kDebugOn then print(locInfo);\n\n       \t\twhere:WeAreAt(locInfo.name);\n       \tend,\n     viewJustify: 240,\n     viewFlags: 544,\n     autoClose: nil,\n     debug: \"province\"\n     ,\n     _proto: @457\n    };\nAddStepForm(pickers, province);\nStepDeclare(pickers, province, 'province);\n\n\npopit :=\n    {viewBounds: {left: 0, top: 220, right: 40, bottom: 233},\n     viewFlags: 515,\n     text:\n       nil // set to appropriate item by viewSetupFormScript based on startWith in base\n       ,\n     pickActionScript:\n       func(itemSelected)\n       begin\n       \t// determine the symbol identifying the view to display\n       \tlocal viewSymbol := popup[itemSelected].value;\n\n       \tpickers:Select(viewSymbol);\n\n       \tinherited:?pickActionScript(itemSelected);\t\t// this method is defined internally\n       end,\n     popup:\n       [\n       \t{item: \"World\", \tvalue: 'world},\n       \t{item: \"Country\", \tvalue: 'country},\n       \t{item: \"State\", \tvalue: 'state},\n       \t{item: \"Province\",\tvalue: 'province}\n       ],\n     viewJustify: 22,\n     viewSetupFormScript:\n       func()\n       begin\n       \tif not text then\n       \t\tforeach item in popup do\n       \t\t\tif item.value = startWith then\n       \t\t\t\ttext := item.item;\t// set initial value based on 'startWith slot (in base view)\n       \tinherited:?viewSetupFormScript();\t\t// this method is defined internally\n       end,\n     debug: \"popit\",\n     _proto: @377\n    };\nAddStepForm(WhereInTheWorld, popit);\n\n\nwhere :=\n    {text: \"Where in the world is… <tap on the map>\",\n     viewBounds: {left: 2, top: 256, right: -2, bottom: 288},\n     WeAreAt:\n       func(dest)\n       \tbegin\n       \t\tSetValue(self, 'text, \"Where in the world is \" & dest & \"?\");\n       \tend,\n     viewJustify: 8388662,\n     debug: \"where\",\n     _proto: @218\n    };\nAddStepForm(WhereInTheWorld, where);\nStepDeclare(WhereInTheWorld, where, 'where);\n\n\nconstant |layout_WhereInTheWorld Layout| := WhereInTheWorld;\n// End of file WhereInTheWorld Layout",
+   "shared": true,
+   "chars": 4377
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "WhereInTheWorld-1.sea.hqx",
+   "size": 38167,
+   "role": "archive",
+   "download": "unna/apple/development/Examples/SampleCodeMac/WhereInTheWorld-1.sea.hqx"
+  },
+  {
+   "file": "WhereInTheWorld-1.sea.hqx/WhereInTheWorld-1/WhereInTheWorld.pkg",
+   "size": 6552,
+   "role": "package",
+   "download": "unpacked/6604775790f3/WhereInTheWorld.pkg"
+  },
+  {
+   "file": "WhereInTheWorld-1.sea.hqx/WhereInTheWorld-1/README.WhereInTheWorld",
+   "size": 907,
+   "role": "other"
+  },
+  {
+   "file": "WhereInTheWorld-1.sea.hqx/WhereInTheWorld-1/WhereInTheWorld.text",
+   "size": 4437,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "WhereInTheWorld-1.sea.hqx/WhereInTheWorld-1/WhereInTheWorld",
+   "size": 448,
+   "role": "other"
+  },
+  {
+   "file": "WhereInTheWorld-1.sea.hqx/WhereInTheWorld-1/WhereInTheWorld Layout",
+   "size": 5335,
+   "role": "other"
+  }
+ ],
+ "notPackages": []
+}

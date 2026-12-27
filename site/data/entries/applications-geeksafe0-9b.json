@@ -1,0 +1,34 @@
+{
+ "id": "applications-geeksafe0-9b",
+ "docs": [
+  {
+   "file": "readme.txt",
+   "kind": "text",
+   "text": "newtopia introduces . . .Geek Safe v0.9b8.18.98- - - - - - - - - - - -If you are moving from v0.8b to v0.9b, you should first:o Scrub the Geek Safe v0.8b package.o Install and run Geek Safe Cleaner.  Click both buttons to  remove your old preferences and convert your Geek Safe soup  to a v0.9b-compatible format.  (You can scrub Geek Safe  Cleaner after running it once.)  Note too that filing has been implemented for this version.\nAfter deleting your prefs with Geek Safe Cleaner, Geek Safe will open to the \"Unfiled Items\" folder, in which you will seeonly a single blank entry.  Fear not -- simply switch to your primary folder or \"All Items\" to find your previously-entered entries.- - - - - - - - - - - -Geek Safe v0.9b is a small package that keeps track of passwords, serial numbers, account numbers, and the like.  The cautious and the paranoid can secure Geek Safe itself with a PIN.  Geek Safe is quite lean; this latest beta, with several substantial new features, is still only 21k -- an increase of just 2k over v0.8b.This is a beta release.  Use at your own risk.\nHere's what's new since v0.8b, thanks largely to your manysuggestions:o Wider entry fields.o Filing capabilites.o Editor font preference.o \"Last changed\" field.o A-Z tabs in both the editor and the overview screens.  (Boy,  was _that_ a pain.)o Bye bye, auto-launch!  (Sorry about that -- I really didn't  mean to leave that in for v0.8b.)o Close box on PIN entry screen.o Lots of boring behind-the-scenes adjustments to keep the  package lean and mean.\nI still plan to...o ...add the ability to create one's own field labels.o ...fix the label-pickers for MP120s and MP130s.o ...add Help screens.o ...respond to any additional bug reports you send in.- - - - - - - - - - - -The current plan for future development of Geek Safe is to develop two separate products, one freeware and one shareware:\nGeek Safe will be free, and will at the very least include the features in v0.9b, plus the above-captioned additions.\nGeek Safer (Geek Safe+?  Geek Really Safe?  I'm open to suggestions) will be a cheap ($10?) package with all the functionality of Geek Safe, plus several security-specific features.  These features will include soup encryption, PINstorage in soup (not prefs), unsuccessful (and successful) PINentry notification, auto-close after [n] minutes, and more.\nI imagine that for most users Geek Safe will serve very well,especially since encryption algorithms and other securityadd-ons will cause the package size to balloon somewhat.  Butif there are users who need added security and who wouldn'tmind shelling $10 if such is provided adequately, then I would be happy to go on to work on \"Geek Safer\" and add these features.\nAs always, all feedback is encouraged.- - - - - - - - - - - -michael pohlmichael@newtopia.comhttp://www.newtopia.com/",
+   "chars": 2832
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "geek_saf.pkg",
+   "size": 4284,
+   "role": "package",
+   "download": "unna/applications/GeekSafe0.9b/geek_saf.pkg"
+  },
+  {
+   "file": "geeksafe.pkg",
+   "size": 21328,
+   "role": "package",
+   "download": "unna/applications/GeekSafe0.9b/geeksafe.pkg"
+  },
+  {
+   "file": "readme.txt",
+   "size": 2810,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/GeekSafe0.9b/readme.txt"
+  }
+ ],
+ "notPackages": []
+}

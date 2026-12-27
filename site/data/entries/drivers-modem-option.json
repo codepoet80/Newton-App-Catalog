@@ -1,0 +1,135 @@
+{
+ "id": "drivers-modem-option",
+ "docs": [
+  {
+   "file": "Mac/CountrySelector Sweden/ReadMe_sv.pdf",
+   "kind": "pdf",
+   "text": "",
+   "download": "unna/drivers/modem/option/Mac/CountrySelector Sweden/ReadMe_sv.pdf",
+   "chars": 9038,
+   "preview": "Användarinformation\nCountry Selector\nför PCMCIA-modem\nfrån Option International\nDu gör landsinställningarna för ditt modemkort via\nprogrammet Country Selector. Med programmet är\ndet lätt att välja rätt inställningar för det land där modemkortet ska användas.\nFölj de här anvisningarna när du använder Country\nSelector.\n\nKapitel 1: Installation 2\nKapitel 2: Funktionen 4\n\n\n2\n\nAnvändarinformation Country Selector\n\nKapitel 1: Installation\nSe till att du har en aktuell säkerhetskopia av innehållet\npå hårddisken innan du börjar installera.\nA Läs licensavtalet och säkerhetskopiera mappen Country Select"
+  },
+  {
+   "file": "Read_Me.TXT",
+   "kind": "text",
+   "text": "Nova Media®Bochumer Strasse 2210555 Berlin\ntel. \t030 399 02 683fax. \t030 399 02 685\nAnwendung mit einem Newton Messagepad\nBitte verwenden Sie zur Nutzung eines Newton Messagepads den beiliegenden Newton Treiber, der uns freundlicherweise von Lot´s a Bits zur Verfügung gestellt wurde. Der Treiber: Option Nokia + E-Plus.pkg ist für alle Handytypen geeignet.Der Treiber wird installiert wie jedes andere Package auch. Nach der Installation sehen Sie dann unter dem Menü \"Konfiguration\" unter \"MODEM\" den Treiber, welchen Sie bitte auswählen.\nMP 2000/2100 Anwender nutzen das Modem ausserdem bitte im oberen PC Card Steckplatz und markieren bei der Auswahl des PC Card Slots die Einstellung \"OBERER PC CARD SLOT\".\nBitte beachten Sie:\nDie Option \"Tonwahl\" muß an-, die Option \"Auf Freizeichen warten\" ausgeschaltet sein, wenn Sie mit einem Handy arbeiten.\nNova Media®Berlin, 1998",
+   "chars": 876
+  },
+  {
+   "file": "Newton/NEWTON.TXT",
+   "kind": "text",
+   "text": "Newton 120In extras go to connection -> click on i -> select Modem Prefs set set to Hayes 28.8 (or if this fails to Hayes basic). Activate \"tone dialing\" en disactivate \"recognition of dialtone\".Newton 130Please try to change one of the other HAYES settings included in the modem setup dialog. For the Newton 130 the speed of the setting is irrelevant to the connection. Make sure he has checked the \"ignore dialtone option\". The \"no modem detected\" error is an internal modem error message that could be caused by many reasons, e.g. the telephone numer and line.\nNewton 2000Download shareware version of the modemmodifier (www.novamedia.de) and install on Newton. There is a setting EC (Error Correction), disable this (click on hook). Next load 28.8 or faster driver (included in 2000). Also try setting command Timeout from 2000 to 3000, and the Intercommand delay from 25 to 35. If all else fails try the Applefax driver and change speed to 28.8.If this fails please try all the drivers in the Newton Modem setup - if the card stil does not work: have you closed the hatch at the rear of the Newton, so that the message \"A communications card has been inserted\" appears?\nIf so, the ROM Version of your Nokia Handy has to be the latest one. To check that, you will have to go to your Nokia Dealer and have it updated. The Update should cost the equivalent of 70 German Mark - so do not pay any fantasy prices for the upgrade!\nAlso check the following site where you can download the modemmodifier.http://www.novamedia.de/001it11e.htm Modem Modifier is a shareware program for all Newtons with OS 2.0 and higher. It allows you to patch the pre-installed modem drivers (\"Config.\n\" \"Modem\") and save them seperately. MP2K-Users are recommended to install Modem Modifier until there's a new generation of OPTION cards. Right now the setting \"EC\" e.g.\"Error Correction\" in GSM mode with OPTION GSM-ReadyÆ Cards should be DEACTIVATED to be capable for FAX RECEIVING in cellular mode on MP2K devices. Procedure: Downloading Modem Modifier, unpacking it and installing on the Newton Choosing the driver \"28.8 and faster\" with button \"COPY\", scrolling down till EC as an option accurs. Deactivating EC (false). Also helpful is the following: setting InterCommandDelay from 25 to 35 and CommandsTimeOut from 2000 to 3000. Try adding S95=0 at the end of all the init string (not in Modem ID). Save this patched driver as \"OPTION\" - that's it!",
+   "chars": 2434
+  },
+  {
+   "file": "Newton2/Read_Me.TXT",
+   "kind": "text",
+   "text": "Nova Media®Bochumer Strasse 2210555 Berlin\ntel. \t030 399 02 683fax. \t030 399 02 685\nAnwendung mit einem Newton Messagepad\nBitte verwenden Sie zur Nutzung eines Newton Messagepads den beiliegenden Newton Treiber, der uns freundlicherweise von Lot´s a Bits zur Verfügung gestellt wurde. Der Treiber: Option Nokia + E-Plus.pkg ist für alle Handytypen geeignet.Der Treiber wird installiert wie jedes andere Package auch. Nach der Installation sehen Sie dann unter dem Menü \"Konfiguration\" unter \"MODEM\" den Treiber, welchen Sie bitte auswählen.\nMP 2000/2100 Anwender nutzen das Modem ausserdem bitte im oberen PC Card Steckplatz und markieren bei der Auswahl des PC Card Slots die Einstellung \"OBERER PC CARD SLOT\".\nBitte beachten Sie:\nDie Option \"Tonwahl\" muß an-, die Option \"Auf Freizeichen warten\" ausgeschaltet sein, wenn Sie mit einem Handy arbeiten.\nNova Media®Berlin, 1998",
+   "chars": 876
+  },
+  {
+   "file": "Mac/Option modem ARA for mac.hqx/OPTION GSM-Ready_en",
+   "kind": "text",
+   "text": "!  Option GSM-Ready\n!\n!\tCopyright:\t© 1999 Rindle&Partner GmbH,\tAll Rights Reserved.\n!\n!\trevision history:\n!\t\tv1.0\tCreated on 1999-03-11\n!       v1.1    added V90 speeds, cleanded up speed list\n!\t\tv1.1.1\tadded E0 to switch command echo off; Removed 56K from name\n!\n!  'mlts' resource info for this modem:\n!    byte 1 == 01 -> modem HAS built-in error correction protocols\n!    byte 2 == 01 -> modem HAS built-in data compression protocols\n!    byte 3 == 200 -> max number of chars in varstr 7\n!    byte 4 == 200 -> max number of chars in varstr 8\n!    byte 5 == 200 -> max number of chars in varstr 9\n!\n@ORIGINATE\n@ANSWER\nnote \"OPTION GSM-Ready script v1.1.1\" 1\n!\n! ---- Initial modem setup ----\n!\n! Set serial port speed depending upon the compression flag\n!\tA higher rate with compression on to handle expanded data from the modem\n!\tA lower rate closer to the DCE when compression is off\n!\nifstr 5 1 \"0\"\nserreset 115200, 0, 8, 1\njump 2\n!\n@LABEL 1\nserreset 57600, 0, 8, 1\n!\n@LABEL 2\nhsreset 0 0 0 0 0 0\nsettries 0\n!\n! Get the modem's attention\n!\nmatchclr\nmatchstr 1 3 \"OK\\13\\10\"\nwrite \"AT\\13\"\nmatchread 60\n!\n@LABEL 3\n!\n! Setup the modem for the following:\n!   Reset to factory settings\t(&F)\n!   Standard compression/reliablity (problem with \\N3 ?)\n!   Lock serial port speed\n!   Verbose responces and compression/protocol results (S95=45)\n!   Reset or return to command mode on DTR toggle (optional) (&D2)\n!\t&C1 - DCD active, when online\n!\tS0=0 - turn off auto answering\n!   S6=2 - wait only 6 seconds before dialing (default is 6)\n!\nmatchclr\nmatchstr 1 4   \"OK\\13\\10\"\nmatchstr 2 101 \"ERROR\\13\\10\"\nwrite \"AT&FE0&C1&D2S6=2S7=50S0=0\\13\"\nmatchread 90\ninctries\niftries 3 101\n!\n! Reset the Modem on setup failure\n!\nDTRClear\npause 5\nDTRSet\nflush\njump 3\n!\n!\n@LABEL 4\n! Varstring 4 , reliable link protocol:\n!    = 0, handled by computer (ARAP)\n!    = 1, handled by modem (PPP)\n!    = 2, MNP10 protocol (Cellular protocol, no longer supported)\nifstr 4 5 \"1\"\nifstr 4 5 \"2\"\n!\n! Varstring 4 == 0, turn off reliable link protocol in modem (ARAP)\nmatchclr\nmatchstr 1 9 \"OK\\13\\10\"\nwrite \"AT\\\\N0\\13\"\nmatchread 30\njump 101\n!\n!\n@LABEL 5\n! Varstring 5, compression protocol:\n!    = 0, handled by computer\n!    = 1, handled by modem\nifstr 5 9 \"1\"\n!\n! Varstring 5 == 0, turn off compression protocol in modem.\nmatchclr\nmatchstr 1 9 \"OK\\13\\10\"\nwrite \"AT%C0\\13\"\nmatchread 30\njump 101\n!\n!\n@LABEL 9\n! Varstring 2, modem speaker:\n!    = 0, speaker off\n!    = 1, speaker on\nifstr 2 13 \"0\"\npause 5\nmatchclr\nmatchstr 1 13 \"OK\\13\\10\"\nwrite \"ATM0\\13\"\nmatchread 30\njump 101\n!\n! Modem ready, wait for a call or originate a call\n!\n@LABEL 13\nifANSWER 32\n!\n!\n! ---- Originating a call ----\n!\n! Varstring 6, dialing mode:\n!    = 0, normal dialing\n!    = 1, blind dialing\n!    = 2, manual dialing\n!    otherwise dial as ARA version 1.0\nifstr 6 19 \"0\"\nifstr 6 17 \"1\"\nifstr 6 15 \"2\"\n!\n! Dialing for ARA version 1.0\nnote \"Dialing ^1\" 3\nwrite \"ATD^3^1\\13\"\njump 32\n!\n@LABEL 15\n! Display ASK dialog with message.  Goto label 107 if dialog canceled.\nASK 2 \"Pick up the phone & dial ^1.  When the phone rings, click OK then hang up.\" 107\nnote \"Manual dialing initiated\" 3\n! X1 to ignore dialtone & busy, D to dial, \\^ generates data tone\nwrite \"ATX1D\\13\"\njump 32\n!\n@LABEL 17\nnote \"Dialing without tone\" 3\nmatchclr\nmatchstr 1 19 \"OK\\13\\10\"\n! X3 to ignore dialtone\nwrite \"ATX3\\13\"\nmatchread 30\njump 101\n!\n!\n!\n@LABEL 19\n! Display the full dialstring contained in Varstring 1\nnote \"Dialing ^1\" 3\n!\n! Varstrings 7, 8 and 9, contain dialstring fragments\n!    Long phone numbers may need to be split into smaller groups\n!    for the modem to use\n!\n! Varstring 3:  \"p\" for pulse & \"t\" for tone dialing\n! Varstring 8 == blank (dialstring in varstring 7)\n! Varstring 9 == blank (dialstring in varstrings 7 & 8)\n! Otherwise (dialstring in varstrings 7, 8 & 9)\n! \\^ is added to the dialstring to force the modem to generate a data tone\nifstr 8 27 \" \"\nifstr 9 24 \" \"\n!\n!  Write dialstring in varstrings 7, 8 & 9\nmatchclr\nmatchstr 1 21 \"OK\\13\\10\"\nwrite \"ATD^3^7;\\13\"\nmatchread 400\njump 101\n\n@LABEL 21\nmatchclr\nmatchstr 1 22 \"OK\\13\\10\"\nwrite \"ATD^3^8;\\13\"\nmatchread 400\njump 101\n\n@LABEL 22\nwrite \"ATD^3^9\\13\"\njump 32\n!\n!\n@LABEL 24\n!  Write dialstring in varstrings 7 & 8\nmatchclr\nmatchstr 1 25 \"OK\\13\\10\"\nwrite \"ATD^3^7;\\13\"\nmatchread 400\njump 101\n\n@LABEL 25\nwrite \"ATD^3^8\\13\"\njump 32\n!\n@LABEL 27\n!  Write dialstring in varstring 7\nwrite \"ATD^3^7\\13\"\n!\n!\n!    ---- Connection responce ----\n!\n! The following section will parse modem responces of two types:\n!   1) CARRIER xxx, PROTOCOL: yyy, COMPRESSION: yyy, CONNECT xxx\n!   2) CONNECT xxx/yyy\n!\n@LABEL 32\nsettries 0\n@LABEL 33\nmatchclr\nmatchstr  1 81  \"RING\\13\\10\"\nmatchstr  2 102 \"NO DIALTONE\\13\\10\"\nmatchstr  3 103 \"NO CARRIER\"\nmatchstr  4 103 \"ERROR\\13\\10\"\nmatchstr  5 104 \"BUSY\\13\\10\"\nmatchstr  6 105 \"NO ANSWER\\13\\10\"\nmatchstr  7 35  \"CONNECT\"\nmatchstr  8 34  \"CARRIER\"\nmatchstr  9 62  \"PROTOCOL: LAP\"\nmatchstr 10 62  \"PROTOCOL: MNP\"\nmatchstr 11 62  \"PROTOCOL: ALT\"\nmatchstr 12 67  \"COMPRESSION: V\"\nmatchstr 13 67  \"COMPRESSION: MNP5\"\nmatchstr 14 67  \"COMPRESSION: CLASS\"\nmatchread 700\nifANSWER 32\njump 105\n!\n!  CARRIER parsing\n!\n@LABEL 34\njsr 36\ninctries\njump 33\n!\n!  CONNECT parsing - do not parse rate if CARRIER seen\n!\n@LABEL 35\niftries 1 61\njsr 36\njump 61\n!\n!  Parse CONNECT/CARRIER rate subroutine\n!    2400 and 4800 have two entries each\n!    to distinguish them from 24000 and 48000\n!\n@LABEL 36\nmatchclr\nmatchstr  1 37 \"2400\\13\"\nmatchstr  2 37 \"2400/\"\nmatchstr  3 38 \"4800\\13\"\nmatchstr  4 38 \"4800/\"\nmatchstr  5 39 \"7200\"\nmatchstr  6 40 \"9600\"\nmatchstr  7 41 \"12000\"\nmatchstr  8 42 \"14400\"\nmatchstr  9 43 \"16800\"\nmatchstr 10 44 \"19200\"\nmatchstr 11 45 \"21600\"\nmatchstr 12 46 \"24000\"\nmatchstr 13 47 \"26400\"\nmatchstr 14 48 \"28800\"\nmatchstr 30 49 \"29333\"\nmatchstr 31 50 \"30667\"\nmatchstr 15 51 \"31200\"\nmatchstr 29 52 \"32000\"\nmatchstr 32 53 \"33333\"\nmatchstr 16 54 \"33600\"\nmatchstr 28 55 \"34000\"\nmatchstr 33 56 \"34667\"\nmatchstr 27 57 \"36000\"\nmatchstr 34 58 \"37333\"\nmatchstr 26 108 \"38000\"\nmatchstr 35 109 \"38667\"\nmatchstr 25 110 \"40000\"\nmatchstr 36 111 \"41333\"\nmatchstr 24 112 \"42000\"\nmatchstr 37 113 \"42667\"\nmatchstr 23 114 \"44000\"\nmatchstr 38 115 \"45333\"\nmatchstr 22 116 \"46000\"\nmatchstr 39 117 \"46667\"\nmatchstr 17 118 \"48000\"\nmatchstr 40 119 \"49333\"\nmatchstr 18 120 \"50000\"\nmatchstr 30 121 \"50667\"\nmatchstr 19 122 \"52000\"\nmatchstr 30 123 \"53333\"\nmatchstr 20 124 \"54000\"\nmatchstr 30 125 \"54667\"\nmatchstr 21 126 \"56000\"\nmatchread 10\njump 59\n!\n! -- Connection rates --\n! CommunicatingAt informs ARA of the raw modem to modem\n! connection speed.\n!\n@LABEL 37\nnote \"Communicating at 2400 bps.\" 2\nCommunicatingAt 2400\njump 60\n!\n@LABEL 38\nnote \"Communicating at 4800 bps.\" 2\nCommunicatingAt 4800\njump 60\n!\n@LABEL 39\nnote \"Communicating at 7200 bps.\" 2\nCommunicatingAt 7200\njump 60\n!\n@LABEL 40\nnote \"Communicating at 9600 bps.\" 2\nCommunicatingAt 9600\njump 60\n!\n@LABEL 41\nnote \"Communicating at 12000 bps.\" 2\nCommunicatingAt 12000\njump 60\n!\n@LABEL 42\nnote \"Communicating at 14400 bps.\" 2\nCommunicatingAt 14400\njump 60\n!\n@LABEL 43\nnote \"Communicating at 16800 bps.\" 2\nCommunicatingAt 16800\njump 60\n!\n@LABEL 44\nnote \"Communicating at 19200 bps.\" 2\nCommunicatingAt 19200\njump 60\n!\n@LABEL 45\nnote \"Communicating at 21600 bps.\" 2\nCommunicatingAt 21600\njump 60\n!\n@LABEL 46\nnote \"Communicating at 24000 bps.\" 2\nCommunicatingAt 24000\njump 60\n!\n@LABEL 47\nnote \"Communicating at 26400 bps.\" 2\nCommunicatingAt 26400\njump 60\n!\n@LABEL 48\nnote \"Communicating at 28800 bps.\" 2\nCommunicatingAt 28800\njump 60\n!\n@LABEL 49\nnote \"Communicating at 29333 bps.\" 2\nCommunicatingAt 29333\njump 60\n!\n@LABEL 50\nnote \"Communicating at 30667 bps.\" 2\nCommunicatingAt 30667\njump 60\n!\n@LABEL 51\nnote \"Communicating at 31200 bps.\" 2\nCommunicatingAt 31200\njump 60\n!\n@LABEL 52\nnote \"Communicating at 32000 bps.\" 2\nCommunicatingAt 32000\njump 60\n!\n@LABEL 53\nnote \"Communicating at 33333 bps.\" 2\nCommunicatingAt 33333\njump 60\n!\n@LABEL 54\nnote \"Communicating at 33600 bps.\" 2\nCommunicatingAt 33600\njump 60\n!\n@LABEL 55\nnote \"Communicating at 34000 bps.\" 2\nCommunicatingAt 34000\njump 60\n!\n@LABEL 56\nnote \"Communicating at 34667 bps.\" 2\nCommunicatingAt 34667\njump 60\n!\n@LABEL 57\nnote \"Communicating at 36000 bps.\" 2\nCommunicatingAt 36000\njump 60\n!\n@LABEL 58\nnote \"Communicating at 37333 bps.\" 2\nCommunicatingAt 37333\njump 60\n!\n@LABEL 108\nnote \"Communicating at 38000 bps.\" 2\nCommunicatingAt 38000\njump 60\n!\n@LABEL 109\nnote \"Communicating at 38667 bps.\" 2\nCommunicatingAt 38667\njump 60\n!\n@LABEL 110\nnote \"Communicating at 40000 bps.\" 2\nCommunicatingAt 40000\njump 60\n!\n@LABEL 111\nnote \"Communicating at 41333 bps.\" 2\nCommunicatingAt 41333\njump 60\n!\n@LABEL 112\nnote \"Communicating at 42000 bps.\" 2\nCommunicatingAt 42000\njump 60\n!\n@LABEL 113\nnote \"Communicating at 42667 bps.\" 2\nCommunicatingAt 42667\njump 60\n!\n@LABEL 114\nnote \"Communicating at 44000 bps.\" 2\nCommunicatingAt 44000\njump 60\n!\n@LABEL 115\nnote \"Communicating at 45333 bps.\" 2\nCommunicatingAt 45333\njump 60\n!\n@LABEL 116\nnote \"Communicating at 46000 bps.\" 2\nCommunicatingAt 46000\njump 60\n!\n@LABEL 117\nnote \"Communicating at 46667 bps\" 2\nCommunicatingAt 46667\njump 60\n!\n@LABEL 118\nnote \"Communicating at 48000 bps.\" 2\nCommunicatingAt 48000\njump 60\n!\n@LABEL 119\nnote \"Communicating at 49333 bps.\" 2\nCommunicatingAt 49333\njump 60\n!\n@LABEL 120\nnote \"Communicating at 50000 bps.\" 2\nCommunicatingAt 50000\njump 60\n!\n@LABEL 121\nnote \"Communicating at 50667 bps.\" 2\nCommunicatingAt 50667\njump 60\n!\n@LABEL 122\nnote \"Communicating at 52000 bps.\" 2\nCommunicatingAt 52000\njump 60\n!\n@LABEL 123\nnote \"Communicating at 53333 bps.\" 2\nCommunicatingAt 53333\njump 60\n!\n@LABEL 124\nnote \"Communicating at 54000 bps.\" 2\nCommunicatingAt 54000\njump 60\n!\n@LABEL 125\nnote \"Communicating at 54667 bps.\" 2\nCommunicatingAt 54667\njump 60\n!\n@LABEL 126\nnote \"Communicating at 56000 bps.\" 2\nCommunicatingAt 56000\njump 60\n!\n@LABEL 59\nnote \"Communicating at an unknown rate.\" 2\n!\n@LABEL 60\nreturn\n!\n! Look for reliablilty and compression results\n! after the CONNECT rate.\n!\n@LABEL 61\nmatchclr\nmatchstr  1 63 \"LAPM\"\nmatchstr  2 63 \"REL\"\nmatchstr  3 63 \"ARQ\"\nmatchstr  4 68 \"COMP/\"\nmatchstr  5 68 \"COMP\\13\"\nmatchstr  6 63 \"V42/\"\nmatchstr  7 63 \"V42\\13\"\nmatchstr  8 68 \"V42BIS\"\nmatchstr  9 68 \"V42bis\"\nmatchstr 10 63 \"MNP\\13\"\nmatchstr 11 68 \"MNP5\"\nmatchstr 12 70 \"\\10\"\nmatchread 10\njump 70\n\n! -- Modem error correction link negotiation --\n! Userhook 2 informs ARA that a modem-to-modem error\n! correcting protocol has been negotiated\n!\n!\n@LABEL 62\nnote \"Modem Reliable Link Established.\" 2\nuserhook 2\njump 33\n!\n@LABEL 63\nnote \"Modem Reliable Link Established.\" 2\nuserhook 2\njump 61\n!\n! -- Compression negotiation --\n! Userhook 3 informs ARA that a modem-to-modem compression\n! protocol has been negotiated\n!\n@LABEL 67\nnote \"Modem Compression Established.\" 2\nuserhook 3\njump 33\n!\n@LABEL 68\nnote \"Modem Compression Established.\" 2\nuserhook 3\njump 61\n!\n!\n! -- Normal exit after \"CONNECT\" --\n!\n!  This modem has been setup to do CTS handshaking,\n!  and we assume that a CTS handshaking cable is being used.\n!\n@LABEL 70\n! Turn on CTS handshaking.\nHSReset 0 1 0 0 0 0\n!\nifANSWER 71\npause 30\n@LABEL 71\nexit 0\n!\n!\n! ---- Answer calls ----\n!\n!\tA RING result from the modem and in ANSWERING mode\n!\tclaims the serial port and answering the phone\n!\n@LABEL 81\nifORIGINATE 32\nuserhook 1\nnote \"Answering phone...\" 2\nwrite \"ATA\\13\"\njump 32\n!\n!\n! ---- Hang up and reset modem ----\n!\n@HANGUP\n@LABEL 90\nsettries 0\nHSReset 0 0 0 0 0 0\n!\n@LABEL 92\n!  Escape from data to command mode\nmatchclr\nmatchstr 1 96 \"OK\\13\\10\"\nwrite \"+++\"\nmatchread 20\n!\n@LABEL 94\n! Force a hangup\nmatchclr\nmatchstr 1 98 \"NO CARRIER\\13\\10\"\nmatchstr 2 98 \"OK\\13\\10\"\nmatchstr 3 98 \"ERROR\\13\\10\"\nmatchstr 4 98 \"0\\13\\10\"\nwrite \"ATH\\13\"\nmatchread 30\n!\n! Try to get control of the modem by toggling DTR\nDTRClear\npause 5\nDTRSet\nflush\n!\n! Try the hangup sequence three times otherwise declare and error\ninctries\niftries 3 101\njump 92\n!\n@LABEL 96\n! Pause between data and command mode\npause 50\njump 94\n!\n!\n@LABEL 98\n! Recall the factory settings\npause 15\nmatchclr\nmatchstr 1 99 \"OK\\13\\10\"\nwrite \"AT&F\\13\"\nmatchread 30\njump 101\n!\n@LABEL 99\nexit 0\n!\n! ---- Error messages -----\n!\n! Modem Not Responding\n@LABEL 101\nexit -6019\n!\n! No Dial Tone\n@LABEL 102\nexit -6020\n!\n! No Carrier or Error\n@LABEL 103\nexit -6021\n!\n! Busy\n@LABEL 104\nexit -6022\n!\n! No Answer\n@LABEL 105\nexit -6023\n!\n! User Cancellation\n@LABEL 107\nexit -6008",
+   "chars": 12328
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "OPTION.img",
+   "size": 467711,
+   "role": "other",
+   "download": "unna/drivers/modem/option/OPTION.img"
+  },
+  {
+   "file": "Read_Me.TXT",
+   "size": 985,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/drivers/modem/option/Read_Me.TXT"
+  },
+  {
+   "file": "optio2.pkg",
+   "size": 4992,
+   "role": "package",
+   "download": "unpacked/efc47625b947/optio2.pkg"
+  },
+  {
+   "file": "option.pkg",
+   "size": 5532,
+   "role": "package",
+   "download": "unna/drivers/modem/option/option.pkg"
+  },
+  {
+   "file": "Deutch/Option Modemscript.pkg",
+   "size": 5532,
+   "role": "package",
+   "download": "unna/drivers/modem/option/Deutch/Option Modemscript.pkg"
+  },
+  {
+   "file": "Deutch/Option by NewtonShop.pkg",
+   "size": 5532,
+   "role": "package",
+   "download": "unna/drivers/modem/option/Deutch/Option by NewtonShop.pkg"
+  },
+  {
+   "file": "Mac/Option modem ARA for mac.hqx",
+   "size": 17714,
+   "role": "archive",
+   "download": "unna/drivers/modem/option/Mac/Option modem ARA for mac.hqx"
+  },
+  {
+   "file": "Mac/Option modem ARA for mac.hqx/OPTION GSM-Ready_en",
+   "size": 12336,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Mac/CountrySelector Sweden/CountrySelector_sv",
+   "size": 168651,
+   "role": "other",
+   "download": "unna/drivers/modem/option/Mac/CountrySelector Sweden/CountrySelector_sv"
+  },
+  {
+   "file": "Mac/CountrySelector Sweden/ReadMe_sv.pdf",
+   "size": 116164,
+   "download": "unna/drivers/modem/option/Mac/CountrySelector Sweden/ReadMe_sv.pdf",
+   "role": "document",
+   "kind": "pdf"
+  },
+  {
+   "file": "Newton/NEWTON.TXT",
+   "size": 2425,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/drivers/modem/option/Newton/NEWTON.TXT"
+  },
+  {
+   "file": "Newton/OPTIO2.PKG",
+   "size": 4992,
+   "role": "package",
+   "download": "unpacked/efc47625b947/OPTIO2.PKG"
+  },
+  {
+   "file": "Newton/OPTION.PKG",
+   "size": 5532,
+   "role": "package",
+   "download": "unna/drivers/modem/option/Newton/OPTION.PKG"
+  },
+  {
+   "file": "Newton2/Option Nokia und EPlus.pkg",
+   "size": 4600,
+   "role": "package",
+   "download": "unna/drivers/modem/option/Newton2/Option Nokia und EPlus.pkg"
+  },
+  {
+   "file": "Newton2/Read_Me.TXT",
+   "size": 985,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/drivers/modem/option/Newton2/Read_Me.TXT"
+  }
+ ],
+ "notPackages": []
+}

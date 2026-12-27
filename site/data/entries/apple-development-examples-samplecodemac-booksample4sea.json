@@ -1,0 +1,56 @@
+{
+ "id": "apple-development-examples-samplecodemac-booksample4sea",
+ "docs": [
+  {
+   "file": "BookSample-4.sea.hqx/BookSample-4/Bookmaker Manual.f",
+   "kind": "source",
+   "text": "",
+   "chars": 114072,
+   "textDownload": "unpacked/8a11478cfaeb/Bookmaker Manual.txt",
+   "textSize": 114177,
+   "preview": "// Created by Newton Book Maker 1.1\n// ¡¡ Note: This file may contain needed resources !!\n// Document\nbook := {\n\tversion: 2,\n\tisbn: \"BMaker:PIEDTS\",\n\ttitle: \"Newton Book Maker User’s Manual\",\n\tshortTitle: \"Bookmaker\",\n\tcopyright: \"(c) 1993-1995 Apple Computer, Inc.\",\n\tauthor: \"Bob Ebert, PIE DTS\",\n\tpublisher: \"Apple Computer, Inc.\",\n\tpublicationDate: 47252160,\n\tdata: {},   // Author’s own data\n\tcontents: Array(256, NIL),\n\tstyles: [], hints: Array(256, NIL),\n\tbrowsers: [], templates: [], rendering: []};\noutput.book := book;\n\n// Shared Map Functions\nfunc MakePage(aTemplate)\n\t{template: aTemplate"
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "BookSample-4.sea.hqx",
+   "size": 186693,
+   "role": "archive",
+   "download": "unna/apple/development/Examples/SampleCodeMac/BookSample-4.sea.hqx"
+  },
+  {
+   "file": "BookSample-4.sea.hqx/BookSample-4/BookSample.π",
+   "size": 278,
+   "role": "other"
+  },
+  {
+   "file": "BookSample-4.sea.hqx/BookSample-4/README.BookSample",
+   "size": 3912,
+   "role": "other"
+  },
+  {
+   "file": "BookSample-4.sea.hqx/BookSample-4/Bookmaker Manual (MacWrite II)",
+   "size": 66816,
+   "role": "other"
+  },
+  {
+   "file": "BookSample-4.sea.hqx/BookSample-4/Bookmaker Manual.f",
+   "size": 114110,
+   "role": "document",
+   "kind": "source"
+  },
+  {
+   "file": "BookSample-4.sea.hqx/BookSample-4/Bookmaker Manual",
+   "size": 61952,
+   "role": "other"
+  },
+  {
+   "file": "BookSample-4.sea.hqx/BookSample-4/BookSample.π.pkg",
+   "size": 127424,
+   "role": "package",
+   "download": "unpacked/d06d7e4f1ae6/BookSample._.pkg"
+  }
+ ],
+ "notPackages": []
+}

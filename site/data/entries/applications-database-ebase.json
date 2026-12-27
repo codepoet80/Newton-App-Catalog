@@ -1,0 +1,166 @@
+{
+ "id": "applications-database-ebase",
+ "docs": [
+  {
+   "file": "ReadMe_eBaseDemoversion.txt",
+   "kind": "text",
+   "text": "eBase from SCETeBase is a simple database program which allows pupils to store, organise and display information.  This demonstration version has most of the features of the full version, but you will not be able to print out your work, or export it to a desktop computer.\nOnce installed, eBase becomes an integrated part of NewtonWorks so, to create a new database, make sure you're in NewtonWorks then tap New and select Database from the list of options.\nA title slip will appear; type in the name of your database here and tap the 'x' button to close it.  You can now choose to either create your own database, or use one of the templates supplied.  Once you have done this, the Database Setup slip appears.  To add fields, type in a name for the field, select a type for it, then tap on Add Field.  If you're adding a Keyword field, a new slip will appear into which you should type the list of possible options for this field.\nOnce you've added all the fields that you require, tap on the Done button, and a new database will be created, with a first record containing the fields that you've chosen.\nEnter data into your record either by typing or writing in the text and numeric fields, or by tapping on the Keyword and Date fields and selecting from the slip which pops up.\nWhen you've entered the data for your first record, click on the '+' button to add another, and so on.\nOnce you've created a database, you can then search through it by clicking on the Search button. This allows you to look through specific fields for a particular piece of text, number, date etc, or through all the fields at once.\nYou can also sort your data based on a specific field.  Depending on the type of the field, the data can be sorted alphabetically, numerically or chronologically.\nThere are other ways in which you can display your data.  To look at your records as a table rather than individual records, tap on the Show button and select Table.  To switch back again, tap Show and select Database.  You can also view your data as a pie chart or a bar graph; for example, if you have created a database about your classmates, you can see how many of them have blue eyes.  To do this, tap Tools and select Bar Chart.  Then choose the field that you want to look at.  When you tap on Draw Barchart, a graph will be drawn.\nFor further details about the fully functioning version of eBase, contact SCET at :Scottish Council for Educational Technology74 Victoria Crescent RdDowanhillGlasgowG12 9JNTel: 0141 337 5000Fax: 0141 337 5050email: enquiries@scet.org.ukhttp://www.scet.org.uk/",
+   "chars": 2577
+  },
+  {
+   "file": "connect-mac.hqx/Installer Read Me",
+   "kind": "text",
+   "text": "eBase CU Installer\n\nA companion for eBase for the eMate, the eBase Connection Utility allows eBase databases to be exported to a Macintosh computer.\n\nTo install the eBase Connection Utility on your Macintosh: launch the installer application 'eBase CU Installer' by double-clicking on its icon; in the window displayed, drag the installation icon on the left, labelled 'Recommended', to the icon on the right representing the drive on which you wish to install.\n\nAfter a successful installation there will be a folder named 'eBase Connection Utility', containing the eBase Connection Utility and a Read Me document, in the top level of your chosen drive.\n\n\nRequirements for eBase Connection Utility\n\nA Macintosh running system software version 7.0 or later with at least 400K of spare memory and 84K of free disk space. The Apple Modem Tool and AppleTalk ADSP Tool system extensions should also be installed. This can be done by running the Newton Connection Utilities installer and performing either a full installation or a partial installation of only the Communication Tools.\n\n\nRelease notes\n\n• v1.0:\t\tfirst release\n\n\nEnquiries\n\nScottish Council for Educational Technology\n74 Victoria Crescent Road\nDowanhill\nGlasgow\nG12 9JN\n\ntel: 0141 337 5000\n\ne-mail:\tenquiries@scet.org.uk\nweb site: http://www.scet.org.uk",
+   "chars": 1312
+  },
+  {
+   "file": "eBase_Freeware.txt",
+   "kind": "text",
+   "text": "Through the generosity of the developer, Graham Wilson, and LTScotland (formerly SCET), eBase is now FREEWARE.\n\neBase is a simple database autopart for NewtonWorks and thus requires Newton OS 2.1 (eMate, MessagePad 2x00).",
+   "chars": 221
+  },
+  {
+   "file": "connect-win.zip/DISK1.ID",
+   "kind": "text",
+   "text": "DML",
+   "chars": 3
+  },
+  {
+   "file": "connect-win.zip/SETUP.INI",
+   "kind": "text",
+   "text": "[Startup]\nAppName=eBase Desktop Connection",
+   "chars": 42
+  },
+  {
+   "file": "connect-win.zip/SETUP.ISS",
+   "kind": "text",
+   "text": "[InstallSHIELD Silent]\nVersion=v3.00.00\nFile=Response File\n\n[DlgOrder]\nDlg0=Welcome-0\nDlg1=AskDestPath-0\nDlg2=SdStartCopy-0\nDlg3=SdFinish-0\nCount=4\n\n[Welcome-0]\nResult=1\n\n[AskDestPath-0]\nszPath=<ProgramFilesDir>\\SCET\\eBase\nResult=1\n\n[SdStartCopy-0]\nResult=1\n\n[SdFinish-0]\nResult=1\nbOpt1=0\nbOpt2=0",
+   "chars": 296
+  },
+  {
+   "file": "eBase-Manual.pdf",
+   "kind": "pdf",
+   "text": "",
+   "download": "unna/applications/database/EBase/eBase-Manual.pdf",
+   "chars": 24698,
+   "preview": "Cover\n\neBase\n\n1\n\n\nPermissions\n\nInformation in this document is subject to change without notice\nand does not represent a commitment on the part of SCET. The\nsoftware described in this document is furnished under a licence\nagreement. The software may be used or copied only in accordance\nwith the terms of the agreement. It is against the law to copy the\nsoftware onto any medium except as specifically allowed in the\nlicence agreement. The purchaser may make one copy of the software\nfor backup purposes. No part of this manual, except the lesson plans,\nmay be reproduced or transmitted in any form o"
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "connect-mac.hqx",
+   "size": 94398,
+   "role": "archive",
+   "download": "unna/applications/database/EBase/connect-mac.hqx"
+  },
+  {
+   "file": "connect-win.zip",
+   "size": 1496361,
+   "role": "archive",
+   "download": "unna/applications/database/EBase/connect-win.zip"
+  },
+  {
+   "file": "EBASE.PKG",
+   "size": 216716,
+   "role": "package",
+   "download": "unna/applications/database/EBase/EBASE.PKG"
+  },
+  {
+   "file": "ReadMe_eBaseDemoversion.txt",
+   "size": 2569,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/database/EBase/ReadMe_eBaseDemoversion.txt"
+  },
+  {
+   "file": "connect-mac.hqx/Installer Read Me",
+   "size": 1346,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "connect-mac.hqx/eBase CU Installer",
+   "size": 41541,
+   "role": "other"
+  },
+  {
+   "file": "connect-win.zip/_INST32I.EX_",
+   "size": 320276,
+   "role": "other"
+  },
+  {
+   "file": "connect-win.zip/SETUP.EXE",
+   "size": 44928,
+   "role": "other"
+  },
+  {
+   "file": "connect-win.zip/SETUP.PKG",
+   "size": 127,
+   "role": "not a package"
+  },
+  {
+   "file": "connect-win.zip/SETUP.INS",
+   "size": 66661,
+   "role": "other"
+  },
+  {
+   "file": "connect-win.zip/SETUP.INI",
+   "size": 45,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "connect-win.zip/_SETUP.DLL",
+   "size": 6128,
+   "role": "other"
+  },
+  {
+   "file": "connect-win.zip/_SETUP.LIB",
+   "size": 308170,
+   "role": "other"
+  },
+  {
+   "file": "connect-win.zip/_ISDEL.EXE",
+   "size": 8192,
+   "role": "other"
+  },
+  {
+   "file": "connect-win.zip/DISK1.ID",
+   "size": 5,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "connect-win.zip/_SETUP.1",
+   "size": 777080,
+   "role": "other"
+  },
+  {
+   "file": "connect-win.zip/SETUP.ISS",
+   "size": 322,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "eBase-Manual.pdf",
+   "size": 140192,
+   "download": "unna/applications/database/EBase/eBase-Manual.pdf",
+   "role": "document",
+   "kind": "pdf"
+  },
+  {
+   "file": "eBase_Freeware.txt",
+   "size": 222,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/database/EBase/eBase_Freeware.txt"
+  }
+ ],
+ "notPackages": [
+  {
+   "file": "connect-win.zip/SETUP.PKG",
+   "why": "not a Newton package"
+  }
+ ]
+}

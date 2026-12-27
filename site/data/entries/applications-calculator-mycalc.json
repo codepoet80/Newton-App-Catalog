@@ -1,0 +1,53 @@
+{
+ "id": "applications-calculator-mycalc",
+ "docs": [
+  {
+   "file": "mycalculator.sit.hqx/MyCalculator/read me",
+   "kind": "text",
+   "text": "MyCalculator (brilliant name, huh?) is intended as a relatively simple postfix (i.e. reverse-polish notation or RPN) calculator for the Newton MessagePad.\n\nMyCalculator has not been thoroughly tested. I do not promise that it behaves correctly. Use it at your own risk. If you are calculating something important, double-check your results with some other variety of calculation. No warranties are expressed or implied.\n\nIts use should be relatively obvious to people who have used postfix calculators in the past. In essence, instead of keying\n                                      2 + 3 =\none keys\n                                    2 enter 3 +\n\nThe operators work on the x and (in the case of operators that take two arguments) y registers and place their results in the x register. Those registers and two more make the stack, which can be used for holding intermediate results. That is, where one might key\n                                    2 * 3 * 4 =\ninto an ordinary (infix or algebraic) calculator, one keys into this calculator either\n                                 2 enter 3 * 4 *\nor\n                                2 enter 3 enter * *\n\nThe screen shows whether the calculator is in degrees or radians mode at the upper right; a history of your last 20 calculations at the top center (use the universal scroll arrows to scroll back through it); the stack in the upper left; and a set of four memory registers in the upper right, in addition to the calculator's \"keys\".\n\nNumbers are restricted to six digits after the decimal point, mostly so that they'll fit on the screen.\n\nThe use of the number and operator keys should be pretty obvious since all of the stack is visible on the screen. There are various other keys including the standard trig functions (sin, cos, tan, asin, pi, etc.) and some that can perhaps use some explanation since I wrote MyCalculator to behave in the way I think a calculator should and other folks may not find that intuitive:\n\nen    enter\nxy    swap contents of the x and y registers of the stack\nrd    roll the contents of the stack down one register (the contents of the x            register falls off the bottom)\ndr    toggle between degrees and radians mode\nbs    backspace one character if you're keying numbers or clear the\n        x register if you're not\nc     clear the x register\nca    clear all\nint   put the integer part of the x register into the x register\nfpt   put the fractional part of the x register into the x register;\n        about the same as: enter int -\n+-    toggle x register's sign\nsto   put the contents of the x register into the memory register that's\n        selected by the radio button to its left\n\nIn addition, tapping one of the memory registers copies its contents (or 0 if it's empty) into the x register. (That's why there's no rcl.)\n\nYou can enter numbers either by tapping the calculator's \"keys\" or by writing numbers into the x register.\n\nMyCalculator is © 1993 Matthew Dixon Cowles. MyCalculator is free. Please play with it, give it away, investigate the source code if you have any interest, and use ideas and code fragments from it in your own projects. The only limitations on its distribution are that if it is distributed substantially complete it must be distributed for free and my copyright message and warning message about not being certain that it works properly must remain intact. People are encouraged to use ideas derived from it and reasonable portions of the code without restriction.\n\nMyCalculator was my first Newton project and therefore the code leaves quite a lot to be desired both in terms of prettiness and in terms of efficiency. If enough (any?) interest is shown, I'll clean it up some and maybe add some stuff.\n\nMostly just to see how you'd do it, the x register is not based on a protoInputLine. Instead it's based on a clView so that I can handle deciding which of the recognition possibilities the Newton offers is best. For this project, the choice made is just the first one that's all numbers. There is actually some advantage gained here because if you set a protoInputLine to accept only numbers, it will accept numbers with spaces in them, which is fine for lots of purposes, but not for this calculator. The viewWordScript for the x register filters out any spaces that the recognizer has put in your numbers.\n\nAs other folks have mentioned, giving the package an icon on the Newton is done by firing up ResEdit, creating an ICON, copying the ICON to a PICT resource, naming the PICT resource, saving the file, quitting ResEdit and adding the resource file to the project. Then the icon's name will be available in the toolkit's settings dialog box.\n\nI believe that everything above is true, but I could readily be wrong about anything.\n\nPlease make bug reports, suggestions, expressions of praise, and lucrative job offers to AppleLink address MONDO. I hope that you find MyCalculator interesting and/or useful.\n\nNewton, MessagePad, and ResEdit are trademarks of Apple Computer, Inc in case anyone was wondering.\n\n--Matt",
+   "chars": 5052
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "mycalculator.sit.hqx",
+   "size": 36907,
+   "role": "archive",
+   "download": "unna/applications/calculator/MyCalc/mycalculator.sit.hqx"
+  },
+  {
+   "file": "mycalculator.sit.hqx/MyCalculator/Calculator.pkg",
+   "size": 38100,
+   "role": "package",
+   "download": "unpacked/8205d40dfd5d/Calculator.pkg"
+  },
+  {
+   "file": "mycalculator.sit.hqx/MyCalculator/Calculator",
+   "size": 1216,
+   "role": "other"
+  },
+  {
+   "file": "mycalculator.sit.hqx/MyCalculator/Calc main",
+   "size": 40677,
+   "role": "other"
+  },
+  {
+   "file": "mycalculator.sit.hqx/MyCalculator/read me",
+   "size": 5054,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "mycalculator.sit.hqx/MyCalculator/Calculator.rsrc",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "mycalculator.sit.hqx/MyCalculator/About floater",
+   "size": 1565,
+   "role": "other"
+  }
+ ],
+ "notPackages": []
+}

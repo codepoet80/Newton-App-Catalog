@@ -1,0 +1,128 @@
+{
+ "id": "apple-development-examples-samplecodemac-moounit1sea",
+ "docs": [
+  {
+   "file": "MooUnit-1.sea.hqx/MooUnit-1/MooUnit.text",
+   "kind": "text",
+   "text": "// Text of project MooUnit written on 11/20/95 at 7:27 PM\n// Beginning of text file MooUnit.unit\n// Copyright ©1995 Apple Computer, Inc.  All rights reserved.\n\nDeclareUnit('|Moo:PIEDTS|, 1, 0, {\n\tonomatopoeia:\t0,\n\tsound:\t\t\t1,\n\tpicture:\t\t2,\n});\n// End of text file MooUnit.unit\n// Beginning of text file MooUnit.f\n// Copyright ©1995 Apple Computer, Inc.  All rights reserved.\n\n\nrefNum := OpenResFileX( Home & \"MooUnit.rsrc\");\n  DefConst('kMooSound, GetSound(\"moo\"));\n  DefConst('kMable, GetPICTAsBits(\"mable\", nil));\nCloseResFileX(refNum);\n\n\nDefineUnit('|Moo:PIEDTS|, {\n\tonomatopoeia:\t\"mooooo\",\n\tsound:\t\t\tkMooSound,\n\tpicture:\t\tkMable,\n});\n\n// SetPartFrameSlot('text, \"MooUnit\"); // give extra icon a better name\n\nInstallScript := func(partFrame, removeFrame)\n\tbegin\n\t\t// need this (for now) or we throw\n\tend;\n\nRemoveScript := func(removeFrame)\n\tbegin\n\t\t// need this (for now) or we throw\n\tend;\n// End of text file MooUnit.f",
+   "chars": 922
+  },
+  {
+   "file": "MooUnit-1.sea.hqx/MooUnit-1/MooUnit.f",
+   "kind": "source",
+   "text": "// Copyright ©1995 Apple Computer, Inc.  All rights reserved.\n\n\nOpenResFile( Home & \"MooUnit.rsrc\");\n\tDefConst('kMooSound, GetSound(\"moo\"));\n\tDefConst('kMable, GetPICTAsBits(\"mable\", nil));\nCloseResFile();\n\n\nDefineUnit('|Moo:PIEDTS|, {\n\tonomatopoeia:\t\"mooooo\",\n\tsound:\t\t\tkMooSound,\n\tpicture:\t\tkMable,\n});\n\n// SetPartFrameSlot('text, \"MooUnit\"); // give extra icon a better name\n\nInstallScript := func(partFrame, removeFrame)\n\tbegin\n\t\t// need this (for now) or we throw\n\tend;\n\nRemoveScript := func(removeFrame)\n\tbegin\n\t\t// need this (for now) or we throw\n\tend;",
+   "chars": 559
+  },
+  {
+   "file": "MooUnit-1.sea.hqx/MooUnit-1/MooUnit.unit",
+   "kind": "text",
+   "text": "// Copyright ©1995 Apple Computer, Inc.  All rights reserved.\n\nDeclareUnit('|Moo:PIEDTS|, 1, 0, {\n\tonomatopoeia:\t0,\n\tsound:\t\t\t1,\n\tpicture:\t\t2,\n});",
+   "shared": true,
+   "chars": 146
+  },
+  {
+   "file": "MooUnit-1.sea.hqx/MooUnit-1/MooUser.text",
+   "kind": "text",
+   "text": "// Text of project MooUser written on 11/20/95 at 7:27 PM\n// Beginning of text file MooUnit.unit\n// Copyright ©1995 Apple Computer, Inc.  All rights reserved.\n\nDeclareUnit('|Moo:PIEDTS|, 1, 0, {\n\tonomatopoeia:\t0,\n\tsound:\t\t\t1,\n\tpicture:\t\t2,\n});\n// End of text file MooUnit.unit\n// Beginning of text file MooUser.f\n// Copyright ©1995 Apple Computer, Inc.  All rights reserved.\n\nAliasUnit('Moo, '|Moo:PIEDTS|);\n\n\n// warn user that we can't work without MooUnit\n\nSetPartFrameSlot('RemovalApproval, func(unitName, major, minor)\n\tbegin\n\t\t\"This operation will also disable MooUser.\"\n\tend);\n\n\n// when MooUnit is gone, we close up shop\n\nSetPartFrameSlot('ImportDisabled, func(unitName, major, minor)\n\tbegin\n\t\tGetRoot().(kAppSymbol):Close();\n\tend);\n// End of text file MooUser.f\n// Beginning of file MooUser.layout\n\n// Before Script for \"_view000\"\n// Copyright ©1995 Apple Computer, Inc.  All rights reserved.\n\n\n_view000 :=\n    {title: \"Moo\",\n     viewBounds: {left: 0, top: 5, right: 200, bottom: 300},\n     viewFormat: 83951953,\n     viewJustify: 16,\n     ButtonToggleScript:\n       func(curTopView)\n       begin\n       \tif call kMissingImportsFunc with (ObjectPkgRef('foo)) then\n       \t\tbegin\n       \t\t\tself:Notify(kNotifyAlert, \"MooUser\", \"I can't operate without MooUnit.\");\n       \t\t\ttrue;\n       \t\tend;\n       end,\n     _proto: @157\n    };\n\n_view001 :=\n    {viewBounds: {left: 5, top: 20, right: -5, bottom: 260},\n     viewFlags: 513,\n     viewFormat: 336,\n     viewJustify: 54,\n     icon: nil,\n     viewClickScript:\n       func(unit)\n       begin\n       \tPlaySound(UR('Moo, 'sound));\n       \tnil;\n       end,\n     viewClass: 76\n    };\nAddStepForm(_view000, _view001);\n\n// After Script for \"_view001\"\nthisView := _view001;\nthisView.icon := UR('Moo, 'picture);\n\n\nconstant |layout_MooUser.layout| := _view000;\n// End of file MooUser.layout",
+   "shared": true,
+   "chars": 1835
+  },
+  {
+   "file": "MooUnit-1.sea.hqx/MooUnit-1/Unit Import:Export Docs",
+   "kind": "text",
+   "text": "Units\n\nNewton OS 2.0 provides the ability for packages to share informations by\nexporting or importing units. Units are similar to shared libraries in\nother systems.\n\nA unit provides a collection of NS objects (unit members). Units are\nidentified by a name, major version number, and minor version number.\nAny frame part can export or import zero or more units.\n\nA unit must be declared, using DeclareUnit, before it's used (imported\nor exported). See the docs on DeclareUnit below for details.\n\nTo export a unit, call DefineUnit and specify the NS objects that are\nexported.\n\nTo import from a unit, simply reference its members using UnitReference\n(or UR for short).\n\n\nUnit Usage Notes:\n\n- Units can also be used to share objects among parts within a single\npackage. This avoids the need to resort to global variables or similar\nundesireable techniques.\n\n- A part can export multiple units. To achieve some degree of privacy\nyou can partition your objects into private and public units. Privacy\nis achieved by not providing the declaration for a unit.\n\n- References to units are resolved dynamically whenever a package is\nactivated or deactivated. For example, a package can be loaded before\nthe package providing the units it imports is loaded. There will be no\nproblem as long as the provider is loaded prior to actually using the\nimported members.\n\nConversely, it's possible for the provider to be deactived while its\nunits are in us. The part frame methods, RemovalApproval and\nImportDisabled, provide a way to deal with this situation.\n\nRobust code should ensure the units it imports are available before\nattempting to use their members. It should also gracefully handle units\nbeing removed while in use. See the sample code \"MooUnit\" for a simple\nexample.\n\n===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== =====\n\nUnit Build-Time Functions:\n\nThese functions are available in NTK at build-time only.\n\n===== ===== =====\n\nDeclareUnit(unitName, majorVersion, minorVersion, memberIndexes)\n    unitName - symbol - name of the unit\n    majorVersion - integer - major version number of the unit\n    minorVersion - integer - minor version number of the unit\n    memberIndexes - frame - unit member name/index pairs (slot/value)\n    return value - unspecified\n\nA unit musted be declared by DeclareUnit before it's used (imported or\nexported). The declaration maps the member names to their indexes. A\ntypical declaration looks like:\n\n    DeclareUnit('|FastFourierTransforms:MathMagiks|, 1, 0, {\n        ProtoGraph:     0,\n        ProtoDataSet:   1,\n    });\n\nTypically, the declarations for a unit are provided in a file, such as\n\"FastFourierTransforms.unit\", that is added to an NTK project (a la .h\nfiles in C).\n\nWhen resolving imports, the name and major version specified by the\nimporter and exporter must match exactly. The minor version does not\nhave to match exactly. If there are units differing only in minor\nversion, the one with the largest minor version is used.\n\nTypically, the first version of a unit will have major version 1 and\nminor version 0. As bug fixes releases are made, the minor version is\nincremented. If a major (incompatible) change is made, then the major\nversion number is incremented.\n\nNote: When a unit is modified, the indexes of the existing members must\nremain the same. I.e. adding new members is safe as long as the indexes\nof the existing members don't change. If you change an member's index\nit will be incompatible with any existing clients (until they're\nrecompiled with the new declaration)\n\n===== ===== =====\n\nDefineUnit(unitName, members)\n    unitName - symbol - name of the unit\n    members - frame - unit member name/value pairs (slot/value)\n    return value - unspecified\n\nDefineUnit exports a unit and specifies the value of each member.\nImmediates and symbols are not allowed as member values. A typical\ndefinition looks like:\n\n    DefineUnit('|FastFourierTransforms:MathMagiks|, {\n        ProtoGraph:     GetLayout(\"foo.layout\"),\n        ProtoDataSet:   { ... },\n    });\n\nA unit must be declared before it's defined. The declaration used when\nexporting a unit with n members must contain n slots with indexes\n0..n-1. The definition must specify a value for EVERY declared member.\n\n===== ===== =====\n\nUnitReference(unitName, memberName)\n    or\nUR(unitName, memberName)\n    unitName - symbol - name of a unit\n    memberName - symbol - name of a member of unit\n    return value - a reference to the specified member\n\nTo use a unit member call UnitReference (UR for short) with the unit and\nmember name.\n\nThe unit name 'ROM can be used to refer to obects in the base ROM. E.g.\nUR('ROM, 'ProtoLabelInputLine).\n\nNote: references to objects in the base ROM are sometimes called \"magic\npointers\" and have traditionally been provided in NTK by constants like\nProtoLabelInputLine or ROM_SystemSoupName.\n\nIn Newton OS 2.0, there may also be packages in the ROM. These ROM\npackages may provide units. Their members are referenced just like any\nother unit, using UR, the unitName, and the memberName. This is the\nmechanism by which licensees can provide product specific\nfunctionality.\n\n===== ===== =====\n\nAliasUnit(alias, unitName)\n    alias - symbol - alternate name for unit\n    unitName - symbol - name of a unit\n    return value - unspecified\n\nAliasUnit provides a way to specify an alternate name for a unit. Since\nunit names must be unigue, they tend to be long and cumbersome. E.g.\nyou might use:\n\n    AliasUnit('FFT, '|FastFourierTransforms:MathMagiks|);\n\nso that you could write:\n\n    local data := UR('FFT, 'ProtoDataSet):New(points);\n\ninstead of:\n\n    local data := UR('|FastFourierTransforms:MathMagiks|, 'ProtoDataSet):New(points);\n\n===== ===== =====\n\nAliasUnitSubset(alias, unitName, memberNames)\n    alias - symbol - alternate name for unit\n    unitName - symbol - name of a unit\n    memberNames - array of symbols - list of unit member names\n    return value - unspecified\n\nAliasUnitSubset is similar to AliasUnit, except that it additionally\nspecifies a subset of the units members which can be used. This helps\nrestrict code to using only certain members of a unit.\n\n===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== =====\n\nUnit Part Frame Methods:\n\nThese methods can be (optionally) defined in a part frame to handle\nunits becoming unavailable.\n\n===== ===== =====\n\nRemovalApproval(unitName, majorVersion, minorVersion)\n    unitName - symbol - name of the unit\n    majorVersion - integer - major version number of the unit\n    minorVersion - integer - minor version number of the unit\n    return value - nil or string\n\nThis message is sent to a part frame when an imported unit is about to\nbe deactivated. It may a return a string to be shown to the user as a\nwarning about the consequences of deactivating the package in use. For\nexample:\n\n\"This operation will cause your connection to fooWorld to be dropped.\"\n\nNote: do not assume the user is removing the package. Other operations\nsuch as moving a package between stores also cause package\ndeactivation.\n\nThis message is only a warning. The user may decide to proceed and\nsuffer the consequences. If the user proceeds, the ImportDisabled\nmessage (see below) will be sent.\n\nIf the removing the unit is not a problem (e.g. your app is closed) then\nRemovalApproval can return nil and the user will not be bothered.\n\n===== ===== =====\n\nImportDisabled(unitName, majorVersion, minorVersion)\n    unitName - symbol - name of the unit\n    majorVersion - integer - major version number of the unit\n    minorVersion - integer - minor version number of the unit\n    return value - unspecified\n\nThis message is sent to a part frame after an imported unit has been\ndeactivated. The part should deal with the situation as gracefully as\npossible. E.g. Use alternative data or put up a Notify and/or close\nyour app.\n\n===== ===== ===== ===== ===== ===== ===== ===== ===== ===== ===== =====\n\nUnit Related Glue Functions:\n\nThese functions are available in the Newton 2.0 Platform file.\n\n===== ===== =====\n\nMissingImports(pkgRef)\n    return value - nil or an array of frames (see below)\n    glue name - kMissingImportsFunc\n\nMissingImports lists the units used by the specified package that are\nnot currently available. MissingImports returns either nil, indicating\nthere are no missing units, or an an array of frames of the form:\n\n    {\n         name: symbol  - name of unit desired\n        major: integer - major version number\n        minor: integer - minor version number\n\n        <other slots undocumented>\n    }\n\n===== ===== =====",
+   "shared": true,
+   "chars": 8552
+  },
+  {
+   "file": "MooUnit-1.sea.hqx/MooUnit-1/MooUser.f",
+   "kind": "source",
+   "text": "// Copyright ©1995 Apple Computer, Inc.  All rights reserved.\n\nAliasUnit('Moo, '|Moo:PIEDTS|);\n\n\n// warn user that we can't work without MooUnit\n\nSetPartFrameSlot('RemovalApproval, func(unitName, major, minor)\n\tbegin\n\t\t\"This operation will also disable MooUser.\"\n\tend);\n\n\n// when MooUnit is gone, we close up shop\n\nSetPartFrameSlot('ImportDisabled, func(unitName, major, minor)\n\tbegin\n\t\tGetRoot().(kAppSymbol):Close();\n\tend);",
+   "shared": true,
+   "chars": 425
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "MooUnit-1.sea.hqx",
+   "size": 142903,
+   "role": "archive",
+   "download": "unna/apple/development/Examples/SampleCodeMac/MooUnit-1.sea.hqx"
+  },
+  {
+   "file": "MooUnit-1.sea.hqx/MooUnit-1/MooUser.f",
+   "size": 428,
+   "role": "document",
+   "kind": "source"
+  },
+  {
+   "file": "MooUnit-1.sea.hqx/MooUnit-1/MooUnit",
+   "size": 822,
+   "role": "other"
+  },
+  {
+   "file": "MooUnit-1.sea.hqx/MooUnit-1/MooUnit.text",
+   "size": 927,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "MooUnit-1.sea.hqx/MooUnit-1/MooUnit.rsrc",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "MooUnit-1.sea.hqx/MooUnit-1/Unit Import:Export Docs",
+   "size": 8582,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "MooUnit-1.sea.hqx/MooUnit-1/MooUser",
+   "size": 658,
+   "role": "other"
+  },
+  {
+   "file": "MooUnit-1.sea.hqx/MooUnit-1/MooUser.pkg",
+   "size": 5644,
+   "role": "package",
+   "download": "unpacked/0ce922767c5b/MooUser.pkg"
+  },
+  {
+   "file": "MooUnit-1.sea.hqx/MooUnit-1/MooUser.text",
+   "size": 1843,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "MooUnit-1.sea.hqx/MooUnit-1/MooUnit.pkg",
+   "size": 45836,
+   "role": "package",
+   "download": "unpacked/8b1fc8434f8a/MooUnit.pkg"
+  },
+  {
+   "file": "MooUnit-1.sea.hqx/MooUnit-1/MooUser.layout",
+   "size": 1416,
+   "role": "other"
+  },
+  {
+   "file": "MooUnit-1.sea.hqx/MooUnit-1/MooUnit.f",
+   "size": 560,
+   "role": "document",
+   "kind": "source"
+  },
+  {
+   "file": "MooUnit-1.sea.hqx/MooUnit-1/README.MooUnit",
+   "size": 1725,
+   "role": "other"
+  },
+  {
+   "file": "MooUnit-1.sea.hqx/MooUnit-1/MooUnit.unit",
+   "size": 147,
+   "role": "document",
+   "kind": "text"
+  }
+ ],
+ "notPackages": []
+}

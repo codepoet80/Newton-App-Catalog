@@ -1,0 +1,109 @@
+{
+ "id": "internet-email-enroute1-43",
+ "docs": [
+  {
+   "file": "notes143.txt",
+   "kind": "text",
+   "text": "EnRoute i-net 1.4.3a02\n======================\n\nInstalling the i-net 1.4.3a02 release\n-------------------------------------\n\n1) Delete the existing \"EnRoute Internet\" package from extensions.\n\n2) Delete the existing \"EnRoute Core\" package from extensions.\n\n3) Delete the \"EnRoute POP List\" soup from storage.\n\n4) Reset the Newton. (recommended)\n\n5) Download the new \"EnRoute Core 1.4.3a02\" to the internal store\n\n6) Set your store to an external card (if you'd like)\n\n7) Download the new \"EnRoute Internet 1.4.3a02\"\n\n8) Download the \"Message Headers\" preference plugin.\n\n9) Delete the existing \"POP List Manager\" package from extensions.\n\n10) Download the new \"POP List Manager\"\n\nThe other 1.4.2 plugins work with this version so you can use as many of\nthem as you are accustomed to. They are provided with this release in the\n\"Plugins\" folder in case you don't have access to them already.\n\nTIP: If you don't use filtering regularly, you can turn off the Size Filter\nand/or Rules Filter preferences and remove the filter packages from the\nextensions drawer to conserve your storage space if it is at a premium. The\nText Encoding and Signature preference extensions do not have to be\ninstalled either once you have decided on a suitable setting. These two\nsimply provide a user interface to allow you to set their preference.\n\n\nNew Features/Changes/Enhancements\n---------------------------------\n\n1) The Copy to Works tag action extension which was available as a seperate\nmodule for the i-net transport has been integrated into the Core to make it\navailable to both i-net and cc:Mail.\n\n2) A new Erase Text tag action has been added to the out box view so that\nmessages with extremely large amounts of text can be easily cleared. This is\noften important when mailing large Works documents directly to other Newton\nusers to reduce the size of the message being transmitted.\n\n3) Added support for the \"Reply-To:\" field in received messages.\n\nThe message info view now displays both the From address and the Reply\naddress.\n\nIf a received message has both a \"From\" address and a \"Reply-To\" address,\nthe following tag actions are available:\n\n  Reply           - addresses the message to the \"Reply-To\" address\n  Reply to Sender - addresses the message to the \"From\" address\n  Reply to All    - addresses the message to all parsed addresses\n\n4) Modified the Copy to Notes and Copy to Works tag actions so that they\nwill now copy the message headers with the text if the message view has the\nheaders visible (triangle toggled down). See the 1.4.2a01 notes below for\nmore information about the new Message Headers preference settings.\n\n5) Expanded the message viewer to provide support for messages with more\nthan 32K of text. There is now a 680K limit on the maximum size of text\ncontained in a received message instead of the previous 32K.\n\nA new \"Part\" button with a popup listing \"1 of 6\", \"2 of 6\", etc. now\nappears at the lower left of the message view if the text is larger than 8K.\nFor now, the choice was made to split the message at 8K boundaries to\nprovide the best scroll performance inside the view.\n\n6) Added support for the MIME content type \"multipart/digest\" to allow\nreception of newsgroup digest messages. Now that the text length issues have\nbeen resolved, these messages can now be viewed more easily in the in box.\n\n7) Added support for the MIME content type \"message/rfc822\" to allow\nreception of messages which aren't forwarded inline but are actualy\nmultipart components.\n\n8) Added a new \"0 items\" selection to the \"Download the first\" picker in the\nmain preferences view. This is for users who wish to fill the POP list\nwithout loading any messages and then rely on manual selection of messages\nfrom the POP List Manager to manage their mail. Using this feature instead\nof filters which skip all messages is actually much faster.\n\n9) Added support for viewing and listening to \"Sound Recording\" messages in\nthe in and out boxes. With 1.4.2, you see blank messages when sending or\nreceiving Recording notes. To work around the bug that prompted Apple to\nremove this feature, recording has been disabled in the viewer while the\nitem is in the ioBox.\n\n\nBug Fixes\n---------\n\n1) Fixed a bug in the \"Reply To All\" code so that it can remove duplicate\nemail addresses which could appear when some received messages contained\nduplicate addresses.\n\n2) Fixed an exception handler in message parsing which was incorrectly\nreporting that an array index was invalid if something prevented a message\nfrom being completely received.\n\n3) Resolved a bug in POP List indexing which was occurring when the POP\nusername and POP host both contained a domain.\n\n4) Scheduled connections will now activate to perform both transmit and\nreceive sessions without setting the \"After sending\" preference to \"Receive\nmail\".\n\n5) Limited the number of addresses parsed from the \"TO:\" and \"CC:\" fields of\nreceived messages to 32 each in an attempt to prevent spam emails from\nslowing down header parsing.\n\n\nEnRoute i-net 1.4.3a01\n======================\n\nThe alpha 1.4.3 build addresses some of the problems people encountered\nswitching from 1.4.1 to 1.4.2 as well as providing some new features such as\nlive message view scrolling.\n\n\nThe mail viewer in the ioBox is the only visible UI change. It now has a\nlive scroller and can display message headers.\n\nScanning the POP server for messages to receive is faster (again). I keep\nfinding more ways to optimize this as it seem to be the main bottleneck as\nfar as session speed is concerned.\n\nOne of the other changes I made related to a problem where a message had a\nheader which was far too large to be loaded by the endpoint and would freeze\nthe unit during retreival of the header. This is one that I'd classify as a\nbug fix rather than a feature change. The header in question had about 2000\nlines of \"TO:...\" and was generated by a junk mailer originating at\nCompuserve. EnRoute can now gracefully handle this condition although the\nmessage will have to appear as if it had only one \"TO:\" address!\n\nMessage Headers Preference\n--------------------------\nA new Message Headers preference view is available which allows you to\ncustomize the way that reception of messages is handled.\n\n1) Storage of internet headers withing inbox messages may be turned on. When\nthe headers are available, the inbox viewer has a triangle toggle to make\nthe headers visible.\n\n2) There is now an option to turn off storing all headers in the POP soup\nwhich you'll see in the new preference \"Message Headers\". This can reduce\nthe amount of store required when getting a large list of messages. When you\nselect \"Discard headers\" the receive session reverts to the older i-net\n1.4.1 method which actually works better with certain POP servers. This\nmeans that each time the POP server is checked a \"TOP\" command will have to\nbe issued to load the message headers even though the message was checked\nduring an earlier session.\n\n3) Partial scanning of the POP server's list is now available from the\n\"Scan\" picker. If you have a large number of messages that you keep on your\nserver it's advisable to use the new Message Headers preference settings to\nlimit the portion of the POP server's list which is scanned. Personally, I\nnow set mine to retrieve only the most recent 20 messages when I'm able to\ndo bulk archiving and management using my desktop machine.\n\n4) Selecting \"Discard out of range POP List\" will increase the speed of the\nUIDL parsing when long lists of messages are left on the POP server. BUT,\nthis will make it difficult to use the POP List Manager if you are\nalternating between the \"only the most recent\" and \"only the oldest\" Scan\nsetting or if the number of message on your server changes rapidly. Messages\nmarked for Read or Delete may no longer be in the list of \"most recent\"\nmessages and will not be touched.\n\n\nHave fun,\n\nLes",
+   "chars": 7862
+  },
+  {
+   "file": "Enroute_User's_Guide.pdf",
+   "kind": "pdf",
+   "text": "",
+   "download": "unna/internet/email/Enroute1.43/Enroute_User's_Guide.pdf",
+   "chars": 128424,
+   "preview": "Now connect to your Internet Service Provider and ...\nCreate, Send and Retrieve messages from the Internet\n\nMP 2100\nBundle\nVer sion !\n\nEn Route\n\nTM\n\nCONNECTING YOUR NEWTON DEVICE TO E-MAIL\n\n\nEnRoute\n\nTM\n\nCONNECTING YOUR NEWTON DEVICE TO E-MAIL\n\nFOR\n\nPOP/SMTP INTERNET MAIL\n\n1\n\n\n© 1996,1997 Netstrategy Software, Inc.\nAll Rights Reserved\n140 Adelaide Street East\nToronto, Ontario\nCanada, M5C 1K9\n(416) 369 1996 telephone\n(416) 361 0451 fax\ne-mail: sales@netstrat.com\nwww: http://www.netstrat.com\nManual Version 2.1\nEnRoute i-net Programming: Les R. Titze\nProject Management: Robert Campos\nGraphic Desi"
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Core.pkg",
+   "size": 175236,
+   "role": "package",
+   "download": "unna/internet/email/Enroute1.43/Core.pkg"
+  },
+  {
+   "file": "EnRoute.pkg",
+   "size": 146324,
+   "role": "package",
+   "download": "unna/internet/email/Enroute1.43/EnRoute.pkg"
+  },
+  {
+   "file": "Enroute_User's_Guide.pdf",
+   "size": 296810,
+   "download": "unna/internet/email/Enroute1.43/Enroute_User's_Guide.pdf",
+   "role": "document",
+   "kind": "pdf"
+  },
+  {
+   "file": "Hdrprf.pkg",
+   "size": 11788,
+   "role": "package",
+   "download": "unna/internet/email/Enroute1.43/Hdrprf.pkg"
+  },
+  {
+   "file": "Msfilt.pkg",
+   "size": 10300,
+   "role": "package",
+   "download": "unna/internet/email/Enroute1.43/Msfilt.pkg"
+  },
+  {
+   "file": "Poplst.pkg",
+   "size": 21892,
+   "role": "package",
+   "download": "unna/internet/email/Enroute1.43/Poplst.pkg"
+  },
+  {
+   "file": "PutAway.pkg",
+   "size": 7428,
+   "role": "package",
+   "download": "unna/internet/email/Enroute1.43/PutAway.pkg"
+  },
+  {
+   "file": "Redit.pkg",
+   "size": 82328,
+   "role": "package",
+   "download": "unna/internet/email/Enroute1.43/Redit.pkg"
+  },
+  {
+   "file": "Rfilt.pkg",
+   "size": 18808,
+   "role": "package",
+   "download": "unna/internet/email/Enroute1.43/Rfilt.pkg"
+  },
+  {
+   "file": "Rsurl.pkg",
+   "size": 7260,
+   "role": "package",
+   "download": "unna/internet/email/Enroute1.43/Rsurl.pkg"
+  },
+  {
+   "file": "messig.pkg",
+   "size": 32844,
+   "role": "package",
+   "download": "unna/internet/email/Enroute1.43/messig.pkg"
+  },
+  {
+   "file": "mltpop.pkg",
+   "size": 46196,
+   "role": "package",
+   "download": "unna/internet/email/Enroute1.43/mltpop.pkg"
+  },
+  {
+   "file": "notes143.txt",
+   "size": 7864,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/internet/email/Enroute1.43/notes143.txt"
+  },
+  {
+   "file": "txtenc.pkg",
+   "size": 7828,
+   "role": "package",
+   "download": "unna/internet/email/Enroute1.43/txtenc.pkg"
+  }
+ ],
+ "notPackages": []
+}

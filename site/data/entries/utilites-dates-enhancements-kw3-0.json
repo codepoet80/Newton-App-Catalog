@@ -1,0 +1,41 @@
+{
+ "id": "utilites-dates-enhancements-kw3-0",
+ "docs": [
+  {
+   "file": "Comments about KW 3.0",
+   "kind": "text",
+   "text": "KW 3.0 - KW is a little hack to see the the number of the week in Dates. KW.PKG is an Auto-Part which means you can't see an icon of it in the extras drawer but you'll see it in Dates at the upper left position.",
+   "chars": 211
+  },
+  {
+   "file": "ReadMe.txt",
+   "kind": "text",
+   "text": "KW.PKG, Version 3.0\n\nKW ist ein kleiner Hack, damit man die Kalenderwoche in Termine des\nNewton sehen kann.\nKW.PKG ist ein sogenannter Auto-Part, das heisst, man sieht kein Icon im\nExtras, sondern es wird oben links im Kalender die Kalenderwoche\nangezeigt.\n\n> KW is a little hack to see the the number of the week in Dates.\n> KW.PKG is an Auto-Part which means you can't see an icon of it in the\n> extras drawer but you'll see it in Dates at the upper left\n> position.\n\nKW muss nicht unbedingt in den internen Speicher des Newton\ngeladen werden. Laed man es allerdings auf die Karte, so darf Termine\nnicht geoeffnet sein, wenn man versucht, die Karte zu entfernen.\nKW braucht ca 5k Ram und 0,6k Heap, ist also ziemlich klein.\n\n> You don't need to load KW into the internal ram - but anyway it's the\n> better solution, because the newton does not allow to remove the card\n> if KW is on it and Dates is open. KW needs only 5 kB RAM and 0.5 kB\n> Heap, so it's a very lean application.\n\nKW laeuft auch auf Newton OS 2.0! Wenn man KW von einem Newton mit OS\n2.0 entfernen will, sollte man darauf achten, dass Termine nicht als\n\"Backdrop\" markiert ist, da es sonst eine Fehlermeldung gibt.\n\n> KW also runs on the Newton OS 2.0! If you want to remove KW from\n> Newton running the 2.0 OS be sure \"Dates\" is not marked as the\n> \"Backdrop Application\". In that case you will get an error message.\n\nUebrigens:\nIm NOS 2.0 gibt es unter Tabellen (Formulas) auch eine\nMoeglichkeit Kalenderwochen zu berechnen. Leider ist diese Berechnung\nfalsch, da einige Definitionen fuer Kalenderwochen nicht beruecksichtigt\nwurden! Die Berechnung der Kalenderwoche in KW ist hingegen korrekt.\nSollte es also Abweichungen geben, so stimmt mein Programm!\nEin Beispiel ist das Jahr 1998:\nDie Kalenderwoche beginnt bei amerikanischen Settings (die deutschen\nSettings gibt es erst mit dem deutschen NOS 2.0) mit dem Sonntag. Der\n01.01.1998 ist ein Donnerstag, damit ist der groesste Teil der Woche\n(4 Tage: s,m,d,m) im Jahr 1997. Der 01.01.1998 ist also in der 53. KW!\nBeginnt die Woche dagegen mit dem Montag, wie in Deutschland, ist der\n01.01.1998 in der 1. KW.\nEin kleiner Bug im neuen NOS 2.0!\n\n> By the way: The formulars in OS 2.0 also give you the possibilility to\n> calculate the number of the week - but beware the calculation is a\n> little bit buggy...\n\nKW ist Shareware!\nKosten: 10,- DM oder der Gegenwert in anderer Waehrung.\nBezahlung bitte per Post (Geldschein) an\nRalph Kaiser\nVorsterhauser Weg 38\nD-59067 Hamm/Germany\n\noder durch Ueberweisung auf das\nKonto 206116469 der Postbank Dortmund (BLZ 44010046).\nVergesst bitte nicht, Eure EMail-Adresse anzugeben und KW30!\n\n> Please pay me a ShareWare fee:\n\n> $10 to the accaount of Ralph Kaiser\n> Account number: 206116469\n> Postbank Dortmund > Routing code: 44010046)\n> or send cash to\n> Ralph Kaiser\n> Vorsterhauser Weg 38\n> D-59067 Hamm / Germany\n> Don't forget to leave your email and \"KW30\" in the subject line on\n> your transfer formular!\n\n\nWie auch immer, haltet Euch mit Kritik und Anregungen nicht zurueck:\n> Anyway, don't hesitate to send me an email:\n\nkalli@bistro.westfalen.de",
+   "chars": 3116
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Comments about KW 3.0",
+   "size": 212,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/dates_enhancements/KW3.0/Comments about KW 3.0"
+  },
+  {
+   "file": "KW.pkg",
+   "size": 5716,
+   "role": "package",
+   "download": "unna/utilites/dates_enhancements/KW3.0/KW.pkg"
+  },
+  {
+   "file": "ReadMe.txt",
+   "size": 3135,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/dates_enhancements/KW3.0/ReadMe.txt"
+  }
+ ],
+ "notPackages": []
+}

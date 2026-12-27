@@ -1,0 +1,41 @@
+{
+ "id": "utilites-clip11",
+ "docs": [
+  {
+   "file": "README.txt",
+   "kind": "text",
+   "text": "Clip v1.1 READ ME FILEINTRODUCTION\n\nClip v1.1 is a US$20 ShareWare program. It allows you to copy selected text (from any application) into Clip's database or copy it to any Folder in the NotePad.\nText in Clip's database can be Pasted . If there is hilited text, you can Paste the entry BEFORE the selection, BEHIND the selection, or you can REPLACE the selection. If no text is hilited but there is a insertion point, the text will be inserted.\nEXPLAINED\n\nClip v1.1 is a floating application. It has 2 fixed sizes.\n• Small window.\nThe small window has 4 buttons.1. the \"ADD\" button adds the selected text to Clip's database.2. the \"NOTE...\" button shows a popup menu with a list of all folders on your Newton. Tap on the desired Folder Name to copy the selected text to the NotePad in that Folder.\nRemark: if no text is selected, both ADD and NOTE will tell you so.3. SIZE button: will resize the application to the Big window size.4. CLOSE button to close the application.\nThe application name CLIP™ is an area you can use to drag the window around with.\n• Big window\nThe Big window has got the buttons ADD, NOTE... and CLOSE as in the small window.\nThe big window allows you to see the database entries and browse through them.\nAdditionally there are the following buttons:1. SIZE button: to resize the application to the small window.2. DELETE: to delete the selected entry in the database. If you delete the last entry, Clip will make a new one with the Clip Welcome message.3. NEW:  to create an empty database entry.4. PASTE: Text in Clip's database can be Pasted . If there is hilited text, you can Paste the entry BEFORE the selection, BEHIND the selection, or you can REPLACE the selection. If no text is hilited but there is a insertion point, the text will be inserted. If there is no insertion point and no hilited text Clip will tell you so.5. \"I\" - button: the \"I\" or info button will open a window telling you how to register for Clip. It also has got the Registration Number. Clicking on the text field of the Registration Number will open a keyboard to let you fill in the number. (See also the Register.txt file)6.  SELECT ALL: to HILITE the text in the database entry.  example: you have an entry with the text \"call bob\". You tap SELECT ALL to hilite the text. You tap assist to execute the text.\n• Browsing through the database\nIf the database has got more then one entry, a slider is shown.\nLeft and right from the slider there are UP and DOWN arrows to go back and forwards through the database entries. You can also use the diamond of the slider.\n• Change the text in a database entry\nTap on the text field of the database entry. this will toggle the alpha-numerical keyboard, putting the insertion point in the database entry. You can enter text with the keyboard or with an utilitiy like Graffiti.\nTIP: Tap SELECT ALL; tap on the text field of the database entries; tap Delete (on the keyboard) to delete  the entry contents.\n• Finding entries\nClip support the FIND ALL function off the Newton. To find an entry, tap Find on the Newton Bar; type in the name of the text to find;\nClip will resize to (if necessary) to the Big Window size to show the Found entry.\n• Exporting database entries to NotePad\nTo copy a database entry to a new Note do:\nTap SELECT ALL; tap on NOTE... to copy the entry to the desired NotePad Folder.\nSOUPS AND APPLICATION\n\nClip v1.1 has the following soups:- ClipSoup:\nJADG on internal: holds the database- ClipSoup:\nJADG on card : holds the database- Clip\nPrefs:\nJADG on internal: holds the preferences\nClip v1.1 (Clipboard:\nJADG) takes ± 30K of space on your card or internal memory.\nHISTORY\n\n• v1.1 Put on CompuServe on 12 juli 1995Put on Internet ftp-site <newton.uiowa.edu> directory <submissions> on 12 juli 1995Added function:- improved Paste. If there is hilited text, you can Paste the entry BEFORE the selection, BEHIND the selection, or you can REPLACE the selection. If no text is hilited but there is a insertion point, the text will be inserted.- Create new (empty) entries- Changing entries with keyboard- Select All- Find entries with Newton Find function• v1.0 Put on CompuServe on 7 juli 1995Put on Internet ftp-site <newton.uiowa.edu> directory <submissions> on 7 juli 1995Put on Internet ftp.amug.org on 7 juli 1995- first releaseCONTACT\n\nGeert JadoulReuzenpoort 1A2140 BorgerhoutBelgium - EUROPECIS: 76271,2121@CompuServe.comDISCLAIMER\n\nClip along with this ReadMe file and the Register file may be put on other bulletin boards as long as they stay together. It is copyrighted! This program may not be sold or included with any other software collection (CD ROMs, etc) without my written permission.  Do not alter the copyright notices or any other portion of this program. I claim no responsibility to damage induced by this package to your system. The user will be using it AT THEIR OWN RISK.",
+   "chars": 4867
+  },
+  {
+   "file": "REGISTER.txt",
+   "kind": "text",
+   "text": "CLIP™ v1.1 REGISTER FORMIf you like the program and wish to own a license to use it, please send me this Clip Registration form and your payment of US$20 (cheque or cash) to:Geert JadoulReuzenpoort 1A2140 BorgerhoutBelgium - EUROPEI'll send you a letter with your Registration code (based on your name) as soon as I receive this letter from you. If you have an e-mail address I'll send you the information by e-mail as well.You will NOT receive a floppy with a copy of Clip on it. Clip only needs the right registration code to allow you to use it longer then the one week trial periode.Your Name\n\n(your name as in the Preference-Personal area of your Newton, be sure to make a difference between Caps and non-Caps, and include all spaces)Company Name\n\nAddress\n\nCity\n\nState\n\n\nZip\n\n  Country\n\nYour computer type:  [ ] Mac\n[ ] Windowse-mail Address\n\nPhone Number\n\nSignature:\n\n\nDate:",
+   "chars": 880
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Clipboard.pkg",
+   "size": 29976,
+   "role": "package",
+   "download": "unna/utilites/Clip11/Clipboard.pkg"
+  },
+  {
+   "file": "README.txt",
+   "size": 5027,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/Clip11/README.txt"
+  },
+  {
+   "file": "REGISTER.txt",
+   "size": 1178,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/Clip11/REGISTER.txt"
+  }
+ ],
+ "notPackages": []
+}

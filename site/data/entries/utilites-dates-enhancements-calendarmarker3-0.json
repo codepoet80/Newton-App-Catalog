@@ -1,0 +1,28 @@
+{
+ "id": "utilites-dates-enhancements-calendarmarker3-0",
+ "docs": [
+  {
+   "file": "ReadMe.txt",
+   "kind": "text",
+   "text": "Calendar Marker Version 3.00, Apr 4th, 1996\nA utility for the Newton Dates Application\n\nNOTE!!! ==> $10 Shareware <== NOTE!! New In Version 3.00:*** The Newton 2.0 Specific version\n\n Install internally or on card* Single small version includes preferences   (via [i] button in Dates)* Faster, smaller, better with Newton 2.0 -   works in rotated mode as well. Preferences can  only be changed in non-rotated orientation.Do you ever wish you could tell when you have meetings andanniversaries (day notes), just by glancing at the smallcalendar displayed in the upper right corner of the Datesdisplay? You know, just like those $50 pocket organizers thatput boxes around anniversary dates, and little marks at thetop or bottom of a day with a meeting in the morning orafternoon?Calendar Marker does just that! Every time you open the Datesapplication, it swiftly checks for any and all day notes andmeetings in the current month. It updates the display whenyou change (move, delete) or make a new appointment.  It then draws a box around (or a line under ) any day with aday note, and places a small line to the left of any day witha meeting. A line is drawn near the top of a day with one ormore morning meetings, while a line is drawn near the bottomfor one or more afternoon meetings.You can now see just how over-committed you are in a month!What about Week numbers?Calendar Marker displays those to the left of the month. Itcounts the first week in a year with more than 3 days as week1. If the first week in a year has 3 or fewer days in it, itis numbered the same a the last week of the previous year. Ifthe last week in a year has fewer than 4 days in it, it isnumbered 1. Those are the rules.\n\n About the package:Calendar Marker (CalMkrSm.pkg) is an AutoPart, so it installsinto the Extensions folder of your Extras drawer. The package is 17kb installed, and uses almost no Heap at all (meaning youwon't get \"out of memory\" messages because of it!). It's alsovery inexpensive!You access Calendar Marker Preferences by tapping the [i]button in the Dates application. Choose Calendar Marker Prefs...* Show Week Numbers: If checked, week numbers are displayed* Show Meetings: Master on/off switch to show repeating and\tnon-repeating meetings\t* Non-Repeating: Enable/Display non-repeating meetings\t* Repeating: Enable/Display repeating meetings (slower)* Show Day Notes: Master on/off switch to show repeating and\tnon-repeating Day Notes\t* Non-Repeating: Enable/Display non-repeating Day Notes\t* Repeating: Enable/Display repeating Day Notes (slower) \t* Draw Box: If checked, a box is drawn for Day\t\tNotes, otherwise the date is underlined Note: Calendar Marker respects your settings for the first day of the week, but you'll have to close and re-open Dates if you change this Dates preference setting.\n\n Installing Calendar Marker:If you currently have an old version of CM installed, removeit before installing this version.Use your favorite package installer to install eitherCalMkrSm.pkg, and CMPrefs.pkg on your Newton. It will workwhen installed on a card.Calendar Marker will work with other calendar packages (suchas Action Names & Agenda) if you install it AFTER thosepackages.If you delete AN&A, you should reset your Newton so CM canstart working again. If you have AN&A installed on a card, put CM on the card AFTER AN&A. This is a limitation of the Newton operating system and an inherent danger in patching existing applications.\n\n Paying for Calendar Marker:Send a check in US funds for $10 to:John Schettino 97 Jewett Street Pepperell, MA 01463Comments, questions, feature requests, etc.: email js12@gte.com\n\nVisit my homepage for the latest info on Calendar Marker,and my other projects! http://members.aol.com/pdcjohns/",
+   "chars": 3741
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "CalMkr30.pkg",
+   "size": 17816,
+   "role": "package",
+   "download": "unna/utilites/dates_enhancements/CalendarMarker3.0/CalMkr30.pkg"
+  },
+  {
+   "file": "ReadMe.txt",
+   "size": 3997,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/dates_enhancements/CalendarMarker3.0/ReadMe.txt"
+  }
+ ],
+ "notPackages": []
+}

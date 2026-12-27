@@ -1,0 +1,28 @@
+{
+ "id": "applications-ringer",
+ "docs": [
+  {
+   "file": "readme.txt",
+   "kind": "text",
+   "text": "This program turns your newton into an expensive and customizable\ntelephone ringer.  In case you didn't know what to do with that old MP120.\n:-)\n\n   It connects to the telephone line using a PCMCIA card and detects when\nyou are receiving a call.  It will signal this call with different actions:\n\n    - Backlight will flash on and off .\n    - It will play any system sound you have installed, they can be simple\nOS beeps,  your favorite StarWars sound and even MP3 sound icons built with\nthe different utilities available.  The volume will be the same as the\nalarms volume in your preferences.\n    - It will open a big flashing picture.\n\n    Usually, you'll want to connect it in parallel with a regular phone,\nusing a phone line doubler.\n\n\nLet me know if you have any problem with it or if you have an idea to\nimprove it (easily).   If you think your modem supports caller ID, please,\nlet me know and maybe we can put this function on the newton.\nTested with a MP2000 and three different PCMCIA cards.\n\nEnjoy!\n\n20/mar/2003\nDaniel Padilla\ndproldan@telefonica.net",
+   "chars": 1062
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "readme.txt",
+   "size": 1065,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/Ringer/readme.txt"
+  },
+  {
+   "file": "ringer.pkg",
+   "size": 56556,
+   "role": "package",
+   "download": "unna/applications/Ringer/ringer.pkg"
+  }
+ ],
+ "notPackages": []
+}

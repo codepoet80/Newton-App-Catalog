@@ -1,0 +1,28 @@
+{
+ "id": "games-dd-dice1-2",
+ "docs": [
+  {
+   "file": "dd_dice_readme.txt",
+   "kind": "text",
+   "text": "Newton DD Dice V-1.2 (c) 1997-99 by SDH EngSoftwritten by: Shane D. HillCost:\n\nDD Dice is free. If you like it send me an EMAIL to\nShane.Hill@dsto.defence.gov.auIntroduction:\n\nDD Dice is a Newton 2.x package that visually allows the rolling of sixdifferent dice. The package is aimed at people who play roll playinggames. DD Dice is FREEWARE and can be distributed freely but must notbe modified unless approval has been granted by the author.Where to get it:\n\nhttp://members.tripod.com/SDHEngSoft/dd_dice-1.2.ziphttp://www.amug.org/amug/sigs/newton/  (Just do a search for \"dice\").Installation:\n\nYou need to install the DD_Dice.pkg file onto the Newton using theNewton Backup Utility or the like.History/Changes:\n\nV-1.2 (27/07/98):\na> Dice type and modifiers are saved.\nb> Added check box to:\n1> Prevent multiplier input line from clearing.\t2> Turn off delete animation effects for quick clearing\nand new player rolling.\nc> Moved button and control displays.V-1.0 (13/06/97): DD Dice was originally written using Apples WindowsNTK 1.6 beta. I even had a sound package extension that would play StarWars sound dialogue for different die roll results. I never bought thepublic release of NTK for Windows, so this version can't bedistributed. Not that you would be keen to download a 512Kb soundextension when the base package is only 12Kb.This version of DD Dice was written using Steve Weyer's Newton DevelopmentEnvironment for the Newton.DD Dice View Description:\n\nDD Dice presents six configurable dice. For each die view, thefollowing can be done:\na> To roll a die, just tap on the centre of the die button. The\nresult will appear above the die button in a large font.\nb> To change to base value of a die, tap the diamond in the top\nright corner of the die button. A popup will appear from which can be\nselected dice of value 4, 6, 8, 10, 12, 20, 50, 100 or Custom.\nNote that for the custom die to work, a die value must be\nentered into the die modifier input line.\nc> Die rolls may be added by tapping the + button in the top right\nof the die button. The number of dice rolled will appear in the\nlower left corner of the die button.\nd> A roll modifier may be added to the final roll by entering a\nvalue into the modifier input line directly below a die button.\nDouble tapping on the die modifier will make a numerical keypad\nappear. The aim of the modifier is to be able to roll a value\nsuch as 1d6+5. A roll playing game player will know what this is.\ne> To quickly roll n-times a die, enter the multiplier value into\nthe input line on the far right of the view. The tap the die\nbutton to be rolled. The die will be rolled n times and the\nmodifier added for each roll if required. Therefore it is\npossible to roll say 12x(1d6+5).\nUnless the check box under the multiplier input lineis checked,\nthe multiplier will be cleared after each roll.\nf> To clear an individual die modifier, tap the C button in the\nlower right corner of the die button.\ng> To clear all the dice, tap the C button to the right of the last\ndie roller.\nh> To roll the stats for a roll playing game character, tap the N\nbutton to the right of the clear button. The resultant six values\nare calculated from the best three out of four 4d6 dice rolls.\ni> The application can be minimised by tapping the circular button\nin the top left of the application view. The view can be\nrestored by tapping circular button in the center of the\nminimised view.\nj> To find out who I am, tap the I (info) button to the right of\nthe application view.\nk> The check box does the following:\ta> Prevents the multiplier input line from being cleared.\tb> Turns off trash can animation effects to allow quick clearing and\nnew player rolling.\nMiscellaneous:\n\nDD Dice support view rotation. DD Dice will also remembers where youlast left it on the screen the next time it starts. That is if you haveever tried to drag it to a new location. DD Dice will also remember thedice type and modifiers.Comments and Bug Reports:\n\nPlease send any bug reports, suggestions or comments to:\nShane D. Hill\nAirframes and Engines Division,\n506 Lorimer St,\nFishermens Bend, Victoria 3207, AUSTRALIA.\nEmail:  Shane.Hill@dsto.defence.gov.au\nWeb:\nhttp://members.tripod.com/SDHEngSoft\nFAX:\n+61 3 9626 7072\nVoice:  +61 3 9626 7454",
+   "chars": 4256
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "dd_dice-1.2.pkg",
+   "size": 13872,
+   "role": "package",
+   "download": "unna/games/DD_Dice1.2/dd_dice-1.2.pkg"
+  },
+  {
+   "file": "dd_dice_readme.txt",
+   "size": 4622,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/games/DD_Dice1.2/dd_dice_readme.txt"
+  }
+ ],
+ "notPackages": []
+}

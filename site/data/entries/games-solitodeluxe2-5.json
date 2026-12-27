@@ -1,0 +1,82 @@
+{
+ "id": "games-solitodeluxe2-5",
+ "docs": [
+  {
+   "file": "ReadMe.txt",
+   "kind": "text",
+   "text": "SolitoDX 2.5 beta\n\nThis is a beta copy of the next version of Solito Deluxe. We have tested it tothe best of our ability, but some bugs may, and probably do, exist. If you haveany problems please send email to info@tactile.com. In the email include:\tError message including number\tSteps to reproduce\tWhat Games and Decks you have installed.History of changes\nChanges in 2.5\n* Aces, Canfield, and Pyramid are separate Extensions\n* Larger, grayscale deck option\n* Collapsing the app now adds Solito to the Notify Menu (flashing\nstar at top of screen)\n* Many, many behind the scenes changes making it easier (hopefully)\nto add games in the future\nChanges in 2.1\n* Numerous changes to enable Solito Deluxe to run on the\nMessagePad 2000 and eMate 300.\n* Separated the Extra Decks into individual packages\n* Added button to the Preferences to erase the Stats.\n* Added a Deletion Script to offer to remove the preferences\nChanges in 2.02\n* Changed name from Solo Deluxe to Solito Deluxe because of\ncopyright issues.\nChanges in 2.01\n* Fixed a big problem which caused the aces in Aces to have the\nwrong value, making the game impossible to win after playing\none of the other games.\n* The Flip button is not shown in Aces anymore\n* Fixed the popup in the Prefs screen to work properly\n* Fixed a problem with the Iconized version of the game.\nChanges in 2.0\n* Fixed glitch which made the luck points appear in a strange\nplace under Netwon OS 2.0. Fixed a bug which caused an error\nto be displayed when launching Solito Deluxe for the first\ntime.\n* Added the game Aces.\n* Inverted the position of the Lucky Horseshoe...\n* Made changes to the help file.\n* Changed author info.\n* Changed some interface elements to follow the Newton OS 2.0\nguidelines a little more closely.\nChanges in 1.63\n* Changed info about the author. Now Shareware $15.\nChanges in 1.62\n* Fixed a bug where starting a new game after choosing the\nRestart with same deck function once would not use a new deck\nbut always use the same one.\n* Fixed a bug with the options dialog (the text which hides the\nother options when selecting options for Pyramid was\ndraggable).\nChanges in 1.61\n* Fixed a bug that stopped the welcome screen to be shown, even\nif it was set to be in the preferences.\n* Fixed the delay until the Jocker appeared when a game was won\n(this might affect performance just a bit).\nChanges in 1.6\n* Finally fixed the bug making Solito Deluxe incompatible with\nExtras Drawer management software (removed the code that\nchanged Solito DX's icon during a game).\n* Added an option not to hear Solito's card sounds and\nsurprises (useful for playing during long meetings).\n* Added the option to display your current luck score during\ngame play.\n* Fixed a bug that made playing using the Tap method a very\nunlucky experience! This was a biggie!\n* Fixed another few bugs\n* Made it impossible to use both the Welcome screen and\nAutostart together since this caused errors.\n* Corrected a spelling mistake in the Help file (if you care,\nreplace the one you have).\nChanges in 1.5\n* Jumped to version 1.5 to stop the confusion about the old\nSolito 1.41 (some people thought it was more recent than\nSolito Deluxe 1.1).\n* Better memory management (heap space doesn't get mangled as\nmuch, especially on MP100s)\n* Fixed a bug that caused problems on Newtons using utilities\nlike ExtraExtras (please report any problems).\nChanges in 1.1\n* New optional SoloDecksTwo file for those of you that miss the\ndeck used in Solito 1.41... contains another deck as well.\n* Couple of changes to the Help file.\n* A couple of spelling mistakes in the help file and the\nJoker's comments.\n* Bug fix: when undoing a Deck flip, the number of remaining\nflips would not increase.\n* Bug fix: Cannot tap through the Welcome screen anymore\n* Interface: info button now complies with interface guidelines\n* Interface: \"How many card flipped\" outline dissapears during\ngame play.",
+   "chars": 3905
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "ReadMe.txt",
+   "size": 4518,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/games/SolitoDeluxe2.5/ReadMe.txt"
+  },
+  {
+   "file": "SolitoHelpII.pkg",
+   "size": 15548,
+   "role": "package",
+   "download": "unna/games/SolitoDeluxe2.5/SolitoHelpII.pkg"
+  },
+  {
+   "file": "sdx25.pkg",
+   "size": 189912,
+   "role": "package",
+   "download": "unna/games/SolitoDeluxe2.5/sdx25.pkg"
+  },
+  {
+   "file": "Backs/Big Gray Backs.pkg",
+   "size": 10340,
+   "role": "package",
+   "download": "unna/games/SolitoDeluxe2.5/Backs/Big Gray Backs.pkg"
+  },
+  {
+   "file": "Decks/Classic Deck.pkg",
+   "size": 15304,
+   "role": "package",
+   "download": "unna/games/SolitoDeluxe2.5/Decks/Classic Deck.pkg"
+  },
+  {
+   "file": "Decks/Clear Deck.pkg",
+   "size": 15608,
+   "role": "package",
+   "download": "unna/games/SolitoDeluxe2.5/Decks/Clear Deck.pkg"
+  },
+  {
+   "file": "Decks/Intricate Deck.pkg",
+   "size": 15308,
+   "role": "package",
+   "download": "unna/games/SolitoDeluxe2.5/Decks/Intricate Deck.pkg"
+  },
+  {
+   "file": "Decks/Solo 1.41 Deck.pkg",
+   "size": 15652,
+   "role": "package",
+   "download": "unna/games/SolitoDeluxe2.5/Decks/Solo 1.41 Deck.pkg"
+  },
+  {
+   "file": "Games/Aces.pkg",
+   "size": 9844,
+   "role": "package",
+   "download": "unna/games/SolitoDeluxe2.5/Games/Aces.pkg"
+  },
+  {
+   "file": "Games/Canfield.pkg",
+   "size": 16416,
+   "role": "package",
+   "download": "unna/games/SolitoDeluxe2.5/Games/Canfield.pkg"
+  },
+  {
+   "file": "Games/Pyramid.pkg",
+   "size": 12780,
+   "role": "package",
+   "download": "unna/games/SolitoDeluxe2.5/Games/Pyramid.pkg"
+  }
+ ],
+ "notPackages": []
+}

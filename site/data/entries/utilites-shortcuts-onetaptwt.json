@@ -1,0 +1,28 @@
+{
+ "id": "utilites-shortcuts-onetaptwt",
+ "docs": [
+  {
+   "file": "onetap_t.txt",
+   "kind": "text",
+   "text": "OneTap TWT\n\nOneTap Select All button.What is OneTap TWT?\n\nOneTap TWT for the Newton is a small button for the Notes application and backdrop application that allows quick selection of all the text in a note. OneTap TWT was formerly named TheWholeText.Features\n\nSelect more than a screenful of text.Conveniently convert an entire note on Ink Text.Recognizes and lists added Stationery.Adds button to Notes and/or backdrop application.Easy to use.Requirements\n\nOneTap TWT is available for Newton OS 2.0 and 2.1. It has been tested on a MessagePad 2000, eMate 300, and MessagePad 130. No testing on a MessagePad 120 but no foreseeable problems exist at this time.Installation\n\nInstall OneTapTWT.pkg as you would with other Newton software, by downloading it to your device using the Newton Connection Utilities, Newton Backup Utility, Newton Package Installer, or other package installation utility. OneTap TWT will install a button onto the status bar of the backdrop application and Notes application.Note: Some backdrop applications do not allow addition of status bar buttons.OneTap TWT will use less heap if installed on the internal store.Use---Tap in the text area from which you want to select text. This makes it the active text area.Tap on the OneTap TWT button. All the text in the text area will be selected.Notes:1) Disjointed text (text on different areas of the screen) will not retain their structure if pasted into another block of text. The text will become one large text block. In order to tell if you are pasting into a text block, you will see an insertion cursor (a vertical line).2) Outline or Checklist text will not retain its structure.3) If there is text hidden because an Outline or Checklist hierarchy is closed, OneTap TWT will not select it.4) If there are graphics elements in the same note, OneTap TWT will not select them.5) Mnemonic for OneTap TWT: It selects the text, the whole text, and nothing but the text.Freeware\n\nOneTap TWT is freeware.Version History\n\n97.10.13\tRelease of version 1.1- Will install into Notes and/or backdrop application.97.07.02\tRelease of version 1.03- Minor maintenance. No bug fixes.97.06.11\tRelease of version 1.02- Fixed \"Grip of Death\" problem.97.06.09\tRelease of version 1.01- change in button appearance97.05.29\tInitial public release of version 1.0Known Bug\n\nOneTap TWT may not correctly install after switching backdrop applications if the switch involves the Notes application. Resetting your Newton device will correct the installation. Newton OS doesn't change the \"blessedApp\" indicator at exactly the same time it changes it, so OneTap TWT detects a different backdrop application.Please send any problems, questions, suggestions, or comments.deep focus designs<http://www.deepfocus.com/><newton@deepfocus.com>OneTap TWT may be distributed as long as this Read Me file is included unmodified.Newton, MessagePad, Connection Utilities, Backup Utility, Package Installer, and Apple are registered trademarks of Apple Computer, Inc. and/or Newton, Inc.In using this software, you understand and agree that this software is provided “as is” without warranty of any kind.  The authors do not make any warranties, either expressed or implied, including but not limited to implied warranties of merchantability and fitness for a particular purpose, with respect to this software.In no event shall the author be liable for any consequential, incidental, or special damages whatsoever (including without limitation, damages for loss of critical data, loss of profits, interruption of business and the like) arising out of the use or inability to use this software.",
+   "chars": 3628
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "onetap_t.txt",
+   "size": 3716,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/shortcuts/OneTapTWT/onetap_t.txt"
+  },
+  {
+   "file": "onetaptw.pkg",
+   "size": 5000,
+   "role": "package",
+   "download": "unna/utilites/shortcuts/OneTapTWT/onetaptw.pkg"
+  }
+ ],
+ "notPackages": []
+}

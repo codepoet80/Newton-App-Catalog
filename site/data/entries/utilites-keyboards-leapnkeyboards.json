@@ -1,0 +1,28 @@
+{
+ "id": "utilites-keyboards-leapnkeyboards",
+ "docs": [
+  {
+   "file": "LeapNKeyboards read me",
+   "kind": "text",
+   "text": "LeapNKeyboards v.1.0\n10/15/98\n\nLeapNKeyboards is a little program that borrows an idea from my other keyboard program, PunctPad. LeapNKeyboards installs a set of buttons two-thirds below the right side of the Newton screen. At the top of the app is an up/down arrow that will repostition LeapNKeyboards. The keyboard picture button launches the Newton's builtin keyboards via a popup list. The list also includes PunctPad and the Styles palette.\nNow for the fun stuff: The bottom three arrow buttons will reposition an open keyboard to the top, middle or bottom of the screen. This will save time (and wear/tear on the screen?) dragging the keyboard out of the way.\n\nLeapNKeyboards is freeware\n\n\nNote:\n- LeapNKeyboards works with the following keyboards:\n\t  All of Newton's builtin keyboards and Styles palette (also works with Styles+ by Foundation\n\t\tSystems!)\n\t\tGraffiti 2.0 and Graffiti's own small qwerty keyboard (I haven't tried it on Graffiti 1.3).\n\t  Fitaly Keyboard v1.1 by TextWare Solutions (This app already has a repositioning button of its own).\n\t\tWriteHere v2.01 by Foundation Systems.\n- LeapNKeyboards will not work on Stand Alone's KeyMan Keyboards. You will receive\n\t\tan error if you try.\n- PunctPad has its own auto-tracking/repositioning system so LeapNKeyboards does not control it.\n- LeapNKeyboards does not add any patches to any of the keyboards' code. It is very safe (but see\n\t\tthe Graffiti bug below!). As long as future (ha, ha!) versions of NOS do not modify the builtin keyboards,\n\t\tLeapNKeyboards will continue to work. LeapNKeyboards v1.0 is not gauranteed to work on future versions of\n\t\tthe above mentioned third-party keyboards.\n\nBugs:\n- If you drag the Graffiti 2.0 into the button bar LeapNKeyboards will not position it correctly . Drag Graffiti\n\t\tabove the buttton bar before pressing the arrow buttons. If the Graffiti application moves completely off\n\t\tscreen while tapping the arrow buttons, you will have to freeze/thaw Graffiti to fix it.\n\nContacting me\nPlease feel free to send any comments, questions or problems to:\nWay-Chung Wong\nfirstvln@aol.com\n\nVisit Byte-Size Software on the web at\nhttp://members.aol.com/bytesizeww\n\nRestrictions\nYou may not reverse engineer, disassemble, decompile, or otherwise attempt to discover the logic or source code to this software. You may not modify the code or the Read Me.",
+   "chars": 2356
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "LeapNKeyboards read me",
+   "size": 2369,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/keyboards/LeapNKeyboards/LeapNKeyboards read me"
+  },
+  {
+   "file": "LeapNKeyboards.pkg",
+   "size": 14668,
+   "role": "package",
+   "download": "unna/utilites/keyboards/LeapNKeyboards/LeapNKeyboards.pkg"
+  }
+ ],
+ "notPackages": []
+}

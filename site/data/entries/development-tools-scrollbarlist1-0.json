@@ -1,0 +1,52 @@
+{
+ "id": "development-tools-scrollbarlist1-0",
+ "docs": [
+  {
+   "file": "ReadMe_SBL",
+   "kind": "text",
+   "text": "ScrollBarList v1.0:\nCopyright © 1994 Physix Inc., All rights reserved\nby Tom Giannulli M.D., M.S.\n\nEnv: NTK v1.01\n\nPurpose:\nThis is a proto template for a scroll bar text list, with the following\nfeatures:\n1) up/down via single key click, continuous up/down via key press.\n2) full view height scroll when scroll area tapped (below or above\nmarker).\n3) propotional sliding marker, with dragable placement.\n4) scalable width by mouse; height set by viewLines slot.\n5) automatic fade of scroll bar if length(listItems)<viewLines\n\nRequired:\n1) to scale view to desired size, add viewbounds slot to proto, then\nadjust size with mouse.  (Initially the proto will assume only one size)\n2) As in textList, add viewLines,listItems,buttonclickScript(textindex), and if you add a viewSetupFormScript, be sure that it includes: self.viewbounds:=clone(viewbounds);\n\nThis proto is based on textList and pictButton.\nAs this routine is copyright protected, unauthorized use may result in damages owed to Physix Inc. For a single/multi-user license, please send a check for  $10.00 to:\n Physix Inc.\n 7200 Almeda, Bld #710\n Houston, Tx 77054",
+   "chars": 1123
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "ReadMe_SBL",
+   "size": 1127,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/development/tools/ScrollBarList1.0/ReadMe_SBL"
+  },
+  {
+   "file": "ScrollTest",
+   "size": 1368,
+   "role": "other",
+   "download": "unna/development/tools/ScrollBarList1.0/ScrollTest"
+  },
+  {
+   "file": "ScrollTest.pkg",
+   "size": 10276,
+   "role": "package",
+   "download": "unna/development/tools/ScrollBarList1.0/ScrollTest.pkg"
+  },
+  {
+   "file": "protoScrollList",
+   "size": 6812,
+   "role": "other",
+   "download": "unna/development/tools/ScrollBarList1.0/protoScrollList"
+  },
+  {
+   "file": "slb",
+   "size": 0,
+   "role": "other",
+   "download": "unna/development/tools/ScrollBarList1.0/slb"
+  },
+  {
+   "file": "sw",
+   "size": 2636,
+   "role": "other",
+   "download": "unna/development/tools/ScrollBarList1.0/sw"
+  }
+ ],
+ "notPackages": []
+}

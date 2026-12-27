@@ -1,0 +1,115 @@
+{
+ "id": "internet-raissa0-6-1",
+ "docs": [
+  {
+   "file": "Raissa-0.6.1-src-macos.sit/Raissa-0.6.1/Definitions",
+   "kind": "text",
+   "text": "constant kSuperSymbol := kAppSymbol;\nconstant kDataSymbol := kAppSymbol;\nDefConst ('kSoupName, SPrintObject (kAppSymbol));\n\nDefConst ('kNumericDateString, GetDateStringSpec ([[kElementDay, kFormatNumeric],\n\t\t\t\t\t[kElementMonth, kFormatNumeric],\n\t\t\t\t\t[kElementYear, kFormatNumeric]]));\n\nSetLocalizationFrame ({\n\tDeutsch: {\n\t\tallChannels: \"Alle Channels\",\n\t\tchannel: \"Channel\",\n\t\tchannels: \"Channels\",\n\t\toverviewName: \"Übersicht\",\n\t\ttitle: \"Titel\",\n\t\tnew: \"Neu\",\n\t}\n});\n\nDeclareUnit ('|NHttpLib:40Hz|, 2, 0,\n\t{\n\t\tprotoHttpLib: 0,\n\t}\n);\n\nDeclareUnit ('|NTox:40Hz|, 1, 0, {\n\tparse: 0\n});\n\nOpenResFile (home & \"Icons\");\nDefConst ('kUpdateIcon, GetPictAsBits (\"Update\", nil));\nCloseResFile ();",
+   "chars": 686
+  },
+  {
+   "file": "Raissa-0.6.1-src-macos.sit/Raissa-0.6.1/Install & Remove",
+   "kind": "text",
+   "text": "InstallScript := func(partFrame)\nbegin\n\tlocal theApp;\n\n\ttheApp := partFrame.theForm;\n\tpartFrame.removeFrame := theApp:NewtInstallScript(theApp);\n\tRegisterViewDef (partFrame.theForm.textFormat, kAppSymbol);\n\tRegisterViewDef (partFrame.theForm.printFormat, kAppSymbol);\nend;\n\nRemoveScript := func(partFrame)\nbegin\n\t(partFrame.removeFrame):NewtRemoveScript(removeFrame);\n\tUnRegisterViewDef ('raissaTextFormat, kAppSymbol);\n\tUnRegisterViewDef ('raissaPrintFormat, kAppSymbol);\nend;",
+   "shared": true,
+   "chars": 477
+  },
+  {
+   "file": "Raissa-0.6.1-src-macos.sit/Raissa-0.6.1/NIE Public API",
+   "kind": "text",
+   "text": "//\tNIE 2.0 public platform file API definitions\n//\tCopyright 1997 Apple Computer, Inc.\n//\tAll rights reserved.\n//\tby Jim Schram\n\nif not knownGlobalFunctions.InetGrabLinkVerbose\nor not globalFnHelpStrings.InetGrabLinkVerbose then\n\tbegin\n\t\tknownGlobalFunctions.DNSCancelRequests := 2;\n\t\tknownGlobalFunctions.DNSGetAddressFromName := 3;\n\t\tknownGlobalFunctions.DNSGetMailAddressFromName := 3;\n\t\tknownGlobalFunctions.DNSGetMailServerNameFromDomainName := 3;\n\t\tknownGlobalFunctions.DNSGetNameFromAddress := 3;\n\t\tknownGlobalFunctions.InetAddNewLinkEntry := 1;\n\t\tknownGlobalFunctions.InetAddNewLinkEntryInternal := 1;\n\t\tknownGlobalFunctions.InetCancelCurrentRequest := 1;\n\t\tknownGlobalFunctions.InetCancelLink := 3;\n\t\tknownGlobalFunctions.InetDisconnectLink := 3;\n\t\tknownGlobalFunctions.InetDisplayStatus := 3;\n\t\tknownGlobalFunctions.InetGetAllLinksStatus := 0;\n\t\tknownGlobalFunctions.InetGetDefaultLinkID := 0;\n\t\tknownGlobalFunctions.InetGetLinkEntry := 1;\n\t\tknownGlobalFunctions.InetGetLinkStatus := 1;\n\t\tknownGlobalFunctions.InetGrabLink := 3;\n\t\tknownGlobalFunctions.InetOpenConnectionSlip := 3;\n\t\tknownGlobalFunctions.InetReleaseLink := 3;\n\t\tknownGlobalFunctions.InetSetDefaultLinkID := 1;\n\t\tknownGlobalFunctions.InetGetExceptionError := 1;\n\t\tknownGlobalFunctions.InetGetErrorString := 1;\n\t\tknownGlobalFunctions.InetBuildStatusFrame := 6;\n\t\tknownGlobalFunctions.InetObjectToString := 1;\n\t\tknownGlobalFunctions.RegInetLinkStatusChange := 3;\n\t\tknownGlobalFunctions.UnRegInetLinkStatusChange := 1;\n\t\tknownGlobalFunctions.InetIPAddressToString := 1;\n\t\tknownGlobalFunctions.InetIPStringToAddress := 1;\n\t\tknownGlobalFunctions.InetIsSameIPAddress := 2;\n\t\tknownGlobalFunctions.InetIsSameIPAddressStr := 2;\n\t\tknownGlobalFunctions.InetIsValidIPAddress := 1;\n\t\tknownGlobalFunctions.InetIsValidIPAddressStr := 1;\n\t\tknownGlobalFunctions.InetIsZeroIPAddress := 1;\n\t\tknownGlobalFunctions.InetGetIPAddress := 1;\n\t\tknownGlobalFunctions.InetGrabLinkVerbose := 3;\n\t\tknownGlobalFunctions.InetReleaseLinkVerbose := 3;\n\n\t\tglobalFnHelpStrings.DNSCancelRequests := ['globalFn, \"(clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.DNSGetAddressFromName := ['globalFn, \"(name, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.DNSGetMailAddressFromName := ['globalFn, \"(name, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.DNSGetMailServerNameFromDomainName := ['globalFn, \"(name, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.DNSGetNameFromAddress := ['globalFn, \"(address, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetAddNewLinkEntry := ['globalFn, \"(newLinkInfo) linkID or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetAddNewLinkEntryInternal := ['globalFn, \"(newLinkInfo) linkID or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetCancelCurrentRequest := ['globalFn, \"(linkID)\", 'Run];\n\t\tglobalFnHelpStrings.InetCancelLink := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetDisconnectLink := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetDisplayStatus := ['globalFn, \"(linkID, statusView, statusFrame) statusView\", 'Run];\n\t\tglobalFnHelpStrings.InetGetAllLinksStatus := ['globalFn, \"() linksStatusFrame\", 'Run];\n\t\tglobalFnHelpStrings.InetGetDefaultLinkID := ['globalFn, \"() linkID\", 'Run];\n\t\tglobalFnHelpStrings.InetGetLinkEntry := ['globalFn, \"(linkID) linkEntry\", 'Run];\n\t\tglobalFnHelpStrings.InetGetLinkStatus := ['globalFn, \"(linkID) statusSymbol\", 'Run];\n\t\tglobalFnHelpStrings.InetGrabLink := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetOpenConnectionSlip := ['globalFn, \"(linkID, clientFrame, clientSymbol) view or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetReleaseLink := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetSetDefaultLinkID := ['globalFn, \"(linkID) linkID or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetGetExceptionError := ['globalFn, \"(exception) number\", 'Run];\n\t\tglobalFnHelpStrings.InetGetErrorString := ['globalFn, \"(error) string\", 'Run];\n\t\tglobalFnHelpStrings.InetBuildStatusFrame := ['globalFn, \"(linkID, infoStatus, infoError, infoText1, infoText2, infoText3) statusFrame\", 'Run];\n\t\tglobalFnHelpStrings.InetObjectToString := ['globalFn, \"(obj) string\", 'Run];\n\t\tglobalFnHelpStrings.RegInetLinkStatusChange := ['globalFn, \"(uniqueSymbol, clientFrame, clientSymbol) uniqueSymbol\", 'Run];\n\t\tglobalFnHelpStrings.UnRegInetLinkStatusChange := ['globalFn, \"(uniqueSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetIPAddressToString := ['globalFn, \"(address) string\", 'Run];\n\t\tglobalFnHelpStrings.InetIPStringToAddress := ['globalFn, \"(addressStr) address\", 'Run];\n\t\tglobalFnHelpStrings.InetIsSameIPAddress := ['globalFn, \"(address1, address2) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetIsSameIPAddressStr := ['globalFn, \"(addressStr1, addressStr2) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetIsValidIPAddress := ['globalFn, \"(address) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetIsValidIPAddressStr := ['globalFn, \"(addressStr) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetIsZeroIPAddress := ['globalFn, \"(address) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetGetIPAddress := ['globalFn, \"(whichAddress) address\", 'Run];\n\t\tglobalFnHelpStrings.InetGrabLinkVerbose := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetReleaseLinkVerbose := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\tend;",
+   "shared": true,
+   "chars": 5417
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Raissa-0.6.1-src-macos.sit",
+   "size": 30086,
+   "role": "archive",
+   "download": "unna/internet/Raissa0.6.1/Raissa-0.6.1-src-macos.sit"
+  },
+  {
+   "file": "Raissa-0.6.1-src-macos.sit/Raissa-0.6.1/Headline Proto",
+   "size": 429,
+   "role": "other"
+  },
+  {
+   "file": "Raissa-0.6.1-src-macos.sit/Raissa-0.6.1/Base View",
+   "size": 15526,
+   "role": "other"
+  },
+  {
+   "file": "Raissa-0.6.1-src-macos.sit/Raissa-0.6.1/Raissa",
+   "size": 3062,
+   "role": "other"
+  },
+  {
+   "file": "Raissa-0.6.1-src-macos.sit/Raissa-0.6.1/Preferences View",
+   "size": 11468,
+   "role": "other"
+  },
+  {
+   "file": "Raissa-0.6.1-src-macos.sit/Raissa-0.6.1/Paragraph Proto",
+   "size": 3237,
+   "role": "other"
+  },
+  {
+   "file": "Raissa-0.6.1-src-macos.sit/Raissa-0.6.1/Raissa.pkg",
+   "size": 29688,
+   "role": "package",
+   "download": "unpacked/65fb2dcf33fa/Raissa.pkg"
+  },
+  {
+   "file": "Raissa-0.6.1-src-macos.sit/Raissa-0.6.1/Default Layout",
+   "size": 12233,
+   "role": "other"
+  },
+  {
+   "file": "Raissa-0.6.1-src-macos.sit/Raissa-0.6.1/NIE Public API",
+   "size": 5420,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Raissa-0.6.1-src-macos.sit/Raissa-0.6.1/Print Format",
+   "size": 309,
+   "role": "other"
+  },
+  {
+   "file": "Raissa-0.6.1-src-macos.sit/Raissa-0.6.1/Icons",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "Raissa-0.6.1-src-macos.sit/Raissa-0.6.1/Overview Layout",
+   "size": 1969,
+   "role": "other"
+  },
+  {
+   "file": "Raissa-0.6.1-src-macos.sit/Raissa-0.6.1/Alarm View",
+   "size": 587,
+   "role": "other"
+  },
+  {
+   "file": "Raissa-0.6.1-src-macos.sit/Raissa-0.6.1/Definitions",
+   "size": 687,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Raissa-0.6.1-src-macos.sit/Raissa-0.6.1/Install & Remove",
+   "size": 479,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Raissa.pkg",
+   "size": 29688,
+   "role": "package",
+   "download": "unna/internet/Raissa0.6.1/Raissa.pkg"
+  }
+ ],
+ "notPackages": []
+}

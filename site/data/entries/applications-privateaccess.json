@@ -1,0 +1,28 @@
+{
+ "id": "applications-privateaccess",
+ "docs": [
+  {
+   "file": "read_me-.txt",
+   "kind": "text",
+   "text": "PrivateAccess™ 2.1by Bob Patin© 1997 Summit Productions. All rights reserved.\nSummit Productions1405 Cedarway LaneNashville, TN 37211Email: bpatin@home.com Web: http://members.home.com/bpatin/newton.html• WHAT IT DOESPrivateAccess is a utility for storing sensitive data on your Newton. When the package is launched, the user is greeted with a keypad, where the correct passcode must be entered. There are over 10 million possible password combinations.\nAll data, including the password, is encrypted, making it unreadable with a soup editor. • WHAT IT COSTSPrivateAccess is freeware.\n• CREATING AN ENTRYTo create a new entry, type its title in the first field, and its corresponding \"sensitive\" data in the data field. Click SAVE, and the data is saved to your Newton. The title you entered now shows up in the popup menu at the top of the window.\n• CHANGING THE PASSCODENOTE: When you use PrivateAccess for the first time, the passcode is \"0\". Tap the ZERO button to unlock the program.\nYour next step should be to change the passcode to one of your choice.\nThe passcode can only be changed once you've entered the current passcode and unlocked PrivateAccess. Click CHANGE PASSWORD and then, using the number pickers that appear, enter a new passcode TWICE using up to 7 digits. If you want a passcode using less than 7 digits, leave the LEFT-MOST digits set to zero; they will be ignored by PrivateAccess.\nIf the two number pickers do not display the same passcode, the change will not take place.\nEXAMPLE:Set passcode to \"123\"Number Pickers would read \"0000123\"To unlock PrivateAccess, you only need enter \"123\".Don't forget your passcode; there is no other way to get in to see your data!\n• ABOUT DATA ENCRYPTION\tAll data stored by PrivateAccess if fully encrypted. This means that your data can’t be viewed in its true form by a soup editor. Encryption and decryption are automatic and transparent, meaning that you don’t need to perform any action to fully protect your data.\n• SCREEN ORIENTATIONPrivateAccess can be used in either screen orientation. However, if you change screen orientations while running PrivateAccess, you won’t be able to see part of the window properly. To change the screen orientation, quit PrivateAccess, change your screen orientation, then restart PrivateAccess.\n• REQUIREMENTSNewton MP2000• ABOUT THE PROGRAMMINGDirector was written with NS Basic. For more information on this excellent programming environment, visit the NS Basic web site at <http://www.nsbasic.com>• SEND ALL COMMENTS TOBob Patin at the above address or email to <bpatin@edge.net>. Comments and suggestions are welcome!\nDownload the latest version at:http://edge.edge.net/~bpatin/newton.html• CHANGE HISTORY1.0 First release, allowed for 10 data fields2.0 Included new popup menu for data topics; unlimited data entry; new passcode window2.0.1 Fixed problem with changing screen orientation; added 2nd number picker for added security when changing passcodes.2.1 Added full data encryption",
+   "chars": 2995
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "privatea.pkg",
+   "size": 236440,
+   "role": "package",
+   "download": "unna/applications/PrivateAccess/privatea.pkg"
+  },
+  {
+   "file": "read_me-.txt",
+   "size": 2981,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/PrivateAccess/read_me-.txt"
+  }
+ ],
+ "notPackages": []
+}

@@ -1,0 +1,64 @@
+{
+ "id": "applications-wordnewt",
+ "docs": [
+  {
+   "file": "Readme-WordNewt_e.html",
+   "kind": "html",
+   "text": "WordNewt 1.0a1\n\nversion 1.0a1 1999/2/17\nWordNewt is a lexical database for English language. It's free! If you want to support further development of WordNewt, please push Apple Computer to revive Newton Technology.\nYou may have a lot of creative ways to do so, but I would like to provide a humble suggestion:\nComplain via\nhttp://survey.info.apple.com/feedback/feedback.qry?function=complaint\n\nNewton Forever!\nRequirement\n\nWordNewt is developed on a MessagePad 2100. I guess you will need a MessagePad 2000 or MessagePad 2100 to use WordNewt. Besides, WordNewt is *HUGE*! You need about 8M free storage memory to store all the three packages of WordNewt. I assume that you know how to install packages to your Newton device. I also assume that you know how to download files from Internet and to have them unstuffed.\n\nGet stuffed packages from Internet\n\nPlease...not so hurry...read on. ^_^\nDownload packages to your Newton\n\nUse your favorite package downloading utility to download the three packages of WordNewt to your Newton device. The three packages are:\n\t1\tWordNewtData.pkg occupies 4709K on my MessagePad 2100; this package contains lexical database of English language.\n\t2\tWordNewtIndex.pkg occupies 3129K on my MessagePad 2100; this package contains database lookup methods which are used internally in WordNewt.\n\t3\tWordNewt.pkg occupies 18K on my MessagePad 2100; this package contains user-interface of WordNewt.\nIf you want your WordNewt to \"speak\", you need \"MacinTalk\" package.\nUsing WordNewt\n\nAfter successful installation of the packages, you will see 3 (or 4 if you install MacinTalk) packages in your Extras drawer. The one with this icon  is the starting point of using WordNewt. Tap this icon in your Extras drawer.\nAt first, WordNewt takes up all your screen estate, which looks like this:\n\nTapping  will lookup selected text or text in the lookup filed. If WordNewt cannot find the word, WordNewt will try to present you some suggestion.\nTapping  will speak selected text or text in the lookup filed.\nTapping  will zoom out WordNewt, making it smaller on the screen.\n\nZoomed out WordNewt is very useful. Select a word and tap , WordNewt will zoom in and lookup the word for you. Select a portion of text and tap , WordNewt will speak the selected text to you. Tap  will zoom in WordNewt.\nPrefs\nPrefs allows you to configure how WordNewt speaks. Tap the \"i\" button at the lower-left corner, then tap Prefs, you will see a view like this:\n\n\nQ&A\n\nQ1. Why do you write WordNewt?\nA1. I am a unsatisfied user of Lextionary. This is the primary driving force.\n\nQ2. Where can I get \"MacinTalk\"?\nA2. I recall that Planet Newton has one.\n\nQ3. Will WordNewt become smaller in the future?\nA3. Yes. Making WordNewt smaller would be my first mission in push WordNewt further.\n\nGet it!\n\nStuffed with StuffIt 5\nWordNewtData.sit (about 3MB) contains WordNewtData.pkg\nWordNewtIndex.sit (about 1.7MB) contains WordNewtIndex.pkg\nWordNewt.sit (about 12KB) contains WordNewt.pkg\n\nStuffed with StuffIt 5 and encoded in HQX\nWordNewtData.sit.hqx (about 4.1MB) contains WordNewtData.pkg\nWordNewtIndex.sit.hqx (about 2.3MB) contains WordNewtIndex.pkg\nWordNewt.sit.hqx (about 15KB) contains WordNewt.pkg\nVersion history\n\n1.0a1: first public release",
+   "chars": 3244
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Readme-WordNewt_e.html",
+   "size": 5559,
+   "role": "document",
+   "kind": "html",
+   "download": "unna/applications/WordNewt/Readme-WordNewt_e.html"
+  },
+  {
+   "file": "WordNewt 1.0.pkg",
+   "size": 40312,
+   "role": "package",
+   "download": "unna/applications/WordNewt/WordNewt 1.0.pkg"
+  },
+  {
+   "file": "WordNewt 1.0a6.pkg",
+   "size": 35284,
+   "role": "package",
+   "download": "unna/applications/WordNewt/WordNewt 1.0a6.pkg"
+  },
+  {
+   "file": "WordNewt 1.0a7.pkg",
+   "size": 37612,
+   "role": "package",
+   "download": "unna/applications/WordNewt/WordNewt 1.0a7.pkg"
+  },
+  {
+   "file": "WordNewt Button.pkg",
+   "size": 1448,
+   "role": "package",
+   "download": "unna/applications/WordNewt/WordNewt Button.pkg"
+  },
+  {
+   "file": "WordNewt To Notes.pkg",
+   "size": 2008,
+   "role": "package",
+   "download": "unna/applications/WordNewt/WordNewt To Notes.pkg"
+  },
+  {
+   "file": "WordNewtData.pkg",
+   "size": 4750484,
+   "role": "package",
+   "download": "unna/applications/WordNewt/WordNewtData.pkg"
+  },
+  {
+   "file": "WordNewtIndex.pkg",
+   "size": 4442720,
+   "role": "package",
+   "download": "unna/applications/WordNewt/WordNewtIndex.pkg"
+  }
+ ],
+ "notPackages": []
+}

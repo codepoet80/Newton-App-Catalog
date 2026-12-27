@@ -1,0 +1,47 @@
+{
+ "id": "applications-financial-traderpdq",
+ "docs": [
+  {
+   "file": "TRADEHLP.TXT",
+   "kind": "text",
+   "text": "TraderPDQ 1.0(c) Copyright 1995 NewtwarePDQ (c) Copyright 1995 Lorraine MonicaAll Rights Reserved.For Additional Information Contact: monica@openix.com\n\n1.\nTraderPDQ Version 1.0\tTraderPDQ is a securities pricing calculator. It calculates the\tprice, yield and discount for Bonds, Notes, and Bills.2.\nDistribution\tTraderPDQ is distributed electronicly as Freeware.  Freeware allows\tyou to try and use an application without purchase. If you continue\tto use TraderPDQ, you are requested to send in the NO FEE \tregistration.3.\nRegistration\tRegistration is free.  Users will receive bug notices/fixes, update \tnotices/discounts, and input into future versions.\tRegistration Information:\t\t Your name:\t\t Address:\t\t Email:\t\t Comments:\t\t Do you have a Mac or DOS PC?\t\t Where did you get TraderPDQ? \tEmail to: \t\tmonica@openix.com4.\nDisclaimer\tUsers of TraderPDQ must accept the following disclaimer of warranty: \t\"TraderPDQ is supplied as is. The author disclaims all warranties,\t expresed or implied, including, without limitation, the warranties\t of merchantability and fitness for any purpose.  The author assumes\t no liability for damages, direct or consequental, which may result\t from the use of TraderPDQ.\"5.\nLimitations\tTraderPDQ quotes price less accrued interest.\tTraderPDQ does not directly handle calls.  Calls can be priced by\tusing the call date as maturity, and call price as the redemption\tvalue.\tTraderPDQ does not support odd coupon securities settling in an\todd period.\tTraderPDQ does not support stepped coupons.6.\nPeriodic Interest - Bonds\tBonds pay interest (coupons) on a regular basis and principal at\tmaturity.\tRequired inputs: \t\tSettlement, maturity, redemption value and coupon rate.\tTo calculate yield: \t\tEnter price and press ToYield button.\tTo calculate price: \t\tEnter yield and press ToPrice button.7.\nInterest at Maturity - Notes\tNotes pay interest and principal at maturity.\tRequired inputs: \t\tSettlement, dated, maturity, redemption value and interest\t\trate.\tTo calculate yield: \t\tEnter price and press ToYield button.\tTo calculate price:\nEnter yield and press ToPrice button.8.\nDiscount Securities - Bills\tBills are sold at a discount and accrue to redemtion value at\tmaturity.\tRequired inputs: \t\tSettlement, maturity, and redemption value.\tTo calculate yield: \t\tEnter price and press ToYield button.\tTo calculate price: \t\tEnter discount rate and press ToPrice button.\tTo calculate discount: \t\tEnter price and press ToDiscount button.9.\nType, Interest, Basis, Display\tThe Type picker selects the security type.\tThe Interset picker selects the periodic payment frequency.\tThe Basis picker selects the day count method for the security.\tThe Display picker selects Fed or Muni pricing formats.10.\nFuture Enhancements\tEnhancements to TraderPDQ (if there are some registered users)\tcould include:\t\tPreferences for pickers\t\tSupport for calls\t\tOdd/stepped coupons\t\tBond details view for:\t\t\tdurations\t\t\tPVBP\t\t\tYV32\t\t\tTotal payments\t\t\tetc.\t\tStorage of bond portfolios\t\tBond swaps\t\tOther analytics.",
+   "chars": 3013
+  },
+  {
+   "file": "TRADEPDQ.TXT",
+   "kind": "text",
+   "text": "TraderPDQ 1.0(c) Copyright 1995 NewtwarePDQ (c) Copyright 1995 Lorraine MonicaAll Rights Reserved.Additional Information: \thttp: //www.openix.com/~monica/pdq.htm\temail: monica@openix.com\n\nDescriptionTraderPDQ is a securities pricing calculator. It calculates theprice, yield and discount for Bonds, Notes, and Bills.",
+   "chars": 316
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "TRADEHLP.PKG",
+   "size": 11080,
+   "role": "package",
+   "download": "unna/applications/financial/TraderPDQ/TRADEHLP.PKG"
+  },
+  {
+   "file": "TRADEHLP.TXT",
+   "size": 3210,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/financial/TraderPDQ/TRADEHLP.TXT"
+  },
+  {
+   "file": "TRADEPDQ.PKG",
+   "size": 32464,
+   "role": "package",
+   "download": "unna/applications/financial/TraderPDQ/TRADEPDQ.PKG"
+  },
+  {
+   "file": "TRADEPDQ.TXT",
+   "size": 460,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/financial/TraderPDQ/TRADEPDQ.TXT"
+  }
+ ],
+ "notPackages": []
+}

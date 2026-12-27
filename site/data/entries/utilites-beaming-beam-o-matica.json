@@ -1,0 +1,28 @@
+{
+ "id": "utilites-beaming-beam-o-matica",
+ "docs": [
+  {
+   "file": "beamo.docs.txt",
+   "kind": "text",
+   "text": "Beam-o-matica: a Newton IR utility.  by Vernon Huang\nBeam-o-matica is simple. It sends and receives text as straight ASCII via the Newton MessagePad's infrared port. Using this utility a person can send and receive ASCII from the Newton to any machine capable of connecting to a Sharp CE-IR2 serial modem at 9600,8,1,NSENDING TEXT: Hilight the text to be sent and click the \"Tx\" button.\nRECEIVING TEXT: Click the \"Rx\" button. The newton will place any text received via the IR port to where the cursor is currently pointing. To stop receiving click on the \"Stop\" button.\nIt's that simple.\nThis application is shareware. If you find it useful please send $10 to:\nVernon Huang12633 238th Street, SESnohomish, WA  98290Please send comments, bug reports, suggestions to vernon@eWorld.comThanks to Erica Sadun for writing the original \"Typomatica\" and allowing me to name this program.\nThis software is provided \"as-is\" with no warranties or guarantees of performance whatsoever. Use it at your own risk.",
+   "chars": 999
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Beam-o-matica.pkg",
+   "size": 28392,
+   "role": "package",
+   "download": "unna/utilites/beaming/Beam-o-matica/Beam-o-matica.pkg"
+  },
+  {
+   "file": "beamo.docs.txt",
+   "size": 993,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/beaming/Beam-o-matica/beamo.docs.txt"
+  }
+ ],
+ "notPackages": []
+}

@@ -1,0 +1,28 @@
+{
+ "id": "applications-communications-netnames2-0",
+ "docs": [
+  {
+   "file": "netnames.txt",
+   "kind": "text",
+   "text": "NetNames(tm)  AppleTalk Poll is a simple to use network diagnosticutility that displays and polls named devices on AppleTalk.NetNames has been on many 'Best Newton Shareware' lists.It is useful for: - Network system administrators to troubleshoot AppleTalk networks. - Newton users trying to print or use the Connection Kit, Newton Backup   Utility or the Newton Package Downloader over an unknown network. - Users setting up Wireless Network devices.Tech Note: In order for the Connection Kit, Newton Backup Utility orthe Newton Package Downloader to display an AppleTalk name, they mustbe setup for AppleTalk and be \"waiting for the Newton\".  Otherwisethey will not register their name on the network, and NetNames willnot see them.The idea for NetNames came from John Bennison's \"Who's On\" cdev.Thanks also to Neil, Julie, Kent, Zz, and Steve.\n\nRelease Notes: V 0.9   Original release  November 1993 V 0.91  Added viewJustify to the buttons that I had over looked.\nNow NetNames looks better on different screen sizes\n(e.g.  MessagePad 110) V 0.95  Changed sys 7 pro to sys 7.5 and other minor changesV 1.0   Added Polling!\n< - - - - - - -\nremoved some buttons, added TimbuktuV 2.0   Added Screen Rotation, works on 2.0 and 2.1 Newtons.\n2.0 Will NOT work on older Newtons, use 1.0\t\tTested on a MP120 (2.0), eMate 300 and MP2000.\n\nKnown Bugs: The 'All Names' buttons returns a name for each activesocket on every AppleTalk device.   This is a 'feature' of the NewtonChooser.  To fix it would mean writing my own chooser.  It is on mymaybe sometime 'to-do' list.\n\nWish Lists Thanks for all the suggestions via eMail.  I don't knowwhen I'll have time for some major feature creeping on NetNames.  Keep the ideas coming and who knows, one day...\n\nNewton Programmers: to find out more about how to use the NewtonChooser, see my article 'Inspectorless Comm Programming'  in PIEDevelopers Journal, Volume 2.1. http://www.cdpubs.com/\ncdi@cdpubs.com,  415-621-4252A good way to get started is to get the book 'Programming for theNewton' by Julie McKeehan/Neil Rohdes.   It includes a trial versionof NTK The publisher is:  AP Professional   app@acad.com  http://www.apnet.com/approfessional/apphome.htm  407-345-3800\n\nAbout...NetNames: Copyright(c) 1993,1994, 1995, 1996 by DigitalInk™Software. All rights reserved.NetNames w/ AppleTalk Poll is ego-ware. - If you like it and use is, you must email me tell me. - ego-ware is FreeWare but you feed the authors ego :-) - Commercial distribution restricted.Jim Lanford DigitalInk Software Inc. lanford@netcom.comNetNames may be distributed on internet sites and on-line serviceswith the unmodified READ ME file.  However, commercial sharewaredistributors should contact me for permission before including thisprogram in their collections.\n\nDISCLAIMER Standard disclaimer applies. No warranty, express orimplied, is made with respect to the software, including withoutlimitation, the implied warranties of merchantability and fitness fora particular purpose. I do not warrant that the functions in thesoftware will meet customers or any licensed organization'srequirements, or will operate in the manner desired by customer orany licensed company or that the software will be uninterrupted orerror free. I shall not, under any circumstance, be liable tocustomer or any person for any special, incidental, or consequentialdamages hereunder, including but limited to the loss of data orinformation of any kind, loss of profit, or liability to thirdparties, however caused whether by the act of negligence orotherwise. It is recognized that the equipment contains memories orother devices which have accumulate substantial data. In no eventshall I be liable to customer if any such data is lost or renderedinaccurate, regardless of the cause of any such loss or inaccuracy,directly or indirectly arising from customers use or inability to usethe software either separately or in conjunction with otherequipment.NetNames is a trademark of DigitalInk Software. All brand names andproducts are trademarks or registered marks of their respectiveholders.",
+   "chars": 4085
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "netnames.pkg",
+   "size": 18268,
+   "role": "package",
+   "download": "unna/applications/communications/NetNames2.0/netnames.pkg"
+  },
+  {
+   "file": "netnames.txt",
+   "size": 4463,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/communications/NetNames2.0/netnames.txt"
+  }
+ ],
+ "notPackages": []
+}

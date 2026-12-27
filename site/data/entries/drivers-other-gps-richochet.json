@@ -1,0 +1,84 @@
+{
+ "id": "drivers-other-gps-richochet",
+ "docs": [
+  {
+   "file": "readme.txt",
+   "kind": "text",
+   "text": "GPS_Rico is an installable driver for GPS Lite for the Newton Messagepad.\nIt allows the owner of a Ricochet serial modem and a Newton Messagepad to have access to the location services of the Ricochet network.\nThe Ricochet network has radios mounted on poletops, one radio every half-mile or so. These radios transmit their latitude and longitude, which is used by GPS_Rico to locate a postion. Note that because of the spacing of the radios, the postion returned by GPS_Rico will usually be accurate to within a few hundred feet.\n\nThe program has been tested on the MP 2100 using a Ricochet SX modem.\n\n\nTo install and use GPS_Rico, do the following:\n\n\n1. If you are not already a Ricochet subscriber, go to www.ricochet.com for more information about the system, and for coverage maps.\n\n2. Download and install the necessary packages from http://www.segelflug.de/gps/GPS_Map_e.html\n\nYou will need GPS Map or GPS Lite;\nOne or more map packages\nThe GPS_Rico driver\n\n3. Connect the Ricochet modem, turn it on, and wait for a flashing red or green light. DO NOT CONNECT TO THE INTERNET. GPS_Rico cannot be used while an Internet connection is in progress.\n\nA solid red light indicates that no radios have been found and GPS_Rico will not function.\nAn orange light indicates that an Internet connection is established, and GPS_Rico will not function.\n\n4. Run GPS Map or GPS Map Lite.\n\n5. Go to preferences, and select the Ricochet driver.\n\n6. Close the preferences slip. You might get an error message about the map selection.\n\n7. Choose a map that covers your location, and you should see a bulls-eye with your current location.\n\n8. The \"Satellite Count\" field will show the number of radios that are within range. The other fields (Altitude, speed, Quality, etc) are not available from the Ricochet system and will have default values.\n\n9. When you are done, exit GPS Map and power off the modem if desired.\n\nRevision History:\n1/6/01 Version 1.0\n  Initial Release\n\n4/6/01 Version 1.1\n  Fix bug in 3-digit longitude\n\n\nAll of this stuff is used at your own risk, and that of your Newton. Make backups!\n\nGood luck, and enjoy.\n\nEric Schneck\neschneck@mindspring.com\neschneck@compuserve.com\nemschneck@aol.com\neschneck@ricochet.net\n\nYahoo: Eschneck\nICQ: 49395510\nAOL: emschneck",
+   "chars": 2268
+  },
+  {
+   "file": "GPS Rico.sit/GPS Rico/readme.txt",
+   "kind": "text",
+   "text": "GPS_Rico is an installable driver for GPS Lite for the Newton Messagepad.\nIt allows the owner of a Ricochet serial modem and a Newton Messagepad to have access to the location services of the Ricochet network.\nThe Ricochet network has radios mounted on poletops, one radio every half-mile or so. These radios transmit their latitude and longitude, which is used by GPS_Rico to locate a postion. Note that because of the spacing of the radios, the postion returned by GPS_Rico will usually be accurate to within a few hundred feet.\n\nThe program has been tested on the MP 2100 using a Ricochet SX modem.\n\n\nTo install and use GPS_Rico, do the following:\n\n\n1. If you are not already a Ricochet subscriber, go to www.ricochet.com for more information about the system, and for coverage maps.\n\n2. Download and install the necessary packages from http://www.segelflug.de/gps/GPS_Map_e.html\n\nYou will need GPS Map or GPS Lite;\nOne or more map packages\nThe GPS_Rico driver\n\n3. Connect the Ricochet modem, turn it on, and wait for a flashing red or green light. DO NOT CONNECT TO THE INTERNET. GPS_Rico cannot be used while an Internet connection is in progress.\n\nA solid red light indicates that no radios have been found and GPS_Rico will not function.\nAn orange light indicates that an Internet connection is established, and GPS_Rico will not function.\n\n4. Run GPS Map or GPS Map Lite.\n\n5. Go to preferences, and select the Ricochet driver.\n\n6. Close the preferences slip. You might get an error message about the map selection.\n\n7. Choose a map that covers your location, and you should see a bulls-eye with your current location.\n\n8. The \"Satellite Count\" field will show the number of radios that are within range. The other fields (Altitude, speed, Quality, etc) are not available from the Ricochet system and will have default values.\n\n9. When you are done, exit GPS Map and power off the modem if desired.\n\nRevision History:\n1/6/01 Version 1.0\n  Initial Release\n\n4/6/01 Version 1.1\n  Fix bug in 3-digit longitude\n\n\nAll of this stuff is used at your own risk, and that of your Newton. Make backups!\n\nGood luck, and enjoy.\n\nEric Schneck\neschneck@mindspring.com\neschneck@compuserve.com\nemschneck@aol.com\neschneck@ricochet.net\n\nYahoo: Eschneck\nICQ: 49395510\nAOL: emschneck",
+   "chars": 2268
+  },
+  {
+   "file": "GPS Rico.sit/GPS Rico/Source/Project.txt",
+   "kind": "text",
+   "text": "SetPartFrameSlot ('labels, '_extensions);\n\nSetPartFrameSlot ('deletionScript, FUNC ()\n BEGIN\n  LOCAL SysSoup := GetStores ()[0]:GetSoup (ROM_SystemSoupName);\n  LOCAL Cursor := SysSoup:Query ({indexPath   : 'tag,\n                                  words       : kPackageName,\n                                  entireWords : TRUE\n                                 });\n  LOCAL Prefs := Cursor:Entry ();\n  IF (Prefs)\n     THEN EntryRemoveFromSoupXmit (Prefs, NIL)\n END);\n\n\nconstant kPI := 3.1415926535898;",
+   "chars": 499
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "GPS Rico.sit",
+   "size": 17874,
+   "role": "archive",
+   "download": "unna/drivers/other/GPS-Richochet/GPS Rico.sit"
+  },
+  {
+   "file": "GPS Rico.sit/GPS Rico/Icon\r",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "GPS Rico.sit/GPS Rico/GPS_Rico.pkg",
+   "size": 15692,
+   "role": "package",
+   "download": "unpacked/e6fd5a817789/GPS_Rico.pkg"
+  },
+  {
+   "file": "GPS Rico.sit/GPS Rico/readme.txt",
+   "size": 2339,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "GPS Rico.sit/GPS Rico/Source/Main.t",
+   "size": 14707,
+   "role": "other"
+  },
+  {
+   "file": "GPS Rico.sit/GPS Rico/Source/Project.txt",
+   "size": 500,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "GPS Rico.sit/GPS Rico/Source/GPS_Rico",
+   "size": 718,
+   "role": "other"
+  },
+  {
+   "file": "GPS Rico.sit/GPS Rico/Source/GPS_Rico.rsrc",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "GPS_Rico.pkg",
+   "size": 15692,
+   "role": "package",
+   "download": "unna/drivers/other/GPS-Richochet/GPS_Rico.pkg"
+  },
+  {
+   "file": "readme.txt",
+   "size": 2282,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/drivers/other/GPS-Richochet/readme.txt"
+  }
+ ],
+ "notPackages": []
+}

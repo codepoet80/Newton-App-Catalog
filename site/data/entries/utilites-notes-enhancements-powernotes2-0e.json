@@ -1,0 +1,53 @@
+{
+ "id": "utilites-notes-enhancements-powernotes2-0e",
+ "docs": [
+  {
+   "file": "README.TXT",
+   "kind": "text",
+   "text": "powerNotes 2.0powerNotes 2.0 is the next generation of powerPen Software's stationery designer.  Newton 2.0 already comes with three built in types of notes: lined paper, the checklist, and the outline.  These are accessed by tapping the new button in the Notepad.  With powerNotes, you can create your own personal note and modify it until it looks just the way you like.  powerNotes is highly expandable in that it has support for plug-in tools built into it.  Newton developers can create their own tools very easily by following the soon to be published powerNotes API.  Any developer who is interested should contact powerPen at the email address below.  This version of powerNotes adds many new features which were requested in version 1.1.  It also fixes many of the known defects.  As always, please report any bugs, problems, or feature requests to powerPen@eecs.wsu.edu.  We are also introducing a new way to get your powerNotes tools.  The tools have now been combined into one simple package.  You can now go to our web page, select the tools you want, and then download a package with just those tools in it.  This will save valuable heap on your Newton.  A package which contains all of the commonly used tools is also located in this folder.  There are a few more which can be accessed via our web site if you need them.\nGetting Started\nFor users upgrading from powerNotes 1.1 to powerNotes 2.0.  All of your old data will still be saved in the Notepad and work properly.  Before you install powerNotes 2.0 please be sure to scrub your current version of powerNotes.  You'll also need to scrub all of your tools and install the new ones.  The tools can be found in the Extensions folder of the Extras Drawer on your Newton.  Your old powerNotes 1.1 tools will still work with powerNotes 2.0, but you will not be able to use some of the new features in powerNotes such mailing or xPorting.  All of the tools have been improved so we strongly recommend upgrading to the new ones.\nKnown Defects\t- If you have more than around 25 layouts installed in the Notepad, the popup that appears\t\t\tafter hitting the \"New\" button in the Notepad does not scroll down to the bottom. -\tIf you delete all of your layouts, and try to select a default folder for filing, powerNotes\t\t will report an error.  If you dismiss this error and create a new layout, everything will\t\t\twork fine.\nFilesREADME.TXT\nText file you are reading now.pNote20e.PKG\nInstallable powerNotes program. (English)pNote\nHlp.\nPKG\nInstallable documentation as a Newton Book. (English)\nTools.\nPKG\nCommon tools for use with powerNotes.\nFor more information, please consult the powerNotes World-Wide Web page at:http://www.eecs.wsu.edu/~schlimme/newton/powerNotes.shtmlpowerPen@eecs.wsu.edu16 December 1996",
+   "chars": 2769
+  },
+  {
+   "file": "FAQ.TXT",
+   "kind": "text",
+   "text": "Frequently Asked QuestionspowerNotes 2.0Q: I've created my layout, now how do I use it?\nA: Once you've created your layout, you must install it to the notepad.  To install a layout, tap the Routing button in the lower left part of the screen.   Choose \"Install\" from the pop up Routing list.  This will install your layouts as stationery in the Notepad.  To use the layout once it is installed, tap the new button at the bottom of the Notepad and select the name you created from the list.\nQ: Why doesn't a cell configuration slip pop open when I double tap on the cell?\nA:\tTo open up the configuration slip the cell must be unhighlighted.  Unhighlight the cell by tapping outside the cell you want to configure, and then open the configuration slip by double tapping the cell.\nQ: Some of my cells say \"This layout uses a tool that has been removed.\n\"  How do I fix these cells?\nA: This message means that some of the tools you were using have been deleted or possibly removed with the card.  Reinsert the card or redownload the tools, if necessary.  All your cells will work normally and no information will be lost when you get the needed tools.\nQ: When I eject my card, my notes in the Notepad say \"This note uses stationery that is not installed and can not be displayed.\n\"  How do I fix this?\nA:\tThis is caused because powerNotes is installed on your PCMCIA card.  The Notepad needs to use powerNotes to display stationery created by powerNotes.  To avoid this problem, reinsert the card and file powerNotes and its tools on the internal store.\nQ: When I beam a powerNotes' note from the Notepad, the receiver can't display the note.  Why is this?\nA:\tTo beam a powerNotes' note, the receiver must have powerNotes, the layout that created the note, and all the tools that are used in the layout.  Beam them the necessary items and then the note you were trying to beam will be displayed.   Q: When I change a layout which is already installed in the Notepad, the changes affect the notes I have already created.  How can I avoid this?\nA:\tIf you don't want your changes to take affect on your old notes, you must duplicate the layout and rename it before it is installed.  You can then modify the duplicated layout without affecting the old notes.\nQ: I have installed the new tools, and they look slightly different than before.  What's going on?\nA:\tThe new powerNotes tools contain many new configuration options.  Some of the defaults for these new options may change the look of the tools slightly.  You might have to go back into powerNotes and reconfigure some of your cells.\nQ: powerNotes is slow when I quit or when I remove it from the Newton (i.e removing the card or freezing it).  Why is this?\nA: There are a couple reasons for this, but the main reason is that since powerNotes works with the Notepad, it needs to be sure to tell the Notepad of any changes that are made.  When you quit or remove powerNotes, it is doing a lot of work to make sure your Notepad is up to date and functioning properly.  One way to speed this up is to have the Notepad closed when you are using powerNotes.  To close the Notepad, simply make some other application the backdrop and then tap the close box that will appear in the Notepad.\nQ: My Newton runs out of heap when I use powerNotes. How can I fix this?\nA: Though we have tried to limit the heap usage of powerNotes, powerNotes by it's very nature needs to use some heap to install stationery into your Newton's Notepad.  The more stationery you have installed, the more heap that will be used.  Also, the size of your notes will effect how much heap powerNotes uses.  To help save some heap, you might try using more pages in your stationery, instead of cramming a bunch of fields on one page.  On some strongly heap constrained systems you might not be able to run powerNotes effectively without freeing up some of your heap memory.\nQ: When I create a new note in the Notepad that uses stationery made by powerNotes, it take a little while before my note appears.  Why is this?\nA: Chances are you have a fairly complex note with a lot of fields.  Your stationery is just setting itself up properly during this waiting period.  One way to speed this up slightly would be to spread your cells out onto multiple pages instead of having a lot on one page.\nQ: Where are the Easter Eggs?\nA: Yeah right... you didn't actually expect us to tell you did you?  Here's a hint for one of them.  Washington State University is sometimes referred to as \"Wazzu\".http://www.eecs.wsu.edu/~schlimme/newton/powerNotes.shtmlpowerPen@eecs.wsu.edu15 December 1996",
+   "chars": 4596
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "FAQ.TXT",
+   "size": 4574,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/notes_enhancements/PowerNotes2.0E/FAQ.TXT"
+  },
+  {
+   "file": "README.TXT",
+   "size": 2806,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/notes_enhancements/PowerNotes2.0E/README.TXT"
+  },
+  {
+   "file": "TIN20E.PKG",
+   "size": 46628,
+   "role": "package",
+   "download": "unna/utilites/notes_enhancements/PowerNotes2.0E/TIN20E.PKG"
+  },
+  {
+   "file": "pNote20E.pkg",
+   "size": 75540,
+   "role": "package",
+   "download": "unna/utilites/notes_enhancements/PowerNotes2.0E/pNote20E.pkg"
+  },
+  {
+   "file": "pNoteHlp.pkg",
+   "size": 128420,
+   "role": "package",
+   "download": "unna/utilites/notes_enhancements/PowerNotes2.0E/pNoteHlp.pkg"
+  }
+ ],
+ "notPackages": []
+}

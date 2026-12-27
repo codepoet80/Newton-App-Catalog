@@ -1,0 +1,137 @@
+{
+ "id": "applications-financial-pocketmoney-extras",
+ "docs": [
+  {
+   "file": "ExCHANGE-AT.sit.hqx/Readme.txt",
+   "kind": "text",
+   "text": "ExCHANGE-AT.pkg\n\nExCHANGE-AT.pkg allows you to upload PocketMoney data from the Newton over AppleTalk. You need to download WildCat separately from my website.\n\nInstalling:\n1. Copy the Apple ADPS Tool to your extension folder.\n2. Install Exchange-AT on your Newton.\n3. In WildCat set the Config menu to ADPS Tool\n\nExCHANGE-AT.pkg only supports uploading from PocketMoney to your Mac so you won't be able to download any data from your desktop.\n\nCatamount Software\nPO Box 8276\nEssex VT 05451, USA\nhttp://www.catamount.com\n\nhardy@catamount.com",
+   "chars": 541
+  },
+  {
+   "file": "PQ_to_PM.sit.hqx/PQ_to_PM/Readme.txt",
+   "kind": "text",
+   "text": "PocketQuicken to PocketMoney Translator\n\nAbout\n-----\n\nMAR Software (under contract from Catamount Software) is furnishing a Pocket Quicken™ to Pocket Money™ translator as a result of a large number of requests for a Pocket Quicken™data to Pocket Money data translator.\n\nThe translator will not modify your existing Pocket Quicken data so you can safely translate the data to Pocket Money and try Pocket Money with your existing Pocket Quicken data.\n\n\nRequirements\n------------\n\nPocket Quicken version 1.2\nPocket Money version 2.0f8 or newer\n\n\nUse\n---\n\n1. PocketQuicken should already be installed.\n\n2. Install these packages into your Newton:\n      PQtoPM.pkg,    - the data translator\n      PM.pkg,    - Pocket Money\n\n3. Open PQtoPM.pkg.\n\n4. Tap on \"Send PQ data to PM\" button. This will start the conversion process. If you have  a lot of data in Pocket Quicken this could take a while. When PQtoPM finishes processing proceed to step five.\n\n5. Open Pocket Money.\n\n6. If this is the first time you have opened PocketMoney then Pocket Money will start you out in the Account Prefs screen. You will need to fill in the account information from the accounts you transfered from Pocket Quicken. Close Account Prefs.\n\n7. Tap on the i button and select Prefs.\n\n8. Check the \"Reconstruct popups during Recompute Balances.\" When checked, Pocket Money will add new categories to the category popup when you run the \"Recompute Balances\" utility.\n\n9. Close the Prefs.\n\n10. Tap on the envelope button and select \"Recompute Balances.\" This will add up all of your account balances, and add new categories and payees to the popups. (You can go back into Prefs and uncheck the \"Reconstruct popups during Recompute Balances\" option.)\n\n11. You should be all set to start using Pocket Money with your old Pocket Quicken data.\n\n\nContact Information\n---------------------\n\nHardy Macia\nCatamount Software\nP.O. Box 8276\nEssex VT 05451, USA\n(802) 863-5256\n\ninternet   : hardy@catamount.com\nAOL        : HardyMacia\n\nURL : <http://www.catamount.com>\n\n\nLegal Stuff\n-----------\n\nPocket Money is a trademark of Catamount Software.\nPocket Quicken is a trademark of Intuit.\n\"PQ to PM Translator\" was written by MAR Software for Catamount Software.\n\nMAR Software, creators of Bills To Pay Pro, can be reached at:\n\nMAR Software\n1801 Shore Line Dr\nSuite 233B\nAlameda CA 94501\nemail: info@marsoftware.com\nweb: http://www.marsoftware.com",
+   "chars": 2404
+  },
+  {
+   "file": "PocketMoney.adf",
+   "kind": "text",
+   "text": "// Definition of the PocketMoney program\n//\n//\napplication \"PocketMoney:VtHick\" called \"PocketMoney\"\n// with options { \"nofolders\" }\n\nsoup \"PocketMoney:Accounts:VtHick\" called \"PocketMoney\" of \"PocketMoney:VtHick\"\n\noverview \"PocketMoney\" called \"PocketMoney\" of \"PocketMoney:Accounts:VtHick\" queries \"date\" contains\n\t{\n\tcolumn \"Date\" width 60 is date\n\tcolumn \"Account\" width 80 is account\n\tcolumn \"Category\" width 80 is category\n\tcolumn \"Payee\" width 80 is payee\n\tcolumn \"Amount\" width 80 is amount\n\t}\n\nclass \"PocketMoney:VtHick.Withdraw\" called \"Withdrawal\" of \"PocketMoney:Accounts:VtHick\" contains\n\t{\n\tlabel:string called \"Label\"\n\tdate: datetime called \"Date\"\n\taccount: string called \"Account\"\n\tcategory: string called \"Category\"\n\tpayee: string called \"Payee\"\n\tchknum: string called \"ID#\"\n\tamount:real called \"Amount\"\n\txrate:real called \"Xrate\"\n\tcleared:boolean called \"Cleared\"\n\tdescription:string called \"Memo\"\n\t}\n\nclass \"PocketMoney:VtHick.Deposit\" called \"Deposit\" of \"PocketMoney:Accounts:VtHick\" contains\n\t{\n\tlabel:string called \"Label\"\n\tdate: datetime called \"Date\"\n\taccount: string called \"Account\"\n\tcategory: string called \"Category\"\n\tpayee: string called \"Payer\"\n\tchknum: string called \"ID#\"\n\tamount:real called \"Amount\"\n\txrate:real called \"Xrate\"\n\tcleared:boolean called \"Cleared\"\n\tdescription:string called \"Memo\"\n\t}\n\nclass \"PocketMoney:VtHick.Transfer\" called \"Transfer\" of \"PocketMoney:Accounts:VtHick\" contains\n\t{\n\tlabel:string called \"Label\"\n\tdate: datetime called \"Date\"\n\taccount: string called \"Account\"\n\tcategory: string called \"Category\"\n\tpayee: string called \"Payee\"\n\tchknum: string called \"ID#\"\n\tamount:real called \"Amount\"\n\txrate:real called \"Xrate\"\n\tcleared:boolean called \"Cleared\"\n\tdescription:string called \"Memo\"\n\t}",
+   "chars": 1746
+  },
+  {
+   "file": "PMmanual.pdf",
+   "kind": "pdf",
+   "text": "",
+   "download": "unna/applications/financial/PocketMoney-extras/PMmanual.pdf",
+   "chars": 59318,
+   "preview": "PocketMoney™ User’s Manual\n\nDRAFT\nVersion 2.0b8\n\nApril 6, 1995\n\n\nPocketMoney User’s Guide\n@1996 Catamount Software. All rights reserved.\nAcknowledgments\nSoftware - Hardy Macia - Newton Toolkit\nCover design - David Deranian - Photoshop\nManual - Hardy Macia - Acrobat, ClarisWorks, and Canvas\nManual layout - Terry Lane - QuarkXpress\nEditing - Computer Concepts And Methods and Kristine Chapman\nPrinting - courtesy of the master printer in CA - one step printing\nContact Information\nUS Mail:\n\nCatamount Software\nPO Box 8276\nEssex, VT 05451, USA\n\nPhone:\n\n(802) 863-5256\n\nemail:\n\npocketmoney@catamount.co"
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "ExCHANGE-AT.sit.hqx",
+   "size": 43323,
+   "role": "archive",
+   "download": "unna/applications/financial/PocketMoney-extras/ExCHANGE-AT.sit.hqx"
+  },
+  {
+   "file": "PQ_to_PM.sit.hqx",
+   "size": 12104,
+   "role": "archive",
+   "download": "unna/applications/financial/PocketMoney-extras/PQ_to_PM.sit.hqx"
+  },
+  {
+   "file": "WILDCAT.zip",
+   "size": 166382,
+   "role": "archive",
+   "download": "unna/applications/financial/PocketMoney-extras/WILDCAT.zip"
+  },
+  {
+   "file": "WildCat.hqx",
+   "size": 270785,
+   "role": "archive",
+   "download": "unna/applications/financial/PocketMoney-extras/WildCat.hqx"
+  },
+  {
+   "file": "ExCHANGE-AT.sit.hqx/ExCHANGE-AT.pkg",
+   "size": 31788,
+   "role": "package",
+   "download": "unpacked/1f6eaa18d204/ExCHANGE-AT.pkg"
+  },
+  {
+   "file": "ExCHANGE-AT.sit.hqx/AppleTalk ADSP Tool",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "ExCHANGE-AT.sit.hqx/Readme.txt",
+   "size": 547,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "PMmanual.pdf",
+   "size": 204745,
+   "download": "unna/applications/financial/PocketMoney-extras/PMmanual.pdf",
+   "role": "document",
+   "kind": "pdf"
+  },
+  {
+   "file": "PQ_to_PM.sit.hqx/PQ_to_PM/PQtoPM.pkg",
+   "size": 16148,
+   "role": "package",
+   "download": "unpacked/94e33cbd60e9/PQtoPM.pkg"
+  },
+  {
+   "file": "PQ_to_PM.sit.hqx/PQ_to_PM/Readme.txt",
+   "size": 2412,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "PocketMoney.adf",
+   "size": 1750,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/financial/PocketMoney-extras/PocketMoney.adf"
+  },
+  {
+   "file": "WILDCAT.zip/cdil16.dll",
+   "size": 28304,
+   "role": "other"
+  },
+  {
+   "file": "WILDCAT.zip/wildcat.exe",
+   "size": 77608,
+   "role": "other"
+  },
+  {
+   "file": "WILDCAT.zip/mnp.dll",
+   "size": 31680,
+   "role": "other"
+  },
+  {
+   "file": "WILDCAT.zip/fdil16.dll",
+   "size": 242416,
+   "role": "other"
+  },
+  {
+   "file": "WildCat.hqx/Wilcat ƒ/AppleTalk ADSP Tool",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "WildCat.hqx/Wilcat ƒ/Wildcat v2.1",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "WildCat.hqx/Wilcat ƒ/Apple Modem Tool",
+   "size": 0,
+   "role": "other"
+  }
+ ],
+ "notPackages": []
+}

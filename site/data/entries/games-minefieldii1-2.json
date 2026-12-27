@@ -1,0 +1,28 @@
+{
+ "id": "games-minefieldii1-2",
+ "docs": [
+  {
+   "file": "readme.txt",
+   "kind": "text",
+   "text": "Minefield II 1.2\n\n©1997 Tactile Systems, Inc. ©1993 BugByte Inc.Updated by: Rob Bruce & Michael KrzyzekOriginally by: Kendall J. RedburnVersion Info\n\n1.2\t\tAdded some minimal keyboard support.1.0 (b1-b5)\tConverted and cleaned up to run on Newton OS 2.x. Added some sounds.\t\tAbout\n\nMinefield II is a mine hunting game for the Newton 2.x systems.Playing\n\n1) Object of the game...\tThe object of MineField is to locate all the mines hidden within the playing field.\tThis is usually done by locating and clearing all the cells that do not have mines, while at the same time, avoiding the cells that do have mines.\tOnce you have cleared a square it will either be empty or contain a number. If it is empty then there are no mines in the adjoining squares. If it has a number that indicates how many mines are next to it.3) Flagging mines...\tThere are two ways to flag a mine in MineField you can select which you prefer in the prefs.\tDragging into Cell: This option lets you flag a mine by drawing a line into the cell you want to flag. \tPut your pen down in a difference cell (doesn't matter which) and drag into your cell, then pick up the pen. That cell will be flagged. A single tap clears a cell.\t\tSingle Tapping: A single tap will mark the cell as a bomb. This is safer because the systems sometimes mistakes double taps as single taps.\tDouble taps will clear. \tIn the prefs, you can adjust the amount of time the Newton will wait for a second tap. Making the bar shorter will speed up the time it takes to respond to single taps.3) HeadStart™...\tThe HeadStart™ preference makes playing MineField easier. \tIf you're using HeadStart™, when you hit the new button, the newton will search for a section which doesn't have a bomb in it. \tThis gives you a good place to start playing without exploding right away. \tHeadStartv will also give you help while you play the game. \tTapping in a cleared cell with HeadStart™ on will make the newton search around that cell, and will cause it to uncover any squares which shouldn't have bombs. \tIf you've incorrectly marked a box as being a bomb, you can confuse HeadStart™, so be careful.\tIn the i button\n\nAbout\n\nTells you important information about who wrote it, as well as who, and what helped.Help\n\nBrings up a screen with playing instructions.Prefs\n\nAllows you to choose what sounds will play, whether or not HeadStart™ is on, and how you mark and clear mines.Cost\n\nMinefield II costs $10 US. It will run for 7 days and then expire, unless it's paid for.You can register your copy by calling Tactile Systems at 303-841-1114. Or you can go to <http://rainbow.rmi.net/~rbruce/tactile/orders.html>. Note that this is not a secure server.",
+   "chars": 2676
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "MinFld12.pkg",
+   "size": 75580,
+   "role": "package",
+   "download": "unna/games/MineFieldII1.2/MinFld12.pkg"
+  },
+  {
+   "file": "readme.txt",
+   "size": 2728,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/games/MineFieldII1.2/readme.txt"
+  }
+ ],
+ "notPackages": []
+}

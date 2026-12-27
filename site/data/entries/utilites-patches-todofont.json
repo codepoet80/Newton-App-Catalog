@@ -1,0 +1,28 @@
+{
+ "id": "utilites-patches-todofont",
+ "docs": [
+  {
+   "file": "About ToDoFont",
+   "kind": "text",
+   "text": "ToDoFont.pkg\n\nOn a standard MessagePad 120, the To Do list shows only 9 items at a time, using Casual 12.\n\nThis small package patches it to show 12 items, using Fancy 12.\n\nThe patch doesn’t uninstall itself if you remove the package; you’ll have to restart your Newton PDA to return to the built-in font setting.\n\nCopyright ©1996 Pensée Corporation\nhttp://www.pensee.com/pensee/",
+   "chars": 378
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "About ToDoFont",
+   "size": 378,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/utilites/patches/ToDoFont/About ToDoFont"
+  },
+  {
+   "file": "ToDoFont.pkg",
+   "size": 1924,
+   "role": "package",
+   "download": "unna/utilites/patches/ToDoFont/ToDoFont.pkg"
+  }
+ ],
+ "notPackages": []
+}

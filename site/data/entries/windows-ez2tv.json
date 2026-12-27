@@ -1,0 +1,336 @@
+{
+ "id": "windows-ez2tv",
+ "docs": [
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows95_Drivers/EZ2TV95Readme.txt",
+   "kind": "text",
+   "text": "EZTwin 95 Instruciton - How to install manually using 64K memory windows\n========================================================================\n\n\nPlease follow this installation procedure.  You will need to do it manually\nbecause we still did not have an installation diskette for this latest\nversion.\n\nSorry for the inconvenience.\n\n1. If your computer is running at 800x600 resolution, then change into 640x480.\nYou might be asked to reboot the computer.   Will support 800x600 later.\n\n2. Please make sure to have the following two lines in your config.sys\nfile.\nDEVICE = C:\\WINDOWS\\himem.sys\nDEVICE = C:\\WINDOWS\\emm386.exe NOEMS X=D000-DFFF\n\nAnd double check whether any other application occupied the above area.\n\nIf you want to use 32K windows, then please refer the at the end of this readme.\n\n3. Open system.ini file (under c:\\windows\\) with Notepad and copy the\nfollowing into [boot] section.  Default is for EZ2TV.\n\n;<=EZShow EZTwin video setting.=>\ndisplay.drv=eztwin40.drv\nezaudience=ezvga40.drv\nezpresenter=framebuf.drv\n\neztwinmode=3\nezfast_graphics=0\n\n;EZPresenter=300, EZ2VGA=320, EZ2TV=320\n;ezio_addressbase=0xf300\nezio_addressbase=0xf320\n\nezscreen_address=0xd000\nezfontcache=0\nezdpi=96\nezcursor=0\n\n;EZPresenter=0. EZ2VGA=1, EZ2TV=1\n;ezcardtype=0\nezcardtype=1\n\n;For odd pcmcia controller like Dell\n;ezcontrollerbase=0xFCFC\nezcontrollerbase=0x3E0\n\n\n4. Goto Start->Setup->Control Panel and double click on Display icon.  Then\nselect 'Setting' from the top menu.  Select 'Change Display Type' then you will\nsee the popup menu showing the below example.\n  ===========\nAdaptor\nTrident Super VGA - This is within a Box and can be different depending upon\neach mfr.\n\nMfr.                Trident Micro systems\nversion          4.0\ncurrent file     framebuf.drv,*vdd,*vflatd\n  ===========\n\nCheck the curent file to see what is yours.  Mostly framebuf.drv then just\ngo to next step 5.\n\nIf different, then copy the first part (framebuf.drv part) and replace the\nsecond line of the above pt.2 like the below example. (Let's say your\ncurrent file name is ABCDE.drv) Then should be read as follow\n\nezpresenter=ABCDE.drv\n    instead of\nezpresenter=framebuf.drv\n\n5. Find display.drv=pnpdrvr.drv and type ; at the front then it will show\nlike below.\n;display.drv=pnpdrvr.drv\n\nNOTE:  display.drv=eztwin40.drv should be active always.  If you find any\nother display.drv=xxx, then please rem out by putting ; at he beginning of line.\n\n6. Copy eztwin40.drv and ezvga40.drv from the floppy and paste into\nc:windows/system/ directory.\n\n7. Plug the card into PCMCIA slot\n\n8. Reboot\n------------------------\n\n\n32k Memory windows\n====================\n\nIn order to use 32K instead of 64k, you need to make a change on 3 different lines as below, and replace ezvga40.drv with ezvga40.drv dated 6/4/98 (143,528 bytes).  If you need it, please email to us.\n\n1. In config.sys\n\nDEVICE = C:\\WINDOWS\\emm386.exe NOEMS X=D000-D7FF\n\nor x=D800-Dfff or x=E000-E7ff or x=E800-Efff\n\n\n2. In System.ini\n\nezscreen_address=0xd000\n\nor 0xd800 or 0xe000 or 0xe800\n\nThe above two lines should be match each other.\n\n\nFor exmaple, if you select d800-dfff, then these figure sould be used in Config.sys and System.ini as below:\n\nDEVICE = C:\\WINDOWS\\emm386.exe NOEMS X=D800-DFFF\n\nezscreen_address=0xd800\n\n\n3. In system.ini\n\nezfast_graphics=2\n\nNOTE:  For 64K windows, ezfast_graphics=0\n\n==================================\n\n<Trouble Shooting>\n\n1.  Please NOTE that Win 95 will replace the below line in system.ini file (C:\\Windows)\ndisplay=eztwin40.drv  ---->>  display.drv=pnpdrvr.drv\nIt happens only when the computer is reboot.  When you finish and start in normal\nway, this changes wold not happen.\n\n\nIf NOt works properly, then goto c:\\Windows\\system.ini (using Notepad) to find\nthe below line :\ndispaly=pnpdrvr.drv\n\nCorrect it to:\ndispaly=eztwin40.drv\n\nAnd then reboot the computer.\n\n2.  When you are using ez2tv, please make sure to install ez2tvsetup.exe application on your computer.\n\nAfter installation finished, run it then you'll find one icon on the system tray.  Click it to bring GUI menu on windows.\n\n\n============================\n\nFor any trouble or quesitons, please prepare Serial# of the card and your Computer\nBrand and Model name and the nature of problem.\n\nEmail to: support@ezshow.com\n\n\nEZShow Systems Inc\t*********************************\n7688 Aubrey St.\t\tDisplay Screen & PowerPoint on TV\nBurnaby V5A 1K7         *********************************\nCanada\n                               EZ2TV for H/PC\n<http://www.ezshow.com>        EZ2TV for Newton\n\nTel:1-640-299-2033      *********************************\nFax:1-640-299-5118      Display Screen & PowerPoint on TV\n*********************************************************",
+   "chars": 4709
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows95_Drivers/_vti_cnf/EZ2TV95Readme.txt",
+   "kind": "text",
+   "text": "vti_encoding:SR|utf8-nl\nvti_author:SR|gmoody\nvti_timecreated:TR|06 Oct 2001 23:36:44 -0500\nvti_modifiedby:SR|gmoody\nvti_backlinkinfo:VX|\nvti_extenderversion:SR|3.0.2.1330\nvti_timelastmodified:TR|06 Oct 2001 23:36:44 -0500",
+   "chars": 221
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows98_Drivers/EZCardSetup.vbp",
+   "kind": "text",
+   "text": "Type=Exe\nForm=frmPopUp.frm\nModule=Module1; icon.bas\nForm=RaySetup.frm\nIconForm=\"RaySetup\"\nStartup=\"frmPopUp\"\nHelpFile=\"\"\nTitle=\"EZCardSetup\"\nExeName32=\"EZ2TVSetup.exe\"\nPath32=\"..\\EZCard2TV Setup\"\nCommand32=\"\"\nName=\"Project1\"\nHelpContextID=\"0\"\nCompatibleMode=\"0\"\nMajorVer=1\nMinorVer=0\nRevisionVer=0\nAutoIncrementVer=0\nServerSupportFiles=0\nVersionCompanyName=\"EZShow Systems Inc.\"\nCompilationType=0\nOptimizationType=0\nFavorPentiumPro(tm)=0\nCodeViewDebugInfo=0\nNoAliasing=0\nBoundsCheck=0\nOverflowCheck=0\nFlPointCheck=0\nFDIVCheck=0\nUnroundedFP=0\nStartMode=0\nUnattended=0\nThreadPerObject=0\nMaxNumberOfThreads=1",
+   "chars": 605
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows98_Drivers/EZCardSetup.vbw",
+   "kind": "text",
+   "text": "frmPopUp = 0, 0, 0, 0, C, 0, 0, 518, 262, C\nModule1 = 0, 0, 540, 223,\nRaySetup = 66, 66, 562, 332, Z, 66, 66, 584, 328,",
+   "chars": 119
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows98_Drivers/frmpopup.frm",
+   "kind": "text",
+   "text": "VERSION 5.00\nBegin VB.Form frmPopUp\n   BorderStyle     =   3  'Fixed Dialog\n   ClientHeight    =   525\n   ClientLeft      =   3735\n   ClientTop       =   2850\n   ClientWidth     =   1560\n   ClipControls    =   0   'False\n   ControlBox      =   0   'False\n   Icon            =   \"frmPopUp.frx\":0000\n   LinkTopic       =   \"Form1\"\n   MaxButton       =   0   'False\n   MinButton       =   0   'False\n   PaletteMode     =   1  'UseZOrder\n   ScaleHeight     =   525\n   ScaleWidth      =   1560\n   ShowInTaskbar   =   0   'False\n   Begin VB.PictureBox Msghook1\n      Height          =   480\n      Left            =   0\n      ScaleHeight     =   420\n      ScaleWidth      =   1140\n      TabIndex        =   2\n      Top             =   840\n      Width           =   1200\n   End\n   Begin VB.Label Label2\n      Caption         =   \"Exit\"\n      Height          =   225\n      Left            =   225\n      TabIndex        =   1\n      Top             =   315\n      Width           =   1275\n   End\n   Begin VB.Label Label1\n      Caption         =   \"Modify Setup...\"\n      Height          =   225\n      Left            =   210\n      TabIndex        =   0\n      Top             =   45\n      Width           =   1170\n   End\nEnd\nAttribute VB_Name = \"frmPopUp\"\nAttribute VB_GlobalNameSpace = False\nAttribute VB_Creatable = False\nAttribute VB_PredeclaredId = True\nAttribute VB_Exposed = False\nOption Explicit\nDim nPos As Integer\n\nConst WM_USER = &H400\nConst WM_LBUTTONDOWN = &H201\n\n\nPrivate Sub Form_Load()\n    Dim nd As NOTIFYICONDATA\n    Dim nRet As Integer\n    Dim OutputStr As String\n    Dim FilterStr As String\n\n    gWH = Me.hwnd\n    gMsgToTrap = WM_USER + 1\n    Hook\n\n    Load RaySetup\n\n    nd.cbSize = Len(nd)\n    nd.hwnd = frmPopUp.hwnd\n    nd.uID = 100\n    nd.uCallbackMessage = WM_USER + 1\n    nd.hIcon = frmPopUp.Icon\n    nd.uFlags = NIF_MESSAGE Or NIF_ICON Or NIF_TIP\n    If RaySetup.chkVGAOnly.Value = 1 Then\n        OutputStr = \"VGA Only\"\n    Else\n        If RaySetup.optCompOut.Value = True Then\n            OutputStr = \"Comp Out\"\n        Else\n            OutputStr = \"SVHS Out\"\n        End If\n    End If\n    If RaySetup.optFilterNone.Value = True Then\n        FilterStr = \"No Filtering \"\n    ElseIf RaySetup.optFilterMedium.Value = True Then\n        FilterStr = \"Medium Filter\"\n    ElseIf RaySetup.optFilterMax.Value = True Then\n        FilterStr = \"Maximum Filter\"\n    End If\n    nd.szTip = \"EZCard2TV is currently set up for \" & OutputStr & \" - \" & FilterStr\n    nRet = Shell_NotifyIconA(NIM_ADD, nd)\n\n    Me.Hide\n\nEnd Sub\n\n\nPrivate Sub Form_Unload(Cancel As Integer)\n    Dim nd As NOTIFYICONDATA\n    Dim nRet As Integer\n\n\n    nd.cbSize = Len(nd)\n    nd.hwnd = frmPopUp.hwnd\n    nd.uID = vbNull\n    nd.uCallbackMessage = vbNull\n    nd.uFlags = NIF_MESSAGE Or NIF_ICON Or NIF_TIP\n    nRet = Shell_NotifyIconA(NIM_DELETE, nd)\n\n    DoEvents\n\n    Unhook\nEnd Sub\n\n\nPrivate Sub Label1_Click()\n    RaySetup.Show\nEnd Sub",
+   "chars": 2911
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows98_Drivers/frmpopup.log",
+   "kind": "text",
+   "text": "Line 37: Class MsghookLib.Msghook of control Msghook1 was not a loaded control class.\nLine 40: The property name _Version in Msghook1 is invalid.\nLine 41: The property name _ExtentX in Msghook1 is invalid.\nLine 42: The property name _ExtentY in Msghook1 is invalid.\nLine 43: The property name _StockProps in Msghook1 is invalid.",
+   "chars": 328
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows98_Drivers/raysetup.frm",
+   "kind": "text",
+   "text": "VERSION 5.00\nBegin VB.Form RaySetup\n   BorderStyle     =   3  'Fixed Dialog\n   Caption         =   \"EZ2TV\"\n   ClientHeight    =   4665\n   ClientLeft      =   2115\n   ClientTop       =   435\n   ClientWidth     =   3555\n   Icon            =   \"RaySetup.frx\":0000\n   LinkTopic       =   \"Form1\"\n   MaxButton       =   0   'False\n   MinButton       =   0   'False\n   PaletteMode     =   1  'UseZOrder\n   ScaleHeight     =   4665\n   ScaleWidth      =   3555\n   ShowInTaskbar   =   0   'False\n   Begin VB.CheckBox chkColorBar\n      Caption         =   \"Color Bar Select\"\n      Height          =   255\n      Left            =   1800\n      TabIndex        =   22\n      Top             =   960\n      Width           =   1695\n   End\n   Begin VB.CommandButton cmdHorizAdjust\n      Caption         =   \"Horiz\"\n      Height          =   315\n      Left            =   1845\n      TabIndex        =   21\n      Top             =   4200\n      Width           =   690\n   End\n   Begin VB.CommandButton cmdVertAdjust\n      Caption         =   \"Vert\"\n      Height          =   315\n      Left            =   2760\n      TabIndex        =   20\n      Top             =   4200\n      Width           =   690\n   End\n   Begin VB.CommandButton cmdExit\n      Caption         =   \"Exit\"\n      Height          =   375\n      Left            =   240\n      TabIndex        =   19\n      Top             =   3720\n      Width           =   1275\n   End\n   Begin VB.CommandButton cmdCancel\n      Caption         =   \"Cancel\"\n      Height          =   375\n      Left            =   240\n      TabIndex        =   18\n      Top             =   3240\n      Width           =   1275\n   End\n   Begin VB.CommandButton cmdOK\n      Caption         =   \"OK\"\n      Height          =   375\n      Left            =   240\n      TabIndex        =   17\n      Top             =   2760\n      Width           =   1275\n   End\n   Begin VB.CheckBox chkBlanking\n      Caption         =   \"Video Blank Select\"\n      Height          =   255\n      Left            =   1800\n      TabIndex        =   16\n      Top             =   240\n      Width           =   1770\n   End\n   Begin VB.Frame Frame1\n      Caption         =   \"Blanking Color\"\n      Height          =   675\n      Left            =   1785\n      TabIndex        =   13\n      Top             =   1275\n      Width           =   1695\n      Begin VB.OptionButton optBlankBlack\n         Caption         =   \"Black\"\n         Height          =   255\n         Left            =   945\n         TabIndex        =   15\n         Top             =   315\n         Width           =   720\n      End\n      Begin VB.OptionButton optBlankBlue\n         Caption         =   \"Blue\"\n         Height          =   255\n         Left            =   120\n         TabIndex        =   14\n         Top             =   315\n         Value           =   -1  'True\n         Width           =   975\n      End\n   End\n   Begin VB.CheckBox chkPhase\n      Caption         =   \"Video Phase Select\"\n      Height          =   285\n      Left            =   1800\n      TabIndex        =   12\n      Top             =   600\n      Width           =   1695\n   End\n   Begin VB.CommandButton cmdAdvanced\n      Caption         =   \"Advanced >>\"\n      Height          =   375\n      Left            =   240\n      TabIndex        =   11\n      Top             =   4200\n      Width           =   1275\n   End\n   Begin VB.Frame Frame6\n      Caption         =   \"Standard\"\n      Height          =   645\n      Left            =   1785\n      TabIndex        =   8\n      Top             =   2010\n      Width           =   1695\n      Begin VB.OptionButton optPAL\n         Caption         =   \"PAL\"\n         Height          =   255\n         Left            =   945\n         TabIndex        =   10\n         Top             =   315\n         Width           =   660\n      End\n      Begin VB.OptionButton optNTSC\n         Caption         =   \"NTSC\"\n         Height          =   255\n         Left            =   105\n         TabIndex        =   9\n         Top             =   315\n         Value           =   -1  'True\n         Width           =   765\n      End\n   End\n   Begin VB.CheckBox chkVGAOnly\n      Caption         =   \"Display on VGA only, or\"\n      Height          =   495\n      Left            =   210\n      TabIndex        =   7\n      Top             =   120\n      Value           =   1  'Checked\n      Width           =   1380\n   End\n   Begin VB.Frame frmOutputEnable\n      Caption         =   \"Output Signal\"\n      Enabled         =   0   'False\n      Height          =   855\n      Left            =   210\n      TabIndex        =   4\n      Top             =   630\n      Width           =   1275\n      Begin VB.OptionButton optSVHSOut\n         Caption         =   \"S-VHS\"\n         Enabled         =   0   'False\n         Height          =   255\n         Left            =   120\n         TabIndex        =   6\n         Top             =   480\n         Width           =   1095\n      End\n      Begin VB.OptionButton optCompOut\n         Caption         =   \"Composite\"\n         Enabled         =   0   'False\n         Height          =   255\n         Left            =   120\n         TabIndex        =   5\n         Top             =   240\n         Value           =   -1  'True\n         Width           =   1095\n      End\n   End\n   Begin VB.Frame Frame3\n      Caption         =   \"Filter Selection\"\n      Height          =   1095\n      Left            =   240\n      TabIndex        =   0\n      Top             =   1560\n      Width           =   1275\n      Begin VB.OptionButton optFilterMax\n         Caption         =   \"Maximum\"\n         Height          =   255\n         Left            =   120\n         TabIndex        =   3\n         Top             =   720\n         Width           =   1095\n      End\n      Begin VB.OptionButton optFilterMedium\n         Caption         =   \"Medium\"\n         Height          =   255\n         Left            =   120\n         TabIndex        =   2\n         Top             =   480\n         Value           =   -1  'True\n         Width           =   1095\n      End\n      Begin VB.OptionButton optFilterNone\n         Caption         =   \"None\"\n         Height          =   255\n         Left            =   120\n         TabIndex        =   1\n         Top             =   240\n         Width           =   975\n      End\n   End\n   Begin VB.Shape shapeImage\n      FillColor       =   &H0000FF00&\n      FillStyle       =   0  'Solid\n      Height          =   885\n      Left            =   2160\n      Top             =   3060\n      Width           =   990\n   End\n   Begin VB.Shape shapeScreen\n      FillColor       =   &H00C0C0C0&\n      FillStyle       =   0  'Solid\n      Height          =   1275\n      Left            =   1965\n      Top             =   2880\n      Width           =   1380\n   End\nEnd\nAttribute VB_Name = \"RaySetup\"\nAttribute VB_GlobalNameSpace = False\nAttribute VB_Creatable = False\nAttribute VB_PredeclaredId = True\nAttribute VB_Exposed = False\nConst DisplayChoice = 42\nConst SizeOfWord = 2\n\nConst RayCmdBlankToggle = 1\nConst RayCmdHShift = 3\nConst RayCmdVShift = 2\nConst RayCmdSignalNormal = 7\nConst RayCmdSignalBlack = 4\nConst RayCmdSignalBars = 6\nConst RayCmdSignalRamp = 5\nConst RayCmdStandardNTSC = 8\nConst RayCmdStandardPAL = 9\nConst RayCmdFilterToggle = 16\nConst RayCmdCompToggle = 20\nConst RayCmdSVHSToggle = 21\nConst RayCmdPhaseToggle = 22\nConst RayCmdResetToggle = 23\nConst RayCmdPowerToggle = 24\nConst RayCmdBlankBlack = 32\nConst RayCmdBlankBlue = 33\nConst RayCmdInit = 127\n\nConst CompOut = 0\nConst SVHSOut = 1\n\nPublic DisplayMode As Integer\nPublic advancedShowing As Boolean\nPublic UpdateCard As Boolean\nPublic curHorizValue As Integer\nPublic curHorizDirection As Integer\nPublic curVertValue As Integer\nPublic curVertDirection As Integer\nPublic curFilter As Integer\n\nPrivate Declare Function ExtEscape Lib \"GDI32\" (ByVal hDC As Long, ByVal nEscape As Integer, ByVal nCount As Integer, lpInData As Any, ByVal cbOutput As Integer, lpOutData As Any) As Integer\n\nPrivate Sub chkBlanking_Click()\n    If UpdateCard = True Then\n        result% = ExtEscape(Me.hDC, DisplayChoice, SizeOfWord, RayCmdBlankToggle, 0&, 0&)\n    End If\nEnd Sub\n\nPrivate Sub chkColorBar_Click()\n    Dim i As Integer\n\n    If chkColorBar.Value = 1 Then\n        For i = 1 To 4 - curFilter\n            result% = ExtEscape(Me.hDC, DisplayChoice, SizeOfWord, RayCmdFilterToggle, 0&, 0&)\n        Next i\n    Else\n        For i = 1 To curFilter\n            result% = ExtEscape(Me.hDC, DisplayChoice, SizeOfWord, RayCmdFilterToggle, 0&, 0&)\n        Next i\n    End If\nEnd Sub\n\nPrivate Sub chkPhase_Click()\n    If UpdateCard = True Then\n        result% = ExtEscape(Me.hDC, DisplayChoice, SizeOfWord, RayCmdPhaseToggle, 0&, 0&)\n    End If\nEnd Sub\n\nPrivate Sub chkVGAOnly_Click()\n    If chkVGAOnly.Value = 1 Then\n        frmOutputEnable.Enabled = False\n        optCompOut.Enabled = False\n        optSVHSOut.Enabled = False\n        result% = ExtEscape(Me.hDC, DisplayChoice, SizeOfWord, RayCmdResetToggle, 0&, 0&)\n    Else\n        frmOutputEnable.Enabled = True\n        optCompOut.Enabled = True\n        optSVHSOut.Enabled = True\n        result% = ExtEscape(Me.hDC, DisplayChoice, SizeOfWord, RayCmdInit, 0&, 0&)\n        DisplayMode = CompOut\n        optCompOut.Value = True\n        optFilterMax.Value = True\n        UpdateCard = False\n        chkBlanking.Value = 0\n        chkPhase.Value = 0\n        UpdateCard = True\n        curHorizValue = 0\n        curHorizDirection = 8\n        curVertValue = 0\n        curVertDirection = 8\n        shapeImage.Move shapeScreen.Left + 192, shapeScreen.Top + 192\n    End If\nEnd Sub\n\nPrivate Sub cmdAdvanced_Click()\n    If advancedShowing = True Then\n        cmdAdvanced.Caption = \"Advanced>>\"\n        RaySetup.Width = 1800\n        advancedShowing = False\n    Else\n        cmdAdvanced.Caption = \"<<Advanced\"\n        RaySetup.Width = 3765\n        advancedShowing = True\n    End If\nEnd Sub\n\nPrivate Sub cmdCancel_Click()\n    ReadSettingsFromFile\n    Me.Visible = False\nEnd Sub\n\nPrivate Sub cmdExit_Click()\n\n    Dim nd As NOTIFYICONDATA\n    Dim nRet As Integer\n\n    nd.uID = 100\n    nd.cbSize = Len(nd)\n    nd.hwnd = frmPopUp.hwnd\n    nd.uCallbackMessage = WM_USER + 1\n    nRet = Shell_NotifyIconA(NIM_DELETE, nd)\n\n    SaveSettingsToFile\n    Unload RaySetup\n    Unload frmPopUp\n    End\n\nEnd Sub\n\nPrivate Sub cmdHorizAdjust_Click()\n    If curHorizValue = 64 Then\n        curHorizDirection = -8\n    ElseIf curHorizValue = -64 Then\n        curHorizDirection = 8\n    End If\n    curHorizValue = curHorizValue + curHorizDirection\n    shapeImage.Move shapeScreen.Left + 192 + curHorizValue * 3\n    result% = ExtEscape(Me.hDC, DisplayChoice, SizeOfWord, RayCmdHShift, 0&, 0&)\nEnd Sub\n\nPrivate Sub cmdOK_Click()\n    SaveSettingsToFile\n    Me.Visible = False\nEnd Sub\n\n\nPrivate Sub cmdVertAdjust_Click()\n    If curVertValue = 64 Then\n        curVertDirection = -8\n    ElseIf curVertValue = -64 Then\n        curVertDirection = 8\n    End If\n    curVertValue = curVertValue + curVertDirection\n    shapeImage.Move shapeImage.Left, shapeScreen.Top + 192 + curVertValue * 3\n    result% = ExtEscape(Me.hDC, DisplayChoice, SizeOfWord, RayCmdVShift, 0&, 0&)\nEnd Sub\n\nPrivate Sub Form_Load()\n    Me.Width = 1800\n    Me.Top = 0\n    Me.Left = 0\n    advancedShowing = False\n    ReadSettingsFromFile\n    curFilter = 1\n    result% = ExtEscape(Me.hDC, DisplayChoice, SizeOfWord, RayCmdResetToggle, 0&, 0&)\n    result% = ExtEscape(Me.hDC, DisplayChoice, SizeOfWord, RayCmdInit, 0&, 0&)\nEnd Sub\n\n\nPrivate Sub optBlankBlack_Click()\n    result% = ExtEscape(Me.hDC, DisplayChoice, SizeOfWord, RayCmdBlankBlack, 0&, 0&)\nEnd Sub\n\nPrivate Sub optBlankBlue_Click()\n    result% = ExtEscape(Me.hDC, DisplayChoice, SizeOfWord, RayCmdBlankBlue, 0&, 0&)\nEnd Sub\n\nPrivate Sub optCompOut_Click()\n    If DisplayMode = SVHSOut Then\n        result% = ExtEscape(Me.hDC, DisplayChoice, SizeOfWord, RayCmdCompToggle, 0&, 0&)\n        result% = ExtEscape(Me.hDC, DisplayChoice, SizeOfWord, RayCmdSVHSToggle, 0&, 0&)\n        DisplayMode = CompOut\n    End If\nEnd Sub\n\nPrivate Sub optFilterMax_Click()\n    Dim i As Integer\n    Dim counter As Integer\n\n    If chkColorBar.Value = 0 Then\n        counter = 1 - curFilter\n        If counter < 0 Then\n            counter = counter + 4\n        End If\n\n        For i = 1 To counter\n            result% = ExtEscape(Me.hDC, DisplayChoice, SizeOfWord, RayCmdFilterToggle, 0&, 0&)\n        Next i\n    End If\n\n    curFilter = 1\nEnd Sub\n\nPrivate Sub optFilterMedium_Click()\n    Dim i As Integer\n    Dim counter As Integer\n\n    If chkColorBar.Value = 0 Then\n        counter = 2 - curFilter\n        If counter < 0 Then\n            counter = counter + 4\n        End If\n\n        For i = 1 To counter\n            result% = ExtEscape(Me.hDC, DisplayChoice, SizeOfWord, RayCmdFilterToggle, 0&, 0&)\n        Next i\n    End If\n\n    curFilter = 2\nEnd Sub\n\nPrivate Sub optFilterNone_Click()\n    Dim i As Integer\n    Dim counter As Integer\n\n    If chkColorBar.Value = 0 Then\n        counter = 3 - curFilter\n        If counter < 0 Then\n            counter = counter + 4\n        End If\n\n        For i = 1 To counter\n            result% = ExtEscape(Me.hDC, DisplayChoice, SizeOfWord, RayCmdFilterToggle, 0&, 0&)\n        Next i\n    End If\n\n    curFilter = 3\nEnd Sub\n\nPrivate Sub optSVHSOut_Click()\n    If DisplayMode = CompOut Then\n        result% = ExtEscape(Me.hDC, DisplayChoice, SizeOfWord, RayCmdCompToggle, 0&, 0&)\n        result% = ExtEscape(Me.hDC, DisplayChoice, SizeOfWord, RayCmdSVHSToggle, 0&, 0&)\n        DisplayMode = SVHSOut\n    End If\nEnd Sub\n\nPrivate Sub scrollHorizontal_Change()\n    shapeImage.Move shapeScreen.Left + 192 + scrollHorizontal.Value * 3\nEnd Sub\n\nPrivate Sub scrollVertical_Change()\n    shapeImage.Move shapeImage.Left, shapeScreen.Top + 192 + scrollVertical.Value * 3\nEnd Sub\n\nPublic Sub SaveSettingsToFile()\n    SaveSetting \"EZCard\", \"ActiveOut\", \"VGAOnly\", chkVGAOnly.Value\n    SaveSetting \"EZCard\", \"ActiveOut\", \"CompOut\", optCompOut.Value\n    SaveSetting \"EZCard\", \"ActiveOut\", \"SVHSOut\", optSVHSOut.Value\n    SaveSetting \"EZCard\", \"Standard\", \"NTSC\", optNTSC.Value\n    SaveSetting \"EZCard\", \"Standard\", \"PAL\", optPAL.Value\n    SaveSetting \"EZCard\", \"Blanking\", \"BlankOn\", chkBlanking.Value\n    SaveSetting \"EZCard\", \"Blanking\", \"Blue\", optBlankBlue.Value\n    SaveSetting \"EZCard\", \"Blanking\", \"Black\", optBlankBlack.Value\n    SaveSetting \"EZCard\", \"Filter\", \"None\", optFilterNone.Value\n    SaveSetting \"EZCard\", \"Filter\", \"Medium\", optFilterMedium.Value\n    SaveSetting \"EZCard\", \"Filter\", \"Maximum\", optFilterMax.Value\n    SaveSetting \"EZCard\", \"Position\", \"Horizontal\", curHorizValue\n    SaveSetting \"EZCard\", \"Position\", \"Vertical\", curVertValue\n    SaveSetting \"EZCard\", \"Direction\", \"Horizontal\", curHorizDirection\n    SaveSetting \"EZCard\", \"Direction\", \"Vertical\", curVertDirection\n    SaveSetting \"EZCard\", \"Phase\", \"Phase\", chkPhase.Value\n\nEnd Sub\n\nPublic Sub ReadSettingsFromFile()\n    chkVGAOnly.Value = GetSetting(\"EZCard\", \"ActiveOut\", \"VGAOnly\", 1)\n    optCompOut.Value = GetSetting(\"EZCard\", \"ActiveOut\", \"CompOut\", True)\n    optSVHSOut.Value = GetSetting(\"EZCard\", \"ActiveOut\", \"SVHSOut\", False)\n    optNTSC.Value = GetSetting(\"EZCard\", \"Standard\", \"NTSC\", True)\n    optPAL.Value = GetSetting(\"EZCard\", \"Standard\", \"PAL\", False)\n    chkBlanking.Value = GetSetting(\"EZCard\", \"Blanking\", \"BlankOn\", 0)\n    optBlankBlue.Value = GetSetting(\"EZCard\", \"Blanking\", \"Blue\", True)\n    optBlankBlack.Value = GetSetting(\"EZCard\", \"Blanking\", \"Black\", False)\n    optFilterNone.Value = GetSetting(\"EZCard\", \"Filter\", \"None\", False)\n    optFilterMedium.Value = GetSetting(\"EZCard\", \"Filter\", \"Medium\", True)\n    optFilterMax.Value = GetSetting(\"EZCard\", \"Filter\", \"Maximum\", False)\n    curHorizValue = GetSetting(\"EZCard\", \"Position\", \"Horizontal\", 0)\n    curHorizDirection = GetSetting(\"EZCard\", \"Direction\", \"Horizontal\", 8)\n    curVertValue = GetSetting(\"EZCard\", \"Position\", \"Vertical\", 0)\n    curVertDirection = GetSetting(\"EZCard\", \"Direction\", \"Vertical\", 8)\n    shapeImage.Move shapeScreen.Left + 192 + curHorizValue * 3, shapeScreen.Top + 192 + curVertValue * 3\n    chkPhase.Value = GetSetting(\"EZCard\", \"Phase\", \"Phase\", 0)\nEnd Sub",
+   "chars": 16116
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows95_Drivers/_vti_cnf/eztwin40.drv",
+   "kind": "text",
+   "text": "vti_encoding:SR|utf8-nl\nvti_author:SR|gmoody\nvti_timecreated:TR|06 Oct 2001 23:36:45 -0500\nvti_modifiedby:SR|gmoody\nvti_backlinkinfo:VX|\nvti_extenderversion:SR|3.0.2.1330\nvti_timelastmodified:TR|06 Oct 2001 23:36:45 -0500",
+   "chars": 221
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows95_Drivers/_vti_cnf/ezvga40.drv",
+   "kind": "text",
+   "text": "vti_encoding:SR|utf8-nl\nvti_author:SR|gmoody\nvti_timecreated:TR|06 Oct 2001 23:36:45 -0500\nvti_modifiedby:SR|gmoody\nvti_backlinkinfo:VX|\nvti_extenderversion:SR|3.0.2.1330\nvti_timelastmodified:TR|06 Oct 2001 23:36:45 -0500",
+   "chars": 221
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows98_Drivers/_vti_cnf/ez2tvset.exe",
+   "kind": "text",
+   "text": "vti_encoding:SR|utf8-nl\nvti_author:SR|gmoody\nvti_timecreated:TR|06 Oct 2001 23:36:46 -0500\nvti_modifiedby:SR|gmoody\nvti_backlinkinfo:VX|\nvti_extenderversion:SR|3.0.2.1330\nvti_timelastmodified:TR|06 Oct 2001 23:36:46 -0500",
+   "chars": 221
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows98_Drivers/_vti_cnf/EZ2TVSetup.exe",
+   "kind": "text",
+   "text": "vti_encoding:SR|utf8-nl\nvti_author:SR|gmoody\nvti_timecreated:TR|06 Oct 2001 23:36:46 -0500\nvti_modifiedby:SR|gmoody\nvti_backlinkinfo:VX|\nvti_extenderversion:SR|3.0.2.1330\nvti_timelastmodified:TR|06 Oct 2001 23:36:46 -0500",
+   "chars": 221
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows98_Drivers/_vti_cnf/EZCardSetup.vbp",
+   "kind": "text",
+   "text": "vti_encoding:SR|utf8-nl\nvti_author:SR|gmoody\nvti_timecreated:TR|06 Oct 2001 23:36:46 -0500\nvti_modifiedby:SR|gmoody\nvti_backlinkinfo:VX|\nvti_extenderversion:SR|3.0.2.1330\nvti_timelastmodified:TR|06 Oct 2001 23:36:46 -0500",
+   "chars": 221
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows98_Drivers/_vti_cnf/EZCardSetup.vbw",
+   "kind": "text",
+   "text": "vti_encoding:SR|utf8-nl\nvti_author:SR|gmoody\nvti_timecreated:TR|06 Oct 2001 23:36:46 -0500\nvti_modifiedby:SR|gmoody\nvti_backlinkinfo:VX|\nvti_extenderversion:SR|3.0.2.1330\nvti_timelastmodified:TR|06 Oct 2001 23:36:46 -0500",
+   "chars": 221
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows98_Drivers/_vti_cnf/ezwrench.ico",
+   "kind": "text",
+   "text": "vti_encoding:SR|utf8-nl\nvti_author:SR|gmoody\nvti_timecreated:TR|06 Oct 2001 23:36:46 -0500\nvti_modifiedby:SR|gmoody\nvti_backlinkinfo:VX|\nvti_extenderversion:SR|3.0.2.1330\nvti_timelastmodified:TR|06 Oct 2001 23:36:46 -0500",
+   "chars": 221
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows98_Drivers/_vti_cnf/ezwrnch3.ico",
+   "kind": "text",
+   "text": "vti_encoding:SR|utf8-nl\nvti_author:SR|gmoody\nvti_timecreated:TR|06 Oct 2001 23:36:46 -0500\nvti_modifiedby:SR|gmoody\nvti_backlinkinfo:VX|\nvti_extenderversion:SR|3.0.2.1330\nvti_timelastmodified:TR|06 Oct 2001 23:36:46 -0500",
+   "chars": 221
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows98_Drivers/_vti_cnf/frmpopup.frm",
+   "kind": "text",
+   "text": "vti_encoding:SR|utf8-nl\nvti_author:SR|gmoody\nvti_timecreated:TR|06 Oct 2001 23:36:46 -0500\nvti_modifiedby:SR|gmoody\nvti_backlinkinfo:VX|\nvti_extenderversion:SR|3.0.2.1330\nvti_timelastmodified:TR|06 Oct 2001 23:36:46 -0500",
+   "chars": 221
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows98_Drivers/_vti_cnf/frmpopup.frx",
+   "kind": "text",
+   "text": "vti_encoding:SR|utf8-nl\nvti_author:SR|gmoody\nvti_timecreated:TR|06 Oct 2001 23:36:46 -0500\nvti_modifiedby:SR|gmoody\nvti_backlinkinfo:VX|\nvti_extenderversion:SR|3.0.2.1330\nvti_timelastmodified:TR|06 Oct 2001 23:36:46 -0500",
+   "chars": 221
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows98_Drivers/_vti_cnf/frmpopup.log",
+   "kind": "text",
+   "text": "vti_encoding:SR|utf8-nl\nvti_author:SR|gmoody\nvti_timecreated:TR|06 Oct 2001 23:36:46 -0500\nvti_modifiedby:SR|gmoody\nvti_backlinkinfo:VX|\nvti_extenderversion:SR|3.0.2.1330\nvti_timelastmodified:TR|06 Oct 2001 23:36:46 -0500",
+   "chars": 221
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows98_Drivers/_vti_cnf/msvbvm50.dll",
+   "kind": "text",
+   "text": "vti_encoding:SR|utf8-nl\nvti_author:SR|gmoody\nvti_timecreated:TR|06 Oct 2001 23:36:51 -0500\nvti_modifiedby:SR|gmoody\nvti_backlinkinfo:VX|\nvti_extenderversion:SR|3.0.2.1330\nvti_timelastmodified:TR|06 Oct 2001 23:36:51 -0500",
+   "chars": 221
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows98_Drivers/_vti_cnf/raysetup.frm",
+   "kind": "text",
+   "text": "vti_encoding:SR|utf8-nl\nvti_author:SR|gmoody\nvti_timecreated:TR|06 Oct 2001 23:36:51 -0500\nvti_modifiedby:SR|gmoody\nvti_backlinkinfo:VX|\nvti_extenderversion:SR|3.0.2.1330\nvti_timelastmodified:TR|06 Oct 2001 23:36:51 -0500",
+   "chars": 221
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows98_Drivers/_vti_cnf/raysetup.frx",
+   "kind": "text",
+   "text": "vti_encoding:SR|utf8-nl\nvti_author:SR|gmoody\nvti_timecreated:TR|06 Oct 2001 23:36:51 -0500\nvti_modifiedby:SR|gmoody\nvti_backlinkinfo:VX|\nvti_extenderversion:SR|3.0.2.1330\nvti_timelastmodified:TR|06 Oct 2001 23:36:51 -0500",
+   "chars": 221
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows98_Drivers/icon.bas",
+   "kind": "source",
+   "text": "Attribute VB_Name = \"Module1\"\nOption Explicit\n\nType NOTIFYICONDATA\n    cbSize As Long\n    hwnd As Long\n    uID As Long\n    uFlags As Long\n    uCallbackMessage As Long\n    hIcon As Long\n    szTip As String * 64\nEnd Type\n\nGlobal Const NIM_ADD = 0\nGlobal Const NIM_MODIFY = 1\nGlobal Const NIM_DELETE = 2\nGlobal Const NIF_MESSAGE = 1\nGlobal Const NIF_ICON = 2\nGlobal Const NIF_TIP = 4\n\nGlobal Const WM_USER = &H400\nGlobal Const WM_LBUTTONDOWN = &H201\n\nGlobal Const GWL_WNDPROC = -4\nGlobal lpPrevWndProc As Long\nGlobal gWH As Long\nGlobal gMsgToTrap As Long\n\nDeclare Function Shell_NotifyIconA Lib \"shell32\" (ByVal dwMessage As Long, lpData As NOTIFYICONDATA) As Integer\nDeclare Function CallWindowProc Lib \"user32\" Alias \"CallWindowProcA\" (ByVal lpPrevWndFunc As Long, ByVal hwnd As Long, ByVal msg As Long, ByVal wParam As Long, ByVal lparam As Long) As Long\nDeclare Function SetWindowLong Lib \"user32\" Alias \"SetWindowLongA\" (ByVal hwnd As Long, ByVal nIndex As Long, ByVal dwNewLong As Long) As Long\n\nPublic Sub Hook()\n    lpPrevWndProc = SetWindowLong(gWH, GWL_WNDPROC, AddressOf WindowProc)\nEnd Sub\n\nPublic Sub Unhook()\n    Dim temp As Long\n    temp = SetWindowLong(gWH, GWL_WNDPROC, lpPrevWndProc)\nEnd Sub\n\nFunction WindowProc(ByVal hw As Long, ByVal uMsg As Long, ByVal wParam As Long, ByVal lparam As Long) As Long\n    If uMsg = gMsgToTrap Then\n        If lparam = WM_LBUTTONDOWN Then\n            RaySetup.Show\n        End If\n    End If\n    WindowProc = CallWindowProc(lpPrevWndProc, hw, uMsg, wParam, lparam)\nEnd Function",
+   "chars": 1525
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows98_Drivers/_vti_cnf/icon.bas",
+   "kind": "source",
+   "text": "vti_encoding:SR|utf8-nl\nvti_author:SR|gmoody\nvti_timecreated:TR|06 Oct 2001 23:36:46 -0500\nvti_modifiedby:SR|gmoody\nvti_backlinkinfo:VX|\nvti_extenderversion:SR|3.0.2.1330\nvti_timelastmodified:TR|06 Oct 2001 23:36:46 -0500",
+   "chars": 221
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip",
+   "size": 795506,
+   "role": "archive",
+   "download": "unna/windows/EZ2TV/EZ2TV_PCMCIA_Card.zip"
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows95_Drivers/ezvga40.drv",
+   "size": 145328,
+   "role": "other"
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows95_Drivers/EZ2TV95Readme.txt",
+   "size": 4938,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows95_Drivers/eztwin40.drv",
+   "size": 14208,
+   "role": "other"
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows95_Drivers/_vti_cnf/ezvga40.drv",
+   "size": 229,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows95_Drivers/_vti_cnf/EZ2TV95Readme.txt",
+   "size": 229,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows95_Drivers/_vti_cnf/eztwin40.drv",
+   "size": 229,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows98_Drivers/EZCardSetup.vbw",
+   "size": 125,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows98_Drivers/EZCardSetup.vbp",
+   "size": 640,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows98_Drivers/raysetup.frx",
+   "size": 1090,
+   "role": "other"
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows98_Drivers/raysetup.frm",
+   "size": 16721,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows98_Drivers/frmpopup.frm",
+   "size": 3076,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows98_Drivers/frmpopup.frx",
+   "size": 330,
+   "role": "other"
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows98_Drivers/frmpopup.log",
+   "size": 334,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows98_Drivers/EZ2TVSetup.exe",
+   "size": 39424,
+   "role": "other"
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows98_Drivers/ezwrnch3.ico",
+   "size": 318,
+   "role": "other"
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows98_Drivers/ezwrench.ico",
+   "size": 1078,
+   "role": "other"
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows98_Drivers/ez2tvset.exe",
+   "size": 41984,
+   "role": "other"
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows98_Drivers/icon.bas",
+   "size": 1575,
+   "role": "document",
+   "kind": "source"
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows98_Drivers/msvbvm50.dll",
+   "size": 1334032,
+   "role": "other"
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows98_Drivers/_vti_cnf/EZCardSetup.vbw",
+   "size": 229,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows98_Drivers/_vti_cnf/EZCardSetup.vbp",
+   "size": 229,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows98_Drivers/_vti_cnf/raysetup.frx",
+   "size": 229,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows98_Drivers/_vti_cnf/raysetup.frm",
+   "size": 229,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows98_Drivers/_vti_cnf/frmpopup.frm",
+   "size": 229,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows98_Drivers/_vti_cnf/frmpopup.frx",
+   "size": 229,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows98_Drivers/_vti_cnf/frmpopup.log",
+   "size": 229,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows98_Drivers/_vti_cnf/EZ2TVSetup.exe",
+   "size": 229,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows98_Drivers/_vti_cnf/ezwrnch3.ico",
+   "size": 229,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows98_Drivers/_vti_cnf/ezwrench.ico",
+   "size": 229,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows98_Drivers/_vti_cnf/ez2tvset.exe",
+   "size": 229,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows98_Drivers/_vti_cnf/icon.bas",
+   "size": 229,
+   "role": "document",
+   "kind": "source"
+  },
+  {
+   "file": "EZ2TV_PCMCIA_Card.zip/EZ2TV_PCMCIA_Card/Windows98_Drivers/_vti_cnf/msvbvm50.dll",
+   "size": 229,
+   "role": "document",
+   "kind": "text"
+  }
+ ],
+ "notPackages": []
+}

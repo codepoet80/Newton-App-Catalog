@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Newton-App-Catalog</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css?v=20261227152713">
+</head>
+<body>
+<header>
+  <a href="#/" class="brand"><img src="logo.svg" alt="" class="logo"> Newton-App-Catalog</a>
+  <span class="tagline">Software for the Apple Newton</span>
+  <a href="#/browse" class="navlink first">Browse</a>
+  <a href="#/wanted" id="wantedLink" class="navlink">Wanted</a>
+</header>
+
+<nav id="filters">
+  <input id="q" type="search" placeholder="Search titles, descriptions, authors" autocomplete="off">
+  <select id="device" title="Runs on">
+    <option value="">Any Newton</option>
+    <option value="mp100">MessagePad 100–130 (Newton 1.x)</option>
+    <option value="mp120_20">MessagePad 120/130 (Newton 2.0)</option>
+    <option value="mp2000">MessagePad 2000/2100</option>
+    <option value="emate">eMate 300</option>
+  </select>
+  <select id="kind" title="Kind"><option value="">All kinds</option></select>
+  <select id="category" title="Category"><option value="">All categories</option></select>
+  <select id="includes" title="Includes a package that is"><option value="">Includes: anything</option></select>
+  <select id="curation" title="Needs curation"><option value="">Curation: all</option></select>
+  <select id="origin" title="Where it comes from"><option value="">Source: all</option></select>
+  <span id="count"></span>
+</nav>
+
+<main>
+  <section id="home" hidden></section>
+  <section id="list" class="grid"></section>
+  <section id="detail" hidden></section>
+</main>
+
+<footer>
+  Packages and documents are from <a href="http://www.unna.org/">UNNA</a> (2006 snapshot, mirrored at
+  <a href="http://unna.dillernet.com/">unna.dillernet.com</a>), and software added since. Compatibility is
+  inferred from each package unless marked as tested.
+</footer>
+<script src="app.js?v=20261227152713"></script>
+</body>
+</html>

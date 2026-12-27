@@ -1,0 +1,138 @@
+{
+ "id": "internet-web-browsers-courier0-3",
+ "docs": [
+  {
+   "file": "Courier-0.3-src.sit/Courier-0.3/Definitions",
+   "kind": "text",
+   "text": "constant kScrollOverlap := 12;\n\nconstant kSuperSymbol := kAppSymbol;\nconstant kDataSymbol := kAppSymbol;\nDefConst ('kSoupName, SPrintObject (kAppSymbol));\n\nDefConst ('kNumericDateString, GetDateStringSpec ([[kElementDay, kFormatNumeric],\n\t[kElementMonth, kFormatNumeric],\n\t[kElementYear, kFormatNumeric]]));\n\nDeclareUnit ('|NHttpLib:40Hz|, 3, 0,\n\t{\n\t\tprotoHttpLib: 0,\n\t}\n);\n\nDeclareUnit ('|NTox:40Hz|, 1, 3, {\n\tparse: 0,\n\tparseHTML: 1\n});\n\nDefConst ('kParserProto, {\n\teditor: nil,\n\ttext: \"\",\n\tstyle: {family: 'espy, face: 0, size: 10},\n\ttitle: \"\",\n\ttitleField: nil,\n\tisTitle: nil,\n\tatBeginning: true,\n\tlastAttrName: \"\",\n\tsize: 0,\n\tanchors: nil,\n\tlastAnchor: nil,\n\n\twordCallback: func (word) begin\n\t\tif not isTitle then begin\n\t\t\tif StrLen (text) > 500 then begin\n\t\t\t\teditor:replace ({first: size, last: size},\n\t\t\t\t\t{text: text, styles: [StrLen (text), style]}, nil);\n\n\t\t\t\tsize := size + StrLen (text);\n\t\t\t\ttext := \"\";\n\t\t\tend else begin\n\t\t\t\tif atBeginning then begin\n\t\t\t\t\tword := TrimString (word);\n\t\t\t\t\tif StrLen (word) > 0 then atBeginning := nil;\n\t\t\t\tend;\n\t\t\t\ttext := text & word;\n\t\t\tend\n\t\tend else begin\n\t\t\tif isTitle then title := title & word;\n\t\tend\n\tend,\n\n\telementCallback: func (element) begin\n\t\tif StrEqual (element, \"title\") then begin\n\t\t\tisTitle := true;\n\t\tend else if StrEqual (element, \"/title\") then begin\n\t\t\tisTitle := nil;\n\t\t\tSetValue (titleField, 'text, \"\\t\" & title);\n\t\tend else if StrEqual (element, \"a\") then begin\n\t\t\tlastAnchor := {start: size + StrLen (text)};\n\t\tend else if StrEqual (element, \"/a\") then begin\n\t\t\tlastAnchor.stop := size + StrLen (text);\n\t\t\tAddArraySlot (anchors, lastAnchor);\n\t\tend\n\tend,\n\n\tstyleCallback: func (newStyle) begin\n\t\teditor:replace ({first: size, last: size},\n\t\t\t{text: text, styles: [StrLen (text), style]}, nil);\n\n\t\tsize := size + StrLen (text);\n\t\ttext := \"\";\n\n\t\tstyle := {family: 'espy, face: 0, size: 10};\n\t\tstyle.face := BAnd (newStyle, 0x0000000f);\n\tend,\n\n\tattrNameCallback: func (name) begin\n\t\tlastAttrName := name;\n\tend,\n\n\tattrValCallback: func (val) begin\n\t\tif StrEqual (lastAttrName, \"href\") then lastAnchor.href := val;\n\tend,\n});\n\nOpenResFile (home & \"Icons\");\nDefConst ('kGoIcon, GetPictAsBits (\"Go\", nil));\nDefConst ('kUpdateIcon, GetPictAsBits (\"Update\", nil));\nDefConst ('kHomeIcon, GetPictAsBits (\"Home\", nil));\nDefConst ('kBackIcon, GetPictAsBits (\"Back\", nil));\nDefConst ('kForwardIcon, GetPictAsBits (\"Forward\", nil));\nDefConst ('kHistoryIcon, GetPictAsBits (\"History\", nil));\nCloseResFile ();",
+   "chars": 2462
+  },
+  {
+   "file": "Courier-0.3-src.sit/Courier-0.3/Install & Remove",
+   "kind": "text",
+   "text": "InstallScript := func(partFrame)\nbegin\n\tlocal theApp;\n\n\ttheApp := partFrame.theForm;\n\tpartFrame.removeFrame := theApp:NewtInstallScript(theApp);\nend;\n\nRemoveScript := func(partFrame)\nbegin\n\t(partFrame.removeFrame):NewtRemoveScript(removeFrame);\nend;",
+   "chars": 249
+  },
+  {
+   "file": "Courier-0.3-src.sit/Courier-0.3/Version",
+   "kind": "text",
+   "text": "constant kVersion := \"0.3\";",
+   "chars": 27
+  },
+  {
+   "file": "Courier-0.3-src.sit/Courier-0.3/NIE Public API",
+   "kind": "text",
+   "text": "//\tNIE 2.0 public platform file API definitions\n//\tCopyright 1997 Apple Computer, Inc.\n//\tAll rights reserved.\n//\tby Jim Schram\n\nif not knownGlobalFunctions.InetGrabLinkVerbose\nor not globalFnHelpStrings.InetGrabLinkVerbose then\n\tbegin\n\t\tknownGlobalFunctions.DNSCancelRequests := 2;\n\t\tknownGlobalFunctions.DNSGetAddressFromName := 3;\n\t\tknownGlobalFunctions.DNSGetMailAddressFromName := 3;\n\t\tknownGlobalFunctions.DNSGetMailServerNameFromDomainName := 3;\n\t\tknownGlobalFunctions.DNSGetNameFromAddress := 3;\n\t\tknownGlobalFunctions.InetAddNewLinkEntry := 1;\n\t\tknownGlobalFunctions.InetAddNewLinkEntryInternal := 1;\n\t\tknownGlobalFunctions.InetCancelCurrentRequest := 1;\n\t\tknownGlobalFunctions.InetCancelLink := 3;\n\t\tknownGlobalFunctions.InetDisconnectLink := 3;\n\t\tknownGlobalFunctions.InetDisplayStatus := 3;\n\t\tknownGlobalFunctions.InetGetAllLinksStatus := 0;\n\t\tknownGlobalFunctions.InetGetDefaultLinkID := 0;\n\t\tknownGlobalFunctions.InetGetLinkEntry := 1;\n\t\tknownGlobalFunctions.InetGetLinkStatus := 1;\n\t\tknownGlobalFunctions.InetGrabLink := 3;\n\t\tknownGlobalFunctions.InetOpenConnectionSlip := 3;\n\t\tknownGlobalFunctions.InetReleaseLink := 3;\n\t\tknownGlobalFunctions.InetSetDefaultLinkID := 1;\n\t\tknownGlobalFunctions.InetGetExceptionError := 1;\n\t\tknownGlobalFunctions.InetGetErrorString := 1;\n\t\tknownGlobalFunctions.InetBuildStatusFrame := 6;\n\t\tknownGlobalFunctions.InetObjectToString := 1;\n\t\tknownGlobalFunctions.RegInetLinkStatusChange := 3;\n\t\tknownGlobalFunctions.UnRegInetLinkStatusChange := 1;\n\t\tknownGlobalFunctions.InetIPAddressToString := 1;\n\t\tknownGlobalFunctions.InetIPStringToAddress := 1;\n\t\tknownGlobalFunctions.InetIsSameIPAddress := 2;\n\t\tknownGlobalFunctions.InetIsSameIPAddressStr := 2;\n\t\tknownGlobalFunctions.InetIsValidIPAddress := 1;\n\t\tknownGlobalFunctions.InetIsValidIPAddressStr := 1;\n\t\tknownGlobalFunctions.InetIsZeroIPAddress := 1;\n\t\tknownGlobalFunctions.InetGetIPAddress := 1;\n\t\tknownGlobalFunctions.InetGrabLinkVerbose := 3;\n\t\tknownGlobalFunctions.InetReleaseLinkVerbose := 3;\n\n\t\tglobalFnHelpStrings.DNSCancelRequests := ['globalFn, \"(clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.DNSGetAddressFromName := ['globalFn, \"(name, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.DNSGetMailAddressFromName := ['globalFn, \"(name, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.DNSGetMailServerNameFromDomainName := ['globalFn, \"(name, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.DNSGetNameFromAddress := ['globalFn, \"(address, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetAddNewLinkEntry := ['globalFn, \"(newLinkInfo) linkID or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetAddNewLinkEntryInternal := ['globalFn, \"(newLinkInfo) linkID or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetCancelCurrentRequest := ['globalFn, \"(linkID)\", 'Run];\n\t\tglobalFnHelpStrings.InetCancelLink := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetDisconnectLink := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetDisplayStatus := ['globalFn, \"(linkID, statusView, statusFrame) statusView\", 'Run];\n\t\tglobalFnHelpStrings.InetGetAllLinksStatus := ['globalFn, \"() linksStatusFrame\", 'Run];\n\t\tglobalFnHelpStrings.InetGetDefaultLinkID := ['globalFn, \"() linkID\", 'Run];\n\t\tglobalFnHelpStrings.InetGetLinkEntry := ['globalFn, \"(linkID) linkEntry\", 'Run];\n\t\tglobalFnHelpStrings.InetGetLinkStatus := ['globalFn, \"(linkID) statusSymbol\", 'Run];\n\t\tglobalFnHelpStrings.InetGrabLink := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetOpenConnectionSlip := ['globalFn, \"(linkID, clientFrame, clientSymbol) view or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetReleaseLink := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetSetDefaultLinkID := ['globalFn, \"(linkID) linkID or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetGetExceptionError := ['globalFn, \"(exception) number\", 'Run];\n\t\tglobalFnHelpStrings.InetGetErrorString := ['globalFn, \"(error) string\", 'Run];\n\t\tglobalFnHelpStrings.InetBuildStatusFrame := ['globalFn, \"(linkID, infoStatus, infoError, infoText1, infoText2, infoText3) statusFrame\", 'Run];\n\t\tglobalFnHelpStrings.InetObjectToString := ['globalFn, \"(obj) string\", 'Run];\n\t\tglobalFnHelpStrings.RegInetLinkStatusChange := ['globalFn, \"(uniqueSymbol, clientFrame, clientSymbol) uniqueSymbol\", 'Run];\n\t\tglobalFnHelpStrings.UnRegInetLinkStatusChange := ['globalFn, \"(uniqueSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetIPAddressToString := ['globalFn, \"(address) string\", 'Run];\n\t\tglobalFnHelpStrings.InetIPStringToAddress := ['globalFn, \"(addressStr) address\", 'Run];\n\t\tglobalFnHelpStrings.InetIsSameIPAddress := ['globalFn, \"(address1, address2) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetIsSameIPAddressStr := ['globalFn, \"(addressStr1, addressStr2) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetIsValidIPAddress := ['globalFn, \"(address) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetIsValidIPAddressStr := ['globalFn, \"(addressStr) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetIsZeroIPAddress := ['globalFn, \"(address) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetGetIPAddress := ['globalFn, \"(whichAddress) address\", 'Run];\n\t\tglobalFnHelpStrings.InetGrabLinkVerbose := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetReleaseLinkVerbose := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\tend;",
+   "shared": true,
+   "chars": 5417
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Courier-0.3-src.sit",
+   "size": 37854,
+   "role": "archive",
+   "download": "unna/internet/web-browsers/Courier0.3/Courier-0.3-src.sit"
+  },
+  {
+   "file": "Courier-0.3-src.sit/Courier-0.3/Base View",
+   "size": 19110,
+   "role": "other"
+  },
+  {
+   "file": "Courier-0.3-src.sit/Courier-0.3/Preferences View",
+   "size": 3408,
+   "role": "other"
+  },
+  {
+   "file": "Courier-0.3-src.sit/Courier-0.3/Courier",
+   "size": 5094,
+   "role": "other"
+  },
+  {
+   "file": "Courier-0.3-src.sit/Courier-0.3/Page Info View",
+   "size": 2007,
+   "role": "other"
+  },
+  {
+   "file": "Courier-0.3-src.sit/Courier-0.3/GoTo URL View",
+   "size": 1233,
+   "role": "other"
+  },
+  {
+   "file": "Courier-0.3-src.sit/Courier-0.3/newtPageTitle",
+   "size": 170,
+   "role": "other"
+  },
+  {
+   "file": "Courier-0.3-src.sit/Courier-0.3/Default Layout",
+   "size": 18337,
+   "role": "other"
+  },
+  {
+   "file": "Courier-0.3-src.sit/Courier-0.3/NIE Public API",
+   "size": 5420,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Courier-0.3-src.sit/Courier-0.3/Courier.pkg",
+   "size": 32184,
+   "role": "package",
+   "download": "unpacked/81e594357dd5/Courier.pkg"
+  },
+  {
+   "file": "Courier-0.3-src.sit/Courier-0.3/Version",
+   "size": 27,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Courier-0.3-src.sit/Courier-0.3/Icons",
+   "size": 0,
+   "role": "other"
+  },
+  {
+   "file": "Courier-0.3-src.sit/Courier-0.3/Overview Layout",
+   "size": 1927,
+   "role": "other"
+  },
+  {
+   "file": "Courier-0.3-src.sit/Courier-0.3/newtHTMLView",
+   "size": 10966,
+   "role": "other"
+  },
+  {
+   "file": "Courier-0.3-src.sit/Courier-0.3/Definitions",
+   "size": 2476,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Courier-0.3-src.sit/Courier-0.3/Install & Remove",
+   "size": 251,
+   "role": "document",
+   "kind": "text"
+  },
+  {
+   "file": "Courier-0.3.pkg",
+   "size": 32184,
+   "role": "package",
+   "download": "unna/internet/web-browsers/Courier0.3/Courier-0.3.pkg"
+  },
+  {
+   "file": "NHttpLib-3.0.1.pkg",
+   "size": 25860,
+   "role": "package",
+   "download": "unna/internet/web-browsers/Courier0.3/NHttpLib-3.0.1.pkg"
+  },
+  {
+   "file": "NTox-1.6.pkg",
+   "size": 26300,
+   "role": "package",
+   "download": "unna/internet/web-browsers/Courier0.3/NTox-1.6.pkg"
+  }
+ ],
+ "notPackages": []
+}

@@ -1,0 +1,28 @@
+{
+ "id": "applications-calculator-rpncalclite",
+ "docs": [
+  {
+   "file": "readme.txt",
+   "kind": "text",
+   "text": "RPNcalc Lite\n\n> This software is for Newton 2.0 and 2.1 Newtons ONLY.\n\nWhat is it?\nRPNcalc Lite is a small, five-function RPN calculator intended as a replacement for the built-in Newton calculator app for those who prefer RPN.  It was designed to be small in both program size and heap usage.\nThis program is freeware; if you desire a more full-featured RPN calculator try RPNcalc.--What are the functions?\nRPNcalc Lite is a five-function calculator with a four entry stack.  Numbers canbe entered in either normal notation (ie. 4.32) or exponential notation (4.3E+2).The display is akin to the \"float\" mode on many RPN calculators.  There are no options to choose different display modes (the full RPNcalc can do this).The program has two states: display mode or number editing mode.  While innumber edit mode the bottom line will show on the left side of the display.  In display mode the bottom line will show the zero stack entry on the right side.\nPressing numbers while in display mode places you in number editing mode, which remains until either the 'Enter' key is pressed or a numeric operation key is pressed.\nThe back arrow key removes digits from the number currently being input innumber editing mode, or drops the stack by one if in display mode.\nThe 'Clear' key removes all numbers in the edit buffer while in number editing mode; if in display mode pressing clear will cause a 'Clear?' prompt on the topline.  Pressing 'Clear' again will clear the entire stack, or any other key will cancel the clear mode.\nThe entries in the stack can be rotated up and down using the R (up and downarrow) keys, provided there are enough entries on the stack to rotate.\nThe 'Swap' key will swap the bottom two entries in the stack.\nThe 'Undo' key can undo all arithmetic operations (but just the last operation performed), and some stack functions.  It cannot, however, undo stack rotates(just do the opposite rotation).--Error messages The error messages in RPNcalc Lite are pretty basic, and arise from the floating-point exceptions in the processor on the Newton.  Entering numbers(or calculating results) larger than1E+308 or smaller than 1E-308 will produce an 'Overflow' message in the top line of the display.'Error' will be displayed in the top line of the display if an incorrect key is pressed, or the square root key is pressed with a negative number in the stack 0 entry.--Save state RPNcalc Lite saves the entries in the stack when the program is closed so they can be used the next time it is run.  Upon deletion of the program these entries are removed from the system soup.",
+   "chars": 2590
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "RPNcalc lite.pkg",
+   "size": 27896,
+   "role": "package",
+   "download": "unna/applications/calculator/RPNcalcLite/RPNcalc lite.pkg"
+  },
+  {
+   "file": "readme.txt",
+   "size": 2703,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/applications/calculator/RPNcalcLite/readme.txt"
+  }
+ ],
+ "notPackages": []
+}

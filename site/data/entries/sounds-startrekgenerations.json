@@ -1,0 +1,53 @@
+{
+ "id": "sounds-startrekgenerations",
+ "docs": [
+  {
+   "file": "sound icons read me",
+   "kind": "text",
+   "text": "Sound Icons\n-----------\nSound format for the Newton OS.\n\nFeatures of Sound Icons\n-----------------------\n- Add sounds to your Newton device.\n- Use sounds in System Prefs and other applications.\n- Allow tapping on icon to play the sound.\n- Present a popup menu if the Sound Icon contains multiple sounds.\n- Automatically file away into the \"Sounds\" folder in the Extras Drawer.\n- May be filed, frozen, and deleted like other icons.\n\nRequirements\n------------\nRequires Newton OS 2.0 and 2.1.\n\nInstallation\n------------\nInstall the .pkg file as you would with other Newton software, by downloading it to your Newton device using the Newton Connection Utilities, Newton Backup Utility, Newton Package Installer, or other package installation utility.\n\nIf you have created a folder named \"Sounds\" in the Extras Drawer, the package will automatically be filed into it, otherwise it will appear in Unfiled Icons. You can then file the Sound Icon anywhere.\n\nUse\n---\nTap on the Sound Icon to play it.\n\nIf the Sound Icon contains multiple sounds, a popup menu will appear in the upper left corner of the screen. Tap on a name of a sound to play it.\n\nYou may change System Prefs sounds to play a Sound Icon sound for alerts and alarms. The Sound Icon sound name(s) will automatically appear in the list of sounds. Some applications may also support this.\n\nContact Information\n-------------------\ndeep focus designs\n<http://www.deepfocus.com/>\n<newton@deepfocus.com>\n\nSound Icons in of themselves as a sound format may be freely distributed as long as this Read Me file is included unmodified. However, the sounds contained in Sound Icons may have certain copyright restrictions and should conform to national and international copyright laws.\n\nNewton, MessagePad, Connection Utilities, Backup Utility, Package Installer, and Apple are registered trademarks of Apple Computer, Inc. and Newton Inc.\n\nIn using this software, you understand and agree that this software is provided Òas isÓ without warranty of any kind.  The authors do not make any warranties, either expressed or implied, including but not limited to implied warranties of merchantability and fitness for a particular purpose, with respect to this software.\n\nIn no event shall the author be liable for any consequential, incidental, or special damages whatsoever (including without limitation, damages for loss of critical data, loss of profits, interruption of business and the like) arising out of the use or inability to use this software.\n\nCopyright ©1997  yischon liaw and deep focus designs. All Rights Reserved.",
+   "chars": 2571
+  },
+  {
+   "file": "stg beeps read me",
+   "kind": "text",
+   "text": "STG Beeps: Comm Chirp, Distress Call, Door Chime\n\nThese sounds are short clips from Paramount PicturesÕ \"Star Trek¨ Generationsª\" movie (from the soundtrack CD, respectively). Therefore, I do not own the copyrights to the sounds.\nI only downsampled them in order to make them smaller than 12 kilobytes, so they could be converted to Newton sounds using the unregistered Sound Icon Maker software from deep focus designs (please read the \"Sound Icons Read Me\" file).\nFeel free to copy these sounds and pass them on to your friends, but please make sure to always include the two Read Me files. Thanks.\n\nNathan Labhart $\n\n+-------------------------------------------------------+\n| Nathan Labhart $    Wolfgalgen 36    CH-5304 Endingen |\n| Switzerland   +41 56 242 15 16   nlabhart@bigfoot.com |\n+-------------------------------------------------------+",
+   "chars": 851
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "sound icons read me",
+   "size": 2619,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/sounds/StarTrekGenerations/sound icons read me"
+  },
+  {
+   "file": "stg beeps read me",
+   "size": 862,
+   "role": "document",
+   "kind": "text",
+   "download": "unna/sounds/StarTrekGenerations/stg beeps read me"
+  },
+  {
+   "file": "stg comm chirp.pkg",
+   "size": 11820,
+   "role": "package",
+   "download": "unna/sounds/StarTrekGenerations/stg comm chirp.pkg"
+  },
+  {
+   "file": "stg distress call.pkg",
+   "size": 13340,
+   "role": "package",
+   "download": "unna/sounds/StarTrekGenerations/stg distress call.pkg"
+  },
+  {
+   "file": "stg door chime.pkg",
+   "size": 16300,
+   "role": "package",
+   "download": "unna/sounds/StarTrekGenerations/stg door chime.pkg"
+  }
+ ],
+ "notPackages": []
+}
