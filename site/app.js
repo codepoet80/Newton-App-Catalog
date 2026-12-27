@@ -478,10 +478,21 @@
       location.hash = '#/browse?q=' + encodeURIComponent($('hq').value.trim());
     };
     Array.prototype.forEach.call($('home').querySelectorAll('.row'), function (row) {
-      var strip = row.querySelector('.strip');
-      Array.prototype.forEach.call(row.querySelectorAll('.row-nav button'), function (b) {
+      var strip = row.querySelector('.strip'), nav = row.querySelector('.row-nav');
+      var buttons = row.querySelectorAll('.row-nav button');
+      Array.prototype.forEach.call(buttons, function (b) {
         b.onclick = function () { strip.scrollBy({ left: +b.getAttribute('data-dir') * strip.clientWidth * 0.9, behavior: 'smooth' }); };
       });
+      // the buttons only when the row is wider than the screen, each off at its end
+      function update() {
+        var max = strip.scrollWidth - strip.clientWidth;
+        nav.hidden = max <= 1;
+        buttons[0].disabled = strip.scrollLeft <= 1;
+        buttons[1].disabled = strip.scrollLeft >= max - 1;
+      }
+      strip.addEventListener('scroll', update, { passive: true });
+      window.addEventListener('resize', update);
+      update();
     });
   }
 
