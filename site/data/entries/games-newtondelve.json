@@ -1,0 +1,45 @@
+{
+ "id": "games-newtondelve",
+ "docs": [
+  {
+   "file": "README.md",
+   "kind": "text",
+   "text": "# NewtonDelve\n\nVersion 1.0.3. See [CHANGELOG.md](CHANGELOG.md) for what changed in each version.\n\nA dungeon delve for the MessagePad 2000/2100 (Newton OS 2.1): the Newton version of [HollyDelve](https://github.com/fstltna/HollyDelve). A town on top, a mine underneath, and one life to get to the bottom of it.\n\n![Upright and sideways, from the test simulator](screenshots.png)\n\n## What is in it\n\nEverything in HollyDelve, using the same numbers: 5 peoples and 5 callings, 16 spells, a town with six shops, 20 random levels, 40 creatures and 90 kinds of item, hidden doors, traps, vaults, digging and gold veins, light and food that run out, permanent death and a hall of delvers.\n\n## What is different\n\n- The tiles are redrawn at 20 x 20 in 16 grays, on a light floor. Places you remember but can't see now are darker.\n- The board shows 15 x 13 cells instead of 24 x 17, so you, and the creatures, see a little less far.\n- Explore keeps going from place to place, picking things up, until something happens.\n- Shots and spells show their whole path at once instead of flying.\n\n## Installing\n\nInstall `NewtonDelve.pkg` (about 255 KB) like any other package, in Einstein or on the 2100.\n\nEinstein's **Install Package** makes a temporary copy on the internal store first, so it needs about 510 KB free there during installation. If you get \"Sorry, a problem has occurred (-10061)\", free some space (remove old packages), restart the Newton and try again.\n\n## Playing\n\nTap **New**, choose your people and calling, and give a name.\n\n| Tap | What it does |\n|---|---|\n| A cell | Walks there. Beside you: steps, opens, fights |\n| A creature further off | Says what it is |\n| Stairs | Walks there and takes them, also when you stand on them |\n| Yourself | Waits a turn |\n| Anything during a walk or rest | Stops it |\n\n| Button | What it does |\n|---|---|\n| Explore, Rest, Search | Go on until something happens. In town, Explore heads for the mine |\n| Stairs | Walks to stairs down that you've seen, and takes them |\n| Pack, Worn | Use, drop, put on, take off |\n| Cast, Fire | Then tap a target, or tap the button again for the framed one |\n| Dig | Then tap the side to dig |\n| Look, Map | What's in view; the whole level (tap it to walk there) |\n| Me, Log, Hall | Your delver, past messages, best scores |\n| i | Help, About and Prefs (sound) |\n\nWalk into a shop's door to trade. The game is saved when you change level and when you close it.\n\n## Files\n\n| File | What it is |\n|---|---|\n| `NewtonDelve.pkg` | The ready-to-install package |\n| `NewtonDelve.f` | The whole program as one NTK text file, with Mac (CR) line endings |\n| `NewtonDelve.ns` | The same source with Unix line endings |\n| `src/` | The parts these are joined from: change things here |\n| `icon/` | Extras icon: Mac resource file for NTK, plus PICT and PNG |\n| `pkg/` | `join.py`, which makes the two files above, and what's needed to build without NTK (`shrink.py` merges identical objects) |\n| `tests/` | A simulated Newton and a robot player (Python 3 with Pillow) |\n| `tools/` | Scripts that make the tiles and data from a copy of HollyDelve, the sounds and the icon |\n\nAfter changing anything in `src/`, run `python3 pkg/join.py`. To bring over new creatures, items or balance from HollyDelve (Pillow and numpy needed):\n\n    python3 tools/make_tiles.py ../HollyDelve\n    python3 tools/make_data.py ../HollyDelve\n\n## Building with NTK 1.6.4\n\n1. **File > New Project**, then **Project > Settings**: Application Name `NewtonDelve`, Application Symbol `NewtonDelve:fstltna`, Platform `Newton 2.1`.\n2. Add `NewtonDelve.f` to the project.\n3. **File > New Layout**, draw one plain **clView**, save it as `NewtonDelve.lyt`, add it and mark it as the main layout. Keep `NewtonDelve.f` above it.\n4. Give the clView an **afterScript** slot:\n\n   ```\n   foreach slot, val in kHvBase do thisView.(slot) := val;\n   ```\n\n5. For the icon, copy `icon/NewtonDelve Icons` with its `.rsrc` and `.finf` entries into the BasiliskII shared folder and add it to the project.\n6. **Project > Build Package**.\n\nThe source is about 410 KB, mostly pictures, so NTK may need more memory than usual.\n\n## Building without NTK\n\nBuild [tntk](https://github.com/ekoeppen/tntk) with `pkg/newt0-fixes.patch` applied, exactly as in NewtonGammon's README, then:\n\n    python3 pkg/build.py ../tntk/build/tntk ../tntk/examples/native\n\n## What's been tested\n\n`python3 tests/test_game.py` runs in a simulated Newton. It tries every item, every creature, all six shops, saving, winning and both screen directions, then has a robot play delvers of each calling, checking the game's state after every move. With `-p` it runs the compiled package instead.\n\nIn Einstein, installing it, the pictures, making a delver, the town, shopping, the stairs and exploring the mine have been seen to work. New levels appear fairly quickly and exploring moves well.\n\n**Not tested yet:** a whole game in Einstein, a real Newton (including how fast it is there), and building in NTK.\n\n## License\n\nGPL v3, see `LICENSE`. (C) 2026 Marisa Giancarla",
+   "chars": 5044
+  },
+  {
+   "file": "LICENSE.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 35128,
+   "textDownload": "unpacked/0ab3587a6a9d/LICENSE.txt",
+   "textSize": 35128,
+   "preview": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU General Public License is a free, copyleft license for\nsoftware and other kinds of works.\n\n  The licenses for most software and other practical works are designed\nto take away your freedom to share and change the works.  By contrast,\nthe GNU General Public License is intended to guara"
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "LICENSE.txt",
+   "size": 35149,
+   "role": "document",
+   "kind": "text",
+   "download": "added/games/NewtonDelve/LICENSE.txt"
+  },
+  {
+   "file": "NewtonDelve_1.0.3.pkg",
+   "size": 255848,
+   "role": "package",
+   "download": "added/games/NewtonDelve/NewtonDelve_1.0.3.pkg"
+  },
+  {
+   "file": "README.md",
+   "size": 5045,
+   "role": "document",
+   "kind": "text",
+   "download": "added/games/NewtonDelve/README.md"
+  }
+ ],
+ "notPackages": []
+}

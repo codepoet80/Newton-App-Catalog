@@ -1,0 +1,63 @@
+{
+ "id": "games-newtsol",
+ "docs": [
+  {
+   "file": "README.md",
+   "kind": "text",
+   "text": "# NewtSol\n\nVersion 1.3. See [CHANGELOG.md](CHANGELOG.md) for what changed in each version.\n\nSolitaire for the MessagePad 2000/2100 (Newton OS 2.1), with room for more games. Klondike, FreeCell, Golf and TriPeaks are built in. Others can be added by installing game packages. Spider, Pyramid and Yukon are included.\n\n![From the test simulator](screenshots.png)\n\n## Installing\n\nInstall `NewtSol.pkg` in Einstein or on the 2100. It appears in Extras as **NewtSol**. For the others, also install `NewtSolSpider.pkg`, `NewtSolPyramid.pkg` or `NewtSolYukon.pkg` from `games/`, before or after. Spider needs NewtSol 1.1 or later and Pyramid 1.2; an older one doesn't list them. A game package has no icon of its own to open; its game appears under **Games**.\n\n## Playing\n\nDrag a card to where it should go. Or tap it, then tap where it should go. Tapping it twice sends it to the best place. In Golf and TriPeaks one tap plays a card.\n\n| Button | What it does |\n|---|---|\n| Games | Choose a game, see how you did. Each keeps its place until you come back |\n| New | A new deal, with the game's options, or the same deal again |\n| Undo | Takes back moves, right to the start |\n| Hint | Shows a move |\n| Collect | Sends home every card that can go |\n| Rules | How to play the game on the table |\n| i | About, and how to use NewtSol |\n\nA deal counts as played when you win it, or when you start another after moving a card.\n\n## Adding games\n\nSee [PLUGINS.md](PLUGINS.md).\n\n## Files\n\n| File | What it is |\n|---|---|\n| `NewtSol.pkg` | The ready-to-install package |\n| `NewtSol.f`, `.ns` | The whole program as one text file, with Mac (CR) line endings for NTK and with Unix ones |\n| `src/` | The parts it is joined from: `views`, `cards` (pictures), `games` (the rules), `engine` |\n| `plugins/` | Sources of the game packages, and `register.ns`, which is the same for all |\n| `games/` | The game packages, ready to install, and their joined sources |\n| `icon/` | Extras icon |\n| `pkg/`, `tests/`, `tools/` | Scripts to build, test, and draw the cards and icon |\n\nAfter changing anything in `src/` or `plugins/`, run `python3 pkg/join.py`.\n\n## Building with NTK 1.6.4\n\nThe application:\n\n1. **File > New Project**, then **Project > Settings**: Application Name `NewtSol`, Application Symbol `NewtSol:fstltna`, Platform `Newton 2.1`.\n2. Add `NewtSol.f`.\n3. **File > New Layout**, draw one plain **clView**, save it as `NewtSol.lyt`, add it and mark it as the main layout. Keep `NewtSol.f` above it.\n4. Give the clView an **afterScript** slot:\n\n   ```\n   foreach slot, val in kSlBase do thisView.(slot) := val;\n   ```\n\n5. For the icon, copy `icon/NewtSol Icons` with its `.rsrc` and `.finf` entries into the BasiliskII shared folder and add it to the project.\n6. **Project > Build Package**.\n\nA game package is a project of its own: choose **Auto Part** as the kind of output, name the package `NewtSolYukon:fstltna`, and add only `games/NewtSolYukon.f`. The others are made the same way.\n\n## Building without NTK\n\nBuild [tntk](https://github.com/ekoeppen/tntk) with `pkg/newt0-fixes.patch` applied, exactly as in NewtonGammon's README, then:\n\n    python3 pkg/build.py ../tntk/build/tntk ../tntk/examples/native\n\nThis builds the application and everything in `plugins/`.\n\n## What's been tested\n\n`python3 tests/test_game.py` (Python 3 with Pillow) runs in a simulated Newton; with `-p` it runs the compiled packages. A robot plays every game by dragging and tapping, checking after moves that no card is lost, that the picture is right, and that Undo leads back to the first deal. It also adds and removes a game package while the program is open.\n\nIn Einstein, installing and opening NewtSol works, and so does installing Yukon, removing it while it's on the table (Klondike takes its place) and putting it back (the game goes on where it was). Spider has been played there from start to finish, and Pyramid works too.\n\n**Not tested yet:** whole games of the others in Einstein, a real Newton (including how fast it is there), and building in NTK.\n\n## License\n\nGPL v3, see `LICENSE`. (C) 2026 Marisa Giancarla",
+   "chars": 4092
+  },
+  {
+   "file": "LICENSE.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 35128,
+   "textDownload": "unpacked/0ab3587a6a9d/LICENSE.txt",
+   "textSize": 35128,
+   "preview": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU General Public License is a free, copyleft license for\nsoftware and other kinds of works.\n\n  The licenses for most software and other practical works are designed\nto take away your freedom to share and change the works.  By contrast,\nthe GNU General Public License is intended to guara"
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "LICENSE.txt",
+   "size": 35149,
+   "role": "document",
+   "kind": "text",
+   "download": "added/games/NewtSol/LICENSE.txt"
+  },
+  {
+   "file": "NewtSolPyramid.pkg",
+   "size": 6680,
+   "role": "package",
+   "download": "added/games/NewtSol/NewtSolPyramid.pkg"
+  },
+  {
+   "file": "NewtSolSpider.pkg",
+   "size": 6520,
+   "role": "package",
+   "download": "added/games/NewtSol/NewtSolSpider.pkg"
+  },
+  {
+   "file": "NewtSolYukon.pkg",
+   "size": 3776,
+   "role": "package",
+   "download": "added/games/NewtSol/NewtSolYukon.pkg"
+  },
+  {
+   "file": "NewtSol_1.3.pkg",
+   "size": 56784,
+   "role": "package",
+   "download": "added/games/NewtSol/NewtSol_1.3.pkg"
+  },
+  {
+   "file": "README.md",
+   "size": 4093,
+   "role": "document",
+   "kind": "text",
+   "download": "added/games/NewtSol/README.md"
+  }
+ ],
+ "notPackages": []
+}

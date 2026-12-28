@@ -371,6 +371,7 @@
   "InvEmp": "Joel M. Sciamma - Inventors Emporium",
   "Tech": "Version .02 Beta",
   "NEWTDEV": "Public domain",
+  "fstltna": "Marisa Giancarla",
   "codepoet80": "codepoet80",
   "ARROYO": "ARROYO",
   "k2": "K2 Consultants, Inc.",
@@ -18081,7 +18082,8 @@
    "requiredBy": [
     "drivers-ethernet-ambicom",
     "internet-newsreader0-4b",
-    "internet-newtchatdemo"
+    "internet-newtchatdemo",
+    "games-newtongammon"
    ]
   },
   {
@@ -220975,6 +220977,617 @@
     "title"
    ],
    "description": "Forty crime puzzles for you and your Newton. Dumped from a Card published by Apple's StarCore in 1993.",
+   "descriptionSource": "hand"
+  },
+  {
+   "id": "games-newtsol",
+   "path": "games/NewtSol",
+   "category": [
+    "games"
+   ],
+   "folder": "NewtSol",
+   "packages": [
+    {
+     "file": "NewtSolPyramid.pkg",
+     "sha1": "8f98631f8f963a86cb77b26e69c75bfd69bc52bf",
+     "size": 6680,
+     "name": "NewtSolPyramid:fstltna",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "(C) 2026 Marisa Giancarla",
+     "created": "2026-12-27",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "A Newton Toolkit applica"
+      }
+     ],
+     "download": "added/games/NewtSol/NewtSolPyramid.pkg",
+     "role": "part"
+    },
+    {
+     "file": "NewtSolSpider.pkg",
+     "sha1": "c04981a66fe10f4c4e8d9faee20fa117ef682320",
+     "size": 6520,
+     "name": "NewtSolSpider:fstltna",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "(C) 2026 Marisa Giancarla",
+     "created": "2026-12-27",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "A Newton Toolkit applica"
+      }
+     ],
+     "download": "added/games/NewtSol/NewtSolSpider.pkg",
+     "role": "part"
+    },
+    {
+     "file": "NewtSolYukon.pkg",
+     "sha1": "81b94daa27929b5e09c91c35dc7cf66be3175509",
+     "size": 3776,
+     "name": "NewtSolYukon:fstltna",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "(C) 2026 Marisa Giancarla",
+     "created": "2026-12-27",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "A Newton Toolkit applica"
+      }
+     ],
+     "download": "added/games/NewtSol/NewtSolYukon.pkg",
+     "role": "part"
+    },
+    {
+     "file": "NewtSol_1.3.pkg",
+     "sha1": "f0930c46f425208f9fda0e07a4536c3bb8d965d0",
+     "size": 56784,
+     "name": "NewtSol:fstltna",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "(C) 2026 Marisa Giancarla",
+     "created": "2026-12-27",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit applica",
+       "app": "NewtSol:fstltna",
+       "title": "NewtSol",
+       "viewSize": [
+        240,
+        320
+       ],
+       "viewJustify": 0
+      }
+     ],
+     "download": "added/games/NewtSol/NewtSol_1.3.pkg",
+     "role": "main"
+    }
+   ],
+   "docs": [
+    {
+     "file": "README.md",
+     "kind": "text",
+     "chars": 4092
+    },
+    {
+     "file": "LICENSE.txt",
+     "kind": "text",
+     "shared": true,
+     "chars": 35128,
+     "textDownload": "unpacked/0ab3587a6a9d/LICENSE.txt",
+     "textSize": 35128
+    }
+   ],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-28",
+   "provenance": "Version 1.3, from newtoncity.org, December 2026. By Marisa Giancarla, under the GNU GPL 3.0. Source code: github.com/fstltna/NewtSol",
+   "title": "NewtSol",
+   "appSymbols": [
+    "NewtSol:fstltna"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "2.1",
+    "os1": false,
+    "os20": false,
+    "os21": true,
+    "mp100": false,
+    "mp120_20": false,
+    "mp2000": true,
+    "emate": false,
+    "viewSize": [
+     240,
+     320
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "fstltna"
+   ],
+   "summary": "# NewtSol Version 1.3. See [CHANGELOG.md](CHANGELOG.md) for what changed in each version. Solitaire for the MessagePad 2000/2100 (Newton OS 2.1), with room for more games. Klondike, FreeCell, Golf and TriPeaks are built in. Others can be added by installing game packages. Spider, Pyramid and Yukon are included. ![From the test simulator](screenshots.png) ## Installing Install `NewtSol.pkg` in\u2026",
+   "icon": "icons/games-newtsol.png",
+   "genericIcon": false,
+   "curated": [
+    "compat"
+   ],
+   "description": "Solitaire with Klondike, FreeCell, Golf and TriPeaks built in, plus hints, undo and rules for each game. Spider, Pyramid and Yukon are separate packages that add to it. A new game, written in 2026 for the MessagePad 2000 and 2100.",
+   "descriptionSource": "hand"
+  },
+  {
+   "id": "games-newtondelve",
+   "path": "games/NewtonDelve",
+   "category": [
+    "games"
+   ],
+   "folder": "NewtonDelve",
+   "packages": [
+    {
+     "file": "NewtonDelve_1.0.3.pkg",
+     "sha1": "7b6a9864cbec6f9e7b4a335439f7cbd62c40f3e1",
+     "size": 255848,
+     "name": "NewtonDelve:fstltna",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "(C) 2026 Marisa Giancarla",
+     "created": "2026-12-27",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit applica",
+       "app": "NewtonDelve:fstltna",
+       "title": "NewtonDelve",
+       "viewSize": [
+        240,
+        320
+       ],
+       "viewJustify": 0
+      }
+     ],
+     "download": "added/games/NewtonDelve/NewtonDelve_1.0.3.pkg",
+     "role": "main"
+    }
+   ],
+   "docs": [
+    {
+     "file": "README.md",
+     "kind": "text",
+     "chars": 5044
+    },
+    {
+     "file": "LICENSE.txt",
+     "kind": "text",
+     "shared": true,
+     "chars": 35128,
+     "textDownload": "unpacked/0ab3587a6a9d/LICENSE.txt",
+     "textSize": 35128
+    }
+   ],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-28",
+   "provenance": "Version 1.0.3, from newtoncity.org, December 2026. By Marisa Giancarla, under the GNU GPL 3.0. Source code: github.com/fstltna/NewtonDelve",
+   "title": "NewtonDelve",
+   "appSymbols": [
+    "NewtonDelve:fstltna"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "2.1",
+    "os1": false,
+    "os20": false,
+    "os21": true,
+    "mp100": false,
+    "mp120_20": false,
+    "mp2000": true,
+    "emate": false,
+    "viewSize": [
+     240,
+     320
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "fstltna"
+   ],
+   "summary": "# NewtonDelve Version 1.0.3. See [CHANGELOG.md](CHANGELOG.md) for what changed in each version. A dungeon delve for the MessagePad 2000/2100 (Newton OS 2.1): the Newton version of [HollyDelve](https://github.com/fstltna/HollyDelve). A town on top, a mine underneath, and one life to get to the bottom of it. ![Upright and sideways, from the test simulator](screenshots.png) ## What is in it\u2026",
+   "icon": "icons/games-newtondelve.png",
+   "genericIcon": false,
+   "curated": [
+    "compat"
+   ],
+   "description": "A dungeon crawl: a town on top, a mine of 20 random levels underneath, and one life to reach the bottom. Five peoples, five callings, 16 spells and 40 kinds of creature. A Newton version of HollyDelve, written in 2026 for the MessagePad 2000 and 2100.",
+   "descriptionSource": "hand"
+  },
+  {
+   "id": "games-newtondoku",
+   "path": "games/NewtonDoku",
+   "category": [
+    "games"
+   ],
+   "folder": "NewtonDoku",
+   "packages": [
+    {
+     "file": "NewtonDoku_1.0.0.pkg",
+     "sha1": "de97d0b4cdb3fed0560a34d7bc80ec4ab457dce9",
+     "size": 61768,
+     "name": "NewtonDoku:fstltna",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "(C) 2026 Marisa Giancarla",
+     "created": "2026-12-26",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit applica",
+       "app": "NewtonDoku:fstltna",
+       "title": "NewtonDoku",
+       "viewSize": [
+        240,
+        320
+       ],
+       "viewJustify": 0
+      }
+     ],
+     "download": "added/games/NewtonDoku/NewtonDoku_1.0.0.pkg",
+     "role": "main"
+    }
+   ],
+   "docs": [
+    {
+     "file": "README.md",
+     "kind": "text",
+     "chars": 3545
+    },
+    {
+     "file": "LICENSE.txt",
+     "kind": "text",
+     "shared": true,
+     "chars": 35128,
+     "textDownload": "unpacked/0ab3587a6a9d/LICENSE.txt",
+     "textSize": 35128
+    }
+   ],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-28",
+   "provenance": "Version 1.0.0, from newtoncity.org, December 2026. By Marisa Giancarla, under the GNU GPL 3.0. Source code: github.com/fstltna/NewtonDoku",
+   "title": "NewtonDoku",
+   "appSymbols": [
+    "NewtonDoku:fstltna"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "2.1",
+    "os1": false,
+    "os20": false,
+    "os21": true,
+    "mp100": false,
+    "mp120_20": false,
+    "mp2000": true,
+    "emate": false,
+    "viewSize": [
+     240,
+     320
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "fstltna"
+   ],
+   "summary": "# NewtonDoku Version 1.0.0. See [CHANGELOG.md](CHANGELOG.md) for what changed in each version. A cat placement logic puzzle for the MessagePad 2000/2100 (Newton OS 2.1): the Newton version of [HollyDoku](https://github.com/fstltna/HollyDoku). ![Upright and sideways, from the test simulator](screenshots.png) ## Rules - Every row, every column and every room is home to exactly one cat. - Cats never\u2026",
+   "icon": "icons/games-newtondoku.png",
+   "genericIcon": false,
+   "curated": [
+    "compat"
+   ],
+   "description": "A logic puzzle about cats: place exactly one in every row, column and room, with no two touching. Boards run from 5x5 to 9x9, and each has a single solution. A Newton version of HollyDoku, written in 2026 for the MessagePad 2000 and 2100.",
+   "descriptionSource": "hand"
+  },
+  {
+   "id": "games-newtongammon",
+   "path": "games/NewtonGammon",
+   "category": [
+    "games"
+   ],
+   "folder": "NewtonGammon",
+   "packages": [
+    {
+     "file": "NewtonGammon_1.0.4.pkg",
+     "sha1": "afbcd9c38ae1b712d3908cfca499b56212529bd6",
+     "size": 84152,
+     "name": "NewtonGammon:fstltna",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "(C) 2026 Marisa Giancarla",
+     "created": "2026-12-26",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit applica",
+       "app": "NewtonGammon:fstltna",
+       "title": "Backgammon",
+       "viewSize": [
+        240,
+        320
+       ],
+       "viewJustify": 0
+      }
+     ],
+     "download": "added/games/NewtonGammon/NewtonGammon_1.0.4.pkg",
+     "role": "main"
+    }
+   ],
+   "docs": [
+    {
+     "file": "README.md",
+     "kind": "text",
+     "chars": 5860
+    },
+    {
+     "file": "LICENSE.txt",
+     "kind": "text",
+     "shared": true,
+     "chars": 35128,
+     "textDownload": "unpacked/0ab3587a6a9d/LICENSE.txt",
+     "textSize": 35128
+    }
+   ],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-28",
+   "provenance": "Version 1.0.4, from newtoncity.org, December 2026. By Marisa Giancarla, under the GNU GPL 3.0. Source code: github.com/fstltna/NewtonGammon",
+   "title": "NewtonGammon",
+   "appSymbols": [
+    "NewtonGammon:fstltna"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "2.1",
+    "os1": false,
+    "os20": false,
+    "os21": true,
+    "mp100": false,
+    "mp120_20": false,
+    "mp2000": true,
+    "emate": false,
+    "viewSize": [
+     240,
+     320
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "fstltna"
+   ],
+   "summary": "# NewtonGammon Version 1.0.4. See [CHANGELOG.md](CHANGELOG.md) for what changed in each version. A client for [FIBS](http://www.fibs.com), the First Internet Backgammon Server, for the MessagePad 2000/2100 (Newton OS 2.1). It's built the same way as NewtonGo and connects through Newton Internet Enabler. - Graphical board with tap-to-move, undo before sending, pip counts and the doubling cube -\u2026",
+   "icon": "icons/games-newtongammon.png",
+   "genericIcon": false,
+   "requires": [
+    "apple-software-internet"
+   ],
+   "curated": [
+    "compat",
+    "requires",
+    "title"
+   ],
+   "description": "Play backgammon online: a client for FIBS, the First Internet Backgammon Server, with a tap-to-move board, invitations, the doubling cube and private messages. Needs an Internet connection through Newton Internet Enabler. Written in 2026 for the MessagePad 2000 and 2100.",
+   "descriptionSource": "hand"
+  },
+  {
+   "id": "games-newtongo",
+   "path": "games/NewtonGo",
+   "category": [
+    "games"
+   ],
+   "folder": "NewtonGo",
+   "packages": [
+    {
+     "file": "NewtonGo_1.4.0.pkg",
+     "sha1": "7bafee7caf72c4101bd36fde33207f61323a9a81",
+     "size": 70672,
+     "name": "NewtonGo:fstltna",
+     "signature": "package1",
+     "version": 140,
+     "copyright": "\u00a92026 Marisa Giancarla - https://newtoncity.org",
+     "created": "2026-12-21",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "Newton Toolkit 1.6.4b3; platform file Newton 2.1 v5",
+       "platform": "Newton 2.1",
+       "app": "NewtonGo:fstltna",
+       "title": "NewtonGo",
+       "viewSize": [
+        240,
+        320
+       ],
+       "viewJustify": 0,
+       "iconPro": true
+      }
+     ],
+     "download": "added/games/NewtonGo/NewtonGo_1.4.0.pkg",
+     "role": "main"
+    }
+   ],
+   "docs": [
+    {
+     "file": "README.md",
+     "kind": "text",
+     "chars": 7503
+    },
+    {
+     "file": "LICENSE.txt",
+     "kind": "text",
+     "shared": true,
+     "chars": 35128,
+     "textDownload": "unpacked/0ab3587a6a9d/LICENSE.txt",
+     "textSize": 35128
+    }
+   ],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-28",
+   "provenance": "Version 1.4.0, from newtoncity.org, December 2026. By Marisa Giancarla, under the GNU GPL 3.0. Source code: github.com/fstltna/NewtonGo",
+   "title": "NewtonGo",
+   "appSymbols": [
+    "NewtonGo:fstltna"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "2.1",
+    "os1": false,
+    "os20": false,
+    "os21": true,
+    "mp100": false,
+    "mp120_20": false,
+    "mp2000": true,
+    "emate": false,
+    "viewSize": [
+     240,
+     320
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "fstltna"
+   ],
+   "summary": "# Go for Newton Version 1.4.0. See [CHANGELOG.md](CHANGELOG.md) for what changed in each version. A Go game for the MessagePad 2000/2100 (Newton OS 2.1). It also runs in Einstein. - 9x9, 13x13 and 19x19 boards - Play two-player on one Newton, or play Black against the Newton (White) - Captures, no suicide, simple ko. The game ends when both players pass in a row. - Area (Chinese) scoring with 7.5\u2026",
+   "icon": "icons/games-newtongo.png",
+   "genericIcon": false,
+   "curated": [
+    "compat"
+   ],
+   "description": "The game of Go on 9x9, 13x13 and 19x19 boards. Play a friend on one Newton, play against the Newton itself, or go online to IGS (Pandanet) and similar servers through Newton Internet Enabler. A new game, written in 2026 for the MessagePad 2000 and 2100.",
+   "descriptionSource": "hand"
+  },
+  {
+   "id": "games-newtonranger",
+   "path": "games/NewtonRanger",
+   "category": [
+    "games"
+   ],
+   "folder": "NewtonRanger",
+   "packages": [
+    {
+     "file": "NewtonRanger_1.0.2.pkg",
+     "sha1": "b79c19f2db2bc54611ca32468a90ab6c94cc44af",
+     "size": 92880,
+     "name": "NewtonRanger:fstltna",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "(C) 2026 Marisa Giancarla",
+     "created": "2026-12-26",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit applica",
+       "app": "NewtonRanger:fstltna",
+       "title": "Ranger",
+       "viewSize": [
+        240,
+        320
+       ],
+       "viewJustify": 0
+      }
+     ],
+     "download": "added/games/NewtonRanger/NewtonRanger_1.0.2.pkg",
+     "role": "main"
+    }
+   ],
+   "docs": [
+    {
+     "file": "README.md",
+     "kind": "text",
+     "chars": 4565
+    },
+    {
+     "file": "LICENSE.txt",
+     "kind": "text",
+     "shared": true,
+     "chars": 35128,
+     "textDownload": "unpacked/0ab3587a6a9d/LICENSE.txt",
+     "textSize": 35128
+    }
+   ],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-28",
+   "provenance": "Version 1.0.2, from newtoncity.org, December 2026. By Marisa Giancarla, under the GNU GPL 3.0. Source code: github.com/fstltna/NewtonRanger",
+   "title": "NewtonRanger",
+   "appSymbols": [
+    "NewtonRanger:fstltna"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "2.1",
+    "os1": false,
+    "os20": false,
+    "os21": true,
+    "mp100": false,
+    "mp120_20": false,
+    "mp2000": true,
+    "emate": false,
+    "viewSize": [
+     240,
+     320
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "fstltna"
+   ],
+   "summary": "# NewtonRanger Version 1.0.2. See [CHANGELOG.md](CHANGELOG.md) for what changed in each version. A turn-based space patrol game for the MessagePad 2000/2100 (Newton OS 2.1). You command the patrol ship *Halcyon* in the Lantern Reach, 64 sectors of space, and must destroy every Skarn raider before time runs out. It's in the same genre as HollyTrek, but it is an original game: its own setting,\u2026",
+   "icon": "icons/games-newtonranger.png",
+   "genericIcon": false,
+   "curated": [
+    "compat",
+    "title"
+   ],
+   "description": "A turn-based space patrol. Command the Halcyon across 64 sectors and destroy every Skarn raider before time runs out. A new game, written in 2026 for the MessagePad 2000 and 2100.",
    "descriptionSource": "hand"
   },
   {
