@@ -340,7 +340,8 @@ def apply_curation(entries):
     """curated.json: hand corrections by entry id, kept in the repo and laid
     over what the packages say, e.g. {"applications-diner2-01s": {"title":
     "Diner", "description": "...", "compat": {"emate": false}}}. A dict merges
-    into the entry's dict; anything else replaces the value."""
+    into the entry's dict; anything else replaces the value. "roles" sets the
+    role of single packages, by file: {"roles": {"Game2000.pkg": "alt"}}."""
     if not os.path.exists(CURATED):
         return
     cur = json.load(open(CURATED))
@@ -355,6 +356,13 @@ def apply_curation(entries):
         for k, v in fix.items():
             if k == 'description':
                 e['curatedDescription'] = v   # shown above the readme
+            elif k == 'roles':
+                for file, role in v.items():
+                    found = [pk for pk in e['packages'] if pk['file'] == file]
+                    if not found:
+                        print('curated.json: %s has no package %s' % (eid, file), file=sys.stderr)
+                    for pk in found:
+                        pk['role'] = role
             elif isinstance(v, dict) and isinstance(e.get(k), dict):
                 e[k].update(v)
             else:

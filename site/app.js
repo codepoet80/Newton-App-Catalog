@@ -35,7 +35,7 @@
   var byId = {};
   var bySha = {}, bySig = {}, developers = {};
   var ROLES = { registration: 'registration helper', remover: 'remover', unlocker: 'unlocker', runtime: 'runtime',
-    installer: 'installer', manual: 'manual', font: 'font', part: 'part' };
+    installer: 'installer', manual: 'manual', font: 'font', part: 'part', alt: 'alt' };
 
   function entryLink(x) { return '<a href="#/app/' + encodeURIComponent(x.id) + '">' + esc(x.title) + '</a>'; }
 
@@ -530,7 +530,7 @@
     var roleCount = {};
     entries.forEach(function (e) {
       var seen = {};
-      (e.packages || []).forEach(function (p) { if (p.role && p.role !== 'main' && p.role !== 'part' && !seen[p.role]) { seen[p.role] = 1; roleCount[p.role] = (roleCount[p.role] || 0) + 1; } });
+      (e.packages || []).forEach(function (p) { if (p.role && p.role !== 'main' && p.role !== 'part' && p.role !== 'alt' && !seen[p.role]) { seen[p.role] = 1; roleCount[p.role] = (roleCount[p.role] || 0) + 1; } });
     });
     var roleKeys = Object.keys(roleCount).sort(function (a, b) { return roleCount[b] - roleCount[a]; });
     var roleLabels = {};
