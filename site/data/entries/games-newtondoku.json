@@ -2,6 +2,12 @@
  "id": "games-newtondoku",
  "docs": [
   {
+   "file": "ReadMe-Credits.txt",
+   "kind": "text",
+   "text": "NewtonDoku 1.0.0\nA cat placement logic puzzle, the Newton version of HollyDoku.\nFor the MessagePad 2000 and 2100 (Newton OS 2.1).\n\nBy Marisa Giancarla.\n\nORIGINAL SOURCE\nThis is a copy. The original, and any newer version, is at Newton City:\n  https://newtoncity.org/index.php/downloads/2208-our-apps/2212-newtondoku\nSource code:\n  https://github.com/fstltna/NewtonDoku\n\nFILES\n  NewtonDoku_1.0.0.pkg\n  README.md    the author's own readme: how to play, and how to build it\n  LICENSE.txt  the license\n\nLICENSE\nFree software under the GNU General Public License, version 3. You may use,\nshare and change it under the terms in LICENSE.txt. The packages here are\nexactly as the author published them.\n\nCopied from Newton City in December 2026 for the Newton App Catalog,\nhttps://www.newtonarchive.org/",
+   "chars": 796
+  },
+  {
    "file": "README.md",
    "kind": "text",
    "text": "# NewtonDoku\n\nVersion 1.0.0. See [CHANGELOG.md](CHANGELOG.md) for what changed in each version.\n\nA cat placement logic puzzle for the MessagePad 2000/2100 (Newton OS 2.1): the Newton version of [HollyDoku](https://github.com/fstltna/HollyDoku).\n\n![Upright and sideways, from the test simulator](screenshots.png)\n\n## Rules\n\n- Every row, every column and every room is home to exactly one cat.\n- Cats never touch, not even at the corners.\n- A wrong cat costs a heart. Lose all three and the cats walk out.\n\nBoards run from 5x5 to 9x9. Every puzzle is randomly generated and has exactly one solution.\n\n## Rooms without color\n\nThick walls surround each room, and each room has one of four gray tones, chosen so that neighbors always differ. Four are enough for any map. Two rooms that don't touch can share a tone. The nine cats differ by fur pattern.\n\n## Installing\n\nInstall `NewtonDoku.pkg` like any other package, in Einstein or on the 2100. It appears in Extras as **NewtonDoku**.\n\n## Playing\n\nTap the cat or the X below the board to choose a tool, then tap a cell.\n\n| Control | What it does |\n|---|---|\n| Cat | Puts a cat in the cell |\n| X | Marks a cell that has no cat, or removes the mark |\n| Hint | Places a cat and says why. Three per puzzle |\n| Undo | Takes back marks and cats, but not wrong guesses |\n| New | Choose a board size to start a new puzzle |\n| i | Help, About and Prefs (sound and auto-mark) |\n\nAuto-mark crosses off the cells that each new cat rules out. Best times only count without hints. The game is saved when you close it.\n\n## Files\n\n| File | What it is |\n|---|---|\n| `NewtonDoku.pkg` | The ready-to-install package |\n| `NewtonDoku.f` | The whole program as one NTK text file, with Mac (CR) line endings |\n| `NewtonDoku.ns` | The same source with Unix line endings |\n| `icon/` | Extras icon: Mac resource file for NTK, plus PICT and PNG |\n| `pkg/` | Script and compiler patch for building without NTK |\n| `tests/` | A simulated Newton and the game tests (Python 3 with Pillow) |\n| `tools/` | Scripts that made the sounds and the icon |\n\nAfter changing `NewtonDoku.ns`, make the NTK copy again:\n\n    tr '\\n' '\\r' < NewtonDoku.ns > NewtonDoku.f\n\n## Building with NTK 1.6.4\n\n1. **File > New Project**, then **Project > Settings**: Application Name `NewtonDoku`, Application Symbol `NewtonDoku:fstltna`, Platform `Newton 2.1`.\n2. Add `NewtonDoku.f` to the project.\n3. **File > New Layout**, draw one plain **clView**, save it as `NewtonDoku.lyt`, add it and mark it as the main layout. Keep `NewtonDoku.f` above it.\n4. Give the clView an **afterScript** slot:\n\n   ```\n   foreach slot, val in kNdBase do thisView.(slot) := val;\n   ```\n\n5. For the icon, copy `icon/NewtonDoku Icons` with its `.rsrc` and `.finf` entries into the BasiliskII shared folder and add it to the project.\n6. **Project > Build Package**.\n\n## Building without NTK\n\nBuild [tntk](https://github.com/ekoeppen/tntk) with `pkg/newt0-fixes.patch` applied, exactly as in NewtonGammon's README, then:\n\n    python3 pkg/build.py ../tntk/build/tntk ../tntk/examples/native\n\n## What's been tested\n\n`python3 tests/test_game.py` plays the game in a simulated Newton: the rules, undo, hints, winning and losing, saving, both screen directions, and puzzles of every size, each checked by a separate solver to have exactly one solution. With `-p` it runs the compiled package instead.\n\n**Not tested yet:** Einstein, a real Newton (including how long a 9x9 puzzle takes to make there), and building in NTK.\n\n## License\n\nGPL v3, see `LICENSE`. (C) 2026 Marisa Giancarla",
@@ -39,6 +45,13 @@
    "role": "document",
    "kind": "text",
    "download": "added/games/NewtonDoku/README.md"
+  },
+  {
+   "file": "ReadMe-Credits.txt",
+   "size": 797,
+   "role": "document",
+   "kind": "text",
+   "download": "added/games/NewtonDoku/ReadMe-Credits.txt"
   }
  ],
  "notPackages": []
