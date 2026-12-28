@@ -382,7 +382,11 @@
  "games-columbosmysterycapers": {
   "title": "Columbo's Mystery Capers",
   "kind": "application",
-  "note": "Made for the first MessagePads: it runs on a MessagePad 2000 but does not fit its larger screen well."
+  "note": "MysteryCapers.pkg is the 1993 original, for the first MessagePads. On a MessagePad 2000 or 2100, use MysteryCapers2000.pkg, a modified version that fits the larger screen.",
+  "compat": {
+   "mp100": true,
+   "mp120_20": true
+  }
  },
  "development-tools-packagedumper": {
   "title": "Package Dumper"

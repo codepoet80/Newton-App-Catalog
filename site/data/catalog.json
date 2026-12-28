@@ -220839,6 +220839,33 @@
      "role": "main"
     },
     {
+     "file": "MysteryCapers2000.pkg",
+     "sha1": "5dc3178dcf077b8c39551ae653fe61e90818ad54",
+     "size": 5221972,
+     "name": "MysteryCapers2000",
+     "signature": "package0",
+     "version": 2,
+     "copyright": "Apple Computer Inc.",
+     "created": null,
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "MysteryCapers application",
+       "app": "MysteryCapers2000",
+       "title": "Mystery 2000",
+       "viewSize": [
+        320,
+        434
+       ]
+      }
+     ],
+     "download": "added/games/ColumbosMysteryCapers/MysteryCapers2000.pkg",
+     "role": "part"
+    },
+    {
      "file": "columbosdialog.pkg",
      "sha1": "e0d535e34e68813298b0311dfdbe68d0e8d39501",
      "size": 2008,
@@ -220864,7 +220891,7 @@
     {
      "file": "ReadMe.txt",
      "kind": "text",
-     "chars": 885
+     "chars": 1364
     }
    ],
    "images": 0,
@@ -220872,10 +220899,11 @@
    "notPackages": [],
    "origin": "added",
    "addedOn": "2026-12-27",
-   "provenance": "Read from an original StarCore card (M2317LL/A) in a MessagePad 2000 with Package Dumper.",
+   "provenance": "Read from an original StarCore card (M2317LL/A) in a MessagePad 2000 with Package Dumper. MysteryCapers2000.pkg was modified from it for the MessagePad 2000/2100.",
    "title": "Columbo's Mystery Capers",
    "appSymbols": [
-    "MysteryCapers"
+    "MysteryCapers",
+    "MysteryCapers2000"
    ],
    "kind": "application",
    "compat": {
@@ -220888,8 +220916,8 @@
     "mp2000": true,
     "emate": false,
     "viewSize": [
-     241,
-     337
+     320,
+     434
     ],
     "basis": "inferred"
    },
@@ -220897,8 +220925,9 @@
    "summary": "Columbo's Mystery Capers Published in 1993 by StarCore, Apple's software publishing group for the Newton, on a PCMCIA card (order number M2317LL/A). From a 1994 list of Newton software: \"Play detective in these 40 picture-based whodunits, each of which can be solved in minutes. Each mystery opens with the crime scene and an introduction. Find the clues and before you know it, you've solved the\u2026",
    "icon": "icons/games-columbosmysterycapers.png",
    "genericIcon": false,
-   "note": "Made for the first MessagePads: it runs on a MessagePad 2000 but does not fit its larger screen well.",
+   "note": "MysteryCapers.pkg is the 1993 original, for the first MessagePads. On a MessagePad 2000 or 2100, use MysteryCapers2000.pkg, a modified version that fits the larger screen.",
    "curated": [
+    "compat",
     "kind",
     "note",
     "title"
