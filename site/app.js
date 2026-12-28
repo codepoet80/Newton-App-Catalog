@@ -330,6 +330,7 @@
       }
       $('about').innerHTML = about;
       $('more').innerHTML = more;
+      if (settle) settle();
     });
   }
 
@@ -380,18 +381,81 @@
     window.scrollTo(0, 0);
   }
 
+  // ------------------------------------------------- keeping one's place
+  // Every history entry gets a key; views[key] is where the reader was on that
+  // page, for Back, Forward and reload. For the list that is the filters and
+  // the tile at the top of the window: tiles off screen have estimated heights
+  // (content-visibility), so a scroll offset alone would miss.
+  var FILTERS = ['q', 'device', 'kind', 'category', 'includes', 'curation', 'origin'];
+  var views = {}, current = null, lastList = null, resume = false, settle = null;
+  try { views = JSON.parse(sessionStorage.getItem('views')) || {}; } catch (err) { /* no storage */ }
+
+  function saveView() {
+    if (!current) return;
+    var v = { y: window.pageYOffset };
+    if (!$('list').hidden) {
+      v.filters = FILTERS.map(function (k) { return $(k).value; });
+      v.shown = shown;
+      var tiles = $('list').children;
+      for (var i = 0; v.y > 0 && i < tiles.length; i++) {
+        var r = tiles[i].getBoundingClientRect();
+        if (r.bottom > 0) { v.tile = i; v.top = r.top; break; }
+      }
+      lastList = v;
+    }
+    views[current] = v;
+  }
+
+  // The saved view to go back to, if this page is one the reader was on.
+  function enterView(browse) {
+    var key = history.state && history.state.key, v = key && views[key];
+    if (!v && browse && resume) v = lastList;   // the "All software" link
+    resume = false;
+    if (!key) {
+      key = String(Date.now()) + Math.random();
+      try { history.replaceState({ key: key }, ''); } catch (err) { key = null; }
+    }
+    current = key;
+    return v || null;
+  }
+
+  function restorePlace(v) {
+    var tile = v.tile == null ? null : $('list').children[v.tile], tries = 4;
+    if (!tile) {
+      // a page still loading documents and pictures is too short: again as
+      // they arrive, until the reader does something (see init)
+      settle = function () { window.scrollTo(0, v.y); };
+      settle();
+      return;
+    }
+    // again as the tiles around it get their real heights
+    (function step() {
+      if ($('list').hidden || !tile.parentNode) return;
+      window.scrollBy(0, tile.getBoundingClientRect().top - v.top);
+      if (--tries && window.requestAnimationFrame) requestAnimationFrame(step);
+    })();
+  }
+
   function route() {
+    saveView();
     var m = location.hash.match(/^#\/app\/(.+)$/), dev = location.hash.match(/^#\/dev\/(.+)$/),
       pkg = location.hash.match(/^#\/pkg\/([0-9a-f]+)$/),
       browse = location.hash.match(/^#\/browse(?:\?(.*))?$/),
       wanted = location.hash === '#/wanted', page = !!(m || dev || pkg || wanted),
       home = !page && !browse;
+    var view = enterView(browse);
+    settle = null;
     $('home').hidden = !home;
     $('list').hidden = page || home;
     $('filters').hidden = page || home;
     $('detail').hidden = !page;
     window.scrollTo(0, 0);
     if (home) renderHome();
+    else if (browse && view && view.filters) {
+      FILTERS.forEach(function (k, i) { $(k).value = view.filters[i]; });
+      shown = view.shown || PAGE;   // Infinity is stored as null
+      renderList();
+    }
     else if (browse && browse[1]) {
       // #/browse?q=...&category=...: from the home page's search and links
       var params = {};
@@ -399,7 +463,7 @@
         var i = kv.indexOf('=');
         if (i > 0) params[decodeURIComponent(kv.slice(0, i))] = decodeURIComponent(kv.slice(i + 1).replace(/\+/g, ' '));
       });
-      ['q', 'device', 'kind', 'category', 'includes', 'curation', 'origin'].forEach(function (k) {
+      FILTERS.forEach(function (k) {
         $(k).value = params[k] || '';
       });
       shown = PAGE;
@@ -410,6 +474,7 @@
     else if (pkg) renderPackage(pkg[1]);
     else if (wanted) renderWanted();
     else renderList();
+    if (view) restorePlace(view);
   }
 
   // ---------------------------------------------------------------- home
@@ -542,7 +607,7 @@
     var nAdded = entries.filter(function (e) { return e.origin === 'added'; }).length;
     fillSelect($('origin'), ['unna', 'added'], {
       unna: 'From UNNA (' + (entries.length - nAdded) + ')', added: 'Added since UNNA (' + nAdded + ')' });
-    ['q', 'device', 'kind', 'category', 'includes', 'curation', 'origin'].forEach(function (id) {
+    FILTERS.forEach(function (id) {
       var timer = null;
       $(id).addEventListener(id === 'q' ? 'input' : 'change', function () {
         shown = PAGE;
@@ -551,7 +616,19 @@
         if (id === 'q') timer = setTimeout(renderList, 120); else renderList();
       });
     });
+    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';   // restorePlace does it
+    $('detail').addEventListener('click', function (ev) {
+      if (ev.target.className === 'back' && !(ev.metaKey || ev.ctrlKey || ev.shiftKey)) resume = true;
+    });
+    $('detail').addEventListener('load', function () { if (settle) settle(); }, true);   // pictures
+    ['wheel', 'touchstart', 'mousedown', 'keydown'].forEach(function (t) {
+      window.addEventListener(t, function () { settle = null; }, { passive: true });
+    });
     window.addEventListener('hashchange', route);
+    window.addEventListener('pagehide', function () {
+      saveView();
+      try { sessionStorage.setItem('views', JSON.stringify(views)); } catch (err) { /* no storage */ }
+    });
     route();
   }
 
