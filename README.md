@@ -11,6 +11,7 @@ The site (`site/`) is static: `index.html`, `app.js` and `style.css` read `site/
    ```sh
    tools/extract.py
    ```
+   Only folders whose files changed since the last run are read again (what the others held is kept in `.work/scan.pickle`), so after an edit to a readme, `curated.json` or `descriptions.json` just run it again. `--fresh` reads everything; so does the first run after a change to the code that reads files.
    With no arguments it reads the trees named in `sources.json`: the UNNA mirror, and the software this catalog adds (see "Adding software"). `tools/extract.py MIRROR OUT [WORK] [--also DIR]` still names them by hand.
    Every leaf folder of UNNA becomes an entry. Packages are found by their contents, also inside `.hqx`/`.sit`/`.sea`/`.zip` archives (unpacked with `unar`, `brew install unar`), and a package that came out of an archive (or a MacBinary wrapper) is copied, unpacked, to `site/data/unpacked/`. Everything else is downloaded from where it lies in the mirror. From each package: name, app symbols, title, version, dates, copyright, part types, the toolkit and platform file it was built with, the view size, and the icon (as PNG). Descriptions come from the readmes.
 3. Screenshots:

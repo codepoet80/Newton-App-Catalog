@@ -1,7 +1,11 @@
 #!/usr/bin/env python3
 """Build the catalog from a mirror of UNNA.
 
-    extract.py MIRROR_FILES_DIR OUT_DIR [WORK_DIR]
+    extract.py [MIRROR_FILES_DIR OUT_DIR [WORK_DIR]] [--also DIR] [--fresh]
+
+A folder whose files have not changed since the last run is not read again:
+what it held is kept in WORK_DIR/scan.pickle (see ScanCache). --fresh reads
+everything.
 
 Every app folder of the archive becomes one entry (its subfolders included;
 books are one entry per title, loose files in a category one per package). Packages are found by
@@ -13,7 +17,7 @@ PICT made PNG), and, for Azure, every package found, unpacked, under
 OUT_DIR/packages/ (so people need no StuffIt to get at them) and the PDFs
 under OUT_DIR/files/.
 """
-import hashlib, json, os, re, shutil, subprocess, sys, zlib, struct
+import hashlib, json, os, pickle, re, shutil, subprocess, sys, zlib, struct
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import documents
 from newtonpkg import Package, PackageError, Frame, Binary, Array, Symbol, Magic, unwrap, \
@@ -502,6 +506,65 @@ def scan_folder(root, rel, names, work, out, origin='unna'):
     return rec
 
 
+class ScanCache:
+    """What scan_folder found in each folder, kept between runs, so a changed
+    readme costs seconds and not a reading of the whole archive. A folder is
+    read again when a file in it was added, removed or changed (name, size,
+    date), when something it stored under OUT is gone, or when an archive or
+    picture in it could not be read last time. A change to the code that reads
+    files (CODE) makes everything be read again."""
+    CODE = ('extract.py', 'documents.py', 'newtonpkg.py', 'rom_icons')
+
+    def __init__(self, path, out, fresh=False):
+        self.path, self.out, self.old, self.new, self.read = path, out, {}, {}, 0
+        h = hashlib.sha1()
+        here = os.path.dirname(os.path.abspath(__file__))
+        for name in self.CODE:
+            f = os.path.join(here, name)
+            for g in sorted(files_under(f)) if os.path.isdir(f) else [f]:
+                h.update(open(g, 'rb').read())
+        self.code = h.hexdigest()
+        if not fresh:
+            try:
+                with open(path, 'rb') as f:
+                    code, old = pickle.load(f)
+                if code == self.code:
+                    self.old = old
+            except Exception:   # none yet, or damaged: read everything
+                pass
+
+    def scan(self, root, rel, names, work, origin):
+        stats = [os.stat(os.path.join(root, n)) for n in names]
+        key = [(n, st.st_size, st.st_mtime_ns) for n, st in zip(names, stats)]
+        kept = self.old.get((origin, rel))
+        if kept and kept[0] == key and self.whole(kept[1]):
+            self.new[origin, rel] = kept
+            return pickle.loads(kept[1])
+        self.read += 1
+        rec = scan_folder(root, rel, names, work, self.out, origin)
+        # pickled now: main() goes on to change the record
+        self.new[origin, rel] = (key, pickle.dumps(rec))
+        return rec
+
+    def whole(self, data):
+        rec = pickle.loads(data)
+        if not all(a['unpacked'] for a in rec['archives']):
+            return False
+        for x in rec['files']:
+            if x['role'] != 'image' and x['file'].lower().endswith(CONVERT_IMAGES):
+                return False
+            for p in (x.get('download'), x.get('src')):
+                if p and p.startswith(('unpacked/', 'media/')) and not os.path.exists(os.path.join(self.out, p)):
+                    return False
+        return True
+
+    def save(self):
+        if self.read or self.new.keys() != self.old.keys():
+            with open(self.path + '.tmp', 'wb') as f:
+                pickle.dump((self.code, self.new), f)
+            os.replace(self.path + '.tmp', self.path)
+
+
 def loose(origin, rel, name):
     """A file's path in storage: as it lies in its tree (unna/..., added/...)."""
     return '/'.join(x for x in (origin, '' if rel == '.' else rel, name) if x)
@@ -712,12 +775,15 @@ def split_books(g):
 
 
 def main():
-    # extract.py [MIRROR OUT [WORK]] [--also DIR]: with no arguments, the trees
+    # extract.py [MIRROR OUT [WORK]] [--also DIR] [--fresh]: with no arguments, the trees
     # named in sources.json, into site/data
     args = sys.argv[1:]
     repo = os.path.dirname(os.path.normpath(CURATED))
     sources = json.load(open(os.path.join(repo, 'sources.json')))
     also = os.path.join(repo, sources['added'])
+    fresh = '--fresh' in args
+    if fresh:
+        args.remove('--fresh')
     if '--also' in args:
         i = args.index('--also')
         also = args[i + 1]
@@ -741,6 +807,7 @@ def main():
     os.makedirs(work, exist_ok=True)
     documents.CACHE = os.path.join(work, 'documents')
     # 1. what every folder holds
+    cache = ScanCache(os.path.join(work, 'scan.pickle'), out, fresh)
     roots, loose = {}, []
     added = set()
     for tree in [mirror] + ([also] if also else []):
@@ -750,7 +817,7 @@ def main():
             if not names:
                 continue
             rel = os.path.relpath(root, tree)
-            rec = scan_folder(root, rel, names, work, out, 'added' if tree == also else 'unna')
+            rec = cache.scan(root, rel, names, work, 'added' if tree == also else 'unna')
             top = app_root(rel)
             if top is None:
                 loose.append(rec)
@@ -758,6 +825,8 @@ def main():
                 if tree == also:
                     added.add(top)
                 roots.setdefault(top, []).append(prefixed(rec, os.path.relpath(rel, top) if rel != top else ''))
+    cache.save()
+    print('read %d of %d folders; the others have not changed' % (cache.read, len(cache.new)))
     # 2. group into entries
     groups = []
     for top, recs in roots.items():
