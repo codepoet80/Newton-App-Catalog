@@ -6,6 +6,12 @@
    "kind": "text",
    "text": "Bomber for the Newton, Version 1.0Bomber is just a simple game that I wrote up in a couple of days.  If you like it you can send me some kudos.\nInstructions:\nIf you need this then something is wrong, but simply tap on the screen to drop bombs.  Only one bomb can be dropped at a time.  If you drop a bomb and it misses you lose some points.  If you manage to clear the first screen the second screen has horizontally traversing bombs which make it easier or harder depending on how your mind works.\nKnown bugs:\nRotating the screen while playing can leave behind some bomb stuff.\nYou can fire a bomb after you die.\nFuture versions:\nNo plans to do aything else with this.\nLegal:\nI'm not responsible for any data lost by playing this game.  Version 1.0 is copyright 1997 by Jason Rukman.  You can freely upload and copy this as much as you want but you must distribute this readme with it.\nThat's about it.",
    "chars": 903
+  },
+  {
+   "file": "November 1993/BOMBER12.TXT",
+   "kind": "text",
+   "text": "Bomber -- an executive nuclear conflict initiator. (LBE #2)\n\nWritten my Mark Dalrymple, Lone Badger Enterprises.\nCIS 72260,1077  (72260.1077@compuserve.com)\nThis code is in the Public Domain.\n\nWelcome to Bomber -- a tiny program of questionable taste.  It presents three radio buttons, an editable text field, and a push button.  The buttons are labeled \"Moscow\", \"Washington DC\", and \"Other\" where you can write in anything you want to.  When you push the button, (or TV's Frank pushes the button for you), a floating window pops up saying that the indicated city won't bother you any more.\n\nWhy on Earth would an ordinarily compassionate and sane person write something like this?\n\nOver the last 12 years, the first program I've written for many computer systems and programming environments has been Bomber -- a childhood weirdism gone horribly wrong.  I now have versions of Bomber in Apple II, Commodore 64 and IBM PC BASIC (both GW and Turbo), Mac Toolbox, MacApp, X11, Looking Glass Advantage, Galaxy, and now NewtonScript/NTK.\n\nAs such, it's probably not Ideal Newton Code, but it does function, and perfroms good error handling (i.e. trying to Nuke something when no cities are selected, or nothing is written in the text field)  and I believe that it's fairly well commented.\n\n\nThe an interesting part of this was getting the icon into the project.\nYou need to have a named PICT resource in a resource file, and add that resource file to your project.  This PICT will thenappear in the Project->Settings... menu item.  OBTW, Since ResEdit doesn't have a PICT editor but it does have an ICON editor, I used the ICON editor to make the icon and copied it into the PICT.  I left the ICON in the resource file for reference.  It's not directly used by NTK.\n\n\nFiles in this distribution:\n\nBomber.t -- Template for the main bomber window\nBomber.Confirm.t -- Template for a transient window\nBomber.rsrc -- Resource file containing the package's icon.\n\nBomber.9 -- The NTK Project file\nBomber.9.pkg -- The downloadable packge\nBomber.ReadMe -- This RELLIE_KOOL file.\n\n\nEnjoy, and I look forward to subjecting the world to more Newton-based programs.  (I promise to make the next one more interesting and tasteful than Bomber)",
+   "chars": 2226
   }
  ],
  "images": [],
@@ -22,6 +28,35 @@
    "role": "document",
    "kind": "text",
    "download": "unna/games/Bomber1.0/readme.txt"
+  },
+  {
+   "file": "November 1993/BOMBER1.T",
+   "size": 9168,
+   "role": "other",
+   "download": "added/games/Bomber1.0/November 1993/BOMBER1.T",
+   "added": true
+  },
+  {
+   "file": "November 1993/BOMBER12.TXT",
+   "size": 2228,
+   "role": "document",
+   "kind": "text",
+   "download": "added/games/Bomber1.0/November 1993/BOMBER12.TXT",
+   "added": true
+  },
+  {
+   "file": "November 1993/BOMBER3.PKG",
+   "size": 6684,
+   "role": "package",
+   "download": "added/games/Bomber1.0/November 1993/BOMBER3.PKG",
+   "added": true
+  },
+  {
+   "file": "November 1993/BOMBERCO.T",
+   "size": 2767,
+   "role": "other",
+   "download": "added/games/Bomber1.0/November 1993/BOMBERCO.T",
+   "added": true
   }
  ],
  "notPackages": []

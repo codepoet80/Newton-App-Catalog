@@ -1,0 +1,51 @@
+{
+ "id": "utilites-longer1-1",
+ "docs": [
+  {
+   "file": "LONGER11.TXT",
+   "kind": "text",
+   "text": "Longer allows you to write and edit longer text notes than the notepad.  The note must be all text, and multiple styles are not allowed.  Longer will store information in its own soup or import or export from the Notepad.  In addition, the text of a paperback can be imported into Longer.\n\nLonger 1.1 makes some minor changes:  the data area is wider; tapping new note creates a permanent item and some other fixes.",
+   "chars": 415
+  },
+  {
+   "file": "LONGERM1.TXT",
+   "kind": "text",
+   "text": "LongerMD will install (or remove) a \"MetaData\" for Longer.  This will make it visible in Newton Connection.\n\nYou need to run LongerMD and tap the \"Install\" button.  After that you can remove the LongerMD package entirely.\n\nIf you create an NCK 2.0 Template for importing or exporting Longer data to NCK, you must click the \"Options\" button and change the field and record separators to characters that do not appear in the text.  Otherwise only part of the text may be imported or exported.  (I use the double-angle-open-brackets-G- for the field separator and the double-angle-close-brackets-H- for the record separator.)",
+   "chars": 622
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "LONGER.PKG",
+   "size": 30604,
+   "role": "package",
+   "download": "added/utilites/Longer1.1/LONGER.PKG",
+   "added": true
+  },
+  {
+   "file": "LONGER11.TXT",
+   "size": 415,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/Longer1.1/LONGER11.TXT",
+   "added": true
+  },
+  {
+   "file": "LONGERM1.TXT",
+   "size": 622,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/Longer1.1/LONGERM1.TXT",
+   "added": true
+  },
+  {
+   "file": "LONGERMD.PKG",
+   "size": 7168,
+   "role": "package",
+   "download": "added/utilites/Longer1.1/LONGERMD.PKG",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

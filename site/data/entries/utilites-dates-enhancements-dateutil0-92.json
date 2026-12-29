@@ -1,0 +1,30 @@
+{
+ "id": "utilites-dates-enhancements-dateutil0-92",
+ "docs": [
+  {
+   "file": "README.TXT",
+   "kind": "text",
+   "text": "Date Utility\nVersion 0.92\nCopyright ) 1993-94 Steve Boyd\n\nView all of your Dates, Meetings, To do items, etc. The items are grouped by the Newton's internal categories, use the Category menu to switch between them. Use the Store menu to switch between items stored internally and those stored on the card. The routing slip will let you move or delete individual items (even those pesky hard to delete repeating items). If you move or delete an item and have second thoughts, press Undo.\n\nDate Utility is \"Newton FreeWare\". It is provided \"as is\" and free of charge. It may be freely distributed. It may not be sold. All commercial distribution without written permission is prohibited. Only nominal download costs may be collected in connection with online distribution.\n\nPlease send comments and bug reports to me at:\nCompuserve: 76600,2454\nAOL: SteveB45@aol.com\nApplelink: SPOYD\n\n\n******************************\nVersion History\n******************************\n\n*** Version 0.92 ***\n-\"All\" item added to the available settings for the \"Store\" menu.\n-Ascending/Descending sorting for the list.\n-Displays weekday info for repeating events.\n-Fixed bad word wrapping of items in the list.\n-Alarm time is now displayed as the absolute time of the alarm.\n-Alarm time is displayed as minutes only if the time is less than 24 hours prior to the event\n-Better checks for missing data values in events to prevent -48412 errors.\n-Cleared unneeded fields on exit to reduce storage overhead and possible backup problems.\n-Scrolling is done by 1/2 of a page when the up/down arrows are used.\n-Saves the date & time of the last item selected and selects the closest matching item in the list when changing displays.\n-Saves the current store, category, sort order and last date/time selected, and restores them when reopening.\n\n*** Version 0.91 ***\n- Fixed problems with screen updating when changing Stores or Categories.\n- Fixed problems with empty To Do items causing exceptions.\n- Modified the list size item to display \"x of y\" (eg. 3 of 10) to indicate\nthe currently selected item.\n\n*** Version 0.9 ***\nInitial release.\n\n\n******************************\nFuture Changes - Hopefully :-)\n******************************\n\n- Printing\n- Multiple Move/Delete\n- Item Editing",
+   "chars": 2254
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "DATEUT.PKG",
+   "size": 23120,
+   "role": "package",
+   "download": "added/utilites/dates_enhancements/DateUtil0.92/DATEUT.PKG",
+   "added": true
+  },
+  {
+   "file": "README.TXT",
+   "size": 2255,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/dates_enhancements/DateUtil0.92/README.TXT",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

@@ -1,0 +1,30 @@
+{
+ "id": "applications-communications-mailjam",
+ "docs": [
+  {
+   "file": "README.TXT",
+   "kind": "text",
+   "text": "Mail Jam\n\t\t\t--------\n\n\nAbout\n-----\nThis removes the mail items from the Newton's internal queue that the\nNewton still thinks it needs to download.\n\nIf you break the receiving mail connection in the middle of a large\nfile the Newton keeps track of this and wants to help you out by\nstarting off where it left off the last time. This can become a problem\nespecially if it is a very large file and you are using a MP0 or MP100\nwith very limited internal ram. So, this package will remove the\nitems from the Newton queue so that you can download the next message.\n\n\nTo Use\n------\n-Install ClearMailJam.pkg with the NCK.\n-Tap \"Clear Mail Jam\" and confirm it if it finds a jam.\n-Open your InBox and try getting your mail again.\n\n\nCost\n----\n\nShareware - $10.00 - if it gets you out of a jam once it is worth the price.\n\n\nBy who\n------\n\nHardy Macia\nP.O. Box 8276\nEssex VT 05451, USA\n(802) 863-5256\n\ninternet: hardy@catamount.com\neWorld/NewtonMail: HardyMacia\nAOL: HardyMacia\ncompuserve: 74372,1262",
+   "chars": 989
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "CLEARMAI.PKG",
+   "size": 6672,
+   "role": "package",
+   "download": "added/applications/communications/MailJam/CLEARMAI.PKG",
+   "added": true
+  },
+  {
+   "file": "README.TXT",
+   "size": 999,
+   "role": "document",
+   "kind": "text",
+   "download": "added/applications/communications/MailJam/README.TXT",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

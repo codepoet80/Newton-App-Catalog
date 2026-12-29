@@ -1,0 +1,51 @@
+{
+ "id": "development-tools-icontool1-0",
+ "docs": [
+  {
+   "file": "README.TXT",
+   "kind": "text",
+   "text": "IconTool\n\n    a Newt 3.0+ plug-in (autopart) that contains a function\n    to extract icon information from Ben Gottlieb's Icon Editor\n    to be used by Newt's package frame.\n\n    To use: Install IconTool on your Newton.\n            Create an icon using Icon Editor\n            Include the line:  IconEditor:GetEditorIcon(\"<the icon>\");\n              in the package frame of the source code you are creating\n              where <the icon> is the name of the icon you created in the\n              Icon Editor.\n\n            Alternatively you can tap on Newt's overview button and select\n              \"IconTool\" from the list.  Drag the window around so you can\n              see where you want to insert the GetEditorIcon statement. Make\n              sure you can see the insertion point and then tap the Paste\n              button.  Edit the statement to include the name of your icon.\n\n            NOTE: You can drag the information window of IconTool by the\n                  bottom edge.\n\n------------------------\n   IconTool is freeware.\n      Serg Koren\n      archimag@netaxs.com\n      SergK@eworld.com\n\n   Ver 1.0 07/04/95\n\n------------------------\n  Check out my Newton reviews on http:www.netaxs.com/~archimag/revw.html\n------------------------\n\n\nFiles Included:\n\nIconEditor.nwt - Newt 3+ source code\nIconEditor.pkg - Newton package\nIconEditor.lib - Newt 3+ library autopart\nReadme - this file\n\n----",
+   "chars": 1407
+  },
+  {
+   "file": "ICONTOO1.TXT",
+   "kind": "text",
+   "text": "//\n//\n//  IconTool\n//\n//    a Newt 3.0+ plug-in (autopart) that contains a function\n//    to extract icon information from Ben Gottlieb's Icon Editor\n//    to be used by Newt's package frame.\n//\n//    To use: Install IconTool on your Newton.\n//            Create an icon using Icon Editor\n//            Include the line:  IconEditor:GetEditorIcon(\"<the icon>\");\n//              in the package frame of the source code you are creating\n//              where <the icon> is the name of the icon you created in the\n//              Icon Editor.\n//\n//            Alternatively you can tap on Newt's overview button and select\n//              \"IconTool\" from the list.  Drag the window around so you can\n//              see where you want to insert the GetEditorIcon statement. Make\n//              sure you can see the insertion point and then tap the Paste\n//              button.  Edit the statement to include the name of your icon.\n//\n//            NOTE: You can drag the information window of IconTool by the\n//                  bottom edge.\n//\n//------------------------\n//   IconTool is freeware.\n//      Serg Koren\n//      archimag@netaxs.com\n//      SergK@eworld.com\n//\n//   Ver 1.0 07/04/95\n//\n//------------------------\n//  Check out my Newton reviews on http://www.netaxs.com/~archimag/revw.html\n//------------------------\n\n\n// This is the main method that you call.\n//  SYNTAX: IconTool:GetEditorIcon(\"<the icon>\")\n//\nIconTool.GetEditorIcon\nfunc(which)\nbegin\n\n\tlocal iconsoup := GetUnionSoup(\"Icons:BenG\");\n\tlocal entry :=  (cursor := Query(iconsoup, {type: 'index})):entry();\n\n\t// check for the icon name we want\n\twhile entry do\n\tbegin\n\n\t\tif StrEqual(entry.name, which) then\n\t\t\treturn entry.icon;\t// return it...\n\n\t\tentry := cursor:Next();\n\n\tend;\n\n\treturn nil;\t// return icon name not found...\nend\n-----\ninit\nfunc()\nbegin\n// define some constants\n\n:defConst('kNewtSymbol,   '|NewtDevEnv:TKnollSys|);\n:defConst('kPlugType,'tools);\n:defConst('kPlugSymbol,'IconTool);\nend\n-----\nIconTool._package.InstallScript\nfunc(partFrame,removeFrame)\nbegin\n\tlocal gData := GetGlobals().(kNewtSymbol);\n\tif not gData then\n\t\tGetGlobals().(EnsureInternal(kNewtSymbol)) := gData := EnsureInternal({constants:{}, libraries: {}, protos: {}, tools: {}, views: {}, });\n\tgData.(kPlugType).(EnsureInternal(kPlugSymbol)) := partFrame.partData.(kPlugSymbol);\nend\n-----\nIconTool._package.RemoveScript\nfunc(removeFrame)\nbegin\n\tRemoveSlot(GetGlobals().(kNewtSymbol).(kPlugType), kPlugSymbol);\nend\n-----\nIconTool\n// :doObj('add,'IconTool)\n// :doObj('build,'IconTool)\n// :doObj('Remove,'IconTool)\n//:saveApp(IconTool)\n{\n//\n\n\t_proto: protoFloatNGo,\n\ttitle: \"Icon Tool\",\n\tviewFlags: vFloating + vClickable,\n\tviewBounds: RelBounds(0,6,200,170),\n\n\t_package: {\n\t\tversion: 100,\t// we scale this to n.nn\n\t\tcopyright: \") 1995 by Serg Koren - Freeware\",\n\t\t// devSignature should default to \"Newt\"\n\t},\n\n\tviewClickScript: func(unit)\n\tbegin\n\t\tIconTool = self and :Drag(unit,nil);\t// drag it around....\n\tend,\n\n\tviewSetupFormScript: func()\n\tbegin\n\t\tself.IconTool := self;\t\t\t\t\t// for dragging\n\t\tinherited:?viewSetupFormScript();\n\tend,\n\n}\n-----\nIconTool._package.partData\n{\n\tIconTool: IconTool._proto\t\t// this is required by the autopart\n\n\n}\n-----\nIconTool+maboutText\n{\n// about text\n\n\tviewclass: 'clParagraphView,\n\n\ttext: \" \\u000D\\u \" && IconTool._package.copyright && \"\\u000D\\u Version\" && SubStr( NumberStr(IconTool._package.version),0,1) & \".\" & SubStr( NumberStr(IconTool._package.version),1,2) & \"\\u000D\\u email:  SergK@eworld.com\" &  \"\\u000D\\u \\u000D\\u  Newt Tool for extracting icons from \\u000D\\u Ben Gottlieb's Icon Editor.\\u000D\\u \\u000D\\u SYNTAX:  \\u000D\\u  IconTool:GetEditorIcon(<the icon>);\",\n\tviewFlags: 3,\n\tviewBounds: RelBounds(35,20,300,180),\n\n}\n-----\nIconTool+paste\n{\n// button that lets us paste the method call into the insertion point\n\n\t_proto: protoTextButton,\n\tviewBounds: RelBounds (165, 5,35 ,15),\n\ttext: \"Paste\",\n\n\tbuttonClickScript: func()\n\tbegin\n\t\tPostKeyString('viewFrontKey, \"IconTool:GetEditorIcon( );\");\n\t\tPlaySound(ROM_click);\n\t\tIconTool:close();\t// get rid of our window\n\tend,\n\n}\n-----\nIconTool+mytitle\n{_proto: protoStaticText,\nviewBounds: RelBounds (20 ,20 ,100 ,37 ),\ntext: \"Icon Tool\",\n\n}\n\n-----\nBYE!",
+   "chars": 4198
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "ICONTOO1.TXT",
+   "size": 4222,
+   "role": "document",
+   "kind": "text",
+   "download": "added/development/tools/IconTool1.0/ICONTOO1.TXT",
+   "added": true
+  },
+  {
+   "file": "ICONTOO2.PKG",
+   "size": 5600,
+   "role": "package",
+   "download": "added/development/tools/IconTool1.0/ICONTOO2.PKG",
+   "added": true
+  },
+  {
+   "file": "ICONTOOL.PKG",
+   "size": 8224,
+   "role": "package",
+   "download": "added/development/tools/IconTool1.0/ICONTOOL.PKG",
+   "added": true
+  },
+  {
+   "file": "README.TXT",
+   "size": 1426,
+   "role": "document",
+   "kind": "text",
+   "download": "added/development/tools/IconTool1.0/README.TXT",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

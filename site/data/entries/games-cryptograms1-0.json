@@ -1,0 +1,30 @@
+{
+ "id": "games-cryptograms1-0",
+ "docs": [
+  {
+   "file": "README.TXT",
+   "kind": "text",
+   "text": "Cryptograms\n\nCryptograms is a word puzzle game for the Newton from Alpine Software.\nEach puzzle contains a quote and its author.  Decipher the puzzle by\nreplacing each letter with another.\n\nInstallation/Removal:\n\n\tCryptograms consists of one file, crypto.pkg. The program creates a\nsmall soup to record which puzzles have been solved.  When you remove\nthe package, the soup will remain, so you'll need to use a soup\nmanagement utility to delete it.\n\nPlaying the Game:\n\n\tWhen the game begins, the display shows the game's instructions.\nTo remove the panel and start the game, tap the X in the lower right hand\ncorner.  You can bring the instructions up at any time by tapping the ? button.\n\n\tThe display contains three areas.  The top is the puzzle: empty slots\nwith a letter below each one. The middle is an A-Z picker.  The bottom\nhas some buttons on it.\n\n\tThe object of the game is to decipher the quote.  Tap a slot\nand then tap a letter on the A-Z picker.  The program will put your letter\nin every slot that matches the letter of the slot. If that letter has\nalready been used, it is deleted from the original slot(s) and then\nplaced in the new slots.  The A-Z picker \"floats\" so you can move it\naround the screen.\n\n\tThe buttons:\n\tNext - \ttakes you to the next unsolved puzzle.  If all puzzles have\n\t\tbeen solved, it takes you to the next puzzle.\n\tClr - clears the current puzzle.\n\tDel - deletes the current slot's letter and any letter it matches.\n\tHint - shows you the answer for the current slot.\n\tAns - shows the answer for the entire puzzle.\n\t? - displays a help message.\n\tOverview button - brings up a list of puzzle titles.  Solved puzzles\n\t\twill have a checkmark next to them.  Tapping the arrows moves you\n\t\tthrough the list.\n\tOverview arrows - if the overview list is not being displayed, picking\n\t\tthe arrows will takes you to the next (or previous) puzzle.\n\n\nLimitations:\n\n\tUndo is not implemented.\n\n\tThere is no <Prev> or <Next> on the overview list.  Just keep tapping\nthe arrows to make sure you've seen all the puzzles.\n\n\tThe quotes are not encrypted in the package.  If you want to see them,\nyou can use your favorite memory view to do so.  But what would be the\npoint?\n\nCopyright and Registration Information\n\n\t\tCryptograms is shareware copyright 1995 Alison Schondorf.  It may\nbe distributed if all files are present and unmodified.\n\n\t\tPlease register your copy of Cryptograms by sending your regular\nand e-mail address and $5.00 to:\n\n\t\t\tAlison Schondorf\n\t\t\t6 Parson Drive\n\t\t\tWest Orange,  NJ\n\t\t\t07052\n\n\t\t\taschondorf@aol.com\n\n\tThis application created with the Newt Development\nEnvironment (Newt 3.0).  For further information, browse:\n\n\thttp://www.netaxs.com/~weyer\n\tor contact: weyer@netaxs.com.\n\nThe Quotes:\n\n\tThe quotes were taken from the following sources:\n\tSimpson's Contemporary Quoations - compiled by James Simpson\n\tThe Reader's Digest Treasury of Modern Quotations\n\tKnow or Listen to Those Who Know - John Gardner and Francesca\n\t\tGardener Rose\n\tBartlett's Familiar Quotations - John Bartlett",
+   "chars": 3026
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "CRYTPO.PKG",
+   "size": 40136,
+   "role": "package",
+   "download": "added/games/Cryptograms1.0/CRYTPO.PKG",
+   "added": true
+  },
+  {
+   "file": "README.TXT",
+   "size": 3041,
+   "role": "document",
+   "kind": "text",
+   "download": "added/games/Cryptograms1.0/README.TXT",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

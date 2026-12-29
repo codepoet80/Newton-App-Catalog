@@ -1,0 +1,72 @@
+{
+ "id": "utilites-scrollex3-2",
+ "docs": [
+  {
+   "file": "README.TXT",
+   "kind": "text",
+   "text": "SCROLLEX 3.2 INSTALLATION\n--------------------------\n\nTHE INSTALLATION OF ScrollEx NEEDS SOME ATTENTION !\n\nIf it's your first installation go on step 4.\nIf you update from version 3.1 or later you need only steps 1), 2), 5) and 8)\n\n1) Get your ScrollEx registration keyCode from prefs.\n2) Remove your current ScrollEx version.\n3) Reset your Newton.\n4) Install FIRST the ScrollEx Preferences (into internal memory or on card).\n5) Install ScrollEx into INTERNAL memory.\n6) Set your ScrollEx registration key into prefs (if you have it).\n7) You may remove ScrollEx Preferences.\n8) Use ScrollEx!\n\nYou may install the helpBook into internal or on card when you need it. The icon does not show up in the Extras drawer.\n\n%SYSTEM UPDATE INSTALLATION\n-----------------------------\n1) Remove ScrollEx (archived icons will be removed but NOT lost)\n2) Install a System Update following the ReadMe document\n3) Install ScrollEx (archived icons will be recovered)\n\n%Note about Extra buttons\nSome applications define buttons at the same place of Extra buttons. To keep active the special added buttons, you need to install (or re-install) these application above ScrollEx. (moving the application to/from card twice do it)\n\n%Changes from version 3.1\nCompatibility with system MP 110 Update 1.3(345025) and MP 100 Update 1.3(414313)\n\n%Changes from version 2.7\nThe display of ExtraButtons is available at any time by tapping on the lowest right corner of the screen (on the \"t\" of Assist). The available heap memory is displayed on the top-left of the ExtraButtons display.\n\n%Bugs fix:\nThe change of a folder name works correctly.\nThe interruption of an ExtraButtons definition works.\n\n%New feature:\nAny application on card may be archived.\n- Choose Archive/install from the Action Button menu, tap the package you want to archive.\n- The icon of the application changes indicating it is archived. You may launch the application as another, it is automatically archieved again on quit.\n- To install an archived application, do the same operation with an archived application.\n\n\nL. Durand-Texte.",
+   "chars": 2075
+  },
+  {
+   "file": "REGISTRA.TXT",
+   "kind": "text",
+   "text": "Registration Form\n----------------\n\nDate :   /  /\n\nFrom :\nAddress :\n\n\nTo:\tDURAND.TEXTE@AppleLink.Apple.com\n---------------------------------------------------\nPlease bill me 100 French Francs (approx US$20) to\nreceive my personnal ScrollEx) registration key code.\n---------------------------------------------------\nINTERNATIONAL Credit Card Number (Amex, Visa) :\nExpiration date :\n\nMy EXACT name as written in Prefs.Name is \"\"\n(case sensitive)\n---------------------------------------------------",
+   "chars": 496
+  },
+  {
+   "file": "SCROLL1.TXT",
+   "kind": "text",
+   "text": "J\n\n\nScrollEx) is a shareware utility based on the Extras drawer.\nYou may use it for 14 days for free from first installation on your Newton*. Next, ScrollEx will ask you to register.\n\n>>>>>>>> INSTALL ScrollEx) INTO INTERNAL MEMORY <<<<<<<<\n\n>>>>>>>>>>>> See ReadMe FIRST !! For installation <<<<<<<<<<<\n\nPurpose\n!!!!!!!!\n\n% Scrolling of the icons in the Extras drawer.\n% Extras drawer draggable overview.\n% Packages manipulation: move to or from card, beam and remove.\n% Packages filing.\n% Packages archiving: save heap memory.\n% Add standard permanent buttons.\n% Scrolling of Prefs overview.\n% Card changing optimization.\n% Fixes the icon alignment problem in the Extras drawer.\n\n\nUse ScrollEx\n!!!!!!!!!!!!!\nScroll and overview\n!!!!!!!!!!!!!!!!!!!!!\n% Tap the Arrows to scroll the icons.\n\n% Tap the Dot to get an alphabetical sorted list of all the applications installed.\n\n% From overview, tap a name to open (or close) the application.\n(use arrows to scroll the list)\n\n\nApplications by folder\n!!!!!!!!!!!!!!!!!!!!!!!\nYou can view applications by folder in the Extras drawer.\n\n1.\tTap the folder tab at the top of the Extras drawer.\n\n2.\tTap the name of the folder you want to open. You can also tap Unfiled to see items that aren't in folders, or All to see evry item.\n\n\nAction button\n!!!!!!!!!!!!!!\nSet Extra button\n!!!!!!!!!!!!!!!!!\nYou can define up to six Extras buttons which are available at any time as the Names, Dates or other standard buttons.\n\n1.\tTap the Action button.\n\n2.\tTap Set Extra Button .\n\n3.\tTap on the NAME of a standard button, below the icon. (Ex: \"Find\" or \"Names\")\n\n4.\tTap the application you want to attach to this new Extra button.\n(Ex: \"ScrollEx\" or \"Calculator\")\n\n% You may now tap at any time on \"Names\" to get the Calculator or tap the icon of \"Names\" to get the Names file.\n\n\nFile a package\n!!!!!!!!!!!!!!!\n1.\tTap the Action button.\n\n2.\tTap File Package .\n\n3.\tTap the package to be put in a folder.\n\n4.\tTap the name of the folder where you want to file the package. You may tap Edit Folders  to create, rename or delete a folder.\n\n5.\tTap File.\n\n\nBeam a package\n!!!!!!!!!!!!!!!!\n(from ROM version 1.3 only)\n\n1.\tTap the Action button.\n\n2.\tTap Beam Package .\n\n3.\tTap the package to send and follow the instructions on the screen.\n\nNOTE: If a problem occurs during transmission, tap SendI Beam  from OutBox. To beam a package, ScrollEx needs as much internal memory as the size of the package being sent.\n\n\nReceive a package\n!!!!!!!!!!!!!!!!!!!\n(from ROM version 1.3 only)\n\n1.\tOpen the InBox.\n\n2.\tTap ReceiveI Beam.\n\n3.\tPut away the first received element, the other segments will be received automatically.\n\nNOTE: If a problem occurs during transmission, return to step 2. If the application is not installed, you may need to check Prefs.Beam configuration.\n\n\nRemove a package\n!!!!!!!!!!!!!!!!!!!\n1.\tTap the Action button.\n\n2.\tTap Remove Package .\n\n3.\tTap the package to remove.\n\n4.\tFollow the instructions on the screen.\n\n\nMove a package to/from card\n!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!\n(from ROM version 1.3 only)\n\n1.\tTap the Action button.\n\n2.\tTap Move to/from Card .\n\n3.\tTap the package to move.\n\n4.\tFollow the instructions on the screen.\n\nNOTE: To move a package, ScrollEx needs as much card memory as the size of the package to move plus the same amount of space on the destination memory.\n\n\nArchive/Install a package\n!!!!!!!!!!!!!!!!!!!!!!!!!!!\nYou can archive packages installed on the card. An archived package frees up heap as if it were removed, but the icon stays in the Extras drawer, and is still runable. An archived package will have a small A on it. To run it, just tap the icon.\n\n1.\tTap the Action button.\n\n2.\tTap Archive/install .\n\n3.\tTap the package to archive or install.\n\nWARNING: The archived packages are NOT saved by NCK. After a card restore, You need to remove icons of archived packages by tapping them and download packages again.\n\n\nSee Extras buttons & free heap mem.\n!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!\n\nTo see the applications attached to the Extras buttons and the free heap memory, tap the lower right screen corner at any time.\n\n-- means no attachement for the Extra button.\n\nAfter a while or if you tap on the Extras buttons list area, the list is closed.\n\n\nScrollEx and its' HelpBook\n!!!!!!!!!!!!!!!!!!!!!!!!!!!\n\n% ScrollEx does not need this HelpBook to run. You may remove it from the card or internal memory using the standard remove. The HelpBook does not show up in the Extras drawer (When ScrollEx does not find the package of a selected application to remove, it shows a menu of unlinked packages, just tap the correct one; try it on a built-in application).\n% To remove ScrollEx, use the usual function from Prefs.Memory.RemoveI\n\nNOTE: The MessagePad will reset on ScrollEx remove.\n\n\nScrollEx and its' Preferences\n!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!\n\n% ScrollEx does not need Preferences to run. After entering your keyCode, you may remove it from the card or internal memory using the standard remove. The Preference does not show up in the Extras drawer (see ScrollEx and its' helpBook).\n\n% If you select Erase preferences on remove and if ScrollEx is not installed, the stored informations about ScrollEx will be removed at remove time.\n\n\nDistribution\n!!!!!!!!!!!!!\nScrollEx ) L.Durand-Texte / LOG-ACCESS\n\nScrollEx is fully copyrighted\nDistribution is allowed under the following conditions\n\n% I reserve all rights to the \"ScrollEx\" program.\n% You may distribute copies of this software to other users as long as this book is included with it.\n% Distribution with or as part of any commercial product is prohibited, unless I give permission to do so.\n\n\nWarranties\n!!!!!!!!!!!!\nThis software is provided with NO warranties expressed or implied. I do not warrant this software to be free from errors, and you use it at your own risk.\n\nThis program has been written and tested under Rom version 1.11 and 1.3, so it is possible that ScrollEx does not work on other Rom versions. The use of Beam an Move to/from card is available from version 1.3 only.\n\n\nRegistration\n!!!!!!!!!!!!!\nInternational Credit card (Amex, Visa)\n!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!\nShareware FF100 (approx. US$20)\n\n1.\tSend me your exact name from Prefs.Personal.Name (case Sensitive) with your international credit card number and expiration date to:\n\nDURAND.TEXTE@AppleLink.Apple.com\n\n2.\tYou will receive the key code to set in prefs.ScrollEx. This key code will remain the same for future versions of ScrollEx which are available for free downloads (But you'll have to\nre-enter it with each update).\n\n\nCash (no ckecks)\n!!!!!!!!!!!!!!!!!\nShareware US$20\n\n1.\tSend me your exact name from Prefs.Personal.Name (case Sensitive) with your Email address and US$20 cash to:\n\n\t\tLudovic Durand-Texte\n\t\t80, Bd St Marcel\n\t\t75005 PARIS - FRANCE\n\n2.\tYou will receive the key code to set in prefs.ScrollEx. This key code will remain the same for future versions of ScrollEx which are available for free downloads (But you'll have to\nre-enter it with each update).\n\nSpecial Thanks\n!!!!!!!!!!!!!!!!\nSpecial Thanks to Ashley Armstrong for beta testing.",
+   "chars": 7083
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "README.TXT",
+   "size": 2075,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/ScrollEx3.2/README.TXT",
+   "added": true
+  },
+  {
+   "file": "REGISTRA.TXT",
+   "size": 500,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/ScrollEx3.2/REGISTRA.TXT",
+   "added": true
+  },
+  {
+   "file": "SCROLL.PKG",
+   "size": 6464,
+   "role": "package",
+   "download": "added/utilites/ScrollEx3.2/SCROLL.PKG",
+   "added": true
+  },
+  {
+   "file": "SCROLL1.TXT",
+   "size": 7096,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/ScrollEx3.2/SCROLL1.TXT",
+   "added": true
+  },
+  {
+   "file": "SCROLLE.PKG",
+   "size": 42140,
+   "role": "package",
+   "download": "added/utilites/ScrollEx3.2/SCROLLE.PKG",
+   "added": true
+  },
+  {
+   "file": "SCRS.PKG",
+   "size": 36232,
+   "role": "package",
+   "download": "added/utilites/ScrollEx3.2/SCRS.PKG",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

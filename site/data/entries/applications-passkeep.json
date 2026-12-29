@@ -1,6 +1,13 @@
 {
  "id": "applications-passkeep",
- "docs": [],
+ "docs": [
+  {
+   "file": "1.25/WARNING.TXT",
+   "kind": "text",
+   "text": "WARNING!!!! You must unlock passKeep 1.22 or passKeep 1.25b2 before installing this version. If you do not, YOU WILL NOT be able to enter the application without re-installing Version 1.22 and unlocking FIRST.",
+   "chars": 209
+  }
+ ],
  "images": [],
  "files": [
   {
@@ -8,6 +15,28 @@
    "size": 73164,
    "role": "package",
    "download": "unna/applications/PassKeep/passkeep.pkg"
+  },
+  {
+   "file": "1.25/PASSK.PKG",
+   "size": 65768,
+   "role": "package",
+   "download": "added/applications/PassKeep/1.25/PASSK.PKG",
+   "added": true
+  },
+  {
+   "file": "1.25/README.TXT",
+   "size": 9770,
+   "role": "other",
+   "download": "added/applications/PassKeep/1.25/README.TXT",
+   "added": true
+  },
+  {
+   "file": "1.25/WARNING.TXT",
+   "size": 211,
+   "role": "document",
+   "kind": "text",
+   "download": "added/applications/PassKeep/1.25/WARNING.TXT",
+   "added": true
   }
  ],
  "notPackages": []

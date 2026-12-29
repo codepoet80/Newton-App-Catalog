@@ -1,0 +1,30 @@
+{
+ "id": "utilites-soupmixer2-11",
+ "docs": [
+  {
+   "file": "README.TXT",
+   "kind": "text",
+   "text": "Soup Mixer 2.1.1\n\nDescription\nSoup Mixer is a soup manager for the Newton MessagePad.  It was created because of the poor quality or functionality of soup managers that we looked at.  Some of the formatting problems that we encountered in other managers may be in our own, as we've only been able to test it on MessagePad 110s.\nFeatures include:\n- Movement and duplication of soups of varying stores.\n- Deletion of soups.\n- Emptying of soups (removal of their entries).\n- Hierarchical viewing of soup contents to the n-th level.  (Just tap the items you wish to expand.)\n- Deletion and duplication of soup entries.\n- Global Garbage collection thrown in for free.\nFeatures don't include:\n- Modification of soup entries in any way.\nKnown Problems:\n- Occasionally moving through soup entries slows down to a crawl because of soup access time, this can be sped up with a garbage collection.\n\nAny bugs, possible features, or comments can be sent to us at the addresses listed under Contact Information below.\n\nVersion History\nAll versions before 2.1.1 were in house versions.\nVersion 2.1.1\n- Found a soup it crashed on, fixed the minor bug.\nVersion 2.1\n- Added Garbage Collection.\nVersion 2.0\n- Added Entry duplication and removal\n- Added Soup duplication and movement\n- Added bells and whistles, such as the size indicators and sounds.\nVersion 1.2\n- Added hierarchical viewing.\nVersion 1.0\n- Initial working version.\n\nLegal Stuff\nThe Authors and Michigan State University are not held responsible for any damage real or imagined caused by Soup Mixer.  You downloaded, it's your fault.\n\nSoup Mixer is FreeWare, but we'd love to hear from you.\n\nContact Information\nThe Authors are:\nAndrew Ehmke (ehmke@cps.msu.edu)\nJason S. Greanya (greanya@cps.msu.edu)\n\nWe can be contacted at the above addresses.  The newest information and version of Soup Mixer (and other stuff) will be available at \"http://isl.msu.edu/classwork/cps449/\".",
+   "chars": 1921
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "README.TXT",
+   "size": 1921,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/SoupMixer2.11/README.TXT",
+   "added": true
+  },
+  {
+   "file": "SOUPMIX.PKG",
+   "size": 29460,
+   "role": "package",
+   "download": "added/utilites/SoupMixer2.11/SOUPMIX.PKG",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

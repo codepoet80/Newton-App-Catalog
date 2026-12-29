@@ -12,6 +12,12 @@
    "kind": "text",
    "text": "TimeLog\nAn application to record Events, the start time of processes, Log On times, Work Starting times, etc.\nTimeLog is an application that I have written to track my time at work, and the time that I spend doing various activities. It records data at the start of each event, ie job #1 started at 8:00, job #2 started at 9:00, as this is a personal log job #1 must have had 1 hour devoted to it.\nThe resulting database may be manually processed by jumping to the first record, then move through the database writing down the time on each job. You can export the database to the NotePad and from there you may Fax, Print or email it. eMailed figures can be imported into a spreadsheet and used in calculations. Recording an event is just a matter of opening the application,selecting the event or task,enter any notes,click the 'add' button,close the application (optional).The 'Time since previous' value is misleading as it is the time from the start of the last event until the start of this event, and if there has been a restart it may show a wildly incorrect value. Pressing the '<<' or '>>' buttons will correct this and they will move you from record to record in the database.\nNew records are always added to the end of the database. Data is held in a soup and should stand up to Resets and other minor disruptions. The data is stored on the default device, usually a card (?) and may be deleted by using the option that is at the base of the 'Export' screen. The database is only deleted when you close the application, you can go back before this time and change your mind, but not after it.\nTimeLog is shareware, Register Now, $10 for email updates, $20 for Paper and Disk updates.\nPrevious registered users of any of my other applications need only send a letter and blank disk or an email message to register.\nPaul B Jones\nP.O. box 208Moora 6510Western AustraliaPbjones@eworld.comRegistered users will receive an application that changes the title of each task that appears in the application, you can put in your own account names or task names etc.\nWarningThis application has been compiled on Version 1 of the Newton Toolkit and may not be compatible with the Latest Newton, version 2, operating system, stay tuned.\nTimeLog © 1995 Paul B Jones, all rights reserved.",
    "chars": 2283
+  },
+  {
+   "file": "November 1995/TIMELOG1.TXT",
+   "kind": "text",
+   "text": "TimeLog\n\nAn application to record Events, the start time of processes, Log On times, Work Starting times, etc.\n\nTimeLog is an application that I have written to track my time at work, and the time that I spend doing various activities. It records data at the start of each event, ie job #1 started at 8:00, job #2 started at 9:00, as this is a personal log job #1 must have had 1 hour devoted to it.\n\nThe resulting database may be manually processed by jumping to the first record, then move through the database writing down the time on each job. You can export the database to the NotePad and from there you may Fax, Print or email it. eMailed figures can be imported into a spreadsheet and used in calculations.\n\nJ\n\n\nRecording an event is just a matter of opening the application,\nselecting the event or task,\nenter any notes,\nclick the 'add' button,\nclose the application (optional).\n\nThe 'Time since previous' value is misleading as it is the time from the start of the last event until the start of this event, and if there has been a restart it may show a wildly incorrect value. Pressing the '<<' or '>>' buttons will correct this and they will move you from record to record in the database.\n\nNew records are always added to the end of the database.\n\nJ\n\n\nData is held in a soup and should stand up to Resets and other minor disruptions. The data is stored on the default device, usually a card (?) and may be deleted by using the option that is at the base of the 'Export' screen. The database is only deleted when you close the application, you can go back before this time and change your mind, but not after it.\n\nTimeLog is shareware,\nRegister Now, $10 for email updates, $20 for Paper and Disk updates.\nPrevious registered users of any of my other applications need only send a letter and blank disk or an email message to register.\n\nPaul B Jones\nP.O. box 208\nMoora 6510\nWestern Australia\n\nPbjones@eworld.com\n\nRegistered users will receive an application that changes the title of each task that appears in the application, you can put in your own account names or task names etc.\n\n\nWarning\nThis application has been compiled on Version 1 of the Newton Toolkit and may not be compatible with the Latest Newton, version 2, operating system, stay tuned.\n\nTimeLog ) 1995 Paul B Jones, all rights reserved.",
+   "chars": 2315
   }
  ],
  "images": [],
@@ -35,6 +41,21 @@
    "size": 25260,
    "role": "package",
    "download": "unna/applications/TimeLog/Timelog.pkg"
+  },
+  {
+   "file": "November 1995/TIMELOG.PKG",
+   "size": 23372,
+   "role": "package",
+   "download": "added/applications/TimeLog/November 1995/TIMELOG.PKG",
+   "added": true
+  },
+  {
+   "file": "November 1995/TIMELOG1.TXT",
+   "size": 2361,
+   "role": "document",
+   "kind": "text",
+   "download": "added/applications/TimeLog/November 1995/TIMELOG1.TXT",
+   "added": true
   }
  ],
  "notPackages": []

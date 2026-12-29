@@ -1,0 +1,72 @@
+{
+ "id": "applications-rcu1-5app-only",
+ "docs": [
+  {
+   "file": "README.TXT",
+   "kind": "text",
+   "text": "Thank you for choosing the Revelar Connection Utility* (RCU) for the Macintosh( and Newton systems. Here are version 1.5 release notes in English. Please read this whole document! Version 1.5 can be localized to the following languages: English, Fran\nais, Deutsch, Espaol.\n___________________________________________________________________\n\n\nWHAT IS THE RCU?\n\nIt is an alternative to Apple's Newton Connection Kit (NCK), and permits you to have a real time connection to the basic features of your Newton PDA. It works with any Apple( MessagePad* or other Newton device.\n\nThis program lets you link your Macintosh to the MessagePad and type in your Notes, Names, Dates, Calendar Day Notes, and To Do items. You can also delete or modify any of them as well. Furthermore, you can import tab-delimited text files (i.e. spreadsheet) into Notes, Names, and Dates, or export existing Notes, Names, and Dates from your Newton as well. The RCU Quick User Guide (downloaded separately and lets you make notes, highlights, hypertext links, etc.) takes you through step-by-step. Please read the Handbook that came with your MessagePad. The RCU assumes you have read the Handbook and are familiar with the MessagePad's basic operations.\n\nRCU consists of software for your MessagePad and software for your computer. You must have both properly installed to make a connection. You must also have a standard Macintosh serial cable (i.e. printer cable) or a AppleTalk/LocalTalk (PhoneNet) connector if you wish to connect via AppleTalk.\n___________________________________________________________________\n\n\nWHAT ARE THE LIMITATIONS?\n\nIf you have not registered your copy of the Revelar Connection Utility (RCU) you will be limited to viewing the first 2 Notes, 2 Names, 2 Dates, 2 Day Notes, and 2 To Do items. Also, the Add icons are all non-functional (Import is disabled as well).\n___________________________________________________________________\n\n\nARE THERE OTHER LIMITATIONS OR BENEFITS?\n\nYes to both. The RCU does not support repeating Day Notes/Dates. ButI the RCU allows you to synchronize the Newton's date and time with your computer's clock. You can also print a #10 envelope from your Names file.\n___________________________________________________________________\n\n\nHOW DO YOU REGISTER?\n\nYou can register by telephone/fax/Internet with a credit card, and we will unlock the software for you. Here's the procedure:\n\n1. Install the RCU package (Revelar CU.pkg) onto your MessagePad and launch it by tapping on its icon in the Extras drawer. The Notice that you have not registered will disappear after 7 seconds.  Next, tap the Info button (a small letter \"i\" with a box around it). Now tap the Register button.\n\n2. Contact Revelar at:\n\n\t\tSales & Support\t (800) 669-5191 (USA only)\n\t\tOffice\t\t\t\t\t\t\t\t\t(801) 485-3291\n\t\tFax \t\t\t\t\t\t\t \t\t\t(801) 485-3296\n\t\tAmerica Online: REVELAR\n\t\teWorld: REVELAR\n\t\tInternet: sales@revelar.com\n\t\tWeb: http://www.xmission.com/~revelar\n\n3. We need the following:\n\n\t\tA. Your VISA or MasterCard number with the name as it appears on the card and expiration date. You have 2 options:\n\n\t\t\t\t%Online Version ($49.95)QOver the telephone, we will approve your credit card order and give you an authorization number which you will enter in the Registration window on the Newton software of RCU and remove all the limitations. We will then mail you a paid invoice.\n\n\t\t\t\t%Shipped Version ($49.95 plus $10 shipping)QIn addition to the Online Version procedure above, we will FedEx( you all of the RCU software on disk, the Newton Package Installer, and a User Installation Guide all in a nice case. A six foot serial cable is optional for $5.00.\n\n\t\tB. Your mailing address so that we can mail you a paid invoice.\n\n\t\tC. Your unique ID number. This is unique to each Newton and is found in the Registration window on RCU on the Newton device.\n\n\n4. After we approve your charge, we will tell you your authorization number which you will enter in the Key input field.\n\n5. Tap the Validate Key button. The limitations are removed, but you must first quit and then relaunch your RCU software on the MessagePad. Enjoy!\n___________________________________________________________________\n\n\nWHAT ARE THE SAMPLE IMPORT FILES?\n\nWe currently ship 3 sample import files: Sample Note Import, Sample Name Import, and Sample Date Import. These are spreadsheet files that show you the proper import format for each import option. The import file must be a TAB-DELIMITED TEXT FILE. Each row in the document is a new record, such as a Name, Note, or Appointment. The first row in our samples contains the field names that correspond to the MessagePad and RCU, and is only for illustration. Do not import a file with these field names on the first row.\n___________________________________________________________________\n\n\nWHAT ABOUT THE PRINTER AND MODEM PORTS ON MY MAC?\n\nIf you have a modem and printer connected to their respective ports, and you do not want to use AppleTalk, you will have to unplug one of them in order to connect to the Newton device. We recommend you unplug the modem, since, 1) The Newton Package Installer is set to install the Revelar CU.pkg through the modem port; and 2) You may want to print reports while you are working. Another solution is to purchase a serial port switch box. This is a small box that you plug both modem and Newton serial cables into with a switch to designate which you are using. While there are several products on the market, an inexpensive box we use can be purchased from MacWarehouse at 1-800-255-6227. Ask for: Model #BND0199. It sells for $19.95 plus $3.00 for overnight shipping.\n___________________________________________________________________\n\n\nCHANGES TO VERSION 1.5\n\nThe following changes have been made since version 1.3:\n\n% Redesigned interface.\n% AppleTalk support.\n% Localization support for: English, French, German, Spanish.\n% Import and Exporting features improved by speed and error checking. Set pop-up bug fixed.\n% Date bug fixed for import (1/1/04).\n% Print a #10 envelope from the Names application.\n% Ability to abort commands.\n% Ability to get all the Names at once and get Names that begin with special characters.\n%Powerful online Quick User Guide written in Novell's Envoy.\n\n\n___________________________________________________________________\nApple, Macintosh, Mac, Newton, MessagePad, PowerBook, LocalTalk, and NCK are trademarks of Apple Computer, Inc. FedEx is a trademark of Federal Express. Revelar Connection Utility* and RCU are trademarks of Revelar, Inc. All other trademarks are property of their respective companies. September 14, 1995.\n___________________________________________________________________",
+   "chars": 6695
+  },
+  {
+   "file": "SAMPLEIM/SAMPLEDA.TXT",
+   "kind": "text",
+   "text": "DATE\tSTART TIME\tEND TIME\tAPPOINTMENT TITLE\tAPPOINTMENT NOTE\n5/3/95\t4:30 PM\t5:30 PM\tRegion 5 Sales Meeting\tHave Tina prepare charts\n5/3/95\t5:45 PM\t6:45 PM\tDinner with Barbara\t\"Olive Garden Restaurant, 555-1212\"\n3-May-95\t7:45 PM\t9:30 PM\tWorkout at Gym\tRun 3 miles",
+   "chars": 261
+  },
+  {
+   "file": "SAMPLEIM/SAMPLEN1.TXT",
+   "kind": "text",
+   "text": "NOTE\tFOLDER #\nOne small step for manI\t1\nI have a dreamI\t3\n\"Give us your poor, your tired, your huddled massesI\"\t5\n\"As I have loved you, love one another.\"\t2",
+   "chars": 156
+  },
+  {
+   "file": "SAMPLEIM/SAMPLENA.TXT",
+   "kind": "text",
+   "text": "HONORIFIC\tFIRST NAME\tLAST NAME\tTITLE\tCOMPANY\tADDRESS 1\tADDRESS 2\tCITY\tSTATE\tZIP CODE\tCOUNTRY\tE-MAIL\tNOTE\tPHONE 1 TYPE\tPHONE 1\tPHONE 2 TYPE\tPHONE 2\tPHONE 3 TYPE\tPHONE 3\tPHONE 4 TYPE\tPHONE 4\tBIRTHDAY\tSORT BY COMPANY (1) OR LAST NAME (2)\tCARD STYLE (1-4)\tFOLDER Number\nMr.\tBryant\tEastham\tEngineer\tRevelar Software\t2350 Parleys Way\tSuite #3\tSalt Lake City\tUT\t84109-1239\tUSA\t\"AOL: REVELAR, Alink: REVELAR\"\tHe's a great guy.\tW\t485-3291\tH\t485-3291\tF\t485-3291\tC\t485-3291\t11/20/58\t1\t1\t1\nMs.\tJulia\tGreen\tOffice Manager\t\"Jones & Smith, Ltd.\"\t100 Main Street\tPO Box 45\tBisbee\tAZ\t81005\tUSA\t\"CIS 72143,1374\"\t\tW\t555-1221\tH\t\tF\t555-1221\tB\t555-1221\t3/25/65\t1\t3\t4\nDr.\tJoseph\tPatterson\tPodiatrist\tHawthorne Clinic\t1819 Florence Ave.\t5th Floor\tRedondo Beach\tCA\t94000\tUSA\teclectus@aol.com\tWife's name is Peg.\tW\t310-5972\tH\t310-5972\tF\t310-5972\tM\t310-5972\t3/3/47\t2\t4\t6",
+   "chars": 843
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "README.TXT",
+   "size": 6703,
+   "role": "document",
+   "kind": "text",
+   "download": "added/applications/RCU1.5App-Only/README.TXT",
+   "added": true
+  },
+  {
+   "file": "REVELARC.PKG",
+   "size": 107204,
+   "role": "package",
+   "download": "added/applications/RCU1.5App-Only/REVELARC.PKG",
+   "added": true
+  },
+  {
+   "file": "SAMPLEIM/SAMPLEDA.TXT",
+   "size": 261,
+   "role": "document",
+   "kind": "text",
+   "download": "added/applications/RCU1.5App-Only/SAMPLEIM/SAMPLEDA.TXT",
+   "added": true
+  },
+  {
+   "file": "SAMPLEIM/SAMPLEN1.TXT",
+   "size": 156,
+   "role": "document",
+   "kind": "text",
+   "download": "added/applications/RCU1.5App-Only/SAMPLEIM/SAMPLEN1.TXT",
+   "added": true
+  },
+  {
+   "file": "SAMPLEIM/SAMPLENA.TXT",
+   "size": 843,
+   "role": "document",
+   "kind": "text",
+   "download": "added/applications/RCU1.5App-Only/SAMPLEIM/SAMPLENA.TXT",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

@@ -1,0 +1,30 @@
+{
+ "id": "applications-communications-tekio1-1demo",
+ "docs": [
+  {
+   "file": "README.TXT",
+   "kind": "text",
+   "text": "TekIO 1.1 demo\n______________\ncopyright 1995 ChickenWerks Software Co.\n\n\nWhat is it?\n-----------\nTekIO is a \"faceless\" (no icon appears in the extras drawer) application\nthat facilitates text import/export via the serial port for the Notepad\napplication.  It can transfer text to any type of host computer, not just\nMacs.\n\nUsage\n------\n\nExporting text.\n\n\t1) connect the serial cable.\n\n\t   The cable must be a \"Mac Modem\" cable with a NULL modem attachment or\n\t   a \"Mac to Epson comapatable printer\" cable that can be purchased at\n\t   your favorite computer store that carries Mac stuff.\n\n\t2) startup the receiving software on the host.\n\n\t\tThis can be any software that can read text from the serial port.\n\t\tExamples are: Zterm on the Mac, cat on UNIX, Procomm for DOS/Windows,\n\t\t... whatever can read text from a serial port.\n\n\t3) select \"Text out\" in the Notepad's Action menu.\n\t\tThe text portion of the current note will be dumped down the serial\n\t\tport and captured by the host computer.\n\nImporting text.\n\n\t1) connect the serial cable.\n\n\t2) click on \"Text in\" in the Notepad's Action menu.\n\t   (TekIO will wait for about 5 seconds for data to start\n\t    flowing, if none arrives it will close the connection)\n\n\t3) start sending text from the host.\n\n\t4) TekIO automatically stores the note after the connection is\n\t   idle for more than a second.\n\nNotes\n-----\nThe serial port parameters are not configurable; they are\n9600-N-8-1 with software flow control.  Although I have tried hard to prevent\nit, TekIO may conflict with other Newton applications that hack the\nNotepad's Action Menu.  TekIO will play the \"crumple\" sound after it finishes\nimporting/exporting text and is closing the connection. Don't send large\n( > 4kbyte ) text files, they seem to break the Notepad application.\n\n\nThis is a demo version of TekIO.  After each transfer a Notification\nslip will appear stating that it is a demo version and that you should\nread this file to find out how to order the \"real\" version.  After\ntransferring about 15 notes TekIO wilI display a notification slip\nstating that the demo has expired instead of transferring any data.\n\nBy sending a registration fee of $10 to the address below you will\nreceive a version of TekIO that will transfer an indefinite number\nof notes and receive upgrades/fixes of TekIO as they become available.\n\n\nDisclaimer\n----------\nUse of this software constitutes an agreement to the following conditions.\nIf you don't agree to the conditions then don't use the software.\n\n *  You agree to use this software on only one Newton MessagePad.\n\n *  You agree not to distribute this software in ANY form without\n    written permission from ChickenWerks Software Co.\n\n *  You understand that this software is being provided to you on an\n    \"as is\" basis, without warranty of any kind.\n\n *  You understand that ChickenWerks Software Co. shall not be liable for\n    damages of any kind resulting from use or misuse of this software.\n    You assume all risks of using this software.\n\n\nContacts\n--------\nsnail mail:\n\n\tChickenWerks Software Co.\n\t4595 Mt. King Dr.\n\tSan Diego, CA 92117\n\nemail:\n\n\tSHern@eworld.com\n\nChangeLog:\n==========\n\n1.1\n\n\tAdded a few more transfers before the demo expires since some people\n\thad trouble getting the proper cable before the demo expired.\n\tTried to clarify the documentation.\n\tFixed problem that could occur upon removal of TekIO if another\n\tapplication hacked the Notepad's routing frame after TekIO did.",
+   "chars": 3459
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "README.TXT",
+   "size": 3519,
+   "role": "document",
+   "kind": "text",
+   "download": "added/applications/communications/TekIO1.1Demo/README.TXT",
+   "added": true
+  },
+  {
+   "file": "TEKIO.PKG",
+   "size": 24020,
+   "role": "package",
+   "download": "added/applications/communications/TekIO1.1Demo/TEKIO.PKG",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

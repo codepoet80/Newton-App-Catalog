@@ -1,0 +1,44 @@
+{
+ "id": "utilites-quickall",
+ "docs": [
+  {
+   "file": "README.TXT",
+   "kind": "text",
+   "text": "QuickAll is a small autopart that you install on your Newton.\nYou can install it on your card or in internal memory.\nIt does not show up in the Extras Drawer.\n\nWhat does QuickAll do?\n\nQuickAll will quickly change your Names and Notes categories to 'All'\nwhenever you reset your Newton. That's all it does. It take up NO heap memory,\nand about 2kb of card or internal memory.\n\nHow does it work?\n\nQuickAll comes to life when you Reset you Newton. It sneaks in and changes the\nfiling settings of the NotePad and Names to All. It has to open and close\nNames to change its settings, so don't be alarmed when this happens. It will\nhappen when you first install QuickAll as well.\n\nWhat does it cost?\n\nIt's Free! QuickAll is my \"thank-you\" to the Newton Community!\n\n\nFor you programmers out there, QuickAll is an AutoPart with all the code\nin the InstallScript. The code is so simple I've included it here:\n\n// )Copyright 1995, John Schettino\n\nInstallScript := func(partFrame, removeFrame)\nbegin\n  // use a delayed action so Newt can come up...\n  addDelayedAction(func() begin\n  \t\t   // Update the Notes app to use All\n  \t\t\tgetroot().paperroll._Parent.labelsFilter := '_all;\n  \t\t\tgetroot().paperroll._Parent.filterBar:UpdateFilter('_all, '_all);\n  \t\t\tgetroot().paperroll:filterChanged();\n\n  \t\t\t// Update the Names app to use all\n  \t\t\tgetroot().cardfile:open();\n  \t\t\tgetroot().cardfile.labelsFilter := '_all;\n  \t\t\tgetroot().cardfile.filterBar:UpdateFilter('_all, '_all);\n  \t\t\tgetroot().cardfile:filterChanged();\n  \t\t\tgetroot().cardfile:close();\n   end, [], 500);\n\nend;\n\nremoveScript := func(partFrame)\nbegin\nend;",
+   "chars": 1603
+  },
+  {
+   "file": "PROJECT.TXT",
+   "kind": "text",
+   "text": "// )Copyright 1995, John Schettino\n\nInstallScript := func(partFrame, removeFrame)\nbegin\n  // use a delayed action so Newt can come up...\n  addDelayedAction(func() begin\n  \t\t   // Update the Notes app to use All\n  \t\t\tgetroot().paperroll._Parent.labelsFilter := '_all;\n  \t\t\tgetroot().paperroll._Parent.filterBar:UpdateFilter('_all, '_all);\n  \t\t\tgetroot().paperroll:filterChanged();\n\n  \t\t\t// Update the Names app to use all\n  \t\t\tgetroot().cardfile:open();\n  \t\t\tgetroot().cardfile.labelsFilter := '_all;\n  \t\t\tgetroot().cardfile.filterBar:UpdateFilter('_all, '_all);\n  \t\t\tgetroot().cardfile:filterChanged();\n  \t\t\tgetroot().cardfile:close();\n   end, [], 500);\n\nend;\n\nremoveScript := func(partFrame)\nbegin\nend;",
+   "chars": 703
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "PROJECT.TXT",
+   "size": 707,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/QuickAll/PROJECT.TXT",
+   "added": true
+  },
+  {
+   "file": "QUICK.PKG",
+   "size": 2180,
+   "role": "package",
+   "download": "added/utilites/QuickAll/QUICK.PKG",
+   "added": true
+  },
+  {
+   "file": "README.TXT",
+   "size": 1609,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/QuickAll/README.TXT",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

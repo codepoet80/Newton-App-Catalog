@@ -2,6 +2,12 @@
  "id": "utilites-backlight-backlightcontrol1-2",
  "docs": [
   {
+   "file": "1.6/README.TXT",
+   "kind": "text",
+   "text": "Backlight Control Button 1.6 - 29.01.1997\n\nVersion for MessagePad 130.\n\nIf you have a MessagePad 2000, please use Backlight Control Button 2.\n\nThis \"Newton Extension\" places an invisible button behind the area of the\nsilkscreened keys.\n\nThe preferences are located in Extras, Prefs (may you have to change the\nfolder to Setup) followed by Backlight Control Button 1.6.\n\nOnce in the preferences you could drag around the grey square to set the\ninvisible button position.\n\nBacklight Control Button works in portrait and landscape mode! The position\nof the invisible button will stay at the same place in both orientations.\n\nBacklight Control Button it's faster and hopefully better than allways\nmessing around with the power switch!\n\nHave fun!\n\nIf you like Backlight Control Button, please send US$ 15 or more (send\nbills please) to:\n\nCompower AG\nRichard Schaeren\nBernstrasse 217\nCH-3052 Zollikofen, Switzerland\n\nIf you have questions about Backlight Control Button please e-mail to:\n\nrschaeren@newton.ch\n\nTo get the newest versions check out:\nhttp://www.newton.ch/compower/\n\nThe file is located at:\nhttp://www.newton.ch/compower/Software/BLC.hqx\n\nVersion history:\n\n1.6- 29.01.1997\n- Fixed bug when freezing the BLC Extension\n- BLC now works also when you change the locale settings\n- Disable the rotate function now works correct\n\n1.5- 12.12.1996\n- Was not released to public\n\n1.4- 06.09.1996\n- Reworked some parts of the application\n- Now the application size is reduced to 22kB\n- Fixed some bugs\n\n1.3- 16.05.1996\n- Removed the frame from the \"invisible\" button, so now you cant see\nanything from the \"invisible\" button.\n- Removed a bug that did not set correctly the \"automatically on when\ncharging feature\" after a reset\n- Added \"automatically turn backlight on\" feature when Newton is powered\non.\n\n1.2- 02.05.1996\n- Better tap handling\n- Added rotation feature (when you draw a straight line over the invisible\nbutton the screen will rotate)\n\n1.1- 30.04.1996\n- Better adjustment for the invisible button in portrait and landscape mode\n- Added three different sizes for the invisible button\n- Added a \"shut down\" option when double tapping the invisible button\n\n1.0 - 04.04.1996\n- Intital release\n\n-- Legal stuff --\n\nNewton, MessagePad, and Apple are registered trademarks of Apple Computer,\nInc.\n\nBacklight Control Button is shareware. Backlight Control Button can be\ndistributed freely as\nlong as this ReadMe file accompanies it. You can't sell Backlight Control\nButton. Contact\nCompower AG for permission if you wish to distribute Backlight Control\nButton as part of a\nshareware bundle.By using this software, you understand and agree that it\nis provided \"as is\"\nwithout warranty of any kind. Compower AG makes no warranties, either\nexpress or implied,\nincluding, but not limited to, implied warranties of merchantability and\nfitness for a particular\npurpose, with respect to this software. In no event will Compower AG be\nliable for damages,\nincluding any loss of profits, lost savings, or other incidental or\nconsequential damages arising\nout of use or inability to use this software.",
+   "chars": 3091
+  },
+  {
    "file": "ReadMac",
    "kind": "text",
    "text": "Backlight Control Button 1.2 - 02.05.1996\n\nThis \"Newton Extension\" places an invisible button behind the area of the silkscreened keys\nonscreen.\n\nNew feature: When you draw a straight line over the invisible button, the screen will rotate!\n\nThe preferences are located in Extras, Prefs (may you have to change the folder to Extensions)\nfollowed by Backlight Control Button 1.2.\n\nOnce in the preferences you could drag around the grey square to set the button position or\ncheck \"Automatically turn on backlight while charging\" or the \"Play tap sound\" options. You\nmay change also the size of the invisible button by tapping on one of the radio buttons or you\ncould check the \"Shut down Newton with double tap\" option.\n\nBacklight Control Button works in portrait and landscape mode! The position of the invisible\nbutton will stay at the same place in both orientations.\n\nBacklight Control Button it's faster and hopefully better than allways messing around with the\npower switch!\n\nHave fun!\n\nIf you like Backlight Control Button, please send US$ 15 or more (send bills please) to:\n\nCompower AG\nRichard Schaeren\nBernstrasse 217\nCH-3052 Zollikofen, Switzerland\n\nIf you have questions about Backlight Control Button please e-mail to:\n\nrschaeren@newton.ch\n\nTo get the newest versions check out:\n\nhttp://www.newton.ch/compower/\n\nVersion history:\n1.2- 02.05.1996\n- Better tap handling\n- Added rotation feature (when you draw a straight line over the invisible button the screen will rotate)\n\n1.1- 30.04.1996\n- Better adjustment for the invisible button in portrait and landscape mode\n- Added three different sizes for the invisible button\n- Added a \"shut down\" option when double tapping the invisible button\n\n1.0 - 04.04.1996\n- Intital release\n\n-- Legal stuff --\n\nNewton, MessagePad, and Apple are registered trademarks of Apple Computer, Inc.\n\nBacklight Control Button is shareware. Backlight Control Button can be distributed freely as\nlong as this ReadMe file accompanies it. You can't sell Backlight Control Button. Contact\nCompower AG for permission if you wish to distribute Backlight Control Button as part of a\nshareware bundle.By using this software, you understand and agree that it is provided \"as is\"\nwithout warranty of any kind. Compower AG makes no warranties, either express or implied,\nincluding, but not limited to, implied warranties of merchantability and fitness for a particular\npurpose, with respect to this software. In no event will Compower AG be liable for damages,\nincluding any loss of profits, lost savings, or other incidental or consequential damages arising\nout of use or inability to use this software.",
@@ -35,6 +41,21 @@
    "role": "document",
    "kind": "text",
    "download": "unna/utilites/backlight/BackLightControl1.2/ReadWin.txt"
+  },
+  {
+   "file": "1.6/BLC16.PKG",
+   "size": 23376,
+   "role": "package",
+   "download": "added/utilites/backlight/BackLightControl1.2/1.6/BLC16.PKG",
+   "added": true
+  },
+  {
+   "file": "1.6/README.TXT",
+   "size": 3120,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/backlight/BackLightControl1.2/1.6/README.TXT",
+   "added": true
   }
  ],
  "notPackages": []

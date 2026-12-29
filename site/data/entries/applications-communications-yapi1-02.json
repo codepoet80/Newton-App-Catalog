@@ -1,0 +1,30 @@
+{
+ "id": "applications-communications-yapi1-02",
+ "docs": [
+  {
+   "file": "README.TXT",
+   "kind": "text",
+   "text": "Yet Another Package Installer (YAPI) 1.02\n====================================================\ncopyright 1995, ChickenWerks Software Co.\n\n\nWhat the heck is it?\n=====================\nYAPI is a Newton application that transfers packages to the Newton using\nthe Xmodem protocol.  Since it does not require MNP or AppleTalk, as other\npackage downloaders do, packages can be sent from communications software\navailable on most PCs and workstations.\n\nHow do I use it?\n==============\nConnect a cable between the host and the Newton (more about cables below).\nStart the comms software on the host (PROCOMM, Zterm, sb, ...  , whatever\ncan do Xmodem).  Setup the comms software to do Xmodem transfers with 128\nbyte blocks and checksum error detection.  Initiate the Xmodem transfer on\nthe host, then click on the \"Download\" button in the YAPI window on the\nNewton.  There is a progress bar in the YAPI window that gives a rough\nestimate of the download progress.  After the download is complete YAPI\ntries to install the package.  It takes a few seconds to install packages,\nthe outcome of the installation attempt is displayed in a notification\nslip; either \"transfer complete\" or \"bad package, do not use\".  I suggest\nquitting all other applications on the Newton before using YAPI to ensure\nthat YAPI has enough memory to work properly.\n\nI've used YAPI with the following commm packages: HyperTerminal (Win95 beta),\nZTerm (Macintosh), Claris Works (Macintosh), xc (Linux 1.0).\n\n\nCables\n======\nIf you are using YAPI with a Mac then you can just use a \"normal\" printer\ncable like the one used to connect to a StyleWriter.\n\nPC/UNIX/DOS/whatever people have it a bit tougher.  The cable used for the\ntransfer MUST be capable of hardware handshaking with a Mac.  I have\nheard of something called a \"hardware handshake\" modem cable for Macs that\nis a standard item in most computer stores, this would probably work fine\nfor PC owners if used with a NULL modem adapter.  I personally have never\nseen a \"hardware handshake\" modem cable, but that does not mean they don't\nexist.  Here is the pinout for the cable I made that works fine:\n\n\n    MAC Pin #\t\tDB25 pin #\n   ==========\t ==========\n   5 (RxD-)\t\t\t\t2 (TxD)\n   3 (TxD-)\t\t\t\t3 (RxD)\n   2 (HSKi)\t \t\t\t4 (RTS)\n   1 (HSKo)\t\t\t\t5 (CTS)\n   4 + 8 (GND, RxD+)\t7 (Sig. GND)\n   7 (GPi)\t\t\t\t8 (DTR)\n\nI'm not sure that pin 7 on the Mac side needs to be connected at all.\nI made a cable that had pin 7 on the Mac side connected to pin 6 on the\nDB25 and it also worked fine.\n\n\nIf you find someplace that sells the correct type of cable, or find that\nthe pinout above is wrong please let me know so I can change the docs.\n\n\nNotes and known problems with YAPI\n==================================\n\n***\nYAPI has not been extensively tested.  I know it works on MP110 and MP100\nwith newer ROMS, I don't think it will work on old ( < 1.3 ) ROMs.\n\n***\nYAPI can download both Macbinary files and raw (non macbinary) package\nfiles.  It CAN NOT deal with stuffit, compact pro, binhex, zip, or any other\nformats.\n\n***\nYAPI performs the magic of package installation by using undocumented\nfunction calls in the Newton O.S.  and may not work on future models.\n\n\nStandard Disclaimer\n===================\n\nUse of the YAPI software constitutes an agreement to the following terms:\n\n1.  You expressly acknowledge and agree that use of this software is\n\tat your sole risk.  This software is provided \"AS IS\" and without\n\twarranty of any kind.\n\n2.  Under no circumstances including negligence, shall ChickenWerks\n\tbe liable for any incidental, special or consequential damages\n\tthat result from the use of this software.\n\n3.  You may not distribute this software or make it available for\n\tdistribution.\n\nIf you do not agree to these conditions then do NOT use YAPI !\n\n\nWhat does it cost?\n=================\n\nThis version will only cost you an email message informing me how/if\nYAPI works for you.  I'll use the number of responses I get to gauge\ninterest in future versions of YAPI.  Possibilities for future versions\nare faster transfer speed, ability to \"batch\" downloads, package uploading.\n\nChange Log\n==========\n1.02\n\tYAPI now stores the downloaded packages onto the default store\n \tinstead of always using the internal store.\n\n\tYAPI now retains its speed settings between uses.\n\n\tNow handles transfer cancellation requests from sender properly.\n\n\tFixed bug abortion bug.\n\n\tRemoved debugging info in status window.\n\n\tFixed the -10401 error that happened when transfer aborted due to\n\tconnection problems.\n\n\nWho made it?\n============\n\nScott Herndon\n\nYou can contact me via email at the address\n\nSHern@eworld.com\n\nor by snail mail at the address\n\nChickenWerks\n4595 Mt. King Dr.\nSan Diego, CA\n92117",
+   "chars": 4700
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "README.TXT",
+   "size": 4767,
+   "role": "document",
+   "kind": "text",
+   "download": "added/applications/communications/YAPI1.02/README.TXT",
+   "added": true
+  },
+  {
+   "file": "YAPI.PKG",
+   "size": 34336,
+   "role": "package",
+   "download": "added/applications/communications/YAPI1.02/YAPI.PKG",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

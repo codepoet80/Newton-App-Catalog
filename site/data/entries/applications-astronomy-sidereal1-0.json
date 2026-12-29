@@ -1,0 +1,30 @@
+{
+ "id": "applications-astronomy-sidereal1-0",
+ "docs": [
+  {
+   "file": "SIDER.TXT",
+   "kind": "text",
+   "text": "CREDITS\n\nSidereal v1.0\nAuthored By: Richard W. Parker\nFebruary 6, 1997\n\nDISCLAIMER\n\n ******************************************************************************\n * Software and documentation (c) Copyright 1997 RezCo.  All rights reserved. *\n *                                                                            *\n * Sidereal may be distributed freely for non-commercial purposes.  This      *\n * documentation should be included in an unmolested form as part of such     *\n * redistribution.                                                            *\n *                                                                            *\n * This software is provided as-is, without any warranties expressed or       *\n * implied.  Under no circumstances shall the authors be liable for any       *\n * unpleasant consequences of the use of this software.                       *\n ******************************************************************************\n\nDESCRIPTION\n\nSidereal is a small time utility for the Newton that automatically computes\nand displays the local mean sidereal (astronomical) time based upon the home\nlocation that is set in the Time Zones application, and the time from the\nNewton's internal clock.  Sidereal should work with all versions of the Newton\nOS and requires approximately 6K of storage.\n\nUSAGE\n\nTap on the Sidereal icon in your Extras drawer to bring up the sidereal clock\ndisplay.  This display shows the current local mean sidereal time (LMST) in hours\nand minutes, and updates automatically.  By setting your \"I am here\" location in\nthe Time Zones application and your local time in the Clock application,\nSidereal will compute and display the appropriate LMST.  Remember: the accuracy\nof Sidereal's computations is directly based on the accuracy of your settings\nin Time Zones and Clock.\n\nTap on the \"i\" button to see the credits and version number view (tap the \"X\"\nto close this view and return to the sidereal clock display).  Tap on the \"X\"\nbutton to close Sidereal.\n\nEXPLANATION\n\nOur watches and clocks display \"Solar\" time: the measurement of the motion of\nthe Earth with respect to the Sun.  Solar time is not very accurate, and is\nconstantly being adjusted to make it more \"convenient\" for humans and their\nactivities (e.g. Daylight Savings Time).  It is because of this that\nastronomers measure time in a more absolute scale called Sidereal Time: the\nmeasurement of the motion of the Earth with respect to the background stars.\n\nThe stars and constellations rise and set at different Solar times throughout\nthe year, but they always rise and set at the same Sidereal time.  This fact\nis important, because it means that no matter what day, month, or year it is,\na given astronomical object will always be in the same place in the sky at the\nsame Sidereal time.\n\nThe \"Local Mean Sidereal Time\", or LMST, is the Sidereal time that is directly\noverhead at a given location.  This is based upon the longitude (or East/West\nposition) of the observer on the Earth, and the current Greenwich Mean Solar\nTime (or what is called \"Universal Time\").  So why would you want to know your\nLMST?  You would want to know your LMST because it tells you which objects\nare crossing the \"Meridian\", or line that passes through the Zenith (or point\ndirectly overhead) and connects the North and South poles, at that moment.\nAll that you need to know is the Sidereal Time value for the object that you\nare interested in; this value is called \"Right Ascension\" in star catalogs and\nastronomy references.\n\nIf you look up the star \"Betelgeuse\" (a red supergiant star in the constellation\nof Orion the Hunter), you will find that its Right Ascension is:\n\t\tRight Ascension: 05h 55.2m\nKnowing the Right Ascension of an object and your LMST will tell you where the\nobject is in relation to that imaginary Meridian line directly overhead.  For\nexample, if your LMST is 03:55, you know that Betelgeuse is two hours East of\nthe Meridian (from horizon to horizon is 12 hours, so 2 hours would be 30\ndegrees).  When your LMST is 05:55, Betelgeuse will be crossing the Meridian,\nand therefore will be at its highest point in the sky; this would be the\nbest time to view Betelgeuse (assuming that it was actually dark outside).\n\nSo, armed with your Newton, the Sidereal program, and a good star atlas, the\nentire universe is open to you!\n\nREGISTRATION\n\nSidereal is \"shareware\", so if you find that it is useful to you (or just\nneat to look at) please register by sending your email address along with\na check, money order, or cashier's check:\n\tPayee        : Richard Parker\n\tShareware Fee: US $5.00\n\tAddress      : P.O. Box 1355\n\t               South Pasadena CA 91031-1355\n\t               U.S.A.\nAll registered users will receive any updates made to Sidereal absolutely\nfree, and will also gain access to free technical support via email.\n\nFEEDBACK\n\nComments, criticisms, and bits-o-humour are welcome!  Please email them\nto me at: rwp@primenet.com\n\nOBTAINING SIDEREAL\n\nSidereal is available from RezCo's Official Web Site:\n<http://www.primenet.com/~rwp/rezco/index.html>",
+   "chars": 5091
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "SIDER.PKG",
+   "size": 7124,
+   "role": "package",
+   "download": "added/applications/astronomy/Sidereal1.0/SIDER.PKG",
+   "added": true
+  },
+  {
+   "file": "SIDER.TXT",
+   "size": 5091,
+   "role": "document",
+   "kind": "text",
+   "download": "added/applications/astronomy/Sidereal1.0/SIDER.TXT",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

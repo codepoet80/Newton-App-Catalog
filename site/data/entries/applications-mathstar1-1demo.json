@@ -1,0 +1,138 @@
+{
+ "id": "applications-mathstar1-1demo",
+ "docs": [
+  {
+   "file": "README.TXT",
+   "kind": "text",
+   "text": "Welcome to MathStar!\n\nMathEdit, the editor for use with MathStar does not come with this demo package.  It will be provided if you order MathStar.\n\nFor further information on MathStar, contact Lunar Engineering at:\n\n350 West 50th Street\nSuite 28C\nNew York, NY  10019\n212-LUNAR-94\n\nor email amishra@eWorld.com, or tyrmax@eWorld.com.\n\nMathStar 1.1 is 100% compatible with Lunar MagiCalc.\n\nNotes on the Demo Types Package.\n\nThis package shows a small cross-section of the variable types available for use with MathStar.  There are approximately 40 variable types currently.\n\nNo equations are set up for the variables in this package, hence entering values will not produce any solutions.  However, you can enter values and take a look at the conversions available for the different variable types.\n\nAs MathStar matures, more variable types and conversions will become available, primarily from end-user requirements.  The limitation of conversions and variable types is only dependent on the amount of free memory available on the Newton store which MathStar is installed to (thus, frame heap space never becomes a problem, as it does with dynamic equations).\n\nIf you have any suggestions for variable types and conversions, please email them to amishra@eworld.com.\n\nAshish Mishra\nLunar Engineering",
+   "chars": 1295
+  },
+  {
+   "file": "ERRATA.TXT",
+   "kind": "text",
+   "text": "Lunar MathStar Errata\n\nKnown bugs with Lunar MathStar 1.0\n\n1. Rounding of numbers not 100% correct after conversions.\n2. Constants package contains incorrect values due to it's conversion from Metric to English.\n\nLunar MathEdit Errata (not available with demo version)\n\nKnown bugs with Lunar MatheEdit\n\n1. Heap space requirement abnormally high.  If you run into this problem, either reset your machine, or reduce the number of equations you are trying to program.\n2. Error 1028 - no MathStar soup.  Run MathStar first, then rerun the editor.\n\n(Second method to install more equatoins:\n\n1. Remove any pre-programmed equation packages.\n2. Program your equations.\n3. Reinstall any pre-programmed equation packages.\n)\n\nIf you find any other problems, please mail Ashish Mishra at amishra@eworld.com",
+   "chars": 795
+  },
+  {
+   "file": "MATHSTAR.DOC",
+   "kind": "word",
+   "text": "",
+   "chars": 42792,
+   "textDownload": "unpacked/c001fb6aeecf/MATHSTAR.txt",
+   "textSize": 42846,
+   "preview": "Lunar MathStar™ Version 1.0r1\n© Copyright 1995, Lunar Engineering.\nAll Rights Reserved.\n\nMathStar Editor Version 1.0\n© Copyright 1995, Lunar Engineering.\nAll Rights Reserved.\n\nLunar MathStar Document Version 1.5\n© Copyright 1995, Lunar Engineering.\nAll Rights Reserved.\n\nAuthor: Ashish Mishra\neMail: AMISHRA@eWorld.com\n\nCopyright Notice\nLunar MathStar™, MathStar Editor, all included software packages, equation packages, constants, documentation, storage soups, and other related materials are copyright Lunar Engineering.  All rights reserved.\n\nYou may not copy, reverse engineer, decompile, or alt"
+  },
+  {
+   "file": "STARQUA.TXT",
+   "kind": "text",
+   "text": "Quadratic Equation Package\nCopyright 1995 Lunar Engineering\nBy Ashish Mishra\n\nThis package solves binomials using the Quadratic Equation. Roots produced must be real values only.  If a root is complex, the solutions x1, x2 will be set to 0.\n\nax^2 + bx + c\n\naq_value: a value\nbq_value: b value\ncq_value: c value\n\nNote the variable names are simply not a, b, and c.  This is because Lunar MathStar uses a search and replace technique for solving equations.  Therefore, variable names have to be completely unique.  (ie. if a=5 and you have an equation \"bad*2\", MathStar will replace the letter \"a\" by it's value and try to solve \"b5d*2\" and thus produce an error!)\n\nNote also we did not use a_value, b_value, c_value.  Do you know why?  Anything with a \"c_\" in it is treated as a constant - and will not be displayed in the show variables unless the constants screen is turned on.  (thus after making this error ourselves, we changed the names!)\n\nThe following is the actual equation file for this package.  Note that the special functions: Pow (x, 2) is equivalent to x^2 (which NewtonScript does not handle) and\nSqrt(x) which returns the square root of x.\n\nNote also the small amount of NewtonScript programming done to solve for x1_value and x2_value.  This little procedure ensures that the roots you solve for are real - and if they aren't, it returns a 0 value.\n\nVariable: aq_value (units)\nType: CNST\nEquations:\n(-cq_value-bq_value*x1_value)/Pow(x1_value, 2) (-cq_value-bq_value*x2_value)/Pow(x2_value,2)\n\nVariable: bq_value (units)\nType: CNST\nEquations:\n-(cq_value+aq_value*Pow(x1_value, 2))/x1_value\n-(cq_value+aq_value*Pow(x2_value, 2))/x2_value\n\nVariable: cq_value (units)\nType: CNST\nEquations:\n-bq_value-aq_value*Pow(x1_value, 2)\n-bq_value-aq_value*Pow(x2_value, 2)\n\nVariable: x1_value (units)\nType: CNST\nEquation:\nif (Pow(bq_value,2)-4*aq_value*cq_value)>= 0 then return (-bq_value+Sqrt( Pow(bq_value,2)-4*aq_value*cq_value))/(2*aq_value) else return 0\n\n\nVariable: x2_value (units)\nType: CNST\nEquation:\nif (Pow(bq_value,2)-4*aq_value*cq_value)>= 0 then return (-bq_value-Sqrt( Pow(bq_value,2)-4*aq_value*cq_value))/(2*aq_value) else return 0\"]],",
+   "chars": 2155
+  },
+  {
+   "file": "STARTRI.TXT",
+   "kind": "text",
+   "text": "General Triangle Package\nCopyright 1995 Lunar Engineering\nBy Ashish Mishra\n\nThis package solves for various variables of the general triangle equations.  These equations are:\n\na^2 = b^2 + c^2 - 2bc*Cos(A)  (in various forms you can solve for b and c as well)\n\nand\n\na/sin A = b/ Sin B = c/ Sin C\n\nVariable names:\n\nat_side:  a side of the triangle (length units)\nbt_side:  b side of the triangle (length units)\nct_side:  c side of the triangle (length units)\nat_angle:  angle opposite that of side a (between sides b and c) (angle units)\nbt_angle:  angle opposite that of side b (between sides a and c)\nct_angle:  angle opposite that of side c (between sides b and c)\n\nNote the variable names are simply not a, b, and c.  This is because Lunar MathStar uses a search and replace technique for solving equations.  Therefore, variable names have to be completely unique.  (ie. if a=5 and you have an equation \"bad*2\", MathStar will replace the letter \"a\" by it's value and try to solve \"b5d*2\" and thus produce an error!)\n\nNote also we did not use a_side, b_side, c_side.  Do you know why?  Anything with a \"c_\" in it is treated as a constant - and will not be displayed in the show variables unless the constants screen is turned on.\n\nThe following is the actual equation file for this package.  Note that the special functions: Pow (x, 2) is equivalent to x^2 (which NewtonScript does not handle) and\nSqrt(x) which returns the square root of x.\n\nVariable:  at_side (units)\nType: LENGTH\nEquation:\nSqrt(Pow(bt_side, 2)+ Pow(ct_side, 2)-2*bt_side*ct_side*Cos(at_angle))\n\nVariable:  bt_side (units)\nType: LENGTH\nEquation:\nSqrt(Pow(at_side, 2)+ Pow(ct_side, 2)-2*at_side*ct_side*Cos(bt_angle))\n\nVariable:  ct_side (units)\nType: LENGTH\nEquation:\nSqrt(Pow(bt_side, 2)+ Pow(at_side, 2)-2*bt_side*at_side*Cos(ct_angle))\n\nVariable:  at_angle (units)\nType: ANGLES\nEquations:\nAsin(at_side/bt_side*bt_angle)\nAsin(at_side/ct_side*ct_angle)\n\nVariable:  bt_angle (units)\nType: ANGLES\nEquations:\nAsin(bt_side/ct_side*ct_angle)\nAsin(bt_side/at_side*at_angle)\n\nVariable:  ct_angle (units)\nType: ANGLES\nEquations:\nAsin(ct_side/at_side*at_angle)\nAsin(ct_side/bt_side*bt_angle)",
+   "chars": 2153
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "CONSTANT.PKG",
+   "size": 6968,
+   "role": "package",
+   "download": "added/applications/MathStar1.1Demo/CONSTANT.PKG",
+   "added": true
+  },
+  {
+   "file": "ERRATA.TXT",
+   "size": 795,
+   "role": "document",
+   "kind": "text",
+   "download": "added/applications/MathStar1.1Demo/ERRATA.TXT",
+   "added": true
+  },
+  {
+   "file": "MATHSTA.PKG",
+   "size": 96912,
+   "role": "package",
+   "download": "added/applications/MathStar1.1Demo/MATHSTA.PKG",
+   "added": true
+  },
+  {
+   "file": "MATHSTAR.DOC",
+   "size": 660480,
+   "role": "document",
+   "kind": "word",
+   "download": "added/applications/MathStar1.1Demo/MATHSTAR.DOC",
+   "added": true
+  },
+  {
+   "file": "README.TXT",
+   "size": 1298,
+   "role": "document",
+   "kind": "text",
+   "download": "added/applications/MathStar1.1Demo/README.TXT",
+   "added": true
+  },
+  {
+   "file": "STARELEC.PKG",
+   "size": 5224,
+   "role": "package",
+   "download": "added/applications/MathStar1.1Demo/STARELEC.PKG",
+   "added": true
+  },
+  {
+   "file": "STARFINA.PKG",
+   "size": 4936,
+   "role": "package",
+   "download": "added/applications/MathStar1.1Demo/STARFINA.PKG",
+   "added": true
+  },
+  {
+   "file": "STARPHYS.PKG",
+   "size": 9688,
+   "role": "package",
+   "download": "added/applications/MathStar1.1Demo/STARPHYS.PKG",
+   "added": true
+  },
+  {
+   "file": "STARQUA.TXT",
+   "size": 2160,
+   "role": "document",
+   "kind": "text",
+   "download": "added/applications/MathStar1.1Demo/STARQUA.TXT",
+   "added": true
+  },
+  {
+   "file": "STARQUAD.PKG",
+   "size": 6192,
+   "role": "package",
+   "download": "added/applications/MathStar1.1Demo/STARQUAD.PKG",
+   "added": true
+  },
+  {
+   "file": "STARTRI.TXT",
+   "size": 2157,
+   "role": "document",
+   "kind": "text",
+   "download": "added/applications/MathStar1.1Demo/STARTRI.TXT",
+   "added": true
+  },
+  {
+   "file": "STARTRIA.PKG",
+   "size": 5920,
+   "role": "package",
+   "download": "added/applications/MathStar1.1Demo/STARTRIA.PKG",
+   "added": true
+  },
+  {
+   "file": "STARTYPE.PKG",
+   "size": 4128,
+   "role": "package",
+   "download": "added/applications/MathStar1.1Demo/STARTYPE.PKG",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

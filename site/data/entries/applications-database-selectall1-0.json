@@ -1,0 +1,100 @@
+{
+ "id": "applications-database-selectall1-0",
+ "docs": [
+  {
+   "file": "README.TXT",
+   "kind": "text",
+   "text": "SelectAll V1.0    for NOS2 only\n--------------\n\nFunction:\n\nThis extension adds an item to the routingbutton when\nyou are in the overview mode of Names, Calls or Notes.\n\nThis item lets you select all entries in the active folder.\nAlso the entries you do not see (eg if you have more then\n8 notes in a folder, you will only see 8 in overview -\nportrait mode), but maybe 120 entries are selected.\n\nWhen tapping the routingbutton in the overview mode an\nitem in the form \"Select 1 entry\" or \"Select 54 entries\"\nwill be visible in the picklist. The number will indicate\nthe total number of entries in that folder.\n\nIf a folder is empty (as is possible in Names), either a\nnotification will pop up or eg \"Beam My Card\" shows, but\nnot the SelectAll option.\n\nFor the technically unchallenged:\n\nThis extension normally selects all entries in a folder. If\nthis is giving you memory problems when doing DELETE or\nDUPLICATE, you can limit the number of selections.\n\nThis needs to be done with a seperate package: SelectAllPrefs:Gert\n\nThis package install a preference for Select All in the built in\nPreferences application.\n\nHere you can give a number between 0 and 9999. By default this value\nis 0, which means \"no limits\". You can give other values like 56 or\n189 by picking the appropriate digits.\n\nIf you set the value to 50, and you have less entries in a folder,\nthe item in the routingbutton list will look like\n\"Select 45 entries\". If, on the other hand , there are 65 entries\nin that folder, you would see \"Select 50 of 65 entries\".\n\nThere is also a reset button.\n\nSelectAll does NOT need the preferences-package to be installed to\nwork. If you are happy with always selecting all entries, then just\ninstall SelectAll. If you plan to change the maximum number of\nselections, then also install SelectAllPrefs.\n\nSelectAll should be installed in the internal store.\nSelectAllPrefs can be installed on a card.\n\n\n!! This is freeware. !!\n\nThis also means that any damage resulting from it's use is\nyour own responsibility. I will NOT be held accountable for\nit.\n\nYou are allowed to give this package to your friends,\ndistribute it via electronic means of any kind. If it is\nincluded in a commercial product (eg collection CD or something\nof the sort), then contact me. This is my New Years gift to the\nNewton community. I would be gratefull if anyone would post\nthis package and readme file on AMUG, since I keep getting\nproblems FTP'ing to it. If you do, just send me a mail to\ninform me that you did so.\n\nAcknowledgements\n\nThis package was built with Steve Weyer's NewtEnvDev, the best\nnative Newtonscript compiler around ! It was transferred to PC\nusing TOSS 1a (also by Steve). For questions about Steve's\ndesign tools, send a mail to weyers@netaxs.com or have a look at\n\nhttp://www.netaxs.com/~weyer/newton/\n\nI would like to thank Sean O'Shaughnessey for asking questions\nabout the previous version of SelectAll (a button for the Names\nstatusbar - limited to visible entries though). It made me rethink\nthis code, and he also beta-tested the new stuff.\n\n\nHave fun !\n\nGert Sanders\n100612.1053@compuserve.com\n\n\nin this ZIP file:\n\n- README.TXT\t\tThis file\n- CHECKALL.PKG\t\tThe SelectAll:Gert package\n- CHECKPRF.PKG\t\tThe SelectAllPrefs:Gert package\n- Checkall.bit\t\tSource for bitmap, Slurpee format\n- Checkall.nic\t\tSource for bitmap, NEWTICON format\n- Checkall.nwt\t\tSource for SelectAll:Gert package\n- Checkprf.nwt\t\tSource for SelectAllPrefs:Gert package\n- Packtype\t\tFor Mac users\n\nFor Macintosh users:\n\nYou wil need to run Packtype on the pkg-files so that NBU can recognise\nthem. Packtype is included in this archive.",
+   "chars": 3609
+  },
+  {
+   "file": "CHECKAL.TXT",
+   "kind": "text",
+   "text": "Bitmaps![{structure: 'slot, path: 'name, type: 'symbol},]\n{name: 'symbol, width: \"int\",bitmap: \"bitmap\"}\nREPLACE!name\nSelectAll\t14\t!\\\n009C0000\\\n01140000\\\n031C0000\\\n02000000\\\n061C0000\\\nCC140000\\\nCC1C0000\\\n78000000\\\n781C0000\\\n30140000\\\n301C0000\nBYE!",
+   "chars": 247
+  },
+  {
+   "file": "CHECKAL3.TXT",
+   "kind": "text",
+   "text": "SelectAll\n14\n11\n00000000100111\n00000001000101\n00000011000111\n00000010000000\n00000110000111\n11001100000101\n11001100000111\n01111000000000\n01111000000111\n00110000000101\n00110000000111",
+   "chars": 180
+  },
+  {
+   "file": "CHECKAL4.TXT",
+   "kind": "text",
+   "text": "Notes\n{labels: 'Select_Action}\nERASE!\n\n    PlatFunc plugin is required to compile this source.\n\n-----\ninit\nfunc()\nbegin\n  :DefConst('kAppName, \"SelectAll:Gert\");\n  :DefConst('kAppSymbol, Intern(kAppName));\n  :DefConst('kSelectAllPrefs,{MaxCount: 0});\nend\n-----\nSelectAll\n//:doObj('build, 'SelectAll)\n//:saveApp(SelectAll)\n{viewClass: clView,\nviewBounds: RelBounds(0,0,1,1),\nappSymbol: kAppSymbol,\n_package: {partData:{RegNamesRouteScript: kRegNamesRouteScriptFunc,UnRegNamesRouteScript: kUnRegNamesRouteScriptFunc,},},\n}\n-----\nSelectAll._package.partData.DoNotInstall\nfunc()\nnot GetRoot().cardfile or (GetRoot().cardfile.version and GetRoot().cardfile.version > 2)\n-----\nSelectAll._package.InstallScript\nfunc(partFrame, removeFrame)\nbegin\n  local partData := partFrame.partData,Local1,Local2;\n\n  if GetRoot().paperroll exists then\n  begin\n    Local1:=GetRoot().paperroll;\n    if Local1.routeScripts exists then\n    begin\n      Local1.(EnsureInternal('routeScripts)):=clone(Local1.routeScripts);\n      Local2:=clone(EnsureInternal(partData.CheckAllNotes));\n      AddArraySlot(Local1.routeScripts,Local2);\n    end;\n  end;\n\n\n  if GetRoot().callapp exists then\n  begin\n    Local1:=GetRoot().callapp;\n    if Local1.routeScripts exists then\n    begin\n      Local1.(EnsureInternal('routeScripts)):=clone(Local1.routeScripts);\n      Local2:=clone(EnsureInternal(partData.CheckAllCalls));\n      AddArraySlot(Local1.routeScripts,Local2);\n    end;\n  end;\n\n  partData:RegNamesRouteScript(EnsureInternal (kAppSymbol),EnsureInternal(partData.CheckAllNames));\n\n  removeFrame.(EnsureInternal('UnRegNamesRouteScript)):=EnsureInternal(partData.UnRegNamesRouteScript);\n\n  local prefsFrame := GetAppPrefs( kAppSymbol, kSelectAllPrefs );\n  prefsFrame.MaxCount := 0;\n  EntryChangeXmit(prefsFrame, kAppSymbol);\n\nend\n-----\nSelectAll._package.RemoveScript\nfunc(removeFrame)\nbegin\n  local Local1,Local2,Local3;\n  if GetRoot().paperroll then\n  begin\n    Local3 := GetRoot().paperroll.routeScripts;\n    foreach Local1, Local2 in Local3 do\n      if Local2.tag = kAppSymbol then\n      begin\n        ArrayRemoveCount(Local3, Local1, 1);\n        break;\n      end;\n  end;\n\n  if GetRoot().callapp then\n  begin\n    Local3 := GetRoot().callapp.routeScripts;\n    foreach Local1, Local2 in Local3 do\n      if Local2.tag = kAppSymbol then\n      begin\n        ArrayRemoveCount(Local3, Local1, 1);\n        break;\n      end;\n  end;\n\n   removeFrame:UnRegNamesRouteScript(kAppSymbol);\n\nend\n-----\nSelectAll._package.partData.CheckAllNames\n{GetTitle: func(Arg1)\nbegin\n  local thecount:= clone(GetRoot().cardfile.layout.dataCursor:CountEntries());\n  local prefsFrame := GetAppPrefs( kAppSymbol, kSelectAllPrefs );\n  if GetRoot().cardfile.currentLayout = 'overView and thecount>0 then\n  begin\n    if thecount=1 then \"Select 1 entry\"\n    else\n      if prefsFrame.MaxCount=0 or prefsFrame.MaxCount>thecount then\n      ParamStr(\"Select ^0 entries\",[thecount])\n      else ParamStr(\"Select ^0 of ^1 entries\",[ prefsFrame.MaxCount,thecount]);\n  end\n  else nil;\nend,\nicon: :GetPictAsBits(\"Bitmaps\", \"SelectAll\"),\nrouteScript: func(Arg1,Arg2)\nif GetRoot().cardfile.currentLayout = 'overView then\nbegin\n  local i,thecount,Local1,Local2,thecursor,thelayout;\n  local prefsFrame := GetAppPrefs( kAppSymbol, kSelectAllPrefs );\n  thelayout := GetRoot().cardfile.layout;\n  thecursor := thelayout.dataCursor;\n  thecount:= clone(thecursor:CountEntries());\n  thelayout.selected:=[];\n  Local1:= thecursor:Reset();\n  if thecount>prefsFrame.MaxCount and prefsFrame.MaxCount>0 then thecount:=clone(prefsFrame.MaxCount);\n  For i:=1 to thecount do\n  begin\n    Local2 := MakeEntryAlias(Local1);\n    AddArraySlot(thelayout.selected,Local2);\n    Local1:=thecursor:Next();\n  end;\n  Local1:=thecursor:Reset();\n  thelayout:Retarget(true);\nend,\n}\n-----\nSelectAll._package.partData.CheckAllNotes\n{GetTitle: func(Arg1)\nbegin\n  local thecount:= clone(GetRoot().paperroll.layout.dataCursor:CountEntries());\n  local prefsFrame := GetAppPrefs( kAppSymbol, kSelectAllPrefs );\n  if GetRoot().paperroll.currentLayout = 'overView and thecount>0 then\n  begin\n    if thecount=1 then \"Select 1 entry\"\n    else\n      if prefsFrame.MaxCount=0 or prefsFrame.MaxCount>thecount then\n      ParamStr(\"Select ^0 entries\",[thecount])\n      else ParamStr(\"Select ^0 of ^1 entries\",[ prefsFrame.MaxCount,thecount]);\n  end\n  else nil;\nend,\nicon: :GetPictAsBits(\"Bitmaps\", \"SelectAll\"),\ntag: kAppSymbol,\nrouteScript: func(Arg1,Arg2)\nif GetRoot().paperroll.currentLayout = 'overView then\nbegin\n  local i,thecount,Local1,Local2,thecursor,thelayout;\n  local prefsFrame := GetAppPrefs( kAppSymbol, kSelectAllPrefs );\n  thelayout := GetRoot().paperroll.layout;\n  thecursor := thelayout.dataCursor;\n  thecount:= clone(thecursor:CountEntries());\n  thelayout.selected:=[];\n  Local1:= thecursor:Reset();\n  if thecount>prefsFrame.MaxCount and prefsFrame.MaxCount>0 then thecount:=clone(prefsFrame.MaxCount);\n  For i:=1 to thecount do\n  begin\n    Local2 := MakeEntryAlias(Local1);\n    AddArraySlot(thelayout.selected,Local2);\n    Local1:=thecursor:Next();\n  end;\n  Local1:=thecursor:Reset();\n  thelayout:Retarget(true);\nend,\n}\n-----\nSelectAll._package.partData.CheckAllCalls\n{GetTitle: func(Arg1)\nbegin\n  local thecount:= clone(GetRoot().callapp.layout.dataCursor:CountEntries());\n  local prefsFrame := GetAppPrefs( kAppSymbol, kSelectAllPrefs );\n  if GetRoot().callapp.currentLayout = 'overView and thecount>0 then\n  begin\n    if thecount=1 then \"Select 1 entry\"\n    else\n      if prefsFrame.MaxCount=0 or prefsFrame.MaxCount>thecount then\n      ParamStr(\"Select ^0 entries\",[thecount])\n      else ParamStr(\"Select ^0 of ^1 entries\",[ prefsFrame.MaxCount,thecount]);\n  end\n  else nil;\nend,\nicon: :GetPictAsBits(\"Bitmaps\", \"SelectAll\"),\ntag: kAppSymbol,\nrouteScript: func(Arg1,Arg2)\nif GetRoot().callapp.currentLayout = 'overView then\nbegin\n  local i,thecount,Local1,Local2,thecursor,thelayout;\n  local prefsFrame := GetAppPrefs( kAppSymbol, kSelectAllPrefs );\n  thelayout := GetRoot().callapp.layout;\n  thecursor := thelayout.dataCursor;\n  thecount:= clone(thecursor:CountEntries());\n  thelayout.selected:=[];\n  Local1:= thecursor:Reset();\n  if thecount>prefsFrame.MaxCount and prefsFrame.MaxCount>0 then thecount:=clone(prefsFrame.MaxCount);\n  For i:=1 to thecount do\n  begin\n    Local2 := MakeEntryAlias(Local1);\n    AddArraySlot(thelayout.selected,Local2);\n    Local1:=thecursor:Next();\n  end;\n  Local1:=thecursor:Reset();\n  thelayout:Retarget(true);\nend,\n}\n-----\nBYE!",
+   "chars": 6456
+  },
+  {
+   "file": "CHECKPR1.TXT",
+   "kind": "text",
+   "text": "Notes\n{labels: 'Select_Prefs}\nERASE!\n-----\ninit\nfunc()\nbegin\n  :DefConst('kAppName, \"SelectAllPrefs:Gert\");\n  :DefConst('kAppSymbol, Intern(kAppName));\n  :DefConst('kApp2Name, \"SelectAll:Gert\");\n  :DefConst('kApp2Symbol, Intern(kApp2Name));\n  :DefConst('kSelectAllPrefs,{MaxCount: 0});\nend\n-----\nSelectAllPrefs\n//:doObj('build, 'SelectAllPrefs)\n//:saveApp(SelectAllPrefs)\n{viewClass: clView,\nviewBounds: RelBounds(0,0,1,1),\nappSymbol: kAppSymbol,\n_package: {partData:{},},\n}\n-----\nSelectAllPrefs._package.partData.DoNotInstall\nfunc()\nnot GetRoot().cardfile or (GetRoot().cardfile.version and GetRoot().cardfile.version > 2)\n-----\nSelectAllPrefs._package.partData.Prefs\n{_proto: protoPrefsRollItem, // @385\nheight: 100,\noverview: \"Select All\",\nviewJustify: vjParentFullH+vjSiblingBottomV, //8240\nvalue: 0,\nicon: :GetPictAsBits(\"Bitmaps\", \"SelectAll\"),\nAboutTxt:\n  \"Select All  Preference\\nV1.0  JAN 1997\\n\\nSend questions/bugs to:\\nGert Sanders\\n100612.1053@compuserve.com\",\nviewBounds: {left: 0, top: 0, right: 0, bottom: 100},\n}\n-----\nSelectAllPrefs._package.partData.Prefs+_view000\n{\n_proto: protoInfoButton, //@478\nviewFlags: vVisible+vReadOnly+vClickable, //515\nDoInfoAbout: func()\n  begin\n    AsyncConfirm( AboutTxt,[\"OK\"], func( value ) nil );\n  end,\nviewBounds: {left: 6, top: -16, right: 19, bottom: -3},\nviewJustify: vjParentBottomV+vjCenterH+vjCenterV, //134\n}\n-----\nSelectAllPrefs._package.partData.Prefs+_view001\n{_proto: protoNumberPicker, //@72\nminValue: 0,\nmaxValue: 9999,\nviewBounds: {left: 40, top: 48, right: 187, bottom: 78},\nviewJustify: vjParentTopV+vjParentLeftH, //0\nshowLeadingZeros: true,\nClickDone: func() if value>0 then _view004:Hide() else _view004:Show() ,\nviewSetupFormScript: func()\nbegin\n  local prefsFrame := GetAppPrefs( kApp2Symbol, kSelectAllPrefs );\n  value:= prefsFrame.MaxCount;\nend,\nviewQuitScript: func()\nbegin\n  inherited:?viewQuitScript();\n  local prefsFrame := GetAppPrefs( kApp2Symbol, kSelectAllPrefs );\n  prefsFrame.MaxCount:=clone(value);\n  EntryChangeXmit(prefsFrame, kApp2Symbol);\nend,\n}\n-----\nSelectAllPrefs._package.partData.Prefs+_view002\n{_proto: protoTextButton, //@226\ntext: \"Clear\",\nbuttonClickScript: func()\nbegin\n  value:=0;\n  _view004:Show();\n  :Parent():RedoChildren();\nend,\nviewBounds: {left: 30, top: -16, right: 60, bottom: -3},\nviewJustify: vjParentBottomV+vjParentLeftH+vjCenterH, //130\n}\n-----\nSelectAllPrefs._package.partData.Prefs+_view003\n{_proto: protoStaticText, //@218\ntext: \"Maximum number of selections:\",\nviewBounds: {left: 30, top: 25, right: 200, bottom: 40},\nviewJustify: vjParentLeftH+vjParentTopV, //0\n}\n-----\nSelectAllPrefs._package.partData.Prefs+_view004\n{_proto: protoStaticText, //@218\ntext: \"\",\nviewSetupFormScript: func()\nbegin\n  if value=0 then text:=\"unlimited\" else text:=\"\";\n  inherited:?viewSetupFormScript();\nend,\nviewBounds: {left: 100, top: -16, right: 200, bottom: -3},\nviewJustify: vjParentLeftH+vjParentBottomV, //128\n}\n-----\nSelectAllPrefs._package.InstallScript\nfunc(partFrame, removeFrame)\nbegin\n  local partData := partFrame.partData;\n\n  local prefsFrame := GetAppPrefs( kApp2Symbol, kSelectAllPrefs );\n  prefsFrame.MaxCount := 0;\n  EntryChangeXmit(prefsFrame, kApp2Symbol);\n\n  RegPrefs(EnsureInternal(kAppSymbol), EnsureInternal(partData.Prefs));\n\nend\n-----\nSelectAllPrefs._package.RemoveScript\nfunc(removeFrame)\nbegin\n  UnRegPrefs(kAppSymbol);\nend\n-----\nBYE!",
+   "chars": 3364
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "CHECKAL.TXT",
+   "size": 248,
+   "role": "document",
+   "kind": "text",
+   "download": "added/applications/database/SelectAll1.0/CHECKAL.TXT",
+   "added": true
+  },
+  {
+   "file": "CHECKAL3.TXT",
+   "size": 181,
+   "role": "document",
+   "kind": "text",
+   "download": "added/applications/database/SelectAll1.0/CHECKAL3.TXT",
+   "added": true
+  },
+  {
+   "file": "CHECKAL4.TXT",
+   "size": 6457,
+   "role": "document",
+   "kind": "text",
+   "download": "added/applications/database/SelectAll1.0/CHECKAL4.TXT",
+   "added": true
+  },
+  {
+   "file": "CHECKAL5.PKG",
+   "size": 7408,
+   "role": "package",
+   "download": "added/applications/database/SelectAll1.0/CHECKAL5.PKG",
+   "added": true
+  },
+  {
+   "file": "CHECKPR1.TXT",
+   "size": 3364,
+   "role": "document",
+   "kind": "text",
+   "download": "added/applications/database/SelectAll1.0/CHECKPR1.TXT",
+   "added": true
+  },
+  {
+   "file": "CHECKPRF.PKG",
+   "size": 5148,
+   "role": "package",
+   "download": "added/applications/database/SelectAll1.0/CHECKPRF.PKG",
+   "added": true
+  },
+  {
+   "file": "PACKTYPE.TXT",
+   "size": 10752,
+   "role": "other",
+   "download": "added/applications/database/SelectAll1.0/PACKTYPE.TXT",
+   "added": true
+  },
+  {
+   "file": "README.TXT",
+   "size": 3609,
+   "role": "document",
+   "kind": "text",
+   "download": "added/applications/database/SelectAll1.0/README.TXT",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

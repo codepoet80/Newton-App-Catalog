@@ -1,0 +1,30 @@
+{
+ "id": "utilites-autodict1-1",
+ "docs": [
+  {
+   "file": "ABOUTAUT.TXT",
+   "kind": "text",
+   "text": "AutoDict 1.1\n\n)1993 Icon EDV Informations-Systeme Ges.m.b.H.\nAll rights reserved.\n\n\nINTRODUCTION:\n\nHave you ever added people to your Newton Names list using Newton Connection on the Macintosh? Or have you managed to transfer your contacts from your company database into your Newton Connection Software?\n\nAnd then you wanted to call or fax somone and Newton didn't recognize the name correctly? So you had to add it to your word list (i.e. user dictionary) manually?!?!\n\nNever again! ..... Introducing AutoDict 1.1 for Newton.\n\nAutoDict RautomagicallyS scans your Names TsoupU for new entries and adds the corresponding names (Company, First, Last, I) to your word list.\n\nSo the next time after you download new addresses from your Mac just go to the Extras drawer, tap AutoDict and tap the RAdd Names to DictionaryS button. And Newton will automatically recognize all the new names the next time you scribble them somewhere.\n\nBy the way, AutoDict is going to be even more useful as soon as Newton Connection Pro becomes available and you want to download all your 500 contacts into Newton - assuming you have an additonal storage card ;-)\n\n\nINSTALLATION:\n\nYou will need either Newton Connection, Newton Connection Pro, or the Newton Developer Toolkit to download the AutoDict 1.1 package to your Newton.\n\n\nUSING AUTODICT:\n\nAfter you have installed AutoDict on your Newton, open the Extras drawer and tap on the AutoDict icon. When the AutoDict application opens, tap on the \"Add Names to Dictionary\" button. You will see all the indivdual names as they are added and a progress bar that shows you how long the operation will take (typically 10 seconds for every 100 names).\n\nOnce the operation has completed, you are ready to close AutoDict again and start scribbling new names in your Notepad - Newton will immediately recognise them!\n\n\nPAYMENT:\n\nSince AutoDict is so useful, weUd like to ask you for a small contribution to our Newton development efforts:\n\nThis software is distributed as ShareWare. Permission is granted to distribute this software free of charge, as long as the copyright notice and this RRead MeS file are included.\n\nTo use the AutoDict software legally,  please send a credit card order for $10 to us at one of the following addresses:\n\n               AppleLink: FALK\n               CompuServe: 100010,501\n               Internet: falk@applelink.apple.com\n\n               Fax: +43 (1) 545-5155-9\n\n               Mail: Icon EDV Informations-Systeme\n                       Ziegelofengasse 41/12\n                       A-1052 Wien\n                       Austria / Europe\n\nPlease include the card type, number, expiration date and the name on the card in your order. Thank you for supporting the ShareWare concept!\n\n\nTECHNICAL DETAILS:\n\nNewtonUs handwriting recognition is dictionary-based, which means that Newton will compare whatever you write to words in the many built-in dictionaries as well as the user dictionary (i.e. the \"personal word list\"). Sometimes Newton will be very clever and only user particular dictionaries for special fields and thus improve its recognition capabilities (e.g. the Country field in the Names file will only use the built-in country dictionary).\n\nIn order for Newton to recognise words properly there has to be a sufficient difference between the individual words in a dictionary. If you add too many short words or very similar words to the dictionary you will actually end up confusing Newton and making the recogniserUs life miserable. So donUt add Peter and Peler, or IBM and IDM at the same time.\n\nAccording to the Newton manual you also shouldnUt add \"too many\" words to the user dictionary. However, you should be aware that the built-in dictionaries contain some 10,000 words, so adding a couple of 100 words to your user dictionary can hardly be considered \"too many\".\n\nStill, if you get the feeling that your NewtonUs recognition gets slower or the hit rate goes down, you might want to review the words that have been added to your word list and remove some of them that you rarely will use.\n\n\nKNOWN BUGS (in the Newton - NOT in AutoDict!):\n\nUnfortunately, there still is a bug in the \"Review Word List\" function in the Newton 1.03 System Software that makes editing the dictionary rather painful. The bug is that in most cases the scrolling arrows will not work. Consequently, whenever you have more than 7 entries starting with the same letter, you won't be able to either see or remove them. This will hopefully be fixed in a futurr version of the System Software.\n\n\nVERSION HISTORY:\n\n    1.0    The original version.\n    1.1    In order to improve the quality of the user dictionary\n             entries, several new features have been added:\n                 % if a name (e.g. company name) consist of more than one word,\n                    all words are added individually\n                 % only words between 3 and 12 characters are added\n                 % words containing punctuation marks (.,-+) are not added",
+   "chars": 4992
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "ABOUTAUT.TXT",
+   "size": 4993,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/AutoDict1.1/ABOUTAUT.TXT",
+   "added": true
+  },
+  {
+   "file": "AUTODICT.PKG",
+   "size": 12304,
+   "role": "package",
+   "download": "added/utilites/AutoDict1.1/AUTODICT.PKG",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

@@ -1,0 +1,30 @@
+{
+ "id": "utilites-shortcuts-nameslalom1-1",
+ "docs": [
+  {
+   "file": "NAMESLAL.TXT",
+   "kind": "text",
+   "text": "==================================================================\nNameSlalom Version 1.1\nJune 12, 1995\nDemo Release\n==================================================================\n\nINTRODUCING NameSlalom:\nNameSlalom is a shareware utility program designed to augment the built-in Newton Cardfile.  The idea behind it is to make the entries in your Cardfile no more than a few taps away.  It uses the Cardfile's index as a means to give you rapid access any card.  The index for a card is usually the last name, but it can be company too.  You set it with the \"List By\" diamond menu in the \"All Info\" screen for a card.\n\nAs you tap in the first few letters of the index NameSlalom zooms in on the entry you're looking for.  From there you'll either be able to read the number you want right from the scrolling list, or tap it to go to that entry in the Cardfile.  You'll find NameSlalom handy in the car, on the yatch, or in those situations when handwriting on the Newton isn't practical.\n\nHOW TO USE NameSlalom:\nYou can either write directly in the name input area, or start tapping letters in.  As you tap each new letter NameSlalom gets closer and closer to the name you were looking for.  When you see it on the scrolling list just hit it to go to the card.  The delete button will back-up one letter at time.  Alternately, you can write directly in the name input area.  All of the normal gestures work in the name input area (lie rub-out).  One in the card file, all of the normal functions also still work just as before too.\n\nTHE REFRESH button:\nI put in the code that should automatically refresh NameSlalom whenever something in the Card File changes, but I think there's a bug in the Card File that never posts the message that things have changed.  This basically means that if you go into a card from NameSlalom then change something, there's a chance you won't see the change in NameSlalom's scrolling list.  If this happens you can use REFRESH button to bring things up to date.  I hope to eventually chase this anomaly down so that I can get rid of the REFRESH button.\n\nOTHER NOTES:\nYou'll notice that when NameSlalom takes you to a card it sets the folder tab in the Cardfile \"All Names\".  This is so NameSlalom can use the index in the Cardfile regardless of what folders you use.  The built-in \"find\" pretty much does the same thing.  This is normal behavior.\n\nNameSlalom works nicely with application launching utilities like \"ShortCuts\" so you don't have to go to the extras drawer over and over.  That's how I use it.\n\nNote:  I personally find that filing names in folders is not worth the trouble because it's really slow to switch folders.  I like to just keep everything unfiled myself.  I'm thinking about changing NameSlalom in a future version with a special flag for those of us who use unfiled only that tells NameSlalom not to bother setting the folder tab to \"All Names\" because everything is unfiled anyway.\n\nPAYING FOR NameSlalom:\nPlease distribute NameSlalom freely, but this ReadMe file must always be included. In order to make NameSlalom as small as possible, there is no help or 'aboutI' screen in the program, but there is a REGISTER button...  Please use it.\n\nThis software has been released as \"Shareware\", you may make use of the software, and distribute it to any other user. However, it can't be used or distributed as part of a commercial program.  I reserve all rights to the \"NameSlalom\" program.\n\nThis is the DEMO version of NameSlalom.  It's yours to use for 30 days free.  If you're not hooked by then just trash it.  If you want to keep it then register it with me and I'll send you your \"key code\" ASAP.\n\nNameSlalom is cheap shareware. It's only $5.  There are no annoying automatic messages in NameSlalom about the fact that it is shareware, and reminding you to pay up.  The objective was to make NameSlalom seem like an integral part of the Newton system.\n\nIf you like NameSlalom please send $5.00 to:\n\n\t\tJoe Scarpa\n\t\tNine Dot Box Solutions\n\t\t588 Calle Hidalgo\n\t\tSan Clemente, CA 92673\n\nPlease include the name of the program you're registering (NameSlalom), your name and address, where you got NameSlalom and an e-mail address so I can send you your key code and keep you up-to-date on the latest versions.\n\nThis software is provided with NO warranties expressed or implied.  I DO NOT warranty this software to be free from errors, and you use it at your own risk.\n\nIf you have any bugs/problems/comments, please e-mail me at:\n\n\t\tAmerica On Line:\t\t  NDBS\n\t\tInternet:\t\t\t  ndbs@aol.com\n\n==================================================================\nNameSlalom Copyright )1995 Joseph Scarpa. All rights reserved.\n==================================================================",
+   "chars": 4743
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "NAMESL.PKG",
+   "size": 17644,
+   "role": "package",
+   "download": "added/utilites/shortcuts/NameSlalom1.1/NAMESL.PKG",
+   "added": true
+  },
+  {
+   "file": "NAMESLAL.TXT",
+   "size": 4756,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/shortcuts/NameSlalom1.1/NAMESLAL.TXT",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

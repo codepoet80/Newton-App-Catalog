@@ -1,0 +1,30 @@
+{
+ "id": "applications-communications-wordaday1-02",
+ "docs": [
+  {
+   "file": "README.TXT",
+   "kind": "text",
+   "text": "WordADay 1.02\nby Serg Koren\n)1995 All rights reserved.\n\n$20 shareware to:\nS.Koren\n485 Brown Briar Cir\nHorsham, PA 19044-1974\n\nDeveloped using Steve Weyer's Newt environment.\n\nChanges in 1.02\n---------------\nThis is a minor bug-fix release.\n\n% Now works with the new format of messages sent via the server.\n% Added support for Register app.  Merely click the ( button and then\n  close WordADay to register electronically.\n\n\nChanges in 1.01\n--------------\n% Fixed parse bug introduced by changes in how the Internet server addresses messages.\n% Now displays the hidden quote in an alert when you get a word.  Allows you to save\n  the quote to the Unfiled folder.\n% Added help page describing the quote function.\n% Allows display of larger definitions.\n\nWhat Is WordADay\n----------------\n\nWordADay is a Newton package that lets you build your vocabulary and internal dictionary\none word a day.  It does so by obtaining words from an Internet server via NewtonMail\n(eWorld) or AmericaOnline (using HardyMacia's Aloha package).\n\nOnce words are retrieved, they can be stored internally in the WordADay database (soup),\nor added to the recognition dictionary of the Newton.  Each word comes complete with a\ndefinition and occassionally a quote/comment from the A.Word.A.Day internet server.\n\nWords can be printed, faxed, mailed, or even beamed to another Newton running WordADay.\n\n\nWordADay supports scrolling using the up/down arrows of the Newton, as well as supporting\nthe Find function, so you can look words up that way if you choose.\n\n\nWordADay comes with complete online-help.  Be sure to read it to find out how to\nthe Internet word server (free) so you can start getting words to add to your dictionary.\n\nEnclosed in this archive is a file called WADS which is a text document suitable for\nSlurpee-ing to your Newton.  It provides a \"starter-set\" of words so that you can\nevaluate the program without having to actually have email capability.\n\nYou should read the Slurpee instructions on how to use Slurpee with the WADS file.\nThe WADS file is  properly pre-formatted so you merely have to enable Slurpee and\nchoose the WADS file from your terminal emulator.\n\nWhat Is Slurpee\n---------------\n\nSlurpee is program developed by Steve Weyer which allows you to move data in and out of\nyour Newton.  Slurpee is not included in this archive, but can be obtained via all major\nonline sources as well as Steve Weyer's WWW site http://www.netaxs.com/~weyer.\n\nWordADay is Shareware\n---------------------\n\nIf you like WordADay, please register it.  It is $20.  If you register and have an idea\nof how I can improve the program, feel free to let me know, and I'll see about\nincorporating your suggestions/fixes.\n\n\nThank you,\nSerg Koren",
+   "chars": 2725
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "README.TXT",
+   "size": 2733,
+   "role": "document",
+   "kind": "text",
+   "download": "added/applications/communications/WordADay1.02/README.TXT",
+   "added": true
+  },
+  {
+   "file": "WAD102.PKG",
+   "size": 40152,
+   "role": "package",
+   "download": "added/applications/communications/WordADay1.02/WAD102.PKG",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

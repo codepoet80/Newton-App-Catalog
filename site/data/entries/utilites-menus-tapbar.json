@@ -2,10 +2,34 @@
  "id": "utilites-menus-tapbar",
  "docs": [
   {
+   "file": "1.0/README.TXT",
+   "kind": "text",
+   "text": "TapBar SDK\n==========\n(c) 1996 Yosuke \"Basuke\" Suzuki. All rights reserved.\n\n\nWhat's TapBar?\n==============\n  TapBar is a multi-purpose, FreeWare button management utility. With it, you can set up button bars made up of your favorite selection in your own order and layout. It also allows you to add buttons into NotePad's (backdrop application's) status bar.\n\n  Also, for programmers, TapBar has an open API that allows you to write your own buttons and even create your own commercial button suite!\n\n\nWhat you need?\n==============\n  TapBar requires Newton OS 2.0. It must be installed into internal store to avoid \"grip of death\" probrem. TapBar itself requires 46K of store space and about 4K of heap space.\n\n\nWhat's in this SKD?\n===================\n\nRead Me\n-------\n  This file.\n\n\nTapBar 1.0.pkg\n--------------\n  Latest version of TapBar.\n\n\nTapBar Files:TapBar API.doc\n---------------------------\n  I'm very sory. This file is not ready. Please see sample codes instead. This should be a brief description of TapBar API.\n\n\nTapBar Files:TapBarModule.def\n-----------------------------\n  This definition file contains functions for TapBar Buttons. You must include this file into the project. See sample codes.\n\n\nTapBar Files:tbPopupButton\n--------------------------\n  This proto is an useful for base proto of every TapBar buttons. It can handle many kind of buttons such as simple button, popup button and the button that changes its funtion when user hold the pen on it. You must include this file into the project to use this proto. See sample codes.\n\n\nSample 1\n--------\n  Simple TapBar button sample. This sample doesn't use tbPopupButton proto. All you have to do to make a button is in the file \"Sample 1.def\" text file. This is so simple.\n\n\nSample 2\n--------\n  Simple button sample based on tbPopupButton proto. Because the proto do all TapBar related things for you, all you have to do is just what you want to do.\n\n\nSample 3\n--------\n  Simple popup button sample based on tbPopupButton proto. As with Sample 2, the proto do popup related things, you just need to make popup menu array and do the work with user's choice.\n\n\nSample 4\n--------\n  A little bit complex sample. This button change its behaviour when user hold the pen on it.\n\n\nSample 5\n--------\n  This sample shows you how to detect wheather it is tapped or hold. tbPopupButton uses same PopupSetup method on both case, so you need to know the current situation.\n\n\nSample 6\n--------\n  This sample shows you how to display another popup after user choose one of the popup item. i.e. \"Other xxx\"\n\n\nSample 7\n--------\n  This sample shows you how to add preference panel onto TapBar. Also you'll see how to use TapBar Module Pref functions.\n\n\nSample 8\n--------\n  This sample shows you how to access view of the bar that contains your button, by opening a floating view behaind the bar.\n\n\nExtras:TapBar Customizer 1.0.pkg\n--------------------------------\n  Customize the detail of bar settings. Currently support customizing of bar shapes.\n\n\nExtras:Rotate Button 1.0.pkg\n----------------------------\n  Sample TapBar button. Change the orientation of the screen.\n\n\nLEGAL STUFF\n===========\n  This is freeware. You can freely give this to your friends or upload to\nother BBS or ftp site. If you want to put this software on the CD-ROM,\nyou need to send that CD-ROM to me without fee.\n\n\nAbout the auther\n================\nYosuke \"Basuke\" Suzuki\nNewton and Macintosh Programmer\nJapanese\nsuzuki@voyagerco.com\nhttp://www.saryo.org/basuke/   (sorry written in Japanese)\n\n\nOther program from the auther\n=============================\n\nNewton\n------\nSayonara eWorld!\t\tFreeware, 2.0 only\nPopup Buttons\t\t\tFreeware, 2.0 only\nFix E-Mail Address\t\tFreeware, 2.0 only\nJapan BBS\t\t\t\tFreeware, 2.0 only\nBooksOff\t\t\t\tFreeware, 1.x only\nF.U.N.\t\t\t\t\tCommercial, Factory, Inc., nisimura@po.iijnet.or.jp\nEki House\t\t\t\tCommercial, Factory, Inc., nisimura@po.iijnet.or.jp\nNetiGame\t\t\t\tCommercial, Enfour Group, richard@enfour.com\n\nMacintosh\n---------\nNoMeMo Busters\t\t\tFreeware\nNativeChecker\t\t\tFreeware\nColor ICON Mania\t\tFreeware\nMt.Image\t\t\t\tFreeware\nvers++\t\t\t\t\tFreeware\nDirectBtn\t\t\t\tFreeware\nFindFile Chooser\t\tShareware\nPPP Buddy\t\t\t\tShareware, available soon, maybe",
+   "chars": 4197
+  },
+  {
+   "file": "1.1/README.TXT",
+   "kind": "text",
+   "text": "About TapBar\n===========\n  TapBar is a multi-purpose button manager. You can think about TapBar as a Newton version of Macintosh's Control Strip. With it, you can set up button bars made up of your favorite selection in your own order and layout. The bar can be shrunk and make it compact when you don't need it. TapBar also allows you to add buttons into status bar of Notes (or your selected backdrop applet).\n\n  You can make multiple bars, and each bar has its own setting of button set. For instance, you may have a bar named \"Preferences Bar\" which has only preferences related buttons such as backlight control or system volume. You can do your task quickly and easily if buttons with same theme are in one group. The appearence of each bar can be set deferently. This may help you to distinguish with them.\n\n  TapBar itself is just an interface to other buttons, that will be made by other developers, freeware authers, or even you. For programmers, TapBar has an open API that allows you to write your own buttons and even create your own commercial button suite!\n\n\nLicense\n======\n  TapBar is basically Freeware. Anybody can download the latest TapBar software from my homepage without fee. It may be distributed to other online services provided that the TabBar applet and all documentation is distributed as a single package without modifications.\n\n  If you are a developer and want to include TapBar software into your package, you need to pay one-time license fee to the auther. Contact to basuke@kagi.com for more detail.\n\n  If you are a CD-ROM publisher which includes many Freeware/Shareware softwares, and want to include TapBar package, you need to send me one free copy of that CD-ROM. Don't let me pay even shipping fee. I never parmit without this requirements. Also contact to basuke@kagi.com for more detail.\n\n\nUpgrading from TapBar 1.0\n======================\n  If you are using TapBar 1.0, you may notice some differences. Here're some note about upgrading matter.\n\n  1).  Preferences are safe. All bar's settings remain untouched even when you delete old TapBar in advance.\n\n  2).  New TapBar is now separated into two packages. Read Installing TapBar section below for more detail. Basically TapBar Core has same and more functionalities with old TapBar except an interface. Old TapBar and TapBar Core have same internal name, so you cannot install them at same time. Old TapBar and TapBar Setup can be installed at once, but TapBar Setup won't open with old TapBar.\n\n  3).  When you install new TapBar, you could do it overriding old TapBar. Someone reports that overring old version with new one causes an error, but I'm not sure about this thing. The safest way to upgrade is to delete old TapBar at first, then install new TapBar. This must be OK for everyone.\n\n  4).  For TapBar Customizer users, version 1.1 doesn't include Customizer's function. You can still use TapBar Customizer with TapBar 1.1. Also you don't need to delete TapBar Customizer at first. It could be there at all.\n\n\nInstalling TapBar\n==============\n  You have two files in a software set, TapBar Core.pkg and TapBar Setup.pkg.\n\n  1).  TapBar Core is a core function set of TapBar. It is an auto-parts package and will be filing to \"Extensions\" folder of Extras Drawer. At least you need to install this package to use TapBar. Also, it is strongly recommended to install this package into internal store. Bad thing will happen when you remove the card which has TapBar installed. TapBar Core requires about 23K bytes strage space and less than 4K bytes heap space (*1).\n\n  2).  TapBar Setup is a setup interface applet for TapBar. You need this package at first time setup, and when you want to change bar's settings. After changing setting, you can remove or freeze it if you want. You can install it into any store you want. TapBar Setup requires about 40K bytes strage space and an approprite size of heap space.\n\n  3).  On your first installation of TapBar Setup, you will see a small star sign flashing at the top of screen. This notification leads you to TapBar Setup and start the tour to create your first bar. Follow the instruction. If you've already installed TapBar before, you've never see the tour. Sorry.\n\n  4).  You also need to install some TapBar aware button modules, a.k.a. TapBar buttons. There is a sample TapBar button in this software set. Rotate Button.pkg switches its screen mode between portrate and landscape. Buttons can be installed onto any store you want, but remember this. \"You can not remove card easily (*2) when the button on the card is visible.\" This also means if the button is displayed on the status bar, you cannot remove the card on which the button is installed. Without this restriction, you can install them anywhere you want.\n\n(*1) Depending on how much you install TapBar button modules.\n(*2) \"You can not remove card easily\" means that Newton may ask you to reinsert the card you've just removed. After you insert it and wait a while, you can finally remove it.\n\n\nWhere can I get TapBar buttons?\n===========================\n  You may get other TapBar buttons from BBS, internet site, or CD-ROM. Also my homepage has the links to the TapBar buttons around the world.\n\n  Also the commercial software which uses TapBar may have a TapBar icon on its outside package. Check this icon when you are looking for some software at the shop.\n\n\nHow to use TapBar?\n================\n  To change some setting, you'll use TapBar Setup applet.\n\n  1).  Open Extras Drawer by tapping Extras icon. You may find TapBar Setup icon at Setup folder.\n\n        TIPS: TapBar Setup installs TapBar Setup button which will open ifself. You'll see \"TB\" icon on the bar.\n\n  2).  TapBar Setup slip will be appeared. This slip has three sections separated by dotted line:\n\n      a).  Settings of bars\n                Each bar has its own appearence, button sets, position and so on, that can be configured by the user.\n      b).  Settings of status bar buttons\n                User can configure which buttons are on status bar of backdrop applet.\n      c).  Preferences of TapBar buttons\n                Installed TapBar buttons can have its global preferences panel.\n\n  NEWS: The document \"How to use TapBar?\" which has bunch of images will be available soon!\n                               Maybe...                                     Someday...\n\n\nDeveloping TapBar buttons\n======================\n  You need to get TapBar SDK from TapBar homepage or other BBS sites. The latest version of SDK is always available at TapBar homepage.\n\n  This SDK contains:\n\n  - latest TapBar Core and TapBar Setup\n  - documentation of TapBar API\n  - proto template for TapBar button that is suitable for common task\n  - sample codes\n\n  If you make a good button, please let me know about that. I'll put your button on my TapBar homepage if possible, or at least I can link to your site.\n\n\nFAQ : Frequently Asked Question\n===========================\nQ. After I've delete some buttons, they'er still there on the button list with question mark and italic text. How can I remove them from the list?\n\nA. From the main screen of the TapBar Setup, choose \"Clean up buttons\" from the action button at the right lower corner.\n\nQ. The English of this document is a little bit strange. Why?\n\nA. That's becaouse I'm not native speaker. I'm waiting your co-operation. Thank you.\n\n\nAbout the auther\n===============\nYosuke \"Basuke\" Suzuki\nbasuke@kagi.com\nhttp://www.saryo.org/basuke/tapbar/",
+   "chars": 7479
+  },
+  {
+   "file": "October 1996/README.TXT",
+   "kind": "text",
+   "text": "Plug-In modules for TapBar\nThank you for downloading \"Plug-In modules for TapBar\".\n\nDescription\n12 plug-in modules for TapBar.\n\nBatteryButton :Battery capacity\nConnectButton\t:Connection Window\nCalcButton\t   :Calculator\nExtrasButton  :Extras List Button (Use this when you rotated)\nLanchButton\t\t\t:Applet Launcher.\n  Current version is alpha version. Not bug free.\n  Setup window open very slowly,\n  and there is no progress window for user.\nLightButton\t\t\t:BackLight ON/OFF (Only MP130).\n  No Backlight check version is now included.(for German version MP)\nNotesButton   :Open Notes\nPowerButton   :To PowerOff by tapping, To Reboot by holding 3 secs.\nPrefButton    :Preference Window\nStylesButton  :Styles Window\nSoundButton   :Set sound volume\nToolboxButton :Toolbox window open for NTK user.\n\nCaution!!!\nModules are not bug free. Sorry.\n\nYou need to get Yosuke \"Basuke\" Suzuki's TapBar Program from his homepage.\nTapBar is freeware.\ne-mail:suzuki@voyagerco.com\nhttp://www.saryo.org/basuke/\n\nVersion History\n(Aug. 28 96)0.1  - first release (Only LightButton Module)\n(Sept.03 96)0.2  - Add 4 modules.\n(Sept.14 96)0.3  - Add 2 modules.(SoundButton, BatteryButton)\n(Sept.25 96)0.31 - No release. Add 1 modules.(LightButton for German MP130)\n(Oct. 05 96)0.4  - Add 1 module.(LanchButton)\n(Oct. 06 96)0.5  - Add 2 modules.(ToolboxButton, ExtrasButton)\n(Oct. 10 96)0.51 - Update 2 modules.(BatteryButton,LanchButton)\n                   BatteryButton:add display battery volts.\n                   LanchButton:now restore saved parameters.\n                   No release.\n(Oct. 10 96)0.6  - Add 1 module.(NoteButton)\n(Oct. 15 96)0.61 - Update 1 module.(LightButton) Now display light status icon.\n(Oct. 17 96)0.62 - Update 1 module.(LightButton) Bug fix.\n(Oct. 19 96)0.7  - Add 1 module.(CalcButton)\n                   Update 1 module.(LanchButton) Bug fix.\n\n\nTested\nMP120 [2.0(515299)-1]\nMP130 [2.0(526205)-1]\n\nDistribution\nThis program is freeware. It may be distributed freely as long as the program is unmodified and is accompanied by this README file.\n\nContact\nTomoyoshi Murai\ntmurai@mars.dtinet.or.jp\nhttp://members.asciinet.or.jp/msx03163/newton.html",
+   "chars": 2148
+  },
+  {
    "file": "plugin/readme.txt",
    "kind": "text",
    "text": "Plug-In modules for TapBar\nThank you for downloading \"Plug-In modules for TapBar\".Description17 plug-in modules for TapBar.\nBar\nButton\n:Button Bar On/OFFBattery\nButton :Battery capacityConnect\nButton\t:Connection WindowCalc Button\n:CalculatorExtras\nButton  :Extras List Button (Use this when you rotated)\nKeyboard\nButton:\nPopup Keyboard menuLaunch\nButton\t\t:Applet Launcher.   Current version is alpha version. Not bug free.  Setup window open very slowly,   and there is no progress window for user.\nLight\nButton\t\t\t:BackLight ON/OFF (Only MP130). Notes\nButton   :Open NotesPassword Button:\nPassword setting ON/OFF.Power\nButton   :To PowerOff by tapping, To Reboot by holding 3 secs.\nPref\nButton\n:Preference WindowRotate\nButton  :Rotate for MP2000 user.\nStyles\nButton  :Styles WindowSound\nButton   :Set sound volumeToolbox\nButton :Toolbox window open for NTK user.\nUnmount\nButton :Unmount Cards for MP2000 user.\nCaution!!! Modules are not bug free. Sorry.\nYou need to get Yosuke \"Basuke\" Suzuki's TapBar Program from his homepage.\nTapBar is freeware. e-mail:suzuki@voyagerco.comhttp://www.saryo.org/basuke/Tested MP120 [2.0(515299)-1]MP130 [2.0(526205)-1]MP2000 [2.1(526205)-1]DistributionThis program is freeware. It may be distributed freely as long as the program is unmodified and is accompanied by this README file.\nContactTomoyoshi Muraitmurai@mars.dtinet.or.jp(Comments, bug reports and suggestions are welcome.)",
    "chars": 1417
+  },
+  {
+   "file": "1.1/COMMENT.TXT",
+   "kind": "text",
+   "text": "TapBar 1.1 - is a multi-purpose button manager. You can think about TapBar as a Newton version of Macintosh's Control Strip. With it, you can set up button bars made up of your favorite selection in your own order and layout. The bar can be shrunk and make it compact when you don't need it. TapBar also allows you to add buttons into status bar of Notes (or your selected backdrop applet). You can make multiple bars, and each bar has its own setting of button set. For instance, you may have a bar named \"Preferences Bar\" which has only preferences related buttons such as backlight control or system volume. You can do your task quickly and easily if buttons with same theme are in one group. The appearence of each bar can be set deferently. This may help you to distinguish with them. TapBar itself is just an interface to other buttons, that will be made by other developers, freeware authers, or even you.",
+   "chars": 912
   },
   {
    "file": "plugin/history.txt",
@@ -18,6 +42,60 @@
    "kind": "text",
    "text": "Umnount button must be storeed in internal memory and also TapBarCore.If not so, error will occur.",
    "chars": 98
+  },
+  {
+   "file": "1.0/SAMPLE1/SAMPLE11.TXT",
+   "kind": "text",
+   "text": "/*====================================================================\n\tSample 1.def\t)1996 Yosuke \"Basuke\" Suzuki.\n\n\tSimple button based on protoTextButton.\n\tIt displays simple alert.\n  ====================================================================*/\n\npartData := {\n\n\t//\n\t// Here is the definition of button frame.\n\t//\n\n\tbutton: {\n\t\t\t_proto: protoTextButton,\n\n\t\t\tbuttonClickScript:\n\t\t\t\tfunc()\n\t\t\t\tbegin\n\t\t\t\t\t:ClickStart(kAppSymbol);\n\n\t\t\t\t\tGetRoot():Notify(\n\t\t\t\t\t\t\t\tkNotifyAlert,\n\t\t\t\t\t\t\t\tEnsureInternal(\"Sample 1\"),\n\t\t\t\t\t\t\t\tEnsureInternal(\"Hello World!\"));\n\n\t\t\t\t\t:ClickFinish(true);\n\t\t\t\tend,\n\n\t\t\tviewBounds: {left:0, right:13, top:0, bottom:13},\n\n\t\t\ttext: \"Hi\",\n\n\t\t\ttitle: \"Sample 1 : Hello World\",\n\t\t}\n};\n\n\nInstallScript := func(partFrame,removeFrame)\nbegin\n\n\t//\n\t//\tregister button\n\t//\n\n\tcall kRegTapBarButtonFunc with (kAppSymbol, partFrame.partData.button);\nend;\n\n\nRemoveScript := func(removeFrame)\nbegin\n\n\t//\n\t//\tunregister button\n\t//\n\n\tcall kUnRegTapBarButtonFunc with (kAppSymbol);\nend;",
+   "chars": 998
+  },
+  {
+   "file": "1.0/SAMPLE2/SAMPLE22.TXT",
+   "kind": "text",
+   "text": "/*====================================================================\n\tSample 2.def\t)1996 Yosuke \"Basuke\" Suzuki.\n\n\tSimple button based on tbPopupButton.\n\tIt displays simple alert.\n  ====================================================================*/\n\npartData := {\n\t//\n\t// Actual button is defined in afterscript of \"Sample 2.t\"\n\t//\n};\n\n\nInstallScript := func(partFrame,removeFrame)\nbegin\n\n\t//\n\t//\tregister button\n\t//\n\n\tcall kRegTapBarButtonFunc with (kAppSymbol, partFrame.partData.button);\nend;\n\n\nRemoveScript := func(removeFrame)\nbegin\n\n\t//\n\t//\tunregister button\n\t//\n\n\tcall kUnRegTapBarButtonFunc with (kAppSymbol);\nend;",
+   "chars": 628
+  },
+  {
+   "file": "1.0/SAMPLE3/SAMPLE31.TXT",
+   "kind": "text",
+   "text": "/*====================================================================\n\tSample 3.def\t)1996 Yosuke \"Basuke\" Suzuki.\n\n\tSimple button based on tbPopupButton.\n\tIt displays simple popup.\n  ====================================================================*/\n\npartData := {\n\t//\n\t// Actual button is defined in afterscript of \"Sample 3.t\"\n\t//\n};\n\n\nInstallScript := func(partFrame,removeFrame)\nbegin\n\n\t//\n\t//\tregister button\n\t//\n\n\tcall kRegTapBarButtonFunc with (kAppSymbol, partFrame.partData.button);\nend;\n\n\nRemoveScript := func(removeFrame)\nbegin\n\n\t//\n\t//\tunregister button\n\t//\n\n\tcall kUnRegTapBarButtonFunc with (kAppSymbol);\nend;",
+   "chars": 628
+  },
+  {
+   "file": "1.0/SAMPLE4/SAMPLE42.TXT",
+   "kind": "text",
+   "text": "/*====================================================================\n\tSample 4.def\t)1996 Yosuke \"Basuke\" Suzuki.\n\n\tSimple button based on tbPopupButton.\n\tIt displays simple popup when tapping,\n\tand display alert when holding the pen on it.\n  ====================================================================*/\n\npartData := {\n\t//\n\t// Actual button is defined in afterscript of \"Sample 4.t\"\n\t//\n};\n\n\nInstallScript := func(partFrame,removeFrame)\nbegin\n\n\t//\n\t//\tregister button\n\t//\n\n\tcall kRegTapBarButtonFunc with (kAppSymbol, partFrame.partData.button);\nend;\n\n\nRemoveScript := func(removeFrame)\nbegin\n\n\t//\n\t//\tunregister button\n\t//\n\n\tcall kUnRegTapBarButtonFunc with (kAppSymbol);\nend;",
+   "chars": 688
+  },
+  {
+   "file": "1.0/SAMPLE5/SAMPLE51.TXT",
+   "kind": "text",
+   "text": "/*====================================================================\n\tSample 5.def\t)1996 Yosuke \"Basuke\" Suzuki.\n\n\tSimple button based on tbPopupButton.\n\tIt displays simple popup when tapping,\n\tand display another popup when holding the pen on it.\n  ====================================================================*/\n\npartData := {\n\t//\n\t// Actual button is defined in afterscript of \"Sample 5.t\"\n\t//\n};\n\n\nInstallScript := func(partFrame,removeFrame)\nbegin\n\n\t//\n\t//\tregister button\n\t//\n\n\tcall kRegTapBarButtonFunc with (kAppSymbol, partFrame.partData.button);\nend;\n\n\nRemoveScript := func(removeFrame)\nbegin\n\n\t//\n\t//\tunregister button\n\t//\n\n\tcall kUnRegTapBarButtonFunc with (kAppSymbol);\nend;",
+   "chars": 696
+  },
+  {
+   "file": "1.0/SAMPLE6/SAMPLE61.TXT",
+   "kind": "text",
+   "text": "/*====================================================================\n\tSample 6.def\t)1996 Yosuke \"Basuke\" Suzuki.\n\n\tSimple button based on tbPopupButton.\n\tIt displays simple popup when tapping,\n\tthen display another popup for result of the first popup.\n  ====================================================================*/\n\npartData := {\n\t//\n\t// Actual button is defined in afterscript of \"Sample 6.t\"\n\t//\n};\n\n\nInstallScript := func(partFrame,removeFrame)\nbegin\n\n\t//\n\t//\tregister button\n\t//\n\n\tcall kRegTapBarButtonFunc with (kAppSymbol, partFrame.partData.button);\nend;\n\n\nRemoveScript := func(removeFrame)\nbegin\n\n\t//\n\t//\tunregister button\n\t//\n\n\tcall kUnRegTapBarButtonFunc with (kAppSymbol);\nend;",
+   "chars": 700
+  },
+  {
+   "file": "1.0/SAMPLE7/SAMPLE71.TXT",
+   "kind": "text",
+   "text": "/*====================================================================\n\tSample 7.def\t)1996 Yosuke \"Basuke\" Suzuki.\n\n\tSimple button based on tbPopupButton.\n\tIt displays simple popup when tapping,\n\tthen display another popup for result of the first popup.\n  ====================================================================*/\n\npartData := {\n\t//\n\t// Actual button is defined in afterscript of \"Sample 7.t\"\n\t// Actual pref panel is defined in afterscript of \"Pref 7.t\"\n\t//\n};\n\n\nInstallScript := func(partFrame,removeFrame)\nbegin\n\n\t//\n\t//\tregister button\n\t//\n\n\tcall kRegTapBarButtonFunc with (kAppSymbol, partFrame.partData.button);\n\n\t//\n\t//\tregister preference panel\n\t//\n\n\tcall kRegTapBarPrefFunc with (kAppSymbol, partFrame.partData.pref);\nend;\n\n\nRemoveScript := func(removeFrame)\nbegin\n\n\t//\n\t//\tunregister preference panel\n\t//\n\n\tcall kUnRegTapBarPrefFunc with (kAppSymbol);\n\n\t//\n\t//\tunregister button\n\t//\n\n\tcall kUnRegTapBarButtonFunc with (kAppSymbol);\nend;",
+   "chars": 959
+  },
+  {
+   "file": "1.0/SAMPLE8/SAMPLE8.TXT",
+   "kind": "text",
+   "text": "/*====================================================================\n\tSample 8.def\t)1996 Yosuke \"Basuke\" Suzuki.\n\n\tHow to access view of the bar.\n  ====================================================================*/\n\npartData := {\n\t//\n\t// Actual button is defined in afterscript of \"Sample 8.t\"\n\t//\n};\n\n\nInstallScript := func(partFrame,removeFrame)\nbegin\n\n\t//\n\t//\tregister button\n\t//\n\n\tcall kRegTapBarButtonFunc with (kAppSymbol, partFrame.partData.button);\nend;\n\n\nRemoveScript := func(removeFrame)\nbegin\n\n\t//\n\t//\tunregister button\n\t//\n\n\tcall kUnRegTapBarButtonFunc with (kAppSymbol);\nend;",
+   "chars": 594
+  },
+  {
+   "file": "1.0/TAPBARFI/TAPBARMO.TXT",
+   "kind": "text",
+   "text": "/*====================================================================\n\tTapBarModule.def\t\tTapBar Module Interface file.\n\n\t)1995-1996 Yosuke \"Basuke\" Suzuki.\n\n\tDate\t\tWho\t\t\tComment\n\t--------------------------------------------------------------\n\t12/16/95\tBasuke\t\tinitial draft\n\n\t12/27/95\tBasuke\t\tchange the structure of globals\n\t\t\t\t\t\t\tadd palette definition\n\n\t3/15/96\t\tBasuke\t\tchange its name as \"TapBar\"\n\t\t\t\t\t\t\tadd ReallyEnsureInternal interface (debugging)\n\t\t\t\t\t\t\tchange :ClickFinish() to ClickFinish(success)\n\n\t3/28/96\t\tBasuke\t\t1.0a0 release\n\n\t4/3/96\t\tBasuke\t\tnow buttons can send Change ClickStart and\n\t\t\t\t\t\t\tClickFinish message directly to itself, not\n\t\t\t\t\t\t\tits parent. More to say it should do so.\n\n\t4/6/96\t\tBasuke\t\tadd function to display icons instead of\n\t\t\t\t\t\t\tdefault arrows. use arrowIcons slot.\n\n\t4/6/96\t\tBasuke\t\tadd grouping facility. bar can have its own\n\t\t\t\t\t\t\tgroup symbol, and buttons with same group\n\t\t\t\t\t\t\twill be added into that bar. the bar with\n\t\t\t\t\t\t\tgroup cannot be deleted by user.\n\n\t4/10/96\t\tBasuke\t\t1.0a1 release\n\n\t4/11/96\t\tBasuke\t\tchange global frame structure not to hold\n\t\t\t\t\t\t\tpreference soup entry.\n\n\t4/13/96\t\tBasuke\t\tmove all static text into localization frame\n\t\t\t\t\t\t\tso that easily translate into Japanese using\n\t\t\t\t\t\t\tlanguage preference.\n\n\t4/14/96\t\tBasuke\t\tadd interface to change button order and\n\t\t\t\t\t\t\tto turn it on and off.\n\n\t4/15/96\t\tBasuke\t\t1.0b0 release\n\n\t4/16/96\t\tBasuke\t\tchange app interface.\n\n\t4/16/96\t\tBasuke\t\tadd dontFormat option.\n\n\t4/16/96\t\tBasuke\t\t1.0b1 release\n\n\t4/17/96\t\tBasuke\t\tadd function to add buttons into status bar.\n\n\t4/17/96\t\tBasuke\t\t1.0b2 release\n\n\t4/18/96\t\tBasuke\t\tadd groupOnly option to both buttons and bars.\n\t\t\t\t\t\t\tif this slot is true in button, it won't appear\n\t\t\t\t\t\t\ton bars except its group. if this slot is true\n\t\t\t\t\t\t\tin bar, only its group buttons will appear on it.\n\n\t5/9/96\t\tBasuke\t\t1.0 release\n\n  ====================================================================*/\n\n// ---------------------------------------------\n//\tkTapBarAppSym\n// ---------------------------------------------\n//\t\tsymbol of TapBar application\n\n\tconstant kTapBarAppSym := '|TapBar:BASUKE|;\n\n\n// ---------------------------------------------\n//\tkTapBarModuleRegistrySym\n// ---------------------------------------------\n//\t\tsymbol of module registry\n\n\tconstant kTapBarModuleRegistrySym := '|Module:TapBar:BASUKE|;\n\n\n// ---------------------------------------------\n//\tkReallyEnsureInternalFunc\n// ---------------------------------------------\n//\t\tEnsureInternal only if it installed on external memory\n\n\tDefConst('kReallyEnsureInternalFunc,\n\tfunc(object)\n\tbegin\n\t\tlocal onInternal :=\n\t\t\t\t\t(GetVBOStore(ObjectPkgRef(object)) = GetStores()[0]);\n\n\t\tif onInternal then\n\t\t\tobject;\n\t\telse\n\t\t\tEnsureInternal(object);\n\tend);\n\n\n// ---------------------------------------------\n//\tkNotifyTapBarButtonRegistryFunc\n// ---------------------------------------------\n//\t\tfunction to notify change of button registry\n\n\tDefConst('kNotifyTapBarButtonRegistryFunc,\n\tfunc(what, who)\n\tbegin\n\t\tlocal tb := GetGlobals().(kTapBarAppSym);\n\t\tif tb then\n\t\t\ttb:PrefChanged(what, who);\n\tend);\n\n\n// ---------------------------------------------\n//\tkGetTapBarModulePrefFunc\n// ---------------------------------------------\n//\t\tfunction to get pref frame of each module\n\n\tDefConst('kGetTapBarModulePrefFunc,\n\tfunc(symbol)\n\tbegin\n\t\tlocal tb := GetGlobals().(kTapBarAppSym);\n\t\tif tb then\n\t\t\ttb:GetTapBarModulePref(symbol);\n\t\telse\n\t\t\t{};\n\tend);\n\n\n// ---------------------------------------------\n//\tkSetTapBarModulePrefFunc\n// ---------------------------------------------\n//\t\tfunction to set pref frame of each module\n\n\tDefConst('kSetTapBarModulePrefFunc,\n\tfunc(symbol, value)\n\tbegin\n\t\tlocal tb := GetGlobals().(kTapBarAppSym);\n\t\tif tb then\n\t\t\ttb:SetTapBarModulePref(symbol, value);\n\tend);\n\n\n// ---------------------------------------------\n//\tkGetTapBarModuleRegistryFunc : internal use\n// ---------------------------------------------\n//\t\tfunction to get module registry frame\n\n\tconstant kDefaultModuleRegistry := '{\n\t\tbuttons:\t{},\t\t// actual button templates\n\t\tprefs:\t\t{},\t\t// pref panel templates\n\t\tpalettes:\t{},\t\t// palette definitions\n\t};\n\n\n\tDefConst('kGetTapBarModuleRegistryFunc,\n\tfunc()\n\tbegin\n\t\tif NOT HasSlot(GetGlobals(), kTapBarModuleRegistrySym) then\n\t\tbegin\n\t\t\tlocal sym := EnsureInternal(kTapBarModuleRegistrySym);\n\n\t\t\tGetGlobals().(sym) := TotalClone(kDefaultModuleRegistry);\n\t\tend;\n\n\t\tGetGlobals().(kTapBarModuleRegistrySym);\n\tend);\n\n\n// ---------------------------------------------\n//\tkRegTapBarSymbolFunc : internal use\n// ---------------------------------------------\n//\t\tfunction to register frmae into slot\n\n\tDefConst('kRegTapBarSymbolFunc,\n\tfunc(frameBase, sym, frame)\n\tbegin\n\t\tif sym AND frame then\n\t\tbegin\n\t\t\tlocal registry;\n\n\t\t\tregistry := (call kGetTapBarModuleRegistryFunc with ());\n\n\t\t\tif NOT HasSlot(registry, frameBase) then\n\t\t\tbegin\n\t\t\t\tframeBase := EnsureInternal(frameBase);\n\t\t\t\tregistry.(frameBase) := {};\n\t\t\tend;\n\n\t\t\tsym := EnsureInternal(sym);\n\t\t\tregistry.(frameBase).(sym) := frame;\n\n\t\t\tsym;\n\t\tend\n\tend);\n\n\n// ---------------------------------------------\n//\tkUnRegTapBarSymbolFunc : internal use\n// ---------------------------------------------\n//\t\tfunction to register frmae from slot\n\n\tDefConst('kUnRegTapBarSymbolFunc,\n\tfunc(frameBase, sym)\n\tbegin\n\t\tif sym then\n\t\tbegin\n\t\t\tlocal registry := (call kGetTapBarModuleRegistryFunc with ());\n\n\t\t\tRemoveSlot(registry.(frameBase), sym);\n\t\tend\n\tend);\n\n\n// ---------------------------------------------\n//\tkRegTapBarButtonFunc\n// ---------------------------------------------\n//\t\tfunction to register button\n\n\tDefConst('kRegTapBarButtonFunc,\n\tfunc(sym, button)\n\tbegin\n\t\tlocal slot := call kRegTapBarSymbolFunc\n\t\t\t\t\t\t with ('buttons, sym, button);\n\n\t\tcall kNotifyTapBarButtonRegistryFunc with ('buttonAdded, sym);\n\n\t\treturn slot;\n\tend);\n\n\n// ---------------------------------------------\n//\tkUnRegTapBarButtonFunc\n// ---------------------------------------------\n//\t\tfunction to unregister button\n\n\tDefConst('kUnRegTapBarButtonFunc,\n\tfunc(sym)\n\tbegin\n\t\tcall kUnRegTapBarSymbolFunc with ('buttons, sym);\n\n\t\tcall kNotifyTapBarButtonRegistryFunc with ('buttonRemoved, sym);\n\tend);\n\n\n// ---------------------------------------------\n//\tkRegTapBarPrefFunc\n// ---------------------------------------------\n//\t\tfunction to register pref panel\n\n\tDefConst('kRegTapBarPrefFunc,\n\tfunc(sym, pref)\n\tbegin\n\t\tlocal slot := call kRegTapBarSymbolFunc\n\t\t\t\t\t\t with ('prefs, sym, pref);\n\n\t\tcall kNotifyTapBarButtonRegistryFunc with ('prefAdded, sym);\n\n\t\treturn slot;\n\tend);\n\n\n// ---------------------------------------------\n//\tkUnRegTapBarPrefFunc\n// ---------------------------------------------\n//\t\tfunction to unregister pref panel\n\n\tDefConst('kUnRegTapBarPrefFunc,\n\tfunc(sym)\n\tbegin\n\t\tcall kUnRegTapBarSymbolFunc with ('prefs, sym);\n\n\t\tcall kNotifyTapBarButtonRegistryFunc with ('prefRemoved, sym);\n\tend);\n\n\n// ---------------------------------------------\n//\tkRegTapBarPaletteFunc\n// ---------------------------------------------\n//\t\tfunction to register palette definition\n\n\tDefConst('kRegTapBarPaletteFunc,\n\tfunc(sym, paletteDef)\n\tbegin\n\t\tlocal slot := call kRegTapBarSymbolFunc\n\t\t\t\t\t\t with ('palettes, sym, paletteDef);\n\n\t\tcall kNotifyTapBarButtonRegistryFunc with ('paletteAdded, sym);\n\n\t\treturn slot;\n\tend);\n\n\n// ---------------------------------------------\n//\tkUnRegTapBarPaletteFunc\n// ---------------------------------------------\n//\t\tfunction to unregister palette definition\n\n\tDefConst('kUnRegTapBarPaletteFunc,\n\tfunc(sym)\n\tbegin\n\t\tcall kUnRegTapBarSymbolFunc with ('palettes, sym);\n\n\t\tcall kNotifyTapBarButtonRegistryFunc with ('paletteRemoved, sym);\n\tend);\n\n\n// ---------------------------------------------\n//\tkTapBarCreateNewBarFunc\n// ---------------------------------------------\n//\t\tfunction to unregister palette definition\n\n\tDefConst('kTapBarCreateNewBarFunc,\n\tfunc(groupSym, barPrefFrame)\n\tbegin\n\t\tif groupSym then\n\t\tbegin\n\t\t\tif NOT HasSlot(barPrefFrame, 'version)\n\t\t\t OR ClassOf(barPrefFrame.version) <> 'int then\n\t\t\tbegin\n\t\t\t\tbarPrefFrame := Clone(barPrefFrame);\n\t\t\t\tbarPrefFrame.version := 0;\n\t\t\tend;\n\n\t\t\tlocal tb := GetGlobals().(kTapBarAppSym);\n\t\t\tif tb then\n\t\t\tbegin\n\t\t\t\ttb:CreateNewBar(groupSym, barPrefFrame);\n\t\t\tend\n\t\t\telse\n\t\t\tbegin\n\t\t\t\tcall kRegTapBarSymbolFunc\n\t\t\t\t\t\t with ('bars, groupSym, barPrefFrame);\n\t\t\tend\n\t\tend\n\tend);",
+   "chars": 8341
   }
  ],
  "images": [],
@@ -222,6 +300,327 @@
    "size": 7888,
    "role": "package",
    "download": "unna/utilites/menus/TapBar/plugin/volume_b.pkg"
+  },
+  {
+   "file": "1.0/README.TXT",
+   "size": 4202,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/menus/TapBar/1.0/README.TXT",
+   "added": true
+  },
+  {
+   "file": "1.0/EXTRAS/ROTATEBU.PKG",
+   "size": 5736,
+   "role": "package",
+   "download": "added/utilites/menus/TapBar/1.0/EXTRAS/ROTATEBU.PKG",
+   "added": true
+  },
+  {
+   "file": "1.0/SAMPLE1/SAMPLE11.TXT",
+   "size": 1031,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/menus/TapBar/1.0/SAMPLE1/SAMPLE11.TXT",
+   "added": true
+  },
+  {
+   "file": "1.0/SAMPLE1/SAMPLE13.PKG",
+   "size": 3420,
+   "role": "package",
+   "download": "added/utilites/menus/TapBar/1.0/SAMPLE1/SAMPLE13.PKG",
+   "added": true
+  },
+  {
+   "file": "1.0/SAMPLE2/SAMPLE22.TXT",
+   "size": 636,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/menus/TapBar/1.0/SAMPLE2/SAMPLE22.TXT",
+   "added": true
+  },
+  {
+   "file": "1.0/SAMPLE2/SAMPLE23.PKG",
+   "size": 5872,
+   "role": "package",
+   "download": "added/utilites/menus/TapBar/1.0/SAMPLE2/SAMPLE23.PKG",
+   "added": true
+  },
+  {
+   "file": "1.0/SAMPLE2/SAMPLE24.T",
+   "size": 1509,
+   "role": "other",
+   "download": "added/utilites/menus/TapBar/1.0/SAMPLE2/SAMPLE24.T",
+   "added": true
+  },
+  {
+   "file": "1.0/SAMPLE3/SAMPLE31.TXT",
+   "size": 636,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/menus/TapBar/1.0/SAMPLE3/SAMPLE31.TXT",
+   "added": true
+  },
+  {
+   "file": "1.0/SAMPLE3/SAMPLE32.PKG",
+   "size": 6524,
+   "role": "package",
+   "download": "added/utilites/menus/TapBar/1.0/SAMPLE3/SAMPLE32.PKG",
+   "added": true
+  },
+  {
+   "file": "1.0/SAMPLE3/SAMPLE34.T",
+   "size": 2429,
+   "role": "other",
+   "download": "added/utilites/menus/TapBar/1.0/SAMPLE3/SAMPLE34.T",
+   "added": true
+  },
+  {
+   "file": "1.0/SAMPLE4/SAMPLE42.PKG",
+   "size": 6436,
+   "role": "package",
+   "download": "added/utilites/menus/TapBar/1.0/SAMPLE4/SAMPLE42.PKG",
+   "added": true
+  },
+  {
+   "file": "1.0/SAMPLE4/SAMPLE42.TXT",
+   "size": 697,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/menus/TapBar/1.0/SAMPLE4/SAMPLE42.TXT",
+   "added": true
+  },
+  {
+   "file": "1.0/SAMPLE4/SAMPLE43.T",
+   "size": 2592,
+   "role": "other",
+   "download": "added/utilites/menus/TapBar/1.0/SAMPLE4/SAMPLE43.T",
+   "added": true
+  },
+  {
+   "file": "1.0/SAMPLE5/SAMPLE51.TXT",
+   "size": 705,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/menus/TapBar/1.0/SAMPLE5/SAMPLE51.TXT",
+   "added": true
+  },
+  {
+   "file": "1.0/SAMPLE5/SAMPLE52.PKG",
+   "size": 6908,
+   "role": "package",
+   "download": "added/utilites/menus/TapBar/1.0/SAMPLE5/SAMPLE52.PKG",
+   "added": true
+  },
+  {
+   "file": "1.0/SAMPLE5/SAMPLE53.T",
+   "size": 3002,
+   "role": "other",
+   "download": "added/utilites/menus/TapBar/1.0/SAMPLE5/SAMPLE53.T",
+   "added": true
+  },
+  {
+   "file": "1.0/SAMPLE6/SAMPLE61.TXT",
+   "size": 709,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/menus/TapBar/1.0/SAMPLE6/SAMPLE61.TXT",
+   "added": true
+  },
+  {
+   "file": "1.0/SAMPLE6/SAMPLE62.PKG",
+   "size": 6848,
+   "role": "package",
+   "download": "added/utilites/menus/TapBar/1.0/SAMPLE6/SAMPLE62.PKG",
+   "added": true
+  },
+  {
+   "file": "1.0/SAMPLE6/SAMPLE63.T",
+   "size": 3079,
+   "role": "other",
+   "download": "added/utilites/menus/TapBar/1.0/SAMPLE6/SAMPLE63.T",
+   "added": true
+  },
+  {
+   "file": "1.0/SAMPLE7/PREF7.T",
+   "size": 2245,
+   "role": "other",
+   "download": "added/utilites/menus/TapBar/1.0/SAMPLE7/PREF7.T",
+   "added": true
+  },
+  {
+   "file": "1.0/SAMPLE7/SAMPLE71.T",
+   "size": 1845,
+   "role": "other",
+   "download": "added/utilites/menus/TapBar/1.0/SAMPLE7/SAMPLE71.T",
+   "added": true
+  },
+  {
+   "file": "1.0/SAMPLE7/SAMPLE71.TXT",
+   "size": 972,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/menus/TapBar/1.0/SAMPLE7/SAMPLE71.TXT",
+   "added": true
+  },
+  {
+   "file": "1.0/SAMPLE7/SAMPLE72.PKG",
+   "size": 8428,
+   "role": "package",
+   "download": "added/utilites/menus/TapBar/1.0/SAMPLE7/SAMPLE72.PKG",
+   "added": true
+  },
+  {
+   "file": "1.0/SAMPLE8/SAMPLE8.PKG",
+   "size": 6152,
+   "role": "package",
+   "download": "added/utilites/menus/TapBar/1.0/SAMPLE8/SAMPLE8.PKG",
+   "added": true
+  },
+  {
+   "file": "1.0/SAMPLE8/SAMPLE8.TXT",
+   "size": 601,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/menus/TapBar/1.0/SAMPLE8/SAMPLE8.TXT",
+   "added": true
+  },
+  {
+   "file": "1.0/TAPBARFI/TAPBARMO.TXT",
+   "size": 8457,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/menus/TapBar/1.0/TAPBARFI/TAPBARMO.TXT",
+   "added": true
+  },
+  {
+   "file": "1.1/COMMENT.TXT",
+   "size": 913,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/menus/TapBar/1.1/COMMENT.TXT",
+   "added": true
+  },
+  {
+   "file": "1.1/CORE.PKG",
+   "size": 27368,
+   "role": "package",
+   "download": "added/utilites/menus/TapBar/1.1/CORE.PKG",
+   "added": true
+  },
+  {
+   "file": "1.1/README.TXT",
+   "size": 7485,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/menus/TapBar/1.1/README.TXT",
+   "added": true
+  },
+  {
+   "file": "1.1/TAPBAR.PKG",
+   "size": 57948,
+   "role": "package",
+   "download": "added/utilites/menus/TapBar/1.1/TAPBAR.PKG",
+   "added": true
+  },
+  {
+   "file": "October 1996/BATTERYB.PKG",
+   "size": 5156,
+   "role": "package",
+   "download": "added/utilites/menus/TapBar/October 1996/BATTERYB.PKG",
+   "added": true
+  },
+  {
+   "file": "October 1996/CALCBUTT.PKG",
+   "size": 4792,
+   "role": "package",
+   "download": "added/utilites/menus/TapBar/October 1996/CALCBUTT.PKG",
+   "added": true
+  },
+  {
+   "file": "October 1996/CONNECTB.PKG",
+   "size": 4796,
+   "role": "package",
+   "download": "added/utilites/menus/TapBar/October 1996/CONNECTB.PKG",
+   "added": true
+  },
+  {
+   "file": "October 1996/EXTRASBU.PKG",
+   "size": 5920,
+   "role": "package",
+   "download": "added/utilites/menus/TapBar/October 1996/EXTRASBU.PKG",
+   "added": true
+  },
+  {
+   "file": "October 1996/LANCHBUT.PKG",
+   "size": 8168,
+   "role": "package",
+   "download": "added/utilites/menus/TapBar/October 1996/LANCHBUT.PKG",
+   "added": true
+  },
+  {
+   "file": "October 1996/LIGHTBU1.PKG",
+   "size": 5620,
+   "role": "package",
+   "download": "added/utilites/menus/TapBar/October 1996/LIGHTBU1.PKG",
+   "added": true
+  },
+  {
+   "file": "October 1996/LIGHTBUT.PKG",
+   "size": 6000,
+   "role": "package",
+   "download": "added/utilites/menus/TapBar/October 1996/LIGHTBUT.PKG",
+   "added": true
+  },
+  {
+   "file": "October 1996/NOTESBUT.PKG",
+   "size": 4792,
+   "role": "package",
+   "download": "added/utilites/menus/TapBar/October 1996/NOTESBUT.PKG",
+   "added": true
+  },
+  {
+   "file": "October 1996/POWERBUT.PKG",
+   "size": 4832,
+   "role": "package",
+   "download": "added/utilites/menus/TapBar/October 1996/POWERBUT.PKG",
+   "added": true
+  },
+  {
+   "file": "October 1996/PREFBUTT.PKG",
+   "size": 4796,
+   "role": "package",
+   "download": "added/utilites/menus/TapBar/October 1996/PREFBUTT.PKG",
+   "added": true
+  },
+  {
+   "file": "October 1996/README.TXT",
+   "size": 2155,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/menus/TapBar/October 1996/README.TXT",
+   "added": true
+  },
+  {
+   "file": "October 1996/SOUNDBUT.PKG",
+   "size": 5112,
+   "role": "package",
+   "download": "added/utilites/menus/TapBar/October 1996/SOUNDBUT.PKG",
+   "added": true
+  },
+  {
+   "file": "October 1996/STYLESBU.PKG",
+   "size": 4800,
+   "role": "package",
+   "download": "added/utilites/menus/TapBar/October 1996/STYLESBU.PKG",
+   "added": true
+  },
+  {
+   "file": "October 1996/TOOLBOXB.PKG",
+   "size": 4940,
+   "role": "package",
+   "download": "added/utilites/menus/TapBar/October 1996/TOOLBOXB.PKG",
+   "added": true
   }
  ],
  "notPackages": []

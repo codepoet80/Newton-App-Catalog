@@ -1,0 +1,30 @@
+{
+ "id": "applications-an2nck1-0b",
+ "docs": [
+  {
+   "file": "README.TXT",
+   "kind": "text",
+   "text": "This small utility will allow you to access the additonal 18 fields which Action Names adds to each name card in the Newton Connection Kit 2.0 for either Macintosh or Windows. You should install AN2NCK.PKG on your Newton and run it once. After that you can remove the package.\n\nNotes:\n\n(1) If you encounter any error messages when running AN2NCK on your Newton, try to de-install or archive as many packages as you are not using. AN2NCK requires a fair amount of memory to run in. You can reinstall them after you run AN2NCK successfully. Reset your Newton and try again.\n\n(2) If you encounter any problems using the Newton Connection Kit (NCK) after installing the AN2NCK patch, try to re-synchronize with the NCK from scratch. We recommend that you rename your current NCK backup files on your Mac or PC. When the NCK finds these files \"missing\" it will synchronize as if from the first time you ran it. If something still goes wrong, you can rename the old backup files to their original names and you have not lost anything.\n\nBest of luck and enjoy.\n\niambic Software\nTechnical Support",
+   "chars": 1088
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "AN2NCK.PKG",
+   "size": 32920,
+   "role": "package",
+   "download": "added/applications/AN2NCK1.0b/AN2NCK.PKG",
+   "added": true
+  },
+  {
+   "file": "README.TXT",
+   "size": 1088,
+   "role": "document",
+   "kind": "text",
+   "download": "added/applications/AN2NCK1.0b/README.TXT",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

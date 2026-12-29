@@ -1,0 +1,30 @@
+{
+ "id": "applications-communications-netpoll1-0",
+ "docs": [
+  {
+   "file": "NETNAMES.TXT",
+   "kind": "text",
+   "text": "NetNames(tm)  AppleTalk Poll is a simple to use network diagnostic\nutility that displays and polls named devices on AppleTalk.\n\nNetNames has been on many 'Best Newton Shareware' lists.\n\nIt is useful for:\n- Network system administrators to troubleshoot AppleTalk networks.\n- Newton users trying to print or use the Connection Kit, Newton Backup\n  Utility or the Newton Package Downloader over an unknown network.\n- Users setting up Wireless Network devices.\n\nTech Note: In order for the Connection Kit, Newton Backup Utility or\nthe Newton Package Downloader to display an AppleTalk name, they must\nbe setup for AppleTalk and be \"waiting for the Newton\".  Otherwise\nthey will not register their name on the network, and NetNames will\nnot see them.\n\nThe idea for NetNames came from John Bennison's \"Who's On\" cdev.\nThanks also to Neil, Julie, Kent, Zz, and Steve.\n--------------------------------------------------------\n\nRelease Notes:\nV 0.9   Original release  November 1993\nV 0.91  Added viewJustify to the buttons that I had over looked.\n         Now NetNames looks better on different screen sizes\n         (e.g.  MessagePad 110)\nV 0.95  Changed sys 7 pro to sys 7.5 and other minor changes\n\nV 1.0   Added Polling!                   < - - - - - - -\n        removed some buttons, added Timbuktu\nV 2.0   Added Screen Rotation, works on 2.0 and 2.1 Newtons.\n        2.0 Will NOT work on older Newtons, use 1.0\n\t\tTested on a MP120 (2.0), eMate 300 and MP2000.\n\n--------------------------------------------------------\n\nKnown Bugs: The 'All Names' buttons returns a name for each active\nsocket on every AppleTalk device.   This is a 'feature' of the Newton\nChooser.  To fix it would mean writing my own chooser.  It is on my\nmaybe sometime 'to-do' list.\n--------------------------------------------------------\n\nWish Lists Thanks for all the suggestions via eMail.  I don't know\nwhen I'll have time for some major feature creeping on NetNames.\nKeep the ideas coming and who knows, one day...\n--------------------------------------------------------\n\nNewton Programmers: to find out more about how to use the Newton\nChooser, see my article 'Inspectorless Comm Programming'  in PIE\nDevelopers Journal, Volume 2.1.\nhttp://www.cdpubs.com/     cdi@cdpubs.com,  415-621-4252\n\nA good way to get started is to get the book 'Programming for the\nNewton' by Julie McKeehan/Neil Rohdes.   It includes a trial version\nof NTK The publisher is:  AP Professional   app@acad.com\nhttp://www.apnet.com/approfessional/apphome.htm  407-345-3800\n--------------------------------------------------------\n\nAbout...\n\nNetNames: Copyright(c) 1993,1994, 1995, 1996 by DigitalInk*\nSoftware. All rights reserved.\n\nNetNames w/ AppleTalk Poll is ego-ware.\n- If you like it and use is, you must email me tell me.\n- ego-ware is FreeWare but you feed the authors ego :-)\n- Commercial distribution restricted.\n\nJim Lanford\nDigitalInk Software Inc.\nlanford@netcom.com\n\nNetNames may be distributed on internet sites and on-line services\nwith the unmodified READ ME file.  However, commercial shareware\ndistributors should contact me for permission before including this\nprogram in their collections.\n--------------------------------------------------------\n\nDISCLAIMER Standard disclaimer applies. No warranty, express or\nimplied, is made with respect to the software, including without\nlimitation, the implied warranties of merchantability and fitness for\na particular purpose. I do not warrant that the functions in the\nsoftware will meet customers or any licensed organization's\nrequirements, or will operate in the manner desired by customer or\nany licensed company or that the software will be uninterrupted or\nerror free. I shall not, under any circumstance, be liable to\ncustomer or any person for any special, incidental, or consequential\ndamages hereunder, including but limited to the loss of data or\ninformation of any kind, loss of profit, or liability to third\nparties, however caused whether by the act of negligence or\notherwise. It is recognized that the equipment contains memories or\nother devices which have accumulate substantial data. In no event\nshall I be liable to customer if any such data is lost or rendered\ninaccurate, regardless of the cause of any such loss or inaccuracy,\ndirectly or indirectly arising from customers use or inability to use\nthe software either separately or in conjunction with other\nequipment.\n\nNetNames is a trademark of DigitalInk Software. All brand names and\nproducts are trademarks or registered marks of their respective\nholders.",
+   "chars": 4544
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "NETNAME1.PKG",
+   "size": 21364,
+   "role": "package",
+   "download": "added/applications/communications/NetPoll1.0/NETNAME1.PKG",
+   "added": true
+  },
+  {
+   "file": "NETNAMES.TXT",
+   "size": 4564,
+   "role": "document",
+   "kind": "text",
+   "download": "added/applications/communications/NetPoll1.0/NETNAMES.TXT",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

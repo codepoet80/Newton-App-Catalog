@@ -1,0 +1,30 @@
+{
+ "id": "applications-calculator-streetfinder1-01",
+ "docs": [
+  {
+   "file": "README.TXT",
+   "kind": "text",
+   "text": "StreetFinder 1.01\nOctober 10, 1997\nby Alan Simon (ads5@columbia.edu)\n\nDescription\n-----------\nStreetFinder is a small (6K when installed) package which implements the Manhattan Address Locator algorithm found in the NYNEX Yellow Pages.  Given an avenue name and a building number in Manhattan, StreetFinder will tell you the nearest cross-street.\n\nFor example:  say you were going to 171 Fort Washington Avenue in Manhattan, and wanted to know the cross street.  If you select \"Fort Washington Ave\" from the pop-up list, and then write in \"171\" in the \"Address\" line, StreetFinder will tell you the nearest cross-street is 166th Street.\n\nIt also does a similar thing for addresses on side-streets: it can tell you (roughly) the nearest avenue.  You supply the area of Manhattan the address is in (East Side, West Side, etc.) and the building number.\n\nBug reports, comments, or suggestions would be appreciated.\n\nRequirements\n------------\nThis package was written and tested on a MP2000.  It only works with version 2.0 of the Newton operating system.  It has not been tested on other Newtons.\n\nPrice\n-----\nStreetfinder is freeware.\n\nDistribution information/restrictions\n-------------------------------------\nStreetFinder is free but not public domain.   All rights are reserved by the author.  Not for profit distribution is allowed/encouraged  as long as this text file is enclosed.\n\nVersion information\n-------------------\nVersion 1.0 - Sept 30th, 1997\nFirst public release.\n\nVersion 1.01 - October 10th, 1997\nFixed problem in NYNEX algorithm for streets in lower Manhattan.\n\nDisclaimer\n----------\nWe make no guarantee about the performance or reliability of this software. Any  risk in it's use is your own.\n\nIn using this software, you understand and agree that this software is provided Ras isS without warranty of any kind.  The authors do not make any warranties, either expressed or implied, including but not limited to implied warranties of merchantability and fitness for a particular purpose, with respect to this software.\n\nIn no event shall the author be liable for any consequential, incidental, or special damages whatsoever (including without limitation, damages for loss of critical data, loss of profits, interruption of business and the like) arising out of the use or inability to use this software.\n\n)1997  Alan Simon. All Rights Reserved.",
+   "chars": 2362
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "README.TXT",
+   "size": 2368,
+   "role": "document",
+   "kind": "text",
+   "download": "added/applications/calculator/StreetFinder1.01/README.TXT",
+   "added": true
+  },
+  {
+   "file": "STREET.PKG",
+   "size": 10064,
+   "role": "package",
+   "download": "added/applications/calculator/StreetFinder1.01/STREET.PKG",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

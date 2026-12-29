@@ -1,0 +1,30 @@
+{
+ "id": "applications-financial-ep-fps",
+ "docs": [
+  {
+   "file": "README.TXT",
+   "kind": "text",
+   "text": "EP-FPS-Patch\n------------\n\nAdd support for PocketMoney to ExpensePlus.\n\nEP-FPS.pkg patches ExpensePlus to allow it to update PocketMoney or any\nother PM-FPS compliant program by posting the finance transactions to\nyour finance package.\n\n\nRequirements\n------------\n\nExpensePlus version 2.0\nPocketMoney version 2.0\n\n\nTo Use\n------\n 1. Install ExpensePlus and PocketMoney if not already installed\n 2. Install the EP-FPS.pkg into your Newton.\n 3. Run ExpensePlus.\n 4. Enter an expense. The expense slip will appear. Enter you data.\n 5. Tap Save/Add\n 6. A finance slip will appear so you can enter the account and payee.\n 7. Tap Save. (you can tap the X if you do not wish to post it to\n PocketMoney)\n\nIf you go back and change the expense data there is not a link saved\nbetween the programs so the PocketMoney data will be added again. It is\nprobably best just to Save the transaction to PocketMoney when you first\ncreate the expense and then if you change it later just tap the X in the\nfinance slip.\n\n\nCost\n----\n\nFreeware\n\nContact Info\n------------\n\nHardy Macia\nCatamount Software\nP.O. Box 8276\nEssex VT 05451\n\n(802) 372-9512\n\nemail: PocketMoney@catamount.com",
+   "chars": 1157
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "EPFPS.PKG",
+   "size": 6376,
+   "role": "package",
+   "download": "added/applications/financial/EP-FPS/EPFPS.PKG",
+   "added": true
+  },
+  {
+   "file": "README.TXT",
+   "size": 1162,
+   "role": "document",
+   "kind": "text",
+   "download": "added/applications/financial/EP-FPS/README.TXT",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

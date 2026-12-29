@@ -1,0 +1,30 @@
+{
+ "id": "utilites-shortcuts-open",
+ "docs": [
+  {
+   "file": "0PEN1.TXT",
+   "kind": "text",
+   "text": "0pen is a combination of an application launcher for user-selected applications and a means of accessing all applications when your extras drawer has too many items to be displayed.  (Its an update, in effect, of three programs: Ope+, Ope+Prefs, and AllExtras.)\n\nBasically, 0pen has three parts:\nWhen installed,  0pen puts a persistent button on the Notepad's status bar (labelled with a W).  The button will survive restarts.\n\nTap the button to get a floating window with another W button in it.\nThe floating window button pops down a menu.  Selecting an application from the menu will open the application.\n\nThe first two menu items are special:\n\"Rebuild\" will reconstruct the menu.  This is needed if you change the content of your Extras drawer.\n\n\"Settings\" opens a new view with two scrolling lists: \"All Apps\" and \"Excluded\".  Selecting an item in All Apps puts it into the Excluded List.  Selecting an item in the excluded list removes it.  When you have the list the way you want it, press the \"set Preferences\" button.   If you do not press this button, no changes have any effect.\n\nPressing the \"Open Selected Application\" button will open the last application selected in the All Applications list (and closes the settings view).\n\nThats it.\n\n0pen is copyrighted 1994 S. Millman.  It is freely distributable, however.  Comments are encouraged, however (StephenM35@aol.com).",
+   "chars": 1383
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "0PEN.PKG",
+   "size": 16248,
+   "role": "package",
+   "download": "added/utilites/shortcuts/Open/0PEN.PKG",
+   "added": true
+  },
+  {
+   "file": "0PEN1.TXT",
+   "size": 1383,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/shortcuts/Open/0PEN1.TXT",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

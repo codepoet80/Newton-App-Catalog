@@ -1,0 +1,30 @@
+{
+ "id": "applications-database-accountinfo",
+ "docs": [
+  {
+   "file": "README.TXT",
+   "kind": "text",
+   "text": "AccountInfo\nVielen Dank fr die Benutzung von AccountInfo. Dies ist mein erstes Programm fr die Newton Platform. Falls Sie das Programm bentzen, senden Sie mir doch ein eMail. Auch andere Ideen fr Erweiterungen fr die Kartei vom Newton sind gerne willkommen. Natrlich habe ich auch nichts gegen eine kleine Entsch\ndigung :-)\n\nBeschreibung\nAccountInfo erweitert die Kartei des Newtons (NOS 2.0) um die Funktion, Konto Informationen einer Person oder einer Firma anzufgen (Bank, Konto, BLZ). Es sind mehrere Eintr\nge mglich.\n\nWie benutze ich AccountExt\nInstallieren Sie \"AccountInfo(Dxx).pkg\" und ffnen Sie die Kartei. Dort knnen Sie die Konto Informationen anfgen.\n\nGetestet\nDiese Erweiterung wurde auf einem MP 120 [D-2.0(536205)-1] und einem MP2000 [2.1 (717145)] getestet.\n\nDiese Erweiterung ist gratis. Sie darf frei verteilt werden, solange sie nicht modifiziert wird und die Datei \"Readme (D)\" mitgegeben wird.\n\nVersion History\nv07:       Datenstruktur ge\nndert. ACHTUNG: Nicht mehr kompatibel zu v06 und v05, d.h. die Daten\n           von frheren Versionen werden nicht mehr angezeigt.\n           Ab sofort knnen dafr mehrere Konten aufgenommen werden.\nv06:       BLZ hinzugefgt\nv05:       Erste funktionierende Version\nv01 - v04: Erste Gehversuche mit NTK (wird besser nicht weiter erl\nutert)\n\nKontakt\nDinoware\nMarcel Strittmatter\nStationsstrasse 62\nCH-8003 Zrich\n(Switzerland)\n\nemail: tilt@dataway.ch\nhomepage: http://myweb.vector.ch/dinoware",
+   "chars": 1449
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "ACCOUNT.PKG",
+   "size": 4224,
+   "role": "package",
+   "download": "added/applications/database/AccountInfo/ACCOUNT.PKG",
+   "added": true
+  },
+  {
+   "file": "README.TXT",
+   "size": 1465,
+   "role": "document",
+   "kind": "text",
+   "download": "added/applications/database/AccountInfo/README.TXT",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

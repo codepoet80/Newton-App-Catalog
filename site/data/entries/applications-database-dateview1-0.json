@@ -1,0 +1,30 @@
+{
+ "id": "applications-database-dateview1-0",
+ "docs": [
+  {
+   "file": "README.TXT",
+   "kind": "text",
+   "text": "Newton Date View V-1.0 (c) 1997 by SDH EngSoft\nwritten by: Shane D. Hill\nRelease Dates: V-1.0 26/08/97\n\nIntroduction:\n--------------\nDateView is an application that quickly gives a summary of meetings,\ndates, aniversaries and todos for a selected period. DateView also has\nthe option of installing an auxiliary button on your backdrop program\nfor quick access. The view can also be beamed, emailed, faxed and printed.\nDateView is FREEWARE and can be distributed freely but must not be\nmodified unless approval has been granted by the author.\n\nWhere to get it:\n-------------------\n1> DateView has been posted to \"comp.binaries.newton\" and is available now.\n2> Should appear soon at AMUG ftp sites in \"recent\"\n3> Should appear soon at Steve Weyer's NewtDev home page.\n        (http://www.netaxs.com/~weyer/newton/newtpkgs.htm#apps)\n\nInstallation:\n--------------\nYou need to install the DateView.pkg file onto the Newton using the\nNewton Backup Utility or the like.\n\nHistory:\n---------\nI wrote DateView because of the Newton's poor display of upcoming\nevents, (namely the month view in Dates).\n\nThis version of DateView was written using Steve Weyer's Newton\nDevelopment Environment for the Newton.\n\nDateView Description:\n---------------------------\n\n                        Main View\nThe main view displays the upcoming events. By defaults,\nDateView displays events within a one week period. This can be changed\nfrom the status bar. All dates and event tags are displayed in bold\ntext. All event information is displayed in normal text. The size and\nfont of text can be changed from the preferences slip. The DateView\ndisplay may be scrolled, when more than one screen of information is\nbeing displayed, by using the silk screen up/down arrow buttons. The\noverview button will return the view to the top most event.\n\n                        Status Bar\nThe status bar allows the DateView to be configured and routed. The\nfollowing buttons are available:\n\n\"i\":    This menu gives access to the About and Preferences slip.\n\"Date\": This button shows the current start date being displayed.\n        Selecting this button will bring up a date picker for a new\n        start date. The date picker will always start at today's date.\n        This is a quick way of returning to the current date.\n\"<<\":   This button moves DateView back by the date duration amount set\n        by the next button.\n\"1 Wk\": This button shows the current date duration being displayed by\n        DateView. Selecting this button will popup an menu allowing\n        durations from one day to one year.\n\">>\":   This button moves DateView forward by the date duration amount set\n        by the previous button.\n\"Envelope\": This is the routing button to allow the DateView to be\n        faxed, emailed, beamed or printed.\n\n                        About View\nThis is a floating slip that gives information about who I am and where\nyou can contact me.\n\n                        Prefs View\nThe preferences view is accessed from the status bar \"i\" button.\nCurrently the following preferences can be set:\n\nToDo's:     Allows/disallows the display of ToDo information, (default = true).\nPriority:   Allows/disallows the display of ToDo priority, (default = true).\nDurations:  Allows/disallows the display of event durations, (default = false).\nViewFont:   Selects the font to be used by event information, (default = Espy).\n    Size:   Selects the font size for event information, (default = 10pt)\nBoldFont:   Selects the font to be used by dates and tags, (default = Espy Bold).\n    Size:   Selects the font size for event information, (default = 10pt)\nAuxButton:  Allows/disallows the auxiliary button to be placed on the\n            backdrop application.\n\nMiscellaneous:\n--------------\nDateView support view rotation and should run on any Newton / eMate 2.x\nsystem.\n\nComments and Bug Reports:\n--------------------------\nPlease send any bug reports, suggestions or comments to:\n\n     Shane D. Hill (Aeronautical Engineer, Hons, University of Sydney)\n     PO Box 4331,\n     Melbourne, Victoria 3001, AUSTRALIA.\n\n     Email:  Shane.Hill@dsto.defence.gov.au\n     FAX:    +61 3 9626 7072\n     Voice:  +61 3 9626 7454",
+   "chars": 4170
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "DATEVIE1.PKG",
+   "size": 18680,
+   "role": "package",
+   "download": "added/applications/database/DateView1.0/DATEVIE1.PKG",
+   "added": true
+  },
+  {
+   "file": "README.TXT",
+   "size": 4172,
+   "role": "document",
+   "kind": "text",
+   "download": "added/applications/database/DateView1.0/README.TXT",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

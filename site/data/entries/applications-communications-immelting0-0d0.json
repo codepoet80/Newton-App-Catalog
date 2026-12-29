@@ -1,0 +1,30 @@
+{
+ "id": "applications-communications-immelting0-0d0",
+ "docs": [
+  {
+   "file": "PROJECT.TXT",
+   "kind": "text",
+   "text": "constant false := nil;\nconstant spaceStr := \" \";\nconstant newlineStr := \"\\n\";\n\nconstant printOn := true;\nconstant notifyOn := true;\n\n\nDefConst('kExtrasName,\"I'm Melting\");\nDefConst('kSignature,\"FlaSheridn\");\nDefConst('kSignatureFlash,\"FlaSheridn\");\n\n\tDefConst('kAppString,kExtrasName & $: & kSignature);\n\tDefConst('kPackageName,kAppString);\n\tDefConst('kAppSymbol,Intern(kPackageName));\n\nconstant kVersNumbStr := \"0.0d0\";\ndefconst( 'kCompileTime, time());\nwrite(newlineStr & kExtrasName  && kVersNumbStr && dateNTime(kCompileTime) );\nwrite(newlineStr);\nDefConst('kAppStrFla,        //kExtrasName && kVersNumbStr);\nif debugOn then kExtrasName && kVersNumbStr && dateNTime(kCompileTime) else kExtrasName && kVersNumbStr);\n\n\ndefconst('kMyNotifyInternal , func(mess )\nbegin\n      GetRoot():Notify(kNotifyQAlert,\n         ensureInternal(kAppStrFla),\n         ensureInternal(mess) );\nend);\n\n\nRemoveScript := func(partFrame)\nBEGIN\nprint (\"Oh no, I'm Melting\");\naddDeferredAction(func() playSoundSync(ROM_crumple) , []);\nEND;",
+   "chars": 1016
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "IMMELT.PKG",
+   "size": 4764,
+   "role": "package",
+   "download": "added/applications/communications/ImMelting0.0d0/IMMELT.PKG",
+   "added": true
+  },
+  {
+   "file": "PROJECT.TXT",
+   "size": 1028,
+   "role": "document",
+   "kind": "text",
+   "download": "added/applications/communications/ImMelting0.0d0/PROJECT.TXT",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

@@ -1,0 +1,144 @@
+{
+ "id": "development-tools-morerouting",
+ "docs": [
+  {
+   "file": "DOCUMENT.TXT",
+   "kind": "text",
+   "text": "// Copyright (c) 1996-1997 Jeremy Wyld. All rights reserved.\n/* For best viewing pleasure set the font to: Courier 10pt with 3 space tabs\n\n\n\tProject Overview\n\n\t\tThis auto part adds items to the routing menu.  It overrides a method in root that may cease\n\t\tto exist someday, thus possibly killing this hack.  Don't blame me!  Playing with undocumented\n\t\t\"features\" isn't for the light-hearted.  Extra items can be added, or those I provide may be\n\t\tyanked.  Read on to figure how to do it yourself.\n\n\t\tFor question or comments, send mail to: wyld@newton.apple.com\n\n\n\t \tFiles\n\n\t\t\t\tGraphics.f\t\t\t\tLoads graphics used in the routing frames.\n\n\t\t\t\tMiscFunctions.f\t\tContains the definition for general functions used in the\n\t\t\t\t\t\t\t\t\t\t\trest of the files.\n\n\t\t\t\tRouteFrames.f\t\t\tDefines the route frames to be added to the routing menu.\n\n\t\t\t\tGetRouteScripts.f\t\tDefinition for the \"new\" :GetRouteScripts().\n\n\t\t\t\tInstallScript.f\t\tInstallScript() definition for this auto part.\n\n\t\t\t\tRemoveScript.f\t\t\tRemoveScript() definition for this auto part.\n\n\n\t\tAdding More\n\n\t\t\tIn order to add more items to the routing menu, I've supplied a few compile time functions.\n\t\t\tThese include AddRouteFrame(), AddRouteItem(), AddOpenItem(), and AddSeparator().  Place\n\t\t\tthe calls to these functions in RouteFrames.f (this keeps them all together in one place).\n\n\n\t\t\tAddRouteFrame()\n\n\t\t\t\tThis function takes one argument, the actual frame to be added to the routing menu.  For\n\t\t\t\tdocumentation on routing frames, see \"NPG - Comm\" page 2-49 and page 2-50.\n\n\n\t\t\tAddRouteItem()\n\n\t\t\t\tThis function takes three arguments: title, icon, and routescript, respectively.  This\n\t\t\t\tfunction then makes a routing frame with these arguments and calls AddRouteFrame() with\n\t\t\t\tthis new frame.  The routing frame it creates looks as such:\n\n\t\t\t\t\t\t{\n\t\t\t\t\t\t\ttitle:\t\t\ttitle,\t\t\t// Name to show up in the menu.\n\t\t\t\t\t\t\ticon:\t\t\t\ticon,\t\t\t\t// As that returned by GetPICTAsBits()\n\n\t\t\t\t\t\t\trouteScript:\troutescript\t\t// Function to be called.\n\t\t\t\t\t\t}\n\n\n\t\t\tAddOpenItem()\n\n\t\t\t\tThis function takes three arguments, the title, the icon and the symbol of the item to\n\t\t\t\topen in root (e.g. 'iobox).  It builds a frame similar to the one above but with a\n\t\t\t\tmethod that opens the root item.\n\n\n\t\t\tAddSeparator()\n\n\t\t\t\tThis function takes no arguments and adds a pick separator (dotted line) to the menu.\n*/",
+   "chars": 2338
+  },
+  {
+   "file": "GETROUTE.TXT",
+   "kind": "text",
+   "text": "// Copyright (c) 1996-1997 Jeremy Wyld. All rights reserved.\n/* For best viewing pleasure set the font to: Courier 10pt with 3 space tabs */\n\n\nDefConst('kAdditionalRouteFrames, _AllRouteFrames);\t\t// DO NOT TOUCH!\n\nGetRouteScripts := func(a) begin\n\n\tlocal b := Perform(self, 'oldRoute, [a]);\t\t\t\t\t// Do the old routing stuff.\n\n\tif NOT IsArray(b) then\n\t\tb:='[];\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t// There was no routing so create it.\n\n\tb := Clone(b);\t\t\t\t\t\t\t\t\t\t\t\t\t\t// Get it ready to add more to it.\n\n\tArrayMunger(b, Length(b), 0, kAdditionalRouteFrames, 0, NIL);\t// Add the extra items.\n\n\tb;\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t// Return the \"fixed up\" routing array.\nend;\t\t// end func GetRouteScripts()\n\nDefConst('kGetRouteScriptsFunc, GetRouteScripts);",
+   "chars": 712
+  },
+  {
+   "file": "GRAPHICS.TXT",
+   "kind": "text",
+   "text": "// Copyright (c) 1996-1997 Jeremy Wyld. All rights reserved.\n/* For best viewing pleasure set the font to: Courier 10pt with 3 space tabs */\n\n\nOpenResFile(\"More Routing.rsrc\");\t\t\t\t\t\t\t\t// \\\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t//  \\\nDefConst('kIcon, GetPictAsBits(\"RoutePutAway\", TRUE));\t//   \\__ Grab the icons for the routing\nDefConst('kIconStyles, GetPictAsBits(\"RecInk\", TRUE));\t//   /   items.\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t//  /\nCloseResFile();\t\t\t\t\t\t\t\t\t\t\t\t\t\t// /",
+   "chars": 438
+  },
+  {
+   "file": "INSTALLS.TXT",
+   "kind": "text",
+   "text": "// Copyright (c) 1996-1997 Jeremy Wyld. All rights reserved.\n/* For best viewing pleasure set the font to: Courier 10pt with 3 space tabs */\n\n\nInstallScript \t:= func(partFrame, removeFrame) begin\n\n\tGetRoot().(EnsureInternal('oldRoute)) := GetRoot().GetRouteScripts;\n\n\tGetRoot().(EnsureInternal('GetRouteScripts)) := kGetRouteScriptsFunc;\n\nend;",
+   "chars": 343
+  },
+  {
+   "file": "MISCFUNC.TXT",
+   "kind": "text",
+   "text": "// Copyright (c) 1996-1997 Jeremy Wyld. All rights reserved.\n/* For best viewing pleasure set the font to: Courier 10pt with 3 space tabs */\n\n\nvars.KnownGlobalFunctions.DeclareGlobalFn := 2;\n\nDefConst('kOpenThingFunc, func(what) begin\n\n\tlocal r := GetRoot();\t\t\t\t\t\t\t\t\t\t// Grab root for reference.\n\n\tif NOT Visible(r.(what)) then\n\t\tr.(what):Open();\t\t\t\t\t\t\t\t\t\t\t// Open if not open.\n\n\telse\n\t\tr.(what):MoveBehind(NIL);\t\t\t\t\t\t\t\t// Bring to foreground if open.\n\n\tNIL;\nend);\t\t// end kOpenThingFunc()\n\n\n_AllRouteFrames := [];\n\nDefGlobalFn('AddRouteFrame, func(routeFrame) begin\n\n\tAddArraySlot(_AllRouteFrames, routeFrame);\n\nend);\nDeclareGlobalFn('AddRouteFrame, 1);\n\nDefGlobalFn('AddRouteItem, func(title, icon, method) begin\n\n\tAddRouteFrame({\n\t\ttitle:\ttitle,\n\t\ticon:\t\ticon,\n\t\trouteScript:\tmethod});\n\nend);\nDeclareGlobalFn('AddRouteItem, 3);\n\nDefGlobalFn('AddOpenItem, func(title, icon, symbol) begin\n\n\tAddRouteItem(title, icon, func(x,y) call kOpenThingFunc with (symbol));\n\nend);\nDeclareGlobalFn('AddOpenItem, 3);\n\nDefGlobalFn('AddSeparator, func() begin\n\n\tAddArraySlot(_AllRouteFrames, 'pickseparator);\n\nend);\nDeclareGlobalFn('AddSeparator, 0);",
+   "chars": 1136
+  },
+  {
+   "file": "MOREROU2.TXT",
+   "kind": "text",
+   "text": "Copyright ) 1996-1997 Jeremy Wyld. All rights reserved.\n\n\nMore Routing\n\nThis auto part adds items to all routing menus.  It overrides a method in root that may cease to exist someday, thus possibly killing this hack.  Don't blame me!  Playing with undocumented \"features\" isn't for the light-hearted.  Extra items can be added, or those I provide may be yanked.  Read on to find out how to do it yourself.\n\n\nInstalling\n\nUse NPI or NBU to install this extension onto your Newton device.  This extension will only work on Newton devices with Newton OS 2.0 (or greater).  The package will take around 1K of user store space.\n\n\nUsing More Routing\n\nTap on any routing/action button and a slightly modified popup will appear.  Notice the added quick jumps to \"IOBox\" and \"Styles.\"  Others may be added with close to no effort.\n\n\nRolling Your Own\n\nIncluded Files\n\nGraphics.f\n\tLoads graphics used in the routing frames.\n\nMiscFunctions.f\n\tContains the definition for general functions used in the rest of the files.\n\nRouteFrames.f\n\tDefines the route frames to be added to the routing menu.\n\nGetRouteScripts.f\n\tDefinition for the \"new\" :GetRouteScripts().\n\nInstallScript.f\n\tInstallScript() definition for this auto part.\n\nRemoveScript.f\n\tRemoveScript() definition for this auto part.\n\n\nAdding More\n\nIn order to add more items to the routing menu, I've supplied a few compile time functions.  These include AddRouteFrame(), AddRouteItem(), AddOpenItem(), and AddSeparator().  Place the calls to these functions in the file RouteFrames.f (this keeps them all together in one place).\n\n\nAddRouteFrame(routeFrame)\nThis function takes one argument, the actual frame to be added to the routing menu.  For documentation on routing frames, see the \"Routing Interface\" chapter in NPG.\n\nAddRouteItem(title, icon, routeScript)\nThis function then makes a routing frame from these arguments and calls AddRouteFrame() with this new frame.  The routing frame it creates looks as such:\n\n{\n\ttitle\ttitle,\t\t\t\t\t\t// Name to show up in the menu.\n\ticon:\ticon,\t\t\t\t\t\t\t// As that returned by\n\t\t\t\t\t\t\t\t\t\t\t// GetPICTAsBits()\n\trouteScript:\trouteScript\t\t// Function to be called.\n}\n\nAddOpenItem(title, icon, sym)\nThis function takes three arguments, the title, the icon and the symbol of the item to open in root (e.g. 'iobox).  It builds a frame similar to the one above but with a method that opens the root item.\n\nAddSeparator()\nThis function takes no arguments and adds a pick separator (dotted line) to the menu.\n\n\nVersion History\n\nv1.5\tFirst public release.  Added all the documentation.  Got rid of the NTK compiler warnings.\n\nv1.0    Personal version.\n\n\nAny Ideas Or Requests?\n\nSend email to me, Jeremy Wyld, for any requests or ideas.\njeremy-wyld@postmaster.net",
+   "chars": 2728
+  },
+  {
+   "file": "REMOVESC.TXT",
+   "kind": "text",
+   "text": "// Copyright (c) 1996-1997 Jeremy Wyld. All rights reserved.\n/* For best viewing pleasure set the font to: Courier 10pt with 3 space tabs */\n\n\nRemoveScript\t:= func(removeFrame) begin\n\n\tGetRoot().GetRouteScripts := GetRoot().oldRoute;\n\n\tRemoveSlot(GetRoot(), 'oldRoute);\n\nend;",
+   "chars": 275
+  },
+  {
+   "file": "ROUTEFRA.TXT",
+   "kind": "text",
+   "text": "// Copyright (c) 1996-1997 Jeremy Wyld. All rights reserved.\n/* For best viewing pleasure set the font to: Courier 10pt with 3 space tabs */\n\n\nAddOpenItem(\"IOBox\", kIcon, 'iobox);\n\nAddOpenItem(\"Styles\", kIconStyles, 'stylepalette);",
+   "chars": 231
+  },
+  {
+   "file": "MOREROU1.PDF",
+   "kind": "pdf",
+   "text": "",
+   "download": "added/development/tools/MoreRouting/MOREROU1.PDF",
+   "chars": 2723,
+   "preview": "Copyright © 1996-1997 Jeremy Wyld. All rights reserved.\n\nMore Routing\nThis auto part adds items to all routing menus. It overrides a method in root that may cease to exist\nsomeday, thus possibly killing this hack. Don't blame me! Playing with undocumented “features”\nisn’t for the light-hearted. Extra items can be added, or those I provide may be yanked. Read on\nto find out how to do it yourself.\nInstalling\nUse NPI or NBU to install this extension onto your Newton device. This extension will only\nwork on Newton devices with Newton OS 2.0 (or greater). The package will take around 1K of\nuser sto"
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "DOCUMENT.TXT",
+   "size": 2430,
+   "role": "document",
+   "kind": "text",
+   "download": "added/development/tools/MoreRouting/DOCUMENT.TXT",
+   "added": true
+  },
+  {
+   "file": "GETROUTE.TXT",
+   "size": 718,
+   "role": "document",
+   "kind": "text",
+   "download": "added/development/tools/MoreRouting/GETROUTE.TXT",
+   "added": true
+  },
+  {
+   "file": "GRAPHICS.TXT",
+   "size": 439,
+   "role": "document",
+   "kind": "text",
+   "download": "added/development/tools/MoreRouting/GRAPHICS.TXT",
+   "added": true
+  },
+  {
+   "file": "INSTALLS.TXT",
+   "size": 345,
+   "role": "document",
+   "kind": "text",
+   "download": "added/development/tools/MoreRouting/INSTALLS.TXT",
+   "added": true
+  },
+  {
+   "file": "MISCFUNC.TXT",
+   "size": 1146,
+   "role": "document",
+   "kind": "text",
+   "download": "added/development/tools/MoreRouting/MISCFUNC.TXT",
+   "added": true
+  },
+  {
+   "file": "MOREROU1.PDF",
+   "size": 6021,
+   "download": "added/development/tools/MoreRouting/MOREROU1.PDF",
+   "role": "document",
+   "kind": "pdf",
+   "added": true
+  },
+  {
+   "file": "MOREROU1.PKG",
+   "size": 2796,
+   "role": "package",
+   "download": "added/development/tools/MoreRouting/MOREROU1.PKG",
+   "added": true
+  },
+  {
+   "file": "MOREROU2.TXT",
+   "size": 2729,
+   "role": "document",
+   "kind": "text",
+   "download": "added/development/tools/MoreRouting/MOREROU2.TXT",
+   "added": true
+  },
+  {
+   "file": "REMOVESC.TXT",
+   "size": 277,
+   "role": "document",
+   "kind": "text",
+   "download": "added/development/tools/MoreRouting/REMOVESC.TXT",
+   "added": true
+  },
+  {
+   "file": "ROUTEFRA.TXT",
+   "size": 232,
+   "role": "document",
+   "kind": "text",
+   "download": "added/development/tools/MoreRouting/ROUTEFRA.TXT",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

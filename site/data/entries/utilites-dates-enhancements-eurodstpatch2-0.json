@@ -1,0 +1,30 @@
+{
+ "id": "utilites-dates-enhancements-eurodstpatch2-0",
+ "docs": [
+  {
+   "file": "DSTPATCH.TXT",
+   "kind": "text",
+   "text": "EuroDSTPatch-ReadMe\n\nUntil last year, european daylight saving time stopped on the last\nsunday in september. This year this was changed, it now stops on\nthe last sunday in october.\n\nThis little program patches the dst stop month accordingly. Launch\nEuroDSTPatch and press the 'Change' button. That's all! You can view\nthe change in the Time Zone application.\n\n===================================================================\nVersion 2.0: The first version worked, but caused a problem in the\nTime Zone application: in the popup-list with the different\ndaylight saving times, the European dst was displayed twice and the\nNorth American dst disappeared. As a workaround, this version\nclones all dst entries.\nWith the new version, you can remove the patch. The 'Change' button\nchanges to 'Remove' after you have made the patch.\nIf you have already used the the first version, remove the patch\nand then redo it by tapping 'Change'.\n===================================================================\n\nNote: EuroDSTPatch only runs under NOS 2.0!\n\nAfterwards you can delete the program from your Newton, the patch\nwill remain even after a reset.\n\n* For technically interested people: Normally, the soups which contain\n* the Time Zone informations are not accessible with a soup editor.\n* The patch creates a soup named \"DaylightSavings\", you can access this\n* soup with any soup editor. If you ever want to undo the patch, remove\n* the entire soup. CAUTION: All modifications to other dst entries will\n* be removed too!\n\nCopyright 1996 by\nFritz Wuethrich\nPappelweg 1\nCH-3600 Thun / Switzerland.\n\nEuroDSTPatch is free.\n\nIf you find this program useful, send me a mail at:\nfwuethrich@edk.unibe.ch\n\nEuroDSTPatch was created with Newt 3.2, copyright by Steve Weyer.",
+   "chars": 1758
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "DSTPATCH.TXT",
+   "size": 1759,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/dates_enhancements/EuroDSTPatch2.0/DSTPATCH.TXT",
+   "added": true
+  },
+  {
+   "file": "EUROD.PKG",
+   "size": 7568,
+   "role": "package",
+   "download": "added/utilites/dates_enhancements/EuroDSTPatch2.0/EUROD.PKG",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

@@ -1,0 +1,30 @@
+{
+ "id": "development-tools-rpmdemo1",
+ "docs": [
+  {
+   "file": "RPMDEMO1.TXT",
+   "kind": "text",
+   "text": "README for Newton program \"RPMDemo1\"       Robert P. Munafo, 1993 August 29\n\nRPMDemo1 is a sample Newton program posted in source form as an example for\naspiring Newton programmers.  It demonstrates techniques for the following:\n\n- Show two floaters (protoFloatNGo views)\n- Each floater allows the user to input text by writing in a protoInputLine\n  field inside the floater.\n+ Each floater can be dragged by starting at any point in the floater that is\n  not inside the protoInputLine.\n* When dragged, the floater moves to the front and the other objects on the\n  screen are redrawn properly.\n- When information in either floater is changed, the main view updates its\n  display.  Specifically, the text entered in the first floater is repeated N\n  times, where N is determined by a number entered in the second floater.\n- Input fields use two undocumented font styles (tsCondense and tsShadow).\n\nItem \"+\" was non-trivial.  The typical approach (using a viewClickScript in the\nfloater's template to do the dragging) doesn't work because it ends up catching\nclicks that come from the protoInputLine; this causes the protoInputLine to\ndrag and to not accept written input.\n\nThe solution to that was to use the protoStaticText field, a sibling of the\nprotoInputLine, to catch clicks and pass a Drag message to its parent.\n\nThe proper redrawing (item \"*\") was by far the most non-intuitive.  Simply\ncreating two protoFloatNGo views and allowing them to be dragged doesn't work\n-- whichever view is in front gets drawn properly all the time, but the other\nfloater doesn't get drawn properly if it is partly covered by the first\nfloater and is then dragged.\n\nThe solution for this is to bring the floater to the front before dragging.\nThis is accomplished by the following:\n\n  theFloater:Hide();\n  theFloater:Show();\n  theFloater:Dirty();\n  RefreshViews();\n\nThe last two lines can be left out if you have defined a viewEffect for your\nfloater.  To illustrate the difference between a viewEffect and the\nDirty()/RefreshViews() method, the two floaters are done in two different\nways. The text floater (\"Say what?\") uses viewEffect, and the number\nfloater (\"How many times?\") uses Dirty()/RefreshViews().  You will probably\nnotice that the \"Say what?\" floater responds faster.\n\nUseful things to note:\n\n- The word and count are remembered when you close and re-open the application\n(but not across reboots) because the application's view frame stays in memory.\nHowever, all child views are deleted -- so it does not remember the positions\nof the floaters.\n\n- The function which generates the text by repeating the word N times uses a\nlog(N) algorithm for speed.  The method used is to start with a single\noccurrance of the word, then to repeatedly double and add one if the next bit\nin the count is set.  It's kind of analagous to the \"Russian peasant\"\nmultiplication method.  (If I had used a simple \"for i:=1 to count do\" loop it\nwould have been *much* slower when the count is in the hundreds or thousands.)\n\n- I have tried the undocumented \"condensed\" font style with different sizes,\nand it doesn't seem to work.  It works with 14, though, probably because 14\nis available as a \"bitmap font\" in the Newton.  This is probably why the\ncondensed style is not documented.",
+   "chars": 3263
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "RPMDE.PKG",
+   "size": 8688,
+   "role": "package",
+   "download": "added/development/tools/RPMDemo1/RPMDE.PKG",
+   "added": true
+  },
+  {
+   "file": "RPMDEMO1.TXT",
+   "size": 3266,
+   "role": "document",
+   "kind": "text",
+   "download": "added/development/tools/RPMDemo1/RPMDEMO1.TXT",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

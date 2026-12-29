@@ -1,0 +1,37 @@
+{
+ "id": "utilites-shortcuts-ope2",
+ "docs": [
+  {
+   "file": "README.TXT",
+   "kind": "text",
+   "text": "This is a new version of Ope, a floating launcher window for the Newton.  Version 2 adds the ability to specify built-ins to be included in the popup menu and to specify applications to be excluded.\n\nThis functionality is accomplished in two parts.  Part one is a replacement for the original Ope application.  Like the original it is a small floating window with a button that pops up a menu of applications from which the selected application can be launched.  In itself, the only visible differences from the original are:\n  1.  The \"Connections\", \"Styles\" and \"Time Zones\" built-ins appear on the menu;\n  2.  The \"Ope\" application itself does not; and\n  3.  The menu is now arranged in alphabetical order.\n\nThe second package \"Ope Prefs\" is used to modify which built-ins appear on the menu and to add other applications to exclude.   Ope Prefs does not need to reside permanently on the Newton, it is needed only when you want to change these preferences.\n\nFor other information on Ope, please consult the text below (which is the original reaedme).\n\nBoth programs are copyrighted by me, Stephen Millman (StephenM35@aol.com), but may be freely distributed and used.\n\n---------------------------------------------------------\n\n\nOpe creates a floating button which pops up a list of the application packages.  Selecting one opens it.  This is generally much faster than the Extras drawer.\n\nOpe does not show the built-in apps (the first two rows of the extras draws) [It now shows the ones you choose].  Nor does it show books.\n\nOpe creates its list when opened.  If you add or remove an application, Ope will not know.  You have to close Ope and reopen it to have it notice the change.\n\nOpe is copyright by me (Stephen Millman, 1994) but is freely distributable.  Comments would be appreciated.   Send on AOL to StephenM35 (which is StephenM35@AOL.com for outsiders).",
+   "chars": 1871
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "OPE2.PKG",
+   "size": 5448,
+   "role": "package",
+   "download": "added/utilites/shortcuts/Ope2/OPE2.PKG",
+   "added": true
+  },
+  {
+   "file": "OPEPREF.PKG",
+   "size": 10792,
+   "role": "package",
+   "download": "added/utilites/shortcuts/Ope2/OPEPREF.PKG",
+   "added": true
+  },
+  {
+   "file": "README.TXT",
+   "size": 1874,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/shortcuts/Ope2/README.TXT",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

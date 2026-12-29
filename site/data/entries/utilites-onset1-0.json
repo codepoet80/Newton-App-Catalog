@@ -1,0 +1,79 @@
+{
+ "id": "utilites-onset1-0",
+ "docs": [
+  {
+   "file": "README.TXT",
+   "kind": "text",
+   "text": "OnSet 1.0 README - Friday, April 22, 1994\n\nAll files in this distribution are Copyright )1994 by Robert Stone and Graviton, All Rights Reserved.  For more details, see the accompanying copyright statement and license agreement.\n\n\nNewtonMail: Graviton\n\nInternet:\n   Graviton@online.apple.com\n   stone@phoenix.cs.uga.edu (most direct)\n\nSnail:\n\t Graviton\n\t PO Box 829\n\t Athens, GA 30603-0829\n\nThis software is provided as \"limited freeware.\"   Please read the file \"Legal Stuff\" before using this software.\n\n\nOnSet will allow you to change your \"power-on screen\" picture.  You can change it to a number of preset ROM/system bitmaps or bitmaps that are stored in a special soup.  A few such custom pictures have been included with the OnSet archive.\n\nInstall OnSet just like you would any other package.\n\nAfter downloading the package, just open your prefs roll and select \"Power-On Screen\" from the overview list.  Clicking on the icon will get you there too.  Select your picture with the arrows and click on the set button.  Whamo!  Your newton will now power-on with the picture you selected.\n\nTo try out the PICT packages, first install OnSet.  Then download one or more of the packages in the Sample PICTs folder to your newton.  (These packages will store their contents in a special soup and then remove themselves.)  Open the OnSet roll item and flip through the pictures that you just downloaded.  Notice how the pictures that you downloaded can be deleted with OnSet's delete button.  (Any pictures that show no delete button can't be deleted because they are part of the ROM or system software.)  Because these pictures are stored in a soup in the internal store, they can also be deleted with soup utilities like StewPot and such.\n\nIf you have NTK you can make your own \"PICT packages\" with the source included in the \"Picture Downloader\" folder.  Make sure to change the PICTSym constant in the Project Data file!\n\nNote that the REBOOT screen will NOT show this picture.  This screen is defined at a lower level than the power-on screen; a level that Apple currently doesn't want to let us developers mess with.  As a result I can't do anything about the reboot screen right now.\n\nHave fun!",
+   "chars": 2200
+  },
+  {
+   "file": "LEGAL.TXT",
+   "kind": "text",
+   "text": "Legal Stuff\n----------\n\nThis file contains the following sections:\n\n% Copyright Statement\n% License Agreement\n% Disclaimer\n\n\nCopyright Statement\n\nThis statement applies to the bundle of files of which this file is a part, to be refered to from here on as the \"distribution archive\" or \"this software.\"\n\nThis software, excepting those parts specifically indicated otherwise, is Copyright )1994 by Graviton.  Graviton reserves the sole right to license the usage and distribution of this software, the sole right to restrict such licenses in any way, and all other rights granted under U.S. and international copyright law.\n\n\nLicense Agreement:\nThe Graviton \"Freeware\" License Agreement\n\nGraviton, to be refered to from here on as \"the issuing party,\" hereby issues this license to all members of the general public, to be refered to from here on as the receivers, receiving party, or receiving parties.  The receiving party for this license includes all human beings on planet Earth.  Individual members of the receiving party are not excluded from being individually issued seperate licenses granting additional usage privleges.  For purposes of this agreement, \"usage\" includes \"distribution\" unless otherwise noted.\n\nThis license constitutes a statement of agreement.  Usage of this software, in part or in whole, by a member of the receiving party indicates the acceptance of this agreement by the individual member in question, to be refered to from here on as the receiver.  Acceptance of this license agreement binds the receiver by the terms of this agreement.\n\nThe receiver is bound by the following terms:\n\n%  The receiver may use this software for non-commercial purposes only.  This permits the usage and or application of the contents of this distribution archive in the course of non-profit personal activities.  Any use of this software during an activity which is undertaken in whole or in part for the purpose of generating monetary profit or material gain is strictly prohibited under this license.  Those who wish to use this software for such undertakings must obtain a seperate license from Graviton in order to do so within the law.\n\n% Members of the receiving party may distribute this software to any other member(s) of the receiving party under the following conditions.  1) Nothing may be charged for the act of distributing this software.  Costs of media, postage, and/or data transmission related to the distribution of this software may be exacted by the distributor, but not in excess of what is charged to the distributor by the parties who provide such goods and services, and then only if the charges are within standard cost limits for such goods/services.  \"Service charges,\" handling fees, or any charges that cover something other than data transmission, postage, or media, or which otherwise allow the distributing party to profit monetarily/materially from the act of distributing this software, may not be requested or exacted.  2) This distribution archive may only be distributed as a whole.  Individual contents of the distribution archive may not be distributed seperately.  Furthermore, the distribution archive my not be redistributed if it is modified in any way.  3) Graviton reserves the right to specify other restrictions on distribution at any time.\n\n% This license may be changed or revoked at any time by the issuing party.\n\n% Other licenses issued to specific members of the receiving party by Graviton may superceed any or all parts of ths license.\n\n% The receiver may not make any claims against Graviton per the accompanying disclaimer.  Read the disclaimer below for more information.\n\n\nDisclaimer\n\nThis distribution archive is provided AS IS without warranty in regards to suitability for a particular purpose or anything else.\n\nAs usual, neither Graviton nor any of its constituants (including the authors) may be held responsible or liable for any damage or unwanted problems associated with the use of this material.  Use at your own risk.  In addition, Graviton can not be held responsible for any bad decisions you make in your life, or anything else that you'd rather blame on someone else.  Sorry about that, but we'd rather not be scape-llamas.",
+   "chars": 4211
+  },
+  {
+   "file": "SPECIAL.TXT",
+   "kind": "text",
+   "text": "Special Offer!\n\nWant your company's logo made into a PICT package for use with OnSet?  Give us a ring at (706) 549-7620 or send electronic mail to graviton@online.apple.com for more information.  One flat fee will cover your commercial usage license and the production of your logo package.",
+   "chars": 290
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "LEGAL.TXT",
+   "size": 4213,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/OnSet1.0/LEGAL.TXT",
+   "added": true
+  },
+  {
+   "file": "ONSET10.PKG",
+   "size": 16064,
+   "role": "package",
+   "download": "added/utilites/OnSet1.0/ONSET10.PKG",
+   "added": true
+  },
+  {
+   "file": "README.TXT",
+   "size": 2202,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/OnSet1.0/README.TXT",
+   "added": true
+  },
+  {
+   "file": "SPECIAL.TXT",
+   "size": 290,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/OnSet1.0/SPECIAL.TXT",
+   "added": true
+  },
+  {
+   "file": "SAMPLE/GRAVITON.PKG",
+   "size": 11412,
+   "role": "package",
+   "download": "added/utilites/OnSet1.0/SAMPLE/GRAVITON.PKG",
+   "added": true
+  },
+  {
+   "file": "SAMPLE/PARENTAL.PKG",
+   "size": 11412,
+   "role": "package",
+   "download": "added/utilites/OnSet1.0/SAMPLE/PARENTAL.PKG",
+   "added": true
+  },
+  {
+   "file": "SAMPLE/STUPIDGU.PKG",
+   "size": 11412,
+   "role": "package",
+   "download": "added/utilites/OnSet1.0/SAMPLE/STUPIDGU.PKG",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

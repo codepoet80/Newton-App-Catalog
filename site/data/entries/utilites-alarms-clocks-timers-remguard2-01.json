@@ -1,0 +1,30 @@
+{
+ "id": "utilites-alarms-clocks-timers-remguard2-01",
+ "docs": [
+  {
+   "file": "README.TXT",
+   "kind": "text",
+   "text": "-ReadMe file for RemGuard 2.01 package.  May 10, 1995\n\n===================================================================\nRemGuard software package (c) 1993-1995 Stephen H. Dohrmann.  All\nrights reserved.  RemGuard version 2.01 is shareware.\n===================================================================\n\nHello,\n\nRemGuard is a Newton MessagePad utility that helps prevent missed\nappointment reminders posted by the MessagePad Dates application.  This new version (2.01) improves on the original (1.0) in many ways.  For a list of new features, see RImprovements in version 2.01S below.\n\n**Background\n\nIf a Dates reminder comes due, the MessagePad will turn itself on,\nif necessary, and display the reminder in a small window.  If you\nare not there to see it, however, and the MessagePad turns itself\noff, you will miss the reminder.  RemGuard fixes this and includes a number of features to make using the Dates application with alarms more useful.\n\n**Installation\n\nInstall the package as described in the Apple documentation.  If you are upgrading from RemGuard version 1.0, remove it before installing version 2.0g\n\n**Operation\n\nRemGuard 2.01 is an Rauto partSQ no icon appears in Extras when you install it.  It is there and working, however, from the moment you install it.\n\nWhen a Dates reminder comes due, a window that looks similar to the original notification window (wavy border) will pop up.  There are several controls on this window:\n\nRSnoozeS checkbox - displays controls to set a snooze for this reminder.  The snooze duration can be set anywhere from 1 minute to 999 days.  Enter a number on the text line and select a unit (minutes, hours, days).\n\nClose box - dismisses the reminder.  If the snooze box is checked, dismisses the reminder for the snooze duration, then redisplays it.  If the snooze checkbox is unchecked, simply dismisses the reminder.\n\nRHideS button - hides the notification window and displays a small button in the upper left corner of the screen.  None of the reminders is dismissed by hiding the window.  Click on the flashing button to show the reminder window again.\n\nR?S button - shows information about RemGuard including how to register your copy with Digital Press.\n\nIf more that one reminder has come due (displayed in upper right corner of reminder window), you can use the MessagePadUs up and down arrows to scroll from reminder to reminder.\n\nRemember to check the Preferences roll for RemGuard options to customize the way RemGuard works.\n\n**Notes\n\n-  If the volume control in the Extras drawer is set to Roff,S RemGuard will not beep, regardless of its own volume setting in preferences.  If you enter a meeting, for example, and want to make sure your MessagePad doesnUt beep, just set the Extras drawer volume to zero.\n\n-  RemGuard uses the same alarm sound as set in Prefs->Sound.\n\n-  You may install RemGuard to internal memory or to a memory card.  DonUt remove the card when a reminder is being displayed in the main window.  If you remove the card when RemGuard is Rhidden,S reinsert the card before tapping on the flashing button to show the reminder window again.\n\n**Improvements in version 2.0\n\n- No need to turn RemGuard on and off.  If it is installed, it is on.\n- No icon required in Extras drawer.\n- Acts as if it's part of the built-in software (no separate window).\n- Keeps track of any number of reminders (limited only by memory).\n- Individual reminders may be acknowledged.\n- Individual reminders may be set to snooze for a specified time.\n- Number and volume of reminder beeps may be set as preference.\n- Main window may be hidden and reminders dealt with later.\n- Actual meeting time, as well as alarm time, is displayed.\n- May be conveniently installed on memory card.\n\n**Improvements in version 2.01\n- Works with English and German version MessagePads.\n- Fixes a bug associated with default snooze units.\n- Allow zero beeps to be specified for alarm or snooze preference.\n\n==================================================================\nRegistration:\n\nRemGuard 2.01 is shareware.  An unregistered copy will work for 21 days.  If you like RemGuard, register by sending US$10 to:\n\n\tDigital Press\n\t2373 NW 185th #181\n\tHillsboro, OR  97124\n\nInclude your:\n\t1. Email address if you have one.\n\t2. Mailing address.\n\t3. Your name exactly as it appears in Prefs->Personal->Name.\n==================================================================\n\nPlease send comments and questions to the address shown above or by email to:\n\n\tshd@aol.com\n\nThank you for your interest in RemGuard!\n\nSteve Dohrmann\n\n\nApple is a registered trademark of Apple Computer, Inc.\nNewton and MessagePad are trademarks of Apple Computer, Inc.",
+   "chars": 4687
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "README.TXT",
+   "size": 4716,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/alarms-clocks-timers/Remguard2.01/README.TXT",
+   "added": true
+  },
+  {
+   "file": "REMGUARD.PKG",
+   "size": 43744,
+   "role": "package",
+   "download": "added/utilites/alarms-clocks-timers/Remguard2.01/REMGUARD.PKG",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

@@ -1,0 +1,44 @@
+{
+ "id": "utilites-button",
+ "docs": [
+  {
+   "file": "README.TXT",
+   "kind": "text",
+   "text": "TheButton v0.9b1 README - Thu Feb 12, 1994  - 12:50 AM\nAll files in this distribution are Copyright )1994 Robert Stone and Graviton, All Rights Reserved\n\nInternet: stone@phoenix.cs.uga.edu\n\nSnail:\n\tRobert Stone\n\tGraviton\n\tPO Box 829\n\tAthens, GA 30603-0829\n\n\nPlease contact me if you have any bug reports, comments, etc.\n\nTheButton is a program that gives you complete life-or-death control over your newton's little world.  Ok, so all it does is reboot the newton, but it accomplishes this in a new and unique way.  Not only do you get a nice little icon of a \"failsafe\" cover, but clicking on the icon reveals a big friendly-looking button that \"nukes\" the screen and reboots when pressed.  Oh yea, just in case you carelessly leave the failsafe cover open don't worry; it will close by itself about 6 seconds after it was opened.\n\nThis program falls into the category of \"cute, but not extremely useful, by-products of my learning process.\"  Feel free to send comments or offers to improve on my artwork.\n\nFuture plans:\n\n% Add an item to the preferences roll.  Why?  You'll see....  But not if it takes up too much of the \"frames\" heap.\n\n% Make a \"fat\" version for those who aren't worried about using a bigger chunk of ram.  This would mean the addition of sounds and possibly a better \"nuke\" animation than the standard \"poof\" cloud.  (Want to donate some artwork?  Send me mail....)\n\n\nStandard Legal Stuff:\n\nThese files are freely distributable.  Anyone can use this code for non-commercial purposes, and may distribute it if nothing is charged for the distribution excepting cost of media and postage.\nThis includes all parts of this distribution including, but not limited to, the source and executable code.  Anyone who wishes to make use of this distribution in some other capacity must obtain special license from Graviton (which can be contacted at one of the above addresses.)\n\nAs usual, neither Graviton nor any of its constituants (including myself) may be held responsible or liable for any damage or unwanted problems associated with the use of this material.  Use at your own risk.  In addition, Graviton can not be held responsible for any bad decisions you make in your life, or anything else that you'd rather blame on someone else.  Sorry about that, but we'd rather not be scape-llamas.",
+   "chars": 2308
+  },
+  {
+   "file": "WARNING.TXT",
+   "kind": "text",
+   "text": "Standard Beta Warning:  This package is a beta version.  While I have tested it a good bit on my own system you could still encounter problems.  Hopefully if you have this program then you intend to help me find and fix any problems that might still exist.  Please mail me at (Internet) stone@phoenix.cs.uga.edu if you have any comments at all.",
+   "chars": 344
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "BUTTON.PKG",
+   "size": 10480,
+   "role": "package",
+   "download": "added/utilites/Button/BUTTON.PKG",
+   "added": true
+  },
+  {
+   "file": "README.TXT",
+   "size": 2310,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/Button/README.TXT",
+   "added": true
+  },
+  {
+   "file": "WARNING.TXT",
+   "size": 344,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/Button/WARNING.TXT",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

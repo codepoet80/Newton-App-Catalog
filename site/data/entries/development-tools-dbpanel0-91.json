@@ -1,0 +1,30 @@
+{
+ "id": "development-tools-dbpanel0-91",
+ "docs": [
+  {
+   "file": "README.TXT",
+   "kind": "text",
+   "text": "DBPanel 0.91\n\nThis app is copyright ) 1993 Matthew Dixon Cowles and his licensors. All rights\nreserved. It is free. Please use it if you like it and use ideas and code from it\nin your own apps, but if it is distributed substantially complete, only a nominal\ndownload or duplication fee may be charged.\n\nDifferences from version 0.9: Changed PD button to cycle through -1 and 0 in\naddition to 1, 2, and 3.\n\nAs usual, this app appears to work for me. That does not mean that it is\nbug-free. Use it at your own risk. No warranties are expressed, implied, or even\nhinted at.\n\nDBPanel allows the user to set the trace, breakOnThrows, and printDepth debug\nglobals without having to type into the inspector window.\n\nThe simplest thing to do is to run DBPanel and then run the app under test. As\nlong as that app isn't based on a floating view, the floater should remain\naccessible. The floater can be moved by dragging so as to avoid obscuring the\ninteresting parts of the app underneath.\n\nI wrote DBPanel after seeing a similar app (by The Object Partnership? I confess\nthat I can't recall the name exactly) that saved one from having to find a pause\nin the inspector output in which to type \"trace:=NIL\", which I often mis-type\nanyway. I took the idea a little farther, adding the breakOnThrows and printDepth\nglobals and a viewIdleScript that keeps the checkboxes in sync if you do change\nthe values by typing in the inspector window. The checkbox Trace sets and\nindicates the whether trace is set to NIL or 'functions, the BoT checkbox sets\nand indicates whether breakOnThrows is set to NIL or TRUE, and the PD button\ncycles the printDepth global through -1, 0, 1, 2, 3 and back to -1.\n\nAs usual, please send comments, bug reports, expressions of praise, and lucrative\njob offers to AppleLink address MONDO (MONDO@applelink.apple.com) or NewtonMail\naddress MattC (MattC@online.apple.com).",
+   "chars": 1885
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "DEBUGP.PKG",
+   "size": 6572,
+   "role": "package",
+   "download": "added/development/tools/DbPanel0.91/DEBUGP.PKG",
+   "added": true
+  },
+  {
+   "file": "README.TXT",
+   "size": 1886,
+   "role": "document",
+   "kind": "text",
+   "download": "added/development/tools/DbPanel0.91/README.TXT",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

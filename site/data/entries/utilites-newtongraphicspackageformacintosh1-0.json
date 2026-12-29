@@ -1,0 +1,60 @@
+{
+ "id": "utilites-newtongraphicspackageformacintosh1-0",
+ "docs": [
+  {
+   "file": "README.TXT",
+   "kind": "text",
+   "text": "NGP Mac / NGPXfer\n\nNGP Mac is an object-based drawing program for the Macintosh. It allows users to quickly create rough sketches as well as diagrams through the use of a standard set of tools. These basic drawing tools include: boxes, lines and circles.\n\nNGPXfer is a simple drawing transfer program for NGP. Users can transfer their drawings from Newton NGP to the NGP Mac. These drawings can then be edited on the desktop and saved.\n\nTo get started quickly:\n\nLaunch NGP Mac. The vertical palette allows you to select a drawing tool (e.g., Line, Circle, or Box), while the horizontal palette configures how the tools will look (e.g., line thickness, fill pattern, and line pattern). Use the Selector tool to select drawn objects (draw a box around the objects while the Selector tool is active). When an object is selected, you can move, cut, copy or clear it.\n\nSome tips for troubleshooting:\n\nProblem:  When I transfer a drawing to the desktop, it seems to be missing the last object I drew on Newton.\nAnswer:  This normally happens when NGP is left open on Newton. Make sure that NGP is closed before transferring pictures.\n\nProblem:  When I transferred a drawing to NGP Mac, some of the objects I had drawn were distorted or didnUt show up.\nAnswer:  If you used a specific tool in your drawing, that isnUt currently installed, Newton wonUt be able to translate the object and it wonUt show up. To fix this reinstall the appropriate tools. If the tool is installed and it still not visible or appears distorted (on the Macintosh), then it is a problem with the tool. When a drawing is transferred, each tool is responsible for breaking itUs objects up into primitives (lines, circles and boxes). In some cases it is not possible for a tool to create a good representation (e.g., the text tools - the text wonUt transfer). In these cases, the original programmer will make a best effort.\n\nProblem:  Something has gone wrong and my Macintosh has locked-up.\nAnswer:  Under rare circumstances, an error can occur while transferring a picture to Mac NGP. When this happens, it is recommended that you reset your Macintosh. Though there are other methods for correcting this problem, they may not always work very well.\n\nProblem:  I try to launch a package on Newton, but a message appears saying RThe serial port is already in use.S\nAnswer:  Another program is running that uses the serial port. Check to see if NGPXfer or another connection program is running and close it.\n\nProblem:  I want to use the drawing tools on my Newton with NGP Mac.\nAnswer:  Unfortunately, there is no direct way to import a Newton tool package to the Macintosh.\n\nProblem:  I transferred a grouped object to NGP Mac, but it doesnUt remain grouped on the Macintosh.\nAnswer:  When complex objects are transferred to the desktop, they are broken down into primitive shapes. Unfortunately, NGP Mac doesnUt support grouping and all primitive shapes (lines, circles and boxes) are treated as individual objects.\n\nIncluded files:\n\nREADME.TXT\t\t      Text file you are reading now.\nNGP Mac 1.0       Macintosh NGP program.\nNGPXF10E.PKG\t\t    Installable NGP transfer program (English).\nNGP Mac Help.pdf\t\tDocumentation for NGP Mac and NGPXfer in Adobe Acrobat format.\n\nFor more information, please consult the NGP World-Wide Web page at:\n\nhttp://www.eecs.wsu.edu/~schlimme/newton/ngp.shtml\npowerPen@eecs.wsu.edu\n\n25 October 1996",
+   "chars": 3395
+  },
+  {
+   "file": "COMMENT.TXT",
+   "kind": "text",
+   "text": "Newton Graphics Package for Macintosh 1.0 - Object Drawing Program for Macintosh.\nWant to move your Newton pictures to your Mac? With NGP, you can draw pictures on your Newton. With the NGP transfer utility you can move those pictures to your Mac, and with NGP Mac you can edit and print them! It's free! It's fully 1.x compatible and 2.0 savvy. Get your Newton Pictures on your Mac.",
+   "chars": 383
+  },
+  {
+   "file": "HELP.PDF",
+   "kind": "pdf",
+   "text": "",
+   "download": "added/utilites/NewtonGraphicsPackageForMacintosh1.0/HELP.PDF",
+   "chars": 8589,
+   "preview": "NGP for Macintosh V1.00\nUser manual\n\nIntroduction:\nNewton Graphics Package (NGP) is an object oriented drawing program for\nNewton. NGP for Macintosh was created to enhance the NGP for Newton. Using NGP\nfor Macintosh, you can connect to your Newton to transfer NGP pictures to and from\nyour desktop. This allows you to easily store and exchange individual pictures you\nhave created. NGP for Macintosh can also be used to create entirely new pictures or\njust edit old ones. These pictures are fully compatible with NGP for Newton.\nCredits:\nPowerPen Software:\nBill Sanborn - Project manager / Marketing\n"
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "COMMENT.TXT",
+   "size": 383,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/NewtonGraphicsPackageForMacintosh1.0/COMMENT.TXT",
+   "added": true
+  },
+  {
+   "file": "HELP.PDF",
+   "size": 30736,
+   "download": "added/utilites/NewtonGraphicsPackageForMacintosh1.0/HELP.PDF",
+   "role": "document",
+   "kind": "pdf",
+   "added": true
+  },
+  {
+   "file": "NGPXF.PKG",
+   "size": 28912,
+   "role": "package",
+   "download": "added/utilites/NewtonGraphicsPackageForMacintosh1.0/NGPXF.PKG",
+   "added": true
+  },
+  {
+   "file": "README.TXT",
+   "size": 3399,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/NewtonGraphicsPackageForMacintosh1.0/README.TXT",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

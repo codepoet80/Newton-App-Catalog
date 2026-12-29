@@ -1,0 +1,65 @@
+{
+ "id": "applications-medical-medsuitedemo",
+ "docs": [
+  {
+   "file": "READ_ME.TXT",
+   "kind": "text",
+   "text": "INTRO\nmedSuite(TM) is a suite of medical applications designed for the\nApple Newton OS and busy physicians. Consider the free availability\nof these applications as my small contribution to medicine, better\npatient care, and an effort to increase the use of PDAs in medicine.\nAlthough there is no shareware or any other kind of fee required, I\nstill would be very much interested in your comments, bug reports,\nand especially how you are using these applications (or why you are\nnot using them!). I would like to maintain a database of users so I\ncan notify each of you when there are changes (i.e. update to the 2.0\nOS) or bug fixes, so I would ask you to send me the information about\nyourself as described at the end of this document.\n\nBy the way, you may notice that there is no documentation here (and\nthere won't be for this version), but most experienced Newton users\nwill not have very much trouble finding their way around with any\nmedSuite(TM) package. After transferring the packages to your\nNewton, you should first start the medUtility application and go to\nPrefs to set up your picklists for all of the applications. If you want\nto play around with the apps first, go to Files and press the\n\"Generate Demo Files\" button and wait about 5 minutes. If you had\nenough room on your Newton for 40 calls, 40 regular patients, and\n100 obstetric patients, you're ready to try out the packages. When\nand if you want to remove all medSuite(TM) files on your Newton\ndevice you can go to \"Files\" and press the \"Remove ALL \"medSuite\"\nFiles\" button.\n\n\nDESCRIPTION\nmedSuite(TM) is a suite of Newton MessagePad applications and\nutilities designed for the conscientious, practicing physician and\npractice groups. Use of these applications on a regular basis will\nhelp physicians make better decisions, give informed medical\nadvice, and at the same time, limit liability and risk.\n\nThe core medSuite(TM) package consists of two full-featured\napplications, onCalls(TM) and ptsDA(TM). onCalls(TM) is an\napplication which allows the \"on call\" physician to document\ntelephone contacts whether from patients, hospitals, nursing homes,\netc. while away from the office. The next day, these time-stamped\ncall records can be reviewed, dictated from, or printed, to provide\nthorough, legible documentation of all out-of-office encounters.\n\nThis patient-specific information is especially useful when the on-\ncall physician is dealing with an unfamiliar patient whose pertinent\nclinical history may not be available or elicitable. In addition, all of\nthe patient information stored in ptsDA(TM) can be accessed simply\nfrom within onCalls(TM).\n\nMalpractice risk managers everywhere stress that all patient\ncontacts should be legibly documented, especially when away from\nthe office, and medSuite(TM) makes this added task almost\neffortless.\n\nInformation from both of these core applications can also be\ntransferred to desktop systems using the Newton Connection Kit\n(Mac or Windows) where the data can be viewed in different ways or\nexported to other practice management software packages.\n\n\nFor those physicians who also provide care to obstetric patients, the\npower of medSuite(TM) can be extended by using the medSuite(TM)\nObstetric Package. The Obstetric Package includes three more\nNewton packages that are complementary to the core medSuite(TM)\napplications. These packages include obDA(TM), obCalc(TM), and STD\n93.\n\nobDA(TM), like ptsDA(TM), is a database which focuses on\ninformation important to physicians who manage the care of\nobstetric patients. Physicians from an entire practice group can pool\ninformation about their obstetric patients into obDA(TM). Once that\nis done, the on-call physicians will have crucial information about\nevery obstetric patient in the practice at their fingertips. Again, the\nobstetric information residing in obDA(TM) is accessible from\nwithin onCalls(TM).\n\nobCalc(TM) is a digital replacement for the common, round, plastic,\ngestational age calculator used by everyone who takes care of\npregnant patients. But in addition to providing readable and exact\ngestational ages and EDCs, physicians can enter ultrasound\nparameters like BPD or FL to calculate gestational ages quickly in L\n& D or in the ED.\n\nSTD 93 is a Newton book which contains the entire text of the CDC's\nTreatment of Sexually Transmitted Diseases Guidelines. This typical\nNewton book is indexed exactly like the original text so that\nclinicians can quickly locate answers to their clinical questions\nabout STDs.\n\nmedSuite(TM) applications also fully support the following Newton\nOS features: Find, Printing, Faxing, Beaming, and Newton\nConnectivity (with NCK).\n\n\nREGISTRATION\nAs mentioned earlier, I would like to maintain a registry of\nhealthcare workers using these applications. Please send the\nfollowing information to me at any of the addresses below.\n\nName\nHealthcare Institution\nAddress\nEmail Address\nNewton Model & OS\nComments\n\n\nSEND TO:\n\nAmerica Online:\tDrMiller\n\nInternet:\t\tdonald_miller@qm.yale.edu\n\t\t\tDrMiller@aol.com\n\nUS Postal Address:D. W. Miller, Jr., M.D.\n\t\t\t703 Ridge Road\n\t\t\tOrange, CT 06477-1719",
+   "chars": 5105
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "MEDUTIL.PKG",
+   "size": 61016,
+   "role": "package",
+   "download": "added/applications/medical/MedsuiteDemo/MEDUTIL.PKG",
+   "added": true
+  },
+  {
+   "file": "OBCALC.PKG",
+   "size": 23080,
+   "role": "package",
+   "download": "added/applications/medical/MedsuiteDemo/OBCALC.PKG",
+   "added": true
+  },
+  {
+   "file": "OBDA.PKG",
+   "size": 89664,
+   "role": "package",
+   "download": "added/applications/medical/MedsuiteDemo/OBDA.PKG",
+   "added": true
+  },
+  {
+   "file": "ONCALLS.PKG",
+   "size": 101136,
+   "role": "package",
+   "download": "added/applications/medical/MedsuiteDemo/ONCALLS.PKG",
+   "added": true
+  },
+  {
+   "file": "PTSDA.PKG",
+   "size": 76588,
+   "role": "package",
+   "download": "added/applications/medical/MedsuiteDemo/PTSDA.PKG",
+   "added": true
+  },
+  {
+   "file": "READ_ME.TXT",
+   "size": 5177,
+   "role": "document",
+   "kind": "text",
+   "download": "added/applications/medical/MedsuiteDemo/READ_ME.TXT",
+   "added": true
+  },
+  {
+   "file": "STD93.PKG",
+   "size": 680664,
+   "role": "package",
+   "download": "added/applications/medical/MedsuiteDemo/STD93.PKG",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

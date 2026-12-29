@@ -1,6 +1,13 @@
 {
  "id": "games-wordgrid",
- "docs": [],
+ "docs": [
+  {
+   "file": "2.0f1/WGREADME.TXT",
+   "kind": "text",
+   "text": "WordGrid 2.0f1 notes.\nIt should run on all versions of the Newton MessagePad. It requires approximately 100K of free storage space for the application itself. It also adds a small amount of preference information to your internal memory so you should allow for it to use a few kBytes for that.\n\nHOW TO PLAY WORDGRID\nWordGrid is a game to find words contained in a puzzle grid. To find a word, draw a single line on the grid connecting the letters that make up the word.  The line does not have to be straight (it can zig-zag and cross) but must be made in a single stroke; you cannot lift the pen until you have connected all the letters.\n\nThere are two sets of puzzles. \"Directed search\" puzzles, prompt you to find a word and \"Free search\", where you have to find all of the words contained in a grid on your own.\n\nThe free search game is a much more interesting version of the game but can be difficult for WordGrid beginners. Directed search (the default game) gives you words to find in a grid and you find them by drawing a line over those letters in the grid. The user can change to free search at anytime by selecting free search on the preferences screen. To display the preferences screen choose \"Prefs\" from the \"i\" (information) button along the bottom of the screen. You can also get more help on playing and using WordGrid by selecting \"Help\" from the information button.\n\nWordgrid only comes with 16 puzzles, 8 free search and 8 directed search. Most of these are pretty easy (especially directed search), but the last few puzzles should be fairly challenging. More puzzles can obtained from SRL Data and can be downloaded onto your Newton in the same way as other application packages.\n\nPlease send any WordGrid queries, feedback, or requests for more puzzles to Ted Ling at SRL Data.\n\nAddress: SRL Data,\n\t\t\t\t\t\t\t1 Perren Street,\n\t\t\t\t\t\t\t London, NW5 3ED,\n\t\t\t\t\t\t\t United Kingdom.\n\nemail: ted@bilpin.co.uk\n\nWordGrid )Ted Ling 1995, SRL Data 1995.",
+   "chars": 1959
+  }
+ ],
  "images": [],
  "files": [
   {
@@ -8,6 +15,21 @@
    "size": 204628,
    "role": "package",
    "download": "added/games/WordGrid/WordGrid.pkg",
+   "added": true
+  },
+  {
+   "file": "2.0f1/WGREADME.TXT",
+   "size": 1967,
+   "role": "document",
+   "kind": "text",
+   "download": "added/games/WordGrid/2.0f1/WGREADME.TXT",
+   "added": true
+  },
+  {
+   "file": "2.0f1/WORDGRID.PKG",
+   "size": 149592,
+   "role": "package",
+   "download": "added/games/WordGrid/2.0f1/WORDGRID.PKG",
    "added": true
   }
  ],

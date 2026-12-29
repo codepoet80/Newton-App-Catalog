@@ -1,0 +1,86 @@
+{
+ "id": "applications-database-todolist2-1fat",
+ "docs": [
+  {
+   "file": "EXAMPLEA/INTERNET/READMEBO.TXT",
+   "kind": "text",
+   "text": "This script will take any file dropped on it and create a new ToDo List Document that contains an item for each anchor (URL) in the given file.  If you have Internet Config installed, then you'll be able to Control-click on any of these items to go to the given web page.\n\nFor instance, you can create a ToDo List document with all of your Netscape bookmarks by simply dragging and dropping the file \"System Folder:Preferences:Netscape D:Bookmarks.html\" onto the applet \"Bookmark Extractor\".\n\nYou can make a list of all of the anchors in any web page, by saving the source for the page (\"Document Source\" under the \"View\" menu in Netscape) and then dropping the resulting file.\n\nYou can go through the anchors in the ToDo List document and check off each one after you've visited that page.",
+   "chars": 790
+  },
+  {
+   "file": "USING.TXT",
+   "kind": "text",
+   "text": "Using ToDo List (version 2.0)\n==========================\n\nToDo List is a \"To-Do\" list manager that supports multiple documents that may contain text and audio reminders.  Drag and drop lets you move items between lists and from other programs.  Speech Manager and AppleEvent support combine to read items to you.\n\nTo set a document's properties select \"Document Settings...\" from the Edit menu. If you have questions, select \"Show Balloons\" or \"ToDo List Guide\" from the Help (\"?\") menu.\n\nThere are six ways to create a new to do: select \"Insert New Item...\" from the Item menu, select \"Record New Memo...\" from the Sound menu, double-click a date,  place text using drag and drop,  select \"Paste\" or by double-click below the last item.\n\nJ\n\n\nJ\n\n\nIf you have Internet Config installed, you can control-click on an Internet URL.\n\nTo Syncronize with you Newton PDA, first install the ToDo List Sync package and then start the process by choosing the \"Syncronize Newton...\" command under the Edit menu (after the Import/Export...\" menuitem.)\n\n) 1996 LandWare, Inc.  All rights reserved.",
+   "chars": 1083
+  },
+  {
+   "file": "EXAMPLEA/SCRIPTIN.TXT",
+   "kind": "text",
+   "text": "ToDo List 2.0 AppleScript Support\n\nToDo List 2.0 offers extensive AppleScript support. Chapter 6 of the online documentation provides complete details.",
+   "chars": 151
+  },
+  {
+   "file": "EXAMPLEA/INTERNET/BOOKMARK.TXT",
+   "kind": "text",
+   "text": "on open fileNameAlias\n\t-- Read in the contents of the HTML file\n\tset fileAccesObj to (open for access fileNameAlias)\n\tset fileContentsText to read fileAccesObj\n\tclose access fileAccesObj\n\n\t-- open a new ToDo List document to put the anchors in\n\ttell application \"ToDo List\"\n\t\t-- Create a new document to put the items into\n\t\tset docNum to make new document\n\n\t\t-- Get the name and use it instead since the number could\n\t\t-- change if the user makes or opens another document in ToDo List\n\t\t-- while we're running\n\t\t--set docName to the name of document docNum\n\n\t\t-- Set some of the document settings to values more appropriate\n\t\t-- to a list of bookmarks\n\t\tset the show calendar of document docNum to false\n\t\tset the use dates of document docNum to false\n\t\tset the clipboard text only of document docNum to true\n\tend tell\n\n\t-- Go through it and look for anchors\n\tset i to offset of \"<A\" in fileContentsText\n\tif i = 0 then set i to the offset of \"<a\" in fileContentsText\n\trepeat while i > 0\n\t\t-- Find the end of the anchor\n\t\tset j to the offset of \"</A>\" in fileContentsText\n\t\tif j = 0 then set j to the offset of \"</a>\" in fileContentsText\n\t\tif j = 0 then exit repeat\n\n\t\t-- Remove the anchor from the contents string\n\t\tset theAnchor to text from character (i + 3) to character (j - 1) of fileContentsText\n\t\tset fileContentsText to text from character (j + 4) to end of fileContentsText\n\n\t\t-- Find the URL in the anchor\n\t\tset k to the offset of \"HREF=\" in theAnchor\n\t\tset theAnchor to text from character (k + 6) to end of theAnchor\n\t\tset m to the offset of \"\\\"\" in theAnchor\n\t\tset theURL to text from character 1 to character (m - 1) of theAnchor\n\n\t\t-- Also find the actual tag, since it's usually more meaningful\n\t\t-- We need to go backward from the end of the anchor and find the \">\" that\n\t\t-- closed the <A\n\t\tset x to the count of characters in theAnchor\n\t\trepeat while character x of theAnchor is not \">\" and x > 0\n\t\t\tset x to x - 1\n\t\tend repeat\n\t\tif (x > 0) then\n\t\t\tset theURL to StripWhitespace(text from character (x + 1) to end of theAnchor) & \" (\" & theURL & \")\"\n\t\tend if\n\n\t\ttell application \"ToDo List\"\n\t\t\t-- Put the item at the end of the list by just picking a very large number\n\t\t\tmake new item at 32000 with properties {description:theURL} within document docNum -- docName\n\t\tend tell\n\n\t\tset i to offset of \"<A\" in fileContentsText\n\t\tif i = 0 then set i to the offset of \"<a\" in fileContentsText\n\tend repeat\n\nend open\n\n\non StripWhitespace(theStr)\n\n\t-- First, remove any carriage returns within the string\n\trepeat with x from 1 to (the count of characters in theStr)\n\t\tif character x of theStr is return then\n\t\t\tset theStr to (text from character 1 to character (x - 1) of theStr) & space & (text from character (x + 1) to end of theStr)\n\t\tend if\n\tend repeat\n\n\t-- Get rid of any leading whitespace\n\tset x to 1\n\trepeat while character x of theStr is space or character x of theStr is return or character x of theStr is tab\n\t\tset x to x + 1\n\tend repeat\n\tif x > 1 then set theStr to text from character x to end of theStr\n\n\t-- Remove any trailing whitespace\n\tset x to the count of characters in theStr\n\trepeat while x > 0 and (character x of theStr is space or character x of theStr is return or character x of theStr is tab)\n\t\tset x to x - 1\n\tend repeat\n\tif (x < the (count of characters in theStr)) then set theStr to text from character 1 to character x of theStr\n\n\t-- And finally, return the stripped string\n\treturn theStr\n\nend StripWhitespace",
+   "chars": 3456
+  },
+  {
+   "file": "EXAMPLEA/SPEAKING/SPEAKING.TXT",
+   "kind": "text",
+   "text": "These two sample scripts show how you can use the   these new events to get ToDo List to read a list of items.  Since AppleScripts can be placed in your Startup Items folder, you can place a script there that will run ToDo List, open some documents and speak today's items.",
+   "chars": 273
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "TODOLIS.PKG",
+   "size": 45460,
+   "role": "package",
+   "download": "added/applications/database/ToDoList2.1FAT/TODOLIS.PKG",
+   "added": true
+  },
+  {
+   "file": "USING.TXT",
+   "size": 1101,
+   "role": "document",
+   "kind": "text",
+   "download": "added/applications/database/ToDoList2.1FAT/USING.TXT",
+   "added": true
+  },
+  {
+   "file": "EXAMPLEA/SCRIPTIN.TXT",
+   "size": 152,
+   "role": "document",
+   "kind": "text",
+   "download": "added/applications/database/ToDoList2.1FAT/EXAMPLEA/SCRIPTIN.TXT",
+   "added": true
+  },
+  {
+   "file": "EXAMPLEA/INTERNET/BOOKMARK.TXT",
+   "size": 3480,
+   "role": "document",
+   "kind": "text",
+   "download": "added/applications/database/ToDoList2.1FAT/EXAMPLEA/INTERNET/BOOKMARK.TXT",
+   "added": true
+  },
+  {
+   "file": "EXAMPLEA/INTERNET/READMEBO.TXT",
+   "size": 793,
+   "role": "document",
+   "kind": "text",
+   "download": "added/applications/database/ToDoList2.1FAT/EXAMPLEA/INTERNET/READMEBO.TXT",
+   "added": true
+  },
+  {
+   "file": "EXAMPLEA/SPEAKING/SPEAKING.TXT",
+   "size": 273,
+   "role": "document",
+   "kind": "text",
+   "download": "added/applications/database/ToDoList2.1FAT/EXAMPLEA/SPEAKING/SPEAKING.TXT",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

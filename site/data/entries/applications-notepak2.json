@@ -14,6 +14,12 @@
    "chars": 1764
   },
   {
+   "file": "1.01/README.TXT",
+   "kind": "text",
+   "text": "Reindex will remove and recreate the data indexes for your NotePak Version 2.0 data soups.  Occasionally, the Newton corrupts an index and you may experience problems.  Usually, the problem manifests itself by not letting you delete a particular item.\n\nIf you are having problems deleting a particular item, try running the Reindex program and see if it helps.  If you continue to have problems, please contact Atomic Software.\n\nIf you run Reindex and you receive an error message, try running the Reindex a second time.  Sometimes twice does the trick!\n\nAnother solution, if you are having problems, is to backup using the Newton Connection Kit (NCK).  Erase the store with which you are having problems (either the internal store or the card).  Then restore the data from the NCK to the Newton.  If you know which item is causing a problem, you might want to remove it in the NCK, then enter it again as a new item.\n\nThanks,\n\nAtomic Software\n----------------\nCompuServe: 74774,1415\nAppleLink: Allan.Marcus\neWorld/NewtonMail: Allan.M\nInterNet: allan@apple.com (no affiliation with Apple Computer, Inc.)\n\nHistory:\n\n1.01 - This release reindexes all the indexes.  I accidentally commented out some code.  oops.",
+   "chars": 1209
+  },
+  {
    "file": "Reindex/Readme.txt",
    "kind": "text",
    "text": "Reindex will remove and recreate the data indexes for your NotePak Version 2.0 data soups.  Occasionally, the Newton corrupts an index and you may experience problems.  Usually, the problem manifests itself by not letting you delete a particular item.\nIf you are having problems deleting a particular item, try running the Reindex program and see if it helps.  If you continue to have problems, please contact Atomic Software.\nIf you run Reindex and you receive an error message, try running the Reindex a second time.  Sometimes twice does the trick!\nAnother solution, if you are having problems, is to backup using the Newton Connection Kit (NCK).  Erase the store with which you are having problems (either the internal store or the card).  Then restore the data from the NCK to the Newton.  If you know which item is causing a problem, you might want to remove it in the NCK, then enter it again as a new item.\nSome people have been having problems staring NotePak.  If this is happening to you, try running Reindex and tap the Reset Startup button.  This will simply tell NotePak to open without any filters.\nThanks,Atomic Software\n\nCompuServe: 74774,1415Apple\nLink: Allan.\nMarcuseWorld/Newton\nMail: Allan.\nM InterNet: allan@apple.com (no affiliation with Apple Computer, Inc.)",
@@ -99,6 +105,21 @@
    "size": 27188,
    "role": "package",
    "download": "unna/applications/NotePak2/Reindex/reindex.pkg"
+  },
+  {
+   "file": "1.01/README.TXT",
+   "size": 1211,
+   "role": "document",
+   "kind": "text",
+   "download": "added/applications/NotePak2/1.01/README.TXT",
+   "added": true
+  },
+  {
+   "file": "1.01/REINDEX.PKG",
+   "size": 15060,
+   "role": "package",
+   "download": "added/applications/NotePak2/1.01/REINDEX.PKG",
+   "added": true
   }
  ],
  "notPackages": []

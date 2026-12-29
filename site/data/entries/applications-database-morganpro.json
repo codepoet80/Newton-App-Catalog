@@ -8,7 +8,19 @@
    "chars": 2780
   },
   {
+   "file": "1.04/README.TXT",
+   "kind": "text",
+   "text": "MORGAN Pro 1.04\n===============\n\n\n----------------------------------------\nAbout\n----------------------------------------\nMORGAN catalogues books, CDs, tapes, records, laserdiscs, magazines, and\ncan be extended by the user track any collection... baseball cards,\ntrains, cars, Barbie dolls.\n\nMORGAN benefits anyone from the amateur enthusiast to the professional\ncollector. MORGAN tracks your collection, the items you still want to\nbuy, and items you have loaned out. MORGAN also benefits DJs by allowing\ncreation of folders of music for different events: weddings, birthdays,\nRotary Club. The Find feature will save the day when your significant\nother asks you to play a song about RloveS I Find RloveS and a list of\nitems with RloveS in the title, notes, or lyrics will appear.\n\n----------------------------------------\nHow To\n----------------------------------------\nInstall MORGAN.pkg and Manual.pkg on your Newton. See MORGAN\nManual for help with using MORGAN.\n\n\n----------------------------------------\nCost & Registering\n----------------------------------------\nShareware $60.00\n\nPlease specify your EMAIL ADDRESS!!!\n\n\t* Pay by check, cash, or international postal money order to the\naddress below\n\n\t* Register on CompuServe GO: SWREG.\n\t\tProgram Title:     MORGAN PRO\n\t\tRegistration ID:   15105\n\t\tFee (US$):         69.00\n\n\t* You can pay with a credit card via e-mail using the Newton program\n\t\"Register\" written by Flash Sheridan or on our secure website at\n<http://order.kagi.com/?HM>\n\n\n----------------------------------------\nContact Information\n----------------------------------------\nHardy Macia\nCatamount Software\nP.O. Box 8276\nEssex VT 05451, USA\n\nemail   : morgan@catamount.com\n\nURL : <http://www.catamount.com>\n\n\n----------------------------------------\nHistory\n----------------------------------------\n1.0.4 - 7/2/97\n\t\tAdded support for educational version\n\n1.0.3 - 6/25/97\n\t\tFilter was not filtering Label, title and media correctly.\n\n1.01 - 5/5/97\n\tseveral minor bugs fixed\n\n1.0 - 4/15/97\n\tfirst released version\n\n----------------------------------------\nStandard Disclaimer\n----------------------------------------\nMORGAN and MORGAN Pro is Copyright ) 1997 by Catamount Software. It may\nbe distributed freely for non-commercial purposes with this README.  All\nrights to this software are reserved by Catamount Software. Catamount\nSoftware assumes no risk in the use of this software.",
+   "chars": 2406
+  },
+  {
    "file": "morgan.adf",
+   "kind": "text",
+   "text": "// Definition of the MORGAN program\n//\n// The ID in Tracks matches one ID in Covers\n// if user imports data the id in tracks must match an id in covers\n//\napplication \"MORGAN:VtHick\" called \"MORGAN\"\n// with options { \"nofolders\" }\n\nsoup \"Tracks:MORGAN:VtHick\" called \"Tracks\" of \"MORGAN:VtHick\"\n\noverview \"Tracks\" called \"MORGAN*Tracks\" of \"Tracks:MORGAN:VtHick\" queries \"_uniqueID\" contains\n\t{\n\tcolumn \"ID\"  width 70 is id\n\tcolumn \"Track\" width 30 is track\n\tcolumn \"Title\" width 70 is title\n\tcolumn \"Artist\" width 70 is artist\n\tcolumn \"Time\" width 30 is time\n\t}\n\nclass \"Track:MORGAN:VtHick\" called \"Track\" of \"Tracks:MORGAN:VtHick\" contains\n\t{\n\tid: integer called \"ID\"\n\ttrack: integer called \"Track\"\n\ttitle: string called \"Title\"\n\tartist: string called \"Artist\"\n\ttime:string called \"Time\"\n//\tsample:sound called \"Sample\"\n\tnotes:note called \"Lyrics&Notes\"\n\t}\n\n\nsoup \"Covers:MORGAN:VtHick\" called \"Covers\" of \"MORGAN:VtHick\"\n\noverview \"Covers\" called \"MORGAN*Covers\" of \"Covers:MORGAN:VtHick\" queries \"_uniqueID\" contains\n\t{\n\tcolumn \"Title\" width 70 is title\n\tcolumn \"Artist\" width 70 is artist\n\tcolumn \"Media\" width 50 is media\n\tcolumn \"Genre\"  width 50 is genre1\n\t}\n\nclass \"Cover:MORGAN:VtHick\" called \"Covers\" of \"Covers:MORGAN:VtHick\" contains\n\t{\n\tid: integer called \"id\"\n\ttitle: string called \"Title\"\n\tartist: string called \"Artist\"\n\tlabel:string called \"Label\"\n\tmedia:string called \"Media\"\n\tcatalog:string called \"Catalog\"\n\tyear:string called \"Year\"\n\tgenre1:string called \"Genre1\"\n\tgenre2:string called \"Genre2\"\n\tlength:string called \"Length\"\n\trating:string called \"Rating\"\n\tproducer:string called \"Producer\"\n\treceived:string called \"Received\"\n\tquality:string called \"Quality\"\n\tpurchasedAt:string called \"Purchased At\"\n\tpurchasedDate:datetime called \"Purchased Date\"\n\tpurchasedPrice:string called \"Purchased Price\"\n\tcurrentPrice:string called \"Current Price\"\n\tinventory:string called \"Inventory\"\n\tloanedTo:string called \"Loaned To\"\n\tloanedDate:string called \"Loaned Date\"\n\tNotes:note called \"Notes\"\n\t}",
+   "chars": 2006
+  },
+  {
+   "file": "1.04/MORGAN.TXT",
    "kind": "text",
    "text": "// Definition of the MORGAN program\n//\n// The ID in Tracks matches one ID in Covers\n// if user imports data the id in tracks must match an id in covers\n//\napplication \"MORGAN:VtHick\" called \"MORGAN\"\n// with options { \"nofolders\" }\n\nsoup \"Tracks:MORGAN:VtHick\" called \"Tracks\" of \"MORGAN:VtHick\"\n\noverview \"Tracks\" called \"MORGAN*Tracks\" of \"Tracks:MORGAN:VtHick\" queries \"_uniqueID\" contains\n\t{\n\tcolumn \"ID\"  width 70 is id\n\tcolumn \"Track\" width 30 is track\n\tcolumn \"Title\" width 70 is title\n\tcolumn \"Artist\" width 70 is artist\n\tcolumn \"Time\" width 30 is time\n\t}\n\nclass \"Track:MORGAN:VtHick\" called \"Track\" of \"Tracks:MORGAN:VtHick\" contains\n\t{\n\tid: integer called \"ID\"\n\ttrack: integer called \"Track\"\n\ttitle: string called \"Title\"\n\tartist: string called \"Artist\"\n\ttime:string called \"Time\"\n//\tsample:sound called \"Sample\"\n\tnotes:note called \"Lyrics&Notes\"\n\t}\n\n\nsoup \"Covers:MORGAN:VtHick\" called \"Covers\" of \"MORGAN:VtHick\"\n\noverview \"Covers\" called \"MORGAN*Covers\" of \"Covers:MORGAN:VtHick\" queries \"_uniqueID\" contains\n\t{\n\tcolumn \"Title\" width 70 is title\n\tcolumn \"Artist\" width 70 is artist\n\tcolumn \"Media\" width 50 is media\n\tcolumn \"Genre\"  width 50 is genre1\n\t}\n\nclass \"Cover:MORGAN:VtHick\" called \"Covers\" of \"Covers:MORGAN:VtHick\" contains\n\t{\n\tid: integer called \"id\"\n\ttitle: string called \"Title\"\n\tartist: string called \"Artist\"\n\tlabel:string called \"Label\"\n\tmedia:string called \"Media\"\n\tcatalog:string called \"Catalog\"\n\tyear:string called \"Year\"\n\tgenre1:string called \"Genre1\"\n\tgenre2:string called \"Genre2\"\n\tlength:string called \"Length\"\n\trating:string called \"Rating\"\n\tproducer:string called \"Producer\"\n\treceived:string called \"Received\"\n\tquality:string called \"Quality\"\n\tpurchasedAt:string called \"Purchased At\"\n\tpurchasedDate:datetime called \"Purchased Date\"\n\tpurchasedPrice:string called \"Purchased Price\"\n\tcurrentPrice:string called \"Current Price\"\n\tinventory:string called \"Inventory\"\n\tloanedTo:string called \"Loaned To\"\n\tloanedDate:string called \"Loaned Date\"\n\tNotes:note called \"Notes\"\n\t}",
    "chars": 2006
@@ -47,6 +59,29 @@
    "size": 40136,
    "role": "package",
    "download": "unna/applications/database/MORGANPro/register.pkg"
+  },
+  {
+   "file": "1.04/MORGAN.TXT",
+   "size": 2008,
+   "role": "document",
+   "kind": "text",
+   "download": "added/applications/database/MORGANPro/1.04/MORGAN.TXT",
+   "added": true
+  },
+  {
+   "file": "1.04/MRGNPRO.PKG",
+   "size": 123652,
+   "role": "package",
+   "download": "added/applications/database/MORGANPro/1.04/MRGNPRO.PKG",
+   "added": true
+  },
+  {
+   "file": "1.04/README.TXT",
+   "size": 2420,
+   "role": "document",
+   "kind": "text",
+   "download": "added/applications/database/MORGANPro/1.04/README.TXT",
+   "added": true
   }
  ],
  "notPackages": []

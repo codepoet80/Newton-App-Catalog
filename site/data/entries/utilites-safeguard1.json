@@ -1,0 +1,30 @@
+{
+ "id": "utilites-safeguard1",
+ "docs": [
+  {
+   "file": "SAFE.TXT",
+   "kind": "text",
+   "text": "Copyright ) 1994 Jeremy Wyld. All rights reserved.\n\nSafe Guard v1\n\nSafe Guard is a utility that allows you to password protect your PCMCIA cards.  In order to use the card, the person inserting the card must enter the password.\n\nIn order to use, tap the Safe Guard icon in the Extras Drawer.  Tap the \"Password\" button and enter your password to use.  Now whenever the card is put into a Newton, a password screen will open asking for the password.  Upon entering the proper password, Safe Guard will open itself if someone placed the card into a Newton.  Safe Guard will not open if there is not a log of bad attempts.  You may tap any of the bad attempts in the log to get more info about the attempt.  To turn off password protection, set the password to nothing just as in the \"Personal\" prefs.  Once you close Safe Guard, you do not have access again to the log.  Otherwords, it is removed when Safe Guard is closed.\n\nUse of Safe Guard is free of charge. Please pass it around.\n\n\nSend comments and bug reports to:\n\nJeremy Wyld\nUSMail:            1004 E. Market, Iowa City, IA 52245\nInterNet:         jeremy-wyld@uiowa.edu\n\nKnown Bugs:\n\n - Safe Guard currently assumes one PCMCIA slot.  This will change.\n\n - Safe Guard does not remove the password on removal of Safe Guard.\n - WORK-AROUND: Tap \"Password\" and set the password to nothing.\n\n - Safe Guard currently does not encrypt the password.  Yes I know...gripe, gruble, etc.  I will change this in a later release.  First, lets get password protection on the cards.\n\n - Safe Guard does not resize the password screen to the bounds of the Newton.  Therefore it assumes the MP or EP screen.  I will change this too.  I am busy now and thought I should get it out now and do the cosmetic things later.\n\n\nVersion History\n\nv1 - first public release\nvX.XX - more things to come...\n\n//Holy whooping llamas Batman!",
+   "chars": 1864
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "SAFE.TXT",
+   "size": 1864,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/SafeGuard1/SAFE.TXT",
+   "added": true
+  },
+  {
+   "file": "SAFEGU.PKG",
+   "size": 21932,
+   "role": "package",
+   "download": "added/utilites/SafeGuard1/SAFEGU.PKG",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

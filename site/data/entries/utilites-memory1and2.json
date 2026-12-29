@@ -1,0 +1,37 @@
+{
+ "id": "utilites-memory1and2",
+ "docs": [
+  {
+   "file": "README.TXT",
+   "kind": "text",
+   "text": "Memory\nby Chris Christensen\ncopyright 1994\n\nThe memory utility provides a way to modify and change the current frames heap memory.\n\nWhen you run memory it will monitor how much frames heap is available every .5 seconds and display this information. It will also keep track of the minimum amount of memory it sees.\n\nThere are two versions of memory. Memory2 will allow you to change how much memory is available. This is intended to help developers test for low memory conditions. You can only load one version of memory at a time.\n\n\nYou can test for low memory conditions in your applications by tapping the down arrow. This will take away an additional 2000 bytes of memory each time you tap it.\nYou can return this memory by tapping the up arrow. Unfortunately you cannot give back memory that you are not using. This would be a neat trick.\nTapping the reset will reset the lowest memory and wil give back all memory.",
+   "chars": 919
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "MEMO.PKG",
+   "size": 5080,
+   "role": "package",
+   "download": "added/utilites/Memory1And2/MEMO.PKG",
+   "added": true
+  },
+  {
+   "file": "MEMORY.PKG",
+   "size": 7192,
+   "role": "package",
+   "download": "added/utilites/Memory1And2/MEMORY.PKG",
+   "added": true
+  },
+  {
+   "file": "README.TXT",
+   "size": 919,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/Memory1And2/README.TXT",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

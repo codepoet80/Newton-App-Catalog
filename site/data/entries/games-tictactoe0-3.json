@@ -1,0 +1,30 @@
+{
+ "id": "games-tictactoe0-3",
+ "docs": [
+  {
+   "file": "README.TXT",
+   "kind": "text",
+   "text": "README.TicTacToe\n----------------\n\nDescription\n-----------\n\nA simple Tic-Tac-Toe program.  I've discovered that young kids really like the Newton,\nbut there isn't much for them to do on it.  This app is just for fun, and uses some\nvisual and sound effects to spice things up.\n\nVersion\n-------\n0.3\n\nScreen Layout\n-------------\n\nThe screen layout of this program from top to bottom and left to right\nhas the following elements:\n\n++ Title:\n-- The name of the application \"TicTacToe\".\n\n++ Play board:\n-- Tap in a square to make a move.\n\n++ \"Erase Board\" button:\n-- A button, which when tapped moves erases the play board with a\nvisual effect.\n\n++ \"Smoke\" radio button:\n-- A button, which when on causes the \"Erase Board\" button to make\nthe play board go \"poof\".\n\n++ \"Trash\" radio button:\n-- A button, which when on causes the \"Erase Board\" button to make\nthe play board be thrown in the trash.\n\n++ \"Human vs. Human\" checkbox\n-- A checkbox which when checked disables the newton from playing,\nallowing two people to play.\n\n++ \"Play Dumb\" checkbox\n-- A checkbox which when checked makes the newton play stupidly,\nallowing the human to win a lot.\n\n++ Info button:\n-- A button, which when tapped will cause some basic info about\n\"TicTacToe\" to be displayed.\n\n++ Close box:\n-- Closes \"TicTacToe\".\n\n\nCaveats:\n--------\n\n* Only tested on Newton MP 100.\n\n* Can't turn off/change sound effects.\n\n* Mostly harmless.\n\nFuture enhancements?\n--------------------\n* Add more sounds.  For example, a cat meowing for a draw (\"cat's game\"),\napplause for win, or something when Newton loses.\n\n* Make app a floater, possibly resizeable, so TicTacToe can be played while\nother things are on screen.\n\n* Make a separate preferences view, and make preferences persistant.\n\n* Use Infra-red link to allow people to play on two newtons.\n\n* Others?\n\nLet me know what you think.  Most votes for new features via email get\npriority.\n\n\nLegal stuff\n-----------\n\nThis program is Copyright ) 1994 by James Thiele. It may be distributed\nfreely as long as the program is unmodified and is accompanied by this\nREADME file.\n\nBecause there are too many lawyers in the world, I add the following\nstatement:\n\nIn using this software, you understand and agree that this software is provided\nRas isS without warranty of any kind.  The author does not make any warranties,\neither expressed or implied, including but not limited to implied warranties of\nmerchantability and fitness for a particular purpose, with respect to this software.\n\nIn no event shall the author be liable for any consequential, incidental, or special\ndamages whatsoever (including without limitation, damages for loss of critical\ndata, loss of profits, interruption of business and the like) arising out of the\nuse or inability to use this software.\n\nCredits\n-------\nApple PIE/Newton Developer Technical Support for examples and articles\non Newton programming.\n\nAuthor\n------\nJames Thiele\n\nYou can let the author know what you think of this program by contacting him\nat:\n\nemail:\njet@eskimo.com\n73537,1460     on Compuserve (checked weekly)\nJamesThiele    on eWorld (checked weekly)\nJET1                 on AOL  (checked weekly)\n\nSnail mail:\n8217 5th Ave NE, #303\nSeattle, WA  98115\n\n(Addresses valid as of 19 December 1994)",
+   "chars": 3246
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "README.TXT",
+   "size": 3247,
+   "role": "document",
+   "kind": "text",
+   "download": "added/games/TicTacToe0.3/README.TXT",
+   "added": true
+  },
+  {
+   "file": "TICTACTO.PKG",
+   "size": 15852,
+   "role": "package",
+   "download": "added/games/TicTacToe0.3/TICTACTO.PKG",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

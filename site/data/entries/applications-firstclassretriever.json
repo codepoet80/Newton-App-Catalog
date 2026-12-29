@@ -1,6 +1,13 @@
 {
  "id": "applications-firstclassretriever",
- "docs": [],
+ "docs": [
+  {
+   "file": "1.11/FCRET.TXT",
+   "kind": "text",
+   "text": "Black Labs, Inc.\n3613 Sunshine Canyon\nBoulder, CO 80302\n\nsales@blacklabs.com\n76702.2076@compuserve.com\n\n303-938-8580 phone\n303-938-8546 fax\n\n\nFirstClass Retriever+ 1.1 Demo Guide\n\nWelcome to FirstClass Retriever+, the Newton client for the FirstClass conferencing and email system.  FirstClass Retriever+ provides access to FirstClass e-mail and conference messages from a Newton MessagePad through a modem or LocalTalk network connection.  All messages can be read and replied to on-line or saved to the Newton to read and replied off-line.\n\nThe demo allows you to connect to a FirstClass server from your MessagePad and browse around. It will give you a good feel for its capabilities and the benefits having very portable email access. Although the demo is very functional, there are several features that have been disabled.\n%The email list in your mailbox can be viewed, but individual messages cannot opened or retrieved.\n%Conference messages can open and read, but cannot be saved to the MessagePad.  Any conference messages that are retrieved are deleted when you disconnect.\n%New messages can be created, but they cannot be sent.\n%Searching, filing and forwarding messages has been disabled.\n\n\nGetting Started\nThis section will help you get the FirstClass Retriever+ demo up and running on your MessagePad quickly. For details on FirstClass Retriever+, read the manual  which is available in digital format from many online services, FirstClass BBSs and Newton related web pages.\n\nRequirements\nFirstClass Retriever+ is compatible with the Original MessagePad, the MessagePad 100, 110 and 120.\n\nFirstClass Retriever+ is compatible with the FirstClass Macintosh server version 2.6 and 2.7 as well as the FirstClass Windows NT server 3.0. On the FirstClass server, the Command Line User Interface (CLUI) must be installed in order for FirstClass Retriever+ to connect. From our experience the majority of corporate FirstClass servers and public FirstClass BBSs have the CLUI installed. Please contact your System Administrator if you are unsure.\n\nInstalling\nThe Newton Connection Kit or other package installer is required to install FirstClass Retriever+. FirstClass Retriever+ occupies 89K of storage space and can be installed either internally or on a PCMCIA memory card.\n\nCreating System Profiles\nSeveral System Profiles can be created with FirstClass Retriever+ allowing you to have separate profiles for different user IDs, FirstClass servers and connection methods.\n\nTo create a System Profile for a FirstClass system, tap on the RSystemS drop down menu and select RAdd New System...S.\nFor Modem Connection\n1. Enter a System Name. The name is for your reference only and does not have to match the actual system name.\n2. Select the Modem radio button.\n3. Enter in the phone number. Include any necessary prefixes.\n4. Enter user ID and password.\n5. Close the System Information window to save the profile.\nFor LocalTalk Connection\n1. Enter a System Name. The name is for your reference only and does not have to match the actual system name.\n2. Select the LocalTalk radio button.\n3. Connect your MessagePad to the LocalTalk network. Tap the Server button. FirstClass Retriever+ will locate available FirstClass systems. Choose the system you want to access by selecting it. If the FirstClass system cannot be found, see below for RServer Configuration for LocalTalk Connection.S\n4. Enter user ID and password.\n5. Close the System Information window to save the profile.\n\nServer Configuration for LocalTalk Connection\nAs mentioned above, the server must have the CLUI installed. In addition, the server must have an ADSP Comm Tool session with a Connection Type of RFirstClassS. This can easily be configured by the System Administrator using FirstClass Tools.\n\nTo configure the ADSP session, quit the server and launch FirstClass Tools. First, view the session by selecting RServer SessionS from the Configure menu. Double click on the Comm Tool session to open it. (If a Comm Tool session does not exist, one will need to be created.) Click on the Configure Tool button. Enter RFirstClassS (no quotes) in the Connection Type field. Click OK and quit FirstClass Tools.\n\n\nConnecting\nWith your MessagePad connected to a modem or LocalTalk network, tap the RConnectS button. The logon sequence is displayed in the status box. Once connected, FirstClass Retriever+ enters your mailbox.\n\nWhat to do if the connection fails.\nFor a modem connection\n1. If FirstClass Retriever+ does not dial, make sure the modem is connected and configured properly. Also make sure the phone line is working properly.\n2. If FirstClass Retriever+ dials but does not connect, check the phone number, user ID and password in the System profile.\n3. If the System profile is correct, check with System Administrator to see if CLUI is installed on the FirstClass server.\nFor a LocalTalk connection\n1. If FirstClass Retriever+ cannot locate the server, open the System Profile and reselect the server. If the server cannot be found, make sure the FirstClass server is configured as described above.\n2. If FirstClass Retriever+ locates the server, but does not connect, check the user ID and password in the System profile.\n\n\nBrowsing with FirstClass Retriever+\n1. When first connected, FirstClass Retriever+ enters your mailbox.  The demo only allows you to view your mail list. With the full version of Retriever+ you could read your mail right now, or retrieve it to your Newton to read off-line.\n2. Tap the home icon to go to the Desktop. Select a conference and tap open. The demo allows you to read conference messages, so select one message and tap open. When you are finished reading the message, close the window. Tap the home icon to return to the Desktop.\n3.  Create a new message by tapping the new button. With the new message window open, address the message by tapping on the To: field. Enter the address manually or tap on the Names button to view names from the Newton Names list. Also, you can import text from a Newton Note by tapping the Notes button.\n\nFor complete details on FirstClass Retriever+, please read the digital manual that is available on many on-line services, SoftArc Online, many FirstClass BBSs and from Black Labs.\n\n\nIf you have any questions or would like to order FirstClass Retriever+, please contact us:\n\nBlack Labs, Inc.\n3613 Sunshine Canyon\nBoulder, CO 80302\n\nsales@blacklabs.com\n76702.2076@compuserve.com\n\n303-938-8580 phone\n303-938-8546 fax\n\nDocument Edition 1.0 9/20/95",
+   "chars": 6497
+  }
+ ],
  "images": [],
  "files": [
   {
@@ -30,6 +37,21 @@
    "file": "fcr.sit/FCR+ 1.13/FC Retriever+ 1.13 readme",
    "size": 12661,
    "role": "other"
+  },
+  {
+   "file": "1.11/FCR111D.PKG",
+   "size": 141416,
+   "role": "package",
+   "download": "added/applications/FirstClassRetriever/1.11/FCR111D.PKG",
+   "added": true
+  },
+  {
+   "file": "1.11/FCRET.TXT",
+   "size": 6503,
+   "role": "document",
+   "kind": "text",
+   "download": "added/applications/FirstClassRetriever/1.11/FCRET.TXT",
+   "added": true
   }
  ],
  "notPackages": []

@@ -1,0 +1,30 @@
+{
+ "id": "applications-database-nottodo0-92",
+ "docs": [
+  {
+   "file": "README.TXT",
+   "kind": "text",
+   "text": "NotToDo 0.92\n(C)1994 Active Paper, Inc., All Rights Reserved\nWritten by Dan Lyons\n\nNotToDo 0.92 is a simple freeware utility that removes ToDo items that are checked off in the To Do List application.  The items are permanently removed from the ToDo soup, although the utility does support Undo, which adds the deleted entries back into the soup.\n\nNotToDo is installed just as any other package, with Apple's Newton Connection Kit or Package Express.  It can be installed on a PCMCIA card.\n\nWhen invoked, the \"Delete checked ToDo items\" button brings up a confirmation box that warns you that clicking on the \"Do it!\" button will delete all your checked-off ToDo items.  Clicking on the \"Forget it\" button in the confirmation box leaves your ToDo list unchanged.  If you go ahead and \"Do it!\", NotToDo reports how many ToDo entries are deleted.  At this point, until you exit NotToDo by clicking on its close box, the entries can be recovered using the Newton \"Undo\" button.\n\n\"Undo\" puts the entries back into the soup they came from, on the store they came from.  Because this information is being saved, a store (such as a RAM card) containing deleted ToDo items SHOULD NOT be removed until you exit NotToDo.\n\nThe author can be reached by e-mail, phone, fax, or U.S. Post (addresses below) for questions about this product, our other PDA products, or any PDA products you may need or want written.\n\nNotToDo 0.92 is freeware, so you can't sell it, but you can charge a nominal fee for connect time or media.  Contact the author if you plan to include it in some sort of shareware/freeware collection.\n\nIn using this software, you understand and agree that this software is provided \"as is\" without warranty of any kind.  The author does not make any warranties, either expressed or implied, with respect to this software. In no event shall the author be liable for any consequential, incidental, or special damages whatsoever (including without limitation, damages for loss of critical data, loss of profits, interruption of business and the like) arising out of the use or inability to use this software.\n\nActive Paper, 3810 Medical Parkway Suite 153, Austin, TX 78756\nVoice: 512-452-9502, Fax: 512-452-9505\nInternet: lyons@bga.com, AppleLink: Active.Paper",
+   "chars": 2258
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "NOTTODO.PKG",
+   "size": 10160,
+   "role": "package",
+   "download": "added/applications/database/NotToDo0.92/NOTTODO.PKG",
+   "added": true
+  },
+  {
+   "file": "README.TXT",
+   "size": 2259,
+   "role": "document",
+   "kind": "text",
+   "download": "added/applications/database/NotToDo0.92/README.TXT",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

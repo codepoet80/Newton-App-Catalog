@@ -6,6 +6,18 @@
    "kind": "text",
    "text": "GCStat\nSmall frames heap display for the Newton MessagePadby yischon liaw <yischon@deepfocus.com>Copyright ©1997, deep focus designs What is GCStat?\nGCStat is a small application that does a garbage collection, then displays the amount of memory free in the frames heap. The display will appear in the center of the screen for 2-3 seconds, then disappear. If you would like the display to disappear sooner, just tap it.\nInstallationInstall GCStat as you would any other Newton software, by downloading it to your device using the Newton Connection Utilities, Newton Backup Utility, Newton Package Installer, or other package installation utility. GCStat will be installed into your extras drawer as an application. Tapping on the GCStat icon will launch it.\nHistory\n97.04.12\tv\n1.02\tFixed bug where tapping on display produced error.\n97.04.12\tv\n1.01\tGrayscale icons added\n97.04.11\tInitial public release of version 1.0Please send me any problems, questions, suggestions, or comments.\nEnjoy!yischon<yischon@deepfocus.com>GCStat is free but all rights are reserved by yischon liaw and deep focus designs. It can also be freely distributed as long as this Read Me file is included unmodified.deep focus designs<http://www.deepfocus.com/><newton@deepfocus.com>Newton, MessagePad, Connection Utilities, Backup Utility, Package Installer, and Apple are registered trademarks of Apple Computer, Inc.\nIn using this software, you understand and agree that this software is provided “as is” without warranty of any kind.  The authors do not make any warranties, either expressed or implied, including but not limited to implied warranties of merchantability and fitness for a particular purpose, with respect to this software.\nIn no event shall the author be liable for any consequential, incidental, or special damages whatsoever (including without limitation, damages for loss of critical data, loss of profits, interruption of business and the like) arising out of the use or inability to use this software.©1997  yischon liaw and deep focus designs. All Rights Reserved.",
    "chars": 2063
+  },
+  {
+   "file": "1.1/COMMENT.TXT",
+   "kind": "text",
+   "text": "GCStat 1.1 - Small frames heap display for the Newton MessagePad. GCStat is a small application that does a garbage collection, then displays the amount of memory free in the frames heap. The display will appear in the center of the screen for 2-3 seconds, then disappear. If you would like the display to disappear sooner, just tap it. Addendum: To clarify the utility of GCStat: The reason for the garbage collection is to get \"a more accurate\" assessment of the frames heap. Doing manual garbage collection is generally not needed, since the system will automatically garbage collect when it \"senses\" the need to do so.",
+   "chars": 622
+  },
+  {
+   "file": "1.1/READ.TXT",
+   "kind": "text",
+   "text": "GCStat\nSmall frames heap display for the Newton MessagePad\nby yischon liaw <yischon@deepfocus.com>\nCopyright )1997, deep focus designs\n\nWhat is GCStat?\n\nGCStat is a small application that does a garbage collection, then displays the amount of memory free in the frames heap. The display will appear in the center of the screen for 2-3 seconds, then disappear. If you would like the display to disappear sooner, just tap it.\n\nAddendum: To clarify the utility of GCStat: The reason for the garbage collection is to get \"a more accurate\" assessment of the frames heap. Doing manual garbage collection is generally not needed, since the system will automatically garbage collect when it \"senses\" the need to do so.\n\nInstallation\n\nInstall GCStat as you would any other Newton software, by downloading it to your device using the Newton Connection Utilities, Newton Backup Utility, Newton Package Installer, or other package installation utility. GCStat will be installed into your extras drawer as an application. Tapping on the GCStat icon will launch it.\n\nHistory\n\n97.05.12 v1.1 Decreased heap usage of GCStat itself to ~1.25k. Also decreased file size with \"more efficient\" program structure.\n97.05.07 Addendum to GCStat Read Me file.\n97.04.12\tv1.02\tFixed bug where tapping on display produced error.\n97.04.12\tv1.01\tGrayscale icons added\n97.04.11\tInitial public release of version 1.0\n\nPlease send me any problems, questions, suggestions, or comments.\n\nEnjoy!\n\nyischon\n<yischon@deepfocus.com>\n\nGCStat is free but all rights are reserved by yischon liaw and deep focus designs. It can also be freely distributed as long as this Read Me file is included unmodified.\n\ndeep focus designs\n<http://www.deepfocus.com/>\n<newton@deepfocus.com>\n\nNewton, MessagePad, Connection Utilities, Backup Utility, Package Installer, and Apple are registered trademarks of Apple Computer, Inc.\n\nIn using this software, you understand and agree that this software is provided Ras isS without warranty of any kind.  The authors do not make any warranties, either expressed or implied, including but not limited to implied warranties of merchantability and fitness for a particular purpose, with respect to this software.\n\nIn no event shall the author be liable for any consequential, incidental, or special damages whatsoever (including without limitation, damages for loss of critical data, loss of profits, interruption of business and the like) arising out of the use or inability to use this software.\n\n)1997  yischon liaw and deep focus designs. All Rights Reserved.",
+   "chars": 2546
   }
  ],
  "images": [],
@@ -22,6 +34,29 @@
    "size": 7500,
    "role": "package",
    "download": "unna/utilites/GCStat1.02/GCStat.pkg"
+  },
+  {
+   "file": "1.1/COMMENT.TXT",
+   "size": 623,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/GCStat1.02/1.1/COMMENT.TXT",
+   "added": true
+  },
+  {
+   "file": "1.1/GCSTA.PKG",
+   "size": 3980,
+   "role": "package",
+   "download": "added/utilites/GCStat1.02/1.1/GCSTA.PKG",
+   "added": true
+  },
+  {
+   "file": "1.1/READ.TXT",
+   "size": 2547,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/GCStat1.02/1.1/READ.TXT",
+   "added": true
   }
  ],
  "notPackages": []

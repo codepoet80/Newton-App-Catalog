@@ -1,0 +1,30 @@
+{
+ "id": "applications-communications-term2-2",
+ "docs": [
+  {
+   "file": "TERM21.TXT",
+   "kind": "text",
+   "text": "Term2.2\n\na simple terminal application for the Newton. Use this as you would a simple terminal emulation, in TTY or TEXT mode.\n\n1200, 2400, 9600, no Handshakes, 8+1 no parity.\n\nThis app uses the Monaco 9pt font, but it will use the system 9pt font if Monaco 9 cannot be found.\n\nStraight TEXT, no ANSI, no VT100 Or NewtonOS 2\n\nJ\n\n\nI have used a protoTextList as the main display area.\nAdvantages\n-easier horizontal scrolling.\n-it seemed like a good idea, at the time.\n\nDisadvantages\n-it slows the processing and display of incoming text.\n\ncls-clears the screen, a good move!\nOtp-accesses various options.\nsend-sends the Outgoing text area.\nCR-sends a return character.\nshow-brings up the Input box, this is used to compose Outgoing text, which is then transfered to the Outgoing Text area before transmission.\n<>-scroll the main window left and right,\n\nJ\n\n\nBelow the main windows is the Outgoing text area, press the Send button to send text in this area to line. Incoming text appears in the Incoming text area near the base of the main display area and is transferred into the main display when a <cr> is received.\n\nJ\n\n\nOne of the options is a silly little keyboard. This keyboard puts charactors dicertly out to line and not via the Outgoing disply area.\n\nClearing the buffer is essental to the smooth runnig of this app. Buffered text can be exported to the Notes application.\n\nJ\n\n\nThe Text input box allows you to write in text and also to save text to a short cut menu. Double tap for a large keyboard.\n\nJ\n\n\nAt the right of the Outgoing area is a picker that can be used to put common text or commands into the O/G area and this picker can be modified  by using the Add and Del pickers in the Text Entry Area.\n\nThis app performs well in some areas and very poorly in others, clear the screen when you can, remember it only uses standard text, escape codes are ignored.\n\nIt will fail to correctly display 9600 bps text if the text comes to the Newton in long bursts, which is what happens when you get a help screen or similar message, 1200 is best, 2400 works most times.\n\nI wanted this app to talk to MPU development kits, at 9600, it failed, as do most of the other Newton Terminals that I have tried, one help screen, 1000 characters in one burst, and they are history.\n\nOriginal code from a Serial Sample, thanks DTS and PIESYSOP.\n\nTerm2 ) 1994 -1995 Paul B Jones\n21 Beaconsfield ave\nMidvale\nWestern Australia.\n(New Address)\n\nPbjones@eworld.com\n\nThis application is Shareware, $10, a naive concept, but thanks to the few who do send anything.\n\nFAQ\nWill this ever work as a VT100 emulation?\nNo.\n\nCan I connect to the Internet?\nYes, if your SP has a UN*x shell then you can access the internet, you may be restricted to email collection.\n\nWill this application be upgraded to Newt 2?\nNot unless someone starts paying their shareware fees so that I can upgrade my Newton tool kit and my MP100!!!",
+   "chars": 2901
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "TERM21.TXT",
+   "size": 3015,
+   "role": "document",
+   "kind": "text",
+   "download": "added/applications/communications/Term2.2/TERM21.TXT",
+   "added": true
+  },
+  {
+   "file": "TERM221.PKG",
+   "size": 47384,
+   "role": "package",
+   "download": "added/applications/communications/Term2.2/TERM221.PKG",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

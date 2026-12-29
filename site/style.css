@@ -85,6 +85,8 @@ p.needs { background: #eef3ea; border: 1px solid #b9cfac; border-radius: 8px; pa
 .tile .matched { font-size: 11px; color: #6b5d2e; margin-top: 2px; }
 .lead { display: flex; gap: 24px; align-items: flex-start; flex-wrap: wrap; margin: 12px 0; }
 .lead .shots { margin: 0; flex: none; }
+.reveal { width: 240px; height: 360px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; font: inherit; color: inherit; background: none; border: 1px dashed var(--line); border-radius: 4px; cursor: pointer; }
+.reveal span { text-decoration: underline; }
 .lead .blurb { flex: 1 1 280px; max-width: 560px; }
 .lead .blurb p:first-child { font-size: 17px; line-height: 1.5; margin-top: 0; }
 /* off-screen tiles skip layout and paint: the whole list stays fast */

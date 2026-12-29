@@ -1,0 +1,51 @@
+{
+ "id": "utilites-editcities",
+ "docs": [
+  {
+   "file": "README.TXT",
+   "kind": "text",
+   "text": "EditCities\n\nThis auto part adds functionality to the 'Time Zones' app, allowing users to edit the locations (Apple are you listening?). Changes persist across resets. It also fixes the UK international code from 010 to 00.\n\nTo install:\n\nLike any other package. No icon will appear in the Extras drawer.\n\nTo use:\n\nTap 'Time Zones'. Tap the new button marked '6' to the left of \"I'm Here\". From here you're on your own - plug & play.\n\nIf you mess everything up, use a suitable soup editor (e.g. StewPot) to remove the EditCities entry from the System soup. You don't need to remove EditCities itself: it will revert to using the built-in locations again.\n\nNotes:\n\nThis package supercedes my ExtraCities, recently reviewed in _protoReality.\n\nOnly countries from the menu are available, thanks to Apple hard-wiring ROM_Countries inside :MungePhone(). I'm working on it.\n\nEditCities is freeware.\n\nComments, bug reports, suggestions gratefully received.\n\nAndrew Pitkin\napitkin@cix.compulink.co.uk",
+   "chars": 990
+  },
+  {
+   "file": "UKCITIE.TXT",
+   "kind": "text",
+   "text": "UKCities\n\nAdds a few UK cities and fixes codes that changed on phONEday (April 1995). Just install, and it will update the system soup entry and then disappear.\n\nSee main readme for other info.",
+   "chars": 193
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "EDITCIT.PKG",
+   "size": 19316,
+   "role": "package",
+   "download": "added/utilites/EditCities/EDITCIT.PKG",
+   "added": true
+  },
+  {
+   "file": "README.TXT",
+   "size": 991,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/EditCities/README.TXT",
+   "added": true
+  },
+  {
+   "file": "UKCITIE.TXT",
+   "size": 193,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/EditCities/UKCITIE.TXT",
+   "added": true
+  },
+  {
+   "file": "UKCITIES.PKG",
+   "size": 6376,
+   "role": "package",
+   "download": "added/utilites/EditCities/UKCITIES.PKG",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

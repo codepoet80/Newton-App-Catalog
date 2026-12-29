@@ -1,0 +1,30 @@
+{
+ "id": "utilites-souper1-1",
+ "docs": [
+  {
+   "file": "SOUPER.TXT",
+   "kind": "text",
+   "text": "Souper Version 1.1   -   Soup Manager of the Newton*\n--------------------------------------------------------------\n\nAs I began to work with, and develop software for the Newton*, I\nwas frustrated by the fact that I couldn't clear out a file (\"Soup\")\neasily.  I had to delete each record (\"Entry\") individually, so I started\nto write an application that would clear out a Soup.\n\nOnce I got started, I began to add other things to my 'wish list' and\nthe package you now have grew out of that list.\n\nWithin the Souper application you have the ability to select the\n\"Store\" on which you want to work and the Soup you wish to operate\non.  You may rename a given Soup, Delete to entire Soup, Clear all\nentries out of a Soup, or get information about a Soup.\n\nThe functions Rename,Remove,Clear, and Duplicate operate as you would expect.\n\nThe Information function returns the number of entries in a Soup, the\ntotal size of all entries within the Soup, and a list of all the indices\nover that Soup.  At present, that is all that is available in this function,\nhowever, I intend to add the ability to create new Indexes,  remove old\nIndexes, or view/edit individual entries within the Soup.\n\nBugs Fixed :\n\n\t1.  Souper was preventing you from seeing the last Soup in a Store.\n       This has been fixed.\n\n\t2.  Souper was returning a count of one object in an empty Soup.\n       This has been fixed.\n\nKnown Bugs:\n\n  1.  If you try to duplicate a soup using the same name and in the\n       same Store, a warning message appears.  This message disappears\n       and doesn't clear all of its self off the display.\n\nNote:\n\nI have included the files for Souper with the application, but they should\nnot be taken as examples of good programming technique.  However, I would\ngreatly appreciate any comments you wish to make, as it will help me\nin my attempts to program follow-on applications.\n\nNow for the standard warning :\n\nThis software is provided with NO warranties expressed or implied.\nI DO NOT warranty this software to be free from errors, and you use\nit at your own risk.\n\nThis software has been released as \"Shareware\", that means that you\nmay make use of the software, and distribute it to any other user.\nHowever, this software may not be used or distributed as part of a\ncommercial program, and I reserve all rights to the \"Souper\" program.\n\nAs it is shareware, if you find this program useful, please send $5.00\nto:        Stephen Rose\n\t          23 Oak Street,\n\t          Whitehorse, Yukon, Canada,\n             Y1A 4A9.\nThis donation would be welcomed by my wife, and be used to pay for\nmy Newton.  In addition, you will receive any new updates to the\nprogram, and may request the source code for it.\n\nIf you have comments, questions, or requests feel free to send them to\nme on Compuserve @ [71036,40], or AOL at Stephen506.\n\nAugust 20, 1993\nStephen Rose,\nSummit Software,\n23 Oak Street,\nWhitehorse, Yukon, Canada,\nY1A 4A9",
+   "chars": 2924
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "SOUP.PKG",
+   "size": 25728,
+   "role": "package",
+   "download": "added/utilites/Souper1.1/SOUP.PKG",
+   "added": true
+  },
+  {
+   "file": "SOUPER.TXT",
+   "size": 2931,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/Souper1.1/SOUPER.TXT",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

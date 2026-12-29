@@ -1,0 +1,30 @@
+{
+ "id": "utilites-cardfile-1-0",
+ "docs": [
+  {
+   "file": "README.TXT",
+   "kind": "text",
+   "text": "cardFile++  Version 1.0\n\nThis application is a recreation of the built-in Names application which\ntakes advantage of two types of learning.  It supports only the detailed\n\"Show All\" view.  It is compatible with the built-in Names application.\n\nThe application was written for research purposes and therefore does not\ncontain all the features of a full-blown application, such as overviews,\nrouting, filing, and intelligent assistance.  However, since cardFile++ is\ncompletely compatible with the original Names app, all of these\nunimplemented functions can be accomplished through it.\n\nThe advantage of cardFile++ over the original Names application is in the\nentering of the name data.  This process is much more efficient and user\nfriendly when using basic learning techniques to aid the user as much as\npossible.  cardFile++ employs two types: Picker Learning and Filler\nLearning.\n\nPicker Learning - adds a few, recently entered values to pickers for many\nof the expando lines.  For instance, the \"Title\" expando doesn't have a\nbuilt-in picker, but in cardFile++ it does with up to four titles recently\nentered by the user.\n\nFiller Learning - fills in expando lines by looking at previous Names soup\nentries.  For instance, when the user enters a \"Company\", the address,\nemail suffix, and phone prefix are filled in by looking in the Names soup\nfor another person from the same company.\n\nThese two methods are combined by adding an extra lookup value to the\npicker.  For instance, if there are people from the same company but with\ndifferent addresses, then one address will be inserted into the \"Address\"\nexpando and one will be put into the \"Address\" picker.\n\nThere is a demo in the application to show the user how to get maximum\nbenefit from cardFile++.\n\nThis application is freeware brought to you by the Newton AI group at\nWashington State University.  Contact Patricia Crane Wells at\npwells@eecs.wsu.edu for any further information.\n\n) 1994 Jeffrey C. Schlimmer & Patricia Crane Wells.\n\n\n---------------------------\nPatricia Crane Wells\nSchool of EECS\nWashington State University\nPullman, WA 99164-2752\n(509) 335-2215\npwells@eecs.wsu.edu",
+   "chars": 2147
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "CARDFIL2.PKG",
+   "size": 43572,
+   "role": "package",
+   "download": "added/utilites/CardFile++1.0/CARDFIL2.PKG",
+   "added": true
+  },
+  {
+   "file": "README.TXT",
+   "size": 2151,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/CardFile++1.0/README.TXT",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

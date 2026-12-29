@@ -1,0 +1,30 @@
+{
+ "id": "utilites-virtualscrollbar",
+ "docs": [
+  {
+   "file": "README.TXT",
+   "kind": "text",
+   "text": "Virtual Scrollbar 1.0 demo\n==========================\ncopyright 1995, ChickenWerks Software Co.\n\n\nWhat does it do?\n================\nVirtual Scrollbar allows you to quickly scroll to any part of a Notepad note\nwith one tap of the pen.\n\n\nHow do I use it?\n==============\nIt's easier to describe how Virtual Scrollbar works with pictures than\nwith words,  \"X\" represents the spot to \"tap\" on the Newton screen.\n\n   Newton Screen\n   =============\n     -------\n    |       X       a tap here scrolls to top of note ...\n    |       |\n    |       |\n    |       |\n    |       |\n     -------\n\n     -------\n    |       |\n    |       |\n    |       X       ... a tap here scrolls to center of note ...\n    |       |\n    |       |\n     -------\n\n     -------\n    |       |\n    |       |\n    |       |\n    |       |\n    |       X       ... a tap here scrolls to bottom of note ...\n     -------\n\n                    ... you get the picture.\n\nNotes\n=====\n    When Virtual Scrollbar is installed it will draw a black rectangle\nover the region of the screen that you must tap on to scroll notes.  The\nrectangle is not required for Virtual Scrollbar to work and it will disappear\nafter using the Notepad for awhile\n\n    You may need to switch to a note other than the one that is visible when\nyou install Virtual Scrollbar for it to begin working.\n\n    Virtual Scrollbar may conflict with other applications that change the\nway the Notepad works.\n\n\nStandard Disclaimer\n===================\nUse of the Virtual Scrollbar software constitutes an agreement to the\nfollowing terms:\n\n1.  You expressly acknowledge and agree that use of this software is\n    at your sole risk.  This software is provided \"AS IS\" and without\n    warranty of any kind.\n\n2.  Under no circumstances including negligence, shall ChickenWerks\n    be liable for any incidental, special or consequential damages\n    that result from the use of this software.\n\n3.  You may not distribute this software or make it available for\n    distribution.\n\nIf you do not agree to these conditions then do NOT use Virtual Scrollbar!\n\n\nWhat's it gonna cost me?\n========================\nThis copy of Virtual Scrollbar will only work for a period of 5 days after\nbeing installed on the Newton.  By sending in a registration fee of $10 you\nwill receive a version of Virtual Scrollbar that has no expiration date and\nwill be entitled to receive future updates of Virtual Scrollbar at no\nadditional cost.  Virtual Scrollbar is only distributed electronically, you\nneed to have access to an email account in order to receive the registered\nversion of Virtual Scrollbar.\n\n\nContacting the author\n=====================\nemail:\n    SHern@eworld.com\n\nsnail mail:\n    ChickenWerks\n    4595 Mt. King Dr.\n    San Diego, CA\n    92117\n\nAny other ChickenWerks software I should know about?\n====================================================\nYAPI (Yet Another Package Installer)\n    An application that transfers Newton packages from any host that can\n    speak Xmodem to the Newton.\n\nTekIO\n    Transfers text files to/from the Notepad application via the Newton's\n    serial port.  TekIO is activated via the routing menu of the Notepad\n    application, makes it very easy to use.",
+   "chars": 3195
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "README.TXT",
+   "size": 3318,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/VirtualScrollbar/README.TXT",
+   "added": true
+  },
+  {
+   "file": "VIRTUALS.PKG",
+   "size": 3736,
+   "role": "package",
+   "download": "added/utilites/VirtualScrollbar/VIRTUALS.PKG",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

@@ -1,0 +1,30 @@
+{
+ "id": "utilites-samssleeper1-00",
+ "docs": [
+  {
+   "file": "README.TXT",
+   "kind": "text",
+   "text": "October 23, 1993\n\nSam's Sensable Sleeper V1.00\n\nBrought to you by:\n\nSam's Software Shoppe\n\nThis package is shareware, if you use it\nyou are requested to send $5 to\n\nSam's Software Shoppe\n220 W. Bell Rd., #2057\nPhoenix, AZ  85023\n\ncomments to:  riedesel@inference.com\n\nWhat is it?\n----------\nSam's Sensable Sleeper, when turned on, detects whether you are operating\nby plug or by battery.  You may then set the sleep time on your Newton based\non whether you are using the plug or the battery.  Thus, if most of the time\nyou use the plug (at your office where your plug is, perhaps), you can set sleep\nto never.  When you then carry it around off the plug, you can have the sleep be,\nsay, 1 minute.  This way, you don't have to always dive through a zillion menus\njust to reset the sleep.  You do it once with this package and the package will\ndo it for you from then on (if you turn it on).\n\nHow does it work?\n-----------------\nUgh.  Via a couple of hacks.\nBy setting trace to 'functions, I was able to find the function \"BatteryLevel(0)\"\nwhich returns an integer between 0 and 100.  So, if the value ever goes below\n100, then I assume we don't have a plug (probably a safe assumption).\nUnfortunately, while the battery is fresh, I don't know if you have a plug or\na battery.  Anyone know a better way to detect if the Newton is plugged in?\n\nThe second thing is a viewIdleScript.  This seems to require that the view remain\nopen in order to keep the idle script going.  Therefore, I hide the view instead\nof closing it when the close box is tapped.  Well, then I only want to show it when\nthe icon for the package is tapped.  Easier said than done.  Ever try to change the\nbuttonClickScript on those views in the ExtrasDrawer?  Everytime the drawer\nis closed those views are gone.  Now what?  So my viewIdleScript also tries to\nkeep the buttonClickScript up to date.\n\nThe upshot of this is that I have the viewIdleScript running every second.  This is\nso that the buttonClickScript is set appropriately before the user really has\na chance to get to it.\n\nOne shouldn't have to go through these contortions to do something simple like\nthis?  If anyone can recommend how to do what I'm really trying to do, please,\ntell me.\nIt bugs me that the code is really quite simple; but to get it to work the way I\nthink it should be able to on the Newton is less than trivial (understatement).\n\nRecommendations\n----------------\nSam's Software Shoppe recommends that you install this package\nin your internal memory rather than on a card or other storage device.\nThe package is simple in concept, but difficult to implement and thus\nwon't allow you to remove external storage if you install it on external\nstorage.\n\nCaveats\n-------\nSam's Software Shoppe makes no guarantees regarding this product.\nSam's Software Shoppe is not responsible for any loss resulting from the\nuse of this product.",
+   "chars": 2877
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "README.TXT",
+   "size": 2882,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/SamsSleeper1.00/README.TXT",
+   "added": true
+  },
+  {
+   "file": "SAMSSE.PKG",
+   "size": 11104,
+   "role": "package",
+   "download": "added/utilites/SamsSleeper1.00/SAMSSE.PKG",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

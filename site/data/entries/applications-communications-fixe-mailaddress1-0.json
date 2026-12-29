@@ -1,0 +1,30 @@
+{
+ "id": "applications-communications-fixe-mailaddress1-0",
+ "docs": [
+  {
+   "file": "README.TXT",
+   "kind": "text",
+   "text": "Fix E-Mail Address 1.0\n======================\n(c) 1995 Yosuke \"Basuke\" Suzuki. All rights reserved.\n\n\nWhat's this?\n------------\nIn the e-mail address field of Names, you can now choose the kind of\ne-mail address. But if you imported old data into new system, the old\ne-mail fields are labeled with just \"E-Mail\". Actually, this \"E-Mail\"\nlabel means that this address is eWorld account. I don't like this.\n\nSo this application looks into whole Names entries, then fix the field\nas it should be. If the field is \"foo@aol.com\", then it will be changed\nto \"foo\" labeled with \"America Online\". Unknown address is labeled with\n\"Internet\" or \"eWorld\".\n\nWhat you need?\n--------------\nNewton OS 2.0.\n\nLEGAL STUFF\n-----------\nThis is freeware. You can freely give this to your friends or upload to\nother BBS or ftp site. If you want to put this software on the CD-ROM,\nyou need to send that CD-ROM to me without fee.\n\nAbout the auther\n----------------\nYosuke \"Basuke\" Suzuki\nNewton and Macintosh Programmer\nJapanese\nYosuke@eworld.com\nsuzuki@voyagerco.com\nhttp://www.ablecom.net/~basuke/   (sorry written in Japanese)\n\nOther program from the auther\n-----------------------------\nPopup Buttons (2.0 only)\nBooksOff",
+   "chars": 1201
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "FIXEMAIL.PKG",
+   "size": 14424,
+   "role": "package",
+   "download": "added/applications/communications/FixE-MailAddress1.0/FIXEMAIL.PKG",
+   "added": true
+  },
+  {
+   "file": "README.TXT",
+   "size": 1210,
+   "role": "document",
+   "kind": "text",
+   "download": "added/applications/communications/FixE-MailAddress1.0/README.TXT",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

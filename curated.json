@@ -12,7 +12,12 @@
   "title": "Catamount Enhancement Pack"
  },
  "games-arcadebundle-standalone": {
-  "title": "Arcade Bundle"
+  "title": "Arcade Bundle",
+  "roles": {
+   "1.0/BIRDSWLA.PKG": "alt",
+   "1.0/FROGSVSC.PKG": "alt",
+   "1.0/ROCKSINS.PKG": "alt"
+  }
  },
  "utilites-bulletproof": {
   "title": "BulletProof"
@@ -39,7 +44,14 @@
    "Original disk/Newton OS 2.x Version/Install On Any Store/Soup Editor.pkg": "alt",
    "Original disk/Newton OS 2.x Version/Install On Any Store/SoupTool.pkg": "alt",
    "Original disk/Newton OS 2.x Version/Install To Internal If Possible/ButtonBar.pkg": "alt",
-   "Original disk/Newton OS 2.x Version/Install To Internal If Possible/ScrollMenus.pkg": "alt"
+   "Original disk/Newton OS 2.x Version/Install To Internal If Possible/ScrollMenus.pkg": "alt",
+   "1.0/BUTTON.PKG": "alt",
+   "1.0/SCROLL.PKG": "alt",
+   "1.0/INSTALLO/MEMTOOL.PKG": "alt",
+   "1.0/INSTALLO/NEWTTOOL.PKG": "alt",
+   "1.0/INSTALLO/PACKTOOL.PKG": "alt",
+   "1.0/INSTALLO/SOUPEDIT.PKG": "alt",
+   "1.0/INSTALLO/SOUPTOOL.PKG": "alt"
   },
   "compat": {
    "emate": true,
@@ -62,7 +74,14 @@
   "title": "PowerSet Demo"
  },
  "utilites-gesturemosaicpro2-03f": {
-  "title": "Gesture Mosaic Pro"
+  "title": "Gesture Mosaic Pro",
+  "roles": {
+   "July 1996/GESTGAME.PKG": "alt",
+   "July 1996/GM.PKG": "alt",
+   "July 1996 (AMUG CD)/GM201F.PKG": "alt",
+   "July 1996 (AMUG CD)/RAPIDFIR.PKG": "alt",
+   "RFire.pkg": "main"
+  }
  },
  "utilites-chinesenlk": {
   "title": "Chinese NLK"
@@ -80,7 +99,17 @@
  "development-source-nbattleship1-4": {
   "alsoIn": [
    "games"
-  ]
+  ],
+  "roles": {
+   "1.3/NBATTLES.PKG": "alt",
+   "2.4/NBATTLE1.PKG": "alt",
+   "nBattleship 1.4 Code.sit/nBattleship 1.4 Code/Battleship.pkg": "main"
+  },
+  "compat": {
+   "minOS": "1.x",
+   "os1": true,
+   "mp100": true
+  }
  },
  "applications-typetolearn": {
   "alsoIn": [
@@ -537,8 +566,156 @@
   "firstPublished": 2026
  },
  "_together": [
+  "books/Business_Finance/50TimeManagementTips",
+  "books/Business_Finance/Labor20Union20DirectoryDecember1996",
+  "books/Computers/AdaTermsGlossary",
+  "books/Computers/AppleFacts5.97",
+  "books/Computers/Carrier10xxxCodes",
+  "books/Computers/CryptologyGlossary",
+  "books/Computers/MotorcyclingOnTheWeb",
+  "books/Computers/RFC1597",
+  "books/Computers/RFC1761",
+  "books/Computers/RFC1765",
+  "books/Computers/RFC951",
+  "books/Computers/SprintNet",
+  "books/Education/BioBooks",
+  "books/Education/ChineseLanguageDictionary",
+  "books/Entertainment/AMAZEing1",
+  "books/Entertainment/BookOfDays",
+  "books/Entertainment/FoxAffiliateStationAddresses",
+  "books/Entertainment/LostForWords",
+  "books/Entertainment/NewYorkMets1996Schedule",
+  "books/Entertainment/PlayStationCodes",
+  "books/Entertainment/PoliticallyCorrect",
+  "books/Entertainment/RMBPhotoPortfolio",
+  "books/Entertainment/SmokyMountainMistBabies",
+  "books/Entertainment/TyingDescriptionsForTroutFlies",
+  "books/Fiction_Poetry/20000LeaguesUnderTheSea",
+  "books/Fiction_Poetry/AdventuresOfHuckleberryFinn",
+  "books/Fiction_Poetry/AdventuresOfTomSawyer",
+  "books/Fiction_Poetry/AesopsFables",
+  "books/Fiction_Poetry/AroundTheWorldInEightyDays",
+  "books/Fiction_Poetry/AtTheEarthsCore",
+  "books/Fiction_Poetry/AttilaTheHun",
+  "books/Fiction_Poetry/DesertGold",
+  "books/Fiction_Poetry/DorothyAndTheWizardInOz",
+  "books/Fiction_Poetry/DrJekyllMrHyde",
+  "books/Fiction_Poetry/Dracula",
+  "books/Fiction_Poetry/DraculasGuest",
+  "books/Fiction_Poetry/FannyHill",
+  "books/Fiction_Poetry/Flatland",
+  "books/Fiction_Poetry/FromTheEarthToTheMoon",
+  "books/Fiction_Poetry/GlindaOfOz",
+  "books/Fiction_Poetry/GulliverOfMars",
+  "books/Fiction_Poetry/HuckFinn-AMUG",
+  "books/Fiction_Poetry/JourneyToTheCenterOfTheEarth",
+  "books/Fiction_Poetry/JourneyToTheCenterOfTheEarthanotherEdition",
+  "books/Fiction_Poetry/JungleTalesOfTarzan",
+  "books/Fiction_Poetry/KingSolomonsMines",
+  "books/Fiction_Poetry/KublaKhan",
+  "books/Fiction_Poetry/OzmaOfOz",
+  "books/Fiction_Poetry/PatchworkGirlOfOz",
+  "books/Fiction_Poetry/Pellucidar",
+  "books/Fiction_Poetry/PeopleThatTimeForgot",
+  "books/Fiction_Poetry/PeterAndWendy",
+  "books/Fiction_Poetry/PrisonerOfZenda",
+  "books/Fiction_Poetry/ReturnOfTarzan",
+  "books/Fiction_Poetry/RobinHood",
+  "books/Fiction_Poetry/SciFi_Fantasy/AdamVictorBruceKnightAugust1995",
+  "books/Fiction_Poetry/She",
+  "books/Fiction_Poetry/TalesOfTheLongBow",
+  "books/Fiction_Poetry/TarzanOfTheApes",
+  "books/Fiction_Poetry/TarzanTheJewelsOfOpar",
+  "books/Fiction_Poetry/TheAdventuresOfPinocchio",
+  "books/Fiction_Poetry/TheArgonautica",
+  "books/Fiction_Poetry/TheBeastsOfTarzan",
+  "books/Fiction_Poetry/TheBlackArrow",
+  "books/Fiction_Poetry/TheBlockadeRunners",
+  "books/Fiction_Poetry/TheEmeraldCityOfOz",
+  "books/Fiction_Poetry/TheEternalSavage",
+  "books/Fiction_Poetry/TheEyeOfArgon",
+  "books/Fiction_Poetry/TheFirstMenInTheMoon",
+  "books/Fiction_Poetry/TheFirstMenInTheMoonNewtonOS2.1",
+  "books/Fiction_Poetry/TheInnocenceOfFatherBrown",
+  "books/Fiction_Poetry/TheInnocenceOfFatherBrownNewtonOS2.1",
+  "books/Fiction_Poetry/TheInsidiousFuManchu",
+  "books/Fiction_Poetry/TheIslandOfDr.Moreau",
+  "books/Fiction_Poetry/TheLastOfTheMohicans",
+  "books/Fiction_Poetry/TheLoneStarRanger",
+  "books/Fiction_Poetry/TheLostCity",
+  "books/Fiction_Poetry/TheLostContinent",
+  "books/Fiction_Poetry/TheMadKing",
+  "books/Fiction_Poetry/TheMagicOfOz",
+  "books/Fiction_Poetry/TheMasterOfTheWorld",
+  "books/Fiction_Poetry/TheMonsterMen",
+  "books/Fiction_Poetry/TheMucker",
+  "books/Fiction_Poetry/TheOakdaleAffair",
+  "books/Fiction_Poetry/TheOdyssey",
+  "books/Fiction_Poetry/TheOutlawOfTorn",
+  "books/Fiction_Poetry/TheRoadToOz",
+  "books/Fiction_Poetry/TheScarecrowOfOz",
+  "books/Fiction_Poetry/TheSecretAgent",
+  "books/Fiction_Poetry/TheSonOfTarzan",
+  "books/Fiction_Poetry/TheTinWoodmanOfOz",
+  "books/Fiction_Poetry/TheWellAtTheWorldsEnd",
+  "books/Fiction_Poetry/TheWisdomOfFatherBrown",
+  "books/Fiction_Poetry/ThuviaMaidOfMars",
+  "books/Fiction_Poetry/Tik-TokOfOz",
+  "books/Fiction_Poetry/TomSawyer-AMUG",
+  "books/Fiction_Poetry/TomSawyerAbroad",
+  "books/Fiction_Poetry/TomSawyerDetective",
+  "books/Fiction_Poetry/TomSwiftInTheLandOfWonders",
+  "books/Fiction_Poetry/WonderfulWizardOfOz",
+  "books/Health_Medical/GenericDrugs",
+  "books/Health_Medical/PreventiveCareGuidelines",
+  "books/Health_Medical/RealLifeHeartAttack",
+  "books/Law_US_History/BarAssociationDirectory",
+  "books/Law_US_History/CongressEmailAddrSeptember1996",
+  "books/Law_US_History/DanielBoone",
+  "books/Law_US_History/GeneralServicesAdministrationDirectory",
+  "books/Law_US_History/JudicialConduct",
+  "books/Law_US_History/LifeAndAdventuresOfCalamityJane",
+  "books/Law_US_History/USGovernmentAddresses",
+  "books/Magazines_Periodicals/Gecko1997",
+  "books/Magazines_Periodicals/NewtNews1997",
+  "books/Magazines_Periodicals/TidBITS1996-1997",
+  "books/Maps/BostonSubway-TMap1.4",
+  "books/Math_Science_Technology/BasicCalculusRules",
+  "books/Math_Science_Technology/BiologyTerms",
+  "books/Math_Science_Technology/CharlesDarwinsOriginOfSpecies",
+  "books/Math_Science_Technology/EcoBooks",
+  "books/Math_Science_Technology/MarsPhotos2",
+  "books/Math_Science_Technology/NewSpecies",
+  "books/Math_Science_Technology/PeriodicTableOfTheElements",
+  "books/Math_Science_Technology/SetClassTables",
+  "books/Math_Science_Technology/TendencyOfVarieties",
+  "books/Math_Science_Technology/VHFUHFFrequencyList",
+  "books/Newton/BookMaking",
+  "books/Newton/NewtDOTDemo",
+  "books/Newton/NewtErrors1.0",
+  "books/Newton/NewtsCape1.4Documentation",
   "books/Philosophy_Religion/BibleInFiveParts",
-  "books/Philosophy_Religion/TheMessageAndOtherBibles"
+  "books/Philosophy_Religion/CAnalect",
+  "books/Philosophy_Religion/Cloud9",
+  "books/Philosophy_Religion/TheBookOfTea",
+  "books/Philosophy_Religion/TheMessageAndOtherBibles",
+  "books/Philosophy_Religion/ThePursuitOfGod",
+  "books/Philosophy_Religion/TheRepublic-Plato",
+  "books/Philosophy_Religion/TheSevenValleys",
+  "books/Philosophy_Religion/WorldPhilosophers",
+  "books/Travel_Geography/AirlineTollFree800numsJuly1997",
+  "books/Travel_Geography/Airports3",
+  "books/Travel_Geography/Azerbaijan",
+  "books/Travel_Geography/BostonsFreedomTrail1.3",
+  "books/Travel_Geography/ChicagoAreaTheatersSeptember1996",
+  "books/Travel_Geography/FederalAviationRegulationsPart61",
+  "books/Travel_Geography/FederalAviationRegulationsPart91",
+  "books/Travel_Geography/LondonMetroDemo",
+  "books/Travel_Geography/MadridAndParisMetroDemos",
+  "books/Travel_Geography/PiperPA-28-161Handbook",
+  "books/Travel_Geography/PiperPA-28-180Handbook",
+  "books/Travel_Geography/USAParksWest2.0",
+  "books/Travel_Geography/WashingtonMetroDemo"
  ],
  "apple-documentation-messagepadhandbookdraft1993": {
   "title": "MessagePad Handbook (April 1993 Draft)"
@@ -571,7 +748,22 @@
   "title": "LineBox"
  },
  "applications-mpg2-x": {
-  "title": "MPG 2.x"
+  "title": "MPG 2.x",
+  "roles": {
+   "3.0 for Newton OS 1.x, km per kg/MPG.PKG": "alt",
+   "3.0 for Newton OS 1.x, km per kg/MPGUPLOA.PKG": "alt",
+   "3.0 for Newton OS 2/MPG.PKG": "alt",
+   "3.0 for Newton OS 2/MPGBUTTO.PKG": "alt",
+   "3.0 for Newton OS 2, German/MPG.PKG": "alt",
+   "3.0 for Newton OS 2, German/MPGBUTTO.PKG": "alt",
+   "3.0 for Newton OS 2, UK/MPG.PKG": "alt",
+   "3.0 for Newton OS 2, UK/MPGBUTT.PKG": "alt",
+   "3.0 for Newton OS 2, km per kg/MPG.PKG": "alt",
+   "3.0 for Newton OS 2, km per kg/MPGBUTTO.PKG": "alt",
+   "3.0 for Newton OS 2, metric/MPG.PKG": "alt",
+   "3.0 for Newton OS 2, metric/MPGBUTT.PKG": "alt",
+   "MPG-2x.zip/MPG-2x/MPG.pkg": "main"
+  }
  },
  "applications-mappad": {
   "title": "MapPad"
@@ -582,7 +774,17 @@
  "applications-newtonaviator": {
   "title": "Newton Aviator",
   "roles": {
-   "1999 demo/aviatrd2.zip/aviatrd2.pkg": "alt"
+   "1999 demo/aviatrd2.zip/aviatrd2.pkg": "alt",
+   "1.1/NEWTONA1/AIRPORTS/ALASKAHA.PKG": "alt",
+   "1.1/NEWTONA1/AIRPORTS/EASTCENT.PKG": "alt",
+   "1.1/NEWTONA1/AIRPORTS/NORTHCEN.PKG": "alt",
+   "1.1/NEWTONA1/AIRPORTS/NORTHEAS.PKG": "alt",
+   "1.1/NEWTONA1/AIRPORTS/NORTHWES.PKG": "alt",
+   "1.1/NEWTONA1/AIRPORTS/SOUTHCEN.PKG": "alt",
+   "1.1/NEWTONA1/AIRPORTS/SOUTHEAS.PKG": "alt",
+   "1.1/NEWTONA1/AIRPORTS/SOUTHWES.PKG": "alt",
+   "1.1/NEWTONA1/FORNEWT1/AVIATRD1.PKG": "alt",
+   "1.1/NEWTONA1/FORNEWTO/AVIATRD2.PKG": "alt"
   },
   "note": "The version in the folder “1999 demo” has expired: with today’s date it only shows a notice."
  },
@@ -642,7 +844,10 @@
   "title": "MoreInfo and PowerNames Gesture Scripts"
  },
  "applications-pim-timecards1-3": {
-  "title": "TimeCards"
+  "title": "TimeCards",
+  "roles": {
+   "1.1/TC11.PKG": "alt"
+  }
  },
  "books-entertainment-alttvmst3kepisodeguide": {
   "title": "alt.tv.mst3k Episode Guide"
@@ -825,7 +1030,10 @@
   "title": "Newton Dungeon"
  },
  "games-newt21-1-01": {
-  "title": "Newt21"
+  "title": "Newt21",
+  "roles": {
+   "May 1995/NEWT212.PKG": "alt"
+  }
  },
  "games-newtgliderfull": {
   "title": "NewtGlider 2 (Full Version)"
@@ -867,7 +1075,11 @@
   "title": "SmallQuiz"
  },
  "games-snake2-0": {
-  "title": "Snake"
+  "title": "Snake",
+  "roles": {
+   "2.6/SNAKE26.PKG": "alt",
+   "snake-20.sit/Snake.pkg": "main"
+  }
  },
  "games-soundlib": {
   "title": "Sound Lib"
@@ -952,7 +1164,10 @@
   "title": "If Found"
  },
  "utilites-lcdcheck": {
-  "title": "LCD Check"
+  "title": "LCD Check",
+  "roles": {
+   "October 1996/LCDCHECK.PKG": "alt"
+  }
  },
  "utilites-modembridge1-3": {
   "title": "ModemBridge 1.3"
@@ -967,10 +1182,17 @@
   "title": "NewtonUnlock"
  },
  "utilites-pwdial2-2": {
-  "title": "PW Dial"
+  "title": "PW Dial",
+  "roles": {
+   "2.0/DIAL.PKG": "alt"
+  }
  },
  "utilites-plusplusvolume": {
-  "title": "++Volume"
+  "title": "++Volume",
+  "roles": {
+   "1.11/VOLUME.PKG": "alt",
+   "ppv202.zip/PPV20.DOS/PPV202.PKG": "main"
+  }
  },
  "utilites-rotatebook": {
   "title": "RotateBook"
@@ -1280,7 +1502,17 @@
   "title": "Life 1.4"
  },
  "games-lifekeeper": {
-  "title": "LifeKeeper"
+  "title": "LifeKeeper",
+  "roles": {
+   "2.1/LIFEKEEP.PKG": "alt",
+   "LifeKeeper.pkg": "main"
+  },
+  "compat": {
+   "viewSize": [
+    206,
+    148
+   ]
+  }
  },
  "games-lotterynumberpick4": {
   "title": "Lottery Number Pick 4"
@@ -1316,7 +1548,10 @@
   "title": "TapBoard"
  },
  "games-wordgrid": {
-  "title": "WordGrid"
+  "title": "WordGrid",
+  "roles": {
+   "2.0f1/WORDGRID.PKG": "alt"
+  }
  },
  "games-newtendo": {
   "title": "Newtendo",
@@ -1724,21 +1959,47 @@
  "utilites-emailservices1-0": {
   "title": "Email Services 1.0",
   "kind": "extension",
-  "note": "Shareware. After installing, find Email Services in Prefs."
+  "note": "Shareware. After installing, find Email Services in Prefs.",
+  "roles": {
+   "1.2/EMAILSRV.PKG": "alt",
+   "EmailServices.hqx/Email Services/Email Services.pkg": "main"
+  }
  },
  "utilites-phoneservices1-0": {
   "title": "Phone Services 1.0",
   "kind": "extension",
-  "note": "Shareware. After installing, find Phone Services in Prefs."
+  "note": "Shareware. After installing, find Phone Services in Prefs.",
+  "roles": {
+   "1.2/PHONESRV.PKG": "alt",
+   "PhoneServices.hqx/Phone Services/Phone Services.pkg": "main"
+  }
  },
  "utilites-backlight-silk1-1": {
   "title": "Silk 1.1",
-  "note": "Version 2.02 is a separate entry, and newer."
+  "note": "Version 2.02 is a separate entry, and newer.",
+  "roles": {
+   "2.0/SILK20.PKG": "alt",
+   "Silk.hqx/Silk.pkg": "main"
+  },
+  "kind": "extension",
+  "compat": {
+   "minOS": "1.x",
+   "os1": true,
+   "mp100": true,
+   "viewSize": [
+    188,
+    124
+   ]
+  }
  },
  "utilites-dates-enhancements-snoozey1-01": {
   "title": "Snoozey 1.01",
   "kind": "extension",
-  "note": "Version 2.0.1 is a separate entry, and newer."
+  "note": "Version 2.0.1 is a separate entry, and newer.",
+  "roles": {
+   "2.0/SNOOZEY.PKG": "alt",
+   "Snoozey.hqx/Snoozey.pkg": "main"
+  }
  },
  "utilites-catamountenhancementpack2-2": {
   "title": "Catamount Enhancement Pack 2.2",
@@ -2032,7 +2293,10 @@
  },
  "utilites-dates-enhancements-holidays98": {
   "title": "Holidays 1998",
-  "note": "Freeware. Later years are separate entries."
+  "note": "Freeware. Later years are separate entries.",
+  "roles": {
+   "1.0/HOLIDAY.PKG": "alt"
+  }
  },
  "applications-financial-budgettogo": {
   "title": "Budget To Go!",
@@ -2052,7 +2316,16 @@
  },
  "applications-quotemakerpro2-40": {
   "title": "QuoteMaker Pro 2.40",
-  "note": "Shareware: unregistered, it stops after 45 days or 20 launches."
+  "note": "Shareware: unregistered, it stops after 45 days or 20 launches.",
+  "roles": {
+   "1.51/QMPRO.PKG": "alt"
+  },
+  "compat": {
+   "viewSize": [
+    0,
+    0
+   ]
+  }
  },
  "applications-calculator-unicalcpro3-0demo": {
   "title": "UniCalc Pro 3.0 demo"
@@ -2063,7 +2336,11 @@
  },
  "utilites-freezeman1-0": {
   "title": "FreezeMan",
-  "note": "Shareware from Stand Alone."
+  "note": "Shareware from Stand Alone.",
+  "roles": {
+   "September 1997/FREEZEM.PKG": "alt",
+   "September 1997/ICONEDIT.PKG": "alt"
+  }
  },
  "utilites-nicksfortknox1-22": {
   "title": "Nick's Fort Knox 1.22",
@@ -2084,7 +2361,10 @@
  },
  "utilites-alarms-clocks-timers-setclock2-1": {
   "title": "SetClock 2.1",
-  "note": "It dials telephone numbers from 1995, which may no longer answer."
+  "note": "It dials telephone numbers from 1995, which may no longer answer.",
+  "roles": {
+   "June 1994/SETCLOC.PKG": "alt"
+  }
  },
  "utilites-packageinfo0-1": {
   "title": "Package Info 0.1",
@@ -2109,7 +2389,9 @@
   "title": "PkgPopper 1.32",
   "roles": {
    "pkgpopper.zip/pkgpop/PkgPopper.pkg": "main",
-   "pkgpopper.zip/pkgpop/PkgPopperEd.pkg": "part"
+   "pkgpopper.zip/pkgpop/PkgPopperEd.pkg": "part",
+   "1.1/PKGPOP.PKG": "alt",
+   "1.1/PKGPOPP1.PKG": "alt"
   }
  },
  "utilites-graphics-movies-newtpaintdemo2-40": {
@@ -2126,7 +2408,10 @@
   }
  },
  "applications-gpsmaplite2-1": {
-  "title": "GPS Map Lite 2.1"
+  "title": "GPS Map Lite 2.1",
+  "roles": {
+   "1.1.3/GPS_MAP.PKG": "alt"
+  }
  },
  "internet-web-browsers-webjump": {
   "title": "WebJump",
@@ -2151,7 +2436,10 @@
  "games-scorepaddemo3-5": {
   "title": "ScorePad 3.5 demo",
   "kind": "application",
-  "note": "The demo works for 30 days."
+  "note": "The demo works for 30 days.",
+  "roles": {
+   "3.1/SCOREPAD.PKG": "alt"
+  }
  },
  "development-tools-ragoutdemo": {
   "title": "Ragout demo"
@@ -2259,7 +2547,8 @@
  },
  "applications-faxcovercreator1-11": {
   "roles": {
-   "June 1997/faxcover.zip/faxcover/Fax Cover Creator.pkg": "alt"
+   "June 1997/faxcover.zip/faxcover/Fax Cover Creator.pkg": "alt",
+   "1.01/FAXCOVER.PKG": "alt"
   }
  },
  "applications-hexpaint": {
@@ -2271,7 +2560,8 @@
   "roles": {
    "November 1997/nproject.zip/nproject/NPText.pkg": "alt",
    "November 1997/nproject.zip/nproject/NProject.pkg": "alt",
-   "November 1997/nproject.zip/nproject/NPChart.pkg": "alt"
+   "November 1997/nproject.zip/nproject/NPChart.pkg": "alt",
+   "1.081/NPROJ.PKG": "alt"
   }
  },
  "applications-periodictable1-0": {
@@ -2305,7 +2595,11 @@
    "1.25/newtdb.zip/NDB/BarCodeDb.pkg": "alt",
    "1.25/newtdb.zip/NDB/UtilityDb.pkg": "alt",
    "1.25/newtdb.zip/NDB/NewtDb.pkg": "alt",
-   "1.25/newtdb.zip/NDB/DemoDb.pkg": "alt"
+   "1.25/newtdb.zip/NDB/DemoDb.pkg": "alt",
+   "1.26/NEWTDB.PKG": "alt",
+   "1.26/SOUPMOVE.PKG": "alt",
+   "1.26/UTILITYD.PKG": "alt",
+   "1.26/XFERDB.PKG": "alt"
   },
   "compat": {
    "minOS": "1.x",
@@ -2326,7 +2620,16 @@
  "applications-financial-pocketmoney2-16": {
   "roles": {
    "Japanese/ExCHANGE.pkg": "alt",
-   "Japanese/PocketMoney.pkg": "alt"
+   "Japanese/PocketMoney.pkg": "alt",
+   "2.11/POCKETMO.PKG": "alt",
+   "2.11/EXCHANGE/EXCHANG1.PKG": "alt",
+   "2.11/EXCHANGE/EXCHANGE.PKG": "alt",
+   "2.11/PLUGINS/IANODATE.PKG": "alt",
+   "2.11/PLUGINS/NOS2X/SCROLLME.PKG": "alt",
+   "2.11/REPORTS/CATEGORY.PKG": "alt",
+   "2.11 (AMUG CD)/POCKETMO.PKG": "alt",
+   "2.11 (AMUG CD)/EXCHANGE/EXCHANG1.PKG": "alt",
+   "pm-2x/pm.pkg": "main"
   }
  },
  "applications-financial-pocketmoney3-05": {
@@ -2401,14 +2704,17 @@
  },
  "internet-email-aloha27": {
   "roles": {
-   "2.4.8/aloha.zip/aloha248.pkg": "alt"
+   "2.4.8/aloha.zip/aloha248.pkg": "alt",
+   "1.1.1/INSTALLU/ALOHA.PKG": "alt",
+   "2.36/ALOHA231.PKG": "alt"
   },
   "compat": {
    "viewSize": [
     220,
     220
    ]
-  }
+  },
+  "kind": "extension"
  },
  "internet-servers-nhttpd1-1": {
   "roles": {
@@ -2427,7 +2733,9 @@
    "2.0a2/newtscpe.zip/pack34.pkg": "alt",
    "2.0a2/newtscpe.zip/jpeg10b2.pkg": "alt",
    "2.0a2/newtscpe.zip/nwcp20a2.pkg": "alt",
-   "2.0a2/newtscpe.zip/rtbk10c2.pkg": "alt"
+   "2.0a2/newtscpe.zip/rtbk10c2.pkg": "alt",
+   "1.4/nwcp14-2.pkg": "alt",
+   "1.4/nwcp14N.pkg": "alt"
   }
  },
  "internet-web-browsers-webextentions": {
@@ -2471,7 +2779,8 @@
  },
  "utilites-sbmoptions": {
   "roles": {
-   "3.30/options.zip/optionen.pkg": "alt"
+   "3.30/options.zip/optionen.pkg": "alt",
+   "2.01/OPTIONEN.PKG": "alt"
   }
  },
  "utilites-sbmutilites": {
@@ -2480,7 +2789,14 @@
    "1.41/sbm.zip/utilities.pkg": "alt",
    "1.41/sbm.zip/heap.pkg": "alt",
    "1.41/sbm.zip/soupicon.pkg": "alt",
-   "1.41/sbm.zip/emergency.pkg": "alt"
+   "1.41/sbm.zip/emergency.pkg": "alt",
+   "October 1997/UTILS.PKG": "alt"
+  },
+  "compat": {
+   "viewSize": [
+    224,
+    304
+   ]
   }
  },
  "utilites-soundoff13": {
@@ -2525,7 +2841,8 @@
  },
  "utilites-menus-buttonbarplus1-0": {
   "roles": {
-   "2.3/buttonbar.zip/ButtonBar Plus v2_3/BBar2_3.pkg": "alt"
+   "2.3/buttonbar.zip/ButtonBar Plus v2_3/BBar2_3.pkg": "alt",
+   "April 1997/BUTTONB2.PKG": "alt"
   },
   "title": "ButtonBar Plus"
  },
@@ -2677,8 +2994,12 @@
  "utilites-names-enhancements-actionnames4-0": {
   "note": "The older Agenda in the folder “Agenda from the Enhancement Pack” is for Newton OS 1.x: later systems refuse it.",
   "roles": {
-   "Agenda from the Enhancement Pack/Agenda.pkg": "alt"
-  }
+   "Agenda from the Enhancement Pack/Agenda.pkg": "alt",
+   "1.1D/AGENDA.PKG": "alt",
+   "4.03/AN4DEMO.PKG": "alt",
+   "Agenda.pkg": "main"
+  },
+  "title": "Action Names"
  },
  "apple-connection-utils-forpc": {
   "note": "The beta of Newton Connection Utilities is there as floppy disk images. Not tested. The Mac beta expired on October 31, 1997, and this one may have too."
@@ -2706,5 +3027,2436 @@
    "Third-Party Software (Disk 2)/NetHopper 3.0.1.pkg": "part"
   },
   "note": "Each program can be installed on its own. NetHopper 3.0.1 runs only on the MessagePad 2000, and NetHopper and EnRoute need Internet Enabler. The disk images are exact copies of the floppies."
+ },
+ "books-fiction-poetry-20000leaguesunderthesea": {
+  "title": "20,000 Leagues Under the Sea",
+  "kind": "book"
+ },
+ "books-fiction-poetry-aroundtheworldineightydays": {
+  "title": "Around the World in Eighty Days",
+  "kind": "book"
+ },
+ "books-computers-adatermsglossary": {
+  "title": "Ada Terms Glossary",
+  "kind": "book"
+ },
+ "books-fiction-poetry-aesopsfables": {
+  "title": "Aesop's Fables (another edition)",
+  "kind": "book"
+ },
+ "books-computers-applefacts5-97": {
+  "title": "AppleFacts 5.97",
+  "kind": "book"
+ },
+ "books-fiction-poetry-attilathehun": {
+  "title": "Attila the Hun",
+  "kind": "book"
+ },
+ "books-travel-geography-azerbaijan": {
+  "title": "Azerbaijan",
+  "kind": "book"
+ },
+ "books-law-us-history-barassociationdirectory": {
+  "title": "Bar Association Directory",
+  "kind": "book"
+ },
+ "books-fiction-poetry-theblackarrow": {
+  "title": "The Black Arrow",
+  "kind": "book"
+ },
+ "books-math-science-technology-basiccalculusrules": {
+  "title": "Basic Calculus Rules",
+  "kind": "book"
+ },
+ "books-education-biobooks": {
+  "title": "BioBooks",
+  "kind": "book"
+ },
+ "books-math-science-technology-biologyterms": {
+  "title": "Biology Terms",
+  "kind": "book"
+ },
+ "books-newton-bookmaking": {
+  "title": "BookMaking",
+  "kind": "book"
+ },
+ "books-fiction-poetry-theblockaderunners": {
+  "title": "The Blockade Runners",
+  "kind": "book"
+ },
+ "books-fiction-poetry-thebeastsoftarzan": {
+  "title": "The Beasts of Tarzan",
+  "kind": "book"
+ },
+ "books-philosophy-religion-canalect": {
+  "title": "CAnalect",
+  "kind": "book"
+ },
+ "books-computers-carrier10xxxcodes": {
+  "title": "Carrier 10xxx Codes",
+  "kind": "book"
+ },
+ "books-fiction-poetry-journeytothecenteroftheearth": {
+  "title": "Journey to the Center of the Earth",
+  "kind": "book"
+ },
+ "books-education-chineselanguagedictionary": {
+  "title": "Chinese Language Dictionary",
+  "kind": "book"
+ },
+ "books-law-us-history-lifeandadventuresofcalamityjane": {
+  "title": "Life and Adventures of Calamity Jane",
+  "kind": "book"
+ },
+ "books-philosophy-religion-cloud9": {
+  "title": "Cloud 9",
+  "kind": "book"
+ },
+ "books-computers-cryptologyglossary": {
+  "title": "Cryptology Glossary",
+  "kind": "book"
+ },
+ "books-entertainment-bookofdays": {
+  "title": "Book of Days",
+  "kind": "book"
+ },
+ "books-law-us-history-danielboone": {
+  "title": "Daniel Boone",
+  "kind": "book"
+ },
+ "books-fiction-poetry-desertgold": {
+  "title": "Desert Gold (another edition)",
+  "kind": "book"
+ },
+ "books-fiction-poetry-dorothyandthewizardinoz": {
+  "title": "Dorothy and the Wizard in Oz",
+  "kind": "book"
+ },
+ "books-fiction-poetry-draculasguest": {
+  "title": "Dracula's Guest",
+  "kind": "book"
+ },
+ "books-fiction-poetry-dracula": {
+  "title": "Dracula",
+  "kind": "book"
+ },
+ "books-health-medical-genericdrugs": {
+  "title": "Generic Drugs",
+  "kind": "book"
+ },
+ "books-math-science-technology-ecobooks": {
+  "title": "EcoBooks",
+  "kind": "book"
+ },
+ "books-fiction-poetry-attheearthscore": {
+  "title": "At the Earth's Core",
+  "kind": "book"
+ },
+ "books-fiction-poetry-theemeraldcityofoz": {
+  "title": "The Emerald City of Oz",
+  "kind": "book"
+ },
+ "books-fiction-poetry-fannyhill": {
+  "title": "Fanny Hill",
+  "kind": "book"
+ },
+ "books-travel-geography-federalaviationregulationspart61": {
+  "title": "Federal Aviation Regulations, Part 61",
+  "kind": "book"
+ },
+ "books-travel-geography-federalaviationregulationspart91": {
+  "title": "Federal Aviation Regulations, Part 91",
+  "kind": "book"
+ },
+ "books-fiction-poetry-theinnocenceoffatherbrownnewtonos2-1": {
+  "title": "The Innocence of Father Brown (Newton OS 2.1)",
+  "kind": "book"
+ },
+ "books-fiction-poetry-theinnocenceoffatherbrown": {
+  "title": "The Innocence of Father Brown",
+  "kind": "book"
+ },
+ "books-fiction-poetry-fromtheearthtothemoon": {
+  "title": "From the Earth to the Moon",
+  "kind": "book"
+ },
+ "books-fiction-poetry-flatland": {
+  "title": "Flatland",
+  "kind": "book"
+ },
+ "books-fiction-poetry-theinsidiousfumanchu": {
+  "title": "The Insidious Fu Manchu",
+  "kind": "book"
+ },
+ "books-entertainment-foxaffiliatestationaddresses": {
+  "title": "Fox Affiliate Station Addresses",
+  "kind": "book"
+ },
+ "books-fiction-poetry-gulliverofmars": {
+  "title": "Gulliver of Mars",
+  "kind": "book"
+ },
+ "books-fiction-poetry-glindaofoz": {
+  "title": "Glinda of Oz",
+  "kind": "book"
+ },
+ "books-law-us-history-generalservicesadministrationdirectory": {
+  "title": "General Services Administration Directory",
+  "kind": "book"
+ },
+ "books-fiction-poetry-huckfinn-amug": {
+  "title": "Huck Finn",
+  "kind": "book"
+ },
+ "books-fiction-poetry-adventuresofhuckleberryfinn": {
+  "title": "Adventures of Huckleberry Finn",
+  "kind": "book"
+ },
+ "books-fiction-poetry-drjekyllmrhyde": {
+  "title": "Dr Jekyll & Mr Hyde",
+  "kind": "book"
+ },
+ "books-fiction-poetry-journeytothecenteroftheearthanotheredition": {
+  "title": "Journey to the Center of the Earth (another edition)",
+  "kind": "book"
+ },
+ "books-law-us-history-judicialconduct": {
+  "title": "Judicial Conduct",
+  "kind": "book"
+ },
+ "books-fiction-poetry-kublakhan": {
+  "title": "Kubla Khan",
+  "kind": "book"
+ },
+ "books-fiction-poetry-kingsolomonsmines": {
+  "title": "King Solomon's Mines",
+  "kind": "book"
+ },
+ "books-travel-geography-londonmetrodemo": {
+  "title": "London Metro demo"
+ },
+ "books-fiction-poetry-talesofthelongbow": {
+  "title": "Tales of the Long Bow",
+  "kind": "book"
+ },
+ "books-fiction-poetry-thelostcontinent": {
+  "title": "The Lost Continent (another edition)",
+  "kind": "book"
+ },
+ "books-fiction-poetry-themadking": {
+  "title": "The Mad King",
+  "kind": "book"
+ },
+ "books-math-science-technology-marsphotos2": {
+  "title": "Mars Photos 2",
+  "kind": "book"
+ },
+ "books-entertainment-amazeing1": {
+  "title": "aMAZEing 1",
+  "kind": "book"
+ },
+ "books-travel-geography-madridandparismetrodemos": {
+  "title": "Madrid and Paris Metro demos"
+ },
+ "books-entertainment-newyorkmets1996schedule": {
+  "title": "New York Mets 1996 Schedule",
+  "kind": "book"
+ },
+ "books-entertainment-smokymountainmistbabies": {
+  "title": "Smoky Mountain Mist Babies",
+  "kind": "book"
+ },
+ "books-fiction-poetry-themonstermen": {
+  "title": "The Monster Men",
+  "kind": "book"
+ },
+ "books-fiction-poetry-thelastofthemohicans": {
+  "title": "The Last of the Mohicans",
+  "kind": "book"
+ },
+ "books-fiction-poetry-thefirstmeninthemoon": {
+  "title": "The First Men in the Moon",
+  "kind": "book"
+ },
+ "books-fiction-poetry-thefirstmeninthemoonnewtonos2-1": {
+  "title": "The First Men in the Moon (Newton OS 2.1)",
+  "kind": "book"
+ },
+ "books-fiction-poetry-theislandofdr-moreau": {
+  "title": "The Island of Dr. Moreau",
+  "kind": "book"
+ },
+ "books-fiction-poetry-theargonautica": {
+  "title": "The Argonautica",
+  "kind": "book"
+ },
+ "books-newton-newtscape1-4documentation": {
+  "title": "Newt’s Cape 1.4 documentation",
+  "kind": "book"
+ },
+ "books-newton-newtdotdemo": {
+  "title": "NewtDOT demo",
+  "kind": "book"
+ },
+ "books-newton-newterrors1-0": {
+  "title": "Newt Errors 1.0"
+ },
+ "books-fiction-poetry-theoakdaleaffair": {
+  "title": "The Oakdale Affair",
+  "kind": "book"
+ },
+ "books-fiction-poetry-tarzanthejewelsofopar": {
+  "title": "Tarzan & the Jewels of Opar",
+  "kind": "book"
+ },
+ "books-math-science-technology-charlesdarwinsoriginofspecies": {
+  "title": "Charles Darwin's Origin of Species",
+  "kind": "book"
+ },
+ "books-fiction-poetry-ozmaofoz": {
+  "title": "Ozma of Oz",
+  "kind": "book"
+ },
+ "books-travel-geography-piperpa-28-161handbook": {
+  "title": "Piper PA-28-161 Handbook",
+  "kind": "book"
+ },
+ "books-travel-geography-piperpa-28-180handbook": {
+  "title": "Piper PA-28-180 Handbook",
+  "kind": "book"
+ },
+ "books-fiction-poetry-patchworkgirlofoz": {
+  "title": "Patchwork Girl of Oz",
+  "kind": "book"
+ },
+ "books-entertainment-politicallycorrect": {
+  "title": "Politically Correct",
+  "kind": "book"
+ },
+ "books-fiction-poetry-pellucidar": {
+  "title": "Pellucidar",
+  "kind": "book"
+ },
+ "books-math-science-technology-periodictableoftheelements": {
+  "title": "Periodic Table of the Elements",
+  "kind": "book"
+ },
+ "books-fiction-poetry-peoplethattimeforgot": {
+  "title": "People That Time Forgot",
+  "kind": "book"
+ },
+ "books-fiction-poetry-theadventuresofpinocchio": {
+  "title": "The Adventures of Pinocchio",
+  "kind": "book"
+ },
+ "books-entertainment-playstationcodes": {
+  "title": "PlayStation Codes",
+  "kind": "book"
+ },
+ "books-health-medical-preventivecareguidelines": {
+  "title": "Preventive Care Guidelines",
+  "kind": "book"
+ },
+ "books-fiction-poetry-thelonestarranger": {
+  "title": "The Lone Star Ranger",
+  "kind": "book"
+ },
+ "books-computers-rfc1597": {
+  "title": "RFC1597",
+  "kind": "book"
+ },
+ "books-computers-rfc1761": {
+  "title": "RFC1761",
+  "kind": "book"
+ },
+ "books-computers-rfc1765": {
+  "title": "RFC 1765",
+  "kind": "book"
+ },
+ "books-computers-rfc951": {
+  "title": "RFC951",
+  "kind": "book"
+ },
+ "books-health-medical-reallifeheartattack": {
+  "title": "Real Life Heart Attack!",
+  "kind": "book"
+ },
+ "books-entertainment-rmbphotoportfolio": {
+  "title": "RMB Photo Portfolio",
+  "kind": "book"
+ },
+ "books-fiction-poetry-theroadtooz": {
+  "title": "The Road to Oz",
+  "kind": "book"
+ },
+ "books-fiction-poetry-robinhood": {
+  "title": "Robin Hood",
+  "kind": "book"
+ },
+ "books-fiction-poetry-returnoftarzan": {
+  "title": "Return of Tarzan",
+  "kind": "book"
+ },
+ "books-fiction-poetry-thesecretagent": {
+  "title": "The Secret Agent (another edition)",
+  "kind": "book"
+ },
+ "books-fiction-poetry-theeternalsavage": {
+  "title": "The Eternal Savage",
+  "kind": "book"
+ },
+ "books-fiction-poetry-tomsawyerabroad": {
+  "title": "Tom Sawyer Abroad",
+  "kind": "book"
+ },
+ "books-fiction-poetry-thescarecrowofoz": {
+  "title": "The Scarecrow of Oz",
+  "kind": "book"
+ },
+ "books-math-science-technology-setclasstables": {
+  "title": "Set Class Tables",
+  "kind": "book"
+ },
+ "books-fiction-poetry-she": {
+  "title": "She",
+  "kind": "book"
+ },
+ "books-fiction-poetry-thesonoftarzan": {
+  "title": "The Son of Tarzan",
+  "kind": "book"
+ },
+ "books-math-science-technology-newspecies": {
+  "title": "New Species",
+  "kind": "book"
+ },
+ "books-computers-sprintnet": {
+  "title": "SprintNet",
+  "kind": "book"
+ },
+ "books-fiction-poetry-tarzanoftheapes": {
+  "title": "Tarzan of the Apes",
+  "kind": "book"
+ },
+ "books-fiction-poetry-theeyeofargon": {
+  "title": "The Eye of Argon",
+  "kind": "book"
+ },
+ "books-fiction-poetry-jungletalesoftarzan": {
+  "title": "Jungle Tales of Tarzan",
+  "kind": "book"
+ },
+ "books-fiction-poetry-thelostcity": {
+  "title": "The Lost City",
+  "kind": "book"
+ },
+ "books-philosophy-religion-thebookoftea": {
+  "title": "The Book of Tea",
+  "kind": "book"
+ },
+ "books-philosophy-religion-thepursuitofgod": {
+  "title": "The Pursuit of God",
+  "kind": "book"
+ },
+ "books-fiction-poetry-thuviamaidofmars": {
+  "title": "Thuvia, Maid of Mars",
+  "kind": "book"
+ },
+ "books-fiction-poetry-tik-tokofoz": {
+  "title": "Tik-Tok of Oz",
+  "kind": "book"
+ },
+ "books-business-finance-50timemanagementtips": {
+  "title": "50 Time Management Tips",
+  "kind": "book"
+ },
+ "books-fiction-poetry-themucker": {
+  "title": "The Mucker",
+  "kind": "book"
+ },
+ "books-fiction-poetry-theodyssey": {
+  "title": "The Odyssey",
+  "kind": "book"
+ },
+ "books-fiction-poetry-tomsawyer-amug": {
+  "title": "Tom Sawyer (another edition)",
+  "kind": "book"
+ },
+ "books-fiction-poetry-tomswiftinthelandofwonders": {
+  "title": "Tom Swift in the Land of Wonders",
+  "kind": "book"
+ },
+ "books-fiction-poetry-theoutlawoftorn": {
+  "title": "The Outlaw of Torn",
+  "kind": "book"
+ },
+ "books-fiction-poetry-themagicofoz": {
+  "title": "The Magic of Oz",
+  "kind": "book"
+ },
+ "books-fiction-poetry-adventuresoftomsawyer": {
+  "title": "Adventures of Tom Sawyer",
+  "kind": "book"
+ },
+ "books-fiction-poetry-tomsawyerdetective": {
+  "title": "Tom Sawyer, Detective",
+  "kind": "book"
+ },
+ "books-entertainment-tyingdescriptionsfortroutflies": {
+  "title": "Tying Descriptions for Trout Flies",
+  "kind": "book"
+ },
+ "books-travel-geography-usaparkswest2-0": {
+  "title": "USA Parks West 2.0"
+ },
+ "books-law-us-history-usgovernmentaddresses": {
+  "title": "US Government Addresses",
+  "kind": "book"
+ },
+ "books-philosophy-religion-thesevenvalleys": {
+  "title": "The Seven Valleys",
+  "kind": "book"
+ },
+ "books-math-science-technology-tendencyofvarieties": {
+  "title": "Tendency of Varieties",
+  "kind": "book"
+ },
+ "books-math-science-technology-vhfuhffrequencylist": {
+  "title": "VHF/UHF Frequency List",
+  "kind": "book"
+ },
+ "books-travel-geography-washingtonmetrodemo": {
+  "title": "Washington Metro demo"
+ },
+ "books-fiction-poetry-peterandwendy": {
+  "title": "Peter and Wendy",
+  "kind": "book"
+ },
+ "books-fiction-poetry-thewisdomoffatherbrown": {
+  "title": "The Wisdom of Father Brown",
+  "kind": "book"
+ },
+ "books-fiction-poetry-wonderfulwizardofoz": {
+  "title": "Wonderful Wizard of Oz",
+  "kind": "book"
+ },
+ "books-fiction-poetry-thetinwoodmanofoz": {
+  "title": "The Tin Woodman of Oz",
+  "kind": "book"
+ },
+ "books-entertainment-lostforwords": {
+  "title": "Lost For Words",
+  "kind": "book"
+ },
+ "books-fiction-poetry-themasteroftheworld": {
+  "title": "The Master of the World",
+  "kind": "book"
+ },
+ "books-philosophy-religion-worldphilosophers": {
+  "title": "World Philosophers",
+  "kind": "book"
+ },
+ "books-computers-motorcyclingontheweb": {
+  "title": "Motorcycling on the Web",
+  "kind": "book"
+ },
+ "books-fiction-poetry-prisonerofzenda": {
+  "title": "Prisoner of Zenda",
+  "kind": "book"
+ },
+ "applications-calculator-acalc": {
+  "title": "ACalc"
+ },
+ "applications-calculator-calculator1-0": {
+  "title": "Calculator 1.0"
+ },
+ "applications-calculator-gpsbutton1-1": {
+  "title": "GPS Button 1.1"
+ },
+ "applications-calculator-graphing101a4": {
+  "title": "Graphing101a4"
+ },
+ "applications-calculator-periodictable1-0": {
+  "title": "Periodic Table 1.0"
+ },
+ "applications-calculator-rpncalc0-91": {
+  "title": "RPN Calc 0.91"
+ },
+ "applications-calculator-untcampusmap": {
+  "title": "UNT Campus Map"
+ },
+ "applications-calculator-estimate": {
+  "title": "EstiMATE"
+ },
+ "applications-calculator-streetfinder1-01": {
+  "title": "StreetFinder 1.01"
+ },
+ "utilites-alarms-clocks-timers-alarmist2-0": {
+  "title": "Alarmist 2.0"
+ },
+ "utilites-anymessages2-0": {
+  "title": "Any Messages? 2.0"
+ },
+ "utilites-dates-enhancements-bdays2-0": {
+  "title": "BDays 2.0"
+ },
+ "utilites-dates-enhancements-dateutil0-92": {
+  "title": "DateUtil 0.92"
+ },
+ "utilites-dates-enhancements-dateview0-2": {
+  "title": "DateView 0.2"
+ },
+ "utilites-dates-enhancements-feiertag1-10d": {
+  "title": "Feiertag 1.10d"
+ },
+ "utilites-alarms-clocks-timers-floatingtime1-7": {
+  "title": "Floating Time 1.7"
+ },
+ "utilites-dates-enhancements-holidayer1-95": {
+  "title": "Holidayer 1.95"
+ },
+ "utilites-dates-enhancements-holidays95": {
+  "title": "Holidays 95"
+ },
+ "utilites-alarms-clocks-timers-hourlychime": {
+  "title": "Hourly Chime"
+ },
+ "utilites-alarms-clocks-timers-opentime3": {
+  "title": "OpenTime 3"
+ },
+ "applications-astronomy-perth1194": {
+  "title": "Perth 1194"
+ },
+ "utilites-alarms-clocks-timers-quickalarm0-4": {
+  "title": "QuickAlarm 0.4"
+ },
+ "utilites-alarms-clocks-timers-remguard2-01": {
+  "title": "Remguard 2.01"
+ },
+ "utilites-alarms-clocks-timers-timesquare": {
+  "title": "TimeSquare"
+ },
+ "utilites-alarms-clocks-timers-tinytimer1-0": {
+  "title": "Tiny Timer 1.0"
+ },
+ "utilites-alarms-clocks-timers-us24hclock": {
+  "title": "US 24H Clock"
+ },
+ "utilites-dates-enhancements-whatsup1-01": {
+  "title": "What'sUp 1.01"
+ },
+ "utilites-alarms-clocks-timers-alarmlight": {
+  "title": "AlarmLight"
+ },
+ "utilites-dates-enhancements-eurodstpatch2-0": {
+  "title": "EuroDSTPatch 2.0"
+ },
+ "applications-flight": {
+  "title": "Flight"
+ },
+ "applications-flightinfo": {
+  "title": "Flight Info"
+ },
+ "applications-medical-px": {
+  "title": "Px"
+ },
+ "applications-astronomy-sidereal1-0": {
+  "title": "Sidereal 1.0"
+ },
+ "utilites-alarms-clocks-timers-timeit2-0": {
+  "title": "Time It 2.0"
+ },
+ "utilites-dates-enhancements-whatsup1-02": {
+  "title": "What'sUp 1.02"
+ },
+ "applications-actbltd1-03": {
+  "title": "ActbLtd 1.03"
+ },
+ "applications-adeptdiveplanner1-0demo": {
+  "title": "Adept Dive Planner 1.0 demo"
+ },
+ "applications-amigo1-5demo": {
+  "title": "AMIGO 1.5 demo"
+ },
+ "applications-an2nck1-0b": {
+  "title": "AN2NCK 1.0b"
+ },
+ "applications-chron1-0demo": {
+  "title": "Chron 1.0 demo"
+ },
+ "applications-elegance1-2-4cdemo": {
+  "title": "Elegance 1.2.4c demo"
+ },
+ "applications-gofiguredemos": {
+  "title": "GoFigure Demos"
+ },
+ "applications-gravipaddemo": {
+  "title": "GraviPAD demo"
+ },
+ "applications-kasparov-anandchessgames": {
+  "title": "Kasparov-Anand Chess Games"
+ },
+ "applications-libtonalarmer1-03": {
+  "title": "Libton Alarmer 1.03"
+ },
+ "applications-linker1-0demo": {
+  "title": "Linker 1.0 demo"
+ },
+ "applications-medical-medsuitedemo": {
+  "title": "Medsuite demo"
+ },
+ "applications-messagemanager2-0demo": {
+  "title": "Message Manager 2.0 demo"
+ },
+ "applications-messagecentraldemo": {
+  "title": "MessageCentral demo"
+ },
+ "applications-newtestamentdemo": {
+  "title": "NewTestament demo"
+ },
+ "applications-outlineplusdemo": {
+  "title": "OutlinePlus demo"
+ },
+ "applications-personalmedia1-5demo": {
+  "title": "Personal Media 1.5 demo"
+ },
+ "applications-personalmediaintro": {
+  "title": "Personal Media Intro"
+ },
+ "applications-photoshowdemo": {
+  "title": "PhotoShow demo"
+ },
+ "applications-pocketdocdemo": {
+  "title": "Pocket Doc demo"
+ },
+ "applications-ratemasterdemo": {
+  "title": "RateMaster demo"
+ },
+ "applications-rcu1-5app-only": {
+  "title": "RCU 1.5 App-Only"
+ },
+ "applications-scrappy2-0demo": {
+  "title": "Scrappy 2.0 demo"
+ },
+ "applications-scriptlinkdemo1-0": {
+  "title": "ScriptLink Demo 1.0"
+ },
+ "applications-assistgps": {
+  "title": "AssistGPS"
+ },
+ "applications-borealishomeinspectordemo1-1-6": {
+  "title": "Borealis Home Inspector Demo 1.1.6"
+ },
+ "applications-formit2-0demo": {
+  "title": "Formit 2.0 demo"
+ },
+ "applications-giftreminder1-0demo": {
+  "title": "GiftReminder 1.0 demo"
+ },
+ "applications-pagenow1-0-fornewtondemo": {
+  "title": "PageNOW! 1.0 demo"
+ },
+ "applications-rcu2-5u": {
+  "title": "RCU 2.5u"
+ },
+ "applications-taxpro97": {
+  "title": "TaxPro 97"
+ },
+ "applications-timereporter3-0demo": {
+  "title": "Time Reporter 3.0 demo"
+ },
+ "applications-communications-applelinkus": {
+  "title": "AppleLink US"
+ },
+ "applications-communications-areacodes1-0": {
+  "title": "AreaCodes 1.0"
+ },
+ "applications-communications-areas1-00": {
+  "title": "Areas 1.00"
+ },
+ "applications-communications-beepme1-00": {
+  "title": "BeepMe 1.00"
+ },
+ "applications-communications-decinames": {
+  "title": "DeciNames"
+ },
+ "applications-communications-faxcard1-0demo": {
+  "title": "Fax Card 1.0 demo"
+ },
+ "applications-communications-immelting0-0d0": {
+  "title": "I'm Melting 0.0d0"
+ },
+ "applications-communications-inboxexpander1-0": {
+  "title": "In Box Expander 1.0"
+ },
+ "applications-communications-infonote1-1": {
+  "title": "InfoNote 1.1"
+ },
+ "applications-communications-mailedit1-2": {
+  "title": "Mail Edit 1.2"
+ },
+ "applications-communications-mailfix0-41d8": {
+  "title": "MailFix 0.41d8"
+ },
+ "applications-communications-mailjam": {
+  "title": "MailJam"
+ },
+ "applications-communications-mailnumbers1-0demo": {
+  "title": "Mail Numbers 1.0 demo"
+ },
+ "applications-communications-mailsaver1-41": {
+  "title": "MailSaver 1.41"
+ },
+ "applications-communications-mhz2144": {
+  "title": "Mhz2144"
+ },
+ "applications-communications-nareacodes0-4": {
+  "title": "NAreaCodes 0.4"
+ },
+ "applications-communications-ndial0-7": {
+  "title": "NDial 0.7"
+ },
+ "applications-communications-nexchangesmd0-1": {
+  "title": "nExchanges MD 0.1"
+ },
+ "applications-communications-postoffice2-0": {
+  "title": "Post Office 2.0"
+ },
+ "applications-communications-pour": {
+  "title": "Pour"
+ },
+ "applications-communications-showtime": {
+  "title": "ShowTime"
+ },
+ "applications-communications-tekio1-1demo": {
+  "title": "TekIO 1.1 demo"
+ },
+ "applications-communications-term2-2": {
+  "title": "Term 2.2"
+ },
+ "applications-communications-wordaday1-02": {
+  "title": "WordADay 1.02"
+ },
+ "applications-communications-yapi1-02": {
+  "title": "YAPI 1.02"
+ },
+ "applications-communications-fixe-mailaddress1-0": {
+  "title": "Fix E-Mail Address 1.0"
+ },
+ "applications-communications-newtterm": {
+  "title": "NewtTerm"
+ },
+ "applications-communications-postoffice3-0": {
+  "title": "PostOffice 3.0"
+ },
+ "applications-communications-sayonaraeworld": {
+  "title": "Sayonara eWorld!"
+ },
+ "applications-communications-shuffler1-0b4": {
+  "title": "Shuffler 1.0b4"
+ },
+ "applications-communications-ttu3-2e": {
+  "title": "TTU 3.2E"
+ },
+ "applications-database-calllogger0-6": {
+  "title": "CallLogger 0.6"
+ },
+ "applications-database-cdarchivd1-1": {
+  "title": "CDArchiv D1.1"
+ },
+ "applications-database-cdarchive1-1": {
+  "title": "CDArchiv E1.1"
+ },
+ "applications-database-lookup2-0": {
+  "title": "LookUP 2.0"
+ },
+ "applications-database-noteoutliner1-2": {
+  "title": "Note Outliner 1.2"
+ },
+ "applications-database-nottodo0-92": {
+  "title": "NotToDo 0.92"
+ },
+ "applications-database-personal1-1": {
+  "title": "Personal 1.1"
+ },
+ "applications-database-quickfigurelite2-1manual": {
+  "title": "QuickFigure Lite 2.1 Manual"
+ },
+ "applications-database-shoppinglist1-3": {
+  "title": "Shopping List 1.3"
+ },
+ "applications-database-accountinfo": {
+  "title": "AccountInfo"
+ },
+ "applications-database-assetmanager1-0demo": {
+  "title": "Asset Manager 1.0 demo"
+ },
+ "applications-database-batterychange2-0": {
+  "title": "Battery Change 2.0"
+ },
+ "applications-database-basketballcoachesnewtonassistant0-57": {
+  "title": "BasketBall Coaches Newton Assistant 0.57"
+ },
+ "applications-database-cardcreator1-0": {
+  "title": "Card Creator 1.0"
+ },
+ "applications-database-selectall1-0": {
+  "title": "SelectAll 1.0"
+ },
+ "applications-database-cigarbox1-1": {
+  "title": "CigarBox 1.1"
+ },
+ "applications-database-dateview1-0": {
+  "title": "Date View 1.0"
+ },
+ "applications-database-homecontentsinventorydemo1-0": {
+  "title": "Home Contents Inventory Demo 1.0"
+ },
+ "applications-database-notepadxtensions1-03demo": {
+  "title": "NotepadXtensions 1.03 demo"
+ },
+ "applications-database-nu2do1-0": {
+  "title": "Nu2Do 1.0"
+ },
+ "applications-database-onetaprecord1-03": {
+  "title": "OneTap Record 1.03"
+ },
+ "applications-database-personurl1-0": {
+  "title": "PersonURL 1.0"
+ },
+ "applications-database-rate-a-course": {
+  "title": "Rate-A-Course"
+ },
+ "applications-database-scratchback": {
+  "title": "Scratch Back"
+ },
+ "applications-database-sessionscheduler2-1": {
+  "title": "Session Scheduler 2.1"
+ },
+ "applications-database-timeman1-0": {
+  "title": "TimeMan 1.0"
+ },
+ "applications-database-todolist2-1fat": {
+  "title": "ToDo List 2.1 FAT"
+ },
+ "applications-database-traveldate1-0": {
+  "title": "TravelDate 1.0"
+ },
+ "applications-financial-accountextension": {
+  "title": "AccountExtension"
+ },
+ "applications-financial-thenewtonportfoliomanager": {
+  "title": "The Newton Portfolio Manager"
+ },
+ "applications-financial-stockslipcs": {
+  "title": "StockSlip CS"
+ },
+ "applications-financial-stockslip": {
+  "title": "StockSlip"
+ },
+ "applications-financial-removepocketmoneypassword": {
+  "title": "RemovePocketMoneyPassword"
+ },
+ "games-adv1": {
+  "title": "ADV 1"
+ },
+ "games-betterlearn": {
+  "title": "BetterLearn"
+ },
+ "games-biorhythms1-1": {
+  "title": "Biorhythms 1.1"
+ },
+ "games-buzz1-0": {
+  "title": "Buzz 1.0"
+ },
+ "games-cryptograms1-0": {
+  "title": "Cryptograms 1.0"
+ },
+ "games-danglin0-9": {
+  "title": "Danglin 0.9"
+ },
+ "games-dicstar1-0translation": {
+  "title": "DicStar 1.0 Translation"
+ },
+ "games-dreamsoftgamescollection": {
+  "title": "DreamSoft Games Collection"
+ },
+ "games-forestpegboard1-0": {
+  "title": "Forest PegBoard 1.0"
+ },
+ "games-gestgame": {
+  "title": "GestGame"
+ },
+ "games-goboard1-1": {
+  "title": "GoBoard 1.1"
+ },
+ "games-greatchessgamesdemo": {
+  "title": "Great Chess Games demo"
+ },
+ "games-hangman1-0": {
+  "title": "HangMan 1.0"
+ },
+ "games-isaac1-1": {
+  "title": "Isaac 1.1"
+ },
+ "games-kwoter1-0": {
+  "title": "Kwoter 1.0"
+ },
+ "games-magicsquares": {
+  "title": "Magic Squares"
+ },
+ "games-minesweep1-01": {
+  "title": "MineSweep 1.01"
+ },
+ "games-nchess": {
+  "title": "Nchess"
+ },
+ "games-numchart1-0": {
+  "title": "NumChart 1.0"
+ },
+ "games-othellofornewton1-0": {
+  "title": "Othello for Newton 1.0"
+ },
+ "games-pbjsmathfun": {
+  "title": "PBJ's Math Fun"
+ },
+ "games-periodicchartoftheelements1-0": {
+  "title": "Periodic Chart of the Elements 1.0"
+ },
+ "games-quotes": {
+  "title": "Quotes: Skylines, Viking and Zippy"
+ },
+ "games-scorepad": {
+  "title": "Score Pad"
+ },
+ "games-seahunt1-1": {
+  "title": "Sea Hunt 1.1"
+ },
+ "games-states1-0": {
+  "title": "States 1.0"
+ },
+ "games-tictactoe0-3": {
+  "title": "TicTacToe 0.3"
+ },
+ "games-uklottery1": {
+  "title": "UK Lottery 1"
+ },
+ "games-champions1-0": {
+  "title": "Champions 1.0"
+ },
+ "games-um-meter": {
+  "title": "Um-Meter"
+ },
+ "games-xwordbuddy1-3": {
+  "title": "xWordBuddy 1.3"
+ },
+ "games-bggl": {
+  "title": "BGGL"
+ },
+ "games-garrykasparovvsdeepblue": {
+  "title": "Garry Kasparov vs Deep Blue"
+ },
+ "games-coinflip1-0": {
+  "title": "Coinflip 1.0"
+ },
+ "games-crazydice1-2": {
+  "title": "CrazyDice 1.2"
+ },
+ "games-cricketscorer1-88": {
+  "title": "CricketScorer 1.88"
+ },
+ "games-go-gonewton": {
+  "title": "Go-Go! Newton",
+  "contentNote": "Contains nudity"
+ },
+ "games-gorecorder2-31": {
+  "title": "Go Recorder 2.31"
+ },
+ "games-insults": {
+  "title": "Insults"
+ },
+ "games-newtflip1-0": {
+  "title": "NewtFlip 1.0"
+ },
+ "games-stacks1-0": {
+  "title": "Stacks 1.0"
+ },
+ "development-tools-chart": {
+  "title": "Chart"
+ },
+ "development-tools-datetimeeditors": {
+  "title": "Date & Time Editors"
+ },
+ "development-tools-dbpanel0-91": {
+  "title": "DbPanel 0.91"
+ },
+ "development-tools-icontool1-0": {
+  "title": "IconTool 1.0"
+ },
+ "development-tools-internals": {
+  "title": "Internals"
+ },
+ "development-tools-mrupick": {
+  "title": "MRUPick"
+ },
+ "development-tools-palmediaplayer1-0": {
+  "title": "Palmedia Player 1.0"
+ },
+ "development-tools-objectviewer0-92": {
+  "title": "Object Viewer 0.92"
+ },
+ "development-tools-rpmdemo1": {
+  "title": "RPMDemo1"
+ },
+ "development-tools-shapesrus0-95": {
+  "title": "ShapesRus 0.95"
+ },
+ "development-tools-unicode1-01": {
+  "title": "UniCode 1.01"
+ },
+ "development-tools-unistrokes1-1": {
+  "title": "Unistrokes 1.1"
+ },
+ "development-tools-morerouting": {
+  "title": "More Routing"
+ },
+ "development-tools-nsbasichlm": {
+  "title": "NSBasicHLM"
+ },
+ "utilites-shortcuts-elegancelite1-21": {
+  "title": "Elegance Lite 1.21"
+ },
+ "utilites-shortcuts-graffitiplacement": {
+  "title": "GraffitiPlacement"
+ },
+ "utilites-shortcuts-htmlbtn": {
+  "title": "HTMLbtn"
+ },
+ "utilites-shortcuts-inker1-1": {
+  "title": "Inker 1.1"
+ },
+ "utilites-shortcuts-nameslalom1-1": {
+  "title": "NameSlalom 1.1"
+ },
+ "utilites-shortcuts-newbullet": {
+  "title": "NewBullet"
+ },
+ "utilites-shortcuts-nomorekeys1-1": {
+  "title": "No More Keys 1.1"
+ },
+ "utilites-shortcuts-ope2": {
+  "title": "Ope 2",
+  "roles": {
+   "OPE2.PKG": "main",
+   "OPEPREF.PKG": "part"
+  }
+ },
+ "utilites-shortcuts-open": {
+  "title": "Open"
+ },
+ "utilites-shortcuts-quicknote": {
+  "title": "QuickNote"
+ },
+ "utilites-shortcuts-stylesmenu": {
+  "title": "Styles Menu"
+ },
+ "utilites-shortcuts-tapnew1-4": {
+  "title": "TapNew 1.4"
+ },
+ "utilites-shortcuts-tapstyles1-0": {
+  "title": "TapStyles 1.0"
+ },
+ "utilites-keyboards-deutschewortliste1-0": {
+  "title": "Deutsche Wortliste 1.0"
+ },
+ "utilites-shortcuts-lightson1-0": {
+  "title": "LightsOn 1.0"
+ },
+ "utilites-keyboards-mp2kaustrianlocale": {
+  "title": "MP2KAustrianLocale"
+ },
+ "utilites-keyboards-mp2kdvorakkeyboard": {
+  "title": "MP2KDvorakKeyboard"
+ },
+ "utilites-keyboards-mp2kgermanlocale": {
+  "title": "MP2KGermanLocale"
+ },
+ "utilites-keyboards-mp2kgermankeyboard": {
+  "title": "MP2KGermanKeyboard"
+ },
+ "utilites-keyboards-mp2kswissgermankeyboard": {
+  "title": "MP2KSwissGermanKeyboard"
+ },
+ "utilites-keyboards-mp2kswisslocale": {
+  "title": "MP2KSwissLocale"
+ },
+ "utilites-keyboards-mp2kswissfrenchkeyboard": {
+  "title": "MP2KSwissFrenchKeyboard"
+ },
+ "utilites-shortcuts-noteman2-0": {
+  "title": "NoteMan 2.0"
+ },
+ "utilites-shortcuts-notes": {
+  "title": "Notes"
+ },
+ "utilites-shortcuts-onetapmute1-0": {
+  "title": "OneTap Mute 1.0"
+ },
+ "utilites-shortcuts-onetapnew1-1": {
+  "title": "OneTap New 1.1"
+ },
+ "utilites-shortcuts-onetapscroller1-1": {
+  "title": "OneTap Scroller 1.1"
+ },
+ "utilites-shortcuts-pockettools": {
+  "title": "PocketTools"
+ },
+ "utilites-shortcuts-soundsleep1-0": {
+  "title": "Sound Sleep 1.0"
+ },
+ "utilites-shortcuts-tapbarcustomizer1-0": {
+  "title": "TapBar Customizer 1.0"
+ },
+ "utilites-shortcuts-todo": {
+  "title": "ToDo!"
+ },
+ "utilites-shortcuts-toggler1-0": {
+  "title": "Toggler 1.0"
+ },
+ "utilites-shortcuts-serialinput0-2a2": {
+  "title": "Serial Input 0.2a2"
+ },
+ "utilites-addtodict2-13": {
+  "title": "AddToDict 2.13"
+ },
+ "utilites-allthumbs0-5": {
+  "title": "All Thumbs 0.5"
+ },
+ "utilites-autodict1-1": {
+  "title": "AutoDict 1.1"
+ },
+ "utilites-barfly1-0": {
+  "title": "BarFly 1.0"
+ },
+ "utilites-beepbeep": {
+  "title": "Beep Beep"
+ },
+ "utilites-betterfind1-0": {
+  "title": "BetterFind 1.0"
+ },
+ "utilites-bookcase": {
+  "title": "Bookcase"
+ },
+ "utilites-booksoff2-0": {
+  "title": "Books Off 2.0"
+ },
+ "utilites-brain2-0": {
+  "title": "Brain 2.0"
+ },
+ "utilites-button": {
+  "title": "Button"
+ },
+ "utilites-capitalizor1-0": {
+  "title": "Capitalizor 1.0"
+ },
+ "utilites-cardfile-1-0": {
+  "title": "CardFile++ 1.0"
+ },
+ "utilites-cardstyle2-0": {
+  "title": "CardStyle 2.0"
+ },
+ "utilites-copymachine1-01": {
+  "title": "CopyMachine 1.01"
+ },
+ "utilites-disabler0-5b1": {
+  "title": "Disabler 0.5b1"
+ },
+ "utilites-editcities": {
+  "title": "EditCities"
+ },
+ "utilites-extrasmgr1-22": {
+  "title": "ExtrasMgr 1.22"
+ },
+ "utilites-grouper": {
+  "title": "Grouper"
+ },
+ "utilites-icebox1-0": {
+  "title": "IceBox 1.0"
+ },
+ "utilites-killfind0-4": {
+  "title": "KillFind 0.4"
+ },
+ "utilites-labels2-1": {
+  "title": "Labels 2.1"
+ },
+ "utilites-listbychanger": {
+  "title": "List By Changer"
+ },
+ "utilites-longer1-1": {
+  "title": "Longer 1.1"
+ },
+ "utilites-macstartupsoundpacks": {
+  "title": "MacStartupSoundPacks"
+ },
+ "utilites-magicapp1-1": {
+  "title": "MagicApp 1.1"
+ },
+ "utilites-memfree0-91": {
+  "title": "Memfree 0.91"
+ },
+ "utilites-memory1and2": {
+  "title": "Memory 1 and 2"
+ },
+ "utilites-multinames1-1": {
+  "title": "MultiNames 1.1"
+ },
+ "utilites-mylocale": {
+  "title": "MyLocale"
+ },
+ "utilites-nameselector1-0": {
+  "title": "NameSelector 1.0"
+ },
+ "utilites-namestart1-0": {
+  "title": "NameStart 1.0"
+ },
+ "utilites-ndcrypt1-6": {
+  "title": "NDcrypt 1.6"
+ },
+ "utilites-newbutton": {
+  "title": "NewButton"
+ },
+ "utilites-newtonslideshowdemo": {
+  "title": "Newton Slide Show demo"
+ },
+ "utilites-nmpmorph0-91": {
+  "title": "NMP Morph 0.91"
+ },
+ "utilites-noh1-12": {
+  "title": "NOH 1.12"
+ },
+ "utilites-nolines1-1": {
+  "title": "No Lines 1.1"
+ },
+ "utilites-nopasswordink2-0": {
+  "title": "NoPasswordInk 2.0"
+ },
+ "utilites-nosleep1-70": {
+  "title": "NoSleep 1.70"
+ },
+ "utilites-noteeditor": {
+  "title": "Note Editor"
+ },
+ "utilites-notesorg2-1german": {
+  "title": "NotesOrg 2.1 (German)"
+ },
+ "utilites-notesorg2-1": {
+  "title": "NotesOrg 2.1"
+ },
+ "utilites-onset1-0": {
+  "title": "OnSet 1.0"
+ },
+ "utilites-packfix1-0": {
+  "title": "PackFix 1.0"
+ },
+ "utilites-password": {
+  "title": "Password"
+ },
+ "utilites-placesettings": {
+  "title": "PlaceSettings"
+ },
+ "utilites-quickall": {
+  "title": "QuickAll"
+ },
+ "utilites-rebate": {
+  "title": "Rebate"
+ },
+ "utilites-safeguard1": {
+  "title": "Safe Guard 1"
+ },
+ "utilites-samssleeper1-00": {
+  "title": "Sam's Sleeper 1.00"
+ },
+ "utilites-scratchpad2-0": {
+  "title": "ScratchPad 2.0"
+ },
+ "utilites-scrollex3-2german": {
+  "title": "ScrollEx 3.2 (German)"
+ },
+ "utilites-scrollex3-2": {
+  "title": "ScrollEx 3.2"
+ },
+ "utilites-signature": {
+  "title": "Signature"
+ },
+ "utilites-skip1-0": {
+  "title": "Skip 1.0"
+ },
+ "utilites-sleepsoundpro0-10": {
+  "title": "SleepSoundPro 0.10"
+ },
+ "utilites-soupaway0-01": {
+  "title": "SoupAway 0.01"
+ },
+ "utilites-souper1-1": {
+  "title": "Souper 1.1"
+ },
+ "utilites-soupmixer2-11": {
+  "title": "Soup Mixer 2.11"
+ },
+ "utilites-soupsweep": {
+  "title": "SoupSweep"
+ },
+ "utilites-spellcheck1-01": {
+  "title": "SpellCheck 1.01"
+ },
+ "utilites-storekeeper1-0": {
+  "title": "Store Keeper 1.0"
+ },
+ "utilites-strainer0-8": {
+  "title": "Strainer 0.8"
+ },
+ "utilites-trashcan1-0": {
+  "title": "TrashCan 1.0"
+ },
+ "utilites-trashfolder1-0": {
+  "title": "Trash Folder 1.0"
+ },
+ "utilites-truenames1-0": {
+  "title": "TrueNames 1.0"
+ },
+ "utilites-userdict0-1": {
+  "title": "UserDict 0.1"
+ },
+ "utilites-userpicker1-1": {
+  "title": "User Picker 1.1"
+ },
+ "utilites-virtualscrollbar": {
+  "title": "Virtual Scrollbar"
+ },
+ "utilites-whaterror1-1": {
+  "title": "What Error 1.1"
+ },
+ "utilites-yak": {
+  "title": "Yak"
+ },
+ "utilites-alertmaker": {
+  "title": "Alert Maker"
+ },
+ "utilites-intempo1-0": {
+  "title": "In Tempo 1.0"
+ },
+ "utilites-masterkey": {
+  "title": "Master Key"
+ },
+ "utilites-notesorg3-0e": {
+  "title": "NotesOrg 3.0e"
+ },
+ "utilites-notesorg3-0g": {
+  "title": "NotesOrg 3.0g"
+ },
+ "utilites-powerfreeze1-2": {
+  "title": "PowerFreeze 1.2"
+ },
+ "utilites-remapper": {
+  "title": "Remapper"
+ },
+ "utilites-restart": {
+  "title": "Restart"
+ },
+ "utilites-roclocale1-01": {
+  "title": "ROCLocale 1.01"
+ },
+ "utilites-soundtosoup": {
+  "title": "Sound To Soup"
+ },
+ "utilites-streak1-0": {
+  "title": "Streak 1.0"
+ },
+ "utilites-builtinsounds": {
+  "title": "BuiltIn Sounds"
+ },
+ "utilites-macsounds": {
+  "title": "Mac Sounds"
+ },
+ "utilites-newtongraphicspackageformacintosh1-0": {
+  "title": "Newton Graphics Package for Macintosh 1.0"
+ },
+ "utilites-speller": {
+  "title": "Speller"
+ },
+ "utilites-storeinfo1-0b6": {
+  "title": "StoreInfo 1.0b6"
+ },
+ "books-philosophy-religion-therepublic-plato": {
+  "title": "The Republic",
+  "kind": "application"
+ },
+ "books-fiction-poetry-thewellattheworldsend": {
+  "title": "The Well at the World’s End",
+  "kind": "book"
+ },
+ "books-magazines-periodicals-tidbits1996-1997": {
+  "title": "TidBITS, 1996–1997",
+  "kind": "book"
+ },
+ "books-magazines-periodicals-newtnews1997": {
+  "title": "NewtNews, 1997",
+  "kind": "book"
+ },
+ "books-magazines-periodicals-gecko1997": {
+  "title": "Gecko, 1997",
+  "kind": "book"
+ },
+ "books-travel-geography-airlinetollfree800numsjuly1997": {
+  "title": "Airline Toll-Free Numbers (July 1997)",
+  "kind": "book"
+ },
+ "books-law-us-history-congressemailaddrseptember1996": {
+  "title": "Congress E-mail Addresses (September 1996)",
+  "kind": "book"
+ },
+ "books-travel-geography-chicagoareatheatersseptember1996": {
+  "title": "Chicago Area Theaters (September 1996)",
+  "kind": "book"
+ },
+ "books-business-finance-labor20union20directorydecember1996": {
+  "title": "Labor Union Directory (December 1996)",
+  "kind": "book"
+ },
+ "books-fiction-poetry-scifi-fantasy-adamvictorbruceknightaugust1995": {
+  "title": "Adam Victor Bruce Knight (August 1995)",
+  "kind": "book"
+ },
+ "books-maps-bostonsubway-tmap1-4": {
+  "title": "Boston Subway: TMap 1.4",
+  "kind": "application"
+ },
+ "applications-database-outline2-02": {
+  "title": "Outline 2.02"
+ },
+ "games-mystic-8-ball1-1": {
+  "title": "Mystic 8 Ball 1.1",
+  "kind": "application"
+ },
+ "utilites-sunrise2-0": {
+  "title": "Sunrise 2.0",
+  "kind": "extension"
+ },
+ "utilites-hwr-enhancements-hwrworksbysai1-1": {
+  "title": "HWRWorks 1.1",
+  "kind": "extension"
+ },
+ "utilites-worksbetter1-0": {
+  "title": "Works Better 1.0"
+ },
+ "books-travel-geography-airports3": {
+  "title": "Airports3",
+  "kind": "book"
+ },
+ "books-travel-geography-bostonsfreedomtrail1-3": {
+  "title": "Boston’s Freedom Trail (1.3)",
+  "kind": "book"
+ },
+ "applications-mathstar1-1demo": {
+  "title": "MathStar 1.1 demo"
+ },
+ "applications-mobilecalcdemo": {
+  "title": "MobileCalc demo"
+ },
+ "applications-sirenproforalsversion1-3demo": {
+  "title": "Siren Pro for ALS version 1.3 demo"
+ },
+ "applications-communications-netpoll1-0": {
+  "title": "Net Poll 1.0"
+ },
+ "applications-database-qfconversionutil1-2": {
+  "title": "QF Conversion Util 1.2"
+ },
+ "applications-financial-ep-fps": {
+  "title": "EP-FPS"
+ },
+ "development-tools-slurpee2-0": {
+  "title": "Slurpee 2.0"
+ },
+ "utilites-shortcuts-startbar1-03": {
+  "title": "StartBar 1.03"
+ },
+ "utilites-shortcuts-supercaps1-32": {
+  "title": "Super Caps 1.32"
+ },
+ "utilites-hnewtml": {
+  "title": "HNewtML, early version"
+ },
+ "utilites-scrollingdopopup3-0": {
+  "title": "ScrollingDoPopup 3.0"
+ },
+ "utilites-chemwriteformat0-95": {
+  "title": "Chem Write Format 0.95"
+ },
+ "utilites-daylightsavings": {
+  "title": "Daylight Savings"
+ },
+ "utilites-iconedit": {
+  "title": "Icon Edit"
+ },
+ "utilites-jive0-9": {
+  "title": "Jive 0.9"
+ },
+ "utilites-nameprinter1-4": {
+  "title": "NamePrinter 1.4"
+ },
+ "utilites-noteguard": {
+  "title": "NoteGuard"
+ },
+ "utilites-chatsounds": {
+  "title": "Chat Sounds"
+ },
+ "applications-corrector2-7": {
+  "roles": {
+   "2.5/CORRECT.PKG": "alt",
+   "corect27.pkg": "main"
+  }
+ },
+ "applications-eartrainer": {
+  "roles": {
+   "September 1996/ETDEMO.PKG": "alt"
+  }
+ },
+ "applications-firstclassretriever": {
+  "roles": {
+   "1.11/FCR111D.PKG": "alt",
+   "fcr.sit/FCR+ 1.13/FCR+ 1.13.pkg": "main"
+  },
+  "title": "FCR+1.13"
+ },
+ "applications-formulagen2-0": {
+  "roles": {
+   "0.1/FORMULA.PKG": "alt"
+  }
+ },
+ "applications-gpsmap2-1": {
+  "roles": {
+   "1.7.3/GPS_MAP.PKG": "alt",
+   "1.7.3/MAP.PKG": "alt",
+   "GPS_Map21.pkg": "main"
+  },
+  "title": "GPS Map",
+  "compat": {
+   "viewSize": [
+    239,
+    335
+   ]
+  }
+ },
+ "applications-gpsmonitor2-0b9": {
+  "roles": {
+   "1.2/GPSMON12/GPS_MON.PKG": "alt",
+   "2.0, August 1997/GPS_MON.PKG": "alt"
+  }
+ },
+ "applications-hypernewt2-01": {
+  "roles": {
+   "2.02/HYPERN.PKG": "alt",
+   "HyperNewt 2.01.pkg": "main"
+  }
+ },
+ "applications-letterexpress2demo": {
+  "roles": {
+   "June 1994/LEDEMO.PKG": "alt",
+   "LEdemo2.pkg": "main"
+  }
+ },
+ "applications-mpg2-3b5": {
+  "roles": {
+   "3.0 for Newton OS 1.x/MPG.PKG": "alt",
+   "3.0 for Newton OS 1.x, German/MPG.PKG": "alt",
+   "3.0 for Newton OS 1.x, UK/MPG.PKG": "alt",
+   "3.0 for Newton OS 1.x, metric/MPG.PKG": "alt",
+   "MPG23b5.pkg": "main"
+  }
+ },
+ "applications-notepak2": {
+  "roles": {
+   "1.01/REINDEX.PKG": "alt"
+  }
+ },
+ "applications-orderform": {
+  "roles": {
+   "October 1996/ORDERFOR.PKG": "alt"
+  }
+ },
+ "applications-passkeep": {
+  "roles": {
+   "1.25/PASSK.PKG": "alt"
+  }
+ },
+ "applications-powertrans3-0": {
+  "roles": {
+   "3.02/POWERTRA.PKG": "alt",
+   "PowerTrans 3.0 Demo.pkg": "main"
+  }
+ },
+ "applications-relations1-2": {
+  "roles": {
+   "2.1/RELAT.PKG": "alt",
+   "2.1/RELATION.PKG": "alt",
+   "Reltns12.pkg": "main"
+  },
+  "compat": {
+   "minOS": "1.x",
+   "os1": true,
+   "mp100": true
+  }
+ },
+ "applications-showmate2": {
+  "roles": {
+   "January 1997/MYREMOTE.PKG": "alt",
+   "January 1997/SHOWMATE.PKG": "alt",
+   "January 1997/SHOWTIME.PKG": "alt"
+  }
+ },
+ "applications-stationaryconstructionkit1-0": {
+  "roles": {
+   "1.1/SCK.PKG": "alt"
+  }
+ },
+ "applications-sunupdown1-0": {
+  "roles": {
+   "1.3/SUNUD.PKG": "alt",
+   "sunUD1.1.pkg": "main"
+  },
+  "compat": {
+   "viewSize": null
+  }
+ },
+ "applications-supersorter1-1": {
+  "roles": {
+   "1.2/SUPERSRT.PKG": "alt",
+   "SuperSorter.pkg": "main"
+  }
+ },
+ "applications-timelog": {
+  "roles": {
+   "November 1995/TIMELOG.PKG": "alt"
+  }
+ },
+ "applications-trackit2-0": {
+  "roles": {
+   "1.2/TRACKIT1.PKG": "alt"
+  }
+ },
+ "applications-vea": {
+  "roles": {
+   "October 1997/VEA.PKG": "alt",
+   "October 1997/TEMP/TEMPLATE.PKG": "alt",
+   "Full_Vea.zip/Vea.pkg": "main"
+  }
+ },
+ "applications-videophone": {
+  "roles": {
+   "December 1996/VIDEOPHO.PKG": "alt"
+  }
+ },
+ "applications-wakeupweek": {
+  "roles": {
+   "2.73/BDAYADD.PKG": "alt",
+   "2.73/WUWHELP.PKG": "alt"
+  }
+ },
+ "applications-wunschzettel1-22": {
+  "roles": {
+   "1.24d/WZETTEL.PKG": "alt",
+   "1.24e/WZETTEL.PKG": "alt",
+   "German/WZettel.pkg": "main"
+  }
+ },
+ "applications-backdrops-backdropplus": {
+  "roles": {
+   "1.2/BACKDRP1.PKG": "alt",
+   "1.8/BACKDR.PKG": "alt"
+  }
+ },
+ "applications-calculator-assistcalc3-51": {
+  "roles": {
+   "3.1/ASSISTC.PKG": "alt"
+  }
+ },
+ "applications-calculator-intellicalc": {
+  "roles": {
+   "1.0/ICALC1.PKG": "alt"
+  },
+  "compat": {
+   "viewSize": [
+    164,
+    262
+   ]
+  }
+ },
+ "applications-database-morgan": {
+  "roles": {
+   "1.04/MORGAN.PKG": "alt"
+  }
+ },
+ "applications-database-morganpro": {
+  "roles": {
+   "1.04/MRGNPRO.PKG": "alt"
+  }
+ },
+ "applications-database-notion2demo": {
+  "roles": {
+   "1.53/BROWSE.PKG": "alt",
+   "1.53/MANAGE.PKG": "alt",
+   "1.53/NOTION15.PKG": "alt"
+  },
+  "compat": {
+   "emate": true,
+   "viewSize": [
+    0,
+    0
+   ]
+  }
+ },
+ "applications-financial-expenseplus2": {
+  "roles": {
+   "2.0/EPNEWT2D.PKG": "alt"
+  }
+ },
+ "applications-financial-gulliver2-0demo": {
+  "roles": {
+   "2.11/GULLIVER.PKG": "alt"
+  }
+ },
+ "applications-financial-outofpocketdemo": {
+  "roles": {
+   "1.5/OOPDEMO.PKG": "alt",
+   "1.5/REPORTS/DETAIL.PKG": "alt",
+   "1.5/REPORTS/SUMMARY.PKG": "alt",
+   "1.5/REPORTS/WEEKLY1.PKG": "alt",
+   "1.5/REPORTS/WEEKLY2.PKG": "alt",
+   "OOP Demo.pkg": "main"
+  },
+  "compat": {
+   "viewSize": [
+    236,
+    320
+   ]
+  }
+ },
+ "applications-medical-palmedic2-4": {
+  "roles": {
+   "1.1/PALMEDI1.PKG": "alt",
+   "2.1/PALMEDI1.PKG": "alt",
+   "2.1/PDATA.PKG": "alt",
+   "2.1/UPDATER.PKG": "alt",
+   "Palmedic.pkg": "main"
+  }
+ },
+ "applications-pim-addressaccess2-11": {
+  "roles": {
+   "1.61d/PACKAGES/AA_EXT.PKG": "alt",
+   "1.61d/PACKAGES/AA_OS1.PKG": "alt",
+   "1.61d/PACKAGES/AA_OS2.PKG": "alt",
+   "1.61e/PACKAGES/AA_EXT.PKG": "alt",
+   "1.61e/PACKAGES/AA_OS1.PKG": "alt",
+   "1.61e/PACKAGES/AA_OS2.PKG": "alt"
+  }
+ },
+ "applications-pim-dateman3-21": {
+  "roles": {
+   "3.02/DATEMAN.PKG": "alt",
+   "3.02/DMPRINT1.PKG": "alt",
+   "3.02/MULTITOD.PKG": "alt",
+   "3.02/SCRLMENU.PKG": "alt",
+   "October 1996/DATEMAN.PKG": "alt"
+  }
+ },
+ "applications-pim-droptodo2-21": {
+  "roles": {
+   "1.0/DROPTODO.PKG": "alt",
+   "2.01/DROPTODO.PKG": "alt"
+  }
+ },
+ "applications-pim-moreinfo5-04demo": {
+  "roles": {
+   "2.54 demo/MI254.PKG": "alt",
+   "2.54 demo/WUW273.PKG": "alt",
+   "September 1997/AAG5.PKG": "alt",
+   "September 1997/AAGBTN.PKG": "alt",
+   "September 1997/DATESBTN.PKG": "alt",
+   "September 1997/MI5D.PKG": "alt",
+   "September 1997/MI5PREFS.PKG": "alt",
+   "September 1997/MI5UPD.PKG": "alt",
+   "September 1997/QUIET.PKG": "alt",
+   "September 1997/QUIETBTN.PKG": "alt"
+  }
+ },
+ "applications-pim-personalminutessupervisor2-06": {
+  "roles": {
+   "May 1996/PMS.PKG": "alt"
+  },
+  "compat": {
+   "viewSize": [
+    137,
+    32
+   ]
+  }
+ },
+ "applications-pim-powernames2-16": {
+  "roles": {
+   "1.11/PN111.PKG": "alt",
+   "2.14/NAMESBTN.PKG": "alt",
+   "2.14/PN214D.PKG": "alt"
+  },
+  "compat": {
+   "viewSize": [
+    220,
+    316
+   ]
+  }
+ },
+ "applications-pim-supernames1-34": {
+  "roles": {
+   "1.0/SPRNAMES.PKG": "alt"
+  }
+ },
+ "applications-pim-timeofthemonth1-1-1": {
+  "roles": {
+   "1.4/TIMEOFTH.PKG": "alt",
+   "TimeOfTheMonth.pkg": "main"
+  }
+ },
+ "development-source-llamados": {
+  "roles": {
+   "1.12/LLAMADOS.PKG": "alt",
+   "LlamaDOS CE 2.10.hqx/LlamaDOS CE 2.10/llamaDos.pkg": "main"
+  }
+ },
+ "games-backgammon2-11": {
+  "roles": {
+   "1.1/BACKGAM.PKG": "alt",
+   "2.0/BACKGAM1.PKG": "alt",
+   "Backgammonv2_11.sit/Backgammon v2_11/Backgammon II.pkg": "main"
+  },
+  "title": "Back Gammon",
+  "compat": {
+   "emate": true,
+   "viewSize": [
+    232,
+    312
+   ]
+  }
+ },
+ "games-bomber1-0": {
+  "roles": {
+   "November 1993/BOMBER3.PKG": "alt"
+  }
+ },
+ "games-chiraldeluxe": {
+  "roles": {
+   "0.921/CHIRAL.PKG": "alt"
+  }
+ },
+ "games-crypto1-1": {
+  "roles": {
+   "1.0/CRYPTO10.PKG": "alt"
+  }
+ },
+ "games-dd-dice1-2": {
+  "roles": {
+   "June 1997/DICE.PKG": "alt"
+  }
+ },
+ "games-pocketbackgammon2-21": {
+  "roles": {
+   "November 1996/PBG22.PKG": "alt"
+  }
+ },
+ "games-scramble": {
+  "roles": {
+   "1.0/SCRAMBLE.PKG": "alt",
+   "Scramble.pkg": "main"
+  }
+ },
+ "games-yahtzee1-0-1": {
+  "roles": {
+   "February 1994/YAHTZEE1.PKG": "alt"
+  }
+ },
+ "games-yatzy3-53": {
+  "roles": {
+   "3.03/YATZYE.PKG": "alt",
+   "3.52/YATZYE.PKG": "alt"
+  }
+ },
+ "games-zacharyswheel2-8demo": {
+  "roles": {
+   "1.1/ZACWHEEL.PKG": "alt"
+  }
+ },
+ "internet-chatbuddy1-6": {
+  "roles": {
+   "1.5/CHATBDDY.PKG": "alt"
+  }
+ },
+ "internet-inkspot": {
+  "roles": {
+   "1.02b/INKSPOT.PKG": "alt"
+  }
+ },
+ "internet-modembridge2-7": {
+  "roles": {
+   "2.6/MODEMBR.PKG": "alt"
+  }
+ },
+ "internet-pt100v1-1": {
+  "roles": {
+   "October 1997/3270KBD.PKG": "alt",
+   "October 1997/FULLVT10.PKG": "alt",
+   "October 1997/PT100.PKG": "alt",
+   "October 1997/VT100KBD.PKG": "alt",
+   "October 1997/VT200KBD.PKG": "alt"
+  }
+ },
+ "internet-paperboy1-5": {
+  "roles": {
+   "1.1b2/PAPERBOY.PKG": "alt"
+  }
+ },
+ "internet-email-eudorapro1-1": {
+  "roles": {
+   "1.0/EMAILSTA.PKG": "alt",
+   "1.0/EUDORAPR.PKG": "alt"
+  }
+ },
+ "internet-email-gofetch1-27": {
+  "roles": {
+   "November 1996/GOFETCHE.PKG": "alt",
+   "November 1996/GOFETCHN.PKG": "alt",
+   "November 1996/GOFETCHO.PKG": "alt",
+   "November 1996/GOFETCHS.PKG": "alt"
+  }
+ },
+ "internet-email-simplemail2-31": {
+  "roles": {
+   "2.02/SIMPLEMA.PKG": "alt"
+  }
+ },
+ "sounds-subversion": {
+  "roles": {
+   "1.0/SUBDEMO.PKG": "alt",
+   "SubSounds_JRH.pkg": "main"
+  },
+  "title": "Sub Version",
+  "kind": "extension",
+  "compat": {
+   "emate": true,
+   "viewSize": null
+  }
+ },
+ "utilites-controlpanel1-03": {
+  "roles": {
+   "October 1996/CONTROL.PKG": "alt",
+   "control_.pkg": "main"
+  }
+ },
+ "utilites-findrecent2-0": {
+  "roles": {
+   "1.0/FINDRCNT.PKG": "alt"
+  }
+ },
+ "utilites-gcstat1-02": {
+  "roles": {
+   "1.1/GCSTA.PKG": "alt"
+  }
+ },
+ "utilites-happythebirthdayreminder": {
+  "roles": {
+   "1.23/HAPPY13.PKG": "alt"
+  }
+ },
+ "utilites-heapsaver1-07": {
+  "roles": {
+   "1.05/HEAPSAVE.PKG": "alt"
+  }
+ },
+ "utilites-librarian2-0": {
+  "roles": {
+   "1.5/LIBRARAN.PKG": "alt",
+   "February 1997/LIBRARIA.PKG": "alt",
+   "libraria.pkg": "main"
+  }
+ },
+ "utilites-modemmodifier2-02": {
+  "roles": {
+   "1.12/MODEM.PKG": "alt",
+   "February 1996/MODEM.PKG": "alt",
+   "February 1996/SAMPL.PKG": "alt"
+  }
+ },
+ "utilites-nstyles0-5": {
+  "roles": {
+   "AMUG CD/NSTYLE.PKG": "alt",
+   "AMUG CD/NSTYLE31.PKG": "alt"
+  }
+ },
+ "utilites-notifassist": {
+  "roles": {
+   "AMUG CD/NOTIFASS.PKG": "alt"
+  }
+ },
+ "utilites-purl1-03": {
+  "roles": {
+   "1.0.1/PURL.PKG": "alt"
+  }
+ },
+ "utilites-pkginfo": {
+  "roles": {
+   "1.0/PKGI.PKG": "alt"
+  }
+ },
+ "utilites-spellman1-07": {
+  "roles": {
+   "April 1997/SPELLMAN.PKG": "alt"
+  }
+ },
+ "utilites-startupscreen0-1a4": {
+  "roles": {
+   "0.1a3/STARTUP.PKG": "alt"
+  }
+ },
+ "utilites-stylesplus2-4": {
+  "roles": {
+   "2.3/STYLES23.PKG": "alt",
+   "styles24.pkg": "main"
+  }
+ },
+ "utilites-timelock": {
+  "roles": {
+   "1.x/TIME.PKG": "alt",
+   "1.x/TIMELOC.PKG": "alt",
+   "3.0/TIMEL.PKG": "alt",
+   "3.0/TIMELOC1.PKG": "alt",
+   "TimeLock.pkg": "main"
+  }
+ },
+ "utilites-alarms-clocks-timers-alarmclock2-7": {
+  "roles": {
+   "1.3/ALARMC.PKG": "alt",
+   "2.6/ALARMC.PKG": "alt",
+   "aclock27.pkg": "main"
+  },
+  "title": "Alarm Clock"
+ },
+ "utilites-alarms-clocks-timers-alarmedanddangerous2-71": {
+  "roles": {
+   "1.0/ALARMED.PKG": "alt"
+  }
+ },
+ "utilites-backlight-backlightcontrol1-2": {
+  "roles": {
+   "1.6/BLC16.PKG": "alt"
+  }
+ },
+ "utilites-dates-enhancements-birthdays1-1": {
+  "roles": {
+   "1.2/BDAYS.PKG": "alt",
+   "Birthdays.pkg": "main"
+  },
+  "compat": {
+   "viewSize": [
+    200,
+    130
+   ]
+  }
+ },
+ "utilites-dates-enhancements-datereminder2-3g": {
+  "roles": {
+   "2.3e/DATER23.PKG": "alt"
+  }
+ },
+ "utilites-dates-enhancements-flightrecorder1-5demo": {
+  "roles": {
+   "December 1996/FR15TV1.PKG": "alt"
+  }
+ },
+ "utilites-dates-enhancements-kw3-0": {
+  "roles": {
+   "3.2/KW.PKG": "alt",
+   "KW.pkg": "main"
+  }
+ },
+ "utilites-hwr-enhancements-writehere": {
+  "roles": {
+   "1.3/CLIP.PKG": "alt",
+   "1.3/CORR.PKG": "alt",
+   "1.3/WRITE.PKG": "alt"
+  }
+ },
+ "utilites-keyboards-areacodechange2-0": {
+  "roles": {
+   "1.1/AREACOD2.PKG": "alt"
+  }
+ },
+ "utilites-keyboards-dvorak": {
+  "roles": {
+   "2.0/DVORAK20.PKG": "alt",
+   "dvorak21.pkg": "main"
+  }
+ },
+ "utilites-keyboards-keyman2-73": {
+  "roles": {
+   "2.2/KEYMAN.PKG": "alt"
+  }
+ },
+ "utilites-menus-iplusplus2-de": {
+  "roles": {
+   "1, German/IPP.PKG": "alt",
+   "1.2, English/IPP.PKG": "alt",
+   "1.2, English/COOLKIT/COOLKIT1.PKG": "alt"
+  },
+  "compat": {
+   "emate": true,
+   "viewSize": [
+    0,
+    0
+   ]
+  }
+ },
+ "utilites-menus-packagepopup1-0": {
+  "roles": {
+   "1.2/PACKAGEP.PKG": "alt",
+   "PkgPopup.pkg": "main"
+  },
+  "kind": "extension",
+  "compat": {
+   "minOS": "1.x",
+   "os1": true,
+   "mp100": true
+  }
+ },
+ "utilites-menus-pickextras1-17": {
+  "roles": {
+   "February 1995/PICKEXTR.PKG": "alt"
+  }
+ },
+ "utilites-menus-powernavigator2-0": {
+  "roles": {
+   "2.4/PN24.PKG": "alt",
+   "PWN2.PKG": "main"
+  }
+ },
+ "utilites-menus-quickies": {
+  "roles": {
+   "0.66/QUICK.PKG": "alt"
+  }
+ },
+ "utilites-menus-rollyourown4-2-0": {
+  "roles": {
+   "III/RYO.PKG": "alt",
+   "III/UTILITIE/0PEN.PKG": "alt",
+   "III/UTILITIE/DUMBKBD.PKG": "alt",
+   "III/UTILITIE/NOTEMRKR.PKG": "alt",
+   "III/UTILITIE/QUICK.PKG": "alt",
+   "III/UTILITIE/STYLEPLT.PKG": "alt",
+   "RYO.pkg": "main"
+  },
+  "compat": {
+   "viewSize": [
+    208,
+    308
+   ]
+  }
+ },
+ "utilites-menus-tapbar": {
+  "roles": {
+   "1.0/EXTRAS/ROTATEBU.PKG": "alt",
+   "1.0/SAMPLE1/SAMPLE13.PKG": "alt",
+   "1.0/SAMPLE2/SAMPLE23.PKG": "alt",
+   "1.0/SAMPLE3/SAMPLE32.PKG": "alt",
+   "1.0/SAMPLE4/SAMPLE42.PKG": "alt",
+   "1.0/SAMPLE5/SAMPLE52.PKG": "alt",
+   "1.0/SAMPLE6/SAMPLE62.PKG": "alt",
+   "1.0/SAMPLE7/SAMPLE72.PKG": "alt",
+   "1.0/SAMPLE8/SAMPLE8.PKG": "alt",
+   "1.1/CORE.PKG": "alt",
+   "October 1996/BATTERYB.PKG": "alt",
+   "October 1996/CALCBUTT.PKG": "alt",
+   "October 1996/CONNECTB.PKG": "alt",
+   "October 1996/EXTRASBU.PKG": "alt",
+   "October 1996/LANCHBUT.PKG": "alt",
+   "October 1996/LIGHTBU1.PKG": "alt",
+   "October 1996/LIGHTBUT.PKG": "alt",
+   "October 1996/NOTESBUT.PKG": "alt",
+   "October 1996/POWERBUT.PKG": "alt",
+   "October 1996/PREFBUTT.PKG": "alt",
+   "October 1996/SOUNDBUT.PKG": "alt",
+   "October 1996/STYLESBU.PKG": "alt",
+   "October 1996/TOOLBOXB.PKG": "alt"
+  }
+ },
+ "utilites-menus-tasks": {
+  "roles": {
+   "2.1/TASKS.PKG": "alt"
+  }
+ },
+ "utilites-names-enhancements-dragndropnames2-0": {
+  "roles": {
+   "1.2/DRAGNDR1.PKG": "alt"
+  }
+ },
+ "utilites-names-enhancements-mailinglabels1-1": {
+  "roles": {
+   "1.0/LABELS.PKG": "alt"
+  }
+ },
+ "utilites-names-enhancements-namigator2-0": {
+  "roles": {
+   "3.0/NAMIGA.PKG": "alt",
+   "Namigator.pkg": "main"
+  },
+  "kind": "extension"
+ },
+ "utilites-names-enhancements-plainjane": {
+  "roles": {
+   "2.0/PLAINJAN.PKG": "alt",
+   "PlainJane.sit/PlainJane/PlainJane.pkg": "main"
+  }
+ },
+ "utilites-names-enhancements-powerlink1-0": {
+  "roles": {
+   "1.01/PL101.PKG": "alt"
+  }
+ },
+ "utilites-names-enhancements-quicknames1-6": {
+  "roles": {
+   "Pro 2.0e test drive/QNHELP.PKG": "alt",
+   "Pro 2.0e test drive/QNPRO_TD.PKG": "alt",
+   "Quicknames 1.6.pkg": "main"
+  },
+  "title": "QuickNames"
+ },
+ "utilites-names-enhancements-speed2-0": {
+  "roles": {
+   "2.2/SPEED.PKG": "alt",
+   "Speed.pkg": "main"
+  }
+ },
+ "utilites-notes-enhancements-bignotes": {
+  "roles": {
+   "1.01/BIGNOTES.PKG": "alt",
+   "BigNotes.pkg": "main"
+  }
+ },
+ "utilites-notes-enhancements-notescroller4-02": {
+  "roles": {
+   "2.0/NOTESCR1.PKG": "alt",
+   "2.0/NOTESCR2.PKG": "alt",
+   "2.0/NOTESCR3.PKG": "alt",
+   "2.0/NOTESCR4.PKG": "alt",
+   "2.0/NOTESCRO.PKG": "alt"
+  }
+ },
+ "utilites-notes-enhancements-notepadconverter3-31": {
+  "roles": {
+   "1.3/NPC.PKG": "alt"
+  }
+ },
+ "utilites-notes-enhancements-proofread1-1": {
+  "roles": {
+   "1.0/FSREG.PKG": "alt",
+   "1.0/PROOF.PKG": "alt",
+   "proofrea.pkg": "main"
+  }
+ },
+ "utilites-notes-enhancements-supernotepad1-5": {
+  "roles": {
+   "1.62/SPRNOTES.PKG": "alt",
+   "SprNotes.pkg": "main"
+  }
+ },
+ "utilites-notes-enhancements-thewholetext": {
+  "roles": {
+   "1.03/THEWHOLE.PKG": "alt"
+  }
+ },
+ "utilites-notes-enhancements-timestamp2-0": {
+  "roles": {
+   "December 1995/TIMESTMP.PKG": "alt"
+  }
+ },
+ "utilites-patches-namesfixer": {
+  "roles": {
+   "1.0/NAMESFIX.PKG": "alt"
+  }
+ },
+ "utilites-power-powerpdq2-0": {
+  "roles": {
+   "1.0/POWER.PKG": "alt"
+  }
+ },
+ "utilites-stationary-graphpaper-standalone": {
+  "roles": {
+   "2.0/GRAPHPAP.PKG": "alt",
+   "Graph Paper.pkg": "main"
+  }
+ },
+ "utilites-stationary-phonememoii": {
+  "roles": {
+   "2.1/PHONEME.PKG": "alt",
+   "PhoneMemo II.pkg": "main"
+  }
+ },
+ "utilites-stationary-stationarypack1-0": {
+  "roles": {
+   "October 1996/BLANKNOT.PKG": "alt",
+   "October 1996/GRAPHPAP.PKG": "alt",
+   "October 1996/LOCATION.PKG": "alt",
+   "October 1996/MESSAGES.PKG": "alt",
+   "October 1996/PRIORITI.PKG": "alt",
+   "October 1996/SHOPPING.PKG": "alt",
+   "October 1996/TIMECARD.PKG": "alt"
+  }
+ },
+ "utilites-stationary-ww1-1": {
+  "roles": {
+   "1.0/WW.PKG": "alt"
+  }
+ },
+ "utilites-system-enhancements-assistance-9": {
+  "roles": {
+   "0.9/ASSISTA2.PKG": "alt"
+  }
+ },
+ "utilites-system-enhancements-autorotate1-1": {
+  "roles": {
+   "AMUG CD/AR120_11/AUTOROTA.PKG": "alt",
+   "AMUG CD/AR130_11/AUTOROTA.PKG": "alt"
+  }
+ },
+ "utilites-system-enhancements-backlightplus17": {
+  "roles": {
+   "1.6/BACKLIG2.PKG": "alt",
+   "blight17.pkg": "main"
+  }
+ },
+ "utilites-system-enhancements-cardcloser": {
+  "roles": {
+   "0.1/CARDCLO2.PKG": "alt"
+  }
+ },
+ "utilites-system-enhancements-clipassist2-0": {
+  "roles": {
+   "1.0/CLIPASSI.PKG": "alt"
+  }
+ },
+ "utilites-system-enhancements-clipper2-2": {
+  "roles": {
+   "1.32/CLIPPER2.PKG": "alt",
+   "2.01/CLIPPER.PKG": "alt"
+  }
+ },
+ "utilites-system-enhancements-morefolders3-2": {
+  "roles": {
+   "3.0/MOREFOLD.PKG": "alt"
+  }
  }
 }

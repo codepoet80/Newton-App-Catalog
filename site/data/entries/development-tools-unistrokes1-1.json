@@ -1,0 +1,30 @@
+{
+ "id": "development-tools-unistrokes1-1",
+ "docs": [
+  {
+   "file": "README.TXT",
+   "kind": "text",
+   "text": "README.Unistrokes\n-----------------\n\nThis file describes a development version of a Unistrokes recognizer for\nthe Newton computer.\n\n\nDescription\n-----------\n\nThis program was written to test the feasibility of Unistroke recognition\non the current generation of Newton PDAs and to collect data on the\nperfomance of the Newton in stroke collection and recognition.  It\nhas no other intended utility.  Read the Caveats section.\n\nUnistrokes is a writing system developed at Xerox PARC specifically for\nstylus based computers.  For Postscript versions of the paper and lists\nof strokes ftp to ftp.parc.xerox.com, look in /pub/unistrokes.\n\n\nScreen Layout\n-------------\n\nThe screen layout of this program from top to bottom has the following\nelements:\n\n++ Title:\n-- The name of the application \"Unistrokes\".\n\n++ Recognized text:\n-- A text field which accumulates characters recognized within the\n\"Recognition rectangle\".  If a stroke is detected but not recognized either\na '*' or '#' will be placed (which one depends on internal details of recognizer).\n\n++ Recognition rectangle:\n-- The area in which to make a unistroke for recognition.  The unistroke\nneeds to be made entirely within this rectangle.\n\n++ Shift button:\n-- Tapping this button will cause the next character recognized to be capitalized.\n\n++ \"Analog Clock\"\n\n++ Info button:\n-- Tapping this button displays a popup with \"About\" to bring up the splash\nscreen and \"Text -> Notepad\" to move recognized text into the notepad.\n\n++ \"Close box\":\n-- Closes application.\n\nCaveats:\n--------\n\n* Not well tested.\n\n* Truncates strokes taking longer than 1.5 seconds.  Sometimes will recognize\n  them, but unlikely for complex strokes.\n\n* Sometimes misses on quick strokes, especially small ones.  Try an 'X'\n  with a small, quickly drawn loop - it sometimes sees a 'V'.\n\n* Should be compiled with NTK 1.5.1, which might allow better algorithms\nfor handling quick strokes, but I haven't bought that yet.\n\n* Only the author's strokes have been seen.\n\n* Only tested on Newton MP 110.\n\n* No doubt other problems exist.\n\n\nLegal stuff\n-----------\n\nThis program is Copyright ) 1994, 1995 by James Thiele. It may be distributed\nfreely as long as the program is unmodified and is accompanied by this\nREADME file.\n\nBecause there are too many lawyers in the world, I add the following\nstatement:\n\nThis program is made available without any claim that it is suitable for\nany use.  The author's liability is limited to what was charged for it\nwhich was nothing.  It works OK on my MessagePad 100 running the 1.3 OS,\nbut I am not making any other statements of other systems it could or\nshould run on.\n\n\nAuthor\n------\n\nYou can let the author know what you think of this prgram by contacting him\nat:\n\nJames Thiele\njet@eskimo.com\nhttp://www.eskimo.com/~jet/\nJET1@aol.com (checked rarely)\n\n8217 5th Ave NE, #303\nSeattle, WA  98115\n\n(Addresses valid as of 14 August 1995)",
+   "chars": 2899
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "README.TXT",
+   "size": 2903,
+   "role": "document",
+   "kind": "text",
+   "download": "added/development/tools/Unistrokes1.1/README.TXT",
+   "added": true
+  },
+  {
+   "file": "UNISTROK.PKG",
+   "size": 24512,
+   "role": "package",
+   "download": "added/development/tools/Unistrokes1.1/UNISTROK.PKG",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

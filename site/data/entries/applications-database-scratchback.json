@@ -1,0 +1,30 @@
+{
+ "id": "applications-database-scratchback",
+ "docs": [
+  {
+   "file": "SCRATCH.TXT",
+   "kind": "text",
+   "text": "Scratch Back\n------------\nScratch pad backdrop application.\n\nWhat is Scratch Back?\n---------------------\nScratch Back is a minimalist backdrop application that still allows you to write, draw, and scribble.\n\nFeatures\n------------\nScratch pad backdrop.\nSave scratch pad to Notes application.\nUses almost 10k less frames heap than Notes.\nSmall footprint on the Newton (10k).\nAccepts backdrop buttons.\nAccepts I++ enhancement.\nNewton Assist will accept text from Scratch Back.\nEasy to use.\n\nRequirements\n------------\nScratch Back is available for Newton OS 2.0 and 2.1. It has been tested on a MessagePad 2000, eMate 300, and MessagePad 130. No testing on a MessagePad 120 has been done, but no foreseeable problems exist at this time.\n\nInstallation\n------------\nInstall ScratchBack.pkg as you would with other Newton software, by downloading it to your device using the Newton Connection Utilities, Newton Backup Utility, Newton Package Installer, or other package installation utility. Scratch Back will install an icon into the Extras Drawer.\n\nSelect Back Scratch by holding the pen down on the icon. Tap on the routing button (looks like a small envelope) and select Make Backdrop.\n\nBack Scratch must be installed on the internal store for it to be accepted as the backdrop application.\n\nScratch Pad\n-----------\nYou may use the blank area of the screen to draw, write, or scribble. The recognition settings are controlled by the Recognition Toggle button.\n\nWarning: Anything on the scratch pad will disappear if the Newton is reset. Do not store permanent information here.\n\nTap on the Save button to save the Scratch Pad to the Notes application.\n\nTap on the Clear button to clear the Scratch Pad. If you accidentally tap Clear, you may tap Undo to undo the clear.\n\nNote: The more writing or drawings on the Scratch Pad, the more heap Scratch Back uses. You may want to clear the Scratch Pad to make more heap available.\n\nBackdrop buttons\n----------------\nWhen you install backdrop buttons, they will be automatically installed on the status bar. See the instructions for each backdrop button on how to use them.\n\nShareware\n---------\nScratch Back is shareware. When unregistered, Scratch Back will work with no restrictions for 30 days. After that and until it is registered, Scratch Back will wait a 5 seconds delay and a reminder will appear 1) each time it is opened, 2) each time a backdrop button is added, and 3) each time the Save button is tapped.\n\nRegistration cost is US$10. You may register using Kagi through:\n\nA) World Wide Web at: <http://order.kagi.com/?6M>\n\nB) WWW Secure (SSL) Connection: <http://order.kagi.com/?6M&S>\n\nC) Using Flash Sheridan's Register for the Newton.\n\nFor more information visit Kagi at <http://www.kagi.com/>.\n\nRegistration\n------------\nOnce your payment is cleared, we will send you a validation code by email (or postal mail). Tap on the Info button (i). Choose About. Tap on Register. Make sure the name is correct and enter the validation code (all lowercase letters). Tap Validate.\n\nAbout Owner Card-based Registration\n-----------------------------------\nScratch Back uses Owner Card registration. This requires that your registered name appears on the active Owner Card.\n\nIf you do temporarily switch to another Owner Card, Scratch Back will give you a peaceful grace period to return to the registered Owner Card. If you do not switch to the original Owner Card within the grace period, Scratch Back will then give you warnings on each use. However, once you do return to the original Owner Card and use Scratch Back, the grace period will be reset.\n\nNewtonID\n--------\nScratch Back is NewtonID aware, and will use it if it is present on your Newton device. If you later remove the NewtonID user name, Scratch Back will use the Owner Card.\n\nNewtonID is an initiative proposed by Foundation Systems that provides a single stable user name to a Newton device. It requires that you install it in order to set your NewtonID user name. Once it is set, however, the software is not required and may be removed.\n\nVersion History\n---------------\n97.09.08\tInitial public release of version 1.0\n\nPlease send any problems, questions, suggestions, or comments.\n\ndeep focus designs\n<http://www.deepfocus.com/>\n<newton@deepfocus.com>\n\nScratch Back may be distributed as long as this Read Me file is included unmodified.\n\nNewton, MessagePad, Connection Utilities, Backup Utility, Package Installer, and Apple are registered trademarks of Apple Computer, Inc. and/or Newton, Inc.\n\nIn using this software, you understand and agree that this software is provided Ras isS without warranty of any kind.  The authors do not make any warranties, either expressed or implied, including but not limited to implied warranties of merchantability and fitness for a particular purpose, with respect to this software.\n\nIn no event shall the author be liable for any consequential, incidental, or special damages whatsoever (including without limitation, damages for loss of critical data, loss of profits, interruption of business and the like) arising out of the use or inability to use this software.\n\nIn registering this software, you are granted a nonexclusive license to use the software. Registration does not grant you any intellectual property rights in the software. The software is owned by yischon liaw and deep focus designs and is protected by United States Copyright Law and International Treaty provisions.\n\nCopyright )1997  yischon liaw and deep focus designs. All Rights Reserved.",
+   "chars": 5514
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "SCRATCH.PKG",
+   "size": 14120,
+   "role": "package",
+   "download": "added/applications/database/ScratchBack/SCRATCH.PKG",
+   "added": true
+  },
+  {
+   "file": "SCRATCH.TXT",
+   "size": 5515,
+   "role": "document",
+   "kind": "text",
+   "download": "added/applications/database/ScratchBack/SCRATCH.TXT",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

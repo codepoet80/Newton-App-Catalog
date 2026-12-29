@@ -1,0 +1,30 @@
+{
+ "id": "development-tools-shapesrus0-95",
+ "docs": [
+  {
+   "file": "README.TXT",
+   "kind": "text",
+   "text": "This application replaces \"NTK Shapes,\" an earlier\nversion of \"ShapeRus.\"  Name change to be cute :-).\n\n  This is version 0.9.5, it never seems quite ready\nfor 1.0.0  ;-) .\n\n  While developing NewtonGOLF(TM) I found the need to\nexperiment with different foreground and background\nfill pattern combinations to see what \"looked\" good\non a Newton MP screen.  So I put together this\nutility program.  If you find it useful, drop me a\nline via Email.  If you have suggestions, I'll take\nthem under advisement.  If you what to see the code\n(it ain't pretty :-( ) drop me a line and let\nme know \"what for\" and I may be willing to send it\nto you.\n\n  This utility allows a developer to see the\nvisual appearance of the various NTK Drawing\nshape attribute choices & their combinations.\n\n- You can choose what NTK Shape primitive to draw.\n- You can choose its foreground fill pattern.\n- You can choose its foreground pen pattern.\n- You can choose its background fill pattern.\n- You can choose the mode of fg/bg pixel interaction.\n- You can define your own pattern and use it\n  for fg fill, fg pen, or bg fill pattern.  It\n  also shows you the HEX pattern value needed\n  for NTK.  Tap in input grid to toggle on or off\n  the 8x8 pixel location.\n- You can define your own polygon shape to replace\n  the default polygon (pentagon) shape.  Polygon\n  input supports snap to grid option.  Tap (not\n  stroke) in input area to define polygon points.\n  Close the last point to the first point when\n  done.\n\n  The result of all these options and choices\nappears in the canvas located above the menu\nbuttons.\n\n    Copyright )1993 Newtainment Company\n             All Rights Reserved\n\n   *** Look for NewtonGOLF* Fall '93 ***\n\n      ShapesRus 0.9.5, by Kevin Hennessy\n           is released as Freeware\n               AOL: Bimmer Dob\n          KevinfH@Online.apple.com",
+   "chars": 1845
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "README.TXT",
+   "size": 1850,
+   "role": "document",
+   "kind": "text",
+   "download": "added/development/tools/ShapesRus0.95/README.TXT",
+   "added": true
+  },
+  {
+   "file": "SHAPESRU.PKG",
+   "size": 29404,
+   "role": "package",
+   "download": "added/development/tools/ShapesRus0.95/SHAPESRU.PKG",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

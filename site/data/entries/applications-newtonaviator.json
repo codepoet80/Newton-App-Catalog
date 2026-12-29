@@ -2,12 +2,26 @@
  "id": "applications-newtonaviator",
  "docs": [
   {
+   "file": "1.1/READMENE.TXT",
+   "kind": "text",
+   "text": "Newton Aviator 1.1 Demo\nJuly, 1997\n\nNewton Aviation Software\nhttp://www.pobox.com/~newtonaviator\nPO Box 991\nRedwood City, CA  94061\n\nnewtonaviator@pobox.com\n415-367-8527\n\nThis is a demo version of Newton Aviator 1.1.  It has all the features of the Newton Aviator 1.1 product, but it will expire 30 days after installing on your Newton.\n\nNewton Aviator is a flight-planning package for general aviation pilots.  It includes a database of U.S. public-use airports, and calculates great circle routes, wind triangles, weight and balance, density altitude, zulu time, etc.  The enclosed user's guide provides complete details.\n\nIf you like the demo and wish to order the full product version, please see our web site, or contact us directly.  Thank you for trying Newton Aviator.\n\nInstallation:\n\nDepending on whether your Newton runs a 1.x or 2.x version of the Newton OS, you should install EITHER aviatrd1.pkg or aviatrd2.pkg; it will do you no good to install both.  Users of 1.x Newtons may also want to install daylight.pkg, which gives you control over the daylight savings flag.\n\nYou will probably also want to install one or more of the airport database packages.  Regions correspond to issues of the Airport/Facilities Directory (A/FD).",
+   "chars": 1242
+  },
+  {
    "file": "Aviator.pdf",
    "kind": "pdf",
    "text": "",
    "download": "added/applications/NewtonAviator/Aviator.pdf",
    "chars": 25160,
    "preview": "Newton Aviator\nUser’s Guide\nCongratulations on your purchase of Newton\nAviator, the premier flight planning application for\nthe Newton. While we hope that the use of\nNewton Aviator is as intuitive as possible, we have\nprepared this guide to help you take advantage of\nall the capabilities of the product. This guide\ndescribes Newton Aviator version 1.2.\nInstallation\nNewton Aviator consists of an application package,\nand one or more airport database packages of U.S.\npublic-use airports. You can install as many of the\ndatabase packages as your Newton’s memory will\nallow. Note that installing more "
+  },
+  {
+   "file": "1.1/NEWTONA1/AVIATOR.PDF",
+   "kind": "pdf",
+   "text": "",
+   "download": "added/applications/NewtonAviator/1.1/NEWTONA1/AVIATOR.PDF",
+   "chars": 20559,
+   "preview": "Newton Aviator\nUser’s Guide\nCongratulations on your purchase of\nNewton Aviator, the premier flight\nplanning application for the Newton.\nWhile we hope that the use of Newton\nAviator is as intuitive as possible, we\nhave prepared this guide to help you take\nadvantage of all the capabilities of the\nproduct.\nInstallation\nNewton Aviator consists of an\napplication package, and one or more\nairport database packages of U.S. publicuse airports. You can install as many of\nthe database packages as your Newton’s\nmemory will allow. Note that installing\nmore databases, in addition to consuming\nmore memory, w"
   }
  ],
  "images": [],
@@ -18,6 +32,92 @@
    "download": "added/applications/NewtonAviator/Aviator.pdf",
    "role": "document",
    "kind": "pdf",
+   "added": true
+  },
+  {
+   "file": "1.1/READMENE.TXT",
+   "size": 1242,
+   "role": "document",
+   "kind": "text",
+   "download": "added/applications/NewtonAviator/1.1/READMENE.TXT",
+   "added": true
+  },
+  {
+   "file": "1.1/NEWTONA1/AVIATOR.PDF",
+   "size": 166182,
+   "download": "added/applications/NewtonAviator/1.1/NEWTONA1/AVIATOR.PDF",
+   "role": "document",
+   "kind": "pdf",
+   "added": true
+  },
+  {
+   "file": "1.1/NEWTONA1/AIRPORTS/ALASKAHA.PKG",
+   "size": 87688,
+   "role": "package",
+   "download": "added/applications/NewtonAviator/1.1/NEWTONA1/AIRPORTS/ALASKAHA.PKG",
+   "added": true
+  },
+  {
+   "file": "1.1/NEWTONA1/AIRPORTS/EASTCENT.PKG",
+   "size": 214016,
+   "role": "package",
+   "download": "added/applications/NewtonAviator/1.1/NEWTONA1/AIRPORTS/EASTCENT.PKG",
+   "added": true
+  },
+  {
+   "file": "1.1/NEWTONA1/AIRPORTS/NORTHCEN.PKG",
+   "size": 238100,
+   "role": "package",
+   "download": "added/applications/NewtonAviator/1.1/NEWTONA1/AIRPORTS/NORTHCEN.PKG",
+   "added": true
+  },
+  {
+   "file": "1.1/NEWTONA1/AIRPORTS/NORTHEAS.PKG",
+   "size": 195084,
+   "role": "package",
+   "download": "added/applications/NewtonAviator/1.1/NEWTONA1/AIRPORTS/NORTHEAS.PKG",
+   "added": true
+  },
+  {
+   "file": "1.1/NEWTONA1/AIRPORTS/NORTHWES.PKG",
+   "size": 142800,
+   "role": "package",
+   "download": "added/applications/NewtonAviator/1.1/NEWTONA1/AIRPORTS/NORTHWES.PKG",
+   "added": true
+  },
+  {
+   "file": "1.1/NEWTONA1/AIRPORTS/SOUTHCEN.PKG",
+   "size": 223336,
+   "role": "package",
+   "download": "added/applications/NewtonAviator/1.1/NEWTONA1/AIRPORTS/SOUTHCEN.PKG",
+   "added": true
+  },
+  {
+   "file": "1.1/NEWTONA1/AIRPORTS/SOUTHEAS.PKG",
+   "size": 227732,
+   "role": "package",
+   "download": "added/applications/NewtonAviator/1.1/NEWTONA1/AIRPORTS/SOUTHEAS.PKG",
+   "added": true
+  },
+  {
+   "file": "1.1/NEWTONA1/AIRPORTS/SOUTHWES.PKG",
+   "size": 153636,
+   "role": "package",
+   "download": "added/applications/NewtonAviator/1.1/NEWTONA1/AIRPORTS/SOUTHWES.PKG",
+   "added": true
+  },
+  {
+   "file": "1.1/NEWTONA1/FORNEWT1/AVIATRD1.PKG",
+   "size": 207484,
+   "role": "package",
+   "download": "added/applications/NewtonAviator/1.1/NEWTONA1/FORNEWT1/AVIATRD1.PKG",
+   "added": true
+  },
+  {
+   "file": "1.1/NEWTONA1/FORNEWTO/AVIATRD2.PKG",
+   "size": 164692,
+   "role": "package",
+   "download": "added/applications/NewtonAviator/1.1/NEWTONA1/FORNEWTO/AVIATRD2.PKG",
    "added": true
   },
   {

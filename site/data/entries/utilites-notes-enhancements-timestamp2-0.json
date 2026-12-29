@@ -6,6 +6,12 @@
    "kind": "text",
    "text": "Timestamp 2.0This is a Newton 2.0 only application.  If you load it on a previous version you will get an error.  Also, this application relies on certain undocumented features of the notepad and may break on future system upgrades.\nThis package adds a new action to the action (routing) button on the Notepad called \"Timestamp\".  When you select Timestamp that note is updated to the current date and time.  This has the effect of moving it forward in the notepad to the last item in the Notepad paper roll.  Tapping undo will put the old timestamp back on the note and the note will return to its previous position in the roll.\nYou can also select several items to be stamped by using the notepad overview.  When you choose Timestamp all the items are updated to the current time.   The exact position of the selected items in the list cannot be determined relative to each other.\nThis package is an extension and shows up in the extras drawer in the extensions folder.  Revision History:12/4/95 - Newton 2.0 version.7/14/95 - Initial Public Version - Updated private version to use NTK 1.5 This package is free but Copyright 1995 Jim Bailey.\nThis Package can be freely redistributed to electronic sites as long as it is posted in its entirety, including this README.  It can't be sold as a standalone package or as part of commercial package without my written permission.-- Jim Bailey email: <mail to: jdb@shore.net>web: <http://www.tiac.net/users/jdb/index.html>",
    "chars": 1467
+  },
+  {
+   "file": "December 1995/README.TXT",
+   "kind": "text",
+   "text": "Timestamp 2.0\n\nThis is a Newton 2.0 only application.  If you load it on a previous version you will get an error.\n\nThis package adds a new action to the action (routing) button on the Notepad called \"Timestamp\".  When you select Timestamp that note is updated to the current date and time.  This has the effect of moving it forward in the notepad to the last item in the Notepad paper roll.  Tapping undo will put the old timestamp back on the note and the note will return to its previous position in the roll.\n\nYou can also select several items to be stamped by using the notepad overview.  When you choose Timestamp all the items are updated to the current time.   The exact position of the selected items in the list cannot be determined relative to each other.\n\nThis package is an extension and shows up in the extras drawer in the extensions folder.\n\nRevision History:\n12/4/95 - Newton 2.0 version.\n\n7/14/95 - Initial Public Version - Updated private version to use NTK 1.5\n\nThis package is free but Copyright 1995 Jim Bailey.\n\nThis Package can be freely redistributed to electronic sites as long as it is posted in its entirety, including this README.  It can't be sold as a standalone package or as part of commercial package without my written permission.\n\n--\nJim Bailey\nInternet: jdb@tiac.net      NewtonMail: jdb (jdb@eworld.com)",
+   "chars": 1341
   }
  ],
  "images": [],
@@ -22,6 +28,21 @@
    "size": 2520,
    "role": "package",
    "download": "unna/utilites/notes_enhancements/Timestamp2.0/Timestamp.pkg"
+  },
+  {
+   "file": "December 1995/README.TXT",
+   "size": 1345,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/notes_enhancements/Timestamp2.0/December 1995/README.TXT",
+   "added": true
+  },
+  {
+   "file": "December 1995/TIMESTMP.PKG",
+   "size": 2520,
+   "role": "package",
+   "download": "added/utilites/notes_enhancements/Timestamp2.0/December 1995/TIMESTMP.PKG",
+   "added": true
   }
  ],
  "notPackages": []

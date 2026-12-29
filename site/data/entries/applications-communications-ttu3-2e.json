@@ -1,0 +1,60 @@
+{
+ "id": "applications-communications-ttu3-2e",
+ "docs": [
+  {
+   "file": "README.TXT",
+   "kind": "text",
+   "text": "transForm Transfer Utility (TTU) for Newton\n\ntransForm Transfer Utility (TTU) is a free helper application that allows you to transfer transForm entries from Newton to a desktop computer via a serial connection and a standard terminal emulator. To test/use the software you will need the following:\n\n1) A MessagePad 100, MessagePad 110, MessagePad 120, Motorola Marco, or a MessagePad 120 with Newton 2.0. (I'm sorry, but because of changes in Apple's compiler the code will not work with the Original MessagePad or the Sharp ExpertPad.)\n\n2) A serial cable to connect your Newton to your desktop computer.\n\n3) A terminal emulation program that runs on your desktop computer.\n\nIn this distribution:\n\nTTU32E.PKG is the application (47K).\nGUIDE.PDF is an Adobe Acrobat file containing instructions for using TTU.\nGUIDE.TXT is a simple text file containing instructions for using TTU.\n\nMany thanks to the Newton AI group at Washington State University.\n\nFor more information about transFer and transForm, please see http://www.eecs.wsu.edu/~schlimme/newton/transForm.shtml .\n\n13 December 1995\n\n)1995 Jeffrey C. Schlimmer, Washington State University, newton@eecs.wsu.edu.",
+   "chars": 1167
+  },
+  {
+   "file": "GUIDE1.TXT",
+   "kind": "text",
+   "text": "transForm Transfer Utility\nRelease Notes\nTo upload the data you collect with transForm, you need transForm Transfer Utility (TTU). With TTU you can extract transForm data from Newton and insert it into a database or spreadsheet program on a desktop computer. TTU returns transForm entries in the standard, tab separated format with one line per entry. TTU supports cross platform communications to any computer that can make a simple serial connection. This includes Macintosh, MS DOS, Windows, OS/2, and many others.\nTo use TTU,\nYou need the following:\n1.\tA copy of transForm installed on a MessagePad 100, 110, or 120 running Newton 1.x or 2.0 operating system.\n2.\tA terminal emulation program that runs on your desktop computer. Sample terminal emulation programs for Macintosh include: FreeTerm, ZTerm, and ClarisWorks. Comparable programs are available for MSDOS, Windows, OS/2 computers, and others.\n3.\tA serial cable to connect your desktop computer to your Newton.\nTo initialize TTU,\n1.\tLaunch TTU on Newton and tap RConnectS.\n2.\tLaunch the terminal emulation program on your desktop computer.\n3.\tConfigure the terminal emulation program for\n%\t9600 Baud\n%\t8 Data bits\n%\t1 Stop bit\n%\tNo parity\nAll commands are typed into the terminal emulation program running on the desktop computer. TTU responds to these commands and performs the appropriate actions on Newton, returning information as needed. Commands may be typed in either upper or lower case letters; TTU is not case-sensitive.\nNOTE: transForm is not designed to run concurrently with TTU. Specifically, if you use TTUUs DELETE command and transForm is open, transForm will raise an exception. We recommend that you close transForm before running TTU and using its DELETE command.\nTo find out what transForm layouts are installed on Newton,\n1.\tInitialize TTU and a desktop terminal emulation program as described above.\n2.\tChoose RText captureS (or something similar) in the terminal emulation program to save TTUUs output to a file.\n3.\tType RQUERY:S in the terminal emulation program.\nTTU will respond with the number of transForm layouts on Newton, and for each of these, the name of the layout, the number of entries, the date the layout was last modified, and its author. Here is an example query and TTUUs response:\nQUERY:\nLAYOUTS: 2\nLAYOUT NAME: Phone Message\nENTRIES: 1\nDATE: 1995 12 4\nAUTHOR: Jeffrey C. Schlimmer\nLAYOUT NAME: Untitled\nENTRIES: 3\nDATE: 1995 12 4\nAUTHOR:\nEND:\nTo retrieve transForm entries from Newton,\n1.\tInitialize TTU and a desktop terminal emulation program as described above.\n2.\tChoose RText captureS (or something similar) in the terminal emulation program to save TTUUs output to a file.\n3.\tType RGET:S followed by the name of the appropriate transForm layout in the terminal emulation program.\nTTU will respond with the names of the transForm fields separated by tabs on the first line, and the values of fields separated by tabs on successive lines, one line for each transForm entry. Here is an example retrieval and TTUUs response:\nGET: Untitled\nTo        From      Phone     Urgent?\nJeff      John      111-1111  No\nSam       Sally     222-2222  Yes\nTom       Theresa   333-3333  No\nEND:\nTo delete transForm entries from Newton,\n1.\tInitialize TTU and a desktop terminal emulation program as described above.\n2.\tType RDELETE:S followed by the name of the appropriate transForm layout in the terminal emulation program.\nTTU will delete all previous entries for the specified transForm layout and create one blank entry. (transForm requires that each layout have at least one entry.) Deleting all entries cannot be undone, so choose this action with caution. Here is an example deletion and TTUUs response:\nDELETE: Phone Message\nEND:\nTo report problems with TTU,\nsend e-mail to newton@eecs.wsu.edu . Please include as much of the following as possible:\n%\tModel and operating system version of Newton.\n%\tAmount of memory free on internal and on PC RAM card (if applicable).\n%\tVersion of transForm. (The latest version as of this writing is 0.32.)\n%\tNumber of layouts.\n%\tResult of RQUERY:S.\n%\tWhether the problem persists after resetting Newton.\nhttp://www.eecs.wsu.edu/~schlimme/newton/transForm.shtml",
+   "chars": 4199
+  },
+  {
+   "file": "GUIDE.PDF",
+   "kind": "pdf",
+   "text": "",
+   "download": "added/applications/communications/TTU3.2E/GUIDE.PDF",
+   "chars": 4285,
+   "preview": "transForm Transfer Utility\nRelease Notes\nTo upload the data you collect with transForm, you need transForm Transfer Utility (TTU). With\nTTU you can extract transForm data from Newton and insert it into a database or spreadsheet\nprogram on a desktop computer. TTU returns transForm entries in the standard, tab separated\nformat with one line per entry. TTU supports cross platform communications to any computer that\ncan make a simple serial connection. This includes Macintosh, MS DOS, Windows, OS/2, and\nmany others.\n\nTo use TTU,\nYou need the following:\n1. A copy of transForm installed on a Message"
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "GUIDE.PDF",
+   "size": 8837,
+   "download": "added/applications/communications/TTU3.2E/GUIDE.PDF",
+   "role": "document",
+   "kind": "pdf",
+   "added": true
+  },
+  {
+   "file": "GUIDE1.TXT",
+   "size": 4200,
+   "role": "document",
+   "kind": "text",
+   "download": "added/applications/communications/TTU3.2E/GUIDE1.TXT",
+   "added": true
+  },
+  {
+   "file": "README.TXT",
+   "size": 1167,
+   "role": "document",
+   "kind": "text",
+   "download": "added/applications/communications/TTU3.2E/README.TXT",
+   "added": true
+  },
+  {
+   "file": "TTU32E.PKG",
+   "size": 47976,
+   "role": "package",
+   "download": "added/applications/communications/TTU3.2E/TTU32E.PKG",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

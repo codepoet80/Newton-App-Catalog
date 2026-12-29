@@ -1,0 +1,30 @@
+{
+ "id": "applications-database-qfconversionutil1-2",
+ "docs": [
+  {
+   "file": "CONVERS.TXT",
+   "kind": "text",
+   "text": "QF Conversion Utility Version 1.2 ReadMe-- 4/18/94\n==================================================\n\nThe QF Conversion Utility allows you to convert worksheets created\nwith Version 1.0x of QuickFigure to the format used by QuickFigure\nVersion 1.1 and subsequent.\n\nConverting Files\n================\n\nWhen you open the conversion utility, it checks the status of your\nQuickFigure soup (\"qfig:donv\"). If it finds that there are entries\nin the old format, it displays the number of entries in the soup. To\nconvert those entries, tap the \"Convert\" Button.\n\nWhen the Converter is done, it will ask you if you want to delete your\nold entries. It does this because while translating the entries, it saves\nthe old entries in a soup called \"qftmp:donv\". If you have a soup utility,\nyou could rename this soup to \"qfig:donv\" and use those old entries with\nan older version of QuickFigure. In most cases, though, you want to tap\n\"OK\" when asked if you want to delete the old entries.\n\nRemoving QuickFigure\n====================\n\nIf you want to remove QuickFigure entirely from your Newton, start the\nConversion Utility and tap \"Remove All.\" This will completely remove the\n\"qfig:donv\" soup from your Newton, and all of your worksheets will be\ndeleted (you still need to remove the QuickFigure application by tapping\n\"Remove Software\" from either the card icon or prefs-memory).\n\nChanges From Previous Versions\n==============================\n\nChanges from Version 1.1:\n\n1. Conversion utility now converts soups with a mix of old and new format\nentries.\n\nQuestions and Comments\n======================\n\nAs always, please send your questions and comments to:\n\nInternet: \t\tdonv@teleport.com\nNewtonMail:\t\tDonV\nAOL:\t\t\tPelicanInc\nCompuserve:\t\t70540,2422\n\nUS Mail:\n\n\tDon A. Vollum\n\tP.O. Box 1894\n\tPortland, Oregon  97207\n\nThanks!",
+   "chars": 1809
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "CONVERS.TXT",
+   "size": 1814,
+   "role": "document",
+   "kind": "text",
+   "download": "added/applications/database/QFConversionUtil1.2/CONVERS.TXT",
+   "added": true
+  },
+  {
+   "file": "QFCONVER.PKG",
+   "size": 14052,
+   "role": "package",
+   "download": "added/applications/database/QFConversionUtil1.2/QFCONVER.PKG",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

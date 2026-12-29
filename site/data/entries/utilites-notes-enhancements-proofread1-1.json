@@ -8,6 +8,12 @@
    "chars": 1941
   },
   {
+   "file": "1.0/README.TXT",
+   "kind": "text",
+   "text": "ProofRead 1.0\n-------------\nJuly 25, 1996\n\n\nAbout ProofRead\n---------------\nProofRead is a text correction utility for the\nNewton. ProofRead will work in Notes or any view which accepts text input.\nProofRead is extensible, meaning one can choose which parts to install. ProofRead\n1.0 comes pre-installed with a text search and replace function. Future ProofRead\ncomponents include: spell checker, grep, style search and replace, and more.\n\nIf you are a developer or a user who would like more information about extending\nProofRead, contact us at the address given below for the public API for ProofRead\nextensions.\n\n\nInstalling and Using ProofRead\n------------------------------\nProofRead requires the Newton 2.0 OS.\n\nInstall ProofRead with Newton Backup Utility or any third-party package\ndownloading program.\n\nProofRead will install a button in the Notepad's status bar, as well as being\nvisible in the Extras Drawer. Tapping on ProofRead's icon brings up a floating\nview with the following:\n\n\nMain View\n---------\no Search entryline: The string to search for o Replace\n  entryline: The string to replace with o Correct Notes Only: Check this to\n  correct the current Note in the Notepad\n\nUncheck this to correct the current key view (where the caret is located).\n\no New Note (only visible when Correct Notes Only is checked). Make a new note\n  from the ProofRead text.\n\n\nStatus Bar Buttons\n------------------\no Info Button: Tap this to see the about screen.\no Correct Button: Tap this to correct the current Note or key view.\no Ext Button: Select from the popup the extension you wish to use.\n\no Hilite Button: Tap this to temporarily hilite the current key view.\no Shrink Button: Tap this to shrink ProofRead to a small draggable view.\n\n\nYou can undo ProofRead operations made on the current key view but not on those\noperations on entire notes. You may wish to check the New Note checkbox to ensure\nthat the original text it not modified by ProofRead.\n\n\nCost and Registration\n---------------------\n\nShareware: US$20\n\no PREFERRED. Pay by cash, check, or money order to the address given below.\n\no COMING SOON! You will soon be able to pay with credit card via email using\nFlash Sheridan's Register program and through the web. Please visit our web site\nfor more information.\n\n\nContacting Us\n-------------\nFoundation Systems\n3829 Radcliffe Lane\nSan Diego, CA 92122\nUSA\n\nemail: atow@tow.com\nWWW:   http://www.tow.com/atow/FS/\n\n\nStandard Disclaimer\n-------------------\nProofRead is Copyright ) 1996 by Foundation Systems. It may  be distributed\nfreely for non-commercial purposes with this readme file.  All rights to\nthis software are reserved by Foundation Systems. We assume no risk\nin the use of this software.",
+   "chars": 2714
+  },
+  {
    "file": "proofread-1.1-source.sit.hqx/ProofRead 1.1 Code/Project Data",
    "kind": "text",
    "text": "constant kAppTitle := \"ProofRead 1.1\";\nconstant kSoupName := kAppString;\nconstant kButtonSymbol := kAppSymbol;\n\n\nOpenResFile(HOME&\"Resources\");\n\tkButtonIcon := GetPictAsBits(\"buttonIcon\", nil);\nCloseResFile();\n\n\nDefConst('kMyAuxButton, {_proto: protoPictureButton,\n\tdestApp: 'paperRoll,\n\ticon: kButtonIcon,\n\tviewBounds: {left: 3, top: 0, right: 16, bottom: 0},\n\n\tbuttonClickScript: func() begin\n\t\tGetRoot().(kAppSymbol):open();\n\tend,\n});\n\n\nDefConst('kSearchNReplaceItem, {\titem: \"Search & Replace\",\n\t\t\t\t\t\t\t\t\t\t\t\tappSymbol: kAppSymbol,\n\t\t\t\t\t\t\t\t\t\t\t\ttheView: 'SearchView,\n\t\t\t\t\t\t\t\t\t\t\t\tfuncSym: 'SearchReplace,\n\t\t\t\t\t\t\t\t\t\t });\n\n\n\t/*************** Preferences Frames ***************/\n\nDefConst('kDefaultPrefs, { correctNotesOnly: true,\n\t\t\t\t\t\t\t\t\tnewNote: nil,\n\t\t\t\t\t\t\t\t });\n\n\nDefConst('kDefaultPrefs2, { date: nil, regCode: nil, ownerName: nil });\n\n\n\t/*************** Notification Messages ***************/\n\nconstant kNotify_RichText := \"The text contains non-ASCII characters. ProofRead cannot continue.\";\nconstant kNotify_MissingExtension := \"The selected extension is either missing or broken,\";\nconstant kNotify_NoteNotVisible := \"The Notepad must be visible.\";\nconstant kNotify_NoKeyView := \"There is no key view selected.\";\nconstant kNotify_HiliteKeyViewOnly := \"Notes cannot be hilited, only key views\";\n\n\t/*************** Install & Remove Scripts ***************/\n\nInstallScript := func(partFrame)\nbegin\n\tRegAuxButton (kButtonSymbol, kMyAuxButton);\nend;\n\n\nRemoveScript := func(packageFrame)\nbegin\n\tUnRegAuxButton(kButtonSymbol);\nend;",
@@ -72,6 +78,28 @@
    "file": "proofread-1.1-source.sit.hqx/ProofRead 1.1 Code/searchView.t",
    "size": 3185,
    "role": "other",
+   "added": true
+  },
+  {
+   "file": "1.0/FSREG.PKG",
+   "size": 10592,
+   "role": "package",
+   "download": "added/utilites/notes_enhancements/Proofread1.1/1.0/FSREG.PKG",
+   "added": true
+  },
+  {
+   "file": "1.0/PROOF.PKG",
+   "size": 18948,
+   "role": "package",
+   "download": "added/utilites/notes_enhancements/Proofread1.1/1.0/PROOF.PKG",
+   "added": true
+  },
+  {
+   "file": "1.0/README.TXT",
+   "size": 2717,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/notes_enhancements/Proofread1.1/1.0/README.TXT",
    "added": true
   }
  ],

@@ -254,6 +254,9 @@
     }
     // the screenshot, with the short description beside it
     var shots = e.screenshots && e.screenshots.length ? '<div class="shots">' + e.screenshots.map(function (s) {
+      // curated.json's contentNote, such as "Contains nudity": shown only when asked for
+      if (e.contentNote) return '<button type="button" class="reveal" data-src="data/' + esc(s) + '"><strong>' +
+        esc(e.contentNote) + '</strong><span>Show the screenshot</span></button>';
       return '<img src="data/' + esc(s) + '" alt="screenshot">';
     }).join('') + '</div>' : '';
     var blurb = e.description ? '<div class="blurb"><p>' + esc(e.description) + '</p>' +
@@ -497,7 +500,7 @@
   }
 
   function cardHTML(it) {
-    var e = it.e, shot = e.screenshots && e.screenshots[0];
+    var e = it.e, shot = !e.contentNote && e.screenshots && e.screenshots[0];
     var art = shot ? '<img class="shot" src="data/' + esc(shot) + '" alt="" loading="lazy">'
       : '<div class="noshot">' + iconHTML(e) + '</div>';
     var text = it.blurb || e.description || e.summary || '';
@@ -529,7 +532,7 @@
     entries.forEach(function (e) { counts[e.category[0]] = (counts[e.category[0]] || 0) + 1; });
     var cats = Object.keys(counts).sort(function (a, b) { return counts[b] - counts[a]; }).slice(0, 8);
     var collage = (home.hero ? homeItems(home.hero) : featured)
-      .filter(function (it) { return it.e.screenshots; }).slice(0, 3);
+      .filter(function (it) { return it.e.screenshots && !it.e.contentNote; }).slice(0, 3);
     var h = '<div class="hero"><div class="hero-text">' +
       '<img src="logo.svg" alt="" class="hero-logo"><h1>Newton App Catalog</h1>' +
       '<p class="intro">' + esc(home.intro || '') + '</p>' +
@@ -649,6 +652,15 @@
     x.onerror = function () { cb(null); };
     x.send();
   }
+
+  document.addEventListener('click', function (ev) {
+    var b = ev.target.closest && ev.target.closest('.reveal');
+    if (!b) return;
+    var img = document.createElement('img');
+    img.src = b.getAttribute('data-src');
+    img.alt = 'screenshot';
+    b.parentNode.replaceChild(img, b);
+  });
 
   // emulator.json: what happened when each app ran in Einstein
   function merge(data, runs) {

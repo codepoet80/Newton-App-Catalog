@@ -1,0 +1,30 @@
+{
+ "id": "utilites-shortcuts-nomorekeys1-1",
+ "docs": [
+  {
+   "file": "NOMOREK1.TXT",
+   "kind": "text",
+   "text": "No More Keys v1.1\n====================\n\n\nOverview\n--------\n\nNo More Keys is an application which replaces the QWERTY keyboard with\nGraffiti when the user double taps.  The QWERTY keyboard is still available\nthrough the keyboard button.  This package will not appear in the\nextras drawer, and makes an effort to be as invisible as possible.\n\n\nChanges from 1.0\n----------------\n\nBeing able to access the Newton alphanumeric keyboard from the keyboard\nbutton is the only change since 1.0.\n\n\nInstallation\n------------\n\nTo use this package, simply load it after Graffiti has already been loaded.\nIf all of your packages are being kept on the same store, that will do it.\nOn the other hand, if you are dividing all of your packages between internal\nand a card, Graffiti will need to be internal and this application on the\ncard.\n\n\nUninstallation\n--------------\n\nIf you decide that you miss the hunt and peck keyboard lifestyle, this\npackage will have to be removed to reinstate the keyboard.\n\n\nThings won't break when...\n--------------------------\n\nConsidering that my bread and butter come from software quality assurance,\nif there is a bug in this application, the guys I work with will never let\nme forget it.  Therefore, these are some of the things I made sure worked:\n\nIf Graffiti is installed after No More Keys, the application won't work it's\nmagic and after a reset, will tell the user of the situation.\n\nIf Graffiti is removed after being patched into the keyboard, no problem.\nThe No More Keys application will also be removed since it will need to be\ninstalled after Graffiti anyways.  The keyboard will go back to normal.\n\nIf No More Keys is removed after patching Graffiti into the keyboard,\nthe origional keyboard will be replaced before the application is removed.\n\nIf No More Keys and Graffiti are on a card which is removed there will\nbe no problems, the origional keyboard will be replaced.\n\nIf Graffiti is internal and No More Keys is on the card and the card\nis removed, the origional keyboard will be replaced.\n\nIf Graffiti is on a card and No More Keys is on the internal and the card\nis removed, the origional keyboard will be replaced and No More Keys removed\nwhen it notices that Graffiti is no longer there.\n\nBacking up and restoring from a card.\n\n\nThings won't work when...\n-------------------------\n\nWhen you backup and restore from the connection kit, there will be problems.\nThis is because of the installation order requirement.  What will happen is\nthe device will reset, then No More Keys will tell you that it needs to\nbe loaded after Graffiti.  Since the restores are successful, you don't need\nto worry about this too much.  I am looking into the fix.\n\n\nFeedback\n--------\n\nTo send me comments or suggestions, please contact me via email at\nsilver@eworld.com.\n\n\nIn closing...\n-------------\n\nNewton, MessagePad, Connection Kit and Apple are registered trademarks\nof Apple Computer, Inc.  Graffiti is a trademark of Palm Computing.\n\nPlease contact the authors if you plan to include it in some sort of\nshareware/freeware collection or bundle it with a commercial product.\n\nIn using this software, you understand and agree that this software is\nprovided \"as is\" without warranty of any kind.  The authors do not make any\nwarranties, either expressed or implied, including but not limited to\nimplied warranties of merchantability and fitness for a particular purpose,\nwith respect to this software.\n\nIn no event shall the authors be liable for any consequential,\nincidental, or special damages whatsoever (including, without limitation,\ndamages for loss of critical data, loss of profits, interruption of\nbusiness and the like) arising out of the use or inability to use this\nsoftware.",
+   "chars": 3712
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "NOMOREK.PKG",
+   "size": 7632,
+   "role": "package",
+   "download": "added/utilites/shortcuts/NoMoreKeys1.1/NOMOREK.PKG",
+   "added": true
+  },
+  {
+   "file": "NOMOREK1.TXT",
+   "size": 3716,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/shortcuts/NoMoreKeys1.1/NOMOREK1.TXT",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

@@ -1,0 +1,30 @@
+{
+ "id": "utilites-chemwriteformat0-95",
+ "docs": [
+  {
+   "file": "README.TXT",
+   "kind": "text",
+   "text": "WriteHere Write Format: Chemical Formulae, version 0.95\nFoundation Systems and Adam Tow\nCopyright )1996-1997 Foundation Systems. All rights reserved.\n-------------------------------------------------------------\n\nThis auto-part installs a WriteHere Write Format that transforms any text\ncontaining mixed alphabetic and numeric characters into correct chemical\nformulae.\n\nFor example: H20 becomes H 2(subscripted) O\n\n\t\t\t H2PO3- becomes H 2(subscript) PO 3(subscript) -(superscript)\n\nSelecting the Write Format from the \"text correction\" menu (in the WriteHere\ntoolbar, below the register button)when no selection is present will turn on\nor off the the Write Format for inputted text.\n\nSelecting text and choosing this Write Format  will transform\nthe selected text only.\n\nNOTE: Write Format don't work properly with multiple selected view. Do not\nselect multiple views (when a border is shown around text) and use a\nWrite Format.\n\nThis Write Format is free. Enjoy.",
+   "chars": 963
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "README.TXT",
+   "size": 964,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/ChemWriteFormat0.95/README.TXT",
+   "added": true
+  },
+  {
+   "file": "WHCHEMFO.PKG",
+   "size": 3328,
+   "role": "package",
+   "download": "added/utilites/ChemWriteFormat0.95/WHCHEMFO.PKG",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

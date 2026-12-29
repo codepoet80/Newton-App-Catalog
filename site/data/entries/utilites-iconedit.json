@@ -1,0 +1,30 @@
+{
+ "id": "utilites-iconedit",
+ "docs": [
+  {
+   "file": "ICONED.TXT",
+   "kind": "text",
+   "text": "Icon Editor for Newton\n\nDownload english (Mac)\nDownload english (PC)\nDownload deutsch (Mac)\nDownload deutsch (PC)\n\nGive me your feedback please!\n\n                                   [Image]\n\nThis is a little tool, written to demonstrate the ability to change icons\nwith \"SBM Utilities\".\n\nOn top of the screen is a list with icons you save till now. In the lower\npart of the screen will be shown the name of the selected icon and you can\nsee the icon zoomed by 5 and in original size. To the right of the big icon\nyou can select the drawing color (the column with the pen at the top) and\nthe filling color by tapping the little squares. The selected color is\nmarked by a dotted frame.\n\nRight under the big icon (where you will do all the drawing) you can choose\nthe drawing tool.\n\nPen\n\nThe pen will draw pixels as you move. Note that if you move too quickly not\nall pixels will be drawn.\n\nLine\n\nHold down the pen at the position where the line should start. Move the pen\nto the destination and lift it.\n\nRectangle\n\nHold down the pen at the position where you would have the first edge of the\nrectangle. Move the pen in the direction of the desired diagonale for the\nrectangle.\n\nOval\n\nLike rectangle but draws an oval.\n\nDotted rectangle and oval\n\nThere are also filled versions of rectangle and oval.\n\nEraser\n\nWith the eraser you can scrub out all the pixels of the icon.\n\nIcon Editor supports undo/redo for all the tools.\n\nStatus bar\n\nThere are buttons in the status bar to create a new icon, to save\nmodifications or to delete an existing icon.\n\nThe size of the icons is restricted to 31x29 pixels. This is the\nrecommendation for extras icons.\n\nPlanned for the future:\n- edit masks\n- edit gray icons for Newton 2.1\n- save the icons in different soups\n- rename or copy icons\n\nCopyright ) 1997 Holger Mller",
+   "chars": 1803
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "ICONED.TXT",
+   "size": 1832,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/Iconedit/ICONED.TXT",
+   "added": true
+  },
+  {
+   "file": "ICONEDIT.PKG",
+   "size": 22216,
+   "role": "package",
+   "download": "added/utilites/Iconedit/ICONEDIT.PKG",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

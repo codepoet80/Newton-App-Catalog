@@ -8,6 +8,12 @@
    "chars": 6772
   },
   {
+   "file": "1.1/README.TXT",
+   "kind": "text",
+   "text": "Area Code Change 1.1\n--------------------\nCopyright )1997\nFoundation Systems and Adam Tow\nAll rights reserved\n\nMay 22, 1997\n\n\nWhat is Area Code Change?\n-------------------------\nCertain parts of the country are switching their area codes; rather\nthan going through each entry individually, users can now use\nArea Code Change to automatically update their Name soup entries\nto the new area codes!\n\n\nWhat's New in Version 1.1?\n--------------------------\n o Made on-line instructions clearer\n o Removed restriction on area codes from 3 digits to any number of digits.\n\n\nSystem Requirements\n-------------------\nAny Newton -- from the original MessagePad to the MessagePad 2000 --\nand between 6K to 11K of free storage space.\n\n\nInstallation\n------------\nInstallation is simple. Install Area Code Change using Newton Backup\nUtility(tm), Newton Connection Utilities, or any other package downloading\napplication.\n\n\nUsage\n-----\nTapping on Area Code Change's icon in the Extras Drawer will\nopen the application. Follow these simple steps to change area codes:\n\n  1. (Optional) Enter the name of the city to limit the search.\n\n  2. Enter the area code that you want to change. This is the\n     search area code.\n\n  3. Enter the area code that will replace the search area code.\n     This is the replace area code.\n\nIf you enter a city, Area Code Change will operate much faster since it\nwill not have to iterate through every entry in the Names soup. If you\nwant to replace every entry with the search area code with the replace\narea code, leave the city field blank.\n\n\nPricing and Availability\n------------------------\nArea Code Change is free.\n\nYou can always find the latest version of Area Code Change at\nFoundation System's website:\n\n\thttp://www.tow.com/index.html\n\nContacting us\n-------------\n\nAt Foundation Systems, your opinion is very important. We can't always\ncreate perfect applications, but, with your help, perhaps we can get as\nclose to perfection as possible.\n\nSo, if you have any comments or suggestions on any of our products, feel\nfree to contact us at:\n\n\tmailto:info@tow.com\n\thttp://www.tow.com/",
+   "chars": 2105
+  },
+  {
    "file": "areacode-2.1-source.sit.hqx/Area Code Change 2.1 Code/Project Data",
    "kind": "text",
    "text": "constant kVersion := 2.1;\nconstant kVersionStr := \"2.1\";\nconstant kAppTitle := \"Area Code Change\" && kVersionStr;\n\nDefConst('kDefaultPrefs, { });\n\nconstant kPrefixMemorySymbol := '|Prefix:ARA:ATOW|;\nconstant kCityMemorySymbol := '|City:ARA:ATOW|;\nconstant kAreaCodeMemorySymbol := '|Area Code:ARA:ATOW|;\n\nOpenResFile(HOME&\"Resources\");\n\tDefConst('kAppIcon, GetPictAsBits(\"appIcon\", nil));\nCloseResFile();",
@@ -142,6 +148,21 @@
    "size": 235,
    "role": "document",
    "kind": "text",
+   "added": true
+  },
+  {
+   "file": "1.1/AREACOD2.PKG",
+   "size": 10316,
+   "role": "package",
+   "download": "added/utilites/keyboards/AreaCodeChange2.0/1.1/AREACOD2.PKG",
+   "added": true
+  },
+  {
+   "file": "1.1/README.TXT",
+   "size": 2114,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/keyboards/AreaCodeChange2.0/1.1/README.TXT",
    "added": true
   }
  ],
