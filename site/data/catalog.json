@@ -402,6 +402,7 @@
   "MakeItSo": "MakeItSo",
   "ics": "Innovative Computer Solutions",
   "fstltna": "Marisa Giancarla",
+  "EAG": "Eagan Rackley",
   "JLAFF": "Joseph Laffey",
   "SDog": "Smart Dog Software",
   "Baklava": "Baklava",
@@ -253550,6 +253551,122 @@
    "descriptionSource": "about"
   },
   {
+   "id": "games-newtendo",
+   "path": "games/Newtendo",
+   "category": [
+    "games"
+   ],
+   "folder": "Newtendo",
+   "packages": [
+    {
+     "file": "Newtendo-0.7-preview.pkg",
+     "sha1": "9aac4befcf6d81a3db4b9dc64ed7cd7846c0a6c6",
+     "size": 134644,
+     "name": "newtyES:EAG",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a91993-1995 Apple Computer, Inc.  All rights reserved.",
+     "created": "2004-10-11",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": ":ObjectsNoDebug:primitive.sym@0x0000F2F4,:Objects:NES.sym@0x00002188",
+       "app": "newtyES:EAG",
+       "title": "newtyES",
+       "viewSize": [
+        44,
+        -2
+       ],
+       "viewJustify": 248,
+       "iconPro": true
+      }
+     ],
+     "download": "added/games/Newtendo/Newtendo-0.7-preview.pkg",
+     "role": "alt"
+    },
+    {
+     "file": "Newtendo.pkg",
+     "sha1": "37c1f3cad704da5448d1cbd736702636c6d43325",
+     "size": 76384,
+     "name": "newtyES:EAG",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a91993-1995 Apple Computer, Inc.  All rights reserved.",
+     "created": "2004-02-13",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": ":ObjectsNoDebug:primitive.sym@0x0000D7D0,:Objects:NES.sym@0x00002014",
+       "app": "newtyES:EAG",
+       "title": "newtyES",
+       "viewSize": [
+        290,
+        400
+       ],
+       "iconPro": true
+      }
+     ],
+     "download": "added/games/Newtendo/Newtendo.pkg",
+     "role": "main"
+    }
+   ],
+   "docs": [
+    {
+     "file": "ReadMe.txt",
+     "kind": "text",
+     "chars": 897
+    }
+   ],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-28",
+   "provenance": "By Eagan Rackley, 2004. Newtendo.pkg was read from a card image shared by Marisa Giancarla at newtoncity.org; the 0.7 preview is from the author's page in the Wayback Machine.",
+   "title": "Newtendo",
+   "appSymbols": [
+    "newtyES:EAG"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "2.1",
+    "os1": false,
+    "os20": false,
+    "os21": true,
+    "mp100": false,
+    "mp120_20": false,
+    "mp2000": true,
+    "emate": false,
+    "viewSize": [
+     290,
+     400
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "EAG"
+   ],
+   "summary": "Newtendo A NES emulator for the MessagePad 2000 and 2100. Copyright 2004 Eagan Rackley. Logo: Aaron Nanto. Interface: Indigo Kelleigh. FILES (install one, not both) Newtendo.pkg the February 2004 version Newtendo-0.7-preview.pkg an early copy of version 0.7, October 2004, for a screen turned sideways. The author called it \"pretty much for show only\". GAMES None are included. NESPackager, also in\u2026",
+   "icon": "icons/games-newtendo.png",
+   "genericIcon": false,
+   "note": "No games are included; NESPackager, also in this catalog, makes them from ROM files. Install Newtendo.pkg. The 0.7 preview needs the screen turned sideways, and in the Einstein emulator it opens but cannot run games.",
+   "curated": [
+    "compat",
+    "kind",
+    "note",
+    "roles",
+    "title"
+   ],
+   "description": "A NES emulator for the MessagePad 2000 and 2100, by Eagan Rackley, 2004. Its author called it the first emulator released for the Newton. Plays games packaged with NESPackager.",
+   "descriptionSource": "hand"
+  },
+  {
    "id": "games-newtoban",
    "path": "games/Newtoban",
    "category": [
@@ -254173,6 +254290,122 @@
    ],
    "description": "A maze puzzle from Tactile Systems, a relative of Motile: use one-way walls to steer Moe to the goal.",
    "descriptionSource": "files"
+  },
+  {
+   "id": "games-orbracer0-03",
+   "path": "games/OrbRacer0.03",
+   "category": [
+    "games"
+   ],
+   "folder": "OrbRacer0.03",
+   "packages": [
+    {
+     "file": "orbRacer.pkg",
+     "sha1": "5d075770c4aade3e603778f031d43f12f4ff8f6a",
+     "size": 29056,
+     "name": "orbRacer:EAG",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a9 Eagan Rackley 2004-2005",
+     "created": "2005-01-09",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "orbRacer:EAG",
+       "title": "orbRacer",
+       "viewSize": [
+        0,
+        0
+       ],
+       "iconPro": true
+      }
+     ],
+     "download": "added/games/OrbRacer0.03/orbRacer.pkg",
+     "role": "main"
+    },
+    {
+     "file": "voxelEngine.pkg",
+     "sha1": "0e89bcb2b7407abdc10fa888607bb6a8780dccdb",
+     "size": 118460,
+     "name": "voxelEngine:EAG",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a91993-1995 Apple Computer, Inc.  All rights reserved.",
+     "created": "2005-01-10",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": ":ObjectsNoDebug:voxelEngine.sym@0x00019770",
+       "app": "voxelEngine:EAG",
+       "title": "voxelEngine",
+       "viewSize": [
+        44,
+        -2
+       ],
+       "viewJustify": 248,
+       "iconPro": true
+      }
+     ],
+     "download": "added/games/OrbRacer0.03/voxelEngine.pkg",
+     "role": "part"
+    }
+   ],
+   "docs": [
+    {
+     "file": "ReadMe.txt",
+     "kind": "text",
+     "chars": 690
+    }
+   ],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-28",
+   "provenance": "By Eagan Rackley, 2005. From the author's page in the Wayback Machine.",
+   "title": "Orb Racer",
+   "appSymbols": [
+    "orbRacer:EAG",
+    "voxelEngine:EAG"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "2.1",
+    "os1": false,
+    "os20": false,
+    "os21": true,
+    "mp100": false,
+    "mp120_20": false,
+    "mp2000": true,
+    "emate": false,
+    "viewSize": [
+     44,
+     0
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "EAG"
+   ],
+   "summary": "Orb Racer 0.03 Race a bouncing orb around a 3D track. By Eagan Rackley, January 2005. Install both packages: voxelEngine.pkg the 3D engine orbRacer.pkg the game FROM THE AUTHOR'S PAGE \"The object of the game is to see the newton doing some cool mode7 stuff, while driving around, and NOT touching the edge of the track. If you do, you get warped back to the start.\" \"I have -no- idea if a 2000 has\u2026",
+   "icon": "icons/games-orbracer0-03.png",
+   "genericIcon": false,
+   "note": "Install both packages, and turn the screen sideways first. In the Einstein emulator it stops at the title screen; not tested on a real Newton.",
+   "curated": [
+    "compat",
+    "kind",
+    "note",
+    "title"
+   ],
+   "description": "Race a bouncing orb around a 3D track without touching the edge. An early demo for the MessagePad 2100 by Eagan Rackley, 2005.",
+   "descriptionSource": "hand"
   },
   {
    "id": "games-otherwords",

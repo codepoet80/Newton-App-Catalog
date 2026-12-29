@@ -418,7 +418,8 @@
  "_developers": {
   "VtHick": "Catamount Software",
   "Newt": "S. Weyer",
-  "fstltna": "Marisa Giancarla"
+  "fstltna": "Marisa Giancarla",
+  "EAG": "Eagan Rackley"
  },
  "games-windfall": {
   "title": "Windfall"
@@ -1247,5 +1248,35 @@
  },
  "games-wordgrid": {
   "title": "WordGrid"
+ },
+ "games-newtendo": {
+  "title": "Newtendo",
+  "kind": "application",
+  "compat": {
+   "minOS": "2.1",
+   "os1": false,
+   "os20": false,
+   "mp100": false,
+   "mp120_20": false,
+   "emate": false
+  },
+  "roles": {
+   "Newtendo-0.7-preview.pkg": "alt",
+   "Newtendo.pkg": "main"
+  },
+  "note": "No games are included; NESPackager, also in this catalog, makes them from ROM files. Install Newtendo.pkg. The 0.7 preview needs the screen turned sideways, and in the Einstein emulator it opens but cannot run games."
+ },
+ "games-orbracer0-03": {
+  "title": "Orb Racer",
+  "kind": "application",
+  "compat": {
+   "minOS": "2.1",
+   "os1": false,
+   "os20": false,
+   "mp100": false,
+   "mp120_20": false,
+   "emate": false
+  },
+  "note": "Install both packages, and turn the screen sideways first. In the Einstein emulator it stops at the title screen; not tested on a real Newton."
  }
 }
