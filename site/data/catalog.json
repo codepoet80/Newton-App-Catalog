@@ -377,9 +377,9 @@
   "namba": "Namba One Systems",
   "InvEmp": "Joel M. Sciamma - Inventors Emporium",
   "Tech": "Version .02 Beta",
+  "Apple": "Apple Computer, Inc.",
   "blabs": "Black Labs Inc.",
   "NJD": "Norm D'Allura",
-  "Apple": "Apple Computer, Inc.",
   "SoftCare": "SoftCare",
   "GoWare": "GoWare",
   "SoftZone": "SoftZone by Elvin Slavik. All right reserved",
@@ -245995,6 +245995,742 @@
     "title"
    ],
    "description": "The CD that came with the German MessagePad 2100: Newton Works, NetHopper, EnRoute, internet setup, GSM and printer drivers, and the German manuals.",
+   "descriptionSource": "hand"
+  },
+  {
+   "id": "apple-software-messagepad2000backupdisks",
+   "path": "apple/software/MessagePad2000BackupDisks",
+   "category": [
+    "apple",
+    "software"
+   ],
+   "folder": "MessagePad2000BackupDisks",
+   "packages": [
+    {
+     "file": "Newton Software (Disk 1)/Handwriting Instructor.pkg",
+     "sha1": "22af13d390a3a7d6b17e1b982d78e1bd8496c943",
+     "size": 267204,
+     "name": "HWInstructor:Newton",
+     "signature": "package1",
+     "version": 4,
+     "copyright": "\u00a91993-1997 Apple Computer, Inc.  All rights reserved.",
+     "created": "1997-01-23",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "HWInstructor:Newton",
+       "title": "HW Instructor",
+       "viewSize": [
+        1,
+        1
+       ],
+       "viewJustify": 0
+      }
+     ],
+     "download": "added/apple/software/MessagePad2000BackupDisks/Newton Software (Disk 1)/Handwriting Instructor.pkg",
+     "role": "part"
+    },
+    {
+     "file": "Newton Software (Disk 1)/Newton Tour 4.0.pkg",
+     "sha1": "cbceb4968ce58902e5d75ed5ee99f72160cd7e96",
+     "size": 289320,
+     "name": "NewtonTour:Newton",
+     "signature": "package1",
+     "version": 4,
+     "copyright": "\u00a91993-1997 Apple Computer, Inc.  All rights reserved, etc.",
+     "created": "1997-01-23",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "NewtonTour:Newton",
+       "title": "Newton Tour",
+       "viewSize": [
+        1,
+        1
+       ],
+       "viewJustify": 0
+      }
+     ],
+     "download": "added/apple/software/MessagePad2000BackupDisks/Newton Software (Disk 1)/Newton Tour 4.0.pkg",
+     "role": "part"
+    },
+    {
+     "file": "Newton Software (Disk 1)/Newton Works.pkg",
+     "sha1": "24b28ac83b663af4ea474930305f95044440131f",
+     "size": 115184,
+     "name": "newtWorks",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a91993-1997 Apple Computer, Inc.  All rights reserved.",
+     "created": "1997-02-03",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "newtWorks",
+       "title": "Works",
+       "viewSize": [
+        0,
+        0
+       ],
+       "viewJustify": 240,
+       "iconPro": true
+      },
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "added/apple/software/MessagePad2000BackupDisks/Newton Software (Disk 1)/Newton Works.pkg",
+     "role": "main"
+    },
+    {
+     "file": "Newton Software (Disk 1)/Read Me Newton.pkg",
+     "sha1": "6fa9f5c2fdc3ccdd56aed8974def00baa1bda9ed",
+     "size": 34200,
+     "name": "Read Me Newton",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "drds",
+     "created": "1905-07-20",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "book",
+       "kind": "frames",
+       "info": "book",
+       "isbn": "NP:759760L",
+       "title": "Read Me Newton",
+       "shortTitle": "Read Me Newton",
+       "viewSize": [
+        240,
+        302
+       ]
+      }
+     ],
+     "download": "added/apple/software/MessagePad2000BackupDisks/Newton Software (Disk 1)/Read Me Newton.pkg",
+     "role": "manual"
+    },
+    {
+     "file": "Newton Software (Disk 1)/TDK Selector.pkg",
+     "sha1": "6e2f718d84c66e3c2a398a6ef85e5e79139f141f",
+     "size": 25832,
+     "name": "TDKSelector:Apple",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "Apple Computer 1996",
+     "created": "1997-01-29",
+     "autoRemove": false,
+     "copyProtected": true,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "TDKSelector:Apple",
+       "title": "TDK Selector",
+       "viewSize": [
+        216,
+        96
+       ]
+      }
+     ],
+     "download": "added/apple/software/MessagePad2000BackupDisks/Newton Software (Disk 1)/TDK Selector.pkg",
+     "role": "part"
+    },
+    {
+     "file": "Newton Software (Disk 1)/GSM Setup/GSM-Ericsson.pkg",
+     "sha1": "150e7f856dbccb0d430b40efb16251dcccb64675",
+     "size": 4440,
+     "name": "GSM-Ericsson:Apple",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a91996 Apple Computer. All rights reserved.",
+     "created": "1996-11-12",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "added/apple/software/MessagePad2000BackupDisks/Newton Software (Disk 1)/GSM Setup/GSM-Ericsson.pkg",
+     "role": "part"
+    },
+    {
+     "file": "Newton Software (Disk 1)/GSM Setup/GSM-Motorola.pkg",
+     "sha1": "e5787116301900e7111a3f8001203d3c1f08d8e4",
+     "size": 4672,
+     "name": "GSM-Motorola:APPLE",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "Copyright \u00a9 1996 Apple Computer Inc.  All rights reserved.",
+     "created": "1996-11-12",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "added/apple/software/MessagePad2000BackupDisks/Newton Software (Disk 1)/GSM Setup/GSM-Motorola.pkg",
+     "role": "part"
+    },
+    {
+     "file": "Newton Software (Disk 1)/GSM Setup/GSM-Nokia.pkg",
+     "sha1": "248e087ad60621ecae1a3b3bd968fa57d9922abc",
+     "size": 4484,
+     "name": "GSM-Nokia:APPLE",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "Copyright \u00a9 1996 Apple Computer Inc.  All rights reserved.",
+     "created": "1996-11-12",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "added/apple/software/MessagePad2000BackupDisks/Newton Software (Disk 1)/GSM Setup/GSM-Nokia.pkg",
+     "role": "part"
+    },
+    {
+     "file": "Newton Software (Disk 1)/Newton Internet Enabler 1.1/ISP Templates.pkg",
+     "sha1": "5a74cae2d8f192af6c506c6b2120a79ab3a89d48",
+     "size": 13584,
+     "name": "ISP Templates",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a91996, 1997 Apple Computer, Inc.  All rights reserved.",
+     "created": "1997-01-14",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "added/apple/software/MessagePad2000BackupDisks/Newton Software (Disk 1)/Newton Internet Enabler 1.1/ISP Templates.pkg",
+     "role": "part"
+    },
+    {
+     "file": "Newton Software (Disk 1)/Newton Internet Enabler 1.1/Internet Enabler.pkg",
+     "sha1": "968408ad39ae5a0c669b90997746372b2fdba222",
+     "size": 270032,
+     "name": "Internet Enabler",
+     "signature": "package1",
+     "version": 50,
+     "copyright": "\u00a91996 Apple Computer, Inc. ",
+     "created": "1997-01-14",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto",
+       "title": "Internet Enabler"
+      },
+      {
+       "type": "\u0000\u0000\u0000\u0000",
+       "kind": "protocol"
+      },
+      {
+       "type": "\u0000\u0000\u0000\u0000",
+       "kind": "protocol"
+      },
+      {
+       "type": "\u0000\u0000\u0000\u0000",
+       "kind": "protocol"
+      },
+      {
+       "type": "\u0000\u0000\u0000\u0000",
+       "kind": "protocol"
+      },
+      {
+       "type": "\u0000\u0000\u0000\u0000",
+       "kind": "protocol"
+      },
+      {
+       "type": "\u0000\u0000\u0000\u0000",
+       "kind": "protocol"
+      },
+      {
+       "type": "\u0000\u0000\u0000\u0000",
+       "kind": "protocol"
+      }
+     ],
+     "download": "added/apple/software/MessagePad2000BackupDisks/Newton Software (Disk 1)/Newton Internet Enabler 1.1/Internet Enabler.pkg",
+     "role": "part"
+    },
+    {
+     "file": "Newton Software (Disk 1)/Newton Internet Enabler 1.1/Internet Setup.pkg",
+     "sha1": "b84f796c9a834a34c341e81d342cb1efec413436",
+     "size": 67540,
+     "name": "InternetSetup",
+     "signature": "package1",
+     "version": 240,
+     "copyright": "\u00a91996 Apple Computer, Inc.  All rights reserved.",
+     "created": "1997-01-14",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "InternetSetup:Newton",
+       "title": "Internet Setup",
+       "viewSize": [
+        226,
+        306
+       ],
+       "viewJustify": 80,
+       "iconPro": true
+      }
+     ],
+     "download": "added/apple/software/MessagePad2000BackupDisks/Newton Software (Disk 1)/Newton Internet Enabler 1.1/Internet Setup.pkg",
+     "role": "installer"
+    },
+    {
+     "file": "Third-Party Software (Disk 2)/NetHopper 3.0.1.pkg",
+     "sha1": "d05903698c2bab15f88713f5288842882ae9684a",
+     "size": 391876,
+     "name": "NetHopper:ALLPEN",
+     "signature": "package1",
+     "version": 416,
+     "copyright": "\u00a91994-96 AllPen Software, Inc.",
+     "created": "1997-01-24",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      },
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      },
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      },
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      },
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": ":ObjectsNoDebug:MightyDog.sym@0x0000142C"
+      },
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": ":ObjectsNoDebug:Palantiri.sym@0x000006F4"
+      },
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      },
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      },
+      {
+       "type": "\u0000\u0000\u0000\u0000",
+       "kind": "protocol"
+      },
+      {
+       "type": "\u0000\u0000\u0000\u0000",
+       "kind": "protocol"
+      },
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      },
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "NetHopper:ALLPEN",
+       "title": "Net\rHopper",
+       "viewSize": [
+        240,
+        320
+       ],
+       "viewJustify": 6
+      }
+     ],
+     "download": "added/apple/software/MessagePad2000BackupDisks/Third-Party Software (Disk 2)/NetHopper 3.0.1.pkg",
+     "role": "part"
+    },
+    {
+     "file": "Third-Party Software (Disk 2)/Read Me Bundled.pkg",
+     "sha1": "8cabcff309828f612197dd696cdc6968751dcf99",
+     "size": 34952,
+     "name": "Read Me Bundled",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "drds",
+     "created": "1905-07-20",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "book",
+       "kind": "frames",
+       "info": "book",
+       "isbn": "NP:1762746b",
+       "title": "Read Me Bundled",
+       "shortTitle": "Read Me Bundled",
+       "viewSize": [
+        240,
+        302
+       ]
+      }
+     ],
+     "download": "added/apple/software/MessagePad2000BackupDisks/Third-Party Software (Disk 2)/Read Me Bundled.pkg",
+     "role": "manual"
+    },
+    {
+     "file": "Third-Party Software (Disk 2)/EnRoute i-net 1.4/EnRoute Core.pkg",
+     "sha1": "2606aeb83c6adbe1dbd7edee22b98f260fdc03fa",
+     "size": 154324,
+     "name": "EnRoute  Core",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "Copyright \u00a91996 Netstrategy Software",
+     "created": "1997-02-04",
+     "autoRemove": false,
+     "copyProtected": true,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": ":ObjectsNoDebug:CoreCFuncs.sym@0x00020FD0",
+       "title": "EnRoute  Core"
+      }
+     ],
+     "download": "added/apple/software/MessagePad2000BackupDisks/Third-Party Software (Disk 2)/EnRoute i-net 1.4/EnRoute Core.pkg",
+     "role": "part"
+    },
+    {
+     "file": "Third-Party Software (Disk 2)/EnRoute i-net 1.4/EnRoute internet.pkg",
+     "sha1": "d2529934b2693e41365811908223e85ce77561fa",
+     "size": 130156,
+     "name": "EnRoute internet",
+     "signature": "package1",
+     "version": 2,
+     "copyright": "\u00a91995, 1996 Netstrategy Software.  Written by Les R. Titze",
+     "created": "1997-02-04",
+     "autoRemove": false,
+     "copyProtected": true,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      },
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": ":ObjectsNoDebug:ERCFuncs.sym@0x00009718",
+       "title": "EnRoute internet"
+      }
+     ],
+     "download": "added/apple/software/MessagePad2000BackupDisks/Third-Party Software (Disk 2)/EnRoute i-net 1.4/EnRoute internet.pkg",
+     "role": "part"
+    },
+    {
+     "file": "Third-Party Software (Disk 2)/EnRoute i-net 1.4/Plug-ins/EnRoute Rule Editor.pkg",
+     "sha1": "acfba592a857ba83f5597d6d72478ad0248374ac",
+     "size": 83356,
+     "name": "EnRoute Rule Editor",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a91996 Les R. Titze",
+     "created": "1997-02-04",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "RuleEdit:EnRouteN1:Netstrat",
+       "title": "EnRoute Rule Editor",
+       "viewSize": [
+        0,
+        0
+       ],
+       "viewJustify": 240
+      }
+     ],
+     "download": "added/apple/software/MessagePad2000BackupDisks/Third-Party Software (Disk 2)/EnRoute i-net 1.4/Plug-ins/EnRoute Rule Editor.pkg",
+     "role": "part"
+    },
+    {
+     "file": "Third-Party Software (Disk 2)/EnRoute i-net 1.4/Plug-ins/Message Rules Filter.pkg",
+     "sha1": "376e5bb18010516f4f884acea8faa0289ba2fdb7",
+     "size": 18796,
+     "name": "Message Rules Filter",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a91996 Netstrategy Software",
+     "created": "1997-02-04",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto",
+       "title": "Message Rules Filter"
+      }
+     ],
+     "download": "added/apple/software/MessagePad2000BackupDisks/Third-Party Software (Disk 2)/EnRoute i-net 1.4/Plug-ins/Message Rules Filter.pkg",
+     "role": "part"
+    },
+    {
+     "file": "Third-Party Software (Disk 2)/EnRoute i-net 1.4/Plug-ins/Message Signature.pkg",
+     "sha1": "13318fc48a58ed99df9e6bd249982169f516abe3",
+     "size": 34020,
+     "name": "Message Signature",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a91996 Netstrategy Software, by Les R. Titze",
+     "created": "1997-02-04",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto",
+       "title": "Message Signature"
+      }
+     ],
+     "download": "added/apple/software/MessagePad2000BackupDisks/Third-Party Software (Disk 2)/EnRoute i-net 1.4/Plug-ins/Message Signature.pkg",
+     "role": "part"
+    },
+    {
+     "file": "Third-Party Software (Disk 2)/EnRoute i-net 1.4/Plug-ins/Message Size Filter.pkg",
+     "sha1": "fecfdcafdbc90999f0f0b2ccc60037d9152d52eb",
+     "size": 10972,
+     "name": "Message Size Filter",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a91996 Netstrategy Software. by Les R. Titze",
+     "created": "1997-02-04",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto",
+       "title": "Message Size Filter"
+      }
+     ],
+     "download": "added/apple/software/MessagePad2000BackupDisks/Third-Party Software (Disk 2)/EnRoute i-net 1.4/Plug-ins/Message Size Filter.pkg",
+     "role": "part"
+    },
+    {
+     "file": "Third-Party Software (Disk 2)/EnRoute i-net 1.4/Plug-ins/POP List Manager.pkg",
+     "sha1": "7a204f490bbd834d7703b77b67a102e4c1ccdeaf",
+     "size": 18640,
+     "name": "POP List Manager",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a91996 Netstrategy Software, by Les R. Titze",
+     "created": "1997-02-04",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto",
+       "title": "POP List Manager"
+      }
+     ],
+     "download": "added/apple/software/MessagePad2000BackupDisks/Third-Party Software (Disk 2)/EnRoute i-net 1.4/Plug-ins/POP List Manager.pkg",
+     "role": "part"
+    },
+    {
+     "file": "Third-Party Software (Disk 2)/EnRoute i-net 1.4/Plug-ins/Resolve inet URL.pkg",
+     "sha1": "d8ace896e1de7b8cb4dfec144901c9e74a130392",
+     "size": 7764,
+     "name": "Resolve inet URL",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a91996 Les R. Titze",
+     "created": "1997-02-04",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto",
+       "title": "Resolve inet URL"
+      }
+     ],
+     "download": "added/apple/software/MessagePad2000BackupDisks/Third-Party Software (Disk 2)/EnRoute i-net 1.4/Plug-ins/Resolve inet URL.pkg",
+     "role": "part"
+    },
+    {
+     "file": "Third-Party Software (Disk 2)/EnRoute i-net 1.4/Plug-ins/inet Text Encoding.pkg",
+     "sha1": "525d5f1bc3fbe01bbcc28c20ccda2be985330f86",
+     "size": 8952,
+     "name": "inet Text Encoding",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a91996 Netstrategy Software, by Les R. Titze",
+     "created": "1997-02-04",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto",
+       "title": "inet Text Encoding"
+      }
+     ],
+     "download": "added/apple/software/MessagePad2000BackupDisks/Third-Party Software (Disk 2)/EnRoute i-net 1.4/Plug-ins/inet Text Encoding.pkg",
+     "role": "part"
+    },
+    {
+     "file": "Third-Party Software (Disk 2)/QuickFigure Works/QF Exchange 3.0.pkg",
+     "sha1": "4c0bf7758340f88b5b214ff9d9032fb90d5730f5",
+     "size": 50664,
+     "name": "qfexch3:donv",
+     "signature": "package1",
+     "version": 3,
+     "copyright": "\u00a91996 PelicanWare, Inc. All Rights Reserved.123456789012345678",
+     "created": "1997-01-23",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "added/apple/software/MessagePad2000BackupDisks/Third-Party Software (Disk 2)/QuickFigure Works/QF Exchange 3.0.pkg",
+     "role": "part"
+    },
+    {
+     "file": "Third-Party Software (Disk 2)/QuickFigure Works/QuickFigure Works 1.0.pkg",
+     "sha1": "bb3d99f408f5521d580c06da6902416b2c2a067f",
+     "size": 238960,
+     "name": "QFNewtWorks:donv",
+     "signature": "package1",
+     "version": 3,
+     "copyright": "\u00a91996 PelicanWare, Inc. All rights reserved.12345678901234",
+     "created": "1997-01-31",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      },
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "added/apple/software/MessagePad2000BackupDisks/Third-Party Software (Disk 2)/QuickFigure Works/QuickFigure Works 1.0.pkg",
+     "role": "part"
+    }
+   ],
+   "docs": [],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-29",
+   "provenance": "From codepoet\u2019s own floppy disks, December 2026.",
+   "title": "MessagePad 2000 software backup disks",
+   "appSymbols": [
+    "HWInstructor:Newton",
+    "InternetSetup:Newton",
+    "NetHopper:ALLPEN",
+    "NewtonTour:Newton",
+    "RuleEdit:EnRouteN1:Netstrat",
+    "TDKSelector:Apple",
+    "newtWorks"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "2.1",
+    "os1": false,
+    "os20": false,
+    "os21": true,
+    "mp100": false,
+    "mp120_20": false,
+    "mp2000": true,
+    "emate": true,
+    "viewSize": [
+     240,
+     320
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "ALLPEN",
+    "Apple",
+    "EnRouteN1:Netstrat",
+    "Newton"
+   ],
+   "summary": null,
+   "icon": "icons/apple-software-messagepad2000backupdisks.png",
+   "genericIcon": false,
+   "note": "Each program can be installed on its own. NetHopper 3.0.1 runs only on the MessagePad 2000, and NetHopper and EnRoute need Internet Enabler. The disk images are exact copies of the floppies.",
+   "curated": [
+    "compat",
+    "kind",
+    "note",
+    "roles",
+    "title"
+   ],
+   "description": "The two Windows floppy disks from 1997 for putting back the software that came with a MessagePad 2000. Disk 1 has Apple\u2019s: Newton Works, the Newton Tour, Handwriting Instructor and Internet Enabler 1.1. Disk 2 has the bundled extras: NetHopper 3.0.1, EnRoute i-net 1.4 and QuickFigure Works.",
    "descriptionSource": "hand"
   },
   {

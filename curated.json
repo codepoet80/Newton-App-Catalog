@@ -2691,5 +2691,20 @@
    "1.0.1/GradePoint.pkg": "alt"
   },
   "title": "Grade Point"
+ },
+ "apple-software-messagepad2000backupdisks": {
+  "title": "MessagePad 2000 software backup disks",
+  "kind": "application",
+  "compat": {
+   "minOS": "2.1",
+   "os20": false,
+   "mp120_20": false
+  },
+  "roles": {
+   "Newton Software (Disk 1)/Newton Works.pkg": "main",
+   "Third-Party Software (Disk 2)/EnRoute i-net 1.4/Plug-ins/EnRoute Rule Editor.pkg": "part",
+   "Third-Party Software (Disk 2)/NetHopper 3.0.1.pkg": "part"
+  },
+  "note": "Each program can be installed on its own. NetHopper 3.0.1 runs only on the MessagePad 2000, and NetHopper and EnRoute need Internet Enabler. The disk images are exact copies of the floppies."
  }
 }
