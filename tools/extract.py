@@ -647,6 +647,24 @@ def store(f, out, folder, name):
     return rel_path
 
 
+def use_stored_names(o, out, dirs):
+    """Point every link in O at the name the file really has on disk. The same
+    file can turn up as Clock.txt and CLOCK.TXT; a Mac's disk keeps the first
+    name for both, but the web server only knows that one."""
+    for k, v in list(o.items() if isinstance(o, dict) else enumerate(o)):
+        if isinstance(v, (dict, list)):
+            use_stored_names(v, out, dirs)
+        elif isinstance(v, str) and v.startswith(('unpacked/', 'media/')):
+            folder, name = os.path.split(v)
+            if folder not in dirs:
+                full = os.path.join(out, folder)
+                dirs[folder] = os.listdir(full) if os.path.isdir(full) else []
+            if name not in dirs[folder]:
+                same = [n for n in dirs[folder] if n.lower() == name.lower()]
+                if same:
+                    o[k] = folder + '/' + same[0]
+
+
 def safe_name(source):
     return re.sub(r'[^A-Za-z0-9._ -]+', '_', os.path.basename(source)) or 'file'
 
@@ -1023,6 +1041,7 @@ def main():
     # entries/<id>.json; catalog.json keeps what the list and search need
     shutil.rmtree(os.path.join(out, 'entries'), ignore_errors=True)
     os.makedirs(os.path.join(out, 'entries'))
+    dirs = {}
     for e in entries:
         budget = [ENTRY_TEXT]
         for pk in e['packages']:
@@ -1033,6 +1052,8 @@ def main():
             to_storage(d, out, budget)
         detail = {'id': e['id'], 'docs': e['docs'], 'images': e['images'], 'files': e.pop('files'),
                   'notPackages': e['notPackages']}
+        use_stored_names(detail, out, dirs)
+        use_stored_names(e, out, dirs)
         with open(os.path.join(out, 'entries', e['id'] + '.json'), 'w') as f:
             json.dump(detail, f, indent=1, ensure_ascii=False)
         e['docs'] = [{k: v for k, v in d.items() if k not in ('text', 'preview')} for d in e['docs']]

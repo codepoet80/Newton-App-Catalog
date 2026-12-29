@@ -103,11 +103,11 @@ class Container:
 
 
 def walk(top, prefix):
-    """(blob name, local path) for every file under top, without dot files."""
+    """(blob name, local path) for every file under top, without what macOS leaves behind."""
     for dp, dn, fn in os.walk(top):
         dn[:] = sorted(d for d in dn if not d.startswith('.'))
         for f in sorted(fn):
-            if not f.startswith('.') and not f.endswith('.part'):
+            if f != '.DS_Store' and not f.startswith('._') and not f.endswith('.part'):
                 full = os.path.join(dp, f)
                 yield prefix + os.path.relpath(full, top).replace(os.sep, '/'), full
 
