@@ -66,7 +66,7 @@
   function tileHTML(e) {
     var m = matchedPackage(e);
     return '<a class="tile" href="#/app/' + encodeURIComponent(e.id) + '">' + iconHTML(e) +
-      '<div class="title">' + esc(e.title) + (e.origin === 'added' ? ' <span class="added" title="Added since the 2006 copy of UNNA">new</span>' : '') + '</div>' +
+      '<div class="title">' + esc(e.title) + (e.firstPublished >= 2026 ? ' <span class="added" title="First published in ' + esc(e.firstPublished) + '">new</span>' : '') + '</div>' +
       (m ? '<div class="matched">includes ' + esc(m.name) + (m.role && m.role !== 'part' ? ' (' + esc(ROLES[m.role] || m.role) + ')' : '') + '</div>' : '') +
       '<div class="sub">' + esc(KINDS[e.kind] || e.kind) + (e.compat && e.compat.minOS ? ' · ' + esc(e.compat.minOS) + '+' : '') +
       (e.compat && e.compat.tested ? ' · <span title="Opened in the emulator">&#10003;</span>' : '') + '</div></a>';

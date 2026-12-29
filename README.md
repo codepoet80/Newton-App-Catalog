@@ -61,6 +61,8 @@ Hand corrections by entry id, laid over the generated catalog on every run of
 - `note`: one line shown on the entry page. `[words](http://...)` makes a link.
 - `roles`: the role of single packages, by file, where the guess is wrong:
   `{"Game2000.pkg": "alt"}` (`alt`: another complete version of the software).
+- `firstPublished`: the year new software first came out (`2026`). From 2026 on
+  it gets the "New" badge; a new version of older software does not.
 - `requires`: what the software needs installed: entry ids, or the name of
   software that is not in the archive (any text with a space). The entries
   named get a "Needed by" link back.
