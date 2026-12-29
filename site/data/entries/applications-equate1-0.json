@@ -1,0 +1,30 @@
+{
+ "id": "applications-equate1-0",
+ "docs": [
+  {
+   "file": "READ1ST.WRI",
+   "kind": "word",
+   "text": "Newton Package Installer for Windows\nVersion 1.1\n\nWelcome to Newton Package Installer for Windows! Newton Package Installer provides a quick and easy way to install packages from your PC onto your Newton device.\n\nInstalling NPI\n\nYou can run the Newton Package Installer (NPI) from a floppy disk or install it on your hard disk drive. For best performance, it is recommended that you install NPI on your hard disk drive.\n\nTo install NPI, simply copy the file NEWTINST.EXE to your hard disk drive. This file can go anywhere on your hard disk drive.\n\nBefore You Use NPI\n\nBefore you use NPI to install packages, you need to make sure all COM port interrupts are set below IRQ 7. To check your COM ports, follow these steps if you're using Windows:\n\n1.\tDouble-click the Control Panels icon in the Program Manager.\n2.\tDouble-click the Ports icon in the Control Panels window.\n3.\tDouble-click each icon that starts with COM. Click the Advanced button, and make sure \t\tthat the IRQ field is less than 7.\n\nIf the settings for any ports are above 7, you may be able to use the Control Panel to change the settings, or you may need to set hardware jumpers on your serial card. See the documentation that came with your computer or your serial port interface card for instructions.\n\nNOTE: You should use COM 1 or COM 2 to install packages with NPI. The application may not work properly with COM 3 and COM 4.\n\nInstalling a Package With NPI\n\nTo install a package from your PC to your Newton, follow these steps:\n\n1. \tConnect a serial cable from the communications port on your Newton to a serial port on \t\tyour PC.  For more information see your Newton Handbook and the documentation that \t\tcame with your PC.\n2. \t From the File Manager, double-click on the Newton Package Installer icon.\n3.  \tChoose Install Package from the File Menu or use Ctrl-O.\n4.  \tIn the Install dialog, select the package you wish to install from the list on the left. The list \t\tdefault is *.pkg, the naming convention for Newton Packages. You can change the default \t\tto *.* if the name of your package does not end in .pkg.\n4.\tLocate and select the package you want to install, then click the OK button.\n5.\tOn the Newton, tap the Extras button to open the Extras Drawer.\n7.\tTap Connection.\n8.\tTap DOS or Windows PC.\n9.\tTap Connect. A status bar on your PC reports the progress of the installation.\n10.\tWhen installation is complete, you see a message. You can now quit the NPI application \t\tor select another package to install.\n*.pkg, the naming con€\np`P`Ë\nZ`X`P`é\n Arial\n0.\tWhen installation is complete, you see a message. You can now quit the NPI application \t\tor select another packa",
+   "chars": 2654
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "EQUATE10.PKG",
+   "size": 269904,
+   "role": "package",
+   "download": "added/applications/Equate1.0/EQUATE10.PKG",
+   "added": true
+  },
+  {
+   "file": "READ1ST.WRI",
+   "size": 3200,
+   "role": "document",
+   "kind": "word",
+   "download": "added/applications/Equate1.0/READ1ST.WRI",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

@@ -24,7 +24,30 @@
   "title": "MiniTools"
  },
  "utilites-newttools": {
-  "title": "Newt Tools"
+  "title": "Newt Tools",
+  "note": "The folder “Original disk” also has the edition for Newton OS 1.3, which later systems refuse. PackTool would not start on Newton OS 2.1 in our tests.",
+  "roles": {
+   "Original disk/Newton OS 1.3 Version/Install On Card/MemTool.pkg": "alt",
+   "Original disk/Newton OS 1.3 Version/Install On Card/Newt Tools.pkg": "alt",
+   "Original disk/Newton OS 1.3 Version/Install On Card/PackTool.pkg": "alt",
+   "Original disk/Newton OS 1.3 Version/Install On Card/Soup Editor.pkg": "alt",
+   "Original disk/Newton OS 1.3 Version/Install On Card/SoupTool.pkg": "alt",
+   "Original disk/Newton OS 1.3 Version/Install To Internal If Possible/ButtonBar.pkg": "alt",
+   "Original disk/Newton OS 1.3 Version/Install To Internal If Possible/Scroll.pkg": "alt",
+   "Original disk/Newton OS 2.x Version/Install On Any Store/MemTool.pkg": "alt",
+   "Original disk/Newton OS 2.x Version/Install On Any Store/PackTool.pkg": "alt",
+   "Original disk/Newton OS 2.x Version/Install On Any Store/Soup Editor.pkg": "alt",
+   "Original disk/Newton OS 2.x Version/Install On Any Store/SoupTool.pkg": "alt",
+   "Original disk/Newton OS 2.x Version/Install To Internal If Possible/ButtonBar.pkg": "alt",
+   "Original disk/Newton OS 2.x Version/Install To Internal If Possible/ScrollMenus.pkg": "alt"
+  },
+  "compat": {
+   "emate": true,
+   "viewSize": [
+    240,
+    320
+   ]
+  }
  },
  "utilites-rahmelutilites": {
   "title": "Rahmel Utilities"
@@ -2546,5 +2569,127 @@
    "4.0/morefold.zip/morefold/ScrlMenu.pkg": "alt",
    "4.0/morefold.zip/morefold/More Folders v4.0.pkg": "alt"
   }
+ },
+ "applications-dietlog2-0": {
+  "title": "DietLog 2.0",
+  "kind": "application",
+  "compat": {
+   "minOS": "1.x",
+   "os1": true,
+   "mp100": true
+  },
+  "note": "Install the Data package as well: DietLog makes its databases from it, and it can be removed afterwards.",
+  "roles": {
+   "DietLog2.pkg": "main",
+   "Data.pkg": "part",
+   "FoodTool.pkg": "part",
+   "For Newton OS 1.3/DL2PKG.ZIP/!DIETLOG.PKG": "alt"
+  }
+ },
+ "applications-greatmeetings1-0": {
+  "title": "Great Meetings 1.0",
+  "kind": "application",
+  "note": "Commercial software: it asks for a registration number when it opens."
+ },
+ "internet-email-enroute2-1": {
+  "title": "EnRoute 2.1",
+  "kind": "extension",
+  "note": "It has no icon of its own: it works from the In/Out Box."
+ },
+ "utilites-newtcase3-0": {
+  "title": "NewtCase 3.0",
+  "kind": "application",
+  "note": "Install the packages in the Internal folder on the Newton itself, not on a card. Remove earlier versions first. QuickPicker would not start on Newton OS 2.1 in our tests."
+ },
+ "applications-quickfigurepro2-5": {
+  "title": "QuickFigure Pro 2.5",
+  "kind": "application",
+  "note": "A newer version, 3.0.1, has its own page."
+ },
+ "utilites-menus-kwikmenu2-0": {
+  "title": "KwikMenu for Newton OS 2.0",
+  "kind": "application",
+  "compat": {
+   "minOS": "1.x",
+   "os1": true,
+   "mp100": true
+  },
+  "roles": {
+   "KwikMenu/For Newton 2.0/KwikMenu.pkg": "main",
+   "KwikMenu/For Newton 1.x/KwikMenu_1.x.pkg": "alt",
+   "KwikMenu/For Newton 1.x/New meeting_1.x.pkg": "alt",
+   "KwikMenu/For Newton 1.x/ScrollingDoPopup22r/SDP-22R.pkg": "alt",
+   "KwikMenu/GestureLaunch Lite/For Newton 1.x/GL11lw.pkg": "alt",
+   "KwikMenu/GestureLaunch Lite/For Newton 1.x/litescripts1x.pkg": "alt"
+  },
+  "note": "Use the packages in the folder for your version of Newton OS."
+ },
+ "applications-softwaresampler": {
+  "title": "Newton Software Sampler",
+  "kind": "application",
+  "roles": {
+   "GoFigure Light.pkg": "main",
+   "Silicon Casino Demo.pkg": "part",
+   "DemoCapers2.mp.pkg": "part",
+   "Fortune Demo.pkg": "part"
+  }
+ },
+ "applications-equate1-0": {
+  "title": "Equate 1.0",
+  "kind": "application",
+  "note": "The demo has its own page."
+ },
+ "applications-communications-x-port": {
+  "title": "X-Port 1.05",
+  "kind": "application"
+ },
+ "applications-communications-x-port-japanese": {
+  "title": "X-Port 1.06 (Japanese)",
+  "kind": "application",
+  "note": "Shows its labels as boxes without a Japanese font. The SJIS package converts Japanese text."
+ },
+ "windows-softprintpack1-2": {
+  "title": "Soft Print Pack 1.2 for Windows",
+  "kind": "document",
+  "note": "Not tested: it runs on the computer, not the Newton."
+ },
+ "windows-printlink": {
+  "title": "PrintLink for Windows",
+  "kind": "document",
+  "note": "Not tested: it runs on the computer, not the Newton."
+ },
+ "windows-rcu": {
+  "title": "RCU for Windows",
+  "kind": "document",
+  "note": "Not tested: it runs on the computer, not the Newton."
+ },
+ "unix-newtonlink1-28": {
+  "title": "Newtonlink 1.28 for Unix",
+  "kind": "document",
+  "note": "Not tested: it runs on the computer, not the Newton. Version 1.29 is in the catalog too."
+ },
+ "applications-pim-act1-06": {
+  "note": "The version in the folder “Newton OS 1.x” runs only on that system.",
+  "roles": {
+   "Newton OS 1.x/ACT for Newton OS 1.x.pkg": "alt"
+  }
+ },
+ "utilites-names-enhancements-actionnames4-0": {
+  "note": "The older Agenda in the folder “Agenda from the Enhancement Pack” is for Newton OS 1.x: later systems refuse it.",
+  "roles": {
+   "Agenda from the Enhancement Pack/Agenda.pkg": "alt"
+  }
+ },
+ "apple-connection-utils-forpc": {
+  "note": "The beta of Newton Connection Utilities is there as floppy disk images. Not tested. The Mac beta expired on October 31, 1997, and this one may have too."
+ },
+ "apple-connection-utils-formac": {
+  "note": "The beta of Newton Connection Utilities is there as floppy disk images. Not tested. Its Read Me says that it expired on October 31, 1997."
+ },
+ "applications-gradepoint1-51": {
+  "roles": {
+   "1.0.1/GradePoint.pkg": "alt"
+  },
+  "title": "Grade Point"
  }
 }

@@ -1,0 +1,58 @@
+{
+ "id": "applications-dietlog2-0",
+ "docs": [
+  {
+   "file": "Read Me.txt",
+   "kind": "text",
+   "text": "Release Notes ... DietLog 2 (Mac Version)\n\n1. Downloading to Newton MessagePad\n\nThe diskette (Mac or Windows) contains 4 application (.pkg) files in this hierarchy:\n\n\tData.pkg\n\tFoodTool.pkg\n\tDietLog (folder)\n\n\t\tfor Newton 2.0 (folder)\n\t\t\tDietLog2.pkg\n\n\t\tfor Newton 1.3 (folder)\n\t\t\tDietLog2b.pkg.SEA\n\nYOU ONLY NEED ONE OF THESE DIETLOG APPLICATION PACKAGES:\n\nThe DietLog2.pkg is for MessagePads containing the Newton 2.0 operating system.\nThe DietLog2b.pkg is for MessagePads containing the Newton 1.3 operating system.\n(you need to copy the DietLog2b.pkg.SEA file to a hard disk and de-archive it before downloading)\n\nThe Data.pkg and FoodTool.pkg operate under both the 1.3 and 2.0 NOS (Newton Operating System). Download both of these.\n\nIf space is limited, you can download the Data.pkg, generate the databases, remove the Data.pkg, then download the other packages.\n\nUse the Newton Package Downloader or Newton Backup Utility to download.\n\n2. Creating the Databases\n\nThe databases (foods, activities, menus, help notes) are created from the Data.pkg (see handbook). Once created, remove the Data.pkg from the MessagePad. It is no longer needed.\nThe loaded data (soups) require about 250K of storage space. A storage card is recommended.\n\n\n3. Starting DietLog\n\nUpon first launching DietLog, you will be asked if you want to take the Guided Tour.\nIt is short, and totally under your control (not automated).\nIf you are new to DietLog, the tour is highly recommended.\n\nSee the DietLog Handbook and Guided Tour for details.",
+   "chars": 1523
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Data.pkg",
+   "size": 524452,
+   "role": "package",
+   "download": "added/applications/DietLog2.0/Data.pkg",
+   "added": true
+  },
+  {
+   "file": "DietLog2.pkg",
+   "size": 405072,
+   "role": "package",
+   "download": "added/applications/DietLog2.0/DietLog2.pkg",
+   "added": true
+  },
+  {
+   "file": "FoodTool.pkg",
+   "size": 51684,
+   "role": "package",
+   "download": "added/applications/DietLog2.0/FoodTool.pkg",
+   "added": true
+  },
+  {
+   "file": "Read Me.txt",
+   "size": 1527,
+   "role": "document",
+   "kind": "text",
+   "download": "added/applications/DietLog2.0/Read Me.txt",
+   "added": true
+  },
+  {
+   "file": "For Newton OS 1.3/DL2PKG.ZIP",
+   "size": 182879,
+   "role": "archive",
+   "download": "added/applications/DietLog2.0/For Newton OS 1.3/DL2PKG.ZIP",
+   "added": true
+  },
+  {
+   "file": "For Newton OS 1.3/DL2PKG.ZIP/!DIETLOG.PKG",
+   "size": 488880,
+   "role": "package",
+   "download": "unpacked/a77842d54003/_DIETLOG.PKG",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

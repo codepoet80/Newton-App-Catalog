@@ -67,7 +67,7 @@
   "BurrOak": "Wendy Stevenson",
   "RSM": "RSM",
   "Syu": "Syu",
-  "LandWare": "Matt Spolin",
+  "LandWare": "Glen Raphael",
   "Nomadic": "Nomadic Technologies",
   "SDC": "Newtron",
   "NEMESYS": "Nemesys Software. v1.0",
@@ -88,7 +88,7 @@
   "PowerTrans": "PowerTrans",
   "TCS": "Travel Concept Solutions",
   "MARSoft": "MAR Software",
-  "donv": "PelicanWare, Inc.",
+  "donv": "donv",
   "Paul's Software": "Paul's Software",
   "ShopList:CVis": "Coherent Visual",
   "MSDA": "Mitchell System Designs",
@@ -380,10 +380,13 @@
   "blabs": "Black Labs Inc.",
   "NJD": "Norm D'Allura",
   "Apple": "Apple Computer, Inc.",
+  "SoftCare": "SoftCare",
+  "GoWare": "GoWare",
   "SoftZone": "SoftZone by Elvin Slavik. All right reserved",
   "MJH": "Michael J. Hu\u00dfmann",
   "JEP": "Jeff Piazza",
   "ZacWare": "By Steve Weintraut",
+  "DublClick": "Dubl-Click Software, Inc.",
   "Abbate": "Abbate Video, Inc.",
   "cmrichmond": "Writing Collector; the collected writing CC BY 4.0",
   "tom": "Thomas Snyder",
@@ -437,7 +440,6 @@
   "HGP": "HGP",
   "ARROYO": "ARROYO",
   "k2": "K2 Consultants, Inc.",
-  "DublClick": "Dubl-Click Software, Inc.",
   "PhantomofEast": "PhantomofEast",
   "Thornburg": "Thornburg",
   "Ashley Webster": "Ashley Webster",
@@ -466,6 +468,11 @@
    "folder": "ForMac",
    "packages": [],
    "docs": [
+    {
+     "file": "NewtonConnectionUtilities/Beta 1.0b6 (February 1997)/Read Me First!.txt",
+     "kind": "text",
+     "chars": 925
+    },
     {
      "file": "NewtonBackupUtility/NewtonBackupUtility1.0.sea.hqx/Newton Backup Utility 1.0/Online Read Me",
      "kind": "text",
@@ -540,7 +547,11 @@
    "appSymbols": [],
    "kind": "document",
    "signatures": [],
-   "summary": "\uf8ff Newton Backup Utility Online Read Me About the Newton Backup Utility With the Newton Backup Utility, you can connect your Apple MessagePad or other Newton personal digital assistant (PDA) to your computer and do the following: \u2022 Back up Newton information and store it on your computer. \u2022 Install packages (applications, system updates, and so on) on your Newton PDA. \u2022 Restore backed-up\u2026",
+   "summary": "\uf8ff Newton Connection Utilities for Macintosh Operating System This document contains the latest information on the Newton\u2122 Connection Utilities for the Macintosh\u2122 operating system, beta version 1.0b6, released on February 20, 1997. This version expires on 10/31/97. Be sure to read this information to use the Newton Connection Utilities (NCU) beta software effectively. You\u2019ll also find information\u2026",
+   "note": "The beta of Newton Connection Utilities is there as floppy disk images. Not tested. Its Read Me says that it expired on October 31, 1997.",
+   "curated": [
+    "note"
+   ],
    "description": "Apple's Newton Backup Utility and Newton Package Installer for Macintosh, which connect a MessagePad to the computer to back up its data, restore it, and install packages.",
    "descriptionSource": "about"
   },
@@ -921,6 +932,8 @@
      "why": "not a Newton package"
     }
    ],
+   "updatedOn": "2026-12-29",
+   "provenance": "In the folder \u201cNewtonConnectionUtilites/Beta 1.0 (February 1997)\u201d: the original floppy disks, as images. From the PascalG Software Museum\u2019s Apple Newton Software Collection, at the Internet Archive (archive.org/details/apple-newton-software-collection.-7z), December 2026.",
    "title": "NDV",
    "appSymbols": [
     "DataViewer1.2:PYTHIA"
@@ -947,6 +960,10 @@
    "summary": "Hinweise zur vorliegenden Version von Newton Newton Connection Kit 2.0 f\u00fcr Windows Copyright (c) 1994 Apple Computer, Inc. und Traveling Software, Inc. Alle Rechte vorbehalten. Newton Connection enth\u00e4lt Teile der Dateikonvertierungsbibliothek \"Conversion Plus\", einem Produkt der DataViz, Inc. (c) 1984-1994 DataViz, Inc. Alle Rechte vorbehalten. Willkommen bei Newton Connection 2.0 f\u00fcr Windows.\u2026",
    "icon": "icons/apple-connection-utils-forpc.png",
    "genericIcon": false,
+   "note": "The beta of Newton Connection Utilities is there as floppy disk images. Not tested. The Mac beta expired on October 31, 1997, and this one may have too.",
+   "curated": [
+    "note"
+   ],
    "description": "The German edition of Newton Connection Kit 2.0 for Windows, which exchanges information between a Newton and a PC, with a Newton Data Viewer for working with lists and other Newton data.",
    "descriptionSource": "about"
   },
@@ -29789,6 +29806,8 @@
      "why": "not a Newton package"
     }
    ],
+   "updatedOn": "2026-12-29",
+   "provenance": "Version in the folder \u201cForPC/Updater, July 1998\u201d: from Tucows\u2019 Newton software, kept by the Internet Archive (archive.org/details/tucows_32914_Newton_Press_Updater), December 2026.",
    "title": "Newton Press",
    "appSymbols": [],
    "kind": "document",
@@ -38402,10 +38421,43 @@
       }
      ],
      "download": "unpacked/e1693a8d5f96/GradePoint.pkg",
-     "role": "main"
+     "role": "part"
+    },
+    {
+     "file": "1.0.1/GradePoint.pkg",
+     "sha1": "1881d2c5796d39437a320dda0da13be33695442b",
+     "size": 324140,
+     "name": "GradePoint:Sunburst",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91993-1994 Apple Computer. All rights reserved.",
+     "created": "1995-02-07",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "form",
+       "app": "GradePoint:SUNBURST",
+       "title": "GradePoint",
+       "viewSize": [
+        240,
+        336
+       ]
+      }
+     ],
+     "download": "added/applications/GradePoint1.51/1.0.1/GradePoint.pkg",
+     "role": "alt"
     }
    ],
-   "docs": [],
+   "docs": [
+    {
+     "file": "1.0.1/GP Release Notes.txt",
+     "kind": "text",
+     "chars": 831
+    }
+   ],
    "images": 0,
    "archives": [
     {
@@ -38414,9 +38466,12 @@
     }
    ],
    "notPackages": [],
+   "updatedOn": "2026-12-29",
+   "provenance": "Version in the folder \u201c1.0.1\u201d: from the PascalG Software Museum\u2019s Apple Newton Software Collection, at the Internet Archive (archive.org/details/apple-newton-software-collection.-7z), December 2026.",
    "title": "Grade Point",
    "appSymbols": [
-    "GP:SUNBURST"
+    "GP:SUNBURST",
+    "GradePoint:SUNBURST"
    ],
    "kind": "application",
    "compat": {
@@ -38437,9 +38492,13 @@
    "signatures": [
     "SUNBURST"
    ],
-   "summary": null,
+   "summary": "February 9, 1995 \u2022 The Newton may not have enough memory to print large reports. When the Newton complains of not having enough memory and asks the user to restart, the best solution is to send large reports to the Out Box, quit the program, and then print from the Out Box. There are fewer memory problems when large printing jobs are done in this way. \u2022 Having term dates chronologically out of\u2026",
    "icon": "icons/applications-gradepoint1-51.png",
    "genericIcon": false,
+   "curated": [
+    "roles",
+    "title"
+   ],
    "description": "A grade book for teachers that records student names and grades.",
    "descriptionSource": "files"
   },
@@ -81626,7 +81685,7 @@
       }
      ],
      "download": "unna/applications/pim/Act1.06/ACT106UP.PKG",
-     "role": "main"
+     "role": "part"
     },
     {
      "file": "act.pkg",
@@ -81655,9 +81714,42 @@
      ],
      "download": "unna/applications/pim/Act1.06/act.pkg",
      "role": "part"
+    },
+    {
+     "file": "Newton OS 1.x/ACT for Newton OS 1.x.pkg",
+     "sha1": "5a10866abc3f01c9d040f7c4cd53e86f088d62e4",
+     "size": 700784,
+     "name": "ACT!:Symantec",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91995 Symantec. All rights reserved.",
+     "created": "1996-01-01",
+     "autoRemove": false,
+     "copyProtected": true,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "ACT!:Symantec",
+       "title": "ACT!",
+       "viewSize": [
+        238,
+        336
+       ],
+       "viewJustify": 16
+      }
+     ],
+     "download": "added/applications/pim/Act1.06/Newton OS 1.x/ACT for Newton OS 1.x.pkg",
+     "role": "alt"
     }
    ],
    "docs": [
+    {
+     "file": "Newton OS 1.x/Read Me.txt",
+     "kind": "text",
+     "chars": 4313
+    },
     {
      "file": "READ_ME.TXT",
      "kind": "text",
@@ -81667,6 +81759,8 @@
    "images": 0,
    "archives": [],
    "notPackages": [],
+   "updatedOn": "2026-12-29",
+   "provenance": "Version in the folder \u201cNewton OS 1.x\u201d: from the PascalG Software Museum\u2019s Apple Newton Software Collection, at the Internet Archive (archive.org/details/apple-newton-software-collection.-7z), December 2026.",
    "title": "ACT!",
    "appSymbols": [
     "ACT!:Symantec"
@@ -81690,9 +81784,14 @@
    "signatures": [
     "Symantec"
    ],
-   "summary": "ACT! for Newton Free Upgrade * Version 1.06b Instructions: Requires Newton System 2.0 or newer. Note that this version will not work unless a previous version of ACT! has been previously installed on your Newton. Be sure to remove the \"ACT!\" icon from your Extras Drawer before installing this new version. New Features & Fixes: * Linking between the desktop & Newton versions of ACT! now works on\u2026",
+   "summary": "Important Information About ACT! for Newton 12/21/95 This file contains information about changes made since the documentation went to press. Please review this information before you launch ACT! for Newton for the first time. You may also want to print a copy of this Read Me file for future reference. ___________________________________________________________________ Deleting Personal\u2026",
    "icon": "icons/applications-pim-act1-06.png",
    "genericIcon": false,
+   "note": "The version in the folder \u201cNewton OS 1.x\u201d runs only on that system.",
+   "curated": [
+    "note",
+    "roles"
+   ],
    "description": "A free upgrade to the Newton version of the ACT! contact manager. It needs a previous version installed and adds MessagePad 2000 and eMate support for linking with the desktop version.",
    "descriptionSource": "about"
   },
@@ -162179,6 +162278,11 @@
    ],
    "docs": [
     {
+     "file": "Card contents/README.txt",
+     "kind": "text",
+     "chars": 2416
+    },
+    {
      "file": "NewtonMessagingEnabler1.0.zip/Newton Messaging Enabler 1.0/MsgCard Readme.txt",
      "kind": "text",
      "chars": 8982
@@ -162192,6 +162296,16 @@
      "file": "NewtonMessagingEnabler1.0.zip/Newton Messaging Enabler 1.0/TestEnabler/README.TestEnabler.txt",
      "kind": "text",
      "chars": 698
+    },
+    {
+     "file": "Card contents/PROTOCOL.txt",
+     "kind": "text",
+     "chars": 4238
+    },
+    {
+     "file": "Card contents/SHA256SUMS.txt",
+     "kind": "text",
+     "chars": 778
     },
     {
      "file": "NewtonMessagingEnabler1.0.zip/Newton Messaging Enabler 1.0/TestEnabler/Constants.txt",
@@ -162219,9 +162333,15 @@
     {
      "file": "NewtonMessagingEnabler1.0.zip",
      "unpacked": true
+    },
+    {
+     "file": "Card contents/clean-image.zip",
+     "unpacked": true
     }
    ],
    "notPackages": [],
+   "updatedOn": "2026-12-29",
+   "provenance": "Version in the folder \u201cCard contents\u201d: a copy of the card\u2019s own memory, for emulators and study, without anyone\u2019s messages. From the Internet Archive (archive.org/details/motorola-newscard-newton-messaging-card-dump), December 2026.",
    "title": "Newton Messaging Card",
    "appSymbols": [],
    "kind": "extension",
@@ -162238,7 +162358,7 @@
     "basis": "inferred"
    },
    "signatures": [],
-   "summary": "Newton Messaging Card \u00a91996, Apple Computer, Inc. This document helps you install the software you need to use the Newton Messaging Card with your Newton 2.0 PDA. You will also find details on how to use the software along with some helpful tips and a troubleshooting guide. Table of Contents Overview Getting Started Setting Preferences Polling for Messages Managing Messages Tips Troubleshooting\u2026",
+   "summary": "# Motorola NewsCard Data Receiver (\"Newton Messaging Card\"): card dumps A POCSAG pager PC Card (PCMCIA) for the Apple Newton, sold by Apple as the \"Newton Messaging Card\" (Messaging Enabler, 1996). Dumped from a working card on 2026-11-25 on Linux. Card identification (CIS VERS_1): \"Motorola, Inc.\" / \"NewsCard Data Receiver\" / \"Ver 1.0.0\". Memory: 128 KB RAM at common memory 0, 128 KB flash at\u2026",
    "description": "A system extension for Newton OS 2.x that supports paging and messaging devices such as the Newton Messaging Card, for polling and managing messages.",
    "descriptionSource": "about"
   },
@@ -162904,6 +163024,8 @@
    "images": 0,
    "archives": [],
    "notPackages": [],
+   "updatedOn": "2026-12-29",
+   "provenance": "Version in the folder \u201cInstaller for DOS and Windows\u201d: from Tucows\u2019 Newton software, kept by the Internet Archive (archive.org/details/tucows_32981_Print_Pack), December 2026.",
    "title": "Print Pack",
    "appSymbols": [],
    "kind": "driver",
@@ -207330,7 +207452,7 @@
       }
      ],
      "download": "unpacked/fda028bc709e/Soup Editor.pkg",
-     "role": "main"
+     "role": "part"
     },
     {
      "file": "nwttools.zip/nwttools/Install On Card/MemTool.pkg",
@@ -207619,6 +207741,317 @@
      ],
      "download": "unna/utilites/NewtTools/InstallToInternal/ScrollMenus.pkg",
      "role": "part"
+    },
+    {
+     "file": "Original disk/Newton OS 1.3 Version/Install On Card/MemTool.pkg",
+     "sha1": "9dbc2cabdd3f664a1fc0e7722f2c04e9d5f1e215",
+     "size": 46864,
+     "name": "MemTool:Ascribe",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91995 Ascribe Software",
+     "created": "1995-06-19",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "added/utilites/NewtTools/Original disk/Newton OS 1.3 Version/Install On Card/MemTool.pkg",
+     "role": "alt"
+    },
+    {
+     "file": "Original disk/Newton OS 1.3 Version/Install On Card/Newt Tools.pkg",
+     "sha1": "9a3445d93ef086dc6619a6f930b25fd33fd12a65",
+     "size": 93968,
+     "name": "Newt Tools:Ascribe",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91995 Ascribe Software",
+     "created": "1995-06-26",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "form",
+       "app": "Newt Tools:Ascribe",
+       "title": "Newt Tools\u2122",
+       "viewSize": [
+        238,
+        336
+       ]
+      }
+     ],
+     "download": "added/utilites/NewtTools/Original disk/Newton OS 1.3 Version/Install On Card/Newt Tools.pkg",
+     "role": "alt"
+    },
+    {
+     "file": "Original disk/Newton OS 1.3 Version/Install On Card/PackTool.pkg",
+     "sha1": "0bc44d8973ee325d2a6d3c555ecac6a94ac38046",
+     "size": 43916,
+     "name": "PackTool:Ascribe",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91995 Ascribe Software",
+     "created": "1995-06-26",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "added/utilites/NewtTools/Original disk/Newton OS 1.3 Version/Install On Card/PackTool.pkg",
+     "role": "alt"
+    },
+    {
+     "file": "Original disk/Newton OS 1.3 Version/Install On Card/Soup Editor.pkg",
+     "sha1": "dc4fc80e115d9dabdcd5dc450e5e3300f1dedc65",
+     "size": 51188,
+     "name": "SoupEdit:Ascribe",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91995 Ascribe Software",
+     "created": "1995-06-19",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "added/utilites/NewtTools/Original disk/Newton OS 1.3 Version/Install On Card/Soup Editor.pkg",
+     "role": "alt"
+    },
+    {
+     "file": "Original disk/Newton OS 1.3 Version/Install On Card/SoupTool.pkg",
+     "sha1": "20d9d32506491eea9e77f2fb982a173b36a865fb",
+     "size": 33612,
+     "name": "SoupTool:Ascribe",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91995 Ascribe Software",
+     "created": "1995-06-19",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "added/utilites/NewtTools/Original disk/Newton OS 1.3 Version/Install On Card/SoupTool.pkg",
+     "role": "alt"
+    },
+    {
+     "file": "Original disk/Newton OS 1.3 Version/Install To Internal If Possible/ButtonBar.pkg",
+     "sha1": "5ff66b8786143112b6360e07f4a9c79c7f938651",
+     "size": 36772,
+     "name": "ButtonBar:Ascribe",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91995 Ascribe Software",
+     "created": "1995-06-19",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "added/utilites/NewtTools/Original disk/Newton OS 1.3 Version/Install To Internal If Possible/ButtonBar.pkg",
+     "role": "alt"
+    },
+    {
+     "file": "Original disk/Newton OS 1.3 Version/Install To Internal If Possible/Scroll.pkg",
+     "sha1": "2dcc223e7cbf3104b46ac0ca9bd4e8e28ece32ee",
+     "size": 5808,
+     "name": "Scroll Menus:SAS",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91994 Ben Gottlieb & Stand Alone Software",
+     "created": "1995-04-27",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "added/utilites/NewtTools/Original disk/Newton OS 1.3 Version/Install To Internal If Possible/Scroll.pkg",
+     "role": "alt"
+    },
+    {
+     "file": "Original disk/Newton OS 2.x Version/Install On Any Store/MemTool.pkg",
+     "sha1": "e393eb365f01c7c338b4c4ab6bca5bd0cd3158e8",
+     "size": 55324,
+     "name": "MemTool:Ascribe",
+     "signature": "package1",
+     "version": 20,
+     "copyright": "\u00a91995 Ascribe Software, Inc.",
+     "created": "1996-01-08",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "MemTool:Ascribe",
+       "title": "MemTool",
+       "viewSize": [
+        240,
+        320
+       ],
+       "viewJustify": 0
+      }
+     ],
+     "download": "added/utilites/NewtTools/Original disk/Newton OS 2.x Version/Install On Any Store/MemTool.pkg",
+     "role": "alt"
+    },
+    {
+     "file": "Original disk/Newton OS 2.x Version/Install On Any Store/PackTool.pkg",
+     "sha1": "0e6db7ff425ce2515d70574a649a8bc3679acc50",
+     "size": 54876,
+     "name": "PackTool:Ascribe",
+     "signature": "package1",
+     "version": 20,
+     "copyright": "\u00a91995 Ascribe Software",
+     "created": "1996-01-08",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "PackTool:Ascribe",
+       "title": "PackTool",
+       "viewSize": [
+        238,
+        317
+       ]
+      }
+     ],
+     "download": "added/utilites/NewtTools/Original disk/Newton OS 2.x Version/Install On Any Store/PackTool.pkg",
+     "role": "alt"
+    },
+    {
+     "file": "Original disk/Newton OS 2.x Version/Install On Any Store/Soup Editor.pkg",
+     "sha1": "115345e2c641b5c26bb3ccf452933cf6d3697ab6",
+     "size": 61116,
+     "name": "Soup Editor:Ascribe",
+     "signature": "package1",
+     "version": 20,
+     "copyright": "\u00a91995 Ascribe Software, Inc.",
+     "created": "1996-01-08",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "Soup Editor:Ascribe",
+       "title": "Soup Editor",
+       "viewSize": [
+        240,
+        320
+       ],
+       "viewJustify": 0
+      }
+     ],
+     "download": "added/utilites/NewtTools/Original disk/Newton OS 2.x Version/Install On Any Store/Soup Editor.pkg",
+     "role": "alt"
+    },
+    {
+     "file": "Original disk/Newton OS 2.x Version/Install On Any Store/SoupTool.pkg",
+     "sha1": "6cbb695092ee563a89623d0607463e033f8f0af5",
+     "size": 58692,
+     "name": "SoupTool:Ascribe",
+     "signature": "package1",
+     "version": 20,
+     "copyright": "\u00a91995 Ascribe Software, Inc.",
+     "created": "1996-01-08",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "SoupTool:Ascribe",
+       "title": "SoupTool",
+       "viewSize": [
+        238,
+        317
+       ]
+      }
+     ],
+     "download": "added/utilites/NewtTools/Original disk/Newton OS 2.x Version/Install On Any Store/SoupTool.pkg",
+     "role": "alt"
+    },
+    {
+     "file": "Original disk/Newton OS 2.x Version/Install To Internal If Possible/ButtonBar.pkg",
+     "sha1": "248aed0e0dc0f90b98f22f5b63c153ecf3bba7a6",
+     "size": 41148,
+     "name": "ButtonBar:Ascribe",
+     "signature": "package1",
+     "version": 20,
+     "copyright": "\u00a91995 Ascribe Software",
+     "created": "1996-01-07",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "ButtonBar:Ascribe",
+       "title": "ButtonBar",
+       "viewSize": [
+        127,
+        13
+       ]
+      }
+     ],
+     "download": "added/utilites/NewtTools/Original disk/Newton OS 2.x Version/Install To Internal If Possible/ButtonBar.pkg",
+     "role": "alt"
+    },
+    {
+     "file": "Original disk/Newton OS 2.x Version/Install To Internal If Possible/ScrollMenus.pkg",
+     "sha1": "14f00aaf50857836f8c44aa5252117bde4b4ee4b",
+     "size": 2936,
+     "name": "ScrollMenus:SAS",
+     "signature": "package1",
+     "version": 20,
+     "copyright": "\u00a91995 Stand Alone, Inc.",
+     "created": "1995-11-06",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "added/utilites/NewtTools/Original disk/Newton OS 2.x Version/Install To Internal If Possible/ScrollMenus.pkg",
+     "role": "alt"
     }
    ],
    "docs": [
@@ -207628,9 +208061,39 @@
      "chars": 8043
     },
     {
+     "file": "Original disk/READ ME FIRST! - IMPORTANT!.txt",
+     "kind": "text",
+     "chars": 9980
+    },
+    {
      "file": "nwttools.zip/nwttools/READ ME FIRST! - IMPORTANT!",
      "kind": "text",
      "chars": 8043
+    },
+    {
+     "file": "Original disk/Newton OS 1.3 Version/READ ME FIRST! - IMPORTANT!.txt",
+     "kind": "text",
+     "chars": 12253
+    },
+    {
+     "file": "Original disk/Newton OS 1.3 Version/README v.1.0 to 1.1 INSTRUCTIONS.txt",
+     "kind": "text",
+     "chars": 6300
+    },
+    {
+     "file": "Original disk/Newton OS 2.x Version/Newton OS 2.x ReadMe-IMPORTANT!.txt",
+     "kind": "text",
+     "chars": 3806
+    },
+    {
+     "file": "Original disk/Newton OS 1.3 Version/Newt Tools FAQ.txt",
+     "kind": "text",
+     "chars": 3520
+    },
+    {
+     "file": "Original disk/Newton OS 2.x Version/Newt Tools FAQ.txt",
+     "kind": "text",
+     "chars": 3520
     }
    ],
    "images": 0,
@@ -207641,10 +208104,13 @@
     }
    ],
    "notPackages": [],
+   "updatedOn": "2026-12-29",
+   "provenance": "Version in the folder \u201cOriginal disk\u201d: from the PascalG Software Museum\u2019s Apple Newton Software Collection, at the Internet Archive (archive.org/details/apple-newton-software-collection.-7z), December 2026.",
    "title": "Newt Tools",
    "appSymbols": [
     "ButtonBar:Ascribe",
     "MemTool:Ascribe",
+    "Newt Tools:Ascribe",
     "PackTool:Ascribe",
     "Soup Editor:Ascribe",
     "SoupTool:Ascribe"
@@ -207671,7 +208137,11 @@
    "summary": "============================= Newt Tools\u00aa v.1.51d DEMO Read Me ============================= Welcome to the Newt Tools Demo! This limited demo version gives you a better feel for Newt Tools. After 30 days of use, the demo will expire. PLEASE READ THE FOLLOWING INFORMATION!! It contains answers to many commonly asked questions. ------------------ !!IMPORTANT NOTE!!! ------------------ Once you\u2026",
    "icon": "icons/utilites-newttools.png",
    "genericIcon": false,
+   "note": "The folder \u201cOriginal disk\u201d also has the edition for Newton OS 1.3, which later systems refuse. PackTool would not start on Newton OS 2.1 in our tests.",
    "curated": [
+    "compat",
+    "note",
+    "roles",
     "title"
    ],
    "description": "A demo of Newt Tools, a set of developer tools for the Newton including a Soup Editor, memory tool and package tool.",
@@ -230807,6 +231277,33 @@
      ],
      "download": "unna/utilites/names_enhancements/ActionNames4.0/UserFields.pkg",
      "role": "part"
+    },
+    {
+     "file": "Agenda from the Enhancement Pack/Agenda.pkg",
+     "sha1": "24cd61f1933c914d0dc2753673a82159deabfcc2",
+     "size": 213976,
+     "name": "ActionNames:IAMBIC",
+     "signature": "package0",
+     "version": 3,
+     "copyright": "\u00a91994 iambic Software. All rights reserved.",
+     "created": "1994-12-22",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "form",
+       "app": "ActionNames&Agenda:IAMBIC",
+       "title": "Agenda",
+       "viewSize": [
+        234,
+        330
+       ]
+      }
+     ],
+     "download": "added/utilites/names_enhancements/ActionNames4.0/Agenda from the Enhancement Pack/Agenda.pkg",
+     "role": "alt"
     }
    ],
    "docs": [
@@ -230825,8 +231322,11 @@
    "images": 0,
    "archives": [],
    "notPackages": [],
+   "updatedOn": "2026-12-29",
+   "provenance": "Version in the folder \u201cAgenda from the Enhancement Pack\u201d: from the PascalG Software Museum\u2019s Apple Newton Software Collection, at the Internet Archive (archive.org/details/apple-newton-software-collection.-7z), December 2026.",
    "title": "Action Names",
    "appSymbols": [
+    "ActionNames&Agenda:IAMBIC",
     "ActionNames:IAMBIC",
     "Toolbar:ActionNames:IAMBIC"
    ],
@@ -230853,6 +231353,11 @@
    "summary": "All Iambic software is abandonware. Iambic doesn't care about it anymore. Henceforth, to register Action Names, use this registration code: 17894762-162",
    "icon": "icons/utilites-names-enhancements-actionnames4-0.png",
    "genericIcon": false,
+   "note": "The older Agenda in the folder \u201cAgenda from the Enhancement Pack\u201d is for Newton OS 1.x: later systems refuse it.",
+   "curated": [
+    "note",
+    "roles"
+   ],
    "description": "A Names and contact manager from Iambic that adds user fields, agenda, calendar, contact history, hyper links between cards, phone message and note features and printing.",
    "descriptionSource": "files"
   },
@@ -248514,6 +249019,182 @@
    "descriptionSource": "hand"
   },
   {
+   "id": "applications-dietlog2-0",
+   "path": "applications/DietLog2.0",
+   "category": [
+    "applications"
+   ],
+   "folder": "DietLog2.0",
+   "packages": [
+    {
+     "file": "Data.pkg",
+     "sha1": "72ce46f6fe8fd46a485801af701bf386a14fc274",
+     "size": 524452,
+     "name": "Data:SIG",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91994 Apple Computer. All rights reserved.",
+     "created": "1995-12-04",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "Data:SIG",
+       "title": "Data",
+       "viewSize": [
+        240,
+        335
+       ]
+      }
+     ],
+     "download": "added/applications/DietLog2.0/Data.pkg",
+     "role": "part"
+    },
+    {
+     "file": "DietLog2.pkg",
+     "sha1": "9e067e77349b599fe79d209d023b2cb199d780e8",
+     "size": 405072,
+     "name": "DietLog",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91993 Apple Computer. All rights reserved.",
+     "created": "1995-12-05",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "DietLog",
+       "title": "DietLog",
+       "viewSize": [
+        237,
+        332
+       ]
+      }
+     ],
+     "download": "added/applications/DietLog2.0/DietLog2.pkg",
+     "role": "main"
+    },
+    {
+     "file": "FoodTool.pkg",
+     "sha1": "d9a73ebef063cbbc0eff4ff228bd9b3395a551bf",
+     "size": 51684,
+     "name": "FoodTool:SoftCare",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91994 Apple Computer. All rights reserved.",
+     "created": "1995-12-04",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "FoodTool:SoftCare",
+       "title": "FoodTool",
+       "viewSize": [
+        236,
+        327
+       ],
+       "viewJustify": 0
+      }
+     ],
+     "download": "added/applications/DietLog2.0/FoodTool.pkg",
+     "role": "part"
+    },
+    {
+     "file": "For Newton OS 1.3/DL2PKG.ZIP/!DIETLOG.PKG",
+     "sha1": "a77842d54003dcd2fa4ec6d9b125af07f67e0099",
+     "size": 488880,
+     "name": "DietLog",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91993 Apple Computer. All rights reserved.",
+     "created": "1995-12-05",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "DietLog",
+       "title": "DietLog",
+       "viewSize": [
+        237,
+        332
+       ]
+      }
+     ],
+     "download": "unpacked/a77842d54003/_DIETLOG.PKG",
+     "role": "alt"
+    }
+   ],
+   "docs": [
+    {
+     "file": "Read Me.txt",
+     "kind": "text",
+     "chars": 1523
+    }
+   ],
+   "images": 0,
+   "archives": [
+    {
+     "file": "For Newton OS 1.3/DL2PKG.ZIP",
+     "unpacked": true
+    }
+   ],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-29",
+   "provenance": "From the PascalG Software Museum\u2019s Apple Newton Software Collection, at the Internet Archive (archive.org/details/apple-newton-software-collection.-7z), December 2026.",
+   "title": "DietLog 2.0",
+   "appSymbols": [
+    "Data:SIG",
+    "DietLog",
+    "FoodTool:SoftCare"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "1.x",
+    "os1": true,
+    "os20": true,
+    "os21": true,
+    "mp100": true,
+    "mp120_20": true,
+    "mp2000": true,
+    "emate": false,
+    "viewSize": [
+     240,
+     335
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "SIG",
+    "SoftCare"
+   ],
+   "summary": "Release Notes ... DietLog 2 (Mac Version) 1. Downloading to Newton MessagePad The diskette (Mac or Windows) contains 4 application (.pkg) files in this hierarchy: Data.pkg FoodTool.pkg DietLog (folder) for Newton 2.0 (folder) DietLog2.pkg for Newton 1.3 (folder) DietLog2b.pkg.SEA YOU ONLY NEED ONE OF THESE DIETLOG APPLICATION PACKAGES: The DietLog2.pkg is for MessagePads containing the Newton 2.0\u2026",
+   "icon": "icons/applications-dietlog2-0.png",
+   "genericIcon": false,
+   "note": "Install the Data package as well: DietLog makes its databases from it, and it can be removed afterwards.",
+   "curated": [
+    "compat",
+    "kind",
+    "note",
+    "roles",
+    "title"
+   ],
+   "description": "Keeps a diary of what you eat and how much you exercise, with databases of foods and activities. For Newton OS 2, with a version for Newton OS 1.3.",
+   "descriptionSource": "hand"
+  },
+  {
    "id": "applications-enye1-0",
    "path": "applications/Enye1.0",
    "category": [
@@ -248665,6 +249346,90 @@
     "title"
    ],
    "description": "Looks up phrases from English to Spanish and from Spanish to English.",
+   "descriptionSource": "hand"
+  },
+  {
+   "id": "applications-equate1-0",
+   "path": "applications/Equate1.0",
+   "category": [
+    "applications"
+   ],
+   "folder": "Equate1.0",
+   "packages": [
+    {
+     "file": "EQUATE10.PKG",
+     "sha1": "5d1f07f43953b01baac4e71775559de9290fa060",
+     "size": 269904,
+     "name": "Equate:HOLO",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91993 Apple Computer. All rights reserved.",
+     "created": "1995-01-16",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "form",
+       "app": "Equate:HOLO",
+       "title": "Equate",
+       "viewSize": [
+        234,
+        331
+       ]
+      }
+     ],
+     "download": "added/applications/Equate1.0/EQUATE10.PKG",
+     "role": "main"
+    }
+   ],
+   "docs": [
+    {
+     "file": "READ1ST.WRI",
+     "kind": "word",
+     "chars": 2654
+    }
+   ],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-29",
+   "provenance": "From the Internet Archive (archive.org/details/equate-for-newton-v-1.0-holosof-1994), December 2026.",
+   "title": "Equate 1.0",
+   "appSymbols": [
+    "Equate:HOLO"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "1.x",
+    "os1": true,
+    "os20": true,
+    "os21": true,
+    "mp100": true,
+    "mp120_20": true,
+    "mp2000": true,
+    "emate": false,
+    "viewSize": [
+     234,
+     331
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "HOLO"
+   ],
+   "summary": "Newton Package Installer for Windows Version 1.1 Welcome to Newton Package Installer for Windows! Newton Package Installer provides a quick and easy way to install packages from your PC onto your Newton device. Installing NPI You can run the Newton Package Installer (NPI) from a floppy disk or install it on your hard disk drive. For best performance, it is recommended that you install NPI on your\u2026",
+   "icon": "icons/applications-equate1-0.png",
+   "genericIcon": false,
+   "note": "The demo has its own page.",
+   "curated": [
+    "kind",
+    "note",
+    "title"
+   ],
+   "description": "The full version of HoloSoft\u2019s spreadsheet for the Newton. The contents of the original Windows floppy disk.",
    "descriptionSource": "hand"
   },
   {
@@ -249389,6 +250154,84 @@
    ],
    "description": "A GPS simulator with sample maps and an empty USA map, plus source templates for making maps and loading navigation points of your own.",
    "descriptionSource": "about"
+  },
+  {
+   "id": "applications-greatmeetings1-0",
+   "path": "applications/GreatMeetings1.0",
+   "category": [
+    "applications"
+   ],
+   "folder": "GreatMeetings1.0",
+   "packages": [
+    {
+     "file": "GMeetings 1.0.pkg",
+     "sha1": "7877bffcd899fdd693998424651d9a5e5d06f1f2",
+     "size": 498924,
+     "name": "GMeetings:GoWare",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91994 GoWare. All rights reserved.",
+     "created": "1994-08-29",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "form",
+       "app": "GMeetings:GoWare",
+       "title": "GMeetings",
+       "viewSize": [
+        240,
+        336
+       ]
+      }
+     ],
+     "download": "added/applications/GreatMeetings1.0/GMeetings 1.0.pkg",
+     "role": "main"
+    }
+   ],
+   "docs": [],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-29",
+   "provenance": "From the PascalG Software Museum\u2019s Apple Newton Software Collection, at the Internet Archive (archive.org/details/apple-newton-software-collection.-7z), December 2026.",
+   "title": "Great Meetings 1.0",
+   "appSymbols": [
+    "GMeetings:GoWare"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "1.x",
+    "os1": true,
+    "os20": true,
+    "os21": true,
+    "mp100": true,
+    "mp120_20": true,
+    "mp2000": true,
+    "emate": false,
+    "viewSize": [
+     240,
+     336
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "GoWare"
+   ],
+   "summary": null,
+   "icon": "icons/applications-greatmeetings1-0.png",
+   "genericIcon": false,
+   "note": "Commercial software: it asks for a registration number when it opens.",
+   "curated": [
+    "kind",
+    "note",
+    "title"
+   ],
+   "description": "Helps you plan and run meetings from the Newton.",
+   "descriptionSource": "hand"
   },
   {
    "id": "applications-hypernewt-2-64-source",
@@ -251840,6 +252683,244 @@
    "descriptionSource": "hand"
   },
   {
+   "id": "applications-quickfigurepro2-5",
+   "path": "applications/QuickFigurePro2.5",
+   "category": [
+    "applications"
+   ],
+   "folder": "QuickFigurePro2.5",
+   "packages": [
+    {
+     "file": "Matrix Solver.pkg",
+     "sha1": "7745acd4c6202cce77a3ba2eeca1a77b670ad080",
+     "size": 7236,
+     "name": "solver:donv",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91993-1994 Apple Computer. All rights reserved. ",
+     "created": "1994-12-15",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "added/applications/QuickFigurePro2.5/Matrix Solver.pkg",
+     "role": "part"
+    },
+    {
+     "file": "Online Help.pkg",
+     "sha1": "bafddd53e76f3c5530fc12e34ed921baedd0d8c1",
+     "size": 34392,
+     "name": "Online Help:qfpro:donv",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91993-1994 Apple Computer. All rights reserved.",
+     "created": "1995-08-01",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "added/applications/QuickFigurePro2.5/Online Help.pkg",
+     "role": "manual"
+    },
+    {
+     "file": "QChart.pkg",
+     "sha1": "9d9f27a2cec4a873ae1495150926d89c3e5a25e3",
+     "size": 29660,
+     "name": "QF_QChart:donv",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91994-5 PelicanWare. All Rights Reserved.",
+     "created": "1995-07-31",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "added/applications/QuickFigurePro2.5/QChart.pkg",
+     "role": "part"
+    },
+    {
+     "file": "QF 2.1 Converter.pkg",
+     "sha1": "1e227db192b34df01319687dd9795a4b1620698e",
+     "size": 16252,
+     "name": "qf21-25:donv",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91995 PelicanWare, Inc.",
+     "created": "1995-07-31",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "added/applications/QuickFigurePro2.5/QF 2.1 Converter.pkg",
+     "role": "part"
+    },
+    {
+     "file": "QF Exchange 2.0.pkg",
+     "sha1": "c0e55ec2bd016e72b5eda93e1bf484c8d17ff32a",
+     "size": 41384,
+     "name": "qfexch:donv",
+     "signature": "package0",
+     "version": 2,
+     "copyright": "\u00a91993-1995 PelicanWare, Inc. All Rights Reserved.",
+     "created": "1995-08-01",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "added/applications/QuickFigurePro2.5/QF Exchange 2.0.pkg",
+     "role": "part"
+    },
+    {
+     "file": "QF Utility 2.5.pkg",
+     "sha1": "216071939b8c53d018bdfffae2bf0ba5355f26ca",
+     "size": 8368,
+     "name": "QFUtil:donv",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91993 Apple Computer. All rights reserved.",
+     "created": "1995-08-01",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "QFUtil:donv",
+       "title": "QF Utility",
+       "viewSize": [
+        160,
+        80
+       ]
+      }
+     ],
+     "download": "added/applications/QuickFigurePro2.5/QF Utility 2.5.pkg",
+     "role": "part"
+    },
+    {
+     "file": "QSort.pkg",
+     "sha1": "42535cf50ab3158c9c0f3771e2584621a96572c6",
+     "size": 13256,
+     "name": "qsort:donv",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91993-1994 Apple Computer. All rights reserved.",
+     "created": "1995-07-31",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "added/applications/QuickFigurePro2.5/QSort.pkg",
+     "role": "part"
+    },
+    {
+     "file": "QuickFigure Pro.pkg",
+     "sha1": "b091f456f771f81d48b68824813f729a19ac5459",
+     "size": 140604,
+     "name": "qfig:donv",
+     "signature": "package0",
+     "version": 2,
+     "copyright": "\u00a91994 Don A. Vollum. All rights reserved.",
+     "created": "1995-07-31",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "qfig:donv",
+       "title": "QFigure",
+       "viewSize": [
+        240,
+        336
+       ]
+      }
+     ],
+     "download": "added/applications/QuickFigurePro2.5/QuickFigure Pro.pkg",
+     "role": "main"
+    }
+   ],
+   "docs": [
+    {
+     "file": "ReadMe.txt",
+     "kind": "text",
+     "chars": 3236
+    }
+   ],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-29",
+   "provenance": "From the PascalG Software Museum\u2019s Apple Newton Software Collection, at the Internet Archive (archive.org/details/apple-newton-software-collection.-7z), December 2026.",
+   "title": "QuickFigure Pro 2.5",
+   "appSymbols": [
+    "QFUtil:donv",
+    "qfig:donv"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "1.x",
+    "os1": true,
+    "os20": true,
+    "os21": true,
+    "mp100": true,
+    "mp120_20": true,
+    "mp2000": true,
+    "emate": false,
+    "viewSize": [
+     240,
+     336
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "donv"
+   ],
+   "summary": "QuickFigure Pro 2.5 ReadMe-- 8/1/95 ===================================== All files in this package are copyright 1993-95, PelicanWare, Inc. All rights reserved. Installation Note ================= If you are running a previous version of QuickFigure, be sure to remove the qfig:donv package before downloading the new version. Also, if you have any QuickFigure tools installed, it may be neccessary\u2026",
+   "icon": "icons/applications-quickfigurepro2-5.png",
+   "genericIcon": false,
+   "note": "A newer version, 3.0.1, has its own page.",
+   "curated": [
+    "kind",
+    "note",
+    "title"
+   ],
+   "description": "PelicanWare's spreadsheet for the Newton, August 1995, with charts, sorting, a matrix solver and an exchange package. The contents of the original floppy disk.",
+   "descriptionSource": "hand"
+  },
+  {
    "id": "applications-quickfigurepro3-0-1",
    "path": "applications/QuickFigurePro3.0.1",
    "category": [
@@ -252676,6 +253757,253 @@
    ],
    "description": "A Japanese application from 2001 that appears to tell fortunes. Needs a Japanese language kit.",
    "descriptionSource": "about"
+  },
+  {
+   "id": "applications-softwaresampler",
+   "path": "applications/SoftwareSampler",
+   "category": [
+    "applications"
+   ],
+   "folder": "SoftwareSampler",
+   "packages": [
+    {
+     "file": "DemoCapers2.mp.pkg",
+     "sha1": "c58a0665685e87e43a5ecf58fd81121ffd02ee52",
+     "size": 427740,
+     "name": "DemoCapers2:BBANDCO",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "Apple Computer Inc.",
+     "created": null,
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "DemoCapers2:BBANDCO application",
+       "app": "MysteryCapers",
+       "title": "Demo",
+       "viewSize": [
+        241,
+        337
+       ]
+      }
+     ],
+     "download": "added/applications/SoftwareSampler/DemoCapers2.mp.pkg",
+     "role": "part"
+    },
+    {
+     "file": "DemoCrosswords.mp.pkg",
+     "sha1": "03805b279b6f6efe0c90eb3df5c82024de4f3e2a",
+     "size": 123504,
+     "name": "DellCW:BBandCo",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "Copyright \u00a9 1994 by Blank, Berlyn & Co., Inc. All Rights Reserved.",
+     "created": null,
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "DemoCrosswords",
+       "app": "DellCrosswords",
+       "title": "Crossword",
+       "viewSize": [
+        241,
+        337
+       ]
+      }
+     ],
+     "download": "added/applications/SoftwareSampler/DemoCrosswords.mp.pkg",
+     "role": "part"
+    },
+    {
+     "file": "DemoCrypto.mp.pkg",
+     "sha1": "e53b6245d096c55ff835d1abdbc1c52fd4158bc3",
+     "size": 74032,
+     "name": "DemoCrypto",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "Apple Computer Inc.",
+     "created": null,
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "DemoCrypto application",
+       "app": "DellCryptograms",
+       "title": "Crypto",
+       "viewSize": [
+        241,
+        337
+       ]
+      }
+     ],
+     "download": "added/applications/SoftwareSampler/DemoCrypto.mp.pkg",
+     "role": "part"
+    },
+    {
+     "file": "Fortune Demo.pkg",
+     "sha1": "fdf13d9accbf5ac3cc838753bc22e9d398bb2576",
+     "size": 137080,
+     "name": "Fortune Demo",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "Apple Computer Inc.",
+     "created": null,
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "book",
+       "kind": "frames",
+       "info": "Fortune Demo application",
+       "isbn": "demofort101",
+       "title": "Fortune Guide to American Business",
+       "shortTitle": "Demo",
+       "viewSize": [
+        240,
+        336
+       ]
+      }
+     ],
+     "download": "added/applications/SoftwareSampler/Fortune Demo.pkg",
+     "role": "part"
+    },
+    {
+     "file": "GoFigure Light.pkg",
+     "sha1": "e332ffe2b71c50c9d60cc2e81facf3cebe7f8936",
+     "size": 153364,
+     "name": "GoFigureLt:DublClick",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91993 Dubl-Click Software, Inc.  All rights reserved.",
+     "created": null,
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "form",
+       "app": "GoFigureLt:DublClick",
+       "title": "GoFigureLt",
+       "viewSize": [
+        227,
+        309
+       ],
+       "viewJustify": 0
+      }
+     ],
+     "download": "added/applications/SoftwareSampler/GoFigure Light.pkg",
+     "role": "main"
+    },
+    {
+     "file": "Newton Applications.pkg",
+     "sha1": "a56a14a3284b6a776ed990d7c16174ab182196ce",
+     "size": 83580,
+     "name": "Newt Apps",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91994 Apple Computer. All rights reserved.",
+     "created": "1994-02-22",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "book",
+       "kind": "frames",
+       "info": "book",
+       "isbn": "DevRel101",
+       "title": "Newton Applications",
+       "shortTitle": "Newt Apps",
+       "viewSize": [
+        240,
+        336
+       ]
+      }
+     ],
+     "download": "added/applications/SoftwareSampler/Newton Applications.pkg",
+     "role": "manual"
+    },
+    {
+     "file": "Silicon Casino Demo.pkg",
+     "sha1": "4b8881635f6ac1cfcb8810690084cbaffc85e163",
+     "size": 203588,
+     "name": "Casino Demo:OZMA",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91993-94 Casady & Greene, Inc.",
+     "created": null,
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "form",
+       "app": "Casino Demo:OZMA",
+       "title": "Casino D",
+       "viewSize": [
+        240,
+        336
+       ]
+      }
+     ],
+     "download": "added/applications/SoftwareSampler/Silicon Casino Demo.pkg",
+     "role": "part"
+    }
+   ],
+   "docs": [],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-29",
+   "provenance": "From the PascalG Software Museum\u2019s Apple Newton Software Collection, at the Internet Archive (archive.org/details/apple-newton-software-collection.-7z), December 2026.",
+   "title": "Newton Software Sampler",
+   "appSymbols": [
+    "Casino Demo:OZMA",
+    "DellCrosswords",
+    "DellCryptograms",
+    "GoFigureLt:DublClick",
+    "MysteryCapers"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "1.x",
+    "os1": true,
+    "os20": true,
+    "os21": true,
+    "mp100": true,
+    "mp120_20": true,
+    "mp2000": true,
+    "emate": false,
+    "viewSize": [
+     241,
+     337
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "DublClick",
+    "OZMA"
+   ],
+   "summary": null,
+   "icon": "icons/applications-softwaresampler.png",
+   "genericIcon": false,
+   "curated": [
+    "kind",
+    "roles",
+    "title"
+   ],
+   "description": "Demos of Newton software from about 1994, on one floppy disk: Columbo\u2019s Mystery Capers, Dell Crosswords, Crypto, Fortune, GoFigure Light and Silicon Casino, with a list of Newton applications.",
+   "descriptionSource": "hand"
   },
   {
    "id": "applications-sonymeeting",
@@ -254633,6 +255961,578 @@
     "title"
    ],
    "description": "Scriptable file transfer and terminal program for Newton OS 2, over serial cable, modem, infrared or AppleTalk, with XMODEM, YMODEM and ZMODEM. Includes examples and a tutorial for programmers.",
+   "descriptionSource": "hand"
+  },
+  {
+   "id": "applications-communications-x-port",
+   "path": "applications/communications/X-Port",
+   "category": [
+    "applications",
+    "communications"
+   ],
+   "folder": "X-Port",
+   "packages": [
+    {
+     "file": "Catalog_Ordering/Catalog.pkg",
+     "sha1": "84e65b3a5f1eee7cdf7bfceb9d326d48c92a6c72",
+     "size": 144792,
+     "name": "LandWare Catalog",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "drds",
+     "created": "1905-07-16",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "book",
+       "kind": "frames",
+       "info": "book",
+       "isbn": "NP:146151k",
+       "title": "LandWare",
+       "shortTitle": "LandWare",
+       "viewSize": [
+        240,
+        302
+       ]
+      }
+     ],
+     "download": "added/applications/communications/X-Port/Catalog_Ordering/Catalog.pkg",
+     "role": "manual"
+    },
+    {
+     "file": "Test Drive/KwikMenu Test Drive/KwikMenu 1.0.1 td.pkg",
+     "sha1": "ece527102d92a45643b00db2dbe1af30e193f4ad",
+     "size": 127552,
+     "name": "KwikMenu:FlaSheridn",
+     "signature": "package0",
+     "version": 3,
+     "copyright": "\u00a91993 Apple Computer. \u00a91996 K.J. (Flash) Sheridan",
+     "created": "1996-02-04",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "KwikMenu:FlaSheridn",
+       "title": "KwikMenu",
+       "viewSize": [
+        88,
+        17
+       ],
+       "viewJustify": 0
+      }
+     ],
+     "download": "added/applications/communications/X-Port/Test Drive/KwikMenu Test Drive/KwikMenu 1.0.1 td.pkg",
+     "role": "part"
+    },
+    {
+     "file": "Test Drive/KwikMenu Test Drive/KwikMenu_Help.pkg",
+     "sha1": "f824f05be355d569188da81d4626f10d04c4ab9c",
+     "size": 17980,
+     "name": "KMHelp:LandWare",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91993-1994 Apple Computer. All rights reserved.",
+     "created": "1996-01-04",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "added/applications/communications/X-Port/Test Drive/KwikMenu Test Drive/KwikMenu_Help.pkg",
+     "role": "part"
+    },
+    {
+     "file": "Test Drive/KwikMenu Test Drive/Meeting.pkg",
+     "sha1": "fd470c9ba95954606294a548cbc3fae495a46207",
+     "size": 30168,
+     "name": "NewMeeting:FlaSheridn",
+     "signature": "package0",
+     "version": 1,
+     "copyright": " \u00a91995 Flash (K.J.) Sheridan",
+     "created": "1995-12-14",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "added/applications/communications/X-Port/Test Drive/KwikMenu Test Drive/Meeting.pkg",
+     "role": "part"
+    },
+    {
+     "file": "Test Drive/NewtPaint Test Drive/NewtPaint Help.pkg",
+     "sha1": "3d3896d38a9400a1fb067a9c7162f53358a3dd6c",
+     "size": 38932,
+     "name": "NewtPaint Help",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91995 LandWare, Inc. All rights reserved.",
+     "created": "1995-12-21",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "added/applications/communications/X-Port/Test Drive/NewtPaint Test Drive/NewtPaint Help.pkg",
+     "role": "manual"
+    },
+    {
+     "file": "Test Drive/NewtPaint Test Drive/NewtPaint Test Drive.pkg",
+     "sha1": "4838d62ff35ccc251f2bf0d797227ee3ca531bca",
+     "size": 111800,
+     "name": "NewtPaint Demo",
+     "signature": "package1",
+     "version": 240,
+     "copyright": "\u00a91994-1995 Glen Raphael.  All rights reserved.",
+     "created": "1996-02-16",
+     "autoRemove": false,
+     "copyProtected": true,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "NewtPaintD:LandWare",
+       "title": "NewtPaint Demo",
+       "viewSize": [
+        218,
+        318
+       ],
+       "viewJustify": 3
+      }
+     ],
+     "download": "added/applications/communications/X-Port/Test Drive/NewtPaint Test Drive/NewtPaint Test Drive.pkg",
+     "role": "part"
+    },
+    {
+     "file": "Test Drive/Quicknames Pro (TD)/2.1_Help.pkg",
+     "sha1": "b7e050034e3c38deae235c06c936ea23106b34ea",
+     "size": 37580,
+     "name": "QNamesHelp:LandWare",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91993-1994 Apple Computer. All rights reserved.",
+     "created": "1995-12-13",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "added/applications/communications/X-Port/Test Drive/Quicknames Pro (TD)/2.1_Help.pkg",
+     "role": "part"
+    },
+    {
+     "file": "Test Drive/Quicknames Pro (TD)/Quicknames Pro 2.1e (TD).pkg",
+     "sha1": "c201322e60e0ae831a0bb924c8c44967d37a6250",
+     "size": 84768,
+     "name": "Quick names PRO",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91995 Clinton Logan. All rights reserved.",
+     "created": "1996-04-10",
+     "autoRemove": false,
+     "copyProtected": true,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "added/applications/communications/X-Port/Test Drive/Quicknames Pro (TD)/Quicknames Pro 2.1e (TD).pkg",
+     "role": "part"
+    },
+    {
+     "file": "X-Port Folder/X-Port Help.pkg",
+     "sha1": "a427aa59824d57b00faf4f9de9253618a180b487",
+     "size": 33364,
+     "name": "X-PortHelp:LandWare",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a91996 LandWare, Inc. All rights reserved.",
+     "created": "1996-05-01",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "book",
+       "kind": "frames",
+       "info": "book",
+       "isbn": "XPortHelp",
+       "title": "X-Port Help",
+       "viewSize": [
+        206,
+        214
+       ]
+      },
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto\u02c7"
+      }
+     ],
+     "download": "added/applications/communications/X-Port/X-Port Folder/X-Port Help.pkg",
+     "role": "manual"
+    },
+    {
+     "file": "X-Port Folder/X-Port.pkg",
+     "sha1": "caddc4c93591396b4d8c6ee36aa593499c2b3f39",
+     "size": 121720,
+     "name": "X-Port:ICS",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a91996 Innovative Computer Solutions",
+     "created": "1996-06-15",
+     "autoRemove": false,
+     "copyProtected": true,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "XPBase:ICS",
+       "title": "X-Port",
+       "viewSize": [
+        215,
+        215
+       ]
+      }
+     ],
+     "download": "added/applications/communications/X-Port/X-Port Folder/X-Port.pkg",
+     "role": "main"
+    }
+   ],
+   "docs": [
+    {
+     "file": "Catalog_Ordering/Catalog ReadMe.txt",
+     "kind": "text",
+     "chars": 919
+    },
+    {
+     "file": "Catalog_Ordering/README.TXT",
+     "kind": "text",
+     "chars": 911
+    },
+    {
+     "file": "Test Drive/Quicknames Pro (TD)/QN Pro (TD) ReadMe.txt",
+     "kind": "text",
+     "chars": 3786
+    },
+    {
+     "file": "X-Port Folder/Latest Comm Tools/Comm Tools ReadMe.txt",
+     "kind": "text",
+     "chars": 320
+    },
+    {
+     "file": "X-Port Folder/Samples/About the Samples PLEASE READ!.txt",
+     "kind": "text",
+     "chars": 1028
+    },
+    {
+     "file": "Catalog_Ordering/ORDER.TXT",
+     "kind": "text",
+     "chars": 1884
+    },
+    {
+     "file": "Catalog_Ordering/Order_Form_(Mac).txt",
+     "kind": "text",
+     "chars": 1498
+    },
+    {
+     "file": "X-Port Folder/X-Port Quick Start.txt",
+     "kind": "text",
+     "chars": 9727
+    },
+    {
+     "file": "Test Drive/KwikMenu Test Drive/KwikMenu Test Drive.txt",
+     "kind": "text",
+     "chars": 5125
+    },
+    {
+     "file": "Test Drive/NewtPaint Test Drive/NewtPaint Test Drive.txt",
+     "kind": "text",
+     "chars": 2958
+    },
+    {
+     "file": "X-Port Folder/Samples/Contacts Example.txt",
+     "kind": "text",
+     "chars": 608
+    },
+    {
+     "file": "X-Port Folder/Samples/Outline Sample.txt",
+     "kind": "text",
+     "chars": 83
+    },
+    {
+     "file": "X-Port Folder/Samples/Sample Contacts File.txt",
+     "kind": "text",
+     "chars": 619
+    },
+    {
+     "file": "X-Port Folder/Samples/Sample Dates_Events File.txt",
+     "kind": "text",
+     "chars": 137
+    },
+    {
+     "file": "X-Port Folder/Samples/Sample Note.txt",
+     "kind": "text",
+     "chars": 201
+    },
+    {
+     "file": "X-Port Folder/Samples/Sample ToDo.txt",
+     "kind": "text",
+     "chars": 57
+    }
+   ],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-29",
+   "provenance": "From the Internet Archive (archive.org/details/x-port-newton-connectivity-made-easy-landware-1996), December 2026.",
+   "title": "X-Port 1.05",
+   "appSymbols": [
+    "KwikMenu:FlaSheridn",
+    "NewtPaintD:LandWare",
+    "XPBase:ICS"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "2.0",
+    "os1": false,
+    "os20": true,
+    "os21": true,
+    "mp100": false,
+    "mp120_20": true,
+    "mp2000": true,
+    "emate": true,
+    "viewSize": [
+     240,
+     318
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "FlaSheridn",
+    "ICS",
+    "LandWare"
+   ],
+   "summary": "Thank you for your interest in LandWare's Newton solutions. To view our catalog, install the package using the Newton Connection Kit (NCK) or other package installer. This package works in the 1.x or 2.0 Operating System. Navigation \u2022 Tap the Newton Overview button to display the Table of Contents. \u2022 Tap a topic in the Table of Contents \u2022 Tap the Newton down/up arrows to advance/retreat a page at\u2026",
+   "icon": "icons/applications-communications-x-port.png",
+   "genericIcon": false,
+   "curated": [
+    "kind",
+    "title"
+   ],
+   "description": "Moves notes, lists, outlines, contacts, meetings and packages between the Newton and any computer with a terminal program. The contents of the original LandWare floppy disk, with test drives of Quicknames Pro 2.1, NewtPaint and KwikMenu.",
+   "descriptionSource": "hand"
+  },
+  {
+   "id": "applications-communications-x-port-japanese",
+   "path": "applications/communications/X-Port-Japanese",
+   "category": [
+    "applications",
+    "communications"
+   ],
+   "folder": "X-Port-Japanese",
+   "packages": [
+    {
+     "file": "X-Port button.pkg",
+     "sha1": "ad8cb8e06aa4a903a0f7835f6cfc916dbe69a5f2",
+     "size": 6392,
+     "name": "X-Port button:MARBLE",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a91996 Shinobu Yamada.  All rights reserved.",
+     "created": "1997-01-19",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto",
+       "title": "X-Port button"
+      }
+     ],
+     "download": "added/applications/communications/X-Port-Japanese/X-Port button.pkg",
+     "role": "part"
+    },
+    {
+     "file": "XPORT.PKG",
+     "sha1": "8410395fff0ef12011d055d5bcfbc81e22cc184f",
+     "size": 166304,
+     "name": "X-Port:ICS",
+     "signature": "package1",
+     "version": 106,
+     "copyright": "\u00a91996 Innovative Computer Solutions",
+     "created": "1997-02-03",
+     "autoRemove": false,
+     "copyProtected": true,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "XPBase:ICS",
+       "title": "X-Port",
+       "viewSize": [
+        215,
+        215
+       ]
+      }
+     ],
+     "download": "added/applications/communications/X-Port-Japanese/XPORT.PKG",
+     "role": "main"
+    },
+    {
+     "file": "NTE102/SJIS102.PKG",
+     "sha1": "cac14d3aa24c386d12d439c500f814e39fbe9990",
+     "size": 117300,
+     "name": "sjis:NTE:GNUE",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a91996 GNUE.  All rights reserved.",
+     "created": "1997-02-04",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto",
+       "title": "ShiftJIS \u30b3\u30fc\u30c9\u5909\u63db"
+      }
+     ],
+     "download": "added/applications/communications/X-Port-Japanese/NTE102/SJIS102.PKG",
+     "role": "part"
+    }
+   ],
+   "docs": [
+    {
+     "file": "README.DOC",
+     "kind": "text",
+     "chars": 2826
+    },
+    {
+     "file": "NTE102/HIST.DOC",
+     "kind": "text",
+     "chars": 1204
+    },
+    {
+     "file": "NTE102/NTE.DOC",
+     "kind": "text",
+     "chars": 1030
+    },
+    {
+     "file": "SAMPLE/CONTACT1.TXT",
+     "kind": "text",
+     "chars": 199
+    },
+    {
+     "file": "SAMPLE/CONTACT2.TXT",
+     "kind": "text",
+     "chars": 110
+    },
+    {
+     "file": "SAMPLE/CONTACT3.TXT",
+     "kind": "text",
+     "chars": 240
+    },
+    {
+     "file": "SAMPLE/CONTACT4.TXT",
+     "kind": "text",
+     "chars": 244
+    },
+    {
+     "file": "SAMPLE/DATES.TXT",
+     "kind": "text",
+     "chars": 134
+    },
+    {
+     "file": "SAMPLE/LIST.TXT",
+     "kind": "text",
+     "chars": 104
+    },
+    {
+     "file": "SAMPLE/NOTES.TXT",
+     "kind": "text",
+     "chars": 273
+    },
+    {
+     "file": "SAMPLE/OUTLINE.TXT",
+     "kind": "text",
+     "chars": 108
+    },
+    {
+     "file": "SAMPLE/TEMPLATE.TXT",
+     "kind": "text",
+     "chars": 325
+    },
+    {
+     "file": "SAMPLE/TODO.TXT",
+     "kind": "text",
+     "chars": 90
+    }
+   ],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-29",
+   "provenance": "From the Internet Archive (archive.org/details/x-port-japanese), December 2026.",
+   "title": "X-Port 1.06 (Japanese)",
+   "appSymbols": [
+    "XPBase:ICS"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "2.0",
+    "os1": false,
+    "os20": true,
+    "os21": true,
+    "mp100": false,
+    "mp120_20": true,
+    "mp2000": true,
+    "emate": true,
+    "viewSize": [
+     215,
+     215
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "ICS"
+   ],
+   "summary": "X-Port\u201c\u00fa\u2013{\u0152\u00ea\u201d\u00c5 \u201a\u00b1\u201a\u00cc\u201cx\u201a\u00cd\ufffdA\u2013{\ufffd\u00bb\u2022i\u201a\u00f0\u201a\u00a8\u201d\u0192\u201a\u00a2\ufffd\u00e3\u201a\u00b0\u201a\u00a2\u201a\u00bd\u201a\u00be\u201a\u00ab\u201a\u00dc\u201a\u00b5\u201a\u00c4\ufffd\u00bd\u201a\u00c9\u2014L\u201a\u00e8\u201c\u00ef\u201a\u00a4\u201a\u00b2\u201a\u00b4\u201a\u00a2\u201a\u00dc\u201a\u00b7\ufffdB \u201a\u00b1\u201a\u00b1\u201a\u00c5\u201a\u00cd\u0192}\u0192j\u0192\u2026\u0192A\u0192\u2039\u201a\u00c9\u2039L\ufffd\u00da\u201a\u00b5\u201a\u00ab\u201a\u00ea\u201a\u00c8\u201a\u00a9\u201a\u00c1\u201a\u00bd\u017d\u2013\ufffd\u20ac\u201a\u00e2\ufffdA\u0192}\u0192j\u0192\u2026\u0192A\u0192\u2039\u201a\u00c6\u201a\u00cc\u2018\u0160\u02c6\u00e1\u201c_\ufffdA\u201a\u00b2\u017dg\u2014p\u201a\u00c9\u201a \u201a\u00bd\u201a\u00c1\u201a\u00c4\u201a\u00b2\u2019\ufffd\u02c6\u00d3\u201a\u00a2\u201a\u00bd\u201a\u00be\u201a\u00ab\u201a\u00bd\u201a\u00a2\u201c_\u201a\u00c9\u201a\u00c2\u201a\u00a2\u201a\u00c4\u201a\u00b2\ufffd\u00e0\u2013\u00be\u201a\u00a2\u201a\u00bd\u201a\u00b5\u201a\u00dc\u201a\u00b7\ufffdB\u0192A\u0192v\u0192\u0160\u0192P\ufffd[\u0192V\u0192\u2021\u0192\u201c\u201a\u00f0\u201a\u00b2\u017dg\u2014p\u201a\u00c9\u201a\u00c8\u201a\u00e9\u2018O\u201a\u00c9\u201a\u00b2\u02c6\u00ea\u201c\u00c7\u201a\u00ad\u201a\u00be\u201a\u00b3\u201a\u00a2\ufffdB \ufffdEWindows\u201d\u00c5\u0192z\u0192X\u0192g\u0192A\u0192v\u0192\u0160\u0192P\ufffd[\u0192V\u0192\u2021\u0192\u201c\u201a\u00c9\u201a\u00c2\u201a\u00a2\u201a\u00c4\u2026",
+   "icon": "icons/applications-communications-x-port-japanese.png",
+   "genericIcon": false,
+   "note": "Shows its labels as boxes without a Japanese font. The SJIS package converts Japanese text.",
+   "curated": [
+    "kind",
+    "note",
+    "title"
+   ],
+   "description": "The Japanese version of X-Port, which moves notes, contacts, meetings and packages between the Newton and a computer. The contents of the original CD\u2019s Windows side, with the extras floppy disk from The Newton Shop.",
    "descriptionSource": "hand"
   },
   {
@@ -308801,6 +310701,132 @@
    "descriptionSource": "hand"
   },
   {
+   "id": "internet-email-enroute2-1",
+   "path": "internet/email/EnRoute2.1",
+   "category": [
+    "internet",
+    "email"
+   ],
+   "folder": "EnRoute2.1",
+   "packages": [
+    {
+     "file": "EnRoute & XModem/EnRoute 2.1.pkg",
+     "sha1": "1ac944636aeaf1593b8954a4c61068978795b0e1",
+     "size": 374900,
+     "name": "EnRoute",
+     "signature": "package1",
+     "version": 2,
+     "copyright": "\u00a91995, 1996 Netstrategy Software.  Written by Les R. Titze",
+     "created": "1996-04-29",
+     "autoRemove": false,
+     "copyProtected": true,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto",
+       "title": "EnRoute"
+      }
+     ],
+     "download": "added/internet/email/EnRoute2.1/EnRoute & XModem/EnRoute 2.1.pkg",
+     "role": "main"
+    },
+    {
+     "file": "EnRoute & XModem/XModem 1.1.pkg",
+     "sha1": "c9ea7b60615b86b241190048a3b995b56e14dacf",
+     "size": 211448,
+     "name": "XModem:EnRouteQM:Netstrategy",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a91996 Netstrategy and Les R. Titze.  All rights reserved.",
+     "created": "1996-04-29",
+     "autoRemove": false,
+     "copyProtected": true,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto",
+       "title": "EnRoute\rXModem"
+      }
+     ],
+     "download": "added/internet/email/EnRoute2.1/EnRoute & XModem/XModem 1.1.pkg",
+     "role": "part"
+    },
+    {
+     "file": "Install Tools/System Update 2.0 (515299).pkg",
+     "sha1": "ba36b58a64433705a80af36899cde14127d82c75",
+     "size": 37972,
+     "name": "System Update 2.0 (515299)",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "Apple Computer Inc.",
+     "created": null,
+     "autoRemove": true,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "Base"
+      },
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "Rex0"
+      },
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "Trailer"
+      }
+     ],
+     "download": "added/internet/email/EnRoute2.1/Install Tools/System Update 2.0 (515299).pkg",
+     "role": "part"
+    }
+   ],
+   "docs": [
+    {
+     "file": "EnRoute Read Me.txt",
+     "kind": "text",
+     "chars": 2525
+    }
+   ],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-29",
+   "provenance": "From the PascalG Software Museum\u2019s Apple Newton Software Collection, at the Internet Archive (archive.org/details/apple-newton-software-collection.-7z), December 2026.",
+   "title": "EnRoute 2.1",
+   "appSymbols": [],
+   "kind": "extension",
+   "compat": {
+    "minOS": "2.0",
+    "os1": false,
+    "os20": true,
+    "os21": true,
+    "mp100": false,
+    "mp120_20": true,
+    "mp2000": true,
+    "emate": true,
+    "viewSize": null,
+    "basis": "inferred"
+   },
+   "signatures": [],
+   "summary": "Welcome to EnRoute 2.0 The enclosed user guide provide detailed information to installation and use of EnRoute 2.0. This Quick Start is intended to get you up and running now! Setup OK, here is a guide to Quick Start EnRoute 2.0 for QuickMail.... 1) You must load the provided Newton package(s) using either Newton Package Installer or NBU. Once loaded you will notice that nothing appears in the\u2026",
+   "icon": "icons/internet-email-enroute2-1.png",
+   "genericIcon": false,
+   "note": "It has no icon of its own: it works from the In/Out Box.",
+   "curated": [
+    "kind",
+    "note",
+    "title"
+   ],
+   "description": "E-mail for Newton OS 2 from Netstrategy, sold as EnRoute QuickMail, with XMODEM transfer and Apple\u2019s system update for Newton OS 2.0. The contents of the original floppy disk.",
+   "descriptionSource": "hand"
+  },
+  {
    "id": "internet-email-mailv5-2-1",
    "path": "internet/email/MailV5.2.1",
    "category": [
@@ -310741,6 +312767,322 @@
    ],
    "description": "A Perl script based on Newtonlink, which transfers data between a Newton and Unix applications, for the KDE address book. Under the GNU GPL.",
    "descriptionSource": "about"
+  },
+  {
+   "id": "unix-newtonlink1-28",
+   "path": "unix/newtonlink1.28",
+   "category": [
+    "unix"
+   ],
+   "folder": "newtonlink1.28",
+   "packages": [],
+   "docs": [
+    {
+     "file": "newtlink.zip/newtonlink-1.28/GetSoupInfo.pl",
+     "kind": "text",
+     "chars": 1723
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/README",
+     "kind": "text",
+     "chars": 1194
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/doc/NL-intro.html",
+     "kind": "html",
+     "chars": 1873
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/TimeDate-1.07.tar.gz/TimeDate-1.07/README",
+     "kind": "text",
+     "chars": 1130
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/CallLpkg.pl",
+     "kind": "text",
+     "chars": 1554
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/COPYRIGHT",
+     "kind": "text",
+     "chars": 1211
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/DeviceReadWrite.pl",
+     "kind": "text",
+     "chars": 3332
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/Get4Addressbook.pl",
+     "kind": "text",
+     "chars": 3969
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/Get4Kjots.pl",
+     "kind": "text",
+     "chars": 8319
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/Get4Mail.pl",
+     "kind": "text",
+     "chars": 8635
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/Get4NetscapeAddressbook.pl",
+     "kind": "text",
+     "chars": 8830
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/Get4NetscapeMail.pl",
+     "kind": "text",
+     "chars": 9166
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/Get4WebAddress.pl",
+     "kind": "text",
+     "chars": 1615
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/Get4XfmailAddressbook.pl",
+     "kind": "text",
+     "chars": 3124
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/Get4Xrolodex.pl",
+     "kind": "text",
+     "chars": 3760
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/GetFaxOutbox.pl",
+     "kind": "text",
+     "chars": 4573
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/GetMeetings4Plan.pl",
+     "kind": "text",
+     "chars": 15693
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/GetPackage.pl",
+     "kind": "text",
+     "chars": 2800
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/GetPackageNames.pl",
+     "kind": "text",
+     "chars": 2492
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/GetPrintOutbox.pl",
+     "kind": "text",
+     "chars": 3971
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/GetSystemName.pl",
+     "kind": "text",
+     "chars": 1712
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/install.pl",
+     "kind": "text",
+     "chars": 11856
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/install_os2.pl",
+     "kind": "text",
+     "chars": 5894
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/InstallPackage.pl",
+     "kind": "text",
+     "chars": 4324
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/KeyboardInput.pl",
+     "kind": "text",
+     "chars": 1799
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/newtonlink",
+     "kind": "text",
+     "chars": 16590
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/newtonlink.man",
+     "kind": "text",
+     "chars": 887
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/newtonlink.xbm",
+     "kind": "text",
+     "chars": 1996
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/newtonlink.xpm",
+     "kind": "text",
+     "chars": 3142
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/SendFile2Newton.pl",
+     "kind": "text",
+     "chars": 2619
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/SetSloupBaudRate.pl",
+     "kind": "text",
+     "chars": 5369
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/SloupTest.pl",
+     "kind": "text",
+     "chars": 2622
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/tknl",
+     "kind": "text",
+     "chars": 20209
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/doc/newtonlink-doc-en.html",
+     "kind": "text",
+     "chars": 1937
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/doc/NL-abgleich.html",
+     "kind": "html",
+     "chars": 3903
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/doc/NL-download.html",
+     "kind": "html",
+     "chars": 2911
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/doc/NL-features.html",
+     "kind": "html",
+     "chars": 1904
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/doc/NL-jumpbox.html",
+     "kind": "html",
+     "chars": 138
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/doc/NL-links.html",
+     "kind": "html",
+     "chars": 850
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/doc/NL-mailinglist.html",
+     "kind": "html",
+     "chars": 705
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/doc/NL-options.html",
+     "kind": "html",
+     "chars": 7925
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/doc/NL-platforms.html",
+     "kind": "html",
+     "chars": 1884
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/doc/NL-requirements.html",
+     "kind": "html",
+     "chars": 679
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/doc/NL-revisions.html",
+     "kind": "html",
+     "chars": 4717
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/doc/NL-screenshots.html",
+     "kind": "html",
+     "chars": 139
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/TimeDate-1.07.tar.gz/TimeDate-1.07/ChangeLog",
+     "kind": "text",
+     "chars": 1233
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/TimeDate-1.07.tar.gz/TimeDate-1.07/Makefile.PL",
+     "kind": "text",
+     "chars": 811
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/TimeDate-1.07.tar.gz/TimeDate-1.07/MANIFEST",
+     "kind": "text",
+     "chars": 211
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/TimeDate-1.07.tar.gz/TimeDate-1.07/Date/Format.pm",
+     "kind": "text",
+     "chars": 8225
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/TimeDate-1.07.tar.gz/TimeDate-1.07/Date/Language.pm",
+     "kind": "text",
+     "chars": 5909
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/TimeDate-1.07.tar.gz/TimeDate-1.07/Date/Parse.pm",
+     "kind": "text",
+     "chars": 5902
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/TimeDate-1.07.tar.gz/TimeDate-1.07/Time/Zone.pm",
+     "kind": "text",
+     "chars": 7030
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/TimeDate-1.07.tar.gz/TimeDate-1.07/t/date.t",
+     "kind": "source",
+     "chars": 4014
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/TimeDate-1.07.tar.gz/TimeDate-1.07/t/getdate.t",
+     "kind": "source",
+     "chars": 6603
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/TimeDate-1.07.tar.gz/TimeDate-1.07/t/lang.t",
+     "kind": "source",
+     "chars": 336
+    },
+    {
+     "file": "newtlink.zip/newtonlink-1.28/GNU_GPL",
+     "kind": "text",
+     "shared": true,
+     "chars": 17975
+    }
+   ],
+   "images": 65,
+   "archives": [
+    {
+     "file": "newtlink.zip",
+     "unpacked": true
+    }
+   ],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-29",
+   "provenance": "From Tucows\u2019 Newton software, kept by the Internet Archive (archive.org/details/tucows_32933_Newtonlink), December 2026.",
+   "title": "Newtonlink 1.28 for Unix",
+   "appSymbols": [],
+   "kind": "document",
+   "signatures": [],
+   "summary": "#======================================================================= # Newtonlink - transfer data between a Apple Newton Message Pad and # Unix applications # # Copyright (C) 1996-1998 The Newtonlink Developers # (newtonlink@newton.bawue.de) # # This program is free software; you can redistribute it and/or modify # it under the terms of the GNU General Public License as published by # the\u2026",
+   "note": "Not tested: it runs on the computer, not the Newton. Version 1.29 is in the catalog too.",
+   "curated": [
+    "kind",
+    "note",
+    "title"
+   ],
+   "description": "Moves data between the Newton and Unix programs such as Xrolodex, Addressbook, Plan and Netscape, and installs packages. Written in Perl.",
+   "descriptionSource": "hand"
   },
   {
    "id": "utilites-assisttodos1-0",
@@ -312747,6 +315089,345 @@
    ],
    "description": "Archives packages to save heap memory and tidy the Extras Drawer. Archived packages can still be launched or reinstalled at any time.",
    "descriptionSource": "about"
+  },
+  {
+   "id": "utilites-newtcase3-0",
+   "path": "utilites/NewtCase3.0",
+   "category": [
+    "utilites"
+   ],
+   "folder": "NewtCase3.0",
+   "packages": [
+    {
+     "file": "Either/GestureScript 1.01.pkg",
+     "sha1": "285871905e80047becb56de6af5bf05defbbf0d1",
+     "size": 25304,
+     "name": "GestureScript:ICS",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91995 Innovative Computer Solutions",
+     "created": "1995-12-13",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "GestureScript:ICS",
+       "title": "GestureScript",
+       "viewSize": [
+        235,
+        292
+       ]
+      }
+     ],
+     "download": "added/utilites/NewtCase3.0/Either/GestureScript 1.01.pkg",
+     "role": "part"
+    },
+    {
+     "file": "Either/NewtInfo 1.2.pkg",
+     "sha1": "5a86da01b644e033838048ed4c4b09d43707b457",
+     "size": 54136,
+     "name": "NewtInfo:ICS",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a91994 Innovative Computer Solutions. All rights reserved.",
+     "created": "1995-12-13",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "Newtinfo:ICS",
+       "title": "NewtInfo",
+       "viewSize": [
+        240,
+        300
+       ],
+       "viewJustify": 0
+      }
+     ],
+     "download": "added/utilites/NewtCase3.0/Either/NewtInfo 1.2.pkg",
+     "role": "part"
+    },
+    {
+     "file": "Either/QuickPicker 2.0.pkg",
+     "sha1": "a454fff9969d3acb13bdc198e9b2ccc46ac8f22b",
+     "size": 14992,
+     "name": "QuickPicker:ICS",
+     "signature": "package1",
+     "version": 3,
+     "copyright": "\u00a91995 Innovative Computer Solutions",
+     "created": "1995-12-09",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "added/utilites/NewtCase3.0/Either/QuickPicker 2.0.pkg",
+     "role": "part"
+    },
+    {
+     "file": "Either/SoupKitchen 1.01.pkg",
+     "sha1": "feae2b78b4fb274b96e657bb6437b1029f52ec1b",
+     "size": 59860,
+     "name": "SoupKitchen:ICS",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91995 Innovative Computer Solutions",
+     "created": "1995-12-13",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "soupkitchen:ICS",
+       "title": "SoupKitchen",
+       "viewSize": [
+        220,
+        308
+       ]
+      }
+     ],
+     "download": "added/utilites/NewtCase3.0/Either/SoupKitchen 1.01.pkg",
+     "role": "part"
+    },
+    {
+     "file": "Internal/Desktop 1.0.pkg",
+     "sha1": "53cbb20478cd5fbebc385a26fb6bc3f5f71c6a28",
+     "size": 46780,
+     "name": "Desktop:ICS",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a91995 Innovative Computer Solutions.  All rights reserved.",
+     "created": "1995-12-09",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "Desktop:ICS",
+       "title": "DeskTop",
+       "viewSize": [
+        0,
+        0
+       ],
+       "viewJustify": 240
+      }
+     ],
+     "download": "added/utilites/NewtCase3.0/Internal/Desktop 1.0.pkg",
+     "role": "part"
+    },
+    {
+     "file": "Internal/Extensions Manager 1.0.pkg",
+     "sha1": "6b01af47db6cc595720966667a751c565a1b3468",
+     "size": 55220,
+     "name": "NewtCaseExtMgr:ICS",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a91993-1995 ICS, All Rights Reserved.",
+     "created": "1995-12-13",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "ncem:ICS",
+       "title": "NewtCase ExtMgr",
+       "viewSize": [
+        239,
+        319
+       ]
+      }
+     ],
+     "download": "added/utilites/NewtCase3.0/Internal/Extensions Manager 1.0.pkg",
+     "role": "part"
+    },
+    {
+     "file": "Internal/GestureLaunch 2.0.pkg",
+     "sha1": "35aa4205c2796734be48e182799034b215e16ea9",
+     "size": 21428,
+     "name": "GestureLaunch2:ICS",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a91995 Innovative Computer Solutions. All rights reserved.",
+     "created": "1995-12-09",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "added/utilites/NewtCase3.0/Internal/GestureLaunch 2.0.pkg",
+     "role": "part"
+    },
+    {
+     "file": "Internal/Package Manager 1.0.pkg",
+     "sha1": "d45e1764153b27324c491d086abc0146a0ad49bc",
+     "size": 73596,
+     "name": "NewtCasePkgMgr:ICS",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a91993-1995 ICS, All Rights Reserved.",
+     "created": "1995-12-09",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "ncpm:ICS",
+       "title": "NewtCase PkgMgr",
+       "viewSize": [
+        239,
+        319
+       ]
+      }
+     ],
+     "download": "added/utilites/NewtCase3.0/Internal/Package Manager 1.0.pkg",
+     "role": "main"
+    },
+    {
+     "file": "Internal/Scripts 2.0.pkg",
+     "sha1": "1c10738cbb0a0092459e620fcf3e6c0f59f49f13",
+     "size": 15140,
+     "name": "scripts:ICS",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91993-1994 Apple Computer. All rights reserved.",
+     "created": "1995-12-05",
+     "autoRemove": true,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "added/utilites/NewtCase3.0/Internal/Scripts 2.0.pkg",
+     "role": "part"
+    },
+    {
+     "file": "Internal/SleepAid 2.0.pkg",
+     "sha1": "015e974dd6822b2cd0024558ece387feca61c25b",
+     "size": 19172,
+     "name": "SleepAid:ICS",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a91994 Innovative Computer Solutions",
+     "created": "1995-12-13",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "SleepAid:ICS",
+       "title": "SleepAid",
+       "viewSize": [
+        200,
+        150
+       ],
+       "viewJustify": 80
+      }
+     ],
+     "download": "added/utilites/NewtCase3.0/Internal/SleepAid 2.0.pkg",
+     "role": "part"
+    },
+    {
+     "file": "Internal/Tiles 1.0.pkg",
+     "sha1": "8b016726dde37f4c3743861670b040d7796102f1",
+     "size": 14688,
+     "name": "tiles:SIG",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a91993-1995 Apple Computer, Inc.  All rights reserved.",
+     "created": "1995-11-24",
+     "autoRemove": true,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "added/utilites/NewtCase3.0/Internal/Tiles 1.0.pkg",
+     "role": "part"
+    }
+   ],
+   "docs": [
+    {
+     "file": "READ ME FIRST.txt",
+     "kind": "text",
+     "chars": 2438
+    }
+   ],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-29",
+   "provenance": "From the PascalG Software Museum\u2019s Apple Newton Software Collection, at the Internet Archive (archive.org/details/apple-newton-software-collection.-7z), December 2026.",
+   "title": "NewtCase 3.0",
+   "appSymbols": [
+    "Desktop:ICS",
+    "GestureScript:ICS",
+    "Newtinfo:ICS",
+    "SleepAid:ICS",
+    "ncem:ICS",
+    "ncpm:ICS",
+    "soupkitchen:ICS"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "2.0",
+    "os1": false,
+    "os20": true,
+    "os21": true,
+    "mp100": false,
+    "mp120_20": true,
+    "mp2000": true,
+    "emate": true,
+    "viewSize": [
+     240,
+     319
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "ICS"
+   ],
+   "summary": "Release Notes PLEASE read the manual before installing NewtCase 3.0. Even if you have used previous versions of our software, there are important things you need to know. We have placed the packages in two folders/directories, one for packages that must be installed internally, the other for packages that can be installed on a storage card. Once you've read the manual, please make note of the\u2026",
+   "icon": "icons/utilites-newtcase3-0.png",
+   "genericIcon": false,
+   "note": "Install the packages in the Internal folder on the Newton itself, not on a card. Remove earlier versions first. QuickPicker would not start on Newton OS 2.1 in our tests.",
+   "curated": [
+    "kind",
+    "note",
+    "title"
+   ],
+   "description": "The full NewtCase set from Innovative Computer Solutions: Package Manager, Extensions Manager, Desktop, GestureLaunch, SoupKitchen, NewtInfo, QuickPicker and SleepAid. The contents of the original floppy disk.",
+   "descriptionSource": "hand"
   },
   {
    "id": "utilites-newtcasepkgmgrdemo1-04",
@@ -322099,6 +324780,575 @@
    "descriptionSource": "about"
   },
   {
+   "id": "utilites-menus-kwikmenu2-0",
+   "path": "utilites/menus/KwikMenu2.0",
+   "category": [
+    "utilites",
+    "menus"
+   ],
+   "folder": "KwikMenu2.0",
+   "packages": [
+    {
+     "file": "Bonus/Register 1.0.1/Register 1.0.1.pkg",
+     "sha1": "7856380db7fa4ab9805e9d4dc8ed256e2e79aa4a",
+     "size": 65116,
+     "name": "Register:FlaSheridn",
+     "signature": "package0",
+     "version": 2,
+     "copyright": "\u00a91994-1995 Flash (K.J.) Sheridan",
+     "created": "1995-12-03",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "Register:FlaSheridn",
+       "title": "Register",
+       "viewSize": [
+        220,
+        300
+       ]
+      }
+     ],
+     "download": "added/utilites/menus/KwikMenu2.0/Bonus/Register 1.0.1/Register 1.0.1.pkg",
+     "role": "registration"
+    },
+    {
+     "file": "Bonus/convert 2.6.1/Convert 2.6.1.pkg",
+     "sha1": "4cba60f843d263d684db135c6e14419546f8f8d9",
+     "size": 86788,
+     "name": "Convert!",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91993 Apple Computer. All rights reserved.",
+     "created": "1995-12-29",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "Convert!:CAL",
+       "title": "Convert!",
+       "viewSize": [
+        237,
+        331
+       ]
+      }
+     ],
+     "download": "added/utilites/menus/KwikMenu2.0/Bonus/convert 2.6.1/Convert 2.6.1.pkg",
+     "role": "part"
+    },
+    {
+     "file": "Bonus/convert 2.6.1/Manual.pkg",
+     "sha1": "cc5aff8ab8c623bc5f500c5a1749be9550a56a4e",
+     "size": 50744,
+     "name": "Convertmanual:CAL",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91993-1994 Apple Computer. All rights reserved.",
+     "created": "1995-12-29",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "book",
+       "kind": "frames",
+       "info": "book",
+       "isbn": "manual:CLINT",
+       "title": "Users Guide",
+       "viewSize": [
+        240,
+        336
+       ]
+      }
+     ],
+     "download": "added/utilites/menus/KwikMenu2.0/Bonus/convert 2.6.1/Manual.pkg",
+     "role": "manual"
+    },
+    {
+     "file": "Catalog/The LandWare Catalog.pkg",
+     "sha1": "9ceaec8572ee69d43dafb64b1a0fb670f4e678cc",
+     "size": 143144,
+     "name": "LandWare Catalog",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "drds",
+     "created": "1905-07-14",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "book",
+       "kind": "frames",
+       "info": "book",
+       "isbn": "NP:146151k",
+       "title": "LandWare",
+       "shortTitle": "LandWare",
+       "viewSize": [
+        240,
+        302
+       ]
+      }
+     ],
+     "download": "added/utilites/menus/KwikMenu2.0/Catalog/The LandWare Catalog.pkg",
+     "role": "manual"
+    },
+    {
+     "file": "Demos/MusicPad Test Drive/MusicPadHelp.pkg",
+     "sha1": "416c565c5ae4f7837dc5cb4668e6564bc6e8aeaf",
+     "size": 26464,
+     "name": "MusicPadHelp:LandWare",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91993-1994 Apple Computer. All rights reserved.",
+     "created": "1996-01-07",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "added/utilites/menus/KwikMenu2.0/Demos/MusicPad Test Drive/MusicPadHelp.pkg",
+     "role": "part"
+    },
+    {
+     "file": "Demos/MusicPad Test Drive/MusicPad_Test Drive.pkg",
+     "sha1": "c65d486d060f84bb4e06d8e015464ff89fecf7ef",
+     "size": 120220,
+     "name": "MusicPad2Demo:Landware",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a91995 Matt Spolin and his Licensors",
+     "created": "1996-01-07",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "MusicPad2Demo:LandWare",
+       "title": "MusicPad Demo",
+       "viewSize": [
+        0,
+        0
+       ],
+       "viewJustify": 240
+      }
+     ],
+     "download": "added/utilites/menus/KwikMenu2.0/Demos/MusicPad Test Drive/MusicPad_Test Drive.pkg",
+     "role": "part"
+    },
+    {
+     "file": "Demos/NewtPaint Test Drive/NewtPaint_Help.pkg",
+     "sha1": "3d3896d38a9400a1fb067a9c7162f53358a3dd6c",
+     "size": 38932,
+     "name": "NewtPaint Help",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91995 LandWare, Inc. All rights reserved.",
+     "created": "1995-12-21",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "added/utilites/menus/KwikMenu2.0/Demos/NewtPaint Test Drive/NewtPaint_Help.pkg",
+     "role": "manual"
+    },
+    {
+     "file": "Demos/NewtPaint Test Drive/NewtPaint_Test Drive.pkg",
+     "sha1": "421b1f8e70e7e494354e9677e97f2c83f49f5e34",
+     "size": 110796,
+     "name": "NewtPaint Demo",
+     "signature": "package1",
+     "version": 240,
+     "copyright": "\u00a91994-1995 Glen Raphael.  All rights reserved.",
+     "created": "1996-01-04",
+     "autoRemove": false,
+     "copyProtected": true,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "NewtPaintD:LandWare",
+       "title": "NewtPaint Demo",
+       "viewSize": [
+        218,
+        318
+       ],
+       "viewJustify": 3
+      }
+     ],
+     "download": "added/utilites/menus/KwikMenu2.0/Demos/NewtPaint Test Drive/NewtPaint_Test Drive.pkg",
+     "role": "part"
+    },
+    {
+     "file": "KwikMenu/KwikMenu Help.pkg",
+     "sha1": "f824f05be355d569188da81d4626f10d04c4ab9c",
+     "size": 17980,
+     "name": "KMHelp:LandWare",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91993-1994 Apple Computer. All rights reserved.",
+     "created": "1996-01-04",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "added/utilites/menus/KwikMenu2.0/KwikMenu/KwikMenu Help.pkg",
+     "role": "part"
+    },
+    {
+     "file": "KwikMenu/For Newton 1.x/KwikMenu_1.x.pkg",
+     "sha1": "4b7bc408ae220fcf451be99fc8a040ac5615c3dd",
+     "size": 125184,
+     "name": "KwikMenu:FlaSheridn",
+     "signature": "package0",
+     "version": 2,
+     "copyright": "\u00a91993 Apple Computer. \u00a91995 K.J. (Flash) Sheridan",
+     "created": "1995-12-15",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "KwikMenu:FlaSheridn",
+       "title": "KwikMenu",
+       "viewSize": [
+        88,
+        17
+       ],
+       "viewJustify": 0
+      }
+     ],
+     "download": "added/utilites/menus/KwikMenu2.0/KwikMenu/For Newton 1.x/KwikMenu_1.x.pkg",
+     "role": "alt"
+    },
+    {
+     "file": "KwikMenu/For Newton 1.x/New meeting_1.x.pkg",
+     "sha1": "fd470c9ba95954606294a548cbc3fae495a46207",
+     "size": 30168,
+     "name": "NewMeeting:FlaSheridn",
+     "signature": "package0",
+     "version": 1,
+     "copyright": " \u00a91995 Flash (K.J.) Sheridan",
+     "created": "1995-12-14",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "added/utilites/menus/KwikMenu2.0/KwikMenu/For Newton 1.x/New meeting_1.x.pkg",
+     "role": "alt"
+    },
+    {
+     "file": "KwikMenu/For Newton 1.x/ScrollingDoPopup22r/SDP-22R.pkg",
+     "sha1": "29d34b633296da1d9abc1b323956117e94bcbf01",
+     "size": 4884,
+     "name": "ScrollingDoPopup:VtHick",
+     "signature": "package0",
+     "version": 2,
+     "copyright": "\u00a91994 Hardy Macia. All rights reserved.",
+     "created": "1995-05-27",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "added/utilites/menus/KwikMenu2.0/KwikMenu/For Newton 1.x/ScrollingDoPopup22r/SDP-22R.pkg",
+     "role": "alt"
+    },
+    {
+     "file": "KwikMenu/For Newton 2.0/KwikMenu.pkg",
+     "sha1": "e943d053845e87169d027b117524558ad75fc976",
+     "size": 98436,
+     "name": "KwikMenu:FlaSheridn",
+     "signature": "package1",
+     "version": 2,
+     "copyright": "\u00a91993 Apple Computer. \u00a91995 K.J. (Flash) Sheridan",
+     "created": "1995-12-15",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "KwikMenu:FlaSheridn",
+       "title": "KwikMenu",
+       "viewSize": [
+        88,
+        17
+       ],
+       "viewJustify": 0
+      }
+     ],
+     "download": "added/utilites/menus/KwikMenu2.0/KwikMenu/For Newton 2.0/KwikMenu.pkg",
+     "role": "main"
+    },
+    {
+     "file": "KwikMenu/For Newton 2.0/New Meeting.pkg",
+     "sha1": "79575f075db8fb8326b9ccd411a6356c6d0b79e3",
+     "size": 23540,
+     "name": "NewMeeting:FlaSheridn",
+     "signature": "package1",
+     "version": 1,
+     "copyright": " \u00a91995 Flash (K.J.) Sheridan",
+     "created": "1995-12-14",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "added/utilites/menus/KwikMenu2.0/KwikMenu/For Newton 2.0/New Meeting.pkg",
+     "role": "part"
+    },
+    {
+     "file": "KwikMenu/For Newton 2.0/Rotate (drop-in)/Rotate (drop-in).pkg",
+     "sha1": "5505259a13329072f68294ec816ba4889bf9c703",
+     "size": 1720,
+     "name": "Drop-In Rotate:FlaSheridn",
+     "signature": "package1",
+     "version": 0,
+     "copyright": "\u00a91993-1995 Apple Computer, Inc.  All rights reserved.",
+     "created": "1995-11-30",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "added/utilites/menus/KwikMenu2.0/KwikMenu/For Newton 2.0/Rotate (drop-in)/Rotate (drop-in).pkg",
+     "role": "part"
+    },
+    {
+     "file": "KwikMenu/GestureLaunch Lite/For Newton 1.x/GL11lw.pkg",
+     "sha1": "ce562f9ce1ffb995144ef027fe7a56336d668a38",
+     "size": 24684,
+     "name": "GestureLaunch:ICS",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91995 Innovative Computer Solutions. All rights reserved.",
+     "created": "1995-11-25",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "added/utilites/menus/KwikMenu2.0/KwikMenu/GestureLaunch Lite/For Newton 1.x/GL11lw.pkg",
+     "role": "alt"
+    },
+    {
+     "file": "KwikMenu/GestureLaunch Lite/For Newton 1.x/litescripts1x.pkg",
+     "sha1": "97dbc39f6e34f2c81f489aa6c892cddb4d632059",
+     "size": 17364,
+     "name": "scripts:ICS",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91993-1994 Apple Computer. All rights reserved.",
+     "created": "1996-01-03",
+     "autoRemove": true,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "added/utilites/menus/KwikMenu2.0/KwikMenu/GestureLaunch Lite/For Newton 1.x/litescripts1x.pkg",
+     "role": "alt"
+    },
+    {
+     "file": "KwikMenu/GestureLaunch Lite/For Newton 2.0/GL20lw.pkg",
+     "sha1": "27afe424b9c4c3479d183ed180a5fddb9db4f6ff",
+     "size": 21696,
+     "name": "GestureLaunch2:ICS",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a91995 Innovative Computer Solutions. All rights reserved.",
+     "created": "1996-01-03",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "added/utilites/menus/KwikMenu2.0/KwikMenu/GestureLaunch Lite/For Newton 2.0/GL20lw.pkg",
+     "role": "part"
+    },
+    {
+     "file": "KwikMenu/GestureLaunch Lite/For Newton 2.0/scripts.pkg",
+     "sha1": "9878f7b3fcaf6948b4a744b43e37fad79961d9dd",
+     "size": 15532,
+     "name": "scripts:ICS",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91993-1994 Apple Computer. All rights reserved.",
+     "created": "1996-01-03",
+     "autoRemove": true,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "added/utilites/menus/KwikMenu2.0/KwikMenu/GestureLaunch Lite/For Newton 2.0/scripts.pkg",
+     "role": "part"
+    }
+   ],
+   "docs": [
+    {
+     "file": "Catalog/Catalog ReadMe.txt",
+     "kind": "text",
+     "chars": 919
+    },
+    {
+     "file": "Catalog/README.TXT",
+     "kind": "text",
+     "chars": 929
+    },
+    {
+     "file": "Bonus/convert 2.6.1/readme.txt",
+     "kind": "text",
+     "chars": 774
+    },
+    {
+     "file": "Demos/NewtPaint Test Drive/NewtPaint 1.0 ReadMe.txt",
+     "kind": "text",
+     "chars": 2884
+    },
+    {
+     "file": "KwikMenu/For Newton 1.x/ScrollingDoPopup22r/ReadMe.txt",
+     "kind": "text",
+     "chars": 2525
+    },
+    {
+     "file": "KwikMenu/For Newton 2.0/Rotate (drop-in)/Rotate README!.txt",
+     "kind": "text",
+     "chars": 208
+    },
+    {
+     "file": "Catalog/Order Form (Mac).txt",
+     "kind": "text",
+     "chars": 2090
+    },
+    {
+     "file": "Catalog/ORDER.TXT",
+     "kind": "text",
+     "chars": 1866
+    },
+    {
+     "file": "KwikMenu/KwikMenu Quick Start.txt",
+     "kind": "text",
+     "chars": 5127
+    },
+    {
+     "file": "KwikMenu/GestureLaunch Lite/GestureLaunch Lite Docs.txt",
+     "kind": "text",
+     "chars": 3823
+    },
+    {
+     "file": "Bonus/Register 1.0.1/ReadMe.txt",
+     "kind": "text",
+     "shared": true,
+     "chars": 7687
+    }
+   ],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-29",
+   "provenance": "From the PascalG Software Museum\u2019s Apple Newton Software Collection, at the Internet Archive (archive.org/details/apple-newton-software-collection.-7z), December 2026.",
+   "title": "KwikMenu for Newton OS 2.0",
+   "appSymbols": [
+    "Convert!:CAL",
+    "KwikMenu:FlaSheridn",
+    "MusicPad2Demo:LandWare",
+    "NewtPaintD:LandWare",
+    "Register:FlaSheridn"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "1.x",
+    "os1": true,
+    "os20": true,
+    "os21": true,
+    "mp100": true,
+    "mp120_20": true,
+    "mp2000": true,
+    "emate": false,
+    "viewSize": [
+     240,
+     336
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "CAL",
+    "FlaSheridn",
+    "LandWare"
+   ],
+   "summary": "Thank you for your interest in LandWare's Newton solutions. To view our catalog, install the package using the Newton Connection Kit (NCK) or other package installer. This package works in the 1.x or 2.0 Operating System. Navigation \u2022 Tap the Newton Overview button to display the Table of Contents. \u2022 Tap a topic in the Table of Contents \u2022 Tap the Newton down/up arrows to advance/retreat a page at\u2026",
+   "icon": "icons/utilites-menus-kwikmenu2-0.png",
+   "genericIcon": false,
+   "note": "Use the packages in the folder for your version of Newton OS.",
+   "curated": [
+    "compat",
+    "kind",
+    "note",
+    "roles",
+    "title"
+   ],
+   "description": "Puts menus of applications, notes, contacts and more a tap away. The contents of the original LandWare floppy disk: KwikMenu for Newton OS 1.x and 2.0, GestureLaunch Lite, Convert, and demos of MusicPad and NewtPaint.",
+   "descriptionSource": "hand"
+  },
+  {
    "id": "utilites-menus-nekobutton0-1a1",
    "path": "utilites/menus/NekoButton0.1a1",
    "category": [
@@ -326943,6 +330193,115 @@
    ],
    "description": "Connects a Windows PC to the Newton to browse and edit soups, find text, install packages and send NewtonScript commands.",
    "descriptionSource": "about"
+  },
+  {
+   "id": "windows-printlink",
+   "path": "windows/PrintLink",
+   "category": [
+    "windows"
+   ],
+   "folder": "PrintLink",
+   "packages": [],
+   "docs": [
+    {
+     "file": "prntlink.zip/SETUP.LST",
+     "kind": "text",
+     "chars": 7171
+    }
+   ],
+   "images": 0,
+   "archives": [
+    {
+     "file": "prntlink.zip",
+     "unpacked": true
+    }
+   ],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-29",
+   "provenance": "From Tucows\u2019 Newton software, kept by the Internet Archive (archive.org/details/tucows_32980_PrintLink), December 2026.",
+   "title": "PrintLink for Windows",
+   "appSymbols": [],
+   "kind": "document",
+   "signatures": [],
+   "summary": "[BootStrap] File1=1,,setup1.ex_,setup1.exe,$(WinPath),,,1/16/1997 0:00:00,164864,5.0.0.3716,\"\",\"\",\"\" File2=1,,VB5StKit.dl_,VB5StKit.dll,$(WinSysPath),,$(Shared),1/16/1997 0:00:00,29696,5.0.37.16,\"\",\"\",\"\" File3=1,,MSVBVM50.dl_,MSVBVM50.dll,$(WinSysPathSysFile),$(DLLSelfRegister),,7/19/1997 16:55:40,1347344,5.1.43.19,\"\",\"\",\"\"\u2026",
+   "note": "Not tested: it runs on the computer, not the Newton.",
+   "curated": [
+    "kind",
+    "note",
+    "title"
+   ],
+   "description": "Runs on a Windows 95 or NT PC and prints for the Newton, over the serial cable, on the PC\u2019s own or network printers, with one or four Newton pages to a sheet.",
+   "descriptionSource": "hand"
+  },
+  {
+   "id": "windows-rcu",
+   "path": "windows/RCU",
+   "category": [
+    "windows"
+   ],
+   "folder": "RCU",
+   "packages": [],
+   "docs": [],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-29",
+   "provenance": "From Tucows\u2019 Newton software, kept by the Internet Archive (archive.org/details/tucows_32978_RCU_for_Windows), December 2026.",
+   "title": "RCU for Windows",
+   "appSymbols": [],
+   "kind": "document",
+   "signatures": [],
+   "summary": null,
+   "note": "Not tested: it runs on the computer, not the Newton.",
+   "curated": [
+    "kind",
+    "note",
+    "title"
+   ],
+   "description": "Moves sketches between the Newton and Windows, browses and edits Notes, Names and Dates from the PC, and downloads packages.",
+   "descriptionSource": "hand"
+  },
+  {
+   "id": "windows-softprintpack1-2",
+   "path": "windows/SoftPrintPack1.2",
+   "category": [
+    "windows"
+   ],
+   "folder": "SoftPrintPack1.2",
+   "packages": [],
+   "docs": [
+    {
+     "file": "softprintpack12.zip/SETUP.LST",
+     "kind": "text",
+     "chars": 4329
+    }
+   ],
+   "images": 0,
+   "archives": [
+    {
+     "file": "softprintpack12.zip",
+     "unpacked": true
+    }
+   ],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-29",
+   "provenance": "From Tucows\u2019 Newton software, kept by the Internet Archive (archive.org/details/tucows_162909_Soft_Print_Pack), December 2026.",
+   "title": "Soft Print Pack 1.2 for Windows",
+   "appSymbols": [],
+   "kind": "document",
+   "signatures": [],
+   "summary": "[Bootstrap] SetupTitle=Install SetupText=Copying Files, please stand by. CabFile=SoftPrintPack.CAB Spawn=Setup1.exe Uninstal=st6unst.exe TmpDir=msftqws.pdw Cabs=1 [Bootstrap Files] File1=@VB6STKIT.DLL,$(WinSysPathSysFile),,,5/31/99 11:00:00 PM,101888,6.0.84.50 File2=@COMCAT.DLL,$(WinSysPathSysFile),$(DLLSelfRegister),,5/30/98 11:00:00 PM,22288,4.71.1460.1\u2026",
+   "note": "Not tested: it runs on the computer, not the Newton.",
+   "curated": [
+    "kind",
+    "note",
+    "title"
+   ],
+   "description": "Lets a Newton print, over its serial cable, to any printer that a Windows PC can reach.",
+   "descriptionSource": "hand"
   },
   {
    "id": "apple-development-examples-endpoints-archiveroute",

@@ -1,6 +1,13 @@
 {
  "id": "applications-gradepoint1-51",
- "docs": [],
+ "docs": [
+  {
+   "file": "1.0.1/GP Release Notes.txt",
+   "kind": "text",
+   "text": "February 9, 1995\n\n•\tThe Newton may not have enough memory to print large reports.  When the Newton complains of not having enough memory and asks the user to restart, the best solution is to send large reports to the Out Box, quit the program, and then print from the Out Box. There are fewer memory problems when large printing jobs are done in this way.\n\n•\t Having term dates chronologically out of order may produce some unpredictable behavior, and the integrity of data, such as attendance, cannot be guaranteed.\n\n•\tUsing only numbers, such as \"5\" or \"6\" as class names may cause unpredictable behavior. (\"Math 6\" does work, however.)\n\n•\tIf you are using GradePoint with Learner Profile, be sure Learner Profile is of version 1.1.4 or later.  Using an earlier version of Learner Profile might create problems with data storage.",
+   "chars": 831
+  }
+ ],
  "images": [],
  "files": [
   {
@@ -29,6 +36,21 @@
    "file": "GradePoint1.5.1.sit/GradePoint 1.5.1/Apple Modem Tool",
    "size": 0,
    "role": "other"
+  },
+  {
+   "file": "1.0.1/GP Release Notes.txt",
+   "size": 842,
+   "role": "document",
+   "kind": "text",
+   "download": "added/applications/GradePoint1.51/1.0.1/GP Release Notes.txt",
+   "added": true
+  },
+  {
+   "file": "1.0.1/GradePoint.pkg",
+   "size": 324140,
+   "role": "package",
+   "download": "added/applications/GradePoint1.51/1.0.1/GradePoint.pkg",
+   "added": true
   }
  ],
  "notPackages": []

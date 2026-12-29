@@ -36173,5 +36173,194 @@
    "Chinese Region:UBX",
    "Pinyin IME:UBX"
   ]
+ },
+ "applications-communications-x-port": {
+  "id": "applications-communications-x-port",
+  "when": "2026-12-29",
+  "rom": "717006 (MessagePad 2000, Newton 2.1)",
+  "app": "XPBase:ICS",
+  "installed": [
+   "X-Port:ICS"
+  ],
+  "open": "true",
+  "windows": [
+   "XPBase:ICS"
+  ],
+  "opened": true,
+  "openedAs": "XPBase:ICS",
+  "screenshot": "screenshots/applications-communications-x-port.png"
+ },
+ "internet-email-enroute2-1": {
+  "id": "internet-email-enroute2-1",
+  "when": "2026-12-29",
+  "rom": "717006 (MessagePad 2000, Newton 2.1)",
+  "installs": [
+   {
+    "package": "EnRoute",
+    "installed": true
+   },
+   {
+    "package": "XModem:EnRouteQM:Netstrategy",
+    "installed": true
+   },
+   {
+    "package": "System Update 2.0 (515299)",
+    "installed": false,
+    "messages": [
+     "\u0005System Update 2.0 (515299) This System Update cannot be installed into this Newton product. ( 61276)"
+    ],
+    "error": "emu: System Update 2.0 (515299) did not install (no package on the store)"
+   }
+  ],
+  "installed": [
+   "EnRoute",
+   "XModem:EnRouteQM:Netstrategy"
+  ],
+  "messages": [
+   "\u0005System Update 2.0 (515299) This System Update cannot be installed into this Newton product. ( 61276)"
+  ]
+ },
+ "applications-quickfigurepro2-5": {
+  "id": "applications-quickfigurepro2-5",
+  "when": "2026-12-29",
+  "rom": "717006 (MessagePad 2000, Newton 2.1)",
+  "app": "qfig:donv",
+  "installed": [
+   "qfig:donv"
+  ],
+  "open": "true",
+  "windows": [
+   "qfig:donv"
+  ],
+  "opened": true,
+  "openedAs": "qfig:donv",
+  "screenshot": "screenshots/applications-quickfigurepro2-5.png"
+ },
+ "applications-equate1-0": {
+  "id": "applications-equate1-0",
+  "when": "2026-12-29",
+  "rom": "717006 (MessagePad 2000, Newton 2.1)",
+  "app": "Equate:HOLO",
+  "installed": [
+   "Equate:HOLO"
+  ],
+  "open": "true",
+  "windows": [
+   "Equate:HOLO"
+  ],
+  "opened": true,
+  "openedAs": "Equate:HOLO",
+  "screenshot": "screenshots/applications-equate1-0.png"
+ },
+ "applications-dietlog2-0": {
+  "id": "applications-dietlog2-0",
+  "when": "2026-12-29",
+  "rom": "717006 (MessagePad 2000, Newton 2.1)",
+  "app": "DietLog",
+  "installed": [
+   "DietLog"
+  ],
+  "open": "true",
+  "windows": [
+   "DietLog"
+  ],
+  "opened": true,
+  "openedAs": "DietLog",
+  "screenshot": "screenshots/applications-dietlog2-0.png"
+ },
+ "utilites-newtcase3-0": {
+  "id": "utilites-newtcase3-0",
+  "when": "2026-12-29",
+  "rom": "717006 (MessagePad 2000, Newton 2.1)",
+  "app": "ncpm:ICS",
+  "installed": [
+   "NewtCasePkgMgr:ICS"
+  ],
+  "open": "true",
+  "windows": [
+   "ncpm:ICS"
+  ],
+  "opened": true,
+  "openedAs": "ncpm:ICS",
+  "screenshot": "screenshots/utilites-newtcase3-0.png"
+ },
+ "utilites-menus-kwikmenu2-0": {
+  "id": "utilites-menus-kwikmenu2-0",
+  "when": "2026-12-29",
+  "rom": "717006 (MessagePad 2000, Newton 2.1)",
+  "app": "KwikMenu:FlaSheridn",
+  "installed": [
+   "KwikMenu:FlaSheridn"
+  ],
+  "open": "true",
+  "windows": [
+   "?",
+   "KwikMenu:FlaSheridn"
+  ],
+  "opened": true,
+  "openedAs": "KwikMenu:FlaSheridn",
+  "screenshot": "screenshots/utilites-menus-kwikmenu2-0.png"
+ },
+ "applications-greatmeetings1-0": {
+  "id": "applications-greatmeetings1-0",
+  "when": "2026-12-29",
+  "rom": "717006 (MessagePad 2000, Newton 2.1)",
+  "app": "GMeetings:GoWare",
+  "installed": [
+   "GMeetings:GoWare"
+  ],
+  "open": "true",
+  "pressed": [
+   "OK",
+   "OK",
+   "OK"
+  ],
+  "messages": [
+   "\u0005Great Meetings The registration number is not valid. Please re-enter the registrati"
+  ],
+  "windows": [
+   "GMeetings:GoWare",
+   "?",
+   "?"
+  ],
+  "opened": true,
+  "openedAs": "GMeetings:GoWare",
+  "screenshot": "screenshots/applications-greatmeetings1-0.png"
+ },
+ "applications-communications-x-port-japanese": {
+  "id": "applications-communications-x-port-japanese",
+  "when": "2026-12-29",
+  "rom": "717006 (MessagePad 2000, Newton 2.1)",
+  "app": "XPBase:ICS",
+  "clock": "1997-02-07",
+  "installedWith": [
+   "X-Port button:MARBLE",
+   "sjis:NTE:GNUE"
+  ],
+  "installed": [
+   "X-Port:ICS"
+  ],
+  "open": "true",
+  "windows": [],
+  "opened": true,
+  "openedAs": null,
+  "screenshot": "screenshots/applications-communications-x-port-japanese.png",
+  "openedBy": "screen"
+ },
+ "applications-softwaresampler": {
+  "id": "applications-softwaresampler",
+  "when": "2026-12-29",
+  "rom": "717006 (MessagePad 2000, Newton 2.1)",
+  "app": "GoFigureLt:DublClick",
+  "installed": [
+   "GoFigureLt:DublClick"
+  ],
+  "open": "true",
+  "windows": [
+   "GoFigureLt:DublClick"
+  ],
+  "opened": true,
+  "openedAs": "GoFigureLt:DublClick",
+  "screenshot": "screenshots/applications-softwaresampler.png"
  }
 }

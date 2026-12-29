@@ -2,6 +2,12 @@
  "id": "drivers-other-newtonmessagingcard",
  "docs": [
   {
+   "file": "Card contents/README.txt",
+   "kind": "text",
+   "text": "# Motorola NewsCard Data Receiver (\"Newton Messaging Card\"): card dumps\n\nA POCSAG pager PC Card (PCMCIA) for the Apple Newton, sold by Apple as the\n\"Newton Messaging Card\" (Messaging Enabler, 1996). Dumped from a working\ncard on 2026-11-25 on Linux.\n\nCard identification (CIS VERS_1): \"Motorola, Inc.\" / \"NewsCard Data\nReceiver\" / \"Ver 1.0.0\". Memory: 128 KB RAM at common memory 0, 128 KB\nflash at common memory 0x02000000, 8-bit access. The card carries its own\nNewton software in its flash; the Newton loads it from the card when the\ncard is inserted.\n\n## Files\n\n| file | what |\n|---|---|\n| `flash-full-128k.bin` | the complete flash (card offset 0x02000000): CIS tuples (0x00–0x7F), the card's Newton package (0x80–0x1D1B, 7324 bytes, 32-bit words byte-reversed as the Newton bus stores them), a factory-formatted Newton store (to about 0xE000), then 0x55/0xAA fill. Read 20 times identically. |\n| `attribute-memory-4k.bin` | attribute memory, 4 KB (CIS at even bytes; the card ignores REG#, so this mirrors common memory) |\n| `config-0x4a-0xff.bin` | the microcontroller config bytes 0x4A–0xFF as read with mailbox command 0x11 (the only readable range) |\n| `PROTOCOL.md` | short description of the card's host interface (memory map, mailbox, commands, message store), as observed on the card |\n| `clean-image.zip` | a card image for emulators (Einstein): `flash.bin` = the full flash above, `ram.bin` with an empty message area, `attr.bin`, `config_4a_ff.bin`. Einstein needs only `flash.bin`. (Corrected 2026-11-25: the first version had the flash's Newton store erased, which the Newton reports as \"This card needs repair\".) |\n\nNot included: the card's RAM as dumped, which held the owner's received\npages.\n\nThe Newton mounts the Newton store in the flash as a card store, so the\nflash must be used complete; do not erase parts of it.\n\n## How it was read\n\nLinux 6.12, Ricoh RL5C475 CardBus bridge, 8-bit memory window. The bridge's\n16-bit memory timing register (PCI config 0x8A) had to be set to 0x0425\n(setup 5, command 2, hold 1 PCI clocks); with the default 0x0463 about 1 %\nof flash bytes read with bits dropped to 0. With 0x0425, 20 of 20 reads\nwere identical.\n\n## Copyright\n\nThe Newton package in the flash is Apple Computer, Inc. code (\"Copyright\n1993 Apple Computer, Inc.\" in the package). It is archived here for\npreservation; no other licence is implied.\n\n## Checksums (SHA-256)\n\nSee `SHA256SUMS`.",
+   "chars": 2416
+  },
+  {
    "file": "NewtonMessagingEnabler1.0.zip/Newton Messaging Enabler 1.0/MsgCard Readme.txt",
    "kind": "text",
    "text": "Newton Messaging Card\n©1996, Apple Computer, Inc.\n\nThis document helps you install the software you need to use the Newton Messaging Card with your Newton 2.0 PDA.  You will also find details on how to use the software along with some helpful tips and a troubleshooting guide.\n\nTable of Contents\n  Overview\n  Getting Started\n  Setting Preferences\n  Polling for Messages\n  Managing Messages\n  Tips\n  Troubleshooting\n  Deleting Messaging Enabler\n\nOverview\nWhat is Messaging Enabler?\nMessaging Enabler is a system extension for the Newton 2.x Operating System that provides the foundation for using paging and messaging devices with the Newton platform.  To use the Messaging Enabler, you will need to install a message module.  A message module is an extension of the Messaging Enabler that provides the communication level functionality for a specific messaging device.  For this setup you will need the Messaging Enabler package, the Newton Messaging Card Message Module, and the Newton Messaging Card.\n\nWhat messaging devices can be used with Messaging Enabler?\nThe messaging device must have an external port to communicate with the Newton device.  The various types include:  PC card, serial connector with appropriate cable, or infrared (IR) port.  Messaging Enabler supports one-way paging devices that only receive messages as well as two-way messaging devices that can send and receive.\n\nCan I use more than one messaging device?\nMessaging enabler can support more than one messaging device at the same time.\n\nGetting Started\n1.  Install the Messaging Enabler on the internal store only.  You should not install it on a storage card.  If you have a storage card inserted, open the Extras drawer, tap the Card icon, and ensure that the checkbox for \"store information and packages on card\" is unchecked.  It is a good idea not to move the Enabler, but to keep it on the internal store\n2.  Install the Newton Messaging Card Message Module package (MM_Moto.pkg).  For details on how to install a package refer to Newton 2.0 Handbook.\n3.  Insert the Newton Messaging Card in the Newton's card slot and lock the card in.  Messaging Enabler automatically recognizes the card as the Newton Messaging Card, establishes a connection, sets preferences, and polls the device for messages to download.  There should be a glowing star icon at the top of the screen.  The function of this icon will be explained later.\n\nMessaging Enabler is fully integrated with the operating system. All the management of messages takes place in the Inbox.  From the Inbox, you can check for messages, view and manage the messages you have received, and set preferences.\n\nSetting Preferences\nMessaging Enabler provides a set of general user settings.  In addition, the Newton Messaging Card Message Module provides a unique set of user controllable preferences.\nTo open the general preferences screen:\n1.  From the Extras drawer, open the Inbox.\n2.  Tap the information button (i) in the lower left corner of the screen.\n3.  In the pop-up list select \"Messaging Prefs\"\n\nShow Status Slips checkbox:\nSelect this option if want to see the status of communications with the messaging device on the Newton screen when you manually poll for messages.  Status slips are supressed, regardless, when the Newton is automatically polling.  The default for this option is On.\n\nGet Messages:\nSet this option if you want the Newton device to automatically poll your messaging device at certain frequencies for new messages.  At the bottom, there is also an option to poll for messages every time the Newton device is powered on.  The default for this option is \"At Power On.\"\n\nNotify:\nThis option controls whether you see a message window over any application you are working with when new messages have been downloaded to the Inbox.  The default for this option is On.\n\nFile Read Items In:\nSelecting this option lets you chose which folder a message is placed in when it has been read.  The default for this option is to file in \"Unfiled items\".  In order to see the effects of changes you make to this option, close the Inbox and reopen it from the Extras drawer.\n\nInformation button (i):\nTap this button for version information about the Messaging Enabler and general help.  Also listed are about screens for the loaded message modules.  When the Messaging Card is inserted its about screen contains dynamic information on the number of messages and the amount of available memory on the pager.\n\nFont button:\nThis screen sets the display font for all messages.  You select the font, size, and style.\n\nDevice button:\nTap this button, then Messaging Card to see the device settings of the Messaging Card.  You will find options for clock and sound on the resulting screen.  These features will be covered next.\n\nSound:\nThis option sets whether the pager beeps or not.\n\nClock:\nThere are two options: \"Set Newton from Pager\" or \"Set Pager from Newton\".  One uses the pager's internal clock to update the time and date on the Newton, the other sets the pager's date and time according to the Newton, respectively.  This function is performed everytime the pager is inserted into the Newton device and a connection is first established.  This does not occur everytime the unit is polled for messages.\n\nPolling for Messages\nIn order for Messaging Enabler to be able to automatically poll for messages according to the user settings for Get Messages, there must be an open connection with the messaging device.  Everything occurs automatically when the Messaging Card is locked into the card slot.  A connection is automatically established, preferences are set, and any new messages are automatically downloaded.  At this point, Messaging Enabler will check for messages at the frequency you have set in the preferences screen.\n\nManually Polling for Messages\nIf you want to check for messages:\n1.  Ensure the card is locked in.\n2.  Open the Inbox.\n3.  Tap the Receive button.\n4.  From the list that appears, select Messaging Card.\n\nWhat does the glowing star icon mean?\nThe glowing star icon is a user alert as mentioned in the Newton Handbook.  In the case of the Messaging Enabler, the icon gives you quick access to connections with the messaging devices and to the Inbox when new messages have been downloaded.  When you establish a connection with a messaging device, an icon appears at the top of the screen.  Tapping the icon reveals a list of alert items.  You can select Messaging Card to see its alert screen.  This screen allows you to close the connection with the card or to cancel.\nWhen the Newton is set to automatically poll for messages at a certain frequency and a new message has been downloaded, the Inbox will appear in the glowing star's list.  This occurs regardless of your user setting for Notify.  You  can immediately go to the inbox and see your new messages just by selecting Inbox from the glowing star.\n\nManaging Messages\nAll management of messages is done in the Inbox.  Messages are handled in the Inbox much like any other item.  You can duplicate, delete, log, and file messages.  You can even route them to other transports like print, fax, beam, or mail.  You can put away messages to the notepad or any other application that is registered to putaway message items.\nFor more information on how to handle items in the I/O Box please refer to your Newton Handbook or look at the online help on the Newton PDA.  To view this, open the Inbox and tap the information button in the lower left corner, selecting Help from the list.  This will take you to the appropriate section of the file.\n\nTips\n¥ To speed up the process, close the Inbox when downloading messages.  This avoids the inbox having to keep updating its list and instead the messages go directly to the storage file.\n¥ Setting the Get Messages option to \"At Power On\" simplifies polling for messages.  Just by switching on your Newton PDA it automatically checks for messages.\n\nTroubleshooting\n¥ Low battery on the Newton Messaging Card  causes the card not to be recognized by the Newton.  Replace with a fresh battery to resolve the problem.\n¥ If you use an external modem with your Newton:\n\t1. Open the Extras Drawer.\n\t2. Tap on Prefs.\n\t3. Select Modem from the Preferences screen.\n\t4. Tap on the Connect using option.\n\t5. Ensure that \"Serial Port\" is selected.\n\tThis ensures that the Messaging Card will not be confused with the modem.\n\nDeleting Messaging Enabler\n1.  Open the Extras drawer.\n2.  Select the Extensions folder.\n3.  Delete \"Messaging Card\".  This is the Newton Messaging Card message module.\n4.  Delete \"Messaging\".  This is the  Messaging Enabler extension.\n5.  Be careful not to remove the Text Stationary extension unless you are sure other applications are not using it.  If there are any message items in the Inbox, the icon for those items will be replaced by a \"Missing Service\" icon.  The items will remain completely intact and viewable only if the Text Stationary extension is in the Extras drawer.",
@@ -18,6 +24,18 @@
    "kind": "text",
    "text": "/*\n *      Newton Developer Technical Support Sample Code\n *\n *      TestEnabler, XXXX\n *\n *      by Jason Rukman\n *\n *      Copyright © 1996 by Apple Computer, Inc.  All rights reserved.\n *\n *      You may incorporate this sample code into your applications without\n *      restriction.  This sample code has been provided \"AS IS\" and the\n *      responsibility for its operation is 100% yours.  You are not\n *      permitted to modify and redistribute the source as \"DTS Sample Code.\"\n *      If you are going to re-distribute the source, we require that you\n *      make it clear in the source that the code was descended from\n *      Apple-provided sample code, but that you've made changes.\n*/",
    "chars": 698
+  },
+  {
+   "file": "Card contents/PROTOCOL.txt",
+   "kind": "text",
+   "text": "# Motorola NewsCard: host interface (short)\n\nObserved on a working card (Ver 1.0.0), 2026-11-25.\n\n## Access\n\n- 8-bit memory window, single-byte accesses. The card ignores REG#\n  (attribute and common memory are the same).\n- CIS speeds: RAM 100 ns, flash 200 ns. On a Ricoh RL5C475 bridge the flash\n  needs a short read strobe (16-bit memory timing 0x0425) to read reliably.\n\n## Memory map (common memory, plain card offsets)\n\n| offset | what |\n|---|---|\n| 0x00000–0x0007F | CIS tuples and strings |\n| 0x00C00 | request buffer (host → card) |\n| 0x00FF0 | SEM: host writes 0x44 |\n| 0x00FFD | STAT: bit 0 = event pending (host clears it); seen 0x00/0x02/0x05 |\n| 0x00FFE | OWN: host writes 0xAA, card changes it when it takes a request |\n| 0x00FFF | DOORBELL: host writes 0xFF |\n| 0x01000 | reply buffer (card → host) |\n| 0x01400–0x01BFF | message directory: 16 buckets, 0x80 apart, 4-byte big-endian head pointer, 0xFFFFFFFF = empty |\n| 0x01C00–0x1FFFF | message heap: 64-byte blocks |\n| 0x02000000 | flash, 128 KB (repeats every 128 KB) |\n| 0x03000000 | the RAM again |\n\n## Mailbox handshake\n\n1. Acquire: write SEM = 0x44 and OWN = 0xAA, read both back; repeat until\n   both read back. If STAT bit 0 is set, write STAT = 0 (a new page\n   arrived).\n2. Write the request at 0xC00: `cmd, lenHi, lenLo, payload…, 0xFF, 0xAA`.\n   Check that 0xC00 and OWN read back, then write DOORBELL = 0xFF.\n3. Wait until OWN no longer reads 0xAA (the card took the request).\n4. Acquire again and read the reply at 0x1000 until its first byte is\n   `cmd` and OWN reads 0xAA.\n\nReply: `cmd, lenHi, lenLo, status, data…, 0xFF, 0xAA`, with\nlen = 1 + data length. Status 0x06 = ACK, 0x15 = NAK, then the error code\nin the first data byte.\n\nMessage store reads: acquire, read, and check that OWN still reads 0xAA\n(otherwise read again).\n\n## Commands\n\n| cmd | payload | reply data | meaning | tested |\n|---|---|---|---|---|\n| 0x01 | ptr32, seq | ptr, seq | mark message read | yes |\n| 0x02 | ptr32, seq, 0, 0, 0 | ptr, seq | delete message | yes |\n| 0x11 | addrHi, addrLo | addrHi, addrLo, value | read config byte; only 0x4A–0xFF, else NAK 8 | yes |\n| 0x12 | addrHi, addrLo, value, mask | addrHi, addrLo | write config byte (masked) | yes (0xD6) |\n| 0x13 | – | no reply | notify | no |\n| 0x31 | YY, MM, DD, hh, mm | – | set clock; YY 0–99 (two-digit year), > 99 gives NAK 10 | yes |\n| 0x32 | – | YY, MM, DD, hh, mm | read clock | yes |\n| 0x41 | 1 byte | – | alert select | no |\n| 0x44 | – | 1 byte | battery: nonzero = OK | yes |\n| 0x81 | – | u16 | unread count | yes |\n| 0x82 | – | u16 | total count | yes |\n| 0x83 | – | 20 bytes | status (below) | yes |\n\nptr32 is the record's offset, big-endian.\n\nStatus block (0x83): [1] switch (0x04 on, 0x02 silent, 0x01 off);\n[2..6] and [7..11] two timestamps (meaning unknown); [12..16] the clock;\n[18..19] free 64-byte blocks, big-endian.\n\nConfig: 0xD6 bits 0xC0 = alerts on/off. With alerts off a page is stored\nsilently, and its alert sounds once when alerts are switched back on.\n\nThe clock starts at 1993-01-01 00:00 when the card is switched on. Years\n93–99 mean 1993–1999, 00–92 mean 2000–2092.\n\n## Message store\n\nDirectory bucket = source byte = address slot × 8 + function (A=0 … D=3).\nThe card has two address (RIC) slots; it does not report the RIC itself.\n\nRecord (64 bytes, offsets from the record pointer; mask pointers with\n0x3FFFC):\n\n| off | size | meaning |\n|---|---|---|\n| +0 | 4 | next (older) record in the bucket |\n| +4 | 4 | previous (newer) record, or the directory slot |\n| +9 | 1 | sequence number |\n| +10 | 2 | error count |\n| +20 | 4 | first text block |\n| +24 | 4 | pointer to the last text byte |\n| +36 | 1 | source (slot × 8 + function) |\n| +38 | 1 | flags; bit 2 = read |\n| +40 | 2 | number of text blocks |\n| +45 | 5 | received: YY MM DD hh mm (card clock) |\n\nText block (64 bytes): +0 next block, +4 previous block (the blocks form a\nring; stop after the block count), +10..+63 = 54 text bytes.\n\nText length = 54 × blocks − (last block + 64 − text end) + 1, with the\nlast block's address taken from the first block's +4 and raw (unmasked)\npointers.\n\nPages are stored as text as received. The longest page the card accepts is\n2019 characters; longer pages lock the card up until it is reset.",
+   "chars": 4238
+  },
+  {
+   "file": "Card contents/SHA256SUMS.txt",
+   "kind": "text",
+   "text": "f9967af201c0a3e75151740187e105657bb8393ba3512d23baea9b1b7ef235d2  flash-full-128k.bin\n1a43b0edfbc66d211ddef76defbcd9f812af8f5d2b94b02e6b647ff1ad9f153a  attribute-memory-4k.bin\n5b6752196b7e4b0f73a30f1e26eb7b3623cf73fc4223da2f2d5e2da93f4759d5  config-0x4a-0xff.bin\n642863a2d08a5a26b773f36283b6e4d3b58598fe50521f008a091fa88f43cfc7  PROTOCOL.md\n1a43b0edfbc66d211ddef76defbcd9f812af8f5d2b94b02e6b647ff1ad9f153a  clean-image/attr.bin\n5b6752196b7e4b0f73a30f1e26eb7b3623cf73fc4223da2f2d5e2da93f4759d5  clean-image/config_4a_ff.bin\nf9967af201c0a3e75151740187e105657bb8393ba3512d23baea9b1b7ef235d2  clean-image/flash.bin\nd09d409e62ea2a0756e9d0c5452f0d434ea63dd4673faa8d3a799a17bddde670  clean-image/ram.bin\n6696825db55f4557977781fb80e80cfc4a3615a652eaa48f2d32aaace24eff65  clean-image.zip",
+   "chars": 778
   },
   {
    "file": "NewtonMessagingEnabler1.0.zip/Newton Messaging Enabler 1.0/TestEnabler/Constants.txt",
@@ -145,6 +163,82 @@
    "file": "NewtonMessagingEnabler1.0.zip/Newton Messaging Enabler 1.0/TestEnabler/TestEnabler",
    "size": 16096,
    "role": "other"
+  },
+  {
+   "file": "Card contents/clean-image.zip",
+   "size": 64206,
+   "role": "archive",
+   "download": "added/drivers/other/NewtonMessagingCard/Card contents/clean-image.zip",
+   "added": true
+  },
+  {
+   "file": "Card contents/PROTOCOL.txt",
+   "size": 4290,
+   "role": "document",
+   "kind": "text",
+   "download": "added/drivers/other/NewtonMessagingCard/Card contents/PROTOCOL.txt",
+   "added": true
+  },
+  {
+   "file": "Card contents/README.txt",
+   "size": 2423,
+   "role": "document",
+   "kind": "text",
+   "download": "added/drivers/other/NewtonMessagingCard/Card contents/README.txt",
+   "added": true
+  },
+  {
+   "file": "Card contents/SHA256SUMS.txt",
+   "size": 779,
+   "role": "document",
+   "kind": "text",
+   "download": "added/drivers/other/NewtonMessagingCard/Card contents/SHA256SUMS.txt",
+   "added": true
+  },
+  {
+   "file": "Card contents/attribute-memory-4k.bin",
+   "size": 4096,
+   "role": "other",
+   "download": "added/drivers/other/NewtonMessagingCard/Card contents/attribute-memory-4k.bin",
+   "added": true
+  },
+  {
+   "file": "Card contents/clean-image.zip/clean-image/flash.bin",
+   "size": 131072,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Card contents/clean-image.zip/clean-image/config_4a_ff.bin",
+   "size": 182,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Card contents/clean-image.zip/clean-image/attr.bin",
+   "size": 4096,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Card contents/clean-image.zip/clean-image/ram.bin",
+   "size": 131072,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Card contents/config-0x4a-0xff.bin",
+   "size": 182,
+   "role": "other",
+   "download": "added/drivers/other/NewtonMessagingCard/Card contents/config-0x4a-0xff.bin",
+   "added": true
+  },
+  {
+   "file": "Card contents/flash-full-128k.bin",
+   "size": 131072,
+   "role": "other",
+   "download": "added/drivers/other/NewtonMessagingCard/Card contents/flash-full-128k.bin",
+   "added": true
   }
  ],
  "notPackages": []

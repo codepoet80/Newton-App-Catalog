@@ -1,0 +1,79 @@
+{
+ "id": "applications-quickfigurepro2-5",
+ "docs": [
+  {
+   "file": "ReadMe.txt",
+   "kind": "text",
+   "text": "QuickFigure Pro 2.5 ReadMe-- 8/1/95 =====================================\n\nAll files in this package are copyright 1993-95, PelicanWare, Inc. All rights\nreserved.\n\n\nInstallation Note =================\n\nIf you are running a previous version of QuickFigure, be sure to remove the qfig:donv\npackage before downloading the new version. Also, if you have any QuickFigure tools\ninstalled, it may be neccessary to reboot your Newton before QuickFigure will\nrecognize the older tools.\n\nIf you have the QuickFigure 2.1b patch installed, you should remove this from your\nsystem while using QuickFigure Pro 2.5.\n\n\nQuickFigure Utility ===================\n\nThe QuickFigure Utility is a package which allows you to remove all your QuickFigure\nworksheets and preferences, if you decide to completely remove QuickFigure from\nyour Newton.\n\n\nQF Exchange Documentation Change ================\n\nQF Exchange has one change from the current documentation: the formats in the\nformat picker are now \"= Formulas\" and \"+ Formulas\". \"= Formulas\" will use\nformulas similar to those used in QuickFigure, where formulas begin with an \"=\"\nand ranges are in the format \"firstCell:lastCell.\"\n\n\"+ Formulas\" should be used with spreadsheets where formulas begin with a\n\"+\",\"-\", or \"@\", most functions are preceded with \"@\", and ranges are denoted\nby \"firstCell..lastCell\".\n\n\nKnown Bugs and Incompatibilities ================================\n\n1. If you are using a PCMCIA fax modem, QuickFigure must be installed in internal\nmemory in order to fax. This does not apply to the Newton External fax modem, however.\n\n2. When you copy cells to the notepad (using Copy to Notepad), they are separated by\ntabs. If you have an unusually long cell, you will notice strange spacing because the\ntab stops will be confused. Also, if you copy a range to the notepad which is\nwider than the notepad's screen, the formatting will probably not be what you\nexpect.\n\n3.  Some numbers do not round correctly when the number of decimal places is set to 2.\nFor example, 7.255 will be displayed as “7.25” rather than “7.26.” This is purely a\ndisplay error-- QuickFigure maintains all real numbers internally to their full 64-bit\nprecision (15 decimal places).\n\n4. “Avg” treats empty cells as 0, rather than ignoring them. This can be worked around\nby using the sum() and num() functions. For example, you could replace \"=avg(A1:A10)\"\nwith \"=sum(a1:a10)/num(a1:a10)\".\n\n5. When \"Show Keypad with Input Window\" is enabled, opening the input window to a\ncell with something already in it will cause the text in the input area to be\nselected. However (and this is the bug), the text may _not_ be inverse (white on\nblack), or the inverse area may not be aligned correctly with the text. It is\nselected, however.\n\n\nContacting Us: ==============\n\nYou can contact PelicanWare at the following addresses:\n\nPelicanWare, Inc.\n550 SW Park Ave.\nSuite 270\nPortland, OR  97205\n\nVox: 503.221.1148\nFax: 503.221.8709\n\nInternet:  donv@teleport.com\nCIS:\t   70540,2422\nAOL:\t   PelicanInc\n\nYou can also visit our WWW page at:\n\nhttp://www.teleport.com/~bettes/\n\nWe have an area on CompuServe:\n\nGO NEWTVEN, and look for the PelicanWare section.\n\nThanks for buying QuickFigure Pro!\n\nDon Vollum & the QuickFigure Pro Team",
+   "chars": 3236
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Matrix Solver.pkg",
+   "size": 7236,
+   "role": "package",
+   "download": "added/applications/QuickFigurePro2.5/Matrix Solver.pkg",
+   "added": true
+  },
+  {
+   "file": "Online Help.pkg",
+   "size": 34392,
+   "role": "package",
+   "download": "added/applications/QuickFigurePro2.5/Online Help.pkg",
+   "added": true
+  },
+  {
+   "file": "QChart.pkg",
+   "size": 29660,
+   "role": "package",
+   "download": "added/applications/QuickFigurePro2.5/QChart.pkg",
+   "added": true
+  },
+  {
+   "file": "QF 2.1 Converter.pkg",
+   "size": 16252,
+   "role": "package",
+   "download": "added/applications/QuickFigurePro2.5/QF 2.1 Converter.pkg",
+   "added": true
+  },
+  {
+   "file": "QF Exchange 2.0.pkg",
+   "size": 41384,
+   "role": "package",
+   "download": "added/applications/QuickFigurePro2.5/QF Exchange 2.0.pkg",
+   "added": true
+  },
+  {
+   "file": "QF Utility 2.5.pkg",
+   "size": 8368,
+   "role": "package",
+   "download": "added/applications/QuickFigurePro2.5/QF Utility 2.5.pkg",
+   "added": true
+  },
+  {
+   "file": "QSort.pkg",
+   "size": 13256,
+   "role": "package",
+   "download": "added/applications/QuickFigurePro2.5/QSort.pkg",
+   "added": true
+  },
+  {
+   "file": "QuickFigure Pro.pkg",
+   "size": 140604,
+   "role": "package",
+   "download": "added/applications/QuickFigurePro2.5/QuickFigure Pro.pkg",
+   "added": true
+  },
+  {
+   "file": "ReadMe.txt",
+   "size": 3266,
+   "role": "document",
+   "kind": "text",
+   "download": "added/applications/QuickFigurePro2.5/ReadMe.txt",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

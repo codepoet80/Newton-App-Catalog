@@ -1,0 +1,100 @@
+{
+ "id": "utilites-newtcase3-0",
+ "docs": [
+  {
+   "file": "READ ME FIRST.txt",
+   "kind": "text",
+   "text": "Release Notes\n\nPLEASE read the manual before installing NewtCase 3.0.  Even if you have used previous versions of our software, there are important things you need to know.  We have placed the packages in two folders/directories, one for packages that must be installed internally, the other for packages that can be installed on a storage card.  Once you've read the manual, please make note of the following items.\n\nUsers of previous versions of our software\n- Please remove all of the old versions before installing the new ones.  All of the packages have changed since their last release.\n- Users of any previous version of GestureLaunch should delete the old scripts:gesturelaunch:ICS soup before installing the new Scripts package.  You can do this by scrubbing the soup's icon in the Extras Drawer (it's filed under Storage).  If you have added your own scripts, you will need to use GestureScript or SoupKitchen to delete the ICS scripts from the GestureLaunch soup.\n- We've moved the SleepAidNow and HeapStats buttons in SleepAid.  They are now in the area just above the silk-screened buttons.\n\nLaunching/Freezing/Thawing Packages\n- Launching frozen packages from the Extras Drawer is much slower than launching them with Desktop or the QuickPicker.\n- Wait for a package to actually open before you try to launch another one.\n- In general, wait for the Newton to complete one package task (launch, freeze, thaw) before starting another.  This includes quitting from frozen packages (since they will be refrozen).\n\nDesktop\n- You need to install the Tiles package before using Desktop since it contains the patterns for Desktop.  The package will create a soup of patterns and then delete itself.\n\nExtensions Manager\n- Launching NCEM or activating a set will close the extras drawer to speed up package freezing and thawing.\n- Don't try to do anything else while NCEM is activating a set.\n- We do not recommend running NCEM with the Extras Drawer open.\n\nPackage Manager\n- We do not recommend running NCPM with the Extras Drawer open.\n\nGestureLaunch\n- Users of any previous version of GestureLaunch should delete the old scripts:gesturelaunch:ICS soup before installing the new Scripts package.  You can do this by scrubbing the soup's icon in the Extras Drawer (it's filed under Storage).  If you have added your own scripts, you will need to use GestureScript or SoupKitchen to delete the ICS scripts from the GestureLaunch soup.",
+   "chars": 2438
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "READ ME FIRST.txt",
+   "size": 2438,
+   "role": "document",
+   "kind": "text",
+   "download": "added/utilites/NewtCase3.0/READ ME FIRST.txt",
+   "added": true
+  },
+  {
+   "file": "Either/GestureScript 1.01.pkg",
+   "size": 25304,
+   "role": "package",
+   "download": "added/utilites/NewtCase3.0/Either/GestureScript 1.01.pkg",
+   "added": true
+  },
+  {
+   "file": "Either/NewtInfo 1.2.pkg",
+   "size": 54136,
+   "role": "package",
+   "download": "added/utilites/NewtCase3.0/Either/NewtInfo 1.2.pkg",
+   "added": true
+  },
+  {
+   "file": "Either/QuickPicker 2.0.pkg",
+   "size": 14992,
+   "role": "package",
+   "download": "added/utilites/NewtCase3.0/Either/QuickPicker 2.0.pkg",
+   "added": true
+  },
+  {
+   "file": "Either/SoupKitchen 1.01.pkg",
+   "size": 59860,
+   "role": "package",
+   "download": "added/utilites/NewtCase3.0/Either/SoupKitchen 1.01.pkg",
+   "added": true
+  },
+  {
+   "file": "Internal/Desktop 1.0.pkg",
+   "size": 46780,
+   "role": "package",
+   "download": "added/utilites/NewtCase3.0/Internal/Desktop 1.0.pkg",
+   "added": true
+  },
+  {
+   "file": "Internal/Extensions Manager 1.0.pkg",
+   "size": 55220,
+   "role": "package",
+   "download": "added/utilites/NewtCase3.0/Internal/Extensions Manager 1.0.pkg",
+   "added": true
+  },
+  {
+   "file": "Internal/GestureLaunch 2.0.pkg",
+   "size": 21428,
+   "role": "package",
+   "download": "added/utilites/NewtCase3.0/Internal/GestureLaunch 2.0.pkg",
+   "added": true
+  },
+  {
+   "file": "Internal/Package Manager 1.0.pkg",
+   "size": 73596,
+   "role": "package",
+   "download": "added/utilites/NewtCase3.0/Internal/Package Manager 1.0.pkg",
+   "added": true
+  },
+  {
+   "file": "Internal/Scripts 2.0.pkg",
+   "size": 15140,
+   "role": "package",
+   "download": "added/utilites/NewtCase3.0/Internal/Scripts 2.0.pkg",
+   "added": true
+  },
+  {
+   "file": "Internal/SleepAid 2.0.pkg",
+   "size": 19172,
+   "role": "package",
+   "download": "added/utilites/NewtCase3.0/Internal/SleepAid 2.0.pkg",
+   "added": true
+  },
+  {
+   "file": "Internal/Tiles 1.0.pkg",
+   "size": 14688,
+   "role": "package",
+   "download": "added/utilites/NewtCase3.0/Internal/Tiles 1.0.pkg",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}
