@@ -1,0 +1,90 @@
+{
+ "id": "internet-web-browsers-oboe",
+ "docs": [
+  {
+   "file": "ReadMe-Credits.txt",
+   "kind": "text",
+   "text": "Oboe 1.0.0\nA web browser for the MessagePad 2100 (Newton OS 2.1, 4 MB of RAM).\n\nBy Kcspaceman.\n\nORIGINAL SOURCE\nThis is a copy. The original, any newer version and the source code are at:\n  https://github.com/Kcspaceman/oboe\nSetup guide:\n  https://kcspaceman.github.io/oboe/setup.html\n\nYOU ALSO NEED\n  Newton Internet Enabler, and NHttpLib 3.5 by Eckhart Koeppen\n  (https://40hz.org/Pages/newton/packages/nhttplib/)\n  For HTTPS sites: Oboe Helper, which runs on a PC on your network. It is not\n  included here; get it from the releases page:\n  https://github.com/Kcspaceman/oboe/releases\n\nFILES\n  Oboe.pkg      the browser\n  README.md, CHANGELOG.md, NOTICES.md   the author's own documents\n  LICENSE.txt   the license\n\nLICENSE\nFree software under the GNU General Public License, version 3. You may use,\nshare and change it under the terms in LICENSE.txt. The package here is\nexactly as the author published it.\n\nCopied in December 2026 for the Newton App Catalog,\nhttps://www.newtonarchive.org/",
+   "chars": 994
+  },
+  {
+   "file": "README.md",
+   "kind": "text",
+   "text": "# Oboe\n\nOboe is a web browser for the **Apple Newton MessagePad 2100** and the [Einstein emulator](https://github.com/pguyot/Einstein), written in NewtonScript for Newton OS 2.1.\n\nReading an article in Oboe is much like reading a Newton Book. The text flows to the width of the screen in the Newton's own fonts, and you turn the pages with the familiar scroll arrows. If you follow a link halfway through an article, tapping Back returns you to the paragraph you were reading.\n\n[![Opening MacRumors from Bookmarks and paging through the news in Oboe](docs/demo.gif)](docs/demo.gif)\n\n*Reading MacRumors in Oboe, captured in Einstein with 4 MiB of RAM and Oboe Helper running on the PC.*\n\n## Features\n\n- **Bookmarks** for your favourite sites, with a selection of Newton, vintage computing, reference and news sites to get you started. UNNA is already bookmarked, making it easy to browse for Newton software and download packages to In Box.\n- **Web pages** with headings, numbered and bulleted lists, tables, quotations, links and picture captions. You can choose Geneva or New York and adjust the type size, spacing and contrast.\n- **Pen input** in text fields, so you can write a search term directly into a page. You can also mark up a page temporarily in ink or copy text and the page address into Notes.\n- **Page navigation** using the Newton's up and down arrows. Tap either arrow to move a screenful at a time, or tap the dot between them to jump to the top or bottom of the page.\n- **Back and Forward** with a history of recently visited pages. Holding either arrow lets you choose a page from the list, and Oboe can often bring it back from the cache without another download.\n- **Newton Keyboard support** for entering addresses, filling in forms, selecting links and moving between pages. The [FAQ lists the keyboard shortcuts](https://kcspaceman.github.io/oboe/faq.html#keyboard).\n- **Direct HTTP** for browsing, submitting simple forms and displaying small GIFs using the Newton's own internet connection.\n- **HTTPS** with [Oboe Helper](helper/Quickstart.md) running on a PC on the same network. You can read Wikipedia, visit Amazon or catch up on the latest news from sites such as CBC and MacRumors.\n- **Pictures in 16 levels of greyscale**, converted from GIF, JPEG, PNG and WebP by Oboe Helper and scaled to fit the screen. You can start reading while the pictures load or choose which ones to download as you go.\n- **Page load times** averaged about five seconds in a test of 12 pages with Einstein and Oboe Helper on the same PC. We timed how long it took for the first screen to appear, with pictures still loading in the background.\n\n## Browsing the modern web\n\nOboe Helper handles the connection to the website and divides longer articles into sections that fit in the Newton's memory. The Newton itself lays out the text and handles the links, forms and scrolling. On pages where Oboe finds the site's navigation links, **Site menu** keeps them within reach as you read. If you'd like to see the original layout, **Page preview** displays a snapshot of the page as it appears in Chromium on the PC.\n\nWith the helper, we could browse most of the modern sites we tried, although pages that rely on JavaScript can be incomplete. The Newton connects to the helper over HTTP, and the helper generally connects to the website over HTTPS.\n\n## Getting started\n\nYou'll need a networked MessagePad 2100 or Einstein with 4 MiB of RAM, Newton OS 2.1, Newton Internet Enabler and [NHttpLib 3.5](https://40hz.org/Pages/newton/packages/nhttplib/). Install [**Oboe.pkg**](https://github.com/Kcspaceman/oboe/releases/latest/download/Oboe.pkg) with your usual Newton package installer and open Oboe in Extras.\n\nThe [setup guide](https://kcspaceman.github.io/oboe/setup.html) covers connecting Oboe to the [Windows helper](https://github.com/Kcspaceman/oboe/releases/latest/download/Oboe-helper-Windows.zip) and installing packages from In Box. You can also [run the helper with Python](helper/Quickstart.md).\n\n## About Oboe\n\nWork on Oboe began in April 2026. The author, a hobbyist programmer for 20 years, designed the browser and tested it on a MessagePad 2100. Sol 6.1, Sol 6.2 and Astra 6.3 wrote most of the code and helped debug and test it.\n\nDevelopment used [Codex](https://openai.com/codex/), [tntk](https://github.com/ekoeppen/tntk) to compile NewtonScript and Einstein for repeatable tests and screenshots. The helper uses Pillow for pictures and, optionally, Playwright and Chromium for previews.\n\n🎵 You can [listen to Oboe's startup tune](https://kcspaceman.github.io/oboe/#tune) or play it again on the Newton by tapping the illustration on the welcome screen.\n\n[Help](SUPPORT.md) · [Privacy](PRIVACY.md) · [Home network notes](SECURITY.md) · [Build notes](BUILD.md) · [Contributing](CONTRIBUTING.md) · [Changes](CHANGELOG.md) · [GPLv3](LICENSE) · [Credits](NOTICES.md)",
+   "chars": 4887
+  },
+  {
+   "file": "CHANGELOG.md",
+   "kind": "text",
+   "text": "# Changes\n\n## 1.0.0 and Oboe Helper 1.0.2\n\nThe first public release of Oboe for the MessagePad 2100 and Einstein. The helper dashboard can check [GitHub Releases](https://github.com/Kcspaceman/oboe/releases) for new versions of Oboe and Oboe Helper. Choose which files to download when you're ready.\n\n## 1.0.0-rc.2 and Oboe Helper 1.0.1\n\nOboe now uses its own timer to restore the backlight if it times out while a page is loading.\n\nThe helper can check for newer versions of Oboe and the helper every three days. Windows tray alerts open the dashboard for review. Checks are off by default, and installing a helper upgrade takes a separate confirmation.\n\n## Oboe Helper 1.0.0\n\nThe dashboard and both Windows executables now report the helper version. The bundled Newton package remains Oboe 1.0.0-rc.1.\n\n## 1.0.0-rc.1\n\nOpen address, Bookmarks and Preferences on the welcome screen now use Newton button tracking. Oboe Helper 0.10.6 opens the matching product roundup from the MacRumors Buyer's Guide chooser. Newton packages now carry the release number.\n\n## 1.0.0-beta.17.2\n\nOboe can find nearby computers running Oboe Helper 0.10.5. Choose a computer in Preferences or enter its address yourself.\n\n## 1.0.0-beta.17.1\n\nThe Windows network listener now runs as Oboe Helper. The tray menu handles previews and startup without command files. The setup guide lists Newton dependencies and the demo follows a MacRumors bookmark.\n\n## 1.0.0-beta.17\n\nPublished the reader and helper source, setup site and build verification tools.\n\n## Beta 16 series\n\nImproved cached navigation, reading sections, retry and Page info. Added ScienceDaily and corrected CBC picture URLs in helper 0.10.3.",
+   "chars": 1680
+  },
+  {
+   "file": "NOTICES.md",
+   "kind": "text",
+   "text": "# Credits and dependencies\n\nOboe's original code, reed icon, welcome banner, helper illustration and synthesized Ink flourish are distributed under [GPLv3](LICENSE). Newton system fonts come from the device. The demo shows a MacRumors page captured in Einstein on December 24, 2026. Article text, images and trademarks belong to their respective owners.\n\nOboe builds on Newton Internet Enabler and NHttpLib 3.5. IC/VC handles installation from In Box. The compiler, platform files, ROM and emulator are separate downloads.\n\nThe Python helper uses Pillow for images and cryptography for release verification. Optional snapshots use Playwright, greenlet and Chromium. The Windows build also uses CPython, cffi, pycparser, pyee, typing_extensions and native runtime libraries. Their own licenses apply. See the runtime license file and installed package metadata for notices.",
+   "chars": 872
+  },
+  {
+   "file": "LICENSE.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 35128,
+   "textDownload": "unpacked/0ab3587a6a9d/LICENSE.txt",
+   "textSize": 35128,
+   "preview": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU General Public License is a free, copyleft license for\nsoftware and other kinds of works.\n\n  The licenses for most software and other practical works are designed\nto take away your freedom to share and change the works.  By contrast,\nthe GNU General Public License is intended to guara"
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "CHANGELOG.md",
+   "size": 1681,
+   "role": "document",
+   "kind": "text",
+   "download": "added/internet/web-browsers/Oboe/CHANGELOG.md",
+   "added": true
+  },
+  {
+   "file": "LICENSE.txt",
+   "size": 35149,
+   "role": "document",
+   "kind": "text",
+   "download": "added/internet/web-browsers/Oboe/LICENSE.txt",
+   "added": true
+  },
+  {
+   "file": "NOTICES.md",
+   "size": 873,
+   "role": "document",
+   "kind": "text",
+   "download": "added/internet/web-browsers/Oboe/NOTICES.md",
+   "added": true
+  },
+  {
+   "file": "Oboe.pkg",
+   "size": 445944,
+   "role": "package",
+   "download": "added/internet/web-browsers/Oboe/Oboe.pkg",
+   "added": true
+  },
+  {
+   "file": "README.md",
+   "size": 4898,
+   "role": "document",
+   "kind": "text",
+   "download": "added/internet/web-browsers/Oboe/README.md",
+   "added": true
+  },
+  {
+   "file": "ReadMe-Credits.txt",
+   "size": 995,
+   "role": "document",
+   "kind": "text",
+   "download": "added/internet/web-browsers/Oboe/ReadMe-Credits.txt",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

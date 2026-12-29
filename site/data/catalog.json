@@ -395,6 +395,7 @@
   "REXMERE": "REXMERE",
   "RAM": "Rudy Moore",
   "MJWashchuk": "Matthew J. Washchuk",
+  "BBANDCO": "Blank, Berlyn & Co.",
   "MakeItSo": "MakeItSo",
   "ics": "Innovative Computer Solutions",
   "fstltna": "Marisa Giancarla",
@@ -404,6 +405,7 @@
   "Tom": "Thomas Cherry",
   "PWA": "P. Arthur",
   "codepoet80": "codepoet80",
+  "OpenAI": "kcupit; developed with ChatGPT Astra & Sol",
   "TOUHOU": "vladkorotnev",
   "JMT": "JMT",
   "Jeremy Wyld": "Jeremy Wyld",
@@ -29275,8 +29277,10 @@
     "internet-newsreader0-4b",
     "internet-newtchatdemo",
     "games-newtongammon",
+    "internet-nhttplib3-5",
     "internet-newtchatfull",
-    "internet-newtonhotline"
+    "internet-newtonhotline",
+    "internet-web-browsers-oboe"
    ]
   },
   {
@@ -251333,6 +251337,133 @@
    "descriptionSource": "about"
   },
   {
+   "id": "games-motile1994",
+   "path": "games/Motile1994",
+   "category": [
+    "games"
+   ],
+   "folder": "Motile1994",
+   "packages": [
+    {
+     "file": "MoData.pkg",
+     "sha1": "894461c7a0e1234afa789660abac68e8a1226029",
+     "size": 1174004,
+     "name": "MoData",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "Apple Computer Inc.",
+     "created": null,
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "MoData application"
+      }
+     ],
+     "download": "added/games/Motile1994/MoData.pkg",
+     "role": "part"
+    },
+    {
+     "file": "Motile.pkg",
+     "sha1": "1ab89d8f45118a6d8c4220da4cac69e4c570e392",
+     "size": 277196,
+     "name": "Motile:BBANDCO",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91994 Blank, Berlyn & Co.",
+     "created": "1994-03-10",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "form",
+       "app": "Motile:BBANDCO",
+       "title": "Motile",
+       "viewSize": [
+        240,
+        335
+       ]
+      }
+     ],
+     "download": "added/games/Motile1994/Motile.pkg",
+     "role": "main"
+    },
+    {
+     "file": "ROM Dialog.pkg",
+     "sha1": "ac163935e4d1e334b13426707cc4948de6f029c7",
+     "size": 2528,
+     "name": "ROM Dialog",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91993 Apple Computer. All rights reserved.",
+     "created": "1994-03-18",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "added/games/Motile1994/ROM Dialog.pkg",
+     "role": "part"
+    }
+   ],
+   "docs": [
+    {
+     "file": "ReadMe.txt",
+     "kind": "text",
+     "chars": 659
+    }
+   ],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-28",
+   "provenance": "Read with Package Dumper from an image of the original card, shared by Marisa Giancarla at newtoncity.org.",
+   "title": "Motile (1994 original)",
+   "appSymbols": [
+    "Motile:BBANDCO"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "1.x",
+    "os1": true,
+    "os20": true,
+    "os21": true,
+    "mp100": true,
+    "mp120_20": true,
+    "mp2000": true,
+    "emate": false,
+    "viewSize": [
+     240,
+     335
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "BBANDCO"
+   ],
+   "summary": "Motile Copyright 1994 Blank, Berlyn & Co., Inc. Design and code: Mike Berlyn. A maze puzzle game for the Newton. Place and remove walls to get Moe to the goal before the time runs out. FILES Install all three packages: Motile.pkg the game MoData.pkg its levels and pictures ROM Dialog.pkg a small Apple package from the same card This is the original edition; Tactile Systems released a later one\u2026",
+   "icon": "icons/games-motile1994.png",
+   "genericIcon": false,
+   "note": "Install all three packages: Motile.pkg, MoData.pkg and ROM Dialog.pkg. This is the original edition from a memory card. The 1998 edition by Tactile Systems is a separate entry, Motile.",
+   "curated": [
+    "compat",
+    "kind",
+    "note",
+    "title"
+   ],
+   "description": "A maze puzzle game by Mike Berlyn of Blank, Berlyn & Co., 1994. Place and remove walls to get Moe to the goal before time runs out. Seven kinds of maze, from the simple to a diabolical mixture.",
+   "descriptionSource": "hand"
+  },
+  {
    "id": "games-ndungeon1-0",
    "path": "games/NDungeon1.0",
    "category": [
@@ -254627,6 +254758,237 @@
    "descriptionSource": "about"
   },
   {
+   "id": "internet-nhttplib3-5",
+   "path": "internet/NHttpLib3.5",
+   "category": [
+    "internet"
+   ],
+   "folder": "NHttpLib3.5",
+   "packages": [
+    {
+     "file": "NHttpLib-3.5.zip/NHttpLib.pkg",
+     "sha1": "118af9df49582a9484eb97bdf1f88a7568557fef",
+     "size": 31940,
+     "name": "NHttpLib:40Hz",
+     "signature": "package1",
+     "version": 2,
+     "copyright": "\u00a9 2001 Eckhart Koeppen. All rights reserved.",
+     "created": "2007-10-20",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "Newton Toolkit 1.6.4; platform file Newton 2.1 v5",
+       "platform": "Newton 2.1",
+       "title": "NHttpLib"
+      }
+     ],
+     "download": "unpacked/118af9df4958/NHttpLib.pkg",
+     "role": "runtime"
+    },
+    {
+     "file": "NHttpLib-3.5.zip/NHttpLib Test.pkg",
+     "sha1": "9fb06877f4dc2883f2121d3f3aedf11ed91f1fe7",
+     "size": 8284,
+     "name": "NHttpLib Test:40Hz",
+     "signature": "package0",
+     "version": 2,
+     "copyright": "\u00a9 Eckhart Koeppen.  All rights reserved.",
+     "created": "2007-10-20",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "Newton Toolkit 1.6.4; platform file Newton 2.1 v5",
+       "platform": "Newton 2.1",
+       "app": "NHttpLib Test:40Hz",
+       "title": "NHttpLib Test",
+       "viewSize": [
+        220,
+        310
+       ],
+       "viewJustify": 80,
+       "iconPro": true
+      }
+     ],
+     "download": "unpacked/9fb06877f4dc/NHttpLib Test.pkg",
+     "role": "main"
+    },
+    {
+     "file": "NHttpLib-3.5.zip/NHttpLib.sit/NHttpLib/NHttpLib.pkg",
+     "sha1": "118af9df49582a9484eb97bdf1f88a7568557fef",
+     "size": 31940,
+     "name": "NHttpLib:40Hz",
+     "signature": "package1",
+     "version": 2,
+     "copyright": "\u00a9 2001 Eckhart Koeppen. All rights reserved.",
+     "created": "2007-10-20",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "Newton Toolkit 1.6.4; platform file Newton 2.1 v5",
+       "platform": "Newton 2.1",
+       "title": "NHttpLib"
+      }
+     ],
+     "download": "unpacked/118af9df4958/NHttpLib.pkg",
+     "role": "runtime"
+    },
+    {
+     "file": "NHttpLib-3.5.zip/NHttpLib.sit/NHttpLib/NHttpLib Test.pkg",
+     "sha1": "9fb06877f4dc2883f2121d3f3aedf11ed91f1fe7",
+     "size": 8284,
+     "name": "NHttpLib Test:40Hz",
+     "signature": "package0",
+     "version": 2,
+     "copyright": "\u00a9 Eckhart Koeppen.  All rights reserved.",
+     "created": "2007-10-20",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "Newton Toolkit 1.6.4; platform file Newton 2.1 v5",
+       "platform": "Newton 2.1",
+       "app": "NHttpLib Test:40Hz",
+       "title": "NHttpLib Test",
+       "viewSize": [
+        220,
+        310
+       ],
+       "viewJustify": 80,
+       "iconPro": true
+      }
+     ],
+     "download": "unpacked/9fb06877f4dc/NHttpLib Test.pkg",
+     "role": "runtime"
+    },
+    {
+     "file": "NHttpLib.pkg",
+     "sha1": "118af9df49582a9484eb97bdf1f88a7568557fef",
+     "size": 31940,
+     "name": "NHttpLib:40Hz",
+     "signature": "package1",
+     "version": 2,
+     "copyright": "\u00a9 2001 Eckhart Koeppen. All rights reserved.",
+     "created": "2007-10-20",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "Newton Toolkit 1.6.4; platform file Newton 2.1 v5",
+       "platform": "Newton 2.1",
+       "title": "NHttpLib"
+      }
+     ],
+     "download": "added/internet/NHttpLib3.5/NHttpLib.pkg",
+     "role": "runtime"
+    }
+   ],
+   "docs": [
+    {
+     "file": "NHttpLib-3.5.zip/NHttpLib.sit/NHttpLib/Install & Remove",
+     "kind": "text",
+     "chars": 1064
+    },
+    {
+     "file": "NHttpLib-3.5.zip/NHttpLib.sit/NHttpLib/NHttpLib Declaration",
+     "kind": "text",
+     "chars": 93
+    },
+    {
+     "file": "NHttpLib-3.5.zip/NHttpLib.sit/NHttpLib/NHttpLib Definition",
+     "kind": "text",
+     "chars": 134
+    },
+    {
+     "file": "NHttpLib-3.5.zip/NHttpLib.sit/NHttpLib/Version",
+     "kind": "text",
+     "chars": 26
+    },
+    {
+     "file": "NHttpLib-3.5.zip/NHttpLib.sit/NHttpLib/CVS/Entries",
+     "kind": "text",
+     "chars": 449
+    },
+    {
+     "file": "NHttpLib-3.5.zip/NHttpLib.sit/NHttpLib/CVS/Repository",
+     "kind": "text",
+     "chars": 18
+    },
+    {
+     "file": "NHttpLib-3.5.zip/NHttpLib.sit/NHttpLib/CVS/Root",
+     "kind": "text",
+     "chars": 54
+    },
+    {
+     "file": "NHttpLib-3.5.zip/NHttpLib.sit/NHttpLib/NIE Public API",
+     "kind": "text",
+     "shared": true,
+     "chars": 5417
+    }
+   ],
+   "images": 0,
+   "archives": [
+    {
+     "file": "NHttpLib-3.5.zip",
+     "unpacked": true
+    }
+   ],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-28",
+   "provenance": "Version 3.5, from 40hz.org, December 2026. By Eckhart K\u00f6ppen, under the LGPL 2.0.",
+   "title": "NHttpLib 3.5",
+   "appSymbols": [
+    "NHttpLib Test:40Hz"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "2.1",
+    "os1": false,
+    "os20": false,
+    "os21": true,
+    "mp100": false,
+    "mp120_20": false,
+    "mp2000": true,
+    "emate": true,
+    "viewSize": [
+     220,
+     310
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "40Hz"
+   ],
+   "summary": "DefConst ('kAboutMessage, \"NHttpLib\\n\\nVersion\" && kVersion & \"\\n\\n\u00a9 2001-\" & Date (Time ()).year &&\"Eckhart K\u00f6ppen.\" && \"Source code available at http://40hz.org/NHttpLib/\"); SetPartFrameSlot ('text, kAppName); SetPartFrameSlot ('TapAction, func () begin GetRoot():Notify(kNotifyAlert, kAppName, kAboutMessage); return nil; end); DefConst ('kINETDataDefs, ['|Ethernet:NIE|, '|LocalTalk:NIE|,\u2026",
+   "icon": "icons/internet-nhttplib3-5.png",
+   "genericIcon": false,
+   "requires": [
+    "apple-software-internet"
+   ],
+   "curated": [
+    "requires",
+    "title"
+   ],
+   "description": "A library other programs use to make web connections, for any Newton that can run Newton Internet Enabler 2.0. By Eckhart K\u00f6ppen.",
+   "descriptionSource": "hand",
+   "requiredBy": [
+    "internet-web-browsers-oboe"
+   ]
+  },
+  {
    "id": "internet-newtchatfull",
    "path": "internet/NewtChatFull",
    "category": [
@@ -254963,6 +255325,118 @@
     "title"
    ],
    "description": "A Hotline chat client for the MessagePad 2000 and 2100: public chat, the user list and private messages, as a guest or with an account. It remembers the servers you have used.",
+   "descriptionSource": "hand"
+  },
+  {
+   "id": "internet-web-browsers-oboe",
+   "path": "internet/web-browsers/Oboe",
+   "category": [
+    "internet",
+    "web-browsers"
+   ],
+   "folder": "Oboe",
+   "packages": [
+    {
+     "file": "Oboe.pkg",
+     "sha1": "bc0bc2967d8d6cb07cb0c8dd908b195c1e3317be",
+     "size": 445944,
+     "name": "Oboe:kcupit:Browser",
+     "signature": "package0",
+     "version": 28,
+     "copyright": "kcupit; developed with ChatGPT Astra & Sol",
+     "created": "2026-12-27",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit applica",
+       "app": "Oboe:OpenAI",
+       "title": "Oboe",
+       "viewSize": [
+        320,
+        410
+       ]
+      }
+     ],
+     "download": "added/internet/web-browsers/Oboe/Oboe.pkg",
+     "role": "main"
+    }
+   ],
+   "docs": [
+    {
+     "file": "ReadMe-Credits.txt",
+     "kind": "text",
+     "chars": 994
+    },
+    {
+     "file": "README.md",
+     "kind": "text",
+     "chars": 4887
+    },
+    {
+     "file": "CHANGELOG.md",
+     "kind": "text",
+     "chars": 1680
+    },
+    {
+     "file": "NOTICES.md",
+     "kind": "text",
+     "chars": 872
+    },
+    {
+     "file": "LICENSE.txt",
+     "kind": "text",
+     "shared": true,
+     "chars": 35128,
+     "textDownload": "unpacked/0ab3587a6a9d/LICENSE.txt",
+     "textSize": 35128
+    }
+   ],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-28",
+   "provenance": "Version 1.0.0, from the author's GitHub releases, December 2026. By Kcspaceman, under the GNU GPL 3.0. Source code: github.com/Kcspaceman/oboe",
+   "title": "Oboe",
+   "appSymbols": [
+    "Oboe:OpenAI"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "2.1",
+    "os1": false,
+    "os20": false,
+    "os21": true,
+    "mp100": false,
+    "mp120_20": false,
+    "mp2000": true,
+    "emate": false,
+    "viewSize": [
+     320,
+     410
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "OpenAI"
+   ],
+   "summary": "Oboe 1.0.0 A web browser for the MessagePad 2100 (Newton OS 2.1, 4 MB of RAM). By Kcspaceman. ORIGINAL SOURCE This is a copy. The original, any newer version and the source code are at: https://github.com/Kcspaceman/oboe Setup guide: https://kcspaceman.github.io/oboe/setup.html YOU ALSO NEED Newton Internet Enabler, and NHttpLib 3.5 by Eckhart Koeppen\u2026",
+   "icon": "icons/internet-web-browsers-oboe.png",
+   "genericIcon": false,
+   "requires": [
+    "apple-software-internet",
+    "internet-nhttplib3-5"
+   ],
+   "curated": [
+    "compat",
+    "kind",
+    "requires",
+    "title"
+   ],
+   "description": "A new web browser for the MessagePad 2100, from 2026. It opens plain HTTP pages directly, and HTTPS sites and pictures with Oboe Helper running on a PC on your network. Needs 4 MB of RAM.",
    "descriptionSource": "hand"
   },
   {

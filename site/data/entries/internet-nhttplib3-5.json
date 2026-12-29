@@ -1,0 +1,229 @@
+{
+ "id": "internet-nhttplib3-5",
+ "docs": [
+  {
+   "file": "NHttpLib-3.5.zip/NHttpLib.sit/NHttpLib/Install & Remove",
+   "kind": "text",
+   "text": "DefConst ('kAboutMessage, \"NHttpLib\\n\\nVersion\"\n\t&& kVersion &\n\t\"\\n\\n© 2001-\" & Date (Time ()).year &&\"Eckhart Köppen.\" &&\n\t\"Source code available at http://40hz.org/NHttpLib/\");\n\nSetPartFrameSlot ('text, kAppName);\nSetPartFrameSlot ('TapAction, func () begin\n   GetRoot():Notify(kNotifyAlert, kAppName, kAboutMessage);\n   return nil;\nend);\n\nDefConst ('kINETDataDefs, ['|Ethernet:NIE|, '|LocalTalk:NIE|, '|Modem:NIE|, '|Serial:NIE|, '|IrDA:NIE|, '|Bluetooth:NIE|]);\n\nSetPartFrameSlot( 'theTransport, GetLayout(\"Transport\"));\n\nSetPartFrameSlot ('DeletionScript, func()\nbegin\n\tDeleteTransport(kAppSymbol)\nend);\n\nInstallScript := func (partFrame, removeFrame) begin\n\tlocal dataDef;\n\n\tforeach dataDefSym in kInetDataDefs do begin\n\t\tdataDef := EnsureInternal (dataDefSym);\n\t\tif dataDef then RegisterViewDef (GetLayout (\"Proxy Editor\"), dataDef);\n\tend;\n\tRegTransport( kAppSymbol, partFrame.theTransport );\nend;\n\nRemoveScript := func (removeFrame) begin\n\tforeach dataDefSym in kInetDataDefs do UnRegisterViewDef ('httpProxy, dataDefSym);\n\tUnRegTransport (kAppSymbol);\nend",
+   "chars": 1064
+  },
+  {
+   "file": "NHttpLib-3.5.zip/NHttpLib.sit/NHttpLib/NHttpLib Declaration",
+   "kind": "text",
+   "text": "DeclareUnit ('|NHttpLib:40Hz|, 3, 4,\n\t{\n\t\tprotoNHttpLib: 0,\n\t\tprotoNHttpLibTransport: 1\n\t}\n);",
+   "chars": 93
+  },
+  {
+   "file": "NHttpLib-3.5.zip/NHttpLib.sit/NHttpLib/NHttpLib Definition",
+   "kind": "text",
+   "text": "DefineUnit ('|NHttpLib:40Hz|,\n\t{\n\t\tprotoNHttpLib: GetLayout (\"protoNHttpLib\"),\n\t\tprotoNHttpLibTransport: GetLayout (\"Transport\"),\n\t}\n)",
+   "chars": 134
+  },
+  {
+   "file": "NHttpLib-3.5.zip/NHttpLib.sit/NHttpLib/Version",
+   "kind": "text",
+   "text": "constant kVersion := \"3.5\"",
+   "chars": 26
+  },
+  {
+   "file": "NHttpLib-3.5.zip/NHttpLib.sit/NHttpLib/CVS/Entries",
+   "kind": "text",
+   "text": "/Install & Remove/1.1/Wed Nov 28 23:53:45 2001//\n/NHttpLib/1.2/Wed Nov 28 23:53:45 2001/-kb/\n/NHttpLib Declaration/1.1/Wed Nov 28 23:53:45 2001/-kb/\n/NHttpLib Definition/1.1/Wed Nov 28 23:53:45 2001/-kb/\n/NHttpLib Test/1.1/Wed Nov 28 23:53:45 2001/-kb/\n/NIE Public API/1.1/Wed Nov 28 23:53:45 2001/-kb/\n/protoNHttpLib/1.11/Wed Mar 20 07:12:46 2002/-kb/\n/Resources/1.1/Wed Nov 28 23:53:45 2001/-kb/\n/Test Main View/1.3/Wed Nov 28 23:53:45 2001/-kb/\nD",
+   "chars": 449
+  },
+  {
+   "file": "NHttpLib-3.5.zip/NHttpLib.sit/NHttpLib/CVS/Repository",
+   "kind": "text",
+   "text": "/home/cvs/NHttpLib",
+   "chars": 18
+  },
+  {
+   "file": "NHttpLib-3.5.zip/NHttpLib.sit/NHttpLib/CVS/Root",
+   "kind": "text",
+   "text": ":pserver:koeppen@opencvs.wi-inf.uni-essen.de:/home/cvs",
+   "chars": 54
+  },
+  {
+   "file": "NHttpLib-3.5.zip/NHttpLib.sit/NHttpLib/NIE Public API",
+   "kind": "text",
+   "text": "//\tNIE 2.0 public platform file API definitions\n//\tCopyright 1997 Apple Computer, Inc.\n//\tAll rights reserved.\n//\tby Jim Schram\n\nif not knownGlobalFunctions.InetGrabLinkVerbose\nor not globalFnHelpStrings.InetGrabLinkVerbose then\n\tbegin\n\t\tknownGlobalFunctions.DNSCancelRequests := 2;\n\t\tknownGlobalFunctions.DNSGetAddressFromName := 3;\n\t\tknownGlobalFunctions.DNSGetMailAddressFromName := 3;\n\t\tknownGlobalFunctions.DNSGetMailServerNameFromDomainName := 3;\n\t\tknownGlobalFunctions.DNSGetNameFromAddress := 3;\n\t\tknownGlobalFunctions.InetAddNewLinkEntry := 1;\n\t\tknownGlobalFunctions.InetAddNewLinkEntryInternal := 1;\n\t\tknownGlobalFunctions.InetCancelCurrentRequest := 1;\n\t\tknownGlobalFunctions.InetCancelLink := 3;\n\t\tknownGlobalFunctions.InetDisconnectLink := 3;\n\t\tknownGlobalFunctions.InetDisplayStatus := 3;\n\t\tknownGlobalFunctions.InetGetAllLinksStatus := 0;\n\t\tknownGlobalFunctions.InetGetDefaultLinkID := 0;\n\t\tknownGlobalFunctions.InetGetLinkEntry := 1;\n\t\tknownGlobalFunctions.InetGetLinkStatus := 1;\n\t\tknownGlobalFunctions.InetGrabLink := 3;\n\t\tknownGlobalFunctions.InetOpenConnectionSlip := 3;\n\t\tknownGlobalFunctions.InetReleaseLink := 3;\n\t\tknownGlobalFunctions.InetSetDefaultLinkID := 1;\n\t\tknownGlobalFunctions.InetGetExceptionError := 1;\n\t\tknownGlobalFunctions.InetGetErrorString := 1;\n\t\tknownGlobalFunctions.InetBuildStatusFrame := 6;\n\t\tknownGlobalFunctions.InetObjectToString := 1;\n\t\tknownGlobalFunctions.RegInetLinkStatusChange := 3;\n\t\tknownGlobalFunctions.UnRegInetLinkStatusChange := 1;\n\t\tknownGlobalFunctions.InetIPAddressToString := 1;\n\t\tknownGlobalFunctions.InetIPStringToAddress := 1;\n\t\tknownGlobalFunctions.InetIsSameIPAddress := 2;\n\t\tknownGlobalFunctions.InetIsSameIPAddressStr := 2;\n\t\tknownGlobalFunctions.InetIsValidIPAddress := 1;\n\t\tknownGlobalFunctions.InetIsValidIPAddressStr := 1;\n\t\tknownGlobalFunctions.InetIsZeroIPAddress := 1;\n\t\tknownGlobalFunctions.InetGetIPAddress := 1;\n\t\tknownGlobalFunctions.InetGrabLinkVerbose := 3;\n\t\tknownGlobalFunctions.InetReleaseLinkVerbose := 3;\n\n\t\tglobalFnHelpStrings.DNSCancelRequests := ['globalFn, \"(clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.DNSGetAddressFromName := ['globalFn, \"(name, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.DNSGetMailAddressFromName := ['globalFn, \"(name, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.DNSGetMailServerNameFromDomainName := ['globalFn, \"(name, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.DNSGetNameFromAddress := ['globalFn, \"(address, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetAddNewLinkEntry := ['globalFn, \"(newLinkInfo) linkID or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetAddNewLinkEntryInternal := ['globalFn, \"(newLinkInfo) linkID or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetCancelCurrentRequest := ['globalFn, \"(linkID)\", 'Run];\n\t\tglobalFnHelpStrings.InetCancelLink := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetDisconnectLink := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetDisplayStatus := ['globalFn, \"(linkID, statusView, statusFrame) statusView\", 'Run];\n\t\tglobalFnHelpStrings.InetGetAllLinksStatus := ['globalFn, \"() linksStatusFrame\", 'Run];\n\t\tglobalFnHelpStrings.InetGetDefaultLinkID := ['globalFn, \"() linkID\", 'Run];\n\t\tglobalFnHelpStrings.InetGetLinkEntry := ['globalFn, \"(linkID) linkEntry\", 'Run];\n\t\tglobalFnHelpStrings.InetGetLinkStatus := ['globalFn, \"(linkID) statusSymbol\", 'Run];\n\t\tglobalFnHelpStrings.InetGrabLink := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetOpenConnectionSlip := ['globalFn, \"(linkID, clientFrame, clientSymbol) view or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetReleaseLink := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetSetDefaultLinkID := ['globalFn, \"(linkID) linkID or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetGetExceptionError := ['globalFn, \"(exception) number\", 'Run];\n\t\tglobalFnHelpStrings.InetGetErrorString := ['globalFn, \"(error) string\", 'Run];\n\t\tglobalFnHelpStrings.InetBuildStatusFrame := ['globalFn, \"(linkID, infoStatus, infoError, infoText1, infoText2, infoText3) statusFrame\", 'Run];\n\t\tglobalFnHelpStrings.InetObjectToString := ['globalFn, \"(obj) string\", 'Run];\n\t\tglobalFnHelpStrings.RegInetLinkStatusChange := ['globalFn, \"(uniqueSymbol, clientFrame, clientSymbol) uniqueSymbol\", 'Run];\n\t\tglobalFnHelpStrings.UnRegInetLinkStatusChange := ['globalFn, \"(uniqueSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetIPAddressToString := ['globalFn, \"(address) string\", 'Run];\n\t\tglobalFnHelpStrings.InetIPStringToAddress := ['globalFn, \"(addressStr) address\", 'Run];\n\t\tglobalFnHelpStrings.InetIsSameIPAddress := ['globalFn, \"(address1, address2) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetIsSameIPAddressStr := ['globalFn, \"(addressStr1, addressStr2) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetIsValidIPAddress := ['globalFn, \"(address) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetIsValidIPAddressStr := ['globalFn, \"(addressStr) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetIsZeroIPAddress := ['globalFn, \"(address) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetGetIPAddress := ['globalFn, \"(whichAddress) address\", 'Run];\n\t\tglobalFnHelpStrings.InetGrabLinkVerbose := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetReleaseLinkVerbose := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\tend;",
+   "shared": true,
+   "chars": 5417
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "NHttpLib-3.5.zip",
+   "size": 56547,
+   "role": "archive",
+   "download": "added/internet/NHttpLib3.5/NHttpLib-3.5.zip",
+   "added": true
+  },
+  {
+   "file": "NHttpLib-3.5.zip/NHttpLib.pkg",
+   "size": 31940,
+   "role": "package",
+   "download": "unpacked/118af9df4958/NHttpLib.pkg",
+   "added": true
+  },
+  {
+   "file": "NHttpLib-3.5.zip/NHttpLib Test.pkg",
+   "size": 8284,
+   "role": "package",
+   "download": "unpacked/9fb06877f4dc/NHttpLib Test.pkg",
+   "added": true
+  },
+  {
+   "file": "NHttpLib-3.5.zip/NHttpLib.sit",
+   "size": 39423,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NHttpLib-3.5.zip/NHttpLib.sit/NHttpLib/NHttpLib",
+   "size": 4414,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NHttpLib-3.5.zip/NHttpLib.sit/NHttpLib/NHttpLib Test",
+   "size": 810,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NHttpLib-3.5.zip/NHttpLib.sit/NHttpLib/protoNHttpLib",
+   "size": 33677,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NHttpLib-3.5.zip/NHttpLib.sit/NHttpLib/.DS_Store",
+   "size": 6148,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NHttpLib-3.5.zip/NHttpLib.sit/NHttpLib/Transport",
+   "size": 9436,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NHttpLib-3.5.zip/NHttpLib.sit/NHttpLib/NHttpLib.pkg",
+   "size": 31940,
+   "role": "package",
+   "download": "unpacked/118af9df4958/NHttpLib.pkg",
+   "added": true
+  },
+  {
+   "file": "NHttpLib-3.5.zip/NHttpLib.sit/NHttpLib/Proxy Editor",
+   "size": 987,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NHttpLib-3.5.zip/NHttpLib.sit/NHttpLib/Test Main View",
+   "size": 9766,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NHttpLib-3.5.zip/NHttpLib.sit/NHttpLib/Resources",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NHttpLib-3.5.zip/NHttpLib.sit/NHttpLib/URL Picker",
+   "size": 5549,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NHttpLib-3.5.zip/NHttpLib.sit/NHttpLib/NHttpLib Test.pkg",
+   "size": 8284,
+   "role": "package",
+   "download": "unpacked/9fb06877f4dc/NHttpLib Test.pkg",
+   "added": true
+  },
+  {
+   "file": "NHttpLib-3.5.zip/NHttpLib.sit/NHttpLib/NIE Public API",
+   "size": 5420,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "NHttpLib-3.5.zip/NHttpLib.sit/NHttpLib/Version",
+   "size": 26,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "NHttpLib-3.5.zip/NHttpLib.sit/NHttpLib/NHttpLib Definition",
+   "size": 135,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "NHttpLib-3.5.zip/NHttpLib.sit/NHttpLib/About Box",
+   "size": 907,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NHttpLib-3.5.zip/NHttpLib.sit/NHttpLib/Install & Remove",
+   "size": 1068,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "NHttpLib-3.5.zip/NHttpLib.sit/NHttpLib/NHttpLib Declaration",
+   "size": 94,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "NHttpLib-3.5.zip/NHttpLib.sit/NHttpLib/CVS/Repository",
+   "size": 19,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "NHttpLib-3.5.zip/NHttpLib.sit/NHttpLib/CVS/Entries",
+   "size": 450,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "NHttpLib-3.5.zip/NHttpLib.sit/NHttpLib/CVS/Root",
+   "size": 55,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "NHttpLib-3.5.zip/NHttpLib.sit/NHttpLib/CVS/Tag",
+   "size": 1,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "NHttpLib.pkg",
+   "size": 31940,
+   "role": "package",
+   "download": "added/internet/NHttpLib3.5/NHttpLib.pkg",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

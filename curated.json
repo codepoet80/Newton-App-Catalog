@@ -1146,5 +1146,36 @@
  },
  "movies-apple": {
   "title": "Apple Movies: 1984, Think Different and more"
+ },
+ "internet-web-browsers-oboe": {
+  "title": "Oboe",
+  "kind": "application",
+  "compat": {
+   "minOS": "2.1",
+   "os1": false,
+   "os20": false,
+   "mp100": false,
+   "mp120_20": false,
+   "emate": false
+  },
+  "requires": [
+   "apple-software-internet",
+   "internet-nhttplib3-5"
+  ]
+ },
+ "internet-nhttplib3-5": {
+  "title": "NHttpLib 3.5",
+  "requires": [
+   "apple-software-internet"
+  ]
+ },
+ "games-motile1994": {
+  "title": "Motile (1994 original)",
+  "kind": "application",
+  "compat": {
+   "mp100": true,
+   "mp120_20": true
+  },
+  "note": "Install all three packages: Motile.pkg, MoData.pkg and ROM Dialog.pkg. This is the original edition from a memory card. The 1998 edition by Tactile Systems is a separate entry, Motile."
  }
 }

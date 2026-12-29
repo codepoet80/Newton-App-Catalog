@@ -83,6 +83,24 @@ def icon_png(icon):
     return png(w, h, out)
 
 
+def grey_icon_png(icon):
+    """PNG bytes for a Newton 2.1 icon that is only a 16-grey picture, or None.
+    White reached from the edge is see-through."""
+    if not isinstance(icon, Frame) or not isinstance(icon.get('data'), Binary): return None
+    d = bytes(icon['data'].data)
+    if len(d) < 28: return None
+    row, top, left, bottom, right, flags = struct.unpack('>H2xhhhhI', d[4:20])
+    w, h = right - left, bottom - top
+    if flags & 0xff != 4 or not (0 < w <= 64 and 0 < h <= 64) or row * 2 < w or len(d) < 28 + row * h: return None
+    px = [[d[28 + y * row + x // 2] >> (0 if x & 1 else 4) & 15 for x in range(w)] for y in range(h)]
+    clear, todo = set(), [(x, y) for y in range(h) for x in range(w) if x in (0, w - 1) or y in (0, h - 1)]
+    while todo:
+        x, y = todo.pop()
+        if (x, y) in clear or not (0 <= x < w and 0 <= y < h) or px[y][x]: continue
+        clear.add((x, y)); todo += [(x + 1, y), (x - 1, y), (x, y + 1), (x, y - 1)]
+    return png(w, h, [[v for x in range(w) for v in [255 - 17 * px[y][x]] * 3 + [0 if (x, y) in clear else 255]] for y in range(h)])
+
+
 # ---------------------------------------------------------------- packages
 
 def rect(v):
@@ -151,6 +169,7 @@ def describe_package(path, data, source):
                         icon = icon_png(book.get('icon'))
                 if icon is None and root.get('icon') is not None:
                     icon = icon_png(root.get('icon')) if not isinstance(root.get('icon'), Magic) else rom_icon(root['icon'])
+                if icon is None: icon = grey_icon_png(root.get('icon'))
         info['parts'].append(p)
     damaged = [p['damaged'] for p in info['parts'] if p.get('damaged')]
     if damaged:
