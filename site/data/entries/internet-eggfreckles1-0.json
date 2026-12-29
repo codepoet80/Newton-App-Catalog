@@ -1,0 +1,30 @@
+{
+ "id": "internet-eggfreckles1-0",
+ "docs": [
+  {
+   "file": "LICENSE.txt",
+   "kind": "text",
+   "text": "MIT License\n\nCopyright (c) 2026 jbfly\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n\n---\n\nThis license covers this repository's own code and documentation only.\n\nIt does not cover, and this repository does not redistribute: the Newton ROM\nimage, Apple's NTK platform files, the Newton Programmer's Guide/Reference,\nApple's developer Q&A notes, or the Newton Internet Enabler distributions.\nThose are fetched from public archives by `refs/fetch-refs.sh`,\n`downloads/fetch-downloads.sh` and `scripts/fetch-recovery-packages.sh`, or —\nin the ROM's case — dumped by you from hardware you own. They remain the\nproperty of their respective copyright holders.",
+   "chars": 1630
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "LICENSE.txt",
+   "size": 1635,
+   "role": "document",
+   "kind": "text",
+   "download": "added/internet/EggFreckles1.0/LICENSE.txt",
+   "added": true
+  },
+  {
+   "file": "egg-freckles.pkg",
+   "size": 114704,
+   "role": "package",
+   "download": "added/internet/EggFreckles1.0/egg-freckles.pkg",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

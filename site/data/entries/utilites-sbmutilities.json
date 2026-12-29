@@ -264,6 +264,12 @@
    "kind": "html",
    "text": "Store Information\nAction Button\nOn top of the screen you see a list of available stores. Here we have two stores: the internal one and a write protected card. As there can be more than one PC-Card slot, for every store will be an explanation. In our case the card is in slot 0 and is a Flash-Card named \"Karte\". You select the desired store simply by tapping in the list. Of course the list will be scrollable, if necessary.\nRight under the list of stores you see:\nPackages\nThe number of packages residing on the selected store. This includes inactive packages also.\nSoups\nThe number of soups on the selected store.\nSize\nThe size of the store in Byte and KByte.\nUsed\nThe used size of the store in Byte and KByte.\nUnused\nFree space on the store in Byte and KByte.\nSignature\nEach store on a Newton device will become assigned a number as a signature.\nDefault Store\nHere you can change the default store.\nAdditional Informations\nIn this area - the \"Frame Editor\" - the frame returned by Store:GetAllInfo will be displayed. This area is for display and modify too. On top you see the current position inside the frame. Tapping the little arrow will bring you one level up - just like in a file directory on a PC. With the help of the picker you can see the entire path from top to the current position in frame, and of course you can change the position directly.\nThe list in the middle contains the slots in the current level of the frame. Tapping one shows its type and value at the bottom. If the slot contains an array or a frame, you can go deeper in this structure by double-tapping on the slotname or tapping on the little down arrow.\n\nThis will bring you down in the frame or array hierarchie.\n\nFor all non-structural slot (integers, strings, ...) double-tapping opens the edit floater.\n\nSimply write the new desired value and tap \"Save\". Don't forget the double quotations marks for strings. A symbol must be preceded by a single quote. An integer must contain digits only. A real is a real if it contains a decimal point (yes, on a german Newton you must use a point too, not a comma!). Booleans can be true or nil.\nIf you will add a frame, simply type {} an tap \"Save\". Accordingly type [] for an array.\nAction Button\n\nOverview\nAfter choosing one of the transports from the Action picker, the routing slip for the transport is displayed. You can choose \"List of Soups\" or \"List of Programs\" from the Format picker. Both lists are in portrait and looks best on DIN A4 paper.\nThe List of Soups contains the following:\nInternal name, user visible name, size in byte, number of indexes, number of entries, name of the application that \"ownes\" the soup.\nThe List of Packages contains:\nIcon, name, size, compressed size, protected, version, date of creation, date of loading, folder\nRename Store\n\nWrite the desired new name an close the floater.\nEdit Signature\nNOTE: Changing the signature of a store is very dangerous and can have negativ effects for your data.\n\nErase\nThis will erase the entire store. You can't erase the internal store.\nAdd Info Slot\nThis command and the following commands relates to the frame edit area.\n\nEnter the name of new new slot you will add and tap \"Save\".\nRemove\nThe selected slot will be removed.\nEdit\nThis will brings up an floater similar to the edit floater described above. As distinct from this you can modify an entire frame or array too.\n\nSearch\nBrings up a floater for entering a slot name to search for.\n \n\nCopyright © 1998 Softwarebüro Müller\nLast modified: 24. Sep 98\nwebmaster@sbm.nu",
    "chars": 3528
+  },
+  {
+   "file": "Countries 1.02/countris.zip/countries Folder/docu/cntries.htm",
+   "kind": "html",
+   "text": "Countries\n\t•\tOverview\n\t•\tInstallation\n\t•\tOperation\n\t◦\tModifying the data of a country\n\t◦\tAdd a new country\n\t◦\tRemove an existing country\n\t•\tTroubleshooting\n\t•\tRegister\n \nOverview\nCountries is an extension to the preferences roll in setup. After installing you can change the countries existing in the Newton OS. You can add new countries too.\n \nInstallation\nPlease make a backup first. It's always a good idea to backup your device before you install a new program. Even if we have tested all of our programs very intense, because of the variety of existing programs and system configurations no one can guarantee that no problem will occur.\nTransfer the file Countries.pkg to your Newton OS device by using an appropriate package downloader, like NBU, NCU or the Newton Package Downloader.\nAfter installing you can find Countries in the extras folder 'Setup' by tapping 'Prefs'.\n \nOperation\nStart the program by selcting Countries from the preferences roll.\n\nModifying the data of a country\nSelect the desired country first. Now you can change belonging values.\nAdd a new country\nTo add a new country, choose 'New' from the action button, enter a name for the new country and tap 'Save'. Now can modify the newly created country as described above.\nRemove an existing country\nYou can delete a selected country by tapping the action button and select 'Delete'.\n \nTroubleshooting\n\t•\tIf you can't find Options in the 'Prefs', please try to scroll the list of Prefs. To do so, simply tap on the usual Up/Down arrow buttons.\n\t•\tTo avoid confusing other applications - like Time Zone - you can't delete a country that is built-in the Newton OS. Just as little you can delete a country with cities in it. Remove the cities first by using the Time Zone application.\n \nRegister\nBefore you have registered Countries the program will not save any changes you have made.\nIf you start Countries after installing it on your Newton OS device the registration screen appears. (If you wish to test the program only, simply dismiss the registration screen by tapping the close box.)\n\nEnter your Registration Number and tap on \"Register\". The Registration Number will contain numbers only. You can double tap the input line to display the numeric keyboard.\nTo get a registration number you have to pay the registration fee of $10. You can do this online via\nhttp://order.kagi.com/?4VT\nor using Newton Register by tapping on the \"Use Kagi\" button. As note please enter the name as given in the Owner Info settings or the Serial Number as shown in the registration slip (not the one from the back of your Newton). We will send you your Registration Number per email within the next few days.\nIf both methods are not acceptable for you, please read on http://www.kagi.com about the other possibilities. Please note that registering online or using Newton Register will accelerate the reception of your Registration Number.\n \n\nCopyright © 1998 Softwarebüro Müller\nLast modified: 30. Sep 98\nwebmaster@sbm.nu",
+   "chars": 2984
   }
  ],
  "images": [
@@ -674,6 +680,14 @@
   {
    "file": "worksruler.zip/noruler.gif",
    "src": "media/af1bc1d1611d/noruler.gif"
+  },
+  {
+   "file": "Countries 1.02/countris.zip/countries Folder/docu/cntries.gif",
+   "src": "media/29d755af3df1/cntries.gif"
+  },
+  {
+   "file": "Countries 1.02/countris.zip/countries Folder/docu/register.gif",
+   "src": "media/a8c8c94037bb/register.gif"
   }
  ],
  "files": [
@@ -2011,6 +2025,41 @@
    "size": 6865,
    "role": "image",
    "src": "media/af1bc1d1611d/noruler.gif",
+   "added": true
+  },
+  {
+   "file": "Countries 1.02/countris.zip",
+   "size": 21969,
+   "role": "archive",
+   "download": "added/utilites/SBMUtilities/Countries 1.02/countris.zip",
+   "added": true
+  },
+  {
+   "file": "Countries 1.02/countris.zip/countries Folder/Countries.pkg",
+   "size": 33016,
+   "role": "package",
+   "download": "unpacked/51b8e23e35fe/Countries.pkg",
+   "added": true
+  },
+  {
+   "file": "Countries 1.02/countris.zip/countries Folder/docu/cntries.htm",
+   "size": 4834,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "Countries 1.02/countris.zip/countries Folder/docu/cntries.gif",
+   "size": 2946,
+   "role": "image",
+   "src": "media/29d755af3df1/cntries.gif",
+   "added": true
+  },
+  {
+   "file": "Countries 1.02/countris.zip/countries Folder/docu/register.gif",
+   "size": 2418,
+   "role": "image",
+   "src": "media/a8c8c94037bb/register.gif",
    "added": true
   }
  ],

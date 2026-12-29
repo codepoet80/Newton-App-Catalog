@@ -6,12 +6,22 @@
    "kind": "html",
    "text": "Options\n\t•\tOverview\n\t•\tInstallation\n\t•\tOperation\n\t◦\tActivate Freezing\n\t◦\tUndo-Redo instead of Undo-Undo\n\t◦\tClose Extras always\n\t◦\tBacklight if switch on\n\t◦\tBattery Warning at %\n\t◦\tCorrection info of the last x words\n\t◦\tNumber of clipboards\n\t•\tTroubleshooting\n \nOverview\nAfter installing this little application, you can change some undocumented options - like freeze - on Newton 2.x systems.\n \nInstallation\nPlease make a backup first. It's always a good idea to backup your device before you install a new program. Even if we have tested all of our programs very intense, because of the variety of existing programs and system configurations no one can guarantee that no problem will occur.\nTransfer the Options.pkg file to your Newton OS device by using an appropriate package installation program, like NBU, NCU or the Newton Package Installer.\nAfter installing you can find Options in the extras folder 'Setup' by tapping 'Prefs'.\n \nOperation\nStart Options by selecting it from the preferences roll.\n\nActivate Freezing\nWith this feature of the Newton 2.x system you can have applications loaded on your Newton device but not activated. Such applications don't occupy heap space. A froozen application is marked by a snowflake.\n \nUndo-Redo instead of Undo-Undo\nThis is what happens when you tap the Undo-Button.\n \nClose Extras always\nIf you tap on an application in the extras drawer, the extras drawer will normally close. Uncheck if you don't like that.\n \nBacklight if switch on\nIf you power on the Newton this option will switch the backlight on also. In addition you can specify the time range where the backlight should be on by automatic.\n \nBattery Warning at %\nBy default the Newton OS will warn you if the capacity of the batteries will reach 20%. Because todays high capacity batteries will run for a long time after that you can change the warning level. For use of normal NiCd accus the level should be somewhat higher (say 30%) because of the rapid voltage drop off.\n \nCorrection info of the last x words\nHere you can define the amount of words the Newton OS will save correction info for. On devices with small heap this value can be set smaller, on devices with large heap accordingly larger.\n \nNumber of clipboards\nBy default the Newton OS will provide one clipboard only. On Newton OS devices with system 2.1 you can have more than one clipboard.\n \nTroubleshooting\n\t•\tIf you can't find Options in the 'Prefs', please try to scroll the list of Prefs. To do so, simply tap on the usual Up/Down arrow buttons.\n\t•\tChanging the 'Number of clipboards' will work under system 2.1 only. In earlier version of the Newton OS the number of clipboards was not changable.\n\t•\tOf course all the backlight options are available on devices with backlight.\n\t•\tIf you can't see the backlight options even if your device has backlight, please make sure that you have installed the latest Newton system update.\n \n\nCopyright © 1998 Softwareb¸ro M¸ller\nLast modified: 18. Okt 98\nwebmaster@sbm.nu",
    "chars": 2990
+  },
+  {
+   "file": "3.30/options.zip/docu/optionen.htm",
+   "kind": "html",
+   "text": "Options\n\t•\tOverview\n\t•\tInstallation\n\t•\tOperation\n\t◦\tActivate Freezing\n\t◦\tUndo-Redo instead of Undo-Undo\n\t◦\tClose Extras always\n\t◦\tBacklight if switch on\n\t◦\tBattery Warning at %\n\t◦\tCorrection info of the last x words\n\t◦\tNumber of clipboards\n\t•\tTroubleshooting\n \nOverview\nAfter installing this little application, you can change some undocumented options - like freeze - on Newton 2.x systems.\n \nInstallation\nPlease make a backup first. It's always a good idea to backup your device before you install a new program. Even if we have tested all of our programs very intense, because of the variety of existing programs and system configurations no one can guarantee that no problem will occur.\nTransfer the Options.pkg file to your Newton OS device by using an appropriate package installation program, like NBU, NCU or the Newton Package Installer.\nAfter installing you can find Options in the extras folder 'Setup' by tapping 'Prefs'.\n \nOperation\nStart Options by selecting it from the preferences roll.\n\nActivate Freezing\nWith this feature of the Newton 2.x system you can have applications loaded on your Newton device but not activated. Such applications don't occupy heap space. A froozen application is marked by a snowflake.\n \nUndo-Redo instead of Undo-Undo\nThis is what happens when you tap the Undo-Button.\n \nClose Extras always\nIf you tap on an application in the extras drawer, the extras drawer will normally close. Uncheck if you don't like that.\n \nBacklight if switch on\nIf you power on the Newton this option will switch the backlight on also. In addition you can specify the time range where the backlight should be on by automatic.\n \nBattery Warning at %\nBy default the Newton OS will warn you if the capacity of the batteries will reach 20%. Because todays high capacity batteries will run for a long time after that you can change the warning level. For use of normal NiCd accus the level should be somewhat higher (say 30%) because of the rapid voltage drop off.\n \nCorrection info of the last x words\nHere you can define the amount of words the Newton OS will save correction info for. On devices with small heap this value can be set smaller, on devices with large heap accordingly larger.\n \nNumber of clipboards\nBy default the Newton OS will provide one clipboard only. On Newton OS devices with system 2.1 you can have more than one clipboard.\n \nTroubleshooting\n\t•\tIf you can't find Options in the 'Prefs', please try to scroll the list of Prefs. To do so, simply tap on the usual Up/Down arrow buttons.\n\t•\tChanging the 'Number of clipboards' will work under system 2.1 only. In earlier version of the Newton OS the number of clipboards was not changable.\n\t•\tOf course all the backlight options are available on devices with backlight.\n \n\nCopyright © 1998 Softwarebüro Müller\nLast modified: 02. Okt 98\nwebmaster@sbm.nu",
+   "chars": 2839
   }
  ],
  "images": [
   {
    "file": "docu/optionen.gif",
    "src": "media/ee671dff1d4b/optionen.gif"
+  },
+  {
+   "file": "3.30/options.zip/docu/optionen.gif",
+   "src": "media/7789ac56ec89/optionen.gif"
   }
  ],
  "files": [
@@ -34,6 +44,34 @@
    "role": "document",
    "kind": "html",
    "download": "unna/utilites/SBMOptions/docu/optionen.htm"
+  },
+  {
+   "file": "3.30/options.zip",
+   "size": 10127,
+   "role": "archive",
+   "download": "added/utilites/SBMOptions/3.30/options.zip",
+   "added": true
+  },
+  {
+   "file": "3.30/options.zip/optionen.pkg",
+   "size": 10784,
+   "role": "package",
+   "download": "unpacked/11fb144da368/optionen.pkg",
+   "added": true
+  },
+  {
+   "file": "3.30/options.zip/docu/optionen.htm",
+   "size": 4889,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "3.30/options.zip/docu/optionen.gif",
+   "size": 3003,
+   "role": "image",
+   "src": "media/7789ac56ec89/optionen.gif",
+   "added": true
   }
  ],
  "notPackages": []

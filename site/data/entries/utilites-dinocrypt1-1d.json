@@ -6,6 +6,12 @@
    "kind": "text",
    "text": "Danke\nDanke, dass Sie DinoCrypt ausprobieren. Falls Sie Vorschläge haben oder Fehler entdecken, schreiben Sie uns.\n\nÜber DinoCrypt\nMit DinoCrypt können Sie Texte auf Ihrem Newton ver- und entschlüsseln. So können Sie zum Beispiel wichtige Nummern \"verstecken\". Es ist nicht möglich, die Texte einfach mit einem Soup Tool zu lesen. Der verschlüsselte Text wird an der gleichen Stelle gespeichert, wie das Original.\n\nSicherheitsaspekte\nTheoretisch ist es möglich, einen verschlüsselten Text zu knacken. Dazu ist aber ein sehr grosser Aufwand nötig (grosse Rechenleistung und viel Geduld). Für beste Resultate und grösstmögliche Sicherheit sollten Sie nur kurze Texte (nicht ganze Dokumente) verschlüsseln und mehrere Schlüssel benutzen.\n\nWie benutzt man DinoCrypt\n1. Installieren Sie das Programm auf Ihrem Newton\n2. Generieren Sie Sich einen Schlüssel. Vergessen Sie den PIN nicht! Sie brauchen Ihn später, um die verschlüsselten Texte wieder zu entschlüsseln. Geben Sie dem soeben generierten Schlüssel einen neuen Namen, indem Sie ihn aus dem Picker auswählen (\"New\") und ihn umbenennen. Von nun an können Sie Texte verschlüsseln, indem Sie den gewünschten Ausschnitt markieren und anschliessend auf das kleine Vorhängeschloss in der Buttonbar (unten links) klicken und den gewünschten Schlüssel wählen.\nUm den Text wieder zu entschlüsseln müssen Sie den verschlüsselten Text auswählen, auf das Vorhängeschloss klicken und die richtige Kombination zwischen Schlüssel und PIN wählen.\nAchtung: Wenn Sie den falschen Schlüssel wählen, oder den falschen PIN eingeben wird der Text unwiederbringbar verändert.\n\nWie registrieren\nSie haben zwei Möglichkeiten, DinoCrypt zu registrieren:\n1. Bezahlung per Kreditkarte via http://order. kagi .com/?3SL (auch mit with SSL (Sichere Datenübertragung))\n2. Senden Sie die Shareware Gebühr ($15 oder entsprechend DEM oder CHF) an: Dinoware, Greifenseestrasse 25, CH-8050 Zürich, Schweiz.\n\nAchtung: Geben Sie in beiden Fällen ihren Namen (wie in den Eigentümer Infos eingegeben) und die Nummer, die Sie im Hauptfenster von DinoCrypt finden, für die Registrierung an. Sie erhalten anschliessend einen Code, mit dem Sie die Vollversion freischalten können.\n\nBitte beachten Sie\nDinoware übernimmt keine Verantwortung für Datenverluste oder Beschädigungen irgendwelcher Art, die im Zusammenhang mit dieser Software entstehen.\n\nFür mehr Informationen besuchen Sie unsere HomePage (http://www.dinoware.com) oder schreiben Sie ein Mail an info@dinoware.com\n\nVertrieb\nDinoCrypt darf frei weitergegeben werden, solange diese ReadMe Datei dabei ist.\nDieses Programm darf nicht verkauft werden ohne meine schriftliche Einwilligung.\n\n© 1998 by Dinoware - Schweiz",
    "chars": 2684
+  },
+  {
+   "file": "1.1 English/dincrypt.zip/DinoCrypt/ReadMe ",
+   "kind": "text",
+   "text": "Ê\n\n\nThank you\nThank you for trying DinoCrypt. Please feel free to contact us for suggestions, bug reports or other things.\nGive us feedback, let us know if weÕre doing it right.\n\nAbout DinoCrypt\nDinoCrypt allows you to en- and decrypt any text stored on your Newton. For example it allows you to hide important numbers. Encrypted text can't be read with a Soup tool. The encrypted text is stored at the same place as your original text.\n\nSecurity Aspects\nIt could be possible to crack the encrypted text. To crack this Code massiv calculating power is required. For best results with this version encode only short strings and use different keys.\n\nHow to use DinoCrypt\n1. Install the program on your Newton.\n2. Generate a key. Don't forget the key-specific PIN. You will need it to decrypt your text later! Rename the new key by selecting it and enter a new name. Now you are ready to encrypt any selected text by clicking on the small lock icon in the lower left corner of the button bar and choosing a generated key.\nFor decryption select the encoded text and click again on the small lock. Select the right key and enter the corresponding PIN. By using the <Encrypt to new window> checkbox, the decrypted text is shown in a separate window. This way your encrypted message wont be overwritten.\nWarning: If you encrypt with a wrong key over the original text your selection get unreadable.\n\nTo register\nThere are two ways to register DinoCrypt:\n1. Send a e-mail with your name (as entered in the Owner Info section of your Newton) and the serial number (which you can find in the main window of DinoCrypt) to register@dinoware.com and pay $15 by Credit Card via http://order. kagi .com/?3SL (also with SSL (secure connection)).\n2. Send the money to: Dinoware, Greifenseestrasse 25, CH-8050 ZŸrich, Switzerland. Don't forget to send the serial number mentioned above.\n\nPlease note\nDinoware can't be made responsible for any damage or data lost occurred by using DinoCrypt on your Newton.\n\nFor more information & suggestions visit the Dinoware home page: http://www.dinoware.com\nor send an eMail to info@dinoware.com\n\nDistribution\nDinoCrypt may be distributed freely as long as this ReadMe file is included.\nThis program may not be sold or included with any other software collection (CD\nROMs, etc) without my written permission.  Do not alter the copyright notices or\nany other portion of this program.\n\n© 1998 by Dinoware - Switzerland",
+   "chars": 2437
   }
  ],
  "images": [],
@@ -33,6 +39,27 @@
    "size": 70124,
    "role": "package",
    "download": "unpacked/837405c47563/DinoCryptGerman1.1.pkg"
+  },
+  {
+   "file": "1.1 English/dincrypt.zip",
+   "size": 27769,
+   "role": "archive",
+   "download": "added/utilites/DinoCrypt1.1D/1.1 English/dincrypt.zip",
+   "added": true
+  },
+  {
+   "file": "1.1 English/dincrypt.zip/DinoCrypt/DinoCrypt1.1.pkg (English)",
+   "size": 69580,
+   "role": "package",
+   "download": "unpacked/39306b435c0f/DinoCrypt1.1.pkg _English_.pkg",
+   "added": true
+  },
+  {
+   "file": "1.1 English/dincrypt.zip/DinoCrypt/ReadMe ",
+   "size": 2478,
+   "role": "document",
+   "kind": "text",
+   "added": true
   }
  ],
  "notPackages": []

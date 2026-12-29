@@ -235,7 +235,7 @@ class Package:
         self.type = d[8:12].decode('latin-1')
         (self.flags, self.version, co, cl, no, nl, self.size, ctime, mtime,
          _reserved, self.dirsize, nparts) = struct.unpack_from('>IIHHHHIIIIII', d, 12)
-        if nparts > 64 or 52 + 32 * nparts > len(d):
+        if nparts > 1024 or 52 + 32 * nparts > len(d):
             raise PackageError('bad part count %d' % nparts)
         self.created, self.modified = mac_date(ctime), mac_date(mtime)
         base = 52 + 32 * nparts

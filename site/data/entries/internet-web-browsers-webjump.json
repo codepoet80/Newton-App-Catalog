@@ -1,0 +1,36 @@
+{
+ "id": "internet-web-browsers-webjump",
+ "docs": [
+  {
+   "file": "webjump.zip/webjump/WebJump Docs",
+   "kind": "text",
+   "text": "WebJump(tm) 1.2\n---------------\n\nWebJump(tm) allows you to launch URLs from within the Names application of your\nMessagePad(tm).  WebJump(tm) requires NOS2.x and will not run on pre-NOS2.x systems.  Also, because it launches URLs, it assumes you have NIE installed,\nas well as a web browser.\n\nWebJump(tm) 1.0 works with the following browsers:  NewtsCape and NetHopper.  If you have both installed, it will use NewtsCape.\n\nWebJump(tm) 1.0 also lets you send a URL from Names to a URL repository program such as pURL or Shuffler.\n\nIMPORTANT ASSUMPTIONS:\n\n1 - URLs are stored in a Custom field called ÒURLÓ.\n\nand/or\n\n2 - Standalone SoftwareÕs PersonalURL is installed.\n\n\nHOW TO USE WebJump(tm):\n\n1- Install WebJump(tm) -- it will show up in your Extras/Extensions drawer.\n2- Open Names.\n3- Tap on the ÒWJÓ button.  If the current name card has a URL attached, it will display a picker with (3) items:\n      - Open URL\n      - Send to URL Registry\n      - About\n\n      a) Open URL will open another picker listing all of the URLs on the card, you can then select a given URL and your web browser will launch to that site.\n      b) Send to URL Registry works the same as (a) but the URL is sent to the installed registry program.  NOTE:  It will show up under the personÕs name in the URL registry in first/last format.\n      c) Brings up program version information.\n\n  If no URLs are attached to the current card, a notification will be displayed telling you so.\n\nREMOVING WebJump(tm):\n\nTo remove WebJump(tm) open the Extras/Extensions folder and delete the WBJMP:SKoren icon.\n\n\nREVISION HISTORY:\n1.1 - Support for Standalone SoftwareÕs PersonalURL.\n1.2 - Auto-thaw and freeze of frozen web browsers.\n\n\nContact: archimag@netaxs.com\n\n-----END----",
+   "chars": 1743
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "webjump.zip",
+   "size": 4746,
+   "role": "archive",
+   "download": "added/internet/web-browsers/WebJump/webjump.zip",
+   "added": true
+  },
+  {
+   "file": "webjump.zip/webjump/WebJump.pkg",
+   "size": 6812,
+   "role": "package",
+   "download": "unpacked/a897525ec5ef/WebJump.pkg",
+   "added": true
+  },
+  {
+   "file": "webjump.zip/webjump/WebJump Docs",
+   "size": 1809,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

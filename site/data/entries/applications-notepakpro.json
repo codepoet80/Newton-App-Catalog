@@ -1,0 +1,65 @@
+{
+ "id": "applications-notepakpro",
+ "docs": [
+  {
+   "file": "notepak.zip/notepak/Read Me",
+   "kind": "text",
+   "text": "NotePak Pro\n© 1997, Atomic Software.  All rights reserved.\n\nNotePak Pro is a great To Do and List manager for the Newton.  We strongly suggest you take a moment to read the manual, which is included as an Adobe Acrobat file.  You can download a free version of Acrobat Reader from all the on-line services.\n\nNotePak Pro only works with the Newton OS 2.0. If you would like to use NotePak with an older Newton running OS 1.3, you must use NotePak 2.02, not NotePak Pro.  Check out our web site or CompuServe for NotePak.\n\nNotePak Pro is $49.  Upgrades from NotePak for registered users is $15.\n\nAtomic Software\nhttp://pobox.com/~atomic.software/\nCompuServe: GO ATOMIC, section 7\n\nSend e-mail to:\natomic.software@pobox.com\nCompuServe: 74774,1415",
+   "chars": 743
+  },
+  {
+   "file": "notepak.zip/notepak/History.txt",
+   "kind": "text",
+   "text": "This is beta software.  Use at your own risk (which you do will all software anyway!)\n\nUnder OS 2.0:\n-ink needs be supported in the overviews, printing, and exports\n-results from find may not be able to be filed if not in the current list.\n-find contact may not work right now.  This is an Apple bug.\n\nNotePak Pro Change History:\n\n1.01\n>\tRemoved code to allow for evaluation use.\n\n1.0\n>\tRelease version.\n\n1.0b25\n>\tPrinting (non-ink) should work now.\n\n1.0b24\n>\tFixed problem when deleting completed items.\n>\tPrinting Prefs should allow selections.\n>\tDelete List(s) should allow selections.\n>\tTransfer Filter Result should work again.\n\n1.0b23\n>\tUpdated all the \"Confirm()\" code to AsyncConfirm or ModalConfirm.\n>\tOverview should redraw after a category/subcat is changed.\n>\tupdated all dopopup() to popupmenu()\n>\tAdded Casual font to default font styles.\n>\tThe insert tab item in the special popup work again.\n>\tInk is supported in the entryview, although it doesn't always translate properly!\n>\tConvert all the data storage commands to the 2.0 specifications.\n>\tFind should work better.\n>\tconverted undo actions to OS 2.0 standards.\n>\tExport to notepad uses MakeTextNote() function.\n\n1.0b22\n>\trewrote a lot of code to update the way folders are handled in OS 2.0.\n\n1.0b21\n>\tThe date picker has been updated to let you tap the month to quickly change the month.\n>\tThe date/time picker now uses the digital clock rather than an analog clock.  Boy, aren't we modern now!\n>\tThe  Contact field pickers should work again.\n>\tMoved the perm. names dft of the Contact popup in the enter view.\n>\tAdded \"Other Names\" option to the contact popup.\n>\tFolders, when used in a filter, should work right.\n>\tGrip of death fixed.\n\n\n1.0b20\n>Fixed alot of problem from b19:\n\t1) can't highlight things in Overview - fixed\n\t2) can't transfer items - fixed\n\t3) can't delete items - fixed\n\t4) changing dates in detail view doesn't work - but it does in overview - fixed\n\t5) scrolling works, but generates an error dialog - fixed\n\n1.0b19\n>\tFixed a problem I created in b18!  The List popup should not change NotePak Pro to the selected list.\n\n1.0b18\n>\tNP button in Notes should work with OS 2.0.\n\n1.0b17\n>\tPrefs should open correctly now.\n>\tRemoved link for built-in to do for users of OS 2.0.\n>\tLast version that will work with 1.3 OS.\n\n\n1.0b16\n\n>\tFixed Permanent Contact Picker.\n>\tdown scroll indicator arrow shows up again (actually, this shoul be a problem on all 110 and 120 Newts, I just noticed it 'cus I just got a 120).\n>\tFix bug in assist when NotePak was not open\n>\tRemoved built-in to do from gloabal find.  This was causing a problem with the 2.0 OS.\n>\tDelete list should work OK in 2.0.\n\n1.0b15\n\n>\tAssistant should now open NPP to Entry View, even when NPP is hidden.  Dates should be handled properly when assistant is used.\n\n1.0b14\n\n> \tFixed a problem that may cause errors when switching lists.\n\n1.0b13\n\n>\tShould change from Entry View to List View faster.\n>\tThe Overview may draw a bit faster.\n>\tWhen only the case of a letter is changed in the entry view's description, the item is saved.\n>\tI added a \"Conserve Memory\" preference.  This preference, when on, causes NotePak to act in the same manner it used to.  When off, NotePak uses a ton of memory, but runs much faster.\n\n1.0b12\n\n>\tFixed an error when the New button was used in the Built-in to do list.\n\n1.0b11\n\n>\tFix a problem when creating new soups.\n>\tSome changes were made for OS 2.0 compatibility.\n>\tDelete Filter Results when in the Entry view and there is only one item in the current filter does not cause an error now.\n\n1.0b10\n\n>\tFind (the NEwton's Find) should list entries in all NotePak soups.\n>\tFilter tab should work properly again.\n>\tFilters should load properly when changing lists.\n\n1.0b9\n\n>\tNotePak Pro will not fail to installed if never installed before.\n>\tWhen date completed is changed by altering the done box in the list view and one of the extended view's hot areas is Date Done, the date is updated in the screen.\n>\tNotePak can now access the Built-In To Do list.\n\n1.0b8\n\n>\tCategories should show up properly in the NCK.\n>\tIf you edit a Folder with the standard Newton folder editor, the folder labels in NotePak soups will be updated correctly.  NOTE: if you have changed any folder since you installed NotePak Pro, you may need to change the folder names back and then change them to the new value in order to update your NotePak soups.  Only do this if you notice that the folder names are wrong in NotePak Pro.\n\n\n1.0b7\n\n>\tChanged the name to NotePak Pro.\n>\tShow all should redraw a little faster.\n>\tNew button does not redraw the overview when pressed.\n>\tIf in the entryview and you change a filter and the current item is part of the new set, the overview is not drawn (you stay in the entryview).\n>\tWhen category editor is used from entry view, item's data is saved properly.\n>\tThe Newton's FIND function now works again, but only on the current list.\n>\tAdded some code to help in restarting NotePak is it crashes when opening.  If it crashes, try it again and see if it opens.\n\n3.0b6\n\n>\tContact button works when there is no text in the contact field.\n>\tList of previous contacts increased to 15.\n>\tPermanent button names does not contain \"Add:' if the name field is empty or remove it the name in the contact field is not in the list.\n>\tThe Permanent names button remove option now works.\n>\tProblem switch between list should now be solved.  If you still get out of memory errors, please let me know.\n\n3.0b5\n\n>\tItem is saved when user is in entry view and user taps the close button.\n>\tError when alarm is entered has been fixed.\n>\tNamed Filters should execute properly now.\n>\tAdded permanent contact list to entry view (it's the second diamond in the contract field.\n>\tFilter definition screen is closed after a filter is saved.\n>\tFixed a problem where the New button was causing too many screen refreshes.\n>\tAdded estimated duration field (in entry view, extended view, printing, and NCK).\n>\tYou can now search in the Done field in the NCK.\n\n3.0b4\n\n>\tError on startup if you had exited NP with an item selected fixed.\n>\tList button will not set itself to New or delete.\n>\tList popup button refreshes right when new list is added\n>\tmany little cosmetic fixes.\n\n\n3.0b3\n\n>\tAdd Transfer to other list options in Action button.  A cool thing to do is to archive your entries to an Archive soup, which will speed up your main soups.  To do this, create a list called \"Archive\" (or whatever you want) and use the \"Transfer Completed Items to List...\" option in the action button.\n>\tMove All to/from card in action button now moves only the filter results, not the entire list.\n>\tMove to/from card should work again.\n>\tMove the About and prefs items to a new popup button in the upper right corner (the \"i\" button).\n>\tGraffiti will now open when the keyboard button is pressed.\n>\tAdded delete List dialog with warning and note to use RemoveIt! on other cards that might contain the list.\n>\tSort by Date Due check mark shows.\n>\tFixed Edit category dialog.  You should be able to do find and replace on categories.\n>\tAdd a slew of stuff concerning Lists (options dialog, delete dialog, new dialog, API to open items (used in alarm screen)\n\n3.0b2\n\n>\tNew item from NP button in Notes when no text is selected fixed.\n>\tShow All from NP button in Notes is fixed.\n>\tInternal references to soups have been made uniform to allow for the use of multiple soups.\n>\tList popup button added to upper right of screen.  This button will let the user change the active soup in use by NotePak.  Many more fetures related to this to follow.\n\n\n3.0b1\n\n>\tThe Close Box in the entry view can now be set (via a preference) to return to the overview.\n>\tLast five contacts picked from lsit are stored in pick list for entry view.\n>\tnamed fitlers can now be run from the NP button in Notes.\n>\tIf Graffiti is installed, the keyboard button will open it.\n>\tList view redraws itself as the newton finds items.\n>\tAdded ListView type to named filters.  Also, you can set the fields for the extended view to change with each filter!\n>\tCheck mark next to the active Named Filter should be set correctly now.\n>\tNP button in Notes is now a pop.  When you select text in the NotePak and select New Item from this popup, the selected text is placed in the new note!\n>\tFolders can be changed in Extended View by tapping on the folder label.\n>\tContacts can be called, faxed, mailed, or shown from the Extended View by tapping on the contact.\n>\tItem's text is now scrollable!\n>\tBug removed in checklist view when completed check box was pressed and auto-resort was on.\n>\tAdded a few more options to the Special popup in the entry view.\n>\tAdded Extended View Options to Show",
+   "chars": 8707
+  },
+  {
+   "file": "notepak.zip/notepak/manual.pdf",
+   "kind": "pdf",
+   "text": "",
+   "download": "unpacked/37cc4256a03d/manual.pdf",
+   "chars": 48711,
+   "preview": "Intelligent To Do & List Management\nfor the Newton™ MessagePad™\n\nNotePak Pro™\nUser’s Guide\n\nAtomic Software™\n\n\n© 1994-1997, Atomic Software. All rights reserved.\nNo part of this publication or the software described in it may be reproduced, stored in a retrieval system, or\ntransmitted, in any form or by any means, mechanical, electronic, photocopying, recording, or otherwise, without prior\nwritten permission of Atomic Software, except in the normal use of the software or to make a backup copy of the\nsoftware. The same proprietary and copyright notices must be affixed to any permitted copies as"
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "notepak.zip",
+   "size": 126830,
+   "role": "archive",
+   "download": "added/applications/NotePakPro/notepak.zip",
+   "added": true
+  },
+  {
+   "file": "notepak.zip/notepak/Read Me",
+   "size": 760,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "notepak.zip/notepak/NotePak.pkg",
+   "size": 208720,
+   "role": "package",
+   "download": "unpacked/1edd8095280a/NotePak.pkg",
+   "added": true
+  },
+  {
+   "file": "notepak.zip/notepak/manual.pdf",
+   "size": 147065,
+   "download": "unpacked/37cc4256a03d/manual.pdf",
+   "role": "document",
+   "kind": "pdf",
+   "added": true
+  },
+  {
+   "file": "notepak.zip/notepak/History.txt",
+   "size": 8904,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

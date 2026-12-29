@@ -1,6 +1,13 @@
 {
  "id": "games-hangman-wsu",
- "docs": [],
+ "docs": [
+  {
+   "file": "With dictionaries/hangman.zip/hangman/0-README.TXT",
+   "kind": "text",
+   "text": "Hang Man for Newton\n\nhangMan software (hM) is a free word guessing game. Using hM sharpens your word and spelling skills. hM comes with dictionaries or you can use your own.\n\nVersion 2.1 adds the following new features:\n\n- Guess phrases.\n- Multiple dictionaries.\n- Randomly select dictionary and word to guess.\n- Accepts auxiliary buttons (Newton 2.0 only).\n\n\nhangMan 2.1 accepts new dictionaries in two forms. The first form is precompiled as Newton packages. This distribution includes 10 such precompiled dictionaries in the folder DICTNARY, and they may be installed using Newton Package Installer or comparable utility.\n\nBIBLE.PKG is books and people of the Bible.\nCARS.PKG is modern cars.\nCOUNTRY.PKG is countries of the modern world.\nFOODS.PKG is gourmet dishes.\nGAMES.PKG is computer games.\nINDY.PKG is Indy cars and their drivers.\nLEGENDS.PKG is famous sports figures.\nMOVIES.PKG is popular movies.\nTOP20CMP.PKG is top 20 people, hardware, and software in computing.\nUSNATMON.PKG is US National Monuments.\n\nhangMan 2.1 also accepts text dictionaries using the free hangMan Transfer Utility (HMX). HMX allows you to transfer hangMan text dictionaries back and forth between Newton and a desktop computer via a serial connection and a standard terminal emulator. For more information about HMX, please see the hangMan World-Wide Web page below.\n\n\nIn this distribution:\n\nHMAN21E.PKG is hangMan (21K).\nDICTNARY is the folder of sample dictionaries.\n\nhttp://www.eecs.wsu.edu/~schlimme/newton/index.shtml\n\nMany thanks to the Newton AI group at Washington State University.\n\n9 February 1996\n\n©1995-96 Jeffrey C. Schlimmer, Geoff Allen, Washington State University, newton@eecs.wsu.edu .",
+   "chars": 1688
+  }
+ ],
  "images": [],
  "files": [
   {
@@ -15,6 +22,97 @@
    "size": 28720,
    "role": "package",
    "download": "added/games/hangMan-WSU/hangXfer.pkg",
+   "added": true
+  },
+  {
+   "file": "With dictionaries/hangman.zip",
+   "size": 55261,
+   "role": "archive",
+   "download": "added/games/hangMan-WSU/With dictionaries/hangman.zip",
+   "added": true
+  },
+  {
+   "file": "With dictionaries/hangman.zip/hangman/0-README.TXT",
+   "size": 1729,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "With dictionaries/hangman.zip/hangman/HMAN21E.PKG",
+   "size": 42404,
+   "role": "package",
+   "download": "unpacked/7ef80b9a0c43/HMAN21E.PKG",
+   "added": true
+  },
+  {
+   "file": "With dictionaries/hangman.zip/hangman/DICTNARY/TOP20CMP.PKG",
+   "size": 11812,
+   "role": "package",
+   "download": "unpacked/45181ae06f57/TOP20CMP.PKG",
+   "added": true
+  },
+  {
+   "file": "With dictionaries/hangman.zip/hangman/DICTNARY/INDY.PKG",
+   "size": 6476,
+   "role": "package",
+   "download": "unpacked/1dc8443f1527/INDY.PKG",
+   "added": true
+  },
+  {
+   "file": "With dictionaries/hangman.zip/hangman/DICTNARY/BIBLE.PKG",
+   "size": 7212,
+   "role": "package",
+   "download": "unpacked/a62796bc863c/BIBLE.PKG",
+   "added": true
+  },
+  {
+   "file": "With dictionaries/hangman.zip/hangman/DICTNARY/LEGENDS.PKG",
+   "size": 8388,
+   "role": "package",
+   "download": "unpacked/06a426a9acad/LEGENDS.PKG",
+   "added": true
+  },
+  {
+   "file": "With dictionaries/hangman.zip/hangman/DICTNARY/CARS.PKG",
+   "size": 10516,
+   "role": "package",
+   "download": "unpacked/63a893dac240/CARS.PKG",
+   "added": true
+  },
+  {
+   "file": "With dictionaries/hangman.zip/hangman/DICTNARY/MOVIES.PKG",
+   "size": 8940,
+   "role": "package",
+   "download": "unpacked/e92e0d44ce27/MOVIES.PKG",
+   "added": true
+  },
+  {
+   "file": "With dictionaries/hangman.zip/hangman/DICTNARY/USNATMON.PKG",
+   "size": 9532,
+   "role": "package",
+   "download": "unpacked/c422406620bf/USNATMON.PKG",
+   "added": true
+  },
+  {
+   "file": "With dictionaries/hangman.zip/hangman/DICTNARY/COUNTRY.PKG",
+   "size": 11564,
+   "role": "package",
+   "download": "unpacked/010a611deb08/COUNTRY.PKG",
+   "added": true
+  },
+  {
+   "file": "With dictionaries/hangman.zip/hangman/DICTNARY/GAMES.PKG",
+   "size": 11164,
+   "role": "package",
+   "download": "unpacked/71fac61961c2/GAMES.PKG",
+   "added": true
+  },
+  {
+   "file": "With dictionaries/hangman.zip/hangman/DICTNARY/FOODS.PKG",
+   "size": 11212,
+   "role": "package",
+   "download": "unpacked/930db7e01be9/FOODS.PKG",
    "added": true
   }
  ],

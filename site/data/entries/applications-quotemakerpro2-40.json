@@ -1,0 +1,296 @@
+{
+ "id": "applications-quotemakerpro2-40",
+ "docs": [
+  {
+   "file": "quomaker.zip/quomaker/README.TXT",
+   "kind": "text",
+   "text": "Welcome to QuoteMaker Pro 2.4\nCopyright © 1997 By Steven Weintraut\nZacWare\nEMail: zacware@earthlink.net\nhttp://home.earthlink.net/~zacware/\n\nSpecial Introductory Price: $89.95!!!!!!\nPURCHASE THIS SOFTWARE ONLINE NOW!\nhttp://www.unboxed.com/\n\nPlease read the enclosed HTML format \"documentation\" files using your favorite web browser.\n\nWhat is QuoteMaker? If you have any interest in sales automation, then QuoteMaker deserves some serious attention. Version 2.X was inspired mainly by the fact that up until now, a newton was too much of an island. Shrink wrapped software, like older versions of QuoteMaker, were designed with a single user in mind. As such, using most newton software in a group environment was not really practical. Even for a single user, data transfer from another system was not very easy either. In addition to the many cool new single user features added to the QuoteMaker 2.X series, we've also added some very sophisticated group-oriented, and communciation-oriented features. Normally, these type of features were the type of thing you would only find in an expensive custom-written application. With 2.X we are trying to blur the line between shrink wrapped software and custom solutions. By combining the power of QuoteMaker, and third party software like Landware's XPORT and Claris' FileMaker Pro, you can now email price updates to an entire sales force, or have finished quotes automatically sent to the central office. Granted, 2.X is still in a beta mode, and some refinement needs to be done to the docs and the communications methods, but with a little sweat equity on the user's part, the capabilities of a very powerful sales automation solution can be had for quotemaker's small $89.95 per user price tag!\n\nVersion History:\n\n2.4 - Put finishing touches on email based transmission of quotes and reception of updated price information. Added new preference as to whether data transmitted by quotemaker is sent as a file attachment or as body text (file attachments are more reliable, if you insist on using body text make sure your EnRoute mail settings are set to send body text in MIME format rather than 7 bit ASCII). Also made cosmetic changes to Product Search Screen to make better use of screen image area in landscape mode on 2000 or on older Newton's or eMates.\n\n2.1b2 - (addendum) - Right after I posted 2.1b, I realized that I forget to make some changes to the readme file you are now reading. EVERYTHING ELSE IS THE SAME.\n\n2.1b - Preview Release. Users of 2.0b need to note that the filemaker price manager template has changed in the format in which it creates files for importing into the newton so you MUST use this new filemaker template with 2.1 in order to successfully import data!!!!!\n\n2.0b - Preview Release - TONS and TONS of new features over 1.51. Read below for more details, or refer to the documentation in HTML format included with this archive.\n\n1.51 is the current shipping version. 2.1 is being released as a beta release. The price of the software for new users will increase from $59.95 to $89.95. Upgrades are free for all registered users.\n\n2.1b is a MAJOR Release. Lots and lots of new features. Every effort has been made to ensure the integrity of the software but it is possible we may have missed something. So be careful!!!!! This is a BETA release, so there may also be lots and lots of bugs! PLEASE, PLEASE, if you are a current QuoteMaker user, and you decide to try out this beta software, back up your newton immediately using the Newton Connection Utilities. You might also want to print out any important quotes, and/or backup your newton to a storage card as well. IF YOU ARE USING THE CURRENT VERSION OF QUOTEMAKER AS A CRITICAL PART OF YOUR BUSINESS, YOU SHOULD NOT BE BETA TESTING THIS SOFTWARE! Note: Tech Support is available via email only!\n\nThings to notice that are new/improved, and/or things to look out for.\n* New Full Screen support for Newton 2000\n* Support for Voice Recording on the Newton 2000\n* Automatic EMailing of finished quotes\n* Cool new way to import Data using FileMaker Pro via EMAil\n* Lots of New Preferences\n* Automatic Updating of Price Files\n* Filing Support for Price Files to move them between internal and external storage.\n* Check Calculations of Margins/Totals/Subtotals/Profits for Accuracy\n* Lots and lots of other new features and enhancements\n* I only have a Newton 2000, so please let me know if any weird problems occur on older Newtons\n\nList of Files Included with this ReadMe file.....\n================================================\nsprdsht.cwk - ClarisWorks Spreadsheet Template\nREADME.TXT - What you are reading right now\nSampData.pkg - Sample data file\nQMPro20b.pkg - The actual QuoteMaker Software\narchiver.fm - FileMaker Database Used to Archive QuoteMaker Data\npricemgr.fm - FileMaker Database for Managing Price Files using a Mac or PC\nHTMLDOCS - Preliminary Documentation Folder. Open \"toc.html\" with your web browser\n\nNotes:\nWhen using the FileMaker Template for managing Price Files, the file that it creates can be imported into the Newton using version 2.0 of the XPORT utility by landware. You must have XPORT version 2.0 or else this feature will not work. If you have XPORT 2.0, you can also email the datafile to your newton and it will be automatically imported. The import data must be the body text of the email, and not an attachment to the email. VERY IMPORTANT. For QuoteMaker to automatically process the email, the subject of the email MUST BE \"!@#$QMPRO\" (without the quotes of course)\n\nIf you go into the \"Storage Folder\" of the Newton's Extras Drawer after running QuoteMaker Pro 2.1b and click on one of the price files you have created, you can now move all entires to and from the internal and external stores. Also note that you should use QuoteMaker's soup editor to delete price files rather than scrubbing them out in the extras drawer or else the icon for the price file will remain even though the data will be erased.....\n\n========================================================================\nWordy and Techy Discussion of QuoteMaker's \"evolving\" communications issues\n========================================================================\nThe 2.X series of QuoteMaker has the powerful ability to automatically receive price updates or send finished quotes via email or via a direct network connection. It does this by leverging the power of three other software packages:\n* EnRoute: The built-in email client for the MP2000\n* FileMaker Pro: An excellent, inexpensive, and powerful cross platform relational database program for Mac and Windows systems\n* XPORT: The ultimate desktop connectivity software for the Newton. Published by LandWare (www.landware.com). This last item causes some people concern. Sometimes I am asked \"How come I didn't write my own connectivity utility\". The simple reason is that such a task is a lot of work, and doing so would just be trying to reinvent the functionality of an already existing program. Imagine if every developer wrote their own connectivity software. The user could wind up with a dozen different programs on their hard drive that essentially do the same thing. Instead, it's better to embrace a quality program such as XPORT, and hopefully encourage other developers to do the same. It's a great product, and I highly doubt I could ever match it's stability and ease of use. Plus, if I did manage to write my own, I would have to charge more for my software. So why not just charge less for my software and let users buy XPORT, which they can use for tons of other tasks as well!\n\nThe other issue about connectivity is that in 2.1b, it works, but it is not anywhere near as elegant I would like it. (that will change). The problem is that after repeated tries, I have not been able to get ANY developer support from the people who make the newton's built-in email client. This has been a very very aggravating issue for me, and has delayed this release of quotemaker for some time. I am now simply making do with what info I do have available. Perhaps there is a reason they have not responded, but if there is I would like to know! Note. The EnRoute developer is a third party company, so it's NOT Apple's (Newton Inc's) fault. So don't blame Apple. Nevertheless, I had to make some last minute changes to how I did things with email communication. Originally, I wanted to send data back and forth as file attachments. This would ensure the data would stay intact. For the time being, until I can get some tech support on the nature of the built-in newton email software, I am sending the data as the body text of the email message. This creates some potential problems. I've \"worked around\" some of these, but it is not elegant, and I like things being elegant. The good news is that there are several companies working on much better replacements for the newton's built-in email client, and they have all been very helpful. As soon as their products are released I may adopt one or all of their protocols for sending data. In the mean time, you CAN do it, just look out for some of the following issues.....\n\nIronically, QuoteMaker only supports EnRoute at the moment (I'm waiting for the others to ship). So we just have to make do with what we have available right now. If anyone knows how to get someone at EnRoute to respond, please let me know!!!!!!\n\nSending data.......\nFileMaker has these things called repeating fields. The control code used in formatting repeating fields sometimes gets nuked by some internet mail software. One (only one) of the formats available for sending data in quotemaker uses this control code, so you may have a problem if you use this particular format and your email software doesn't like the control codes in the body text of the message. The only way to find out is to try! The format in question is the FileMaker Archiver format, which creates data suitable for import by the FileMaker Archiver Template included with QuoteMaker. Data in this format has a \"start here\" and \"end here\" marker in it so you can copy and paste the important data out of your email software and into a plain text file suitable for import by filemaker. An AppleScript could easily look for these tags and extract the info automatically on the desktop end.\n\nLine lengths can also mess up data in the body text of a message. To make sure they don't, set your \"Text Encoding\" preferences in EnRoute to always use MIME format.\n\nIf you want to send a price file to a newton or group of newton's via email, the subject of the message must be \"!@#$QMPRO\" for the newton to automatically process the file.\n\nIf you want to enable the newton to automatically send and receive, you must also setup a automated connection schedule using the EnRoute email preferences screen.\n\nReceiving data....\nThings got messy here. FileMaker likes to create files which are tab delimited between fields, and return delimited between records. The problem is once again that certain email packages limit line lengths to a certain number of characters, and insert carriage returns into the message to handle lines that are too long. To work around this, I had to add an additional ASCII 14 to the end of every line, so QuoteMaker would know where the real end of the record was. If I could send the data as an email attachment, this would not be an issue. In any case, IT WORKS. Just make sure you only put the contents of the file created by the FileMaker Price Manager Template in the body of the message, nothing else! Try it, it's really kind of cool. NOTE: Some email clients don't like the ascii 14 control character, so the text may look weird on screen, but should transmit OK.........\n\n========================================================================\nOLD RELEASE NOTES........\n========================================================================\nNOTE: BOTH 1.40 and 1.51 added MAJOR features. Please check the list of changes for both to see lots of cool new stuff!!!!!!\n\nVersion 1.51 - Changes since 1.41\nNOTE: See v1.40 changes for many new features too!!!!\na) New preference allows hiding of line item prices in Line Item Overview\nb) New preference allows default new item margin to be \"LIST\" instead of none\nc) Enhanced all print formats to wrap long descriptions onto multiple lines\nd) Added ability to attach notes to individual products\ne) Filemaker template updated to support new downloadable fields\nf) When you create a new item, it now becomes the current found item in the search list so you can verify it's data more easily\ng) Lots of other things!!!!\n\nVersion 1.42 - Changes since 1.41\na) Fixed cosmetic bug in Product Search Screen\nb) Reduced residual heap consumption (actually done in 1.41)\n\nVersion 1.41 - Changes since 1.40\na) Fixed bugs discovered during testing of 1.40 related to individual sell prices\n\nVersion 1.40 - Changes since 1.06\na) New - Protected Mode Option: In the preferences of QuoteMaker you can now select Normal or Protected Mode. In protected mode, the cost is no longer displayed in the product search view, and most editing dialogs are disabled. The purpose of this mode is to allow users to work on quotes interactively with their clients, with reduced concern for profit disclosure\nb) Summary Bar: At the bottom of the line items screen is a summary bar. If shipping or taxes apply to the quote this bar will contain modified grand total information. Otherwise, the bar remains blank\nc) Enhanced Print Formats: Previous print formats only allowed a single line for each item. Now, all prints formats are now designed to attempt to expand the height of a line item in order to fit as much as the description as possible.\nd) A bug was fixed where deleting the last item in a quote generated an error\ne) The Product Search screen now displays selling price along with cost and retail\nf) The filemaker template and X-PORT import filter have been modified to support the importing of a margin and/or selling price. The selling price is listed last in the record export order so that a imported sell price always overrides a margin during data import. This way, a price such as 19.95 can be accurately imported into the newton rather than having a computed margin generate a rounding error and make the sell price, say $19.96\ng) New fields for firstname, lastname etc have been added to the account info screen.\nh) A new button \"Add to Names\" has been added to the account info view which will create a NEW name card based on the information entered into the current Quote.\n\nVersion 1.06 - Changes since 1.05:\na) Fixed a bug which caused the distributor and manufacturer part #'s not to be saved properly\nb) Fixed another cosmetic bug that displayed the distributor field next to the manufacturer \"label\" and vice versa\n\nVersion 1.05 - Changes since 1.02:\na) Another bug fix!!!! v1.02 allowed you to save sell/price and margin to an individual product, but another bug prevented that data from being carried over into a quote. This problem should be solved with this version....\nb) COOL NEW FEATURE!!!!!! If you add a \"!*!b\" or a \"!*!i\" at the front of a description of a product, it will appear BOLD or ITALIC in the \"Product Search\" screen listing. You can also use this to place \"dummy\" entries in a price file to act as \"headers\" for groups of products or to add a note item below a group of products.....\n\nVersion 1.02 - Changes since v1.01:\na) items now properly save individual margin and sell price to price list\nb) fixed a bug which would display the wrong info for the currently selected item\nc) fixed a bug which would not properly update category margins\n\nVersion 1.01 - Changes since v1.0:\na) made minor changes to this readme file\nb) fixed a bug where you could not change the title of a quote\n\nVersion 1.0 - First public release\n\nYou can purchase this software online using the Software UnBoxed website..... http://www.unboxed.com/\n\nOnce you purchase the software, please email me your user name as it appears in the Owner Info of your newton device. I will email you a registration code as soon as I receive payment confirmation from the Software Unboxed distribution center.\n\nNOTE: This software is FULLY FUNCTIONAL except that it will expire 45 days after installation or 90 launches of the program, whichever comes first. I made the trial period extra long so there is plenty of time for you to get your registration code before the software expires.\n\nOK...Let's go!!!!!\n\nQuoteMaker has been designed from the ground up to be a valuable tool for anyone who regularly needs to generate sales quotes and proposals. It has also been designed to let the newton do as much of the work as possible. There are a lot of features to the software, and there are a lot more we plan to add (we would have added them all but we had to release a version at some point!)\n\nSince most people don't read manuals, we're not going to bore you with a lot of details. But it is very helpful to read this small document as otherwise you will not easily notice some of the programs many features....\n\nPlease report any bugs or comments to stevenw9@aol.com\n\nAt the very least, *PLEASE* review the following items!!!!!\n\nNOTE: The sampdata.pkg contains some sample data for trying out QuoteMaker quickly. It is a read-only file and the data is randomly generated so it in no way represents real prices or model numbers for any products listed in the file.\n\n********** KEY POINTS ABOUT SOME OF THE ENTRY SCREENS **********\n\n¥ EMail, Faxing, and Printing.....QuoteMaker has 2 sophisticated email formats and 3 printing formats also usable for faxing. The email formats create mail messages that are padded with spaces for easy reading with any monospaced font. The printing formats contain two views suitable for client viewing and another for confidential pricing information.....(beaming is not yet supported)\n\n¥ Margin calculations.....If the margin field is empty for an item, it uses the margin from the category the item is assigned to. If the category margin is empty, it uses the master margin assigned to the quote....\n\n¥ POSTIVE margins add to the cost\n¥ NEGATIVE margins subtract from the retail.\n\n¥ The COST, MARGIN, and RETAIL fields are *hot*. This means that the minute you write something into one, the others are updated......If you try to enter a non-numeric value into one of these fields then QuoteMaker will post an error and then reset the value back to the original.....\n\n=======================================================================\nThe \"line item overview\" screen it loaded with clickable and dragable features.\n=======================================================================\n\n¥\tYou can move categories and line items to change their order of appearance in the proposal simply by dragging them wherever you want them to be\n\n¥ By clicking on a line item, a category (in the little \"square & dot\" icon), or the quote title to change the characteristics of that item\n\n¥ Categories can be \"collapsed\" for easier viewing of the entire proposal by clicking ANYWHERE OTHER THAN the \"square & dot\" icon\n\n¥ When editing the characteristics of an item, category, or quote, you can easily adjust the profit margin to change the selling price, or adjust the selling price and have the margin computed accordingly. Postive margins add to the cost, negative margins subtract from the retail.\n\n===============================================================\nThe \"product search\" screen also has a few notable features......\n===============================================================\n\n¥ Note the \"New item\" at the top-right of the screen. This is for adding a new item to the current price list\n\n¥ The bottom of the screen is where you type in a value to search for. Note two unique options: The \"Exact\" checkbox tells quotemaker to search for matches inside a word (like finding \"mac\" in supermac) Normally, quotemaker searches at the start of every word in the description, so this option can be very handy, especially when search for a string that may be part of a manufacturer's model #. The \"AUTO\" checkbox tells quotemaker to start searching every time you finish writing a word in the search string entry field. Normally you have to click the search button to start the query.\n\n¥ When you select an item from the list of products, a detailed description of the product appears in the center area of the screen. You can use the \"Add to Quote\" button to assign this item to a category in the quote. If you click anywhere else in this area you will enter the ***\"quick edit mode\"***. This area is designed to allow you to do a quick selling price/margin calculation for over the phone quotes, or to make changes to existing items in the price list, or to modify the item in some way before adding it to the quote. In this screen, you can either hit the close box to exit, use the \"Add to Quote\" button to add this item to the quote, or use the \"Update Price List\" button to save the changes you've made to the product database.\n\nAbout the Spreadsheet....\n\nSeveral things to note about the included ClarisWorks spreadsheets are as follows....\n¥ Data that you xport from the newton should be copied to the clipboard of your Mac or PC and then pasted into the upper-left most clear-white cell in the spreadsheet\n\n¥ The first column in the spreadsheet is for category names. By typing a category name into the first column (all over cells on the same row should be blank) the spreadsheet will generate automatic subtototals at the end of every category....\n\n¥ Since the software automatically generates subtotals at the bottom of each category, ALWAYS leave a blank row between categories so their is an empty row for the spreadsheet to put the subtotal (if you don't, things will get really messed up)\n\n¥ The M/A column is for \"Margin Adjust\"....Positive numbers entered here add to the cost, negative number subtract from the retail. Entering \"LIST\" carries over the retail price. If no value is entered, the default margin entered at the top of the spreadsheet is used.\n\n¥ At the far far right of the spreadsheet is a calculated area that is formatted for printing on a 8.5 x 11 piece of paper for customer approval. Select the appropriate range of cells and use the \"Set Print Area\" to choose the data you want to print. Here is where you will see the subtotals and see why you need to enter category names and leave spaces between categories!!!!!\n\n¥ In the spreadsheet, limitations of the spreadsheet mean that data entered into the M/A column must be in the decimal form (i.e. 20 percent is entered as 0.20) NOTE....this is not the same the newton, which allows you to enter 20 percent as 20.....",
+   "chars": 22701
+  },
+  {
+   "file": "quomaker.zip/quomaker/HTMLDOCS/toc.html",
+   "kind": "html",
+   "text": "Imagine the night. Your Sales Force is sound asleep after a long day of work. While they rest, all of the orders they have taken for the day are automatically being sent to your central office. At the same time, new pricing updates are being automatically loaded into a handheld computer that fits in the palm of their hand. The device we are talking about is a Newton MessagePad 2000. The software that makes it all happen is....\n\n\nQuoteMaker Pro 2.0\n\n\nPreliminary Documentation\nVery Preliminary.... :-)\n\n\n\t•\tAutomated Desktop Integration\n\t•\tNewton Screens\n\t•\tMargin Processor\n\t•\tPreferences\n\t•\tData Formats\n\t•\tMiscellaneous\n\n\nBack to ZacWare Home Page",
+   "chars": 653
+  },
+  {
+   "file": "quomaker.zip/quomaker/HTMLDOCS/Chapters/DataFormats.html",
+   "kind": "html",
+   "text": "QuoteMaker Pro\n\n\nData Formats\n\n\n \n\nAbout QuoteMaker's Print, Fax, EMail and Xport Formats\n\nOn the Newton, any time you send or receive data to and from your Newton to any other device it is known as routing. With QuoteMaker, there are many ways to format your data depending on the type of routing you are doing. Some of the common formats are as follows.....\n\nFormats for Routing via Print or Fax\n\t•\tStandard format is suitable for printing out quote information to share with a customer. It print out detailed information about each item in the quote.\n\t•\tSummary format only prints detailed information about each category, but only lists the description and quantity of each item instead of their individual costs. Using this format, the customer can see a total value for say \"Workstations\", and see what is contained in the category called \"Workstations\", but will not see the individual price of each item.\n\t•\tConfidentail Format prints out in \"landscape\" mode on a printer and displays detailed information about the quote which you would probaly not want your client seeing. Data includes costs and manufacturer names and part #'s\nFormats for EMail, Xport and Auto-Delivery Functions\n\t•\tStandard and Summary formats for these routing types are similar to there Print and Fax counterparts excepts the data is formatted as a simple ASCII file which is padded with spaces to align columns of data. As such, these formats should be viewed using a monospaced font such as Monaco, Terminal, or Courier\n\t•\tQuoteMaker Native Newton Data: Is used for Beaming or EMailing actual QuoteMaker quotes to another Newton device. All information and formating is retained, and the information can be edited on the remote newton just as if it were created locally\n\t•\tFileMaker Archiver Format: Is used for creating a data file which can be imported into the FileMaker Data Archiving Template included with QuoteMaker. Using this format, you can use the Auto-Delivery feature of QuoteMaker to automatically send your quotes in for incorporation into a traditional desktop database environment\n\t•\tSpreadsheet Format. Included with QuoteMaker is a ClarisWorks Template which can work with data sent to the desktop machine using this format\n\nBack to Table of Contents",
+   "chars": 2253
+  },
+  {
+   "file": "quomaker.zip/quomaker/HTMLDOCS/Chapters/desktop_integration.html",
+   "kind": "html",
+   "text": "QuoteMaker Pro\n\n\nAutomated Data Management\nand Data Archiving\n\nThe QuoteMaker Price Manager Template for FileMaker Pro allows someone to create and manage multiple price files for use with a group of Newton devices. The really cool part is that data from the Price Manager Template can be exported into a specially formatted file that can then be emailed to an entire group of newtons. Using the Newton 2000's built-in email client, these newtons will then automaticaly import this information while the user sleeps. The result is that every morning your sales force has the most up to date price information available to them. The exported price file can be formatted to replace an entire data file on the newton or just add new items to an existing file.\nAdditionally, QuoteMaker also includes a template for Archiving Quotes back onto a desktop system. And just as easily as QuoteMaker can automatically receive price updates via email, it can also automatically transmit finished quotes via email which can then be imported into the FileMaker Archiving Template\nBelow are several screenshots from the Price Manager Template AND the Quote Archiving Templates......\n\nFigure 1\nIndividual Item View from the Price Manager Template\n(included with QuoteMaker)\n\n\nFigure 2\nOverview Screen from QuoteMaker Price Manager Template for FileMaker\n\n\nNote: Clicking on any column header sorts the data by that field\n\n\nFigure 3\nExport Screen View from QuoteMaker Price Manager Template\n\n\nHere you can define unique names for each of your price files, assign a security code which must match the security code on each Newton in order for the price file to be allowed to be imported into the Newton, and you can also control whether price updates replace existing data or add to them.\n\n\nFigure 4\nQuoteMaker Data Archiving Template for FileMaker\n\n\nYou can set QuoteMaker to automatically submit finished Quotes to an email account of your choice. This data can then be easily imported into the included data archiving template in FileMaker\n\n\nBack to Table of Contents",
+   "chars": 2052
+  },
+  {
+   "file": "quomaker.zip/quomaker/HTMLDOCS/Chapters/Margins.html",
+   "kind": "html",
+   "text": "QuoteMaker Pro\n\n\nMargin Processing\n\n\n \n\nAbout QuoteMaker's Powerful Built-In Margin Processor\n\nEvery item, every category, and every quote in QuoteMaker can have a unique margin assigned to it. These magins work in a hierarchal fashion to give the user incredible power and flexibility in pricing quotes\n\nAn individual item can be assigned a specific margin. If an item have no margin, then the margin of the category it is assigned to in the quote is used instead to compute the item's sell price. If the category the item is assigned to has no margin assigned to it, then the sell price of the item is computed based on the margin defined for the quote which contains the item.\n\n\nBack to Table of Contents",
+   "chars": 707
+  },
+  {
+   "file": "quomaker.zip/quomaker/HTMLDOCS/Chapters/Miscellaneous.html",
+   "kind": "html",
+   "text": "QuoteMaker Pro\n\n\nMiscellaneous\n\n\n \n\nMiscellaneous Notes about QuoteMaker 2.0b\n\nQuoteMaker supports the ability to globally move the contents of QuoteMaker price files between your internal and external Newton data stores. To do this, go into the \"Storage\" folder of your extras drawer and locate one of your QuoteMaker price files. When you click on the price file icon you will see a small folder icon at the lower right of the window. Clicking on this will give you the option of moving all the price data for this price file to the internal store or on one of the external stores (memory cards). Also note that you should always use QuoteMaker's Soup Editor in the Product Search Screen do delete unwanted price file. If you delete the price file from the extras drawer manually, the data will be erased but the icon for the price file will remain.\n\n \n\nBack to Table of Contents",
+   "chars": 881
+  },
+  {
+   "file": "quomaker.zip/quomaker/HTMLDOCS/Chapters/NewtonViews.html",
+   "kind": "html",
+   "text": "QuoteMaker Pro\nOverview of Program Screens\n\n\nProduct Search Screen\nSearch Results(Top Pane)\nThis area displays an entire price file or a subset of the file based on a search string entered below. Note how some items are bold faced or italicized to act as \"headers\" and \"footers\" of info about a product or group of products. This formatted can be accomplish by simply appending a \"!*!b\" or a \"!*!i\" to the front of an item's description. The \"New Item\" button is an easy way to add an item to a price list or to a speific quote.\n\nDetail View (Middle Pane)\nDisplays detail about the current selected item. Clicking ANYWHERE in the detail view will bring up a editing screen where you can modify the data for this item, add notes about the item, or modify the item's information before including it in a quote. The \"Notes\" and \"Add to Quote\" buttons provide a shortcut to these commonly used features. The \"Add to Quote\" button also lets you enter the Category Editor, which lets you change, add or delete categories for this quote and their associated margins.\n\nQuery View (Bottom Pane)\nHere you can select a price file, or enter the price file editor to add, or delete price files. You can also specify a string to search for in the selected database.The \"Enable Auto Searching\" checkbox causes QuoteMaker to automatically start a new search everytime you enter a new search string (rather than having to manually hit the \"Search for Matches\" button. The \"Find macthes inside word\" option slows down the search engine but allows you to find matches within words rather than searching just by word beginnings.\n\n\nLine Item OverView Screen\n\n\nQuote Header Bar\nClicking on this bar brings up the Quote Editor View which allows you to change the name of the Quote, set the Master Default Margin for the Quote, and view the Total Cost, Sell Price, Retail and Actual Achieved Profit Margin for the Quote\n\nCategory Header Bar\nYou can Drag and Drop the category above or below another category header bar to change the order in which the categories appear in the quote. Clicking anywhere on this bar will collapse or expand the category to display all line items associated with it or just the category itself. Clicking on the \"Circle/Square\" icon in the Category Bar brings up the Category Editor, which allows you to change the name of the category, multply the number of units of the category, change the default margin for the category, delete all items in the category, reset any individual line item margins for items assigned to the category, or view the actual and achived margins for the category as well as the total cost, sell price, and list price for the items in the category.\n\nLine Items\nYou can drag and drop line items to move them from one category to another or to change their order of appearance in an individual category. By simply clicking on a line item, you will bring up the line item editor, which will allow you to edit the information associated with the line item, including sell price and margin, add notes about the line item, or delete the line item from the quote\nNote: At the bottom of the screen is a footer bar which will display subtotal information if their is either an assigned tax rate or shipping charge for the quote.\n\n\nClient Info Screen\nClient Voice Notes\nIf your Newton device is equipped with a microphone, you can use this feature to record contact information about your client on the fly and then transcribe it later into your newton!\n\n\"Add to Names\" Button\nOnce you've filled out all of the client info, clicking on this button will tell QuoteMaker to create an entry in your Newton's Names file with the data\n\n\nNotes and Miscellaneous Screen\n\n\nMore Voice Notes!!!!!\nJust like with the Client Info screen, the notes screen let's you record notes about the quote you are working on and transcibe the later at your leisure. Cool!\n\nQuote Number\nEvery Quote gets assigned a \"unique\" quote number. You can control the appearance of this quote number through the prefernces screen. (see related preferences info screen). A QuoteMaker quote number has 4 parts:\n\nPart 1: \"Employee Number\"\nPart 2: \"Sequence Number\"\nPart 3: \"Control Number\"\nPart 4: \"Entry Number\"\n\nPart 1 and Part 2 of the Quote ID can be arbitrarily set by the user. Part 1 is labeled as an employee number to distinguish you from another QuoteMaker user in the same company. Part 2 is a sequence number. This is used in case you were to lose your newton, get a new newton, or needed to erase your newton and start from scratch. In such cases, you would change the \"sequence number\" to ensure that quotes created by your new or replacement newton would have different \"quote numbers\" than the old one.\nPart 3 is a \"control number\". This number is reserved by QuoteMaker and can only be changed by the author\nPart 4 is an \"entry number\". Everytime you create a new quote in quotemaker, a counter is incremented and that number is used here. So the first quote you create would have 0 for this number, the second would have 1, etc. etc. If you erased your QuoteMaker data file or started with a new or replacement Newton, this number would start from 0 again (hence the need for the \"sequence\" number\n\nAuto Delivery Status\nQuoteMaker has the ability to automatically submit quotes via email to a email address of the user's choice in a user selected data format. Here the user can flag a quote as to either be automatically submitted, never submitted, or even flag it as already being sent. QuoteMaker will also automatically set any successfully transmitted items to being already sent on it's own if it is successful in posting the item to the Newton's OutBox.....\n\n\nBilling Info Screen\n\n\nThis screen appears to me to be extremely self explanatory so hope about we hop onto the next view......\n\n\nSignature Screen\n\n\nAlthough,the newton user's signature is automatically appened to the bottom of any printout. By having the client sign this screen, his/her signature will also be included at the bottom of the printout\n\n\nBack to Table of Contents",
+   "chars": 6045
+  },
+  {
+   "file": "quomaker.zip/quomaker/HTMLDOCS/Chapters/Preferences_Screen.html",
+   "kind": "html",
+   "text": "QuoteMaker Pro Preferences Overview\nMaster Default Margin\nIf an item, or an item's category, has no margin assigned to it, then the Master Default Margin is what is used to compute the item's sell price (See the Chapter on QuoteMaker's built-in Margin Processor for more info)\n\nCost Data Security Mode\nIn \"Normal\" mode QuoteMaker is fully functional. In \"Protected\" mode the user is unable to view or edit cost and margin information. This is useful for interactively working with a client. Do not, however, leave the client alone with your newton as they could easily defeat this feature.\n\nDisplay Line Item Prices\nTurning this option off only shows the totals for categories but not the prices for line items. This is also useful for working with clients\n\nDefault New Item Margin\nIf this is set to \"None\", than any new items added to a product database will be assigned an empty margin. This will mean that their sell price will be based on the category and/or master default margin that they are assigned to. By seting this to \"List\", then sell price of any new items added to a price database will be set to the list or retail price.\n\nSort Databases By\nIn the product search screen, the databases can be set to display in order of creation or alphabetically depending on this setting.\n\nAlways Add to Internal Store\nThis is a standard Newton feature that tells the Newton to only store Quotes that you create on the Newton's internal memory. It has no effect on the behavior of price databases, only the Quotes you create using QuoteMaker\n\nSecurity Code\nWhen using QuoteMaker's automated price updating feature via email, the security code prevents unauthorized users from trying to tamper with your data by sending unauthorized data. If the security code in the price file update does not match the one entered in your preferences, the price update will be rejected.\n\nAuto Delivery Status\nIf this is enabled, then every night at 1 AM in the morning QuoteMaker will take any Quotes flagged for auto-delivery and post them in the desired format for delivery by the Newton 2000's EnRoute EMAIL client. Currently, this is the only email client supported by QuoteMaker. By setting EnRoute to auto-connect to the internet sometime after 1 AM, you can achive automated submission of your quotes to wherever you like.\n\nDefault Quote Status\nThis item simply tells QuoteMaker whether to flag newly created Qutoes for Auto-Delivery\n\nAuto-Delivery EMail Address\nThe email address that QuoteMaker will use to send quotes flagged for auto-delivery.\n\nAuto-Delivery Maintenance\nThese buttons allow you to globally reset all quotes to a specific status\n\nAuto-Delivery Format\nIndicates the format of the data to be sent via auto-delivery\n\nEmployee and Sequence #\nBoth of these are used to generate unique ID nubmers for each quote (See Related Info)\n\nDefault Tax Rate\nThe title explains itself!\n\nDefault Categories/Margins\nYou can enter up to 10 predefined category names and their associated marings which will be attached to every new quote\n\n\nBack to Table of Contents",
+   "chars": 3056
+  }
+ ],
+ "images": [
+  {
+   "file": "quomaker.zip/quomaker/HTMLDOCS/Chapters/Images/margindiagram.gif",
+   "src": "media/76b33feb2052/margindiagram.gif"
+  },
+  {
+   "file": "quomaker.zip/quomaker/HTMLDOCS/Chapters/Images/lineitems.gif",
+   "src": "media/b8a3a117bc2d/lineitems.gif"
+  },
+  {
+   "file": "quomaker.zip/quomaker/HTMLDOCS/Chapters/Images/fmpmdetail.gif",
+   "src": "media/46c4590e12c2/fmpmdetail.gif"
+  },
+  {
+   "file": "quomaker.zip/quomaker/HTMLDOCS/Chapters/Images/fmpmoverview.gif",
+   "src": "media/4a3c22ba4645/fmpmoverview.gif"
+  },
+  {
+   "file": "quomaker.zip/quomaker/HTMLDOCS/Chapters/Images/client1.gif",
+   "src": "media/3e4464dff797/client1.gif"
+  },
+  {
+   "file": "quomaker.zip/quomaker/HTMLDOCS/Chapters/Images/billing.gif",
+   "src": "media/8b10391d1b4c/billing.gif"
+  },
+  {
+   "file": "quomaker.zip/quomaker/HTMLDOCS/Chapters/Images/preferences.gif",
+   "src": "media/a5f5c6b6f6d9/preferences.gif"
+  },
+  {
+   "file": "quomaker.zip/quomaker/HTMLDOCS/Chapters/Images/archiver_detail.gif",
+   "src": "media/bd2fe3336850/archiver_detail.gif"
+  },
+  {
+   "file": "quomaker.zip/quomaker/HTMLDOCS/Chapters/Images/signature.gif",
+   "src": "media/2cb84055bcc3/signature.gif"
+  },
+  {
+   "file": "quomaker.zip/quomaker/HTMLDOCS/Chapters/Images/productsearch.gif",
+   "src": "media/cbe6183e65d3/productsearch.gif"
+  },
+  {
+   "file": "quomaker.zip/quomaker/HTMLDOCS/Chapters/Images/blrule.gif",
+   "src": "media/cd6eb5ca4158/blrule.gif"
+  },
+  {
+   "file": "quomaker.zip/quomaker/HTMLDOCS/Chapters/Images/fmpmexport.gif",
+   "src": "media/52d5e2bcc1f0/fmpmexport.gif"
+  },
+  {
+   "file": "quomaker.zip/quomaker/HTMLDOCS/Chapters/Images/notes.gif",
+   "src": "media/4dc75714e718/notes.gif"
+  }
+ ],
+ "files": [
+  {
+   "file": "quomaker.zip",
+   "size": 343903,
+   "role": "archive",
+   "download": "added/applications/QuoteMakerPro2.40/quomaker.zip",
+   "added": true
+  },
+  {
+   "file": "quomaker.zip/quomaker/archiver.fp3",
+   "size": 130048,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "quomaker.zip/quomaker/sprdsht.cwk",
+   "size": 195450,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "quomaker.zip/quomaker/README.TXT",
+   "size": 22901,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "quomaker.zip/quomaker/SampData.pkg",
+   "size": 69012,
+   "role": "package",
+   "download": "unpacked/8de037e9ba03/SampData.pkg",
+   "added": true
+  },
+  {
+   "file": "quomaker.zip/quomaker/qmpro240.pkg",
+   "size": 297028,
+   "role": "package",
+   "download": "unpacked/c9f74bc156e1/qmpro240.pkg",
+   "added": true
+  },
+  {
+   "file": "quomaker.zip/quomaker/pricemgr.fp3",
+   "size": 100352,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "quomaker.zip/quomaker/HTMLDOCS/toc.html",
+   "size": 2511,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "quomaker.zip/quomaker/HTMLDOCS/Chapters/Miscellaneous.html",
+   "size": 1588,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "quomaker.zip/quomaker/HTMLDOCS/Chapters/DataFormats.html",
+   "size": 3449,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "quomaker.zip/quomaker/HTMLDOCS/Chapters/NewtonViews.html",
+   "size": 11819,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "quomaker.zip/quomaker/HTMLDOCS/Chapters/Margins.html",
+   "size": 1583,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "quomaker.zip/quomaker/HTMLDOCS/Chapters/Preferences_Screen.html",
+   "size": 5906,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "quomaker.zip/quomaker/HTMLDOCS/Chapters/desktop_integration.html",
+   "size": 3817,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "quomaker.zip/quomaker/HTMLDOCS/Chapters/Images/margindiagram.gif",
+   "size": 22795,
+   "role": "image",
+   "src": "media/76b33feb2052/margindiagram.gif",
+   "added": true
+  },
+  {
+   "file": "quomaker.zip/quomaker/HTMLDOCS/Chapters/Images/lineitems.gif",
+   "size": 5747,
+   "role": "image",
+   "src": "media/b8a3a117bc2d/lineitems.gif",
+   "added": true
+  },
+  {
+   "file": "quomaker.zip/quomaker/HTMLDOCS/Chapters/Images/fmpmdetail.gif",
+   "size": 11419,
+   "role": "image",
+   "src": "media/46c4590e12c2/fmpmdetail.gif",
+   "added": true
+  },
+  {
+   "file": "quomaker.zip/quomaker/HTMLDOCS/Chapters/Images/fmpmoverview.gif",
+   "size": 12315,
+   "role": "image",
+   "src": "media/4a3c22ba4645/fmpmoverview.gif",
+   "added": true
+  },
+  {
+   "file": "quomaker.zip/quomaker/HTMLDOCS/Chapters/Images/client1.gif",
+   "size": 5824,
+   "role": "image",
+   "src": "media/3e4464dff797/client1.gif",
+   "added": true
+  },
+  {
+   "file": "quomaker.zip/quomaker/HTMLDOCS/Chapters/Images/billing.gif",
+   "size": 4369,
+   "role": "image",
+   "src": "media/8b10391d1b4c/billing.gif",
+   "added": true
+  },
+  {
+   "file": "quomaker.zip/quomaker/HTMLDOCS/Chapters/Images/preferences.gif",
+   "size": 11505,
+   "role": "image",
+   "src": "media/a5f5c6b6f6d9/preferences.gif",
+   "added": true
+  },
+  {
+   "file": "quomaker.zip/quomaker/HTMLDOCS/Chapters/Images/archiver_detail.gif",
+   "size": 15780,
+   "role": "image",
+   "src": "media/bd2fe3336850/archiver_detail.gif",
+   "added": true
+  },
+  {
+   "file": "quomaker.zip/quomaker/HTMLDOCS/Chapters/Images/signature.gif",
+   "size": 4078,
+   "role": "image",
+   "src": "media/2cb84055bcc3/signature.gif",
+   "added": true
+  },
+  {
+   "file": "quomaker.zip/quomaker/HTMLDOCS/Chapters/Images/productsearch.gif",
+   "size": 8410,
+   "role": "image",
+   "src": "media/cbe6183e65d3/productsearch.gif",
+   "added": true
+  },
+  {
+   "file": "quomaker.zip/quomaker/HTMLDOCS/Chapters/Images/blrule.gif",
+   "size": 211,
+   "role": "image",
+   "src": "media/cd6eb5ca4158/blrule.gif",
+   "added": true
+  },
+  {
+   "file": "quomaker.zip/quomaker/HTMLDOCS/Chapters/Images/fmpmexport.gif",
+   "size": 10277,
+   "role": "image",
+   "src": "media/52d5e2bcc1f0/fmpmexport.gif",
+   "added": true
+  },
+  {
+   "file": "quomaker.zip/quomaker/HTMLDOCS/Chapters/Images/notes.gif",
+   "size": 4577,
+   "role": "image",
+   "src": "media/4dc75714e718/notes.gif",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

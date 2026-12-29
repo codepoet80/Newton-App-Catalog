@@ -1,6 +1,13 @@
 {
  "id": "internet-web-browsers-webextentions",
- "docs": [],
+ "docs": [
+  {
+   "file": "August 1996/webext.zip/webext/** Read Me First **",
+   "kind": "text",
+   "text": "Web Extensions\nfor Newton 2.0 & NetHopperª 2.0\n©Ê1996 by Ray Rischpater.  All Rights Reserved.\nversion 1.0, 960817\n\nWhat is it?\nWeb Extensions for Newton 2.0 use the NetHopper API (available from http://www.allpen.com/nethopper-api) to extend the functionality of your Newton in two useful ways.  Primarily, I wrote the package to give me quick access to AltaVista (http://www.altavista.com); with this package installed, in addition to finding materials on your Newton PDA with the Newton Find slip, you can also select a Web option, which performs an AltaVista search on the topic you've entered.  It'll also provide some quick-launch tools from the default caret menu, so you can easily select and browse a URL you've noted down (in the notepad or on someone's name card, for example),\n\nWeb Extensions requires a Newton 2.0 running NetHopper 2.0 or later.  It has been tested on an MP120 and an MP130.\n\nCool!  How do I use it?\nInstall the Web Extensions package on your Newton.\n\nTo find a topic with AltaVista:\n¥\tTouch Find\n¥\tEnter the topic into the Find Slip.\n¥\tTouch the radio button labeled \"Web (AltaVista)\"\nNetHopper will launch, connect to the internet, and request a list of URLs about the topic you've entered.\nTip:  Any of the advanced AltaVista characters (such as * or +) may also be entered in the Find slip.\n\nTo use the caret extensions:\nFirst, touch the caret in an editable field to bring up the caret's punctuation menu.  You'll see the additions from Web Extensions below the space icon.\n¥ Touch the small icon with a dot leading to the little caret to select the text from the last space to the caret and use it as a URL to be viewed with NetHopper.\n¥ Touch the small icon with the little caret leading to the dot and NetHopper's Go To Icon to select the text from the last space to the caret and use it as a URL to be viewed with NetHopper.\n¥ Touch the larger icon with the dot leading to a dot and NetHopper's Go To Icon to select the range around the caret between spaces and use it as a URL to be viewed with NetHopper.\nTip:  Add a \"Web\" field to the Name Cards stack to store your contact's URLs.  You can then use the default caret menu to easily reach their URLs when you need to.\n\nWait a minute!  I don't have NetHopper!\nI won't hold that against you.  You can get more information about NetHopper from AllPen Software, Inc. (http://www.allpen.com) or order a copy from Landware (http://www.landware.com).\n\nIn case you hadn't heard, NetHopper is one of the Web Browsers available for the Apple Newton, featuring full forms support, caching, and support for Newton 2.0 features such as the transports and rotate features.\n\nThis is cool!  What do I owe you?\nNothing.\n\nFolks are beginning to tell me pretty regularly I ought to charge for the stuff I write, but I'm pretty lazy about collecting, and anyway, this one was pretty easy.\n\nI'd like to ask you, though, if you've any suggestions, feel free to drop me email at dove@lothlorien.com.  I may not respond right away, but rest assured I'll read your feedback and take it under advisement.\n\nLegal Stuff...\nYou may freely reproduce and redistribute this work, provided that this readme remains with the work, and provided that you do not charge for redistribution, save connection charges billed by on-line services such as AOL and Compuserve.  (User's groups please take note of this and contact me prior to redistribution; odds are I'll gladly give you a license to redistribute this in freeware/shareware collections for your organization, but I'd like to talk to you first...)  However, the original copyright for the software remains with the author.\n\nAs this package is given to you free of charge, you agree that the author cannot be responsible for the repercussions of using this work.  No warranty is made, expressed or implied, regarding this package, including fitness of purpose or reliability.  While reasonable efforts have been made to determine that this package operates as intended with no ill effects, the author and distributors make no guarantee of any kind.  As this software manipulates undocumented data structures (the Newton 2.0 find slip and default caret menu), it is conceviable that this software will not run on future versions of the Newton operating system, and/or may cause data loss and/or device failure.  Please be prepared to operate this software at your own risk.\n\nNetHopper and AllPen are registered trademarks of AllPen Software, Inc.  Newton and Messagepad are registered trademarks of Apple Computer, Inc.  Other trademarks are the property of their respective owners.\n\nRevision History\n2 - Bug fix - fix the -48807 thrown when using the caret occasionally.\n\n1 - Initial release.",
+   "chars": 4704
+  }
+ ],
  "images": [],
  "files": [
   {
@@ -8,6 +15,27 @@
    "size": 9980,
    "role": "package",
    "download": "unna/internet/web-browsers/WebExtentions/WebExtensions.pkg"
+  },
+  {
+   "file": "August 1996/webext.zip",
+   "size": 7121,
+   "role": "archive",
+   "download": "added/internet/web-browsers/WebExtentions/August 1996/webext.zip",
+   "added": true
+  },
+  {
+   "file": "August 1996/webext.zip/webext/Web Extensions._.pkg",
+   "size": 9908,
+   "role": "package",
+   "download": "unpacked/6054174855ff/Web Extensions._.pkg",
+   "added": true
+  },
+  {
+   "file": "August 1996/webext.zip/webext/** Read Me First **",
+   "size": 4760,
+   "role": "document",
+   "kind": "text",
+   "added": true
   }
  ],
  "notPackages": []

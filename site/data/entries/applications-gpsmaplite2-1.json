@@ -1,0 +1,115 @@
+{
+ "id": "applications-gpsmaplite2-1",
+ "docs": [
+  {
+   "file": "gpsmaplite.zip/gmlt21.sit/Readme.txt",
+   "kind": "text",
+   "text": "GPS Map and GPS Map Lite 2.1 Changes\n======================================\n\n1. If there is no map location selected within PLAN and OFFLINE\n   mode, then GPS Map (Lite) should use the center of the map\n   window as the origin for zooming. Instead the map will move\n   to a random position each time a zoom button will be pressed.\n   This bug has been fixed.\n\n2. There is a new feature for quickly turning backlighting on\n   or off, as an alternative to the power on/off switch.\n\n   GPS Map Lite:\n   Backlighting will toggle by tapping the navigation information\n   window at the top of the screen.\n\n   GPS Map:\n   The behaviour of tapping into the navigation information\n   window has been changed. If you will tap the left half of the\n   window it will toggle between displaying XTE/UTC and position\n   as previously. If you will tap to the right half the backlight-\n   ing will toggle instead. If the navigation information window\n   is closed (e.g. OFFLINE) you may toggle backlighting by tapping\n   the GPS Map title bar.\n\n3. Some minor bugs have been fixed.",
+   "chars": 1063
+  },
+  {
+   "file": "gpsmaplite.zip/gmlt21.sit/SatNav.txt",
+   "kind": "text",
+   "text": "About the Centennial SatNav GPS Card driver...\n            ==============================================\n\n1.  This driver works only with 2.x Newton devices and has only been\n    tested with MP2000\n\n2.  This driver supports only the binary protocol version of the\n    SatNav card. The NMEA version will be supported by GPS Map 2.0.\n    If you have already a NMEA version you may get a 2.0 beta version.\n\n3.  The driver runs only with GPS Map 1.8.5, GPS Map Lite  1.2.5 or later.\n\n4.  The driver installs as a system extension. You must start it\n    by tapping onto its icon for changing the settings. If you are using\n    a GPS Map (Lite) 2.0 beta you may also select and setup the driver\n    through the GPS Map preferences window (Interface settings).\n\n4.1 Select the hardware interface you want to use. The serial option\n    may be of interest for connecting to an external Rockwell receiver.\n\n4.2 Select the desired update rate. One update per second is fine\n    but needs 2 watts of Newton's batteries. One update per five\n    seconds my be enough and reduces the power consumption to around\n    0.75 watts.\n\n4.3 As the receiver itself has no battery buffered realtime clock it\n    must be initialised with the Universal Time (UTC) by the host\n    computer, otherwise it will need up to 15 minutes for getting\n    the first fix. UTC is the time at zero longitude. The driver uses\n    Newton's system time, the offset time at your location as set\n    within the \"Time Zones\" application and the summertime setting\n    for that location for automatically calculating UTC. You may\n    check the calculated offset and in unusual cases you may need\n    to correct it.",
+   "chars": 1668
+  },
+  {
+   "file": "gpsmaplite.zip/gmlt21.sit/GML20Sup.pdf",
+   "kind": "pdf",
+   "text": "",
+   "download": "unpacked/8fbf3bead4f7/GML20Sup.pdf",
+   "chars": 5932,
+   "preview": "GPS Map Lite\nVersion 2.0 Supplement\n\n\nGPS Map Lite Version 2.0 Supplement\n\nPage: 1\n\nIntroduction\nGPS Map Lite 2.0 is a new, NOS2.x savvy version with some new, impressive\nfeatures.\nThis document describes the added functionality only. For a full overview of GPS\nMap Lite features please also read the standard GPS Map Lite 1.x manual.\n\nPDA Requirements\nGPS Map Lite 2.0 runs only on Newtons running OS version 2.0 or 2.1. It is highly\noptimized for the MessagePad 2x00 family, although it should also run on\nMessagePad 130. The (upgraded) MessagePad 120 has too less heap space for\nrunning the 2.0 ve"
+  },
+  {
+   "file": "gpsmaplite.zip/gmlt21.sit/gmlt20/GML_Man.pdf",
+   "kind": "pdf",
+   "text": "",
+   "download": "unpacked/db7db8904336/GML_Man.pdf",
+   "chars": 26291,
+   "preview": "GPS Map Lite\nUser Manual\nVersion 1.2\n\n\nGPS Map Lite User Manual\n\nPage: 1\n\nCopyright ©1994-98 Gerd Staudenmaier\nSoftware Development & Marketing\nFriedrichshafener Str. 24 B\nD-88090 Immenstaad, Germany\nemail: gerds@micronet.de\nAll rights reserved.\n\nThis manual and the described software products GPS Map Lite™, GPS Sim™ and\nNewTerm™ contain copyrighted material, trade secrets and other proprietary\nmaterial.\nAdaptation or translation of this document and the associated software as complete or\nextracts are prohibited without prior written permission of the author. You may not\ndecompile, reverse eng"
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "gpsmaplite.zip",
+   "size": 265088,
+   "role": "archive",
+   "download": "added/applications/GPSMapLite2.1/gpsmaplite.zip",
+   "added": true
+  },
+  {
+   "file": "gpsmaplite.zip/gmlt21.sit",
+   "size": 265279,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "gpsmaplite.zip/gmlt21.sit/SatNav.txt",
+   "size": 1720,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "gpsmaplite.zip/gmlt21.sit/GpsMapLt.pkg",
+   "size": 127700,
+   "role": "package",
+   "download": "unpacked/7a43ef1493ec/GpsMapLt.pkg",
+   "added": true
+  },
+  {
+   "file": "gpsmaplite.zip/gmlt21.sit/GML20Sup.pdf",
+   "size": 92905,
+   "download": "unpacked/8fbf3bead4f7/GML20Sup.pdf",
+   "role": "document",
+   "kind": "pdf",
+   "added": true
+  },
+  {
+   "file": "gpsmaplite.zip/gmlt21.sit/monaco9.pkg",
+   "size": 5356,
+   "role": "package",
+   "download": "unpacked/9d268575d1d2/Monaco9.pkg",
+   "added": true
+  },
+  {
+   "file": "gpsmaplite.zip/gmlt21.sit/newterm.pkg",
+   "size": 62644,
+   "role": "package",
+   "download": "unpacked/6caefe0505cc/newterm.pkg",
+   "added": true
+  },
+  {
+   "file": "gpsmaplite.zip/gmlt21.sit/Readme.txt",
+   "size": 1093,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "gpsmaplite.zip/gmlt21.sit/GPS_Sim.pkg",
+   "size": 13492,
+   "role": "package",
+   "download": "unpacked/4da7d37e0757/GPS_Sim.pkg",
+   "added": true
+  },
+  {
+   "file": "gpsmaplite.zip/gmlt21.sit/SatNav.pkg",
+   "size": 41684,
+   "role": "package",
+   "download": "unpacked/8608f2b18b30/SatNav.pkg",
+   "added": true
+  },
+  {
+   "file": "gpsmaplite.zip/gmlt21.sit/gmlt20/GML_Man.pdf",
+   "size": 97996,
+   "download": "unpacked/db7db8904336/GML_Man.pdf",
+   "role": "document",
+   "kind": "pdf",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

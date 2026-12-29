@@ -557,7 +557,11 @@
   "title": "NewtChorder"
  },
  "applications-newtonaviator": {
-  "title": "Newton Aviator"
+  "title": "Newton Aviator",
+  "roles": {
+   "1999 demo/aviatrd2.zip/aviatrd2.pkg": "alt"
+  },
+  "note": "The version in the folder “1999 demo” has expired: with today’s date it only shows a notice."
  },
  "applications-newtonaviatorlogbook": {
   "title": "Newton Aviator Logbook"
@@ -660,7 +664,10 @@
   "kind": "document"
  },
  "development-source-minimizer": {
-  "title": "Minimizer"
+  "title": "Minimizer",
+  "roles": {
+   "1.03/minim.zip/minimizer-1.03 Folder/Minimizer 1.03/minimizer.pkg": "alt"
+  }
  },
  "development-source-rompicturesandsounds": {
   "title": "ROM Pictures, Sounds and Magic Pointers"
@@ -976,7 +983,10 @@
   "title": "FlashClock"
  },
  "utilites-alarms-clocks-timers-timerwatch": {
-  "title": "Timer Watch"
+  "title": "Timer Watch",
+  "roles": {
+   "September 1997/timewtch.zip/timewtch/Timer Watch.pkg": "alt"
+  }
  },
  "utilites-alarms-clocks-timers-ttime1-4": {
   "title": "Ttime"
@@ -1217,10 +1227,31 @@
  },
  "games-hangman-wsu": {
   "title": "hangMan (Washington State University)",
-  "note": "The Dictionary packages in the entry Ahorcados-hangman are by the same authors."
+  "note": "The Dictionary packages in the entry Ahorcados-hangman are by the same authors.",
+  "roles": {
+   "With dictionaries/hangman.zip/hangman/HMAN21E.PKG": "alt",
+   "With dictionaries/hangman.zip/hangman/DICTNARY/TOP20CMP.PKG": "alt",
+   "With dictionaries/hangman.zip/hangman/DICTNARY/INDY.PKG": "alt",
+   "With dictionaries/hangman.zip/hangman/DICTNARY/BIBLE.PKG": "alt",
+   "With dictionaries/hangman.zip/hangman/DICTNARY/LEGENDS.PKG": "alt",
+   "With dictionaries/hangman.zip/hangman/DICTNARY/CARS.PKG": "alt",
+   "With dictionaries/hangman.zip/hangman/DICTNARY/MOVIES.PKG": "alt",
+   "With dictionaries/hangman.zip/hangman/DICTNARY/USNATMON.PKG": "alt",
+   "With dictionaries/hangman.zip/hangman/DICTNARY/COUNTRY.PKG": "alt",
+   "With dictionaries/hangman.zip/hangman/DICTNARY/GAMES.PKG": "alt",
+   "With dictionaries/hangman.zip/hangman/DICTNARY/FOODS.PKG": "alt"
+  }
  },
  "games-jumble": {
-  "title": "Jumble"
+  "title": "Jumble",
+  "roles": {
+   "March 1997/jumble.zip/jumble/Jumble.pkg": "alt"
+  },
+  "compat": {
+   "minOS": "1.x",
+   "os1": true,
+   "mp100": true
+  }
  },
  "games-life1-4": {
   "title": "Life 1.4"
@@ -1241,7 +1272,10 @@
   "title": "Pairs"
  },
  "games-picofermibagels1-3": {
-  "title": "Pico Fermi Bagels"
+  "title": "Pico Fermi Bagels",
+  "roles": {
+   "1.4/pfb.zip/pfb/PFB14.pkg": "alt"
+  }
  },
  "games-samegame-dejavu": {
   "title": "SameGame (1998)"
@@ -1590,7 +1624,11 @@
  },
  "internet-pocketcall2-1-1": {
   "title": "PocketCall 2.1.1",
-  "note": "Use the packages marked 2.0 Only on Newton OS 2.0 and later, and the OS 1.3 ones on older Newtons. PocketCall asks for a serial number; the demo does not need one."
+  "note": "Use the packages marked 2.0 Only on Newton OS 2.0 and later, and the OS 1.3 ones on older Newtons. PocketCall asks for a serial number; the demo does not need one.",
+  "roles": {
+   "2.1 demo/pktcall.zip/pktcall/PocketCall Demo_OS 2.0.pkg": "alt",
+   "2.1 demo/pktcall.zip/pktcall/PocketCall Demo_OS 1.3.pkg": "alt"
+  }
  },
  "applications-stanfordmap1-1": {
   "title": "Stanford Map 1.1",
@@ -1608,7 +1646,10 @@
   "kind": "extension",
   "requires": [
    "applications-hypernewt-2-63-en"
-  ]
+  ],
+  "roles": {
+   "July 1998/nothypl.zip/Notion HLM 1.0 Release/Notion HLM 1.0.pkg": "alt"
+  }
  },
  "utilites-alarms-clocks-timers-alarmclock1-4": {
   "title": "AlarmClock 1.4",
@@ -1648,7 +1689,10 @@
  },
  "utilites-sbmutilities": {
   "title": "SBM Utilities",
-  "note": "Each archive holds one utility. Several are shareware and ask for a registration code: RegCode.pkg, also by the developer, makes them."
+  "note": "Each archive holds one utility. Several are shareware and ask for a registration code: RegCode.pkg, also by the developer, makes them.",
+  "roles": {
+   "Countries 1.02/countris.zip/countries Folder/Countries.pkg": "alt"
+  }
  },
  "utilites-assisttodos1-0": {
   "title": "Assist Todos 1.0",
@@ -1878,7 +1922,9 @@
  "utilites-menus-dashboard1-51": {
   "note": "To unlock Dash Board, use the serial number generator here, FSSNGen. Five Speed Software's program was later released free of charge; it also covers Wake Up Call.",
   "roles": {
-   "FSSNGen/FSSNGen.pkg": "part"
+   "FSSNGen/FSSNGen.pkg": "part",
+   "1.1/dashbrd.zip/DashBoard1.1/Dash Board 1.1.pkg": "alt",
+   "1.1/dashbrd.zip/DashBoard1.1/Dash Board Prefs 1.1.pkg": "alt"
   }
  },
  "utilites-fs-reg": {
@@ -1909,5 +1955,596 @@
    "games-yazi1"
   ],
   "note": "Needs YAZI. Open YAZI, tap the [i] button and choose Zork. Install only one Zork at a time: all three packages have the same name, so each replaces the last. Microsoft released the source under the MIT License in November 2025; Zork is still a trademark."
+ },
+ "games-bitcrossword": {
+  "title": "Bit Crossword",
+  "firstPublished": 2026
+ },
+ "internet-eggfreckles1-0": {
+  "title": "Egg Freckles",
+  "firstPublished": 2026,
+  "compat": {
+   "minOS": "2.1",
+   "os1": false,
+   "os20": false,
+   "mp100": false,
+   "mp120_20": false
+  },
+  "note": "Does nothing useful without its server: get that, and the instructions, from [the project on GitHub](https://github.com/jbfly/egg-freckles). Not the same as Egg Freckles Enabler."
+ },
+ "utilites-unibeijingx1-1-0": {
+  "title": "UniBeijingX 1.1.0",
+  "firstPublished": 2026,
+  "kind": "extension",
+  "note": "Install one of the two fonts, not both: Font-Full has more sizes, Font-Lite is smaller. Then add Pinyin and Chinese Region. A tool for exchanging text with a Mac is at [the project on GitHub](https://github.com/j-10cc/unibeijingx).",
+  "compat": {
+   "minOS": "2.1",
+   "os20": false,
+   "mp120_20": false
+  },
+  "roles": {
+   "Font-Lite.pkg": "alt"
+  }
+ },
+ "utilites-scrapbook1-01": {
+  "title": "Scrapbook 1.01",
+  "note": "Shareware from Stand Alone."
+ },
+ "applications-notepakpro": {
+  "title": "NotePak Pro",
+  "note": "Shareware: it asks for a registration code."
+ },
+ "applications-database-newtnotes1-0-1": {
+  "title": "NewtNotes 1.0.1",
+  "note": "Shareware. NewtNotes HyperLink Manager is an add-on for it."
+ },
+ "utilites-alarms-clocks-timers-wakeupcall1-1": {
+  "title": "Wake Up Call 1.1",
+  "note": "Five Speed Software's serial number generator, on the Dash Board page, covers this one too.",
+  "compat": {
+   "minOS": "2.1",
+   "os20": false,
+   "mp120_20": false
+  }
+ },
+ "utilites-dates-enhancements-holidays98": {
+  "title": "Holidays 1998",
+  "note": "Freeware. Later years are separate entries."
+ },
+ "applications-financial-budgettogo": {
+  "title": "Budget To Go!",
+  "note": "Use the package marked NOS 2.0 on Newton OS 2.0, and the NOS 2.1 one on the MessagePad 2000, 2100 and eMate.",
+  "compat": {
+   "minOS": "2.0",
+   "os20": true,
+   "mp120_20": true
+  },
+  "roles": {
+   "budtogo.zip/budtogo/Budget To Go! (NOS 2.0)": "alt"
+  }
+ },
+ "applications-quickfigurepro3-0-1": {
+  "title": "QuickFigure Pro 3.0.1",
+  "kind": "application"
+ },
+ "applications-quotemakerpro2-40": {
+  "title": "QuoteMaker Pro 2.40",
+  "note": "Shareware: unregistered, it stops after 45 days or 20 launches."
+ },
+ "applications-calculator-unicalcpro3-0demo": {
+  "title": "UniCalc Pro 3.0 demo"
+ },
+ "applications-blueprint2demo": {
+  "title": "BluePrint 2 demo",
+  "note": "The demo expired on October 1, 1998: on a Newton with today’s date it opens with a notice saying so."
+ },
+ "utilites-freezeman1-0": {
+  "title": "FreezeMan",
+  "note": "Shareware from Stand Alone."
+ },
+ "utilites-nicksfortknox1-22": {
+  "title": "Nick's Fort Knox 1.22",
+  "note": "Demo: it accepts only one-digit PINs until registered. Remember the first PIN you enter: it is the one you will need from then on.",
+  "roles": {
+   "fortknox.zip/fk_us.pkg": "main",
+   "fortknox.zip/fk_de.pkg": "alt"
+  }
+ },
+ "utilites-lockit1-1demo": {
+  "title": "LockIt 1.1 demo",
+  "note": "The demo works for seven days.",
+  "compat": {
+   "minOS": "2.0",
+   "os1": false,
+   "mp100": false
+  }
+ },
+ "utilites-alarms-clocks-timers-setclock2-1": {
+  "title": "SetClock 2.1",
+  "note": "It dials telephone numbers from 1995, which may no longer answer."
+ },
+ "utilites-packageinfo0-1": {
+  "title": "Package Info 0.1",
+  "compat": {
+   "minOS": "2.0",
+   "os1": false,
+   "mp100": false
+  }
+ },
+ "utilites-gestalt": {
+  "title": "Gestalt"
+ },
+ "utilites-voicemonitor1-0demo": {
+  "title": "VoiceMonitor 1.0",
+  "note": "Shareware: the demo asks you to register."
+ },
+ "utilites-system-enhancements-startfast1-0": {
+  "title": "Start Fast 1.0",
+  "note": "The demo works for 30 days."
+ },
+ "utilites-menus-pkgpopper1-32": {
+  "title": "PkgPopper 1.32",
+  "roles": {
+   "pkgpopper.zip/pkgpop/PkgPopper.pkg": "main",
+   "pkgpopper.zip/pkgpop/PkgPopperEd.pkg": "part"
+  }
+ },
+ "utilites-graphics-movies-newtpaintdemo2-40": {
+  "title": "NewtPaint demo",
+  "kind": "application"
+ },
+ "applications-communications-eetransfer1-0": {
+  "title": "EETransfer 1.0",
+  "note": "Shareware. EETerminal needs the EETransfer Suite package installed first.",
+  "roles": {
+   "eetrnsfr.zip/eetrnsfr/EETransfer Suite.pkg": "runtime",
+   "eetrnsfr.zip/eetrnsfr/EETerminal.pkg": "main",
+   "eetrnsfr.zip/eetrnsfr/For Programmers/EETransfer Client/EETransfer Client.pkg": "part"
+  }
+ },
+ "applications-gpsmaplite2-1": {
+  "title": "GPS Map Lite 2.1"
+ },
+ "internet-web-browsers-webjump": {
+  "title": "WebJump",
+  "note": "Needs one of those browsers."
+ },
+ "applications-quizme1-0": {
+  "title": "Quiz Me 1.0",
+  "note": "Shareware: the demo works for 30 days."
+ },
+ "applications-enye1-0": {
+  "title": "Eñye 1.0",
+  "note": "Shareware. Install SoupBuilder as well: it holds the phrases.",
+  "roles": {
+   "enye.zip/enye/Enye.pkg": "main",
+   "enye.zip/enye/SoupBuilder.pkg": "part"
+  }
+ },
+ "games-scorecard1-2": {
+  "title": "Score Card 1.2",
+  "kind": "application"
+ },
+ "games-scorepaddemo3-5": {
+  "title": "ScorePad 3.5 demo",
+  "kind": "application",
+  "note": "The demo works for 30 days."
+ },
+ "development-tools-ragoutdemo": {
+  "title": "Ragout demo"
+ },
+ "applications-newtonshodou2-0": {
+  "title": "Newton Shodou 2.0",
+  "kind": "application",
+  "note": "By Enfour, of Tokyo. The labels are in Japanese, and show as boxes without a Japanese font. For Newton OS 1.x, use the packages in the folder NEWTON10.",
+  "compat": {
+   "minOS": "1.x",
+   "os1": true,
+   "mp100": true
+  },
+  "roles": {
+   "SHODO20.PKG": "main",
+   "NEWTON10/SHODO10E.PKG": "alt",
+   "NEWTON10/SHODO10J.PKG": "alt"
+  }
+ },
+ "games-netigame": {
+  "title": "NetiGame",
+  "kind": "application",
+  "note": "By Enfour, of Tokyo. The labels are in Japanese, and show as boxes without a Japanese font. Koma adds another set of pictures.",
+  "compat": {
+   "minOS": "1.x",
+   "os1": true,
+   "mp100": true
+  },
+  "roles": {
+   "NEWTON20/NETIGAME.PKG": "main",
+   "NEWTON20/NETIKIDS.PKG": "alt",
+   "NEWTON1X/NETIGAME.PKG": "alt",
+   "NEWTON1X/NETIKIDS.PKG": "alt"
+  }
+ },
+ "utilites-managers1-0": {
+  "title": "Managers 1.0",
+  "note": "By Enfour, of Tokyo. Runs only on a Newton with a Japanese system; elsewhere it refuses, and we could not test it further."
+ },
+ "utilites-unifep2-0": {
+  "title": "UniFEP 2.0",
+  "kind": "extension",
+  "note": "By Enfour, of Tokyo. Start with Apple’s mincho font, then the packages in the UniFEP folder; choose one dictionary. The instructions are in Japanese. Apple’s Newton Backup Utility and installer from the same CD are in [the Internet Archive’s copy](https://archive.org/details/uni-fep-2.0).",
+  "roles": {
+   "UniFEP/UniFEP.pkg": "main",
+   "Others/OMAKE/UniFLogo.pkg": "part"
+  }
+ },
+ "utilites-unifep1-4": {
+  "title": "UniFEP 1.4",
+  "kind": "extension",
+  "note": "By Enfour, of Tokyo. For Newton OS 1.3 only; for later systems, see UniFEP 2.0. Not tested on that system: our emulator runs Newton OS 2.1.",
+  "compat": {
+   "minOS": "1.x",
+   "os1": true,
+   "os20": false,
+   "os21": false,
+   "mp100": true,
+   "mp120_20": false,
+   "mp2000": false,
+   "emate": false
+  }
+ },
+ "utilites-hwr-enhancements-unifep-hwcr1-0": {
+  "title": "UniFEP HWCR 1.0",
+  "kind": "extension",
+  "requires": [
+   "utilites-unifep2-0"
+  ],
+  "note": "By Enfour, of Tokyo. Install HWCR and one of its two dictionaries: HWCRDICT is the full one, HWCRSDIC the small one. On our emulator it says that it cannot run on this Newton."
+ },
+ "fonts-ashiyafont": {
+  "title": "Ashiya font",
+  "kind": "font",
+  "requires": [
+   "utilites-unifep2-0"
+  ],
+  "note": "By Enfour, of Tokyo. "
+ },
+ "utilites-vjcatkickcollection1": {
+  "title": "V.J. Catkick's collection 1",
+  "kind": "application",
+  "note": "Be careful with SysSoup Remover: deleting the wrong entries can damage the system.",
+  "roles": {
+   "SysSoupRemover.pkg": "part"
+  }
+ },
+ "applications-clex": {
+  "title": "CLex",
+  "kind": "application",
+  "note": "Install the JE Dict package (2.5 MB) as well: without a dictionary, CLex does not open. Showing Japanese needs a Japanese font."
+ },
+ "internet-lunasuite-pro-2-1bc350en": {
+  "title": "LunaSuite Pro 2.1",
+  "note": "Install “1st LunaSuite Pro” first, on the internal store, then the 2nd. Back up first: on our emulator (Newton OS 2.1), the Newton froze while the 2nd was being installed. It may well work on a real one."
+ },
+ "books-aliceinwonderland1-0-wonderland": {
+  "title": "Alice's Adventures in Wonderland",
+  "kind": "book"
+ },
+ "applications-cinema": {
+  "roles": {
+   "Tucows 1998/cinema.zip/CINEMA/CINEMA.PKG": "alt"
+  }
+ },
+ "applications-faxcovercreator1-11": {
+  "roles": {
+   "June 1997/faxcover.zip/faxcover/Fax Cover Creator.pkg": "alt"
+  }
+ },
+ "applications-hexpaint": {
+  "roles": {
+   "Demo/hexpaint.zip/hexpaint/HexPaint Demo.pkg": "alt"
+  }
+ },
+ "applications-nproject-demo": {
+  "roles": {
+   "November 1997/nproject.zip/nproject/NPText.pkg": "alt",
+   "November 1997/nproject.zip/nproject/NProject.pkg": "alt",
+   "November 1997/nproject.zip/nproject/NPChart.pkg": "alt"
+  }
+ },
+ "applications-periodictable1-0": {
+  "roles": {
+   "2.01 demo/pertable.zip/pertable/PTE.pkg": "alt"
+  },
+  "compat": {
+   "viewSize": null
+  }
+ },
+ "applications-privateaccess": {
+  "roles": {
+   "2.1 demo/privacc.zip/privacc/PAdemo.pkg": "alt"
+  }
+ },
+ "applications-backdrops-avisbackdrop": {
+  "roles": {
+   "October 1998/avibdrop.zip/Avi's Backdrop _/Avi's Backdrop.pkg": "alt"
+  }
+ },
+ "applications-communications-desktoptransport": {
+  "roles": {
+   "March 1996/desktop.zip/desktop/Desktop.pkg": "alt"
+  }
+ },
+ "applications-database-newtdb1-20": {
+  "roles": {
+   "1.25/newtdb.zip/NDB/DbFixer.pkg": "alt",
+   "1.25/newtdb.zip/NDB/XferDb.pkg": "alt",
+   "1.25/newtdb.zip/NDB/Soupervisor.pkg": "alt",
+   "1.25/newtdb.zip/NDB/BarCodeDb.pkg": "alt",
+   "1.25/newtdb.zip/NDB/UtilityDb.pkg": "alt",
+   "1.25/newtdb.zip/NDB/NewtDb.pkg": "alt",
+   "1.25/newtdb.zip/NDB/DemoDb.pkg": "alt"
+  },
+  "compat": {
+   "minOS": "1.x",
+   "os1": true,
+   "mp100": true
+  }
+ },
+ "applications-financial-currencyupdater": {
+  "roles": {
+   "September 1998/currupd.zip/currency_updater/currency_updater.pkg": "alt"
+  }
+ },
+ "applications-financial-npm1-2": {
+  "roles": {
+   "Tucows 1998/portfman.zip/NPM/NPM.pkg": "alt"
+  }
+ },
+ "applications-financial-pocketmoney2-16": {
+  "roles": {
+   "Japanese/ExCHANGE.pkg": "alt",
+   "Japanese/PocketMoney.pkg": "alt"
+  }
+ },
+ "applications-financial-pocketmoney3-05": {
+  "roles": {
+   "November 1998/pktmoney.zip/pocketmoney-3x Folder/PocketMoney-3x/PocketMoney.pkg": "alt",
+   "November 1998/pktmoney.zip/pocketmoney-3x Folder/PocketMoney-3x/Plug-ins/Notepad Button.pkg": "alt",
+   "November 1998/pktmoney.zip/pocketmoney-3x Folder/PocketMoney-3x/Plug-ins/IA.pkg": "alt",
+   "November 1998/pktmoney.zip/pocketmoney-3x Folder/PocketMoney-3x/Plug-ins/NotifyAssist.pkg": "alt",
+   "November 1998/pktmoney.zip/pocketmoney-3x Folder/PocketMoney-3x/Plug-ins/EP-FPS.pkg": "alt",
+   "November 1998/pktmoney.zip/pocketmoney-3x Folder/PocketMoney-3x/Plug-ins/IGOR.pkg": "alt",
+   "November 1998/pktmoney.zip/pocketmoney-3x Folder/PocketMoney-3x/Plug-ins/Background Button.pkg": "alt",
+   "November 1998/pktmoney.zip/pocketmoney-3x Folder/PocketMoney-3x/Plug-ins/Names Button.pkg": "alt",
+   "November 1998/pktmoney.zip/pocketmoney-3x Folder/PocketMoney-3x/ExCHANGE/ExCHANGE.pkg": "alt"
+  }
+ },
+ "applications-pim-lifebalance1-1-1": {
+  "roles": {
+   "1.0.2 demo/lbdemo.zip/lbdemo/LBdemo.pkg": "alt"
+  }
+ },
+ "applications-pim-timeofthemonth1-48": {
+  "roles": {
+   "September 1996/timofmo.zip/timofmo/TimeOfTheMonth.pkg": "alt"
+  }
+ },
+ "applications-pim-timetrax1-1c": {
+  "roles": {
+   "1.02/timetrax.zip/timetrax/TimeTrax.pkg": "alt"
+  }
+ },
+ "development-appgeneratorv3": {
+  "roles": {
+   "April 1997/appgen.zip/appgen/AGMDfD37.pkg": "alt",
+   "April 1997/appgen.zip/appgen/AGMRtD37.pkg": "alt"
+  }
+ },
+ "development-languages-newtonscript": {
+  "roles": {
+   "Newt 3.3/nwtdvenv.zip/nwtdvenv/pack33.pkg": "alt",
+   "Newt 3.3/nwtdvenv.zip/nwtdvenv/NewtDraw.pkg": "alt",
+   "Newt 3.3/nwtdvenv.zip/nwtdvenv/viewframe-1.2-demo.sit.hqx/VFD+General.pkg": "alt",
+   "Newt 3.3/nwtdvenv.zip/nwtdvenv/viewframe-1.2-demo.sit.hqx/ProgKbdDemo.pkg": "alt",
+   "Newt 3.3/nwtdvenv.zip/nwtdvenv/viewframe-1.2-demo.sit.hqx/VFD+Function.pkg": "alt",
+   "Newt 3.3/nwtdvenv.zip/nwtdvenv/viewframe-1.2-demo.sit.hqx/ViewFrameDemo.pkg": "alt",
+   "Newt 3.3/nwtdvenv.zip/nwtdvenv/viewframe-1.2-demo.sit.hqx/Newton 2.0 ONLY/VFD+Dante.pkg": "alt",
+   "Newt 3.3/nwtdvenv.zip/nwtdvenv/applic0.pkg": "alt",
+   "Newt 3.3/nwtdvenv.zip/nwtdvenv/newt33.pkg": "alt",
+   "Newt 3.3/nwtdvenv.zip/nwtdvenv/DontAsk.pkg": "alt"
+  },
+  "compat": {
+   "minOS": "1.x",
+   "os1": true,
+   "mp100": true
+  }
+ },
+ "games-solitodeluxe2-5": {
+  "roles": {
+   "2.1/soltdelx.zip/soltdelx/Solito DX 2.1.pkg": "alt",
+   "2.1/soltdelx.zip/soltdelx/SolitoHelpII.pkg": "alt",
+   "2.1/soltdelx.zip/soltdelx/Decks/Solo141 Deck.pkg": "alt",
+   "2.1/soltdelx.zip/soltdelx/Decks/Intricat.pkg": "alt",
+   "2.1/soltdelx.zip/soltdelx/Decks/Clear.pkg": "alt",
+   "2.1/soltdelx.zip/soltdelx/Decks/Classic.pkg": "alt"
+  }
+ },
+ "games-solodx1-62": {
+  "roles": {
+   "2.0/solodx.zip/solodx/SoloDecks.pkg": "alt",
+   "2.0/solodx.zip/solodx/SoloDecksTwo.pkg": "alt",
+   "2.0/solodx.zip/solodx/Solo DX 2.0.pkg": "alt"
+  }
+ },
+ "internet-email-aloha27": {
+  "roles": {
+   "2.4.8/aloha.zip/aloha248.pkg": "alt"
+  },
+  "compat": {
+   "viewSize": [
+    220,
+    220
+   ]
+  }
+ },
+ "internet-servers-nhttpd1-1": {
+  "roles": {
+   "1.0/nhttpd.zip/nhttpd/nHTTPd _/nHTTPd.pkg": "alt",
+   "1.0/nhttpd.zip/nhttpd/Personal Translator/Personal._.pkg": "alt"
+  },
+  "compat": {
+   "viewSize": [
+    88,
+    68
+   ]
+  }
+ },
+ "internet-web-browsers-newtscape": {
+  "roles": {
+   "2.0a2/newtscpe.zip/pack34.pkg": "alt",
+   "2.0a2/newtscpe.zip/jpeg10b2.pkg": "alt",
+   "2.0a2/newtscpe.zip/nwcp20a2.pkg": "alt",
+   "2.0a2/newtscpe.zip/rtbk10c2.pkg": "alt"
+  }
+ },
+ "internet-web-browsers-webextentions": {
+  "roles": {
+   "August 1996/webext.zip/webext/Web Extensions._.pkg": "alt"
+  }
+ },
+ "utilites-dinocrypt1-1d": {
+  "roles": {
+   "1.1 English/dincrypt.zip/DinoCrypt/DinoCrypt1.1.pkg (English)": "alt"
+  }
+ },
+ "utilites-errorinfo0-22": {
+  "roles": {
+   "1996/errinfo.zip/errinfo/ErrorInfo.pkg": "alt",
+   "1996/errinfo.zip/errinfo/ErrorCode.pkg": "alt"
+  }
+ },
+ "utilites-powerrecorder1-01": {
+  "roles": {
+   "1.2/pwrrecd.zip/pwrrecd/PowerRecorder.pkg": "alt"
+  },
+  "title": "PowerRecorder",
+  "kind": "extension"
+ },
+ "utilites-protektor1-0": {
+  "roles": {
+   "March 1997/protektr.zip/protektr/Protektor.pkg": "alt"
+  },
+  "compat": {
+   "viewSize": [
+    224,
+    240
+   ]
+  }
+ },
+ "utilites-quikfind": {
+  "roles": {
+   "3.0/quikfind.zip/quikfind/QuickFind 3.0.pkg": "alt"
+  }
+ },
+ "utilites-sbmoptions": {
+  "roles": {
+   "3.30/options.zip/optionen.pkg": "alt"
+  }
+ },
+ "utilites-sbmutilites": {
+  "roles": {
+   "1.41/sbm.zip/print.pkg": "alt",
+   "1.41/sbm.zip/utilities.pkg": "alt",
+   "1.41/sbm.zip/heap.pkg": "alt",
+   "1.41/sbm.zip/soupicon.pkg": "alt",
+   "1.41/sbm.zip/emergency.pkg": "alt"
+  }
+ },
+ "utilites-soundoff13": {
+  "roles": {
+   "August 1997/soundoff.zip/soundoff/SoundOff.pkg": "alt"
+  }
+ },
+ "utilites-spellbox": {
+  "roles": {
+   "1.2/spellbox.zip/SpellBox _/SpellBox.pkg": "alt"
+  }
+ },
+ "utilites-alarms-clocks-timers-alarmpak2-0b9": {
+  "roles": {
+   "2.01/alarmpak.zip/alarmpak/sp2.pkg": "alt",
+   "2.01/alarmpak.zip/alarmpak/AlarmPak.pkg": "alt",
+   "2.01/alarmpak.zip/alarmpak/sp.pkg": "alt"
+  }
+ },
+ "utilites-backlight-backlightcontrol2-0": {
+  "roles": {
+   "2.0.3/bkltctbt.zip/bkltctbt/BLC2.pkg": "alt"
+  },
+  "compat": {
+   "minOS": "2.0",
+   "os20": true,
+   "mp120_20": true
+  }
+ },
+ "utilites-graphics-movies-palmediaplayer2-1": {
+  "roles": {
+   "2.3.1/palmedia.zip/palmedia/PMPlay.pkg": "alt"
+  },
+  "title": "PMPlay2.1"
+ },
+ "utilites-hwr-enhancements-freestyledemo1-0": {
+  "roles": {
+   "January 1996/freestyl.zip/freestyl/FREESTYL.PKG": "alt",
+   "January 1996/freestyl.zip/freestyl/TRAINER.PKG": "alt",
+   "January 1996/freestyl.zip/freestyl/Macros.pkg": "alt"
+  }
+ },
+ "utilites-menus-buttonbarplus1-0": {
+  "roles": {
+   "2.3/buttonbar.zip/ButtonBar Plus v2_3/BBar2_3.pkg": "alt"
+  },
+  "title": "ButtonBar Plus"
+ },
+ "utilites-menus-ezaccess2-1": {
+  "roles": {
+   "July 1998/ezacc.zip/ezaccess21/EZAccess21": "alt"
+  }
+ },
+ "utilites-menus-kwikmenufor1-x": {
+  "roles": {
+   "1.0 test drive/kwikmenu.zip/kwikmenu/KM_Help.pkg": "alt",
+   "1.0 test drive/kwikmenu.zip/kwikmenu/KM_TD.PKG": "alt",
+   "1.0 test drive/kwikmenu.zip/kwikmenu/Meeting.pkg": "alt"
+  }
+ },
+ "utilites-menus-popextras1-2": {
+  "roles": {
+   "September 1996/popextrs.zip/popextrs/PopExtras._.pkg": "alt"
+  },
+  "compat": {
+   "minOS": "1.x",
+   "os1": true,
+   "mp100": true
+  },
+  "note": "The version in the folder “September 1996” would not start on Newton OS 2.1 in our tests."
+ },
+ "utilites-stationary-cardmedia": {
+  "roles": {
+   "1.8/cardmed.zip/CardMedia 1.8/VideoCard.pkg": "alt",
+   "1.8/cardmed.zip/CardMedia 1.8/CardCite.pkg": "alt",
+   "1.8/cardmed.zip/CardMedia 1.8/CardMedia.pkg": "alt",
+   "1.8/cardmed.zip/CardMedia 1.8/ArticleCard.pkg": "alt",
+   "1.8/cardmed.zip/CardMedia 1.8/CDCard.pkg": "alt",
+   "1.8/cardmed.zip/CardMedia 1.8/IvyCard.pkg": "alt",
+   "1.8/cardmed.zip/CardMedia 1.8/CardTotals.pkg": "alt",
+   "1.8/cardmed.zip/CardMedia 1.8/BookCard.pkg": "alt"
+  }
+ },
+ "utilites-system-enhancements-morefolders4-1b2": {
+  "roles": {
+   "4.0/morefold.zip/morefold/ScrlMenu.pkg": "alt",
+   "4.0/morefold.zip/morefold/More Folders v4.0.pkg": "alt"
+  }
  }
 }

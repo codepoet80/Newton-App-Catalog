@@ -2,6 +2,12 @@
  "id": "utilites-soundoff13",
  "docs": [
   {
+   "file": "August 1997/soundoff.zip/soundoff/Sound Off! Read Me",
+   "kind": "text",
+   "text": "Sound Off!\n---------\nLink sounds to actions and events.\n\nWhat is Sound Off!?\n-------------------\nSound Off! for the Newton is an application that allows you to link sounds to various actions and events.\n\nFeatures\n------------\nLink sounds to various actions and events.\nChoose from almost 20 actions and events.\nAdjust individual sound volumes.\nIncludes Help Book.\nNewtonID aware but not required.\nEasy to use.\n\nRequirements\n------------\nSound Off! is available for Newton OS 2.0 and 2.1. It has been tested on a MessagePad 2000 and MessagePad 130. No testing on a MessagePad 120 or eMate 300 has been done, but no foreseeable problems exist at this time.\n\nInstallation\n------------\nInstall SoundOff.pkg as you would with other Newton software, by downloading it to your device using the Newton Connection Utilities, Newton Backup Utility, Newton Package Installer, or other package installation utility. Sound Off! will install an icon in your Extras drawer.\n\nKnown Quirks\n------------\nBecause of the relative slow speed of pre-StrongArm Newton devices, some actions are slow. Especially noticeable is the sleep sound. A long pause may occur between the sound and the Newton device actually going to sleep (up to 10 seconds).\n\nUse\n---\nOnce you have installed Sound Off!, it will immediately be in use. In order to deactivate it, either freeze or delete it.\n\nOptions\n-------\nTo access the options in Sound Off!, tap on the Sound Off! icon.\n\nOnce Sound Off! has started, you will see a scrollable list of events with the associated sound and volume.\n\nIf the event has a checkbox next to it, you may turn the sound on or off by checking or unchecking the box.\n\nChange the volume of the sound by adjusting the slider.\n\nChange the sound by tapping on the diamond and selecting a sound from the popup list.\n\nYou may scroll the list by using the arrows on the right side of Sound Off!\n\nShareware\n---------\nSound Off! is shareware. When unregistered, Sound Off! will work with no restrictions for 30 days or 250 uses. After that, a reminder will appear each time it is used unregistered.\n\nRegistration cost is US$15. You may register using Kagi through:\n\nA) World Wide Web at: <http://order.kagi.com/?6M>\n\nB) WWW Secure (SSL) Connection: <http://order.kagi.com/?6M&S>\n\nC) Using Flash Sheridan's Register for the Newton.\n\nFor more information visit Kagi at <http://www.kagi.com/>.\n\nRegistration\n------------\nOnce your payment is cleared, we will send you a validation code by email (or postal mail). Tap on the Info button and tap on Register. Make sure the name is correct and enter the validation code (all lowercase letters). Tap Validate.\n\nAbout Owner Card-based Registration\n-----------------------------------\nSound Off! uses Owner Card registration. This requires that your registered name appears on the active Owner Card.\n\nIf you do temporarily switch to another Owner Card, Sound Off! will give you a peaceful grace period to return to the registered Owner Card. If you do not switch to the original Owner Card within the grace period, Sound Off! will then give you warnings on each use. However, once you do return to the original Owner Card and use Sound Off!, the grace period will be reset.\n\nNewtonID\n--------\nNewtonID is an initiative proposed by Foundation Systems that provides a single stable user name to a Newton device. It requires that you install it in order to set your NewtonID user name. Once it is set, however, the software is not required and may be removed.\n\nTime It is NewtonID aware, and will use it if it is present on your Newton device. If you later remove the NewtonID user name, Time It will use the Owner Card.\n\nVersion History\n---------------\n97.08.22\tVersion 1.2- Fixed glitch where volumes were set to zero after Newton reset..\n97.08.15\tVersion 1.1- Will not sound off at 3:00 am rollover alarm. Improved controls reactivity.\n97.08.06\tRelease of version 1.01- Fixed appearance if button bar is on left side of screen.\n97.08.05\tInitial public release of version 1.0\n\nPlease send any problems, questions, suggestions, or comments.\n\ndeep focus designs\n<http://www.deepfocus.com/>\n<newton@deepfocus.com>\n\nSound Off! may be distributed as long as this Read Me file is included unmodified.\n\nNewton, MessagePad, Connection Utilities, Backup Utility, Package Installer, and Apple are registered trademarks of Apple Computer, Inc. and/or Newton, Inc.\n\nIn using this software, you understand and agree that this software is provided Òas isÓ without warranty of any kind.  The authors do not make any warranties, either expressed or implied, including but not limited to implied warranties of merchantability and fitness for a particular purpose, with respect to this software.\n\nIn no event shall the author be liable for any consequential, incidental, or special damages whatsoever (including without limitation, damages for loss of critical data, loss of profits, interruption of business and the like) arising out of the use or inability to use this software.\n\nIn registering this software, you are granted a nonexclusive license to use the software. Registration does not grant you any intellectual property rights in the software. The software is owned by yischon liaw and deep focus designs and is protected by United States Copyright Law and International Treaty provisions.\n\nCopyright ©1997  yischon liaw and deep focus designs. All Rights Reserved.",
+   "chars": 5378
+  },
+  {
    "file": "sound_of.pdf",
    "kind": "pdf",
    "text": "",
@@ -24,6 +30,27 @@
    "size": 58924,
    "role": "package",
    "download": "unna/utilites/SoundOff13/soundoff.pkg"
+  },
+  {
+   "file": "August 1997/soundoff.zip",
+   "size": 27838,
+   "role": "archive",
+   "download": "added/utilites/SoundOff13/August 1997/soundoff.zip",
+   "added": true
+  },
+  {
+   "file": "August 1997/soundoff.zip/soundoff/SoundOff.pkg",
+   "size": 58256,
+   "role": "package",
+   "download": "unpacked/5b93ea9018c7/SoundOff.pkg",
+   "added": true
+  },
+  {
+   "file": "August 1997/soundoff.zip/soundoff/Sound Off! Read Me",
+   "size": 5480,
+   "role": "document",
+   "kind": "text",
+   "added": true
   }
  ],
  "notPackages": []

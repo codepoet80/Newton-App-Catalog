@@ -1,0 +1,100 @@
+{
+ "id": "applications-quickfigurepro3-0-1",
+ "docs": [
+  {
+   "file": "Newton Package Installer/Package Installer ReadMe",
+   "kind": "text",
+   "text": "Newton Package Installer Read-Me\n===============================\n\nNote: This file is not offical Apple documentation. It has been put together by PelicanWare, Inc, as a courtesy to our customers. It may contain errors or omissions.\n\nOverview\n========\n\nThe Newton Package Installer allows you to install Newton packages (applications) to your Newton.\n\nSetting up the Package Installer\n=============================\n\nTo set up the Newton Package Installer, simply copy the Package Installer application to your Macintosh, and drop the ADSP Tool and the Serial Tool on your System Folder.\n\nTo connect the Newton to the Macintosh, a null-modem cable is required. This is essentially an Apple Printer cable (Mac Plus to ImageWriter II), with 8-pin mini-DIN connectors on both ends.\n\nUsing the Package Installer\n========================\n\nTo install a package, connect the Newton to the Macintosh and then drop the package icon on the Package Installer icon. If necessary, you will see an icon requiring that you set the port used by the Package Installer, and if you would like to use AppleTalk or Serial.\n\nTo change the Package Installer's preferences, select \"Preferences\" on the Package Installer's Edit menu.\n\nThe Newton Package Installer is copyright Apple Computer, 1993.",
+   "chars": 1271
+  },
+  {
+   "file": "Release Notes",
+   "kind": "text",
+   "text": "QuickFigure Pro 3.0.1\nRelease Notes -- December 18, 1995\n=========================================\n\nInstallation Note\n===========\n\nYou can install either the QuickFigure 3.0.1.pkg file (the main QuickFigure Pro\napplication) or the QF 3.0.1 Stationery.pkg file (the QuickFigure Stationery application).  Either or both may be installed at one time.\n\nWe recommend strongly that the QF 3.0.1 Stationery.pkg be installed in internal memory.\n\n\nCompatibility Notes\n==============\n\n1. We have tested QF Pro 3.0 under Newton 2.0 on a MessagePad 120.\nQuickFigure Pro 3.0 will run only on Newton 2.0 or greater. Don’t even think of trying it\nunder Newton OS 1.x!\n\n\n2. Using worksheets from previous versions of QuickFigure:\n\n\tQuickFigure Pro 2.1 or earlier:  QuickFigure Lite: QF 3.0 cannot use these\nworksheets unless they have been converted to QuickFigure 2.5 or 3.0 format. The\nQuickFigure 2.1 Converter should be included with this package (in the 'tools' folder).\n\n\tQuickFigure Pro 2.5:  QF Pro 3.0 will read QF 2.5 worksheets without any\nconversion. However, if you modify a worksheet in QF 3.0 and then try to reopen it with QF\n2.5, it will have some display problems. We plan to correct this in QF Pro 2.5.1.\n\n3. Beaming and mailing to/from previous versions of QuickFigure: You cannot beam or mail a QuickFigure 3.0 worksheet to a Newton using a previous version of QuickFigure.\n\n\nKnown Discrepancies\n===================\n\n1. Find doesn’t search worksheet titles, only contents.\n\n2. Find does not search inside of QF Stationery worksheets, unless the QuickFigure 3.0 package is installed.\n\n3. When removing the QF Stationery application, either close the Notes\napplication, or make sure it is in Overview. Otherwise, you may have to reset your Newton after removing the package.\n\n4. Scrubbing out cells will often result in the \"POOF\" visual effect appearing in a different place than over the cells which are scrubbed.\n\n5. Writing single digit numbers into cells can be frustrating. The best way to do this is to write the number with a decimal place: \"3.0\" instead of \"3\".\n\n\nContacting PelicanWare\n================\n\nPlease send any feature requests and report any bugs to:\n\nInternet: donv@teleport.com\neWorld: DonV\nCompuServe: 70540,2422\n\nVisit our CompuServe forum: GO NEWTVEN.\n\nAlso, check out our WWW page at: http://www.pelicanware.com/~bettes/.\n\nThanks for purchasing QuickFigure 3.0!",
+   "chars": 2390
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Online Help.pkg",
+   "size": 46232,
+   "role": "package",
+   "download": "added/applications/QuickFigurePro3.0.1/Online Help.pkg",
+   "added": true
+  },
+  {
+   "file": "QF Stationery 3.0.1.pkg",
+   "size": 123384,
+   "role": "package",
+   "download": "added/applications/QuickFigurePro3.0.1/QF Stationery 3.0.1.pkg",
+   "added": true
+  },
+  {
+   "file": "QuickFigure 3.0.1.pkg",
+   "size": 148224,
+   "role": "package",
+   "download": "added/applications/QuickFigurePro3.0.1/QuickFigure 3.0.1.pkg",
+   "added": true
+  },
+  {
+   "file": "Release Notes",
+   "size": 2393,
+   "role": "document",
+   "kind": "text",
+   "download": "added/applications/QuickFigurePro3.0.1/Release Notes",
+   "added": true
+  },
+  {
+   "file": "Sample Sheet.pkg",
+   "size": 11216,
+   "role": "package",
+   "download": "added/applications/QuickFigurePro3.0.1/Sample Sheet.pkg",
+   "added": true
+  },
+  {
+   "file": "Newton Package Installer/Package Installer ReadMe",
+   "size": 1272,
+   "role": "document",
+   "kind": "text",
+   "download": "added/applications/QuickFigurePro3.0.1/Newton Package Installer/Package Installer ReadMe",
+   "added": true
+  },
+  {
+   "file": "QF Exchange/QF Exchange 2.1.1.pkg",
+   "size": 42328,
+   "role": "package",
+   "download": "added/applications/QuickFigurePro3.0.1/QF Exchange/QF Exchange 2.1.1.pkg",
+   "added": true
+  },
+  {
+   "file": "Tools/Matrix Solver.pkg",
+   "size": 7836,
+   "role": "package",
+   "download": "added/applications/QuickFigurePro3.0.1/Tools/Matrix Solver.pkg",
+   "added": true
+  },
+  {
+   "file": "Tools/QChart.pkg",
+   "size": 30348,
+   "role": "package",
+   "download": "added/applications/QuickFigurePro3.0.1/Tools/QChart.pkg",
+   "added": true
+  },
+  {
+   "file": "Tools/QF 2.1 Converter.pkg",
+   "size": 18116,
+   "role": "package",
+   "download": "added/applications/QuickFigurePro3.0.1/Tools/QF 2.1 Converter.pkg",
+   "added": true
+  },
+  {
+   "file": "Tools/QSort.pkg",
+   "size": 14312,
+   "role": "package",
+   "download": "added/applications/QuickFigurePro3.0.1/Tools/QSort.pkg",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

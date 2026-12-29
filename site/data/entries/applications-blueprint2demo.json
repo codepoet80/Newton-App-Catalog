@@ -1,0 +1,36 @@
+{
+ "id": "applications-blueprint2demo",
+ "docs": [
+  {
+   "file": "blueprnt.zip/bp2demo.pkg Folder/readme.txt",
+   "kind": "text",
+   "text": "BluePrint 2 Notes\n© 1998 Sine of the Times\n\n_____________________\n\nSeptember 1st, 1998\n\nNotes for demo users:\n\n1.  This version expires October 1st, 1998.\n\n2.  When you install the new demo, any previous projects created with the older\ndemo are removed.  If you want to keep your old projects, you need to upgrade\nto the full version of BluePrint 2.\n\n\n_____________________\n\nRelease 10:\n\nFeatures added:\n\n- automatic recalcuation for imported projects (for both BluePort and\nBluePrint 1.9x projects)\n\n- new Alerts & Alarms system is similar to our old BlueStart program\n\nIn BluePrint 2, alerts & alarms are integrated into the system.  There is a\nnew field automatically added to all your projects which lets you set an\nalert or/and an alarm for each task to remind you when it is Starting,\nFinishing, or Overdue (or a combination of all three).  This field is added\nto the end of all your other fields.\n\nAlerts are reported in a new \"Alerts\" view - which shows you tasks which are\nStarting, Finishing, or Overdue on today's date.  This allows you to do\ndaily task management much easier.  You can edit tasks directly from this\nnew view as well - the alerts view is dynamic.\n\nAlarms, are real Newton alarms - which act like an alarm clock turning on\nthe Newton and beeping like crazy.  (They can be set loud enough to get you\nout of a meeting :)  You can even snooze the alarms !\n\nOne note about alarms: they are set (or removed) when you *close* BluePrint\n2.  Thus, you *must* close BluePrint 2 for the Alarm Manager to run.\n\n_____________________\n\nRelease 5:\n\nFeatures added:\n\n- now imports BluePrint 1.9x projects\n\t- does not support resources, relations, cost information, notes or logs\n- Recalculate all (ie. recalculate the timeline)\n\n\n_____________________\n\nRelease 2:\n\nDocuments\n- For a tutorial read \"Guide.html\" in the documents folder\n- For a full feature specification, read \"Index.html\"\n\n\nFeatures added:\n- Remote project invocation for BluePort added\n- Remote task invocation for BluePort added\n- Remote invocation for BluePrint added\n\n\nProblems Fixed:\n- notes creation was problematic, sometimes overriding the name of the next task\n- note lookup was also sometimes incorrect, because it was not set on the tasks\nid\n- summary tasks were not always being updated if a child task had a dependency\nand had changed\n\n\n_____________________\n\nKnown problems:\n\n- You can only print Project Overviews in the \"Print Now\" mode\n\n- deleting Notes created by BluePrint 2 sometimes cannot be deleted\nwithout a reset of your Newton.  This does not occur with only Blueprint\n2 installed, so we're assuming a conflict somewhere.\n\n- This version uses a special soup manager, which does not work on 3-5%\nof all Newtons.  If your Newton responds with \"this is not a package\"\nwhen you install, then unfortunately you are one of the few.  There is\n*no* demo version for these Newtons.  The full version will work on all\nNewtons.\n\n- Foreign locales are not officially supported - though BluePrint 2\nshould work acceptably on all Newtons\n\n\n_____________________\n\nFor demo users, purchasing BluePrint 2:\n\n- You can purchase BluePrint 2 through our website for $79.95\n- The program will soon be available from distributors as well\n- REMEMBER: you must register with us asap to get free updates",
+   "chars": 3281
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "blueprnt.zip",
+   "size": 85532,
+   "role": "archive",
+   "download": "added/applications/BluePrint2Demo/blueprnt.zip",
+   "added": true
+  },
+  {
+   "file": "blueprnt.zip/bp2demo.pkg Folder/bp2demo.pkg",
+   "size": 218832,
+   "role": "package",
+   "download": "unpacked/ba41cfa3fdad/bp2demo.pkg",
+   "added": true
+  },
+  {
+   "file": "blueprnt.zip/bp2demo.pkg Folder/readme.txt",
+   "size": 3392,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

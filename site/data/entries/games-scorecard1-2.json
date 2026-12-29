@@ -1,0 +1,77 @@
+{
+ "id": "games-scorecard1-2",
+ "docs": [
+  {
+   "file": "scorecrd.zip/scorecrd/readme.htm",
+   "kind": "html",
+   "text": "April 29, 1998\nVersion 1.2\n(c) 1997-98, Tropical Software, All Rights Reserved\nNew to this release (1.2)\n\t•\tNSC\n\t◦\tSupport for up to 12 batting positions (softball)\n\t◦\tDetails for Major League stadiums including:\n\t▪\tDimensions and capacity\n\t▪\tLocal TV/Cable/Radio stations\n\t▪\tPhone numbers\n\t◦\tNew 'i' menu option to allow you to load the stadiums details\n\t•\tRosters\n\t◦\tNone.\nNotes for this release:\nInstall the stadiums package in order to have access to the stadiums details. This soup will only occupy 8K.\n \nNewton Score Card(tm)\nNewton Score Card (NSC) is the ultimate baseball/softball electronic Score Card. It is designed for the Newton Message Pad, it runs on MP-2000/2100 and Newton eMate.\nIt allows you to keep score of baseball or softball games electronically using NSC also includes a roster maintenance utility well as the complete major league roster.\nNSC is made of 2 components, Rosters and Newton Score Card (NSC). Both components are independent of each other and are considered 2 separate applications.\n\t•\tRosters\nAllows you to add/delete/change/view Major League rosters as well as user created rosters.\n\t•\tNSC\nAllows you to create, view and print score cards. Note that NSC also allows you to add new players to the rosters so you do not have to switch applications.\nNOTE:\nThis demo version will only allow you to keep score for 2 games and has limited printing capabilities. Upon registration, all of these restrictions are removed.\nInstallation\n\t•\tFiles\n\t◦\treadme.htm\nThis file\n\t◦\tlicense.htm\nLicense agreement\n\t◦\tRosters.pkg\nRoster maintenance utility\n\t◦\tNSC.pkg\nThe Newton Score Card application\n\t◦\tML-Rost.pkg\nMajor League roster for American & National League (optional)\n\t◦\tStadiums.pkg\nStadiums details (optional)\n\t◦\tnid20.pkg\nFoundation Systems NewtonID registration package\nAll packages should be installed via the standard Newton Package installation mechanisms.\n\t•\tInstall the Rosters package (Rosters.pkg)\n\t•\tInstall the Newton Score Card package (NSC.pkg)\n\t•\tInstall the Major League Rosters extension (ML-Rost.pkg) (optional)\n\t•\tInstall the Stadiums extension (stadiums.pkg) (optional)\n\t•\tInstall the NewtonID registration package (nid20.pkg), you will need this to unlock your copy upon registration.\n \nInstructions\nRosters\nThe Major League Rosters are included in a data file (ML-Rost.pkg) and you will need to load it  into a Newton soup. This is done from the Rosters application by selecting the \"Update Rosters\" option from the 'i' menu. Follow the instructions until the load is done.\nYou may delete the \"ML-Rost\" extension after the update is completed (it is in the Extensions drawer). This will save you about 80K.\nYou may edit the included rosters and add new players to existing teams or create your own teams.\nNewton Score Card\nYou may download the stadiums details from the 'i' menu by selecting the \"Load Stadiums\" option. This will only take a second or two. You may delete the stadiums extension (in the Extensions drawer) after the load is completed. This will save you about 10K.\nNew Game\n\t•\tAssign both visiting and home teams from the pop-up list (enter the team's abbreviation if it is not a major league team).\n\t•\tSelect stadium (for ML games). Click the details button to see additional information about the selected stadium.\n\t•\tSelect game type: NL (9 positions), AL (10 positions), or Softball (12 positions)\n\t•\tYou may use the notes area (on the bottom) to enter other information such as umpires, winning pitcher, etc.\nLineup setup\n\t•\tUse the \"Show\" button to switch between the Setup/Home/Visiting team views.\n\t•\tSelect the desired team's score card\n\t•\tTap the batter's box in the lineup area (left column on the score card)\n\t•\tThe roster for the selected team will popup and allow you to select a player\n\t•\tSelect the player by tapping the player's name\n\t•\tAssign a position for the selected player (the \"Position\" button)\n\t•\tTap the \"Add to Lineup\" button to add the player to the lineup\n\t•\tNote: you can create new players if they are not on the team's roster (\"New\" button).\nScoring\n\t•\tTap the box intersecting the batter and the current inning\n\t•\tThe \"Pick Play\" slip will popup allowing you to select a play\n\t•\tSelect the play (available plays will be displayed based on the player's current status, either as a batter or as a base runner)\n\t•\tYou may also keep track of the pitch count as well as the number of RBI's. The pitch count for the at-bat will show in the upper left corner and the RBI's will show in the upper right corner\n\t•\tOnce a play is selected, tap the \"Do\" button to select the play\n\t•\tUse the \"Action\" button to undo a previous play for the selected square or to indicate \"End of inning\", \"New Batter\", \"New Pitcher\".\n\t•\tYou may use the line score (in the \"Game Setup\" slip) to keep track of inning by inning total runs. The runs are not automatically calculated.\nPrinting/Faxing\n\t•\tFrom the Newton action button select \"Print Game\" or \"Fax\"\n\t•\tSelect the desired printer\n\t•\tTap \"Preview\" to preview the output or\n\t•\tTap \"Print\" to print the score cards for the visiting and home teams\n \nPricing and ordering instructions\nNewton Score Card is shareware. Cost is $50. You may register on-line from the web site.\nThe URL to order NSC on-line is: http://order.kagi.com/?G9A\n\nCurrent Limitations\n\t•\tThe demo version is limited to 2 games.\n\t•\tPrinting in the demo version will not show the game details.\n\t•\tFor softball games, it is recommended to use the score card in Portrait mode which will only show 9 innings. Use a new game to score extra innings. This is because NSC can only display 10 batting positions in Landscape mode and batters 11 and 12 will only show up in Portrait mode.\n \nContacts\nTropical Software\nhttp://home.att.net/~sam.tawfik/\nsam.tawfik@worldnet.att.net",
+   "chars": 5763
+  },
+  {
+   "file": "scorecrd.zip/scorecrd/license.htm",
+   "kind": "html",
+   "text": "In order to download software from Tropical Software, you must accept the following license. Please read it and then click on the appropriate link at the bottom of this page.\nLICENSE AGREEMENT FOR: Newton Score Card\nThe Tropical Software and Documentation License\nPLEASE READ THIS LICENSE AGREEMENT (\"LICENSE\") CAREFULLY BEFORE USING THE SOFTWARE. BY USING THE TROPICAL SOFTWARE, YOU ARE AGREEING TO BE BOUND BY THE TERMS OF THIS LICENSE. IF YOU DO NOT AGREE TO THE TERMS OF THIS LICENSE, DO NOT DOWNLOAD OR USE THE TROPICAL SOFTWARE OR DOCUMENTATION.\n1. License. The software and/or documentation accompanying this License, whether on disk, on compact disc, in read only memory, online, or any other media, the related documentation and other materials (collectively, the \"Tropical Software\") are licensed, not sold, to you by Tropical Software. The Newton Score Card in this package and any copies, modifications and distributions which this License authorizes you to make are subject to this License. The \"look and feel\" of the application, and the custom code that creates that look and feel, including but not limited to the \"extras tabs\" modification, are the exclusive copyright and property of the author, and may not be copied, used, or incorporated in other applications without the express written permission of Sam Tawfik.\n2. Permitted Uses and Restrictions. This License allows you to install and use the Newton Score Card on your Newton. Additionally, you may not upload the Newton Score Card to electronic bulletin boards, web sites, or otherwise distribute it on magnetic or optical media without our express consent. THE NEWTON SCORE CARD IS NOT INTENDED FOR USE IN THE OPERATION OF NUCLEAR FACILITIES, AIRCRAFT NAVIGATION, COMMUNICATION SYSTEMS, AIR TRAFFIC CONTROL MACHINES, OR IN ANY CASE WHERE THE FAILURE OF THE NEWTON SCORE CARD COULD LEAD TO DEATH, PERSONAL INJURY, OR SEVERE PHYSICAL, EMOTIONAL OR ENVIRONMENTAL DAMAGE. Your rights under this License will terminate automatically without notice from Tropical Software if you fail to comply with any term(s) of this License.\n3. Updates. Tropical Software shall have no obligation to provide you with future updates to the Newton Score Card Licensed under this Agreement.\n4 . Disclaimer Of Warranty. You expressly acknowledge and agree that download and use of the Newton Score Card is at your sole risk. Newton Score Card is provided \"AS IS\" and without warranty of any kind and Tropical Software and Tropical Software's licensor(s) (for the purposes of Sections 7 and 8, Tropical Software and Tropical Software's licensor(s) shall be collectively referred to as \"Tropical Software\") EXPRESSLY DISCLAIM ALL WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF THIRD PARTY RIGHTS. TROPICAL SOFTWARE DOES NOT WARRANT THAT THE FUNCTIONS CONTAINED IN THE NEWTON SCORE CARD WILL MEET YOUR REQUIREMENTS, OR THAT THE OPERATION OF THE NEWTON SCORE CARD WILL BE UNINTERRUPTED OR ERROR-FREE, OR THAT DEFECTS IN THE NEWTON SCORE CARD WILL BE CORRECTED. FURTHERMORE, TROPICAL SOFTWARE DOES NOT WARRANT OR MAKE ANY REPRESENTATIONS REGARDING THE USE OR THE RESULTS OF THE USE OF THE NEWTON SCORE CARD OR IN TERMS OF THEIR CORRECTNESS, ACCURACY, RELIABILITY, OR OTHERWISE. NO ORAL OR WRITTEN INFORMATION OR ADVICE GIVEN BY TROPICAL SOFTWARE OR AN TROPICAL SOFTWARE AUTHORIZED REPRESENTATIVE SHALL CREATE A WARRANTY OR IN ANY WAY INCREASE THE SCOPE OF THIS WARRANTY. SHOULD THE NEWTON SCORE CARD PROVE DEFECTIVE, YOU (AND NOT TROPICAL SOFTWARE OR AN TROPICAL SOFTWARE AUTHORIZED REPRESENTATIVE) ASSUME THE ENTIRE COST OF ALL NECESSARY SERVICING, REPAIR OR CORRECTION. THE LICENSE FEES FOR THE NEWTON SCORE CARD REFLECT THIS ALLOCATION OF RISK. SOME JURISDICTIONS DO NOT ALLOW THE EXCLUSION OF IMPLIED WARRANTIES, SO THE ABOVE EXCLUSION MAY NOT APPLY TO YOU.\n5. Limitation Of Liability. UNDER NO CIRCUMSTANCES INCLUDING NEGLIGENCE, SHALL TROPICAL SOFTWARE BE LIABLE FOR ANY INCIDENTAL, SPECIAL OR CONSEQUENTIAL DAMAGES THAT RESULT FROM THE USE OR INABILITY TO USE THE NEWTON SCORE CARD, EVEN IF TROPICAL SOFTWARE OR AN TROPICAL SOFTWARE AUTHORIZED REPRESENTATIVE HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. SOME JURISDICTIONS DO NOT ALLOW THE LIMITATION OR EXCLUSION OF LIABILITY FOR INCIDENTAL OR CONSEQUENTIAL DAMAGES SO THIS LIMITATION MAY NOT APPLY TO YOU. In addition, in no event shall Tropical Software's total liability to you for all damages, losses, and causes of action (whether in contract, tort (including negligence or otherwise) exceed the amount paid for this License.\n6. Copyright & Trademark. (a) As a condition of Tropical Software's license grant, you shall not remove any copyright notices or proprietary legends contained within the Tropical Software.\n7. Controlling Law and Severability. This License shall be governed by the laws of the United States and the State of California. If for any reason a court of competent jurisdiction finds any provision, or portion thereof, to be unenforceable, the remainder of this License shall continue in full force and effect.\n8. Complete Agreement. This License constitutes the entire agreement between the parties with respect to the use of the Newton Score Card and supersedes all prior or contemporaneous understandings regarding such subject matter. No amendment to or modification of this License will be binding unless in writing and signed by Tropical Software.",
+   "chars": 5489
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "scorecrd.zip",
+   "size": 113199,
+   "role": "archive",
+   "download": "added/games/ScoreCard1.2/scorecrd.zip",
+   "added": true
+  },
+  {
+   "file": "scorecrd.zip/scorecrd/NID20.PKG",
+   "size": 27268,
+   "role": "package",
+   "download": "unpacked/e3a800af08e1/NID20.PKG",
+   "added": true
+  },
+  {
+   "file": "scorecrd.zip/scorecrd/ML-Rost.pkg",
+   "size": 92004,
+   "role": "package",
+   "download": "unpacked/e4a9ebccda7f/ML-Rost.pkg",
+   "added": true
+  },
+  {
+   "file": "scorecrd.zip/scorecrd/readme.htm",
+   "size": 10315,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "scorecrd.zip/scorecrd/Stadiums.pkg",
+   "size": 9332,
+   "role": "package",
+   "download": "unpacked/4f9578697e67/Stadiums.pkg",
+   "added": true
+  },
+  {
+   "file": "scorecrd.zip/scorecrd/NSC.pkg",
+   "size": 107540,
+   "role": "package",
+   "download": "unpacked/e5ace5ba43bd/NSC.pkg",
+   "added": true
+  },
+  {
+   "file": "scorecrd.zip/scorecrd/license.htm",
+   "size": 5921,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "scorecrd.zip/scorecrd/Rosters.pkg",
+   "size": 18780,
+   "role": "package",
+   "download": "unpacked/001d98b95f5e/Rosters.pkg",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

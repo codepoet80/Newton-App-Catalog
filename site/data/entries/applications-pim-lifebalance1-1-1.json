@@ -6,6 +6,12 @@
    "kind": "text",
    "text": "Life Balance 1.1.1\nMay 21, 1997\n\n\nThis version of Life Balance is compatible with the MessagePad 2000, and adds several new features requested by our customers. Please read this entire document, since it describes some differences from the instructions in the printed manual.\n\n\nWhich version to install\n\nLife Balance now comes in two versions, one for Newton 1.x units, and one for Newton 2.x units.  Use the Newton 1.x version if you have an older Newton or need to beam outline items to someone using an older Newton. All other users should install the Newton 2.x version, which is smaller and faster.\n\nThere may be a delay the first time you run the new version of Life Balance while it updates your outline. After that, it should run much faster.\n\n\nChoosing an installer\n\nOn the Macintosh,  we've included the Newton Package Installer which works for all Newtons and all Macintoshes.\n\nOn Windows, there are two different versions of the Newton Package Installer, depending on which version of the Newton operating system you are using. If you have a Newton 1.x system, then you can use the program NEWTINST.EXE directly from the floppy disk. If you have a Newton 2.x system, then you use the NPI2.EXE in the NPI2 folder. Check out the README.WRI file in that folder for details from Apple on how to use the installer for Newton 2.x.\n\nSome users have reported problems installing Life Balance from Windows under certain circumstances. Either the installation will fail halfway through, or the installation will appear to succeed, but an error will appear stating that the package may not be compatible with this Newton.  In either case, following these guidelines usually solves the problem:\n\n     • Make sure that both the Newton Package Installer and the Newton are set to use a serial port speed of 9600. Higher speeds are not reliable.\n\n     • Make sure that you have the latest Newton system update installed on your Newton. The latest system updates can be found on the web at <http://support.info.apple.com/tso/tso-Newton.html>.\n\n     • Install to internal memory instead of a memory card, by making sure that the \"Save new info and packages on this card\" option in the Card application is not checked. On Newton 2.x units, you can move Life Balance to the card after it is successfully installed.\n\nThe following filenames are used on Windows:\nLB111-1x.PKG\t             Life Balance 1.1.1 for Newton 1.x\nLB111-2x.PKG\t             Life Balance 1.1.1 for Newton 2.x\nLBH-11.PKG\t               Life Balance Help 1.1\n\n\nNew features\n\nv\tThe Outline contains a new button called Items. Under this button are commands to Expand All and Collapse All items in the outline.\n\nv\tIn the Outline, the action (envelope) button contains a new command to Duplicate a section of the outline.\n\nv\tWhen viewing the details for an item, the new uItem: popup menu allows you to move directly to the item's parents and children. This is especially useful when adjusting priorities from within the To-do list.\n\nv\tA new button with the Llamagraphics “double-L” logo allows you to iconify the program without closing it. You can drag the iconified button to any convenient location on the screen. Note that while Life Balance is iconified, it is still running and taking up memory. If you get errors in other software while Life Balance is iconified, close Life Balance instead of using the iconify feature.\n\nv\tThe Move to card command has been replaced by the standard filing (folder) button, which provides support for multiple memory cards. (Newton 2.x version only)\n\nv\tNewton 2.x native routing provides additional mail/print/fax options, including Copy to Notes. (Newton 2.x version only)\n\n\nChanges\n\nv\tThe Update command in the Outline is now under the Items button, and it now behaves identically to the Update button in the To-do list.\n\nv\tBeaming a section of the outline now generates a single item in the Outbox rather than multiple items. (Newton 2.x version only.) Beaming is not supported between the Newton 1.x and the Newton 2.x versions of Life Balance. If you need to beam Life Balance items between a Newton 1.x unit and a Newton 2.x unit, then you must run the Newton 1.x version of Life Balance on both units.\n\nv\tProgress indicators are now sensitive to the speed of the Newton. They may not appear at all if the operation will take less than a second.\n\nv\tMany operations are faster on Newton 2.x units. Closing the application is noticably faster.\n\n\nBug fixes\n\nv Several operations involving the built-in Dates application that could cause crashes have been fixed. If you still have trouble posting items to Dates after installing this update, contact us or check our web site for the Dates Checker utility, which can identify and repair corrupted data in the Dates application. (This is more likely to occur if you have restored data from a Newton 1.x unit.)\n\nv Dates that recur every month at the end of the month will now be scheduled for every month, not just in months with sufficient numbers of days. For instance, if you schedule an item on January 31 that repeats every month, it will now correctly appear on February 28 and April 30.\n\nv Beaming now works correctly on MessagePad 130 units.\n\nv A bug in version 1.1 that prevented the 1.x version from running on MessagePad 100 units has been fixed.\n\n\nLlamagraphics, Inc.\n401 King Street\nFranklin, MA 02038-2339\nUSA\n\nWWW:\thttp://www.llamagraphics.com/\nEmail:\tinfo@llamagraphics.com\nOrders:\t1-800-505-6198\nFax:\t1-508-520-5201",
    "chars": 5482
+  },
+  {
+   "file": "1.0.2 demo/lbdemo.zip/lbdemo/Comments.txt",
+   "kind": "text",
+   "text": "Life Balance 1.0.2 demo - for use with Newton 1.3 or 2.0 - Life Balance is\nsoftware for the Newton that helps people with very complex to-do lists set\npriorities. Items on a to-do list can have a high priority for different reasons:\nbecause they are important, because the deadline is near-at-hand, because you are\nin the right place to take action, or because you have been neglecting the task.\nLife Balance uses fuzzy logic techniques to balance these conflicting goals and\nprovide you with a simple, sorted list of tasks that you can do right here, right\nnow. SRP $69.95 US dollars Our web site contains the complete manual, a\nwalkthrough of the software, frequently asked questions and other useful\ninformation. http://www.llamagraphics.com/",
+   "chars": 745
   }
  ],
  "images": [],
@@ -28,6 +34,27 @@
    "role": "document",
    "kind": "text",
    "download": "unna/applications/pim/LifeBalance1.1.1/Readme.txt"
+  },
+  {
+   "file": "1.0.2 demo/lbdemo.zip",
+   "size": 87702,
+   "role": "archive",
+   "download": "added/applications/pim/LifeBalance1.1.1/1.0.2 demo/lbdemo.zip",
+   "added": true
+  },
+  {
+   "file": "1.0.2 demo/lbdemo.zip/lbdemo/Comments.txt",
+   "size": 756,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "1.0.2 demo/lbdemo.zip/lbdemo/LBdemo.pkg",
+   "size": 228948,
+   "role": "package",
+   "download": "unpacked/82cb75e44331/LBdemo.pkg",
+   "added": true
   }
  ],
  "notPackages": []

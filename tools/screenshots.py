@@ -53,8 +53,19 @@ def main_symbol(entry):
         for p in pk['parts']:
             if p.get('app') and p.get('title') == entry['title']:
                 return p['app']
+    # else the main package's app, before a registration helper's or a sampler's
+    for pk in entry['packages']:
+        for p in pk['parts']:
+            if p.get('app') and pk.get('role') == 'main':
+                return p['app']
     syms = entry.get('appSymbols') or []
     return syms[0] if syms else None
+
+
+def package_of(entry, sym):
+    """The package with this app: of two (languages, versions), the main one."""
+    found = [pk for pk in entry['packages'] if any(p.get('app') == sym for p in pk['parts'])]
+    return next((pk for pk in found if pk.get('role') == 'main'), found[0] if found else None)
 
 
 def clock_for(entry):
@@ -297,7 +308,7 @@ def attempt(entry, data_dir, home, blank_hash, sym, clock, together=False):
         run_book(entry, data_dir, home, result)
         take_shot(entry, data_dir, home, blank_hash, result)
         return result
-    main = sym and next((pk for pk in entry['packages'] if any(p.get('app') == sym for p in pk['parts'])), None)
+    main = sym and package_of(entry, sym)
     if not main:
         result['error'] = 'no app to open'
         return result
@@ -407,7 +418,7 @@ def run_entry(entry, data_dir, home, blank_hash):
     for n, (clock, together) in enumerate(tries):
         if together and not (sym and entry['kind'] == 'application'):
             break
-        main = next((pk for pk in entry['packages'] if any(p.get('app') == sym for p in pk['parts'])), None)
+        main = package_of(entry, sym)
         if together and main and not companions(entry, main) and clock is None:
             continue   # nothing to add: go on to the clock
         try:

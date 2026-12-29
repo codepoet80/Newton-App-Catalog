@@ -1,0 +1,64 @@
+{
+ "id": "applications-enye1-0",
+ "docs": [
+  {
+   "file": "enye.zip/enye/Read.Me",
+   "kind": "text",
+   "text": "E–ye \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tv 1.0\nSpanish translation software for the Newton MessagePad and related devices\nby JR Adams\n\nOverview\n\nE–ye is a Newton-compatible package designed for rapid look up of translations from English to Spanish or Spanish to English. Additionally, it allows for rapid entry of new translations with its built-in keyboard of accented characters. E–ye works with the MessagePad's built-in Find feature in order to find translations while E–ye is open, or when it isn't. In the future, E–ye will allow translation of complete sentences via the MessagePad's Intelligent Assistance function.\n\nHow To Contact the Author\n\nby email:\tjradams@kagi.com\n\non the WWW:\thttp://marlin.utmb.edu/~jradams/\n\nby fax:\t(409) 765-4393\n\nDictionary\n\nCurrently, E–ye utilizes a dictionary that is placed on your PDA by the accompanying package called \"SoupBuilder.\"  Once you tap on the \"Add Soup\" button, prepare to wait a while.  The package will enter a dictionary of over 1250 words so it takes some time...\n\nProgram Use\n\nE–ye is a very simple Newton-compliant package.  A release of full documentation is immintent and can be retrieved from the WWW page listed above in \"How To Contact...\"  Contact the author via the other recommended methods if you cannot obtain the documentation by that method.\n\nShareware notice\n\nE–ye is being released as shareware- if you use E–ye for a period greater than 10 days to 2 weeks, you must pay the fee in order to legally continue using the package.  JR Adams and Kagi Shareware have come to an agreement on payment procedures.  Please see the accompanying documentation entitled \"Register Read Me\" for information on how to pay the $10 shareware fee.  Flash Sheridan deserves thanks for the creation of the Register package that should be placed on your Newton.  Watch for a method to register E–ye via Kagi and the WWW on the home page listed above under \"How to Contact...\"  Thanks for trying E–ye and thanks for registering it!",
+   "chars": 1991
+  },
+  {
+   "file": "enye.zip/enye/ReadMe Register",
+   "kind": "text",
+   "text": "About Newton Register\n\nNewton Register lets you pay for a shareware program with a credit card via electronic mail.  Your payment will be sent to the Kagi Shareware clearing house (or another, if you prefer) and forwarded, minus a percentage, to the author.  If you have PocketMoney (or any Newton application which supports the Financial Package Posting Standard), the transaction may be automatically entered into your records.\n\nRequirements\n\nRegister supports but does not require the ScrollingDoPopup extension; if you have the extension installed, you may try to register any program installed on your Newton, not merely those programs pre-configured in RegisterÕs menu.  If you choose a program from beneath the ÒIn Your ExtrasÓ line, see the caveat below.\nThe program you are registering gets a chance to react to your registration; for example, if the program has expired, it might extend the expiration date.\n\nPaying for a Program\n\nTo pay for a program, select it from the ÒProgramÓ pop-up menu, select the price,* and enter your credit card information.  Then select ÒMailÓ  from the envelope button; Register will look up your name and address and generate the proper form.  Double-check the form, then press the ÒMailÓ button.\n*If youÕre unsure of the price, enter Ò<Ó followed by the most youÕre willing to pay.  A clearing house which supports this feature (none, as yet) will look up the proper amount and bill it if itÕs less than or equal to the figure you specified.\n\nSecurity\n\nNote that Register merely sets up a mail message; the responsibility for actually executing it is yours.  In particular, you may not want to risk sending your credit card number via email.  If demand warrants, in the future Kagi Shareware may accept PGP encrypted credit card numbers.  The ÒnormalÓ encoding method should discourage casual sniffers, but is not as secure as PGP.  Other methods should be used only for registration companies other than Kagi.\n\nCredit Card Numbers\n\nFor security reasons, I donÕt let you store your credit card number.  Sorry.  But if youÕve stored the number somewhere else, you can enter the entire number (or NetCash certificate) into the first field.\n\n\nCaveat\n\nIf you try to register one of the programs beneath the ÒIn Your ExtrasÓ line, if the author has not given Kagi Shareware permission to collect payments, Kagi will try to email you notification that your registration did not succeed.\nAuthors interested in receiving checks from Kagi Shareware should send their mailing address and developer signature to shareware@kagi.com.  For use of this program with shareware clearing houses other than Kagi Shareware, see below, under ÒFor Programmers.Ó\n\nCash and Checks\n\nKagi Shareware can accept checks in US dollars, or cash in many major currencies.  But please donÕt send cash or checks until you have received a registration number which must accompany your payment.  To do this, select the program you wish to pay for, and send an email message with the payment method set to ÒQueryÓ.  You will receive an email reply with further instructions.\n\nFor Programmers\n\nProtoMoneyButton\n\nIf you want to add a registration button to your package, I provide sample code to make this almost trivial, available on my home page.  In the simplest case, just make sure that the constants  kAppSymbol and kSharewareFee are defined, add the file MoneyButtonProto to your project, and drag out an instance of a ProtoMoneyButton.  This will put a Ò$Ó button on your packageÕs status bar.  When the user presses the button, Register will be opened with your package and shareware fee selected.\n\nSharewareFee slot\n\nI  suggest that programmers who donÕt want to use a protoMoneyButton at least put a slot at the top level of their packages named SharewareFee, preferably containing an integer number of US dollars.\nRegister will also report the value of a top level slot named Version or VersionString.\n\n\nThe :IPaid() Method\n\nAfter the user has successfully entered his credit card number and selected your package, Register will try to call your top-level method entitled Ò:IPaid(frame)Ó, if it exists.  See the sample code for details; one possible use is, if you have a nag dialog for unregistered users, to disable it for a week or two, presumably until youÕve been notified of the userÕs registration.\n\nAn Open Standard\n\nThe sample code shows how to do a great deal more customization.  In particular, you donÕt have to have your shareware payments sent to Kagi; you can even use my sample code to call another registration package.  The sample code and the :ExternalRegister(RegFrame) protocol are free to be modified and used for any reasonable purpose, specifically including use with competing registration programs and shareware clearing houses.  I intend this to be a fully open standard.\n\nOther Clearing Houses\n\nA competing shareware clearing house can even supply its own encoding method by using the EncodingType and EncodingFunction slots in the registration frame.  The ÒnormalÓ encoding scheme is proprietary to Kagi; I will supply the decoding algorithm for the ÒminimalÓ encoding scheme to any clearing house of whose good faith I am convinced.  Note that the supplemental encoding function in the sample code is for illustrative purposes only and may not deter a skilled cryptanalyst.\n\nShareware Fee\n\nRegister itself is freely distributable but not free; itÕs shareware, but with an unusual fee structure.  If your users use it to register your software with Kagi, you donÕt have to worry about the fee; my 1% royalty will be collected by Kagi.  For use with other shareware clearing houses (or if you have the payment sent to you directly), the shareware fee for using Register (not the sample code) is still 1%, payable by the recipient of the payment.\n\n\nWhere to getÉ\n\nScrollingDoPopup\n\nHardy MaciaÕs ScrollingDoPopup extension should be available on CompuServe, America OnLine, eWorld, the University of Iowa Newton Archive <URL:\nftp://newton.uiowa.edu/pub/newton/>, and on my home page at <URL:\nftp://ftp.rahul.net/pub/flasheridn/\nhardymacia/ScrollingDoPopup.sit.hqx>\n\nFinancial Package Posting Standard\n\nThe specifications for the Financial Package Posting Standard should be in the above places or\n<URL:ftp://ftp.rahul.net/pub/\nflasheridn/hardymacia/\nFinancialPostingStandard.txt>\n\nMy Stuff\n\nThe registration sample code should be at <URL:ftp://ftp.rahul.net/pub/\nflasheridn/developers/\nRegisterSampleCode.sit.hqx>\n\nThe latest version of Register should be at <URL:ftp://ftp.rahul.net/pub/\nflasheridn/Register.sit.hqx>\n\nKagi Shareware\n1442-A Walnut Street #392\nBerkeley, California, 94709-1405 USA\nEmail: shareware@kagi.com\nFAX: +1 510 652 6589\n\nDonÕt send checks or money to this address until you have received confirmation that Kagi can accept payment for the program you are trying to register, and a registration number, which must accompany your payment.  Cash received without a confirmation number may be donated to charity, and checks may be shredded.\n\nThe Author\n\nPlease send any comments about this program to FlaSheridn@kagi.com.\n\nFlash Sheridan\n180A Hamilton Avenue #601\nPalo Alto, California 94301-1682\n<URL:ftp://ftp.rahul.net/pub/flasheridn/>\n<URL:http://www.rahul.net/flasheridn/>\n\nCopyright and Acknowledgment\n\nThis program may be freely distributed, and is free to end users; ©1994 Flash (K.J.) Sheridan.  Programmers and shareware clearing houses should see above for licensing details.\nIt was inspired by Peter N LewisÕs Register for the Macintosh, but problems with the Newton version are not his fault.  Thanks to Chris Owen for the credit card checking code, and to Hardy Macia and Rob Bruce for the buttons.\n\nVersion 1.0",
+   "shared": true,
+   "chars": 7687
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "enye.zip",
+   "size": 72554,
+   "role": "archive",
+   "download": "added/applications/Enye1.0/enye.zip",
+   "added": true
+  },
+  {
+   "file": "enye.zip/enye/Enye.pkg",
+   "size": 29616,
+   "role": "package",
+   "download": "unpacked/40d5063b1253/Enye.pkg",
+   "added": true
+  },
+  {
+   "file": "enye.zip/enye/Read.Me",
+   "size": 2019,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "enye.zip/enye/Register 1.0.1",
+   "size": 65116,
+   "role": "package",
+   "download": "unpacked/7856380db7fa/Register 1.0.1.pkg",
+   "added": true
+  },
+  {
+   "file": "enye.zip/enye/SoupBuilder.pkg",
+   "size": 116036,
+   "role": "package",
+   "download": "unpacked/a7584e7248b6/SoupBuilder.pkg",
+   "added": true
+  },
+  {
+   "file": "enye.zip/enye/ReadMe Register",
+   "size": 7817,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}
