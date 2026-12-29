@@ -1533,5 +1533,334 @@
  "utilites-newtcasepkgmgrdemo1-09": {
   "title": "NewtCase Package Manager 1.09 (demo)",
   "note": "This demo stops working 30 days after you install it. The full version 1.2 is in the entry NewtCase PkgMgr."
+ },
+ "games-textadventures-z5": {
+  "title": "Text adventures for the Z-machine, version 5",
+  "kind": "document",
+  "note": "These do not play on a Newton today: YAZI answers “can only play V1 to V3 games”. They are kept for when a newer interpreter comes along. The story file inside each package is complete, and the same games play on a computer with Frotz. The authors distribute nearly all of them through the Interactive Fiction Archive (ifarchive.org); the Scott Adams games are shareware that may be freely downloaded.",
+  "compat": {
+   "minOS": null,
+   "os1": false,
+   "os20": false,
+   "os21": false,
+   "mp100": false,
+   "mp120_20": false,
+   "mp2000": false,
+   "emate": false
+  }
+ },
+ "games-gusssdeath": {
+  "title": "Guss's Death",
+  "requires": [
+   "games-yazi1"
+  ],
+  "note": "Needs YAZI. Open YAZI, tap the [i] button and choose Guss's.",
+  "kind": "application"
+ },
+ "games-yazi1": {
+  "note": "Version 1.1 is the newest: yazi_1x.pkg for Newton OS 1.x, yazi_2x.pkg for 2.0 and later. It plays Z-machine stories of versions 1 to 3 only, not the version 5 stories most later games use. Unregistered, it will not restore a game saved after more than 50 moves."
+ },
+ "games-learnfast2-2b2": {
+  "title": "LearnFast 2.2b2"
+ },
+ "internet-email-mailv5-2-1": {
+  "title": "Mail V 5.2.1",
+  "note": "Version 6.0.0 is a separate entry, and newer."
+ },
+ "internet-web-browsers-newtscape2-1e2": {
+  "title": "NewtsCape 2.1e2",
+  "compat": {
+   "minOS": "2.0",
+   "os1": false,
+   "mp100": false
+  },
+  "note": "The help, plugins and source are in the entries NewtsCape and NewtsCape source."
+ },
+ "internet-pocketcall2-1-1": {
+  "title": "PocketCall 2.1.1",
+  "note": "Use the packages marked 2.0 Only on Newton OS 2.0 and later, and the OS 1.3 ones on older Newtons. PocketCall asks for a serial number; the demo does not need one."
+ },
+ "applications-stanfordmap1-1": {
+  "title": "Stanford Map 1.1",
+  "note": "Version 1.5 is a separate entry, and newer."
+ },
+ "utilites-newtnoteshlm1-0": {
+  "title": "NewtNotes HyperLink Manager 1.0",
+  "kind": "extension",
+  "requires": [
+   "applications-hypernewt-2-63-en"
+  ]
+ },
+ "utilites-notionhlm1-0": {
+  "title": "Notion HyperLink Manager 1.0",
+  "kind": "extension",
+  "requires": [
+   "applications-hypernewt-2-63-en"
+  ]
+ },
+ "utilites-alarms-clocks-timers-alarmclock1-4": {
+  "title": "AlarmClock 1.4",
+  "note": "For Newton OS 1.x only: on 2.0 and later it asks you to use version 2 instead. Coming from AlarmClock 1.2 or older, install AC 1.x Prefs Fix first. Version 2.7, for Newton OS 2, is a separate entry.",
+  "compat": {
+   "minOS": "1.x",
+   "os20": false,
+   "os21": false,
+   "mp2000": false,
+   "emate": false
+  }
+ },
+ "utilites-notes-enhancements-biggernotes1-0": {
+  "title": "BiggerNotes 1.0",
+  "kind": "extension"
+ },
+ "utilites-patches-newtworksfix1-0": {
+  "title": "NewtWorks Fix 1.0",
+  "kind": "extension",
+  "compat": {
+   "minOS": "2.1",
+   "os1": false,
+   "os20": false,
+   "mp100": false,
+   "mp120_20": false
+  },
+  "note": "Newton Works must be installed and not frozen."
+ },
+ "utilites-power-batterycounter1-0b1": {
+  "title": "BatteryCounter 1.0b1"
+ },
+ "utilites-setautodock1-0": {
+  "title": "Set AutoDock 1.0"
+ },
+ "utilites-simplearchive0-1": {
+  "title": "SimpleArchive 0.1"
+ },
+ "utilites-sbmutilities": {
+  "title": "SBM Utilities",
+  "note": "Each archive holds one utility. Several are shareware and ask for a registration code."
+ },
+ "utilites-assisttodos1-0": {
+  "title": "Assist Todos 1.0",
+  "kind": "extension"
+ },
+ "utilites-emailservices1-0": {
+  "title": "Email Services 1.0",
+  "kind": "extension",
+  "note": "Shareware. After installing, find Email Services in Prefs."
+ },
+ "utilites-phoneservices1-0": {
+  "title": "Phone Services 1.0",
+  "kind": "extension",
+  "note": "Shareware. After installing, find Phone Services in Prefs."
+ },
+ "utilites-backlight-silk1-1": {
+  "title": "Silk 1.1",
+  "note": "Version 2.02 is a separate entry, and newer."
+ },
+ "utilites-dates-enhancements-snoozey1-01": {
+  "title": "Snoozey 1.01",
+  "kind": "extension",
+  "note": "Version 2.0.1 is a separate entry, and newer."
+ },
+ "utilites-catamountenhancementpack2-2": {
+  "title": "Catamount Enhancement Pack 2.2",
+  "kind": "extension"
+ },
+ "development-languages-nsbasic3-61": {
+  "title": "NS BASIC 3.61",
+  "compat": {
+   "minOS": "2.0",
+   "os1": false,
+   "mp100": false
+  },
+  "note": "It asks for a serial number the first time you open it. Released under the MIT License."
+ },
+ "development-source-nsbasicsource": {
+  "title": "NS BASIC source",
+  "kind": "document"
+ },
+ "development-languages-newtcard1-0": {
+  "title": "NewtCard 1.0",
+  "kind": "application",
+  "compat": {
+   "minOS": "2.0",
+   "os1": false,
+   "mp100": false
+  },
+  "note": "Install NewtCard.pkg, then the Home stack. It asks for a serial number when it opens. Released under the MIT License.",
+  "roles": {
+   "NewtCard.pkg": "main",
+   "NewtDraw.pkg (MP2K only!)": "part",
+   "Stacks/Address.pkg": "part",
+   "Stacks/FlashCds.pkg": "part",
+   "Stacks/Home.pkg": "part",
+   "Stacks/Recipe.pkg": "part",
+   "Stacks/Tour.pkg": "part",
+   "Stacks/album.pkg": "part",
+   "Stacks/dilbert.pkg": "part",
+   "Stacks/dino.pkg": "part",
+   "Stacks/mathland.pkg": "part",
+   "Utils/PackIt.pkg": "part",
+   "Utils/XPort Lite/Newton/XPort.pkg": "part"
+  }
+ },
+ "development-source-newtcardsource": {
+  "title": "NewtCard source",
+  "kind": "document"
+ },
+ "development-source-newtscapesource": {
+  "title": "NewtsCape source",
+  "kind": "document"
+ },
+ "development-source-newtdevelopmentenvironmentsource": {
+  "title": "Newt Development Environment source",
+  "kind": "document"
+ },
+ "development-source-newtvncsource": {
+  "title": "newtVNC source",
+  "kind": "document"
+ },
+ "development-source-sloupsource": {
+  "title": "Sloup source",
+  "kind": "document"
+ },
+ "development-source-wabasource": {
+  "title": "Waba source",
+  "kind": "document"
+ },
+ "development-source-cryptosource": {
+  "title": "Crypto source",
+  "kind": "document"
+ },
+ "development-tools-ntx": {
+  "title": "NTX"
+ },
+ "development-documentation-newtonpapers": {
+  "title": "Papers on NewtonScript and the Newton"
+ },
+ "apple-software-welcometonewton2-0cd": {
+  "title": "Welcome to Newton 2.0 (CD)",
+  "note": "A 416 MB download. The disc uses the old Mac OS Standard format, which recent versions of macOS no longer open; use an older Mac or an emulator."
+ },
+ "apple-software-newton96cd": {
+  "title": "Newton 96 (CD)",
+  "kind": "document",
+  "note": "The disc image is a 7-Zip archive. The demos and shareware are also here one by one."
+ },
+ "apple-software-2100cdrom-german": {
+  "title": "MessagePad 2100 CD (German)",
+  "kind": "document",
+  "note": "The full disc image, plus the Newton packages and manuals one by one."
+ },
+ "apple-software-emateconnectivitycd": {
+  "title": "eMate Connectivity CD",
+  "kind": "document",
+  "note": "The programs in parts 1 to 4 are for the Macintosh of the time."
+ },
+ "apple-documentation-newton2-0booklet": {
+  "title": "Newton 2.0 booklet"
+ },
+ "sounds-1-800-newton": {
+  "title": "1-800-Newton",
+  "kind": "document"
+ },
+ "utilites-patches-lanternpatch1-0": {
+  "title": "Lantern Patch 1.0",
+  "kind": "extension"
+ },
+ "books-fiction-poetry-classics-asmugglertal": {
+  "title": "Doctor Syn: A Smuggler Tale of the Romney Marsh"
+ },
+ "books-fiction-poetry-classics-bettyzane": {
+  "title": "Betty Zane"
+ },
+ "books-fiction-poetry-classics-desrtgold": {
+  "title": "Desert Gold"
+ },
+ "books-fiction-poetry-classics-ridpurpsage": {
+  "title": "Riders of the Purple Sage"
+ },
+ "books-fiction-poetry-pulp-assassinleagu": {
+  "title": "The Assassins' League"
+ },
+ "books-fiction-poetry-pulp-azurering": {
+  "title": "The Azure Ring"
+ },
+ "books-fiction-poetry-pulp-boxivdrag": {
+  "title": "Box of the Ivory Dragon"
+ },
+ "books-fiction-poetry-pulp-caverndamnd": {
+  "title": "Cavern of the Damned"
+ },
+ "books-fiction-poetry-pulp-citadelhell": {
+  "title": "The Citadel of Hell"
+ },
+ "books-fiction-poetry-pulp-citylivdead": {
+  "title": "City of the Living Dead"
+ },
+ "books-fiction-poetry-pulp-cityofflaming": {
+  "title": "City of Flaming Shadows"
+ },
+ "books-fiction-poetry-pulp-cursedeath": {
+  "title": "Curse of the Waiting Death"
+ },
+ "books-fiction-poetry-pulp-deathsbh": {
+  "title": "Death's Bright Halo"
+ },
+ "books-fiction-poetry-pulp-demonssnsw": {
+  "title": "Demons of Snake Swamp"
+ },
+ "books-fiction-poetry-pulp-empireofdoom": {
+  "title": "Empire of Doom"
+ },
+ "books-fiction-poetry-pulp-fearmerch": {
+  "title": "The Fear Merchants"
+ },
+ "books-fiction-poetry-pulp-ghostoftt": {
+  "title": "The Ghost of Towneley Towers"
+ },
+ "books-fiction-poetry-pulp-goldenghoul": {
+  "title": "The Golden Ghoul"
+ },
+ "books-fiction-poetry-pulp-greatspy": {
+  "title": "The Great Spy System, or, Nick Carter's Promise to the President"
+ },
+ "books-fiction-poetry-pulp-monkeygod": {
+  "title": "The Monkey God"
+ },
+ "books-fiction-poetry-pulp-secvar": {
+  "title": "Second Variety"
+ },
+ "books-fiction-poetry-pulp-servantofbe": {
+  "title": "Servant of the Beast"
+ },
+ "books-fiction-poetry-pulp-squadcorpse": {
+  "title": "Squadron of Corpses"
+ },
+ "books-fiction-poetry-pulp-swordsflor": {
+  "title": "Swords for Florence"
+ },
+ "books-fiction-poetry-pulp-themadhorde": {
+  "title": "The Mad Horde"
+ },
+ "books-fiction-poetry-pulp-talismandoo": {
+  "title": "Talisman of Doom"
+ },
+ "books-fiction-poetry-pulp-terrorstm": {
+  "title": "The Terror's Trademark"
+ },
+ "books-fiction-poetry-pulp-valleycroen": {
+  "title": "Valley of the Croen"
+ },
+ "books-fiction-poetry-pulp-vampirestaffel": {
+  "title": "The Vampire Staffel"
+ },
+ "books-fiction-poetry-pulp-wheeldeath": {
+  "title": "The Wheel of Death"
+ },
+ "books-fiction-poetry-pulp-wingsblack": {
+  "title": "Wings of the Black Death"
+ },
+ "books-fiction-poetry-pulp-zeppelinsv": {
+  "title": "Zeppelins Vanish"
  }
 }

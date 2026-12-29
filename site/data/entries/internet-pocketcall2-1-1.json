@@ -1,0 +1,206 @@
+{
+ "id": "internet-pocketcall2-1-1",
+ "docs": [
+  {
+   "file": "PC_Demo/PC_Notes.doc",
+   "kind": "word",
+   "text": "PocketCall 2.1 Demo Notes\n\nPlease Note:\nThere are two versions of the PocketCall Demo package. One, named “Demo_20.pkg” is for Newtons running Newton OS 2.0. The other package, named “Demo_13.pkg” is for Newtons running Newton OS 1.3. Make sure you are using the latest system update for your particular machine before using PocketCall on it. The “Demo_13.pkg” will work on Newton OS 2.0 machines, but the package for 2.0 machines only is highly recommended as it is smaller and faster.\n=======\nThis demonstration version of PocketCall is the same as the full working version, with the following exceptions:\n1. It will only connect for a total of 30 minutes. After that time has elapsed, PocketCall will not allow you to Connect or Wait for Call. PocketCall will not cut a connection off if the 30 minute limit expires while you are online, however you won’t be able to connect again.\n2. This demonstration version includes as part of the package the VT100 Font and the VT100 Terminal emulator package. The full working copy includes these items as separate packages, so you can choose not to install the VT100 package if you don’t want to. Storage space can be more efficiently used with the full working version.\n3. The demonstration version does NOT include the Services application, which is used to set up your various services to connect to, along with their communications parameters and scripts. The full version, of course, includes the Services application.\n4. You must use the PocketCall Prefs command to setup your communications and terminal settings. The demonstration version will NOT store the phone number in PocketCall Prefs - you have to re-enter the phone number of the service each time you connect.\n5. The full version of PocketCall 2.1 includes a small Help Book to remind you of the keyboard shortcuts you can use with the external keyboard on a Newton with OS 2.0. They keyboard shortcuts are outlined below with the PocketCall 2.1 Read Me.\n\n6. If you are currently a PocketCall 1.0 user, you are entitled to a shipping-costs-only upgrade to PocketCall 2.1. Contact Ex Machina for more information. NOTE: To convert your version 1.0 services, you have to run the PocketCall 2.1 Services application once. The demo package does NOT include the Services application, so you should NOT attempt to use these services with the 2.1 demo. You are best off obtaining the full working PocketCall 2.1 package, rather than trying to use the demo.\nFor information on obtaining the full working version of PocketCall 2.1, contact Ex Machina, Inc. at (800) 843-3883 or visit the Ex Machina web site at www.exmachina.com.\n=======\n\n\nPocketCall 2.1 (Full Version) Read Me!\nIMPORTANT!: Before installing PocketCall on your MessagePad, backup all of your data to a PCMCIA memory card, or to your desktop computer using either the Apple Newton 2.0 Connection Kit (for Newton MessagePad 100, 110 and 120) or the Newton Backup Utility for Newton MessagePads with 2.0 of the Newton Operating System.\nAlso, if you are upgrading to version 2.1 of PocketCall from version 1.0, it is very important that you run the Services application once before using PocketCall.  By doing this you will convert the 1.0 formatted services to 2.x format.  If you do not do this, your original scripts may not work.\nIf you are upgrading from PocketCall 2.0, make sure to remove ALL the packages before installing PocketCall 2.1. This includes PocketCall, Services and the VT100 Terminal package, which will reside in the Extensions folder of your Extras drawer if you are using an OS 2.0 Newton.\nPocketCall 2.1 has separated the VT100 font out into a separate package for future compatibility and performance reasons. This means there is one extra package to install! Don’t forget to install it!\nNew Installation Notes!\nPocketCall 2.1 is now provided in two different ways: one for users of OS 1.x machines, and one for users of OS 2.0 machines. They are in separate folders on the installation disks. While the version for 1.x machines will work on 2.0 Newtons, it is highly recommended you install the 2.0-only version, since it is faster and smaller.\nAs mentioned above, the VT100 font is now a separate package that must be installed.\nThere is now a PocketCall Help book which displays the external keyboard shortcuts in case you can’t remember them. This book only works on 2.0 Newtons, and you must install the separate PocketCall Help package to access it. On 1.x Newton, the default system help is opened.\nInstallation into internal storage on an MP100 will be a very tight fit, perhaps impossible if you have anything else installed on your machine. It is highly recommended you use an external modem and put PocketCall on a card if you are using a MP100.\nYou will have to enter your serial number again when you run PocketCall 2.1 the first time. Your PocketCall Prefs will also get reset to factory defaults, if you have made changes in these (such as the number of lines to save in the scrollback buffer) you will have to make them again.\nPlease read the Usage Notes that appear later in this document, some useful information that is not in the manual is presented.\nWhat’s new in PocketCall 2.1\nA number of improvements have been made in PocketCall 2.1 over PocketCall 2.0.  Here is a list of what is new or improved and any details that you need to know about using new features.\nIncreased Performance\nPocketCall 2.1 is significantly faster than PocketCall 2.0. You will notice this most on a Newton device with the Newton OS 2.0 installed. Users of Newton OS 1.x will also notice performance improvements, though PocketCall remains faster on an OS 2.0 machine.\nTo get the best possible performance from PocketCall 2.1, reset your Newton before connecting (push the reset button in the battery compartment). This harms nothing, and guarantees the maximum amount of heap memory will be available to PocketCall. The more heap memory that is available, the faster PocketCall runs.\nPrinting performance to a StyleWriter is much improved on OS 2.0 machines. Faxing is also faster.\nPocketCall in Landscape Mode\nIf you are using an OS 2.0 Newton, you can now rotate the screen and see a full 24 rows by 80 columns terminal window. This is achieved in PocketCall 2.1 with a small 7-point monospaced font (courtesy of Michael Peay). While small, the font is quite readable. What would normally be bold VT100 characters are indicated in this small font by a dotted underline. The font was too small to provide readable bold characters, we think the dotted underline was a good alternative.\nThe use of the small font in landscape mode is an option, there is a new checkbox “Use small font in landscape mode” in PocketCall Prefs:General Settings where you can control which font to use in landscape mode. This checkbox is not visible to Newton OS 1.x users.\nExternal Keyboard Support\nPocketCall 2.1 offers owners of Newton OS 2.0 devices with an external keyboard much more control. First, the return key on the external keyboard now properly acts as the Send button does, and send any text out the connection.\nPocketCall 2.1 provides the following keyboard equivalents if you are using the external keyboard:\nApple-left and right arrow: Scroll the screen left and right.\nApple-up and down arrow: Scroll one line up and down.\nApple-Option-up and down arrow: Scroll one page up and down.\nOption-up, down, right or left arrow: VT100 cursor movement.  Apple-Return: Send whatever text is in the input line without a return appended to it.\nApple-~ (tilde, upper-left-hand corner) is the equivalent for the Escape key, since the Newton keyboard does not have one!\nWith Newton OS 2.0, it is impossible to send certain control characters to the input line. Because of this, PocketCall 2.1 intercepts these control characters and sends them directly out the connection, so they are acted upon immediately (generally, this is what you want anyway). The exceptions to this are: the backspace, tab, return and left and right arrow characters.\nOther New Features\nThere are a couple more new features that appear in PocketCall Prefs:General Settings.\nDraw every incoming line (slower)\nInput line font\nYou can now choose the font and size of the text for the PocketCall Input line.\nOverview Button\nThe silk-screen overview button (belly-button between the up and down arrows) is the equivalent of the Setup Services command from the PocketCall Cmd menu.\nPocketCall Help Book\nOn OS 2.0 Newtons, you can install the PocketCall Help Book and access it from the PocketCall Help item from the Info Button. This book is very small right now, it just shows the external keyboard equivalents in case you can’t remember them.  On OS 1.x Newtons, the default system help book is opened.\n+ The Scripts menu in the Scripting area of the Services application can now scroll on Newton OS 2.0 machines. On 1.x machines, the menu still appears in smaller font to fit as many as possible on the screen, but it doesn’t scroll.\n+ Increased the size of the notepad note that can be created on 2.0 machines with the Copy to Notes command or Capture to Notes script sequence to 5K (this limit remains 3K on 1.x machines). PocketCall determines on the fly just how large a note it can create (since creating notes will cause the NotePad to use up heap space), so sometimes, if you don’t have a lot of free heap memory (this will probably apply to any machine with less memory than a MP130) your captured notes (or notes created with the Copy to Notes function) will not all be the same size and may well be smaller than 5K (a 5K character note will take up over 10K of heap after it is created if the NotePad is your backdrop application, which can be significant).\n+ The VT100 font package has a nice name and icon in the Extras drawer on 2.0 units.\n+ The VT100 Terminal package now has its own nice icon and a better title (in the Extras drawer).\n+ Icons in the Action button in PocketCall application on 2.0 units.\n+ The print format no longer has a frame around it, this will make printing on a StyleWriter faster, since the print head doesn’t have to do something on every line.\n+ If there is no text selected in the terminal area, Append to Input puts up an alert instead of appending the entire contents (well, up to the 500 character maximum) of the terminal text to the input line.\n+ On 2.0 machines, there is no longer an extra blank menu item at the bottom of the Cmd menu. This is necessary on 1.x machines (where it still appears) because repeated tapping of the Cmd menu will dismiss it (which you often do when online, since response is sometimes slow).\n+ Made the scrolling control smaller in order to fit with the smaller amount of height for the input line in landscape mode.\n+ You can now specify that no lines are saved in the scrollback buffer.\n+ A couple new strings added to the “wait for” and “type text” pickers in the scripting part of the Services app.\n+ Added a progress dialog to Services app when you Install Sample Services.\n+ Made a change so that a simple one line script that starts a capture to notes will keep capture turned on when the script finishes (which is basically right away). Normally, capture to notes is automatically stopped when a script finishes executing, just in case the script writer forgets to put the stop capture step into the script (capturing uses up heap and slows things down somewhat). Now it is at least possible to write a simple start capture and stop capture script so you can capture text to the notepad if you know exactly what you want captured.\n\nUsage Notes\nSome useful information that may be important for some particular uses of PocketCall does not appear in the manual. If you use PocketCall with a host system that runs applications that require single-keypress menu selections (such as PINE or Lynx) you may need to turn off sending carriage returns whenever you tap the Send button. The right-hand portion of the Send button is a carriage return toggle, if it highlighted, any text in the input line is sent with a carriage return (and possibly line feed, if that option is turned on in your Terminal Settings). This may upset some applications that expect single-character responses to menu items. If you experience strange behavior, try turning the carriage return toggle off. For external keyboard users (on OS 2.0 machines), be aware of the Apple-Return keyboard equivalent, which sends the text in the input line out the port without the carriage return. This can be very useful!\nBecause of the way PocketCall redraws the screen when a certain amount of data comes in the serial port, or when the cursor moves from one line to another, it is possible that certain VT100 sequences will make it appear that text is not being written to the screen or is being “skipped”. This is normal behavior and an unfortunate necessity since the current crop of Newtons just can’t process and draw every incoming character to the screen. Incoming text has to be processed then drawn in “chunks”, and if the chunk contains some clear line a clear screen command in the middle of it, you may miss seeing some text come in.\nThe Copy to Notes and Copy Screen to Notes functions from the PocketCall Action button are also not adequately explained. Copy to Notes copies any selected terminal text or the entire terminal text if nothing is selected to a new note in the Notepad. Copy Screen to Notes copies the last 24 lines of the terminal text to a new note, it does not copy whatever text is scrolled into view as the name of the function might indicate. Screen in PocketCall terminology means the active terminal area, the portion of text below the dotted line separating the terminal text from the scrollback buffer.\n+ Fix bug extending the highlighting in the terminal window under OS 2.0.\n+ Fix bug deleting services in Services app on 1.x machines.\n+ Fix strange dragging effect/behavior for the PocketCall keyboard.\n+ Fixed problem where scripts might not work properly (Wait For steps) when connected 8 bit/no parity on 2.0 units. This problem still (and always has) exists on 1.x units. Best to connect at 7 bits even parity if running scripts.\n+ Fix display bug on 2.0 units when switching between the various types of script steps in the Script roll item of the Services app.\n+ Fix problem with sending text from scripts (including notepad items) where the text would not get wrapped when being sent. This made it very impractical to send notepad items or large amounts of text from scripts.\n+ Only show the “must disconnect before powering off” alert once, it was possible for it to appear multiple times if you were connected and the Newton wanted to go to sleep.\n+ Fix strange screen drawing problem with faxing on 2.0 units where the terminal text would get drawn while Newton was calculating the number of pages to fax.\n+ Fix off-by-one page number when faxing with a cover sheet on 2.0 Newtons.\n+ Fix cut-off right side of text while printing and faxing.\n+ The call options slip now shows the proper “Will dial” number under OS 2.0.\n+ Fix a problem that could happen on French 1.x units where a -48803 would get thrown trying to open the Connect slip.\n+ Change the font in the Service Scripting area under Wait for in the time-out picker and the “then” picker so that longer strings don’t get chopped off (1200 seconds and skip next step).\n+ Fix bug opening the PocketCall keyboard or any of the VT100 keyboards if you have Graffiti installed.\n\nKNOWN PROBLEMS\nThere are some known problems with this version of PocketCall. They may be resolved in a future update.\n+ Printing just the selected terminal text isn’t supported under OS 2.0 because of slight problems with the 1.x-compatible printing mode.\n+ The old communications code that PocketCall 2.1 is using (in order to be both 1.x and 2.0 compatible) doesn’t seem to want to use the modem dialing preferences that you set in Prefs. This appears to be a bug in the Newton that is not going to get fixed. If you have to do blind dialog (i.e. don’t require a dial tone) you will have to make a modem setup string that includes “X3” as part of it. See your modem manual for more details.\n+ The Scripting area in the Services app is not laid out properly for landscape mode. For now you will just have to change orientation to portrait mode to write scripts.\n+ On OS 1.x Newtons, if you are connected at 8 bits/No Parity, it is possible that some of the “Wait for” steps in your scripts will not get acted on correctly. This is a bug in the Newton ROM communication code, we recommend connecting at 7 bits/Even Parity if possible. This is NOT a problem on 2.0 Newtons.\n+ Printing to a StyleWriter printer and faxing on OS 1.x Newtons can be very slow. This is due to the way that Newton images to these devices. These operations are much faster on OS 2.0 Newtons, as OS 2.0 allows important optimizations during printing and faxing. Note that is it quite possible that faxing will fail due to time-outs on OS 1.x. This situation is much better under OS 2.0, but if there is not enough heap memory available faxing can still be slow enough to fail. Try using Fax Later, and close PocketCall before sending the fax.  Closing the Out Box during sending also helps.\n\n\n_________________________________________________________________\nPocketCall is copyright 1995-96 Ex Machina, Inc.\nPocketCall is a trademark of Ex Machina, Inc.\n\nEx Machina, Inc.\n11 East 26th Street, 16th Floor\nNew York, NY 10010-1042\nUSA\n\nPhone: (212) 843-0000\nFax: (212) 843-0029\n\nAOL: Notify\nCompuServe: 76004,3427\nInternet: techsupport@exmachina.com\nWWW: www.exmachina.com",
+   "chars": 17618
+  },
+  {
+   "file": "PocketCall_-_Macintosh.zip/PocketCall - Macintosh - Imaging Log.txt",
+   "kind": "text",
+   "text": "FAST IMAGER LOG\nPerformed by Applesauce v2.06.1\nwww.applesaucefdc.com\n\nTimestamp: Dec 5, 2025 at 12:34\n\n    Media: 3.5\" Floppy Disk\n Physical: 800K DSDD GCR encoded disk with Apple sector structure. 8-12 x 524 byte sectors per track.\n   Format: Macintosh HFS\n\n== DISK MAP ====================================================================\n\nSIDE 0\n\n   00000000000000001111111111111111222222222222222233333333333333334444444444444444\n   0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF\n00 ................................................................................\n01 ................................................................................\n02 ................................................................................\n03 ................................................................................\n04 ................................................................................\n05 ................................................................................\n06 ................................................................................\n07 ................................................................................\n08 ................................................................\n09 ................................................\n0A ................................\n0B ................\n\nSIDE 1\n\n   00000000000000001111111111111111222222222222222233333333333333334444444444444444\n   0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF\n00 ................................................................................\n01 ................................................................................\n02 ................................................................................\n03 ................................................................................\n04 ................................................................................\n05 ................................................................................\n06 ................................................................................\n07 ................................................................................\n08 ................................................................\n09 ................................................\n0A ................................\n0B ................\n\n\n== CATALOG =====================================================================\n\nPocketCall\n\nCRTR TYPE NAME                             LENGTH  MODIFIED     CREATED\n\nERIK FNDR Desktop                           15419  03 MAR 1994  03 MAR 1994\nNTP1 pkg  PocketCall.pkg                   169258  01 MAR 1994  01 MAR 1994\nNTP1 pkg  Services.pkg                      68830  01 MAR 1994  01 MAR 1994",
+   "chars": 2787
+  },
+  {
+   "file": "PocketCall_-_Windows.zip/PocketCall - Windows - Imaging Log.txt",
+   "kind": "text",
+   "text": "FAST IMAGER LOG\nPerformed by Applesauce v2.06.1\nwww.applesaucefdc.com\n\nTimestamp: Dec 5, 2025 at 13:14\n\n    Media: 3.5\" Floppy Disk\n Physical: 720K DSDD MFM encoded disk with IBM sector structure. 9 x 512 byte sectors per track.\n   Format: FAT12\n\n== DISK MAP ====================================================================\n\nSIDE 0\n\n   00000000000000001111111111111111222222222222222233333333333333334444444444444444\n   0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF\n01 ................................................................................\n02 ................................................................................\n03 ................................................................................\n04 ................................................................................\n05 ................................................................................\n06 ................................................................................\n07 ................................................................................\n08 ................................................................................\n09 ................................................................................\n\nSIDE 1\n\n   00000000000000001111111111111111222222222222222233333333333333334444444444444444\n   0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF0123456789ABCDEF\n01 ................................................................................\n02 ................................................................................\n03 ................................................................................\n04 ................................................................................\n05 ................................................................................\n06 ................................................................................\n07 ................................................................................\n08 ................................................................................\n09 ................................................................................\n\n\n== CATALOG =====================================================================\n\nPOCKETCALL\n\nDAYNARID SYS         1,024   3-03-1994   3:59p DAYNARID.SYS\nDESKTOP                  0   3-03-1994   3:59p DESKTOP\nRESOURCE FRK   <DIR>         3-03-1994   3:59p RESOURCE.FRK\nPOCKETCL PKG       168,972   3-01-1994  12:00p POCKETCL.PKG\nSERVICES PKG        68,544   3-01-1994  12:00p SERVICES.PKG\n\n\\POCKETCALL\\RESOURCE.FRK\n\nDESKTOP             15,419   3-03-1994   3:59p DESKTOP\nPOCKETCL PKG           286   3-03-1994   3:59p POCKETCL.PKG\nSERVICES PKG           286   3-03-1994   3:59p SERVICES.PKG",
+   "chars": 2786
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "PocketCall_-_Macintosh.zip",
+   "size": 426196,
+   "role": "archive",
+   "download": "added/internet/PocketCall2.1.1/PocketCall_-_Macintosh.zip",
+   "added": true
+  },
+  {
+   "file": "PocketCall_-_Windows.zip",
+   "size": 209800,
+   "role": "archive",
+   "download": "added/internet/PocketCall2.1.1/PocketCall_-_Windows.zip",
+   "added": true
+  },
+  {
+   "file": "PocketCall_-_Macintosh.zip/PocketCall - Macintosh - Imaging Log.txt",
+   "size": 3109,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "PocketCall_-_Macintosh.zip/PocketCall - Macintosh.moof",
+   "size": 1296139,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "PocketCall_-_Macintosh.zip/PocketCall - Macintosh.dc42",
+   "size": 838484,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "PocketCall_-_Windows.zip/PocketCall - Windows.img",
+   "size": 737280,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "PocketCall_-_Windows.zip/PocketCall - Windows - Imaging Log.txt",
+   "size": 2788,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "PocketCall_-_Windows.zip/PocketCall - Windows.imd",
+   "size": 266315,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "PC_Demo/Demo_13.pkg",
+   "size": 279292,
+   "role": "package",
+   "download": "added/internet/PocketCall2.1.1/PC_Demo/Demo_13.pkg",
+   "added": true
+  },
+  {
+   "file": "PC_Demo/Demo_20.pkg",
+   "size": 231848,
+   "role": "package",
+   "download": "added/internet/PocketCall2.1.1/PC_Demo/Demo_20.pkg",
+   "added": true
+  },
+  {
+   "file": "PC_Demo/PC_Notes.doc",
+   "size": 30720,
+   "role": "document",
+   "kind": "word",
+   "download": "added/internet/PocketCall2.1.1/PC_Demo/PC_Notes.doc",
+   "added": true
+  },
+  {
+   "file": "PocketCall 2.1.1/2.1 Read Me!",
+   "size": 16273,
+   "role": "other",
+   "download": "added/internet/PocketCall2.1.1/PocketCall 2.1.1/2.1 Read Me!",
+   "added": true
+  },
+  {
+   "file": "PocketCall 2.1.1/2.1 Read Me! - Windows",
+   "size": 16449,
+   "role": "other",
+   "download": "added/internet/PocketCall2.1.1/PocketCall 2.1.1/2.1 Read Me! - Windows",
+   "added": true
+  },
+  {
+   "file": "PocketCall 2.1.1/2.1.1 Release Notes",
+   "size": 641,
+   "role": "other",
+   "download": "added/internet/PocketCall2.1.1/PocketCall 2.1.1/2.1.1 Release Notes",
+   "added": true
+  },
+  {
+   "file": "PocketCall 2.1.1/For OS 1.3/PocketCall.pkg",
+   "size": 219464,
+   "role": "package",
+   "download": "added/internet/PocketCall2.1.1/PocketCall 2.1.1/For OS 1.3/PocketCall.pkg",
+   "added": true
+  },
+  {
+   "file": "PocketCall 2.1.1/For OS 1.3/Services.pkg",
+   "size": 106240,
+   "role": "package",
+   "download": "added/internet/PocketCall2.1.1/PocketCall 2.1.1/For OS 1.3/Services.pkg",
+   "added": true
+  },
+  {
+   "file": "PocketCall 2.1.1/For OS 1.3/VT100 Font.pkg",
+   "size": 13844,
+   "role": "package",
+   "download": "added/internet/PocketCall2.1.1/PocketCall 2.1.1/For OS 1.3/VT100 Font.pkg",
+   "added": true
+  },
+  {
+   "file": "PocketCall 2.1.1/For OS 1.3/VT100.pkg",
+   "size": 45264,
+   "role": "package",
+   "download": "added/internet/PocketCall2.1.1/PocketCall 2.1.1/For OS 1.3/VT100.pkg",
+   "added": true
+  },
+  {
+   "file": "PocketCall 2.1.1/For OS 2.0/PocketCall 2.0 Only.pkg",
+   "size": 200464,
+   "role": "package",
+   "download": "added/internet/PocketCall2.1.1/PocketCall 2.1.1/For OS 2.0/PocketCall 2.0 Only.pkg",
+   "added": true
+  },
+  {
+   "file": "PocketCall 2.1.1/For OS 2.0/PocketCall Help.pkg",
+   "size": 3656,
+   "role": "package",
+   "download": "added/internet/PocketCall2.1.1/PocketCall 2.1.1/For OS 2.0/PocketCall Help.pkg",
+   "added": true
+  },
+  {
+   "file": "PocketCall 2.1.1/For OS 2.0/Services 2.0 Only.pkg",
+   "size": 81064,
+   "role": "package",
+   "download": "added/internet/PocketCall2.1.1/PocketCall 2.1.1/For OS 2.0/Services 2.0 Only.pkg",
+   "added": true
+  },
+  {
+   "file": "PocketCall 2.1.1/For OS 2.0/VT100 2.0 Only.pkg",
+   "size": 39056,
+   "role": "package",
+   "download": "added/internet/PocketCall2.1.1/PocketCall 2.1.1/For OS 2.0/VT100 2.0 Only.pkg",
+   "added": true
+  },
+  {
+   "file": "PocketCall 2.1.1/For OS 2.0/VT100 Font 2.0 Only.pkg",
+   "size": 21728,
+   "role": "package",
+   "download": "added/internet/PocketCall2.1.1/PocketCall 2.1.1/For OS 2.0/VT100 Font 2.0 Only.pkg",
+   "added": true
+  },
+  {
+   "file": "PocketCall 2.1.1 Demo/PocketCall 2.0 Only Demo.pkg",
+   "size": 231856,
+   "role": "package",
+   "download": "added/internet/PocketCall2.1.1/PocketCall 2.1.1 Demo/PocketCall 2.0 Only Demo.pkg",
+   "added": true
+  },
+  {
+   "file": "PocketCall 2.1.1 Demo/PocketCall Demo.pkg",
+   "size": 279308,
+   "role": "package",
+   "download": "added/internet/PocketCall2.1.1/PocketCall 2.1.1 Demo/PocketCall Demo.pkg",
+   "added": true
+  },
+  {
+   "file": "PocketCall 2.1.1 Demo/PocketCall™ 2.1 Demo Notes",
+   "size": 19317,
+   "role": "other",
+   "download": "added/internet/PocketCall2.1.1/PocketCall 2.1.1 Demo/PocketCall™ 2.1 Demo Notes",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

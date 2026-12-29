@@ -2,6 +2,12 @@
  "id": "utilites-newtonid2-0",
  "docs": [
   {
+   "file": "newtonid-dev-kit-2.0.sit.hqx/NewtonID Development Kit 2.0/readme.txt",
+   "kind": "text",
+   "text": "/* Foundation Systems Developer Technical Support Sample Code\n * ----------------------------------------------------------\n * NewtonID Developer Kit 2.0\n *\n * by Adam Tow and Foundation Systems\n * Last Update: January 2, 1998\n * Copyright (c) 1997-1998 Foundation Systems. All rights reserved.\n *\n *\n * The source code for NewtonID 2.0 is meant for informational purposes\n * only and is not meant to be modified or redistributed.\n *\n * The NewtonID Sample App is considered to be sample code that you\n * may incorporate this sample code into your applications without\n * restriction. This sample code has been provided \"AS IS\" and the\n * responsibility for its operation is 100% yours. If you modify and\n * redistribute this source, we require that you make it clear in the source\n * that is was derived from Foundation Systems provided sample code, but\n * that you have made changes.\n *\n */\n\nWelcome to the NewtonID Developer Kit 2.0!\n\nIn this archive, you will find all you need to get started on making\nyour applications NewtonID-Aware.\n\nAs you learn about NewtonID, you will find that it can alleviate\nmany of the problems you currently face when choosing a software\nregistration framework to use. And, you will find that it's\nvery easy to make your existing and future applications\nNewtonID-Aware!\n\nPlease refer to the NewtonID API in the NewtonID User's Guide\nfor a more comprehensive guide to the methods and formats needed\nin using NewtonID and creating NewtonID-Aware applications.\n\n\nWhat's included in this archive\n==========================================================================\nThe following files are included in this archive:\n\n¥ readme.txt: The file you are reading now.\n\nNewtonID 2.0\n============\nThis folder contains the complete source and release for NewtonID 2.0.\n\n\tNewtonID 2.0 Source Code\n\t------------------------\n\tThis contains the source code for the NewtonID 2.0 package.\n\n\t\t¥ NewtonID\n\t\t¥ main.t\n\t\t¥ about.t\n\t\t¥ name.t\n\t\t¥ welcomeView.t\n\t\t¥ Resources\n\t\t¥ Project Data\n\t\t¥ Install&Remove Scripts\n\t\t¥ README.NewtonID\n\t\t¥ NewtonID.text\n\t\t¥ NewtonID.pkg\n\n\tNewtonID 2.0 Release\n\t--------------------\n\tThe official release of NewtonID 2.0.\n\n\t\t¥ NewtonID 2.0.pkg\n\t\t¥ newtonid.txt\n\t\t¥ NewtonID Manual.pdf: The NewtonID Manual in Adobe Acrobat PDF format.\n\nNewtonID Sample App\n===================\nThis contains sample code for a prototypical NewtonID-Aware application.\n\n\t¥ NewtonID Sample App\n\t¥ NewtonID Sample App.pkg\n\t¥ NewtonID Constants.t\n\t¥ Resources\n\t¥ PT_RegistrationWindow\n\t¥ main.t",
+   "chars": 2520
+  },
+  {
    "file": "newtonid-2.0-source.sit.hqx/NewtonID 2.0 Source/Install&Remove Scripts",
    "kind": "text",
    "text": "/* Foundation Systems Developer Technical Support Code\n * ----------------------------------------------------------\n * Install&Remove Scripts - NewtonID\n * by Adam Tow, Foundation Systems\n * Last Update: December 31, 1997\n * Copyright © 1997 Foundation Systems. All rights reserved.\n *\n */\n\n\n\t// InstallScript: If the NewtonID information is not present, open NewtonID.\n\nInstallScript := func(partFrame) begin\n\tif not GetAppPrefs(kAppSymbol, kDefaultPrefs).name then\n\t\tAddDeferredCall(func() GetRoot().(kAppSymbol):Open(), nil);\nend;",
@@ -20,7 +26,34 @@
    "chars": 1354
   },
   {
+   "file": "newtonid-dev-kit-2.0.sit.hqx/NewtonID Development Kit 2.0/NewtonID Sample App Folder/NewtonID Constants.t",
+   "kind": "source",
+   "text": "/* Foundation Systems Developer Technical Support Sample Code\n * ----------------------------------------------------------\n * NewtonID Constants - NewtonID Developer Kit\n * by Adam Tow, Foundation Systems\n * Last Update: January 1, 1998\n * Copyright © 1997-1998 Foundation Systems. All rights reserved.\n *\n * You may incorporate this sample code into your applications without\n * restriction. This sample code has been provided \"AS IS\" and the\n * responsibility for its operation is 100% yours. If you modify and\n * redistribute this source, we require that you make it clear in the source\n * that is was derived from Foundation Systems provided sample code, but\n * that you have made changes.\n *\n */\n\n\nconstant kNewtonIDAppSymbol := '|NewtonID:NewtonID|;\nconstant kRegistrationType := 1;\nconstant kAcceptMsg := \"Registration code accepted!\";\nconstant kRejectMsg := \"Registration code invalid! Please try again.\";\nconstant kRequireNewtonIDMessage := \"To register, you have to install NewtonID. For example:\\n\\n\" &\n\t\t\t\t\t\t\t\t    \t\t\t\"NewtonID Owner Name: John Doe\\nSN: 0000 0000 A9F5 C564\\n\\nhttp://www.tow.com/\";\n\nDefConst('kGetNewtonIDFunc, func() begin\n   local newtonID := GetAppPrefs(kNewtonIDAppSymbol, {});\n\n   if newtonID.name then begin\n      local serialnumber;\n\n      try serialnumber := call ROM_GetSerialNumber with ()\n      onexception |evt.ex| do serialnumber := nil;\n\n      if serialnumber then serialnumber := StrHexDump(serialnumber, 2);\n\n      return { name: newtonID.name, serialnumber: serialnumber };\n   end;\n   else return nil;\nend);\n\n\nDefConst('kMyPasswordFunc, func(name, serialnumber, regcode, regtype) begin\n\tif regtype = 1 then begin\n\n\t\t// Level 1—NewtonID Owner Name.\n\t\t// Continue with your verification code, returning\n\t\t// true if the regcode is valid.\n\n\t\tif regcode = 1234 then return true;\t\t\t\t\t// Example registration code\n\n\tend;\n\telse if regtype = 2 then begin\n\n\t\t// Level 2—Hardware Serial Number.\n\t\t// Continue with your verification code, returning\n\t\t// true if the regcode is valid.\n\n\tend;\n\telse if regtype = 3 then begin\n\n\t\t// Level 3—NewtonID Owner Name and HW Serial Number.\n\t\t// Continue with your verification code, returning\n\t\t// true if the regcode is valid.\n\n\tend;\n\treturn nil;\nend);\n\n\nDefConst('kMyVerificationFunc , func(code, registering) begin\n\tlocal NewtonID := call kGetNewtonIDFunc with ();\n\tlocal NewtonIDSoupEntry := GetAppPrefs(kNewtonIDAppSymbol, {});\n\tlocal regCode, serialnumber;\n\n\tif NewtonID then begin\n\t\tif registering then regCode := code;\n\t\telse regCode := NewtonIDSoupEntry.(kAppSymbol);\n\n\t\tif call kMyPasswordFunc with (NewtonID.name,\n\t\t\tNewtonID.serialnumber, regcode,\n\t\t\tkRegistrationType) then begin\n\t\t\t\tif registering then begin\n\t\t\t\t\tNewtonIDSoupEntry.(kAppSymbol) := regcode;\n\t\t\t\t\tEntryFlushXmit(NewtonIDSoupEntry, nil);\n\t\t\t\t\tGetRoot():Notify(kNotifyAlert, kAppName,\n\t\t\t\t\t\tkAcceptMsg);\n\t\t\t\tend;\n\t\t\t\treturn 'registered;\n\t\tend;\n\t\telse begin\n\t\t\tif registering then\n\t\t\t\tGetRoot():Notify(kNotifyAlert, kAppName, kRejectMsg);\n\t\t\treturn nil;\n\t\tend;\n\tend;\n\telse return 'noNewtonID;\nend);",
+   "chars": 3048
+  },
+  {
    "file": "NEWTONID.TXT",
+   "kind": "text",
+   "text": "=========================================================================\nNewtonID 2.0 for NOS 2.x\n\nFoundation Systems and Adam Tow\nLast Update: January 1, 1998\n\nCopyright (c) 1997-1998 Foundation Systems. All Rights Reserved\n=========================================================================\n\n\nWhat is NewtonID?\n=========================================================================\nNewtonID is a free application for the Newton user and developer\ncommunity that simplifies and standardizes software registration.\nIt has the following features:\n\n\t1) Universal Owner Name\n\t2) Displays the Newton's Hardware Serial Number\n\t3) Repository for software registration codes\n\nThird-party applications that key their registration codes based\non an owner card sometimes run into problems on Newtons with\nmultiple owner cards.\n\nNewtonID eliminates this problem by creating a Universal Owner\nName for handling software registration. In addition, NewtonID\ndisplays a Newton's hardware serial number. Applications that are\nNewtonID-Aware can base their software registration schemes in\nthree ways:\n\n\t1) NewtonID Owner Name\n\t2) Hardware Serial Number\n\t3) Both (1) and (2)\n\nFor more information on NewtonID, please refer to the\nNewtonID User's Guide.\n\n\nWhat's new in NewtonID 2.0?\n=========================================================================\nThe following are features added to NewtonID since version 1.8:\n\n\to Redesigned User Interface (UI)\n\to NewtonID Documentation available in Adobe Acrobat PDF format.\n\to Revised NewtonID API Documentation.\n\n\nWhat's in this package?\n=========================================================================\nIncluded in this package are the following files:\n\no newtonid.txt: Readme file for NewtonID.\no NewtonID 2.0.pkg: The NewtonID 2.0 package.\no NewtonID 2.0 Manual.pdf: The NewtonID Manual in PDF format.\n\nNOTE: To view the NewtonID documentation, you will need to install Adobe\nAcrobat for your PC. Please visit the Adobe website for more information\non Acrobat: http://www.adobe.com/acrobat\n\n\nInstallation and Usage\n=========================================================================\nPlease refer to the NewtonID User's Guide included in this archive\nfor instructions on installing and using NewtonID.\n\n\nDeveloper API\n=========================================================================\nThe Public API for NewtonID is available in the NewtonID User's Guide.\nThere is also a NewtonID Developer's Kit available from Foundation\nSystems. Please visit their website at: http://www.tow.com/ for more\ninformation on making your applications NewtonID-Aware.\n\n\nPricing and availability\n=========================================================================\nNewtonID is free for use by the Newton community, developers and users.\n\nYou can always get the latest version of NewtonID from the\nFoundation Systems website:\n\n\thttp://www.tow.com/downloads/downloads.html\n\n\nContacting Foundation Systems\n=========================================================================\nFoundation Systems is committed to creating synergy within the\nNewton community. Its products are dedicated to those who become\nsuccessful by helping other people become successful.\n\nIf you have any questions and comments regarding NewtonID, or any\nother product by Foundation Systems, please contact us at:\n\n\tInternet:\tsupport@tow.com\n\n\tWWW:\t\thttp://www.tow.com/\n\n\tMail:\t\tFoundation Systems\n\t\t\t\tPO Box 2330\n\t\t\t\tStanford, CA 94309-2330\n\t\t\t\tUSA",
+   "shared": true,
+   "chars": 3468
+  },
+  {
+   "file": "newtonid-2.0.sit.hqx/NewtonID 2.0 Release/newtonid.txt",
+   "kind": "text",
+   "text": "=========================================================================\nNewtonID 2.0 for NOS 2.x\n\nFoundation Systems and Adam Tow\nLast Update: January 1, 1998\n\nCopyright (c) 1997-1998 Foundation Systems. All Rights Reserved\n=========================================================================\n\n\nWhat is NewtonID?\n=========================================================================\nNewtonID is a free application for the Newton user and developer\ncommunity that simplifies and standardizes software registration.\nIt has the following features:\n\n\t1) Universal Owner Name\n\t2) Displays the Newton's Hardware Serial Number\n\t3) Repository for software registration codes\n\nThird-party applications that key their registration codes based\non an owner card sometimes run into problems on Newtons with\nmultiple owner cards.\n\nNewtonID eliminates this problem by creating a Universal Owner\nName for handling software registration. In addition, NewtonID\ndisplays a Newton's hardware serial number. Applications that are\nNewtonID-Aware can base their software registration schemes in\nthree ways:\n\n\t1) NewtonID Owner Name\n\t2) Hardware Serial Number\n\t3) Both (1) and (2)\n\nFor more information on NewtonID, please refer to the\nNewtonID User's Guide.\n\n\nWhat's new in NewtonID 2.0?\n=========================================================================\nThe following are features added to NewtonID since version 1.8:\n\n\to Redesigned User Interface (UI)\n\to NewtonID Documentation available in Adobe Acrobat PDF format.\n\to Revised NewtonID API Documentation.\n\n\nWhat's in this package?\n=========================================================================\nIncluded in this package are the following files:\n\no newtonid.txt: Readme file for NewtonID.\no NewtonID 2.0.pkg: The NewtonID 2.0 package.\no NewtonID 2.0 Manual.pdf: The NewtonID Manual in PDF format.\n\nNOTE: To view the NewtonID documentation, you will need to install Adobe\nAcrobat for your PC. Please visit the Adobe website for more information\non Acrobat: http://www.adobe.com/acrobat\n\n\nInstallation and Usage\n=========================================================================\nPlease refer to the NewtonID User's Guide included in this archive\nfor instructions on installing and using NewtonID.\n\n\nDeveloper API\n=========================================================================\nThe Public API for NewtonID is available in the NewtonID User's Guide.\nThere is also a NewtonID Developer's Kit available from Foundation\nSystems. Please visit their website at: http://www.tow.com/ for more\ninformation on making your applications NewtonID-Aware.\n\n\nPricing and availability\n=========================================================================\nNewtonID is free for use by the Newton community, developers and users.\n\nYou can always get the latest version of NewtonID from the\nFoundation Systems website:\n\n\thttp://www.tow.com/downloads/downloads.html\n\n\nContacting Foundation Systems\n=========================================================================\nFoundation Systems is committed to creating synergy within the\nNewton community. Its products are dedicated to those who become\nsuccessful by helping other people become successful.\n\nIf you have any questions and comments regarding NewtonID, or any\nother product by Foundation Systems, please contact us at:\n\n\tInternet:\tsupport@tow.com\n\n\tWWW:\t\thttp://www.tow.com/\n\n\tMail:\t\tFoundation Systems\n\t\t\t\tPO Box 2330\n\t\t\t\tStanford, CA 94309-2330\n\t\t\t\tUSA",
+   "shared": true,
+   "chars": 3468
+  },
+  {
+   "file": "nid20.zip/NEWTONID/NEWTONID.TXT",
+   "kind": "text",
+   "text": "=========================================================================\nNewtonID 2.0 for NOS 2.x\n\nFoundation Systems and Adam Tow\nLast Update: January 1, 1998\n\nCopyright (c) 1997-1998 Foundation Systems. All Rights Reserved\n=========================================================================\n\n\nWhat is NewtonID?\n=========================================================================\nNewtonID is a free application for the Newton user and developer\ncommunity that simplifies and standardizes software registration.\nIt has the following features:\n\n\t1) Universal Owner Name\n\t2) Displays the Newton's Hardware Serial Number\n\t3) Repository for software registration codes\n\nThird-party applications that key their registration codes based\non an owner card sometimes run into problems on Newtons with\nmultiple owner cards.\n\nNewtonID eliminates this problem by creating a Universal Owner\nName for handling software registration. In addition, NewtonID\ndisplays a Newton's hardware serial number. Applications that are\nNewtonID-Aware can base their software registration schemes in\nthree ways:\n\n\t1) NewtonID Owner Name\n\t2) Hardware Serial Number\n\t3) Both (1) and (2)\n\nFor more information on NewtonID, please refer to the\nNewtonID User's Guide.\n\n\nWhat's new in NewtonID 2.0?\n=========================================================================\nThe following are features added to NewtonID since version 1.8:\n\n\to Redesigned User Interface (UI)\n\to NewtonID Documentation available in Adobe Acrobat PDF format.\n\to Revised NewtonID API Documentation.\n\n\nWhat's in this package?\n=========================================================================\nIncluded in this package are the following files:\n\no newtonid.txt: Readme file for NewtonID.\no NewtonID 2.0.pkg: The NewtonID 2.0 package.\no NewtonID 2.0 Manual.pdf: The NewtonID Manual in PDF format.\n\nNOTE: To view the NewtonID documentation, you will need to install Adobe\nAcrobat for your PC. Please visit the Adobe website for more information\non Acrobat: http://www.adobe.com/acrobat\n\n\nInstallation and Usage\n=========================================================================\nPlease refer to the NewtonID User's Guide included in this archive\nfor instructions on installing and using NewtonID.\n\n\nDeveloper API\n=========================================================================\nThe Public API for NewtonID is available in the NewtonID User's Guide.\nThere is also a NewtonID Developer's Kit available from Foundation\nSystems. Please visit their website at: http://www.tow.com/ for more\ninformation on making your applications NewtonID-Aware.\n\n\nPricing and availability\n=========================================================================\nNewtonID is free for use by the Newton community, developers and users.\n\nYou can always get the latest version of NewtonID from the\nFoundation Systems website:\n\n\thttp://www.tow.com/downloads/downloads.html\n\n\nContacting Foundation Systems\n=========================================================================\nFoundation Systems is committed to creating synergy within the\nNewton community. Its products are dedicated to those who become\nsuccessful by helping other people become successful.\n\nIf you have any questions and comments regarding NewtonID, or any\nother product by Foundation Systems, please contact us at:\n\n\tInternet:\tsupport@tow.com\n\n\tWWW:\t\thttp://www.tow.com/\n\n\tMail:\t\tFoundation Systems\n\t\t\t\tPO Box 2330\n\t\t\t\tStanford, CA 94309-2330\n\t\t\t\tUSA",
+   "shared": true,
+   "chars": 3468
+  },
+  {
+   "file": "newtonid-dev-kit-2.0.sit.hqx/NewtonID Development Kit 2.0/NewtonID 2.0 Release/newtonid.txt",
    "kind": "text",
    "text": "=========================================================================\nNewtonID 2.0 for NOS 2.x\n\nFoundation Systems and Adam Tow\nLast Update: January 1, 1998\n\nCopyright (c) 1997-1998 Foundation Systems. All Rights Reserved\n=========================================================================\n\n\nWhat is NewtonID?\n=========================================================================\nNewtonID is a free application for the Newton user and developer\ncommunity that simplifies and standardizes software registration.\nIt has the following features:\n\n\t1) Universal Owner Name\n\t2) Displays the Newton's Hardware Serial Number\n\t3) Repository for software registration codes\n\nThird-party applications that key their registration codes based\non an owner card sometimes run into problems on Newtons with\nmultiple owner cards.\n\nNewtonID eliminates this problem by creating a Universal Owner\nName for handling software registration. In addition, NewtonID\ndisplays a Newton's hardware serial number. Applications that are\nNewtonID-Aware can base their software registration schemes in\nthree ways:\n\n\t1) NewtonID Owner Name\n\t2) Hardware Serial Number\n\t3) Both (1) and (2)\n\nFor more information on NewtonID, please refer to the\nNewtonID User's Guide.\n\n\nWhat's new in NewtonID 2.0?\n=========================================================================\nThe following are features added to NewtonID since version 1.8:\n\n\to Redesigned User Interface (UI)\n\to NewtonID Documentation available in Adobe Acrobat PDF format.\n\to Revised NewtonID API Documentation.\n\n\nWhat's in this package?\n=========================================================================\nIncluded in this package are the following files:\n\no newtonid.txt: Readme file for NewtonID.\no NewtonID 2.0.pkg: The NewtonID 2.0 package.\no NewtonID 2.0 Manual.pdf: The NewtonID Manual in PDF format.\n\nNOTE: To view the NewtonID documentation, you will need to install Adobe\nAcrobat for your PC. Please visit the Adobe website for more information\non Acrobat: http://www.adobe.com/acrobat\n\n\nInstallation and Usage\n=========================================================================\nPlease refer to the NewtonID User's Guide included in this archive\nfor instructions on installing and using NewtonID.\n\n\nDeveloper API\n=========================================================================\nThe Public API for NewtonID is available in the NewtonID User's Guide.\nThere is also a NewtonID Developer's Kit available from Foundation\nSystems. Please visit their website at: http://www.tow.com/ for more\ninformation on making your applications NewtonID-Aware.\n\n\nPricing and availability\n=========================================================================\nNewtonID is free for use by the Newton community, developers and users.\n\nYou can always get the latest version of NewtonID from the\nFoundation Systems website:\n\n\thttp://www.tow.com/downloads/downloads.html\n\n\nContacting Foundation Systems\n=========================================================================\nFoundation Systems is committed to creating synergy within the\nNewton community. Its products are dedicated to those who become\nsuccessful by helping other people become successful.\n\nIf you have any questions and comments regarding NewtonID, or any\nother product by Foundation Systems, please contact us at:\n\n\tInternet:\tsupport@tow.com\n\n\tWWW:\t\thttp://www.tow.com/\n\n\tMail:\t\tFoundation Systems\n\t\t\t\tPO Box 2330\n\t\t\t\tStanford, CA 94309-2330\n\t\t\t\tUSA",
    "shared": true,
@@ -31,6 +64,33 @@
    "kind": "pdf",
    "text": "",
    "download": "unna/utilites/NewtonID2.0/NID20.PDF",
+   "shared": true,
+   "chars": 20063,
+   "preview": "U’ G\n\nNID\n .\n\n\nF S\n© 1997-1998 Foundation Systems. All Rights Reserved.\nPO Box 2330\nStanford, CA 94309-2330\nhttp://www.tow.com/\nEvery effort has been made to ensure that the information presented in this manual is accurate. Foundation Systems\nis not responsible for printing or clerical errors.\nApple, Newton, MessagePad, eMate, the Light bulb logo, and Macintosh are registered trademarks of Apple\nComputer, Inc., registered in the U.S. and other countries.\nMicrosoft is a trademark, and Windows is a registered trademark of Microsoft Corp.\nMention of third-part"
+  },
+  {
+   "file": "newtonid-2.0.sit.hqx/NewtonID 2.0 Release/NewtonID 2.0 Manual.pdf",
+   "kind": "pdf",
+   "text": "",
+   "download": "unpacked/a855bbe0deff/NewtonID 2.0 Manual.pdf",
+   "shared": true,
+   "chars": 20063,
+   "preview": "U’ G\n\nNID\n .\n\n\nF S\n© 1997-1998 Foundation Systems. All Rights Reserved.\nPO Box 2330\nStanford, CA 94309-2330\nhttp://www.tow.com/\nEvery effort has been made to ensure that the information presented in this manual is accurate. Foundation Systems\nis not responsible for printing or clerical errors.\nApple, Newton, MessagePad, eMate, the Light bulb logo, and Macintosh are registered trademarks of Apple\nComputer, Inc., registered in the U.S. and other countries.\nMicrosoft is a trademark, and Windows is a registered trademark of Microsoft Corp.\nMention of third-part"
+  },
+  {
+   "file": "nid20.zip/NEWTONID/NID20.PDF",
+   "kind": "pdf",
+   "text": "",
+   "download": "unpacked/a855bbe0deff/NID20.PDF",
+   "shared": true,
+   "chars": 20063,
+   "preview": "U’ G\n\nNID\n .\n\n\nF S\n© 1997-1998 Foundation Systems. All Rights Reserved.\nPO Box 2330\nStanford, CA 94309-2330\nhttp://www.tow.com/\nEvery effort has been made to ensure that the information presented in this manual is accurate. Foundation Systems\nis not responsible for printing or clerical errors.\nApple, Newton, MessagePad, eMate, the Light bulb logo, and Macintosh are registered trademarks of Apple\nComputer, Inc., registered in the U.S. and other countries.\nMicrosoft is a trademark, and Windows is a registered trademark of Microsoft Corp.\nMention of third-part"
+  },
+  {
+   "file": "newtonid-dev-kit-2.0.sit.hqx/NewtonID Development Kit 2.0/NewtonID 2.0 Release/NewtonID 2.0 Manual.pdf",
+   "kind": "pdf",
+   "text": "",
+   "download": "unpacked/a855bbe0deff/NewtonID 2.0 Manual.pdf",
    "shared": true,
    "chars": 20063,
    "preview": "U’ G\n\nNID\n .\n\n\nF S\n© 1997-1998 Foundation Systems. All Rights Reserved.\nPO Box 2330\nStanford, CA 94309-2330\nhttp://www.tow.com/\nEvery effort has been made to ensure that the information presented in this manual is accurate. Foundation Systems\nis not responsible for printing or clerical errors.\nApple, Newton, MessagePad, eMate, the Light bulb logo, and Macintosh are registered trademarks of Apple\nComputer, Inc., registered in the U.S. and other countries.\nMicrosoft is a trademark, and Windows is a registered trademark of Microsoft Corp.\nMention of third-part"
@@ -63,6 +123,27 @@
    "size": 51031,
    "role": "archive",
    "download": "added/utilites/NewtonID2.0/newtonid-2.0-source.sit.hqx",
+   "added": true
+  },
+  {
+   "file": "newtonid-2.0.sit.hqx",
+   "size": 105973,
+   "role": "archive",
+   "download": "added/utilites/NewtonID2.0/newtonid-2.0.sit.hqx",
+   "added": true
+  },
+  {
+   "file": "newtonid-dev-kit-2.0.sit.hqx",
+   "size": 128849,
+   "role": "archive",
+   "download": "added/utilites/NewtonID2.0/newtonid-dev-kit-2.0.sit.hqx",
+   "added": true
+  },
+  {
+   "file": "nid20.zip",
+   "size": 74799,
+   "role": "archive",
+   "download": "added/utilites/NewtonID2.0/nid20.zip",
    "added": true
   },
   {
@@ -133,6 +214,117 @@
    "size": 18970,
    "role": "document",
    "kind": "text",
+   "added": true
+  },
+  {
+   "file": "newtonid-2.0.sit.hqx/NewtonID 2.0 Release/NewtonID 2.0 Manual.pdf",
+   "size": 86794,
+   "download": "unpacked/a855bbe0deff/NewtonID 2.0 Manual.pdf",
+   "role": "document",
+   "kind": "pdf",
+   "added": true
+  },
+  {
+   "file": "newtonid-2.0.sit.hqx/NewtonID 2.0 Release/NewtonID 2.0.pkg",
+   "size": 27268,
+   "role": "package",
+   "download": "unpacked/e3a800af08e1/NewtonID 2.0.pkg",
+   "added": true
+  },
+  {
+   "file": "newtonid-2.0.sit.hqx/NewtonID 2.0 Release/newtonid.txt",
+   "size": 3575,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "newtonid-dev-kit-2.0.sit.hqx/NewtonID Development Kit 2.0/readme.txt",
+   "size": 2610,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "newtonid-dev-kit-2.0.sit.hqx/NewtonID Development Kit 2.0/NewtonID Sample App Folder/main.t",
+   "size": 3271,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "newtonid-dev-kit-2.0.sit.hqx/NewtonID Development Kit 2.0/NewtonID Sample App Folder/PT_RegistrationWindow",
+   "size": 7619,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "newtonid-dev-kit-2.0.sit.hqx/NewtonID Development Kit 2.0/NewtonID Sample App Folder/NewtonID Sample App.pkg",
+   "size": 27072,
+   "role": "package",
+   "download": "unpacked/4ceee7f91558/NewtonID Sample App.pkg",
+   "added": true
+  },
+  {
+   "file": "newtonid-dev-kit-2.0.sit.hqx/NewtonID Development Kit 2.0/NewtonID Sample App Folder/Resources",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "newtonid-dev-kit-2.0.sit.hqx/NewtonID Development Kit 2.0/NewtonID Sample App Folder/NewtonID Sample App",
+   "size": 1238,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "newtonid-dev-kit-2.0.sit.hqx/NewtonID Development Kit 2.0/NewtonID Sample App Folder/NewtonID Constants.t",
+   "size": 3088,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "newtonid-dev-kit-2.0.sit.hqx/NewtonID Development Kit 2.0/NewtonID 2.0 Release/NewtonID 2.0 Manual.pdf",
+   "size": 86794,
+   "download": "unpacked/a855bbe0deff/NewtonID 2.0 Manual.pdf",
+   "role": "document",
+   "kind": "pdf",
+   "added": true
+  },
+  {
+   "file": "newtonid-dev-kit-2.0.sit.hqx/NewtonID Development Kit 2.0/NewtonID 2.0 Release/NewtonID 2.0.pkg",
+   "size": 27268,
+   "role": "package",
+   "download": "unpacked/e3a800af08e1/NewtonID 2.0.pkg",
+   "added": true
+  },
+  {
+   "file": "newtonid-dev-kit-2.0.sit.hqx/NewtonID Development Kit 2.0/NewtonID 2.0 Release/newtonid.txt",
+   "size": 3575,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "nid20.zip/NEWTONID/NID20.PKG",
+   "size": 27268,
+   "role": "package",
+   "download": "unpacked/e3a800af08e1/NID20.PKG",
+   "added": true
+  },
+  {
+   "file": "nid20.zip/NEWTONID/NEWTONID.TXT",
+   "size": 3575,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "nid20.zip/NEWTONID/NID20.PDF",
+   "size": 86794,
+   "download": "unpacked/a855bbe0deff/NID20.PDF",
+   "role": "document",
+   "kind": "pdf",
    "added": true
   }
  ],

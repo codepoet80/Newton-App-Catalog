@@ -68,7 +68,7 @@
     return '<a class="tile" href="#/app/' + encodeURIComponent(e.id) + '">' + iconHTML(e) +
       '<div class="title">' + esc(e.title) + (e.origin === 'added' ? ' <span class="added" title="Added since the 2006 copy of UNNA">new</span>' : '') + '</div>' +
       (m ? '<div class="matched">includes ' + esc(m.name) + (m.role && m.role !== 'part' ? ' (' + esc(ROLES[m.role] || m.role) + ')' : '') + '</div>' : '') +
-      '<div class="sub">' + esc(KINDS[e.kind] || e.kind) + (e.compat ? ' · ' + esc(e.compat.minOS) + '+' : '') +
+      '<div class="sub">' + esc(KINDS[e.kind] || e.kind) + (e.compat && e.compat.minOS ? ' · ' + esc(e.compat.minOS) + '+' : '') +
       (e.compat && e.compat.tested ? ' · <span title="Opened in the emulator">&#10003;</span>' : '') + '</div></a>';
   }
   var shown = PAGE;
@@ -244,7 +244,7 @@
         (e.provenance ? ' ' + esc(e.provenance) : '') + '</p>';
     }
     if (c) {
-      h += '<div class="badges">' + badge(true, 'Newton ' + c.minOS + ' or later');
+      h += '<div class="badges">' + (c.minOS ? badge(true, 'Newton ' + c.minOS + ' or later') : '');
       for (var k in DEVICES) h += badge(c[k], DEVICES[k], c.tested && c.tested[k]);
       h += '</div>';
     }

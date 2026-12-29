@@ -1,0 +1,309 @@
+{
+ "id": "development-source-cryptosource",
+ "docs": [
+  {
+   "file": "README.txt",
+   "kind": "text",
+   "text": "Crypto 1.1 release (1998), documentation and examples:\nhttps://communicrossings.com/html/newton/cryptdoc.htm\n\nsource contains NTK project, layout and resource fork files\n-- thanks to Sylvain Pilet. http://message-pad.net\n\nreleased under MIT open source license",
+   "chars": 260
+  },
+  {
+   "file": "crypto-master.zip/crypto-master/README.txt",
+   "kind": "text",
+   "text": "Crypto 1.1 release (1998), documentation and examples:\nhttps://communicrossings.com/html/newton/cryptdoc.htm\n\nsource contains NTK project, layout and resource fork files\n-- thanks to Sylvain Pilet. http://message-pad.net\n\nreleased under MIT open source license",
+   "chars": 260
+  },
+  {
+   "file": "LICENSE.txt",
+   "kind": "text",
+   "text": "Copyright (c) 2021 Stephen Weyer\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
+   "chars": 1056
+  },
+  {
+   "file": "crypto-master.zip/crypto-master/LICENSE.txt",
+   "kind": "text",
+   "text": "Copyright (c) 2021 Stephen Weyer\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
+   "chars": 1056
+  },
+  {
+   "file": "crypto-master.zip/crypto-master/crypto_src.sit/Crypto.π.text",
+   "kind": "text",
+   "text": "",
+   "chars": 43668,
+   "textDownload": "unpacked/380da8a2ae41/Crypto._.txt",
+   "textSize": 43819,
+   "preview": "// Text of project Crypto.¹ written on 2/14/98 at 10:59 AM\n// Beginning of text file Project Data\n// Crypto 1.1\n// Copyright 1997-98. S. Weyer. All Rights Reserved Worldwide\n\n\nconstant kVersionNum  \t:= \"1.1\";\nconstant kBetaVersion \t:= \"\";\n\nDeclareGlobalFn('DeclareGlobalFn, 2);\nDeclareGlobalFn('DefineGlobalConstant,2);\nDeclareGlobalFn('IsGlobalConstant,1);\n\nDefineGlobalConstant('kVersionString,\n\tkVersionNum & kBetaVersion &\n\t(if kDebugOn then $D) &\n\t(if kProfileOn then $P) &\n\t(if not kIgnoreNativeKeyword then $N)\n);\nDefineGlobalConstant('kTitle, kAppName && kVersionString);\nDefineGlobalConstant"
+  },
+  {
+   "file": "crypto-master.zip/crypto-master/crypto_src.sit/Project Data",
+   "kind": "text",
+   "text": "// Crypto 1.1\n// Copyright 1997-98. S. Weyer. All Rights Reserved Worldwide\n\n\nconstant kVersionNum  \t:= \"1.1\";\nconstant kBetaVersion \t:= \"\";\n\nDeclareGlobalFn('DeclareGlobalFn, 2);\nDeclareGlobalFn('DefineGlobalConstant,2);\nDeclareGlobalFn('IsGlobalConstant,1);\n\nDefineGlobalConstant('kVersionString,\n\tkVersionNum & kBetaVersion &\n\t(if kDebugOn then $D) &\n\t(if kProfileOn then $P) &\n\t(if not kIgnoreNativeKeyword then $N)\n);\nDefineGlobalConstant('kTitle, kAppName && kVersionString);\nDefineGlobalConstant('kVersion, if kDebugOn then kTitle && DateNTime(Time()) else kTitle);\n\nPrint(kVersion && DateNTime(time()));\nPrint(kAppSymbol);\n\nDefineGlobalConstant('kNameSym, \tIntern(kAppName));\nDefineGlobalConstant('kSoupName,\tSPrintObject(kAppSymbol));\nDefineGlobalConstant('kUPNAME,\t\tUPCASE(Clone(kAppName)));\nDefineGlobalConstant('kDocFileName, Downcase(SubStr(kAppName,0,5)) & \"doc\"); // cryptdoc\nDefineGlobalConstant('kBookISBN, \tkDocFileName & \".htm\");\nDefineGlobalConstant('kDocPkg, \t\tkDocFileName & \".pkg\");\n\nconstant kNewtsCapeSym := \t\t\t'|NewtsCape:NewtsCape|;\nconstant kNewtsCapeName := \t\t\t\"Newt's Cape\";\nconstant kOpen\t:=\t\t\t\t\t\"Open\";\n\nconstant cr := \"\\n\";\n\nDefineGlobalConstant('kAboutText,\nkTitle & cr & cr &\n\nkAppName && \"supports solving cryptogram, code,\ncipher (single character substitution) puzzles\nlike those in newspapers.  For directions,\nsee Help,\" && kBookISBN & $, && kDocPkg & \"\n\n\" &\nkAppName && \"is shareware ($10) \\u00A9\\u1997-98,\nS. Weyer. After several days of trial use,\nplease register.\n\nSteve Weyer\n17 Timber Knoll Dr.\nWashington Crossing, PA 18977-1052\nInternet: <A HREF=\\\"mailto:weyer@kagi.com\\\">weyer@kagi.com</A>\nAOL, CIS: SteveWeyer\n<A HREF=\\\"http://members.bellatlantic.net/~sweyer/newton/index.htm\\\">http://members.bellatlantic.net/~sweyer/newton/index.htm</A>\");\n\n\nDefineGlobalConstant('kSampleText,\n\"WELCOME TO\" && kUPNAME &\n\". THIS WILL APPEAR IN CODE FOR YOU TO SOLVE. HAVE FUN!\"\n);\n\n\nDefineGlobalConstant('kHelpText,\n\"To Enter Code\n• write (no kbd) uppercase letters directly in\nanswer; or select a cell and tap top A-Z row\n• Encode 'answer' and Move it to code area\n• drop Notepad/Newtworks text to answer/code\n• use crypex**.htm/.pkg Newton docs/books\n• tap\" && kAppName && \"in Notepad/Newtworks:Tools menu\n• xfer crypex**.slp to Crypto Soup with Slurpee\n\nTo Edit Answer\n• overwrite/scrub/Undo a letter; tap to Clear;\nClear Answer only, or Delete answer&code\n•\" && kAppName && \"beeps if letter already used,\nor substitutes and shows used letters at top\n• ? reveals an answer letter (if available)\n\nMore info:\" && kBookISBN & $, && kDocPkg);\n\n\nDefineGlobalConstant('kDrawStyle,\t// for AZkey, protoCharEdit\n\t{font: ROM_fontSystem10,\n\tjustification: 'center});\nDefineGlobalConstant('kDrawStyleR,\t// for AZfreq\n\t{font: ROM_fontSystem10,\n\tjustification: 'right});\nconstant kDrawWidth  := 10; // M,W wider\nconstant kDrawHeight := 11;\nconstant kDrawOffsetY:=  2;\n\nconstant kCellWidth \t:= 22;\t// width of a cell  (wide enough for M & W)\nconstant kCellHeight\t:= 33;\t// for protoCharEdit (high enough for code underneath. viewLineSpacing+11)\n\nDefineGlobalConstant('kTopMargin, (2 * kDrawHeight) - kDrawOffsetY);\t// ok to overlap a little\nDefineGlobalConstant('kBotMargin, 2 * kDrawHeight); \t// status bar\n\n\nconstant kSpace\t \t\t:= $ ;\nconstant kHelpChar\t\t:= $?;\nconstant kTooLongChar\t:= $…;\nconstant kBreakWordChar\t:= $~;\nconstant kNotEditable\t:= $_;\n\nDefineGlobalConstant('kAupper, Ord($A));\nDefineGlobalConstant('kAlower, Ord($a));\n\nconstant kNumLetters:= 26;\nconstant kLastLetter:= 25;\t// kNumLetters-1\nconstant kAlphabet\t:= \"ABCDEFGHIJKLMNOPQRSTUVWXYZ\";\nDefineGlobalConstant('kAlphaPunc, kAlphabet & \"?.,:;'()-!~\\\"\");\t// full editing\nDefineGlobalConstant('kAlphabetQ, kAlphabet & kHelpChar);\t\t// code editing w/ answer\n\n\nconstant kBookReaderSymbol\t\t:= 'Copperfield;\n//constant kHelpReaderSymbol\t:= 'tinyTim;\n\n\nDefineGlobalConstant('kMakeString, func(INT slen, fillCh) // like MakeArray\nbegin\n\tlocal str := MakeBinary((slen*2) + 2, 'string);\n\tlocal INT i;\n\tif fillCh\n\tthen for i:=0 to slen-1 do str[i] := fillCh;\n\tstr;\nend);\n\n\n/*\nDefineGlobalConstant('kUpchar, func(ch)\nbegin\n\tlocal INT code := Ord(ch) - kAlower;\n\tif code >= 0 and code <= kLastLetter\n\tthen kAlphabet[code]\t//Chr(code + kAupper)\n\telse ch;\nend);\n*/\n\nDefineGlobalConstant('kMyUpTrimString, func(str)\nif IsString(str)\nthen begin\n\t// get rid of leading, trailing and extra blanks in middle\n\t// but also convert cr,tab to space; lowercase to uppercase\n\n\tstr := StripInk(Clone(str), nil);\n\tlocal INT slen := StrLen(str), i := 0, code;\n\tlocal del, ch;\n\twhile i < slen\n\tdo begin\n\t\tif isWhiteSpace(ch := str[i])\n\t\tthen begin\n\t\t\tif not del\n\t\t\tthen str[del := i] := kSpace; // remember first \"space\" (convert)\n\t\t\tend\n\n\t\telse begin\n\t\t\t//str[i] := call kUpchar with (ch);\n\t\t\tif (code := Ord(ch) - kAlower) >= 0 and code <= kLastLetter\n\t\t\tthen str[i] := kAlphabet[code];\n\n\t\t\tif del and (del=0 or (del := del+1) < i)\n\t\t\tthen begin\n\t\t\t\tStrMunger(str, del, i-del, nil,0,nil);\n\t\t\t\tslen := slen-i+del; //StrLen(str);\n\t\t\t\ti := del-1;\t// +1 below\n\t\t\t\tend;\n\t\t\tdel := nil;\n\t\t\tend;\n\t\ti := i+1;\n\t\tend;\n\n\tif del\t// trim end\n\tthen StrMunger(str,del,nil, nil,0,nil);\n\tstr;\n\tend\nelse str\n);\n\n\nDefineGlobalConstant('kStrBreakPos, func(str, INT spos, INT charWid)\nbegin\t// return next \"line\" break position, given max charWid chars per line\n\tlocal INT slast := spos+charWid, slen := StrLen(str), i;\n\n\tif slast < slen\n\tthen begin // break on whitespace, end or -\n\t\tif isWhiteSpace(str[slast])\n\t\tthen return slast;\n\n\t\tfor i := slast-1 to spos by -1\n\t\tdo if not isAlphaNumeric(str[i])\n\t\tthen return i;\n\n\t\treturn slast-1;\t// break arbitrarily\n\t\tend;\nend);\n\n// usually called via AddDeferredCall\nDefineGlobalConstant('kResetLetters, func() // shared by viewSetupFormScript, setTextCode\nGetRoot().(kAppSymbol).lettersUsed := Array(kNumLetters, NIL)\n);\n\n/*\nDefineGlobalConstant('kIsUpper, func(ch)\nbegin\n\t//CharPos(kAlphabet, ch, 0)\n\tlocal INT code := Ord(ch) - kAupper;\n\tif code >= 0 and code <= kLastLetter\n\tthen code;\nend);\n*/\n\n\n// ----------\n// Register\n\nDefineGlobalConstant('kGetResource, func(name)\nbegin\n\tlocal rsc := OpenResFileX(HOME & kAppName & \".rsc\");\n\tlocal icon := GetPictAsBits(name,nil);\n\tCloseResFileX(rsc);\n\ticon;\nend);\n\nconstant kRegistrationPackage := '|Register:FlaSheridn|;\nconstant kSharewareFee := 10.00;\nDefineGlobalConstant('kRegisterIcon, call kGetResource with (\"RegisterMoneyButton\"));\n\nDefineGlobalConstant('kRegFrame,\n\t{package: kAppSymbol,\n\tprice:\t  kSharewareFee,\n\tplatform: 'Newton,\n\tVersion:  kVersionString,\n\tnotes:\t \"Thanks for registering\" && kAppName,\n\t});\n\n\n// ----------\n// Notes\n\nconstant kNotesSym \t\t\t:= 'paperroll;\nconstant kNotesName\t\t\t:= \"Notes\";\n\nDefineGlobalConstant ('kSourcePath,'[pathExpr: data,0,text]);\n\nDefineGlobalConstant('kNotesGetTitle, func(target)\n// for GetTitle slot of routeframe\nif target and IsString(target.(kSourcePath))\nthen kAppName\n);\n\n\nDefineGlobalConstant('kNotesRouteScript, func(target,targetView)\nif target\nthen begin\n\tlocal root := GetRoot();\n\troot.(kNotesSym):close();\n\troot.(kAppSymbol):newCode(kNotesName & $: && target.title, nil, target.(kSourcePath), nil);\n\tend\n);\n\n\nDefineGlobalConstant('kNotesRouteItem, { // for routeScript array (GetRouteScripts)\nGetTitle: \t\t\tkNotesGetTitle,\nicon:\t\t\t\tcall kGetResource with (\"cipherSmallicon\"), // rename?\ntag:\t\t\t\tkAppSymbol,\nrouteScript:\t\tkNotesRouteScript,\n});\n\n\nDefineGlobalConstant('kNotesProtoItem, { // for Notes _proto chain\nGetRouteScripts:\tfunc(targetInfo)\nbegin\n\tlocal routes := [kNotesRouteItem], oldRoutes;\n\tif oldRoutes := inherited:?GetRouteScripts(targetInfo)\n\tthen routes := SetUnion(routes, oldRoutes, true);\n\tSetUnion(routes, routeScripts, true);\nend\n});\n\n\n// ----------\n// NewtWorks\n\nconstant kNewtWorksSym\t\t:= 'NewtWorks;\nconstant kNewtWorksName\t\t:= \"NewtWorks\";\n\nDefineGlobalConstant('kNewtWorksDoItFunc, func(viewDefView, newtAppBase)\t// newtAppBase is unused\nbegin\n\t// check if anything is selected\n\tlocal range := viewDefView:GetHiliteRange();\n\n\t// if nothing is selected, treat it as 'Select All'\n\tif range.first = range.last\n\tthen begin\n\t  \trange.first := 0 ;\n\t  \trange.last \t:= viewDefView:GetCountCharacters() ;\n\t\tend;\n\tlocal str := viewDefView:GetRangeData(range, 'text);\n\tlocal title := newtAppBase.target.title;\n\n\t//local root := GetRoot();\n\tnewtAppBase:close(); //root.(kNewtWorksSym):close();\n\tGetRoot().(kAppSymbol):newCode(kNewtWorksName & $: && title, nil, str, nil);\nend);\n\n\nDefineGlobalConstant('kToolFrame,\t{ // see Rot13 example\ndataTypeSymbol: 'paper,\t\t// REQUIRED: ('paper for word processor; 'drawPaper for drawing app)\n\nitem: \t\t\tkAppName,\t// REQUIRED: appears in popup in tool picker.\n\n/*\nkeyCommand: {\t\t\t\t// optional\n\tchar:\t\t$1,\t\t\t// cmd-!\n\tshowchar:\t$!,\n\tmodifiers:\tkCommandModifier,\t//1 << 25\n\tkeyMessage:\tIntern(\"Do\" & kAppName),\n\n\tkeyFn:\t\tfunc(viewDefView)\n\t\t\t\t\tcall kNewtWorksDoItFunc with (viewDefView, nil),\t// newtAppBase is unused\n\tname:\t\tkAppName,\n\tcategory:\t\"General\",\n\t},\n*/\n\n// REQUIRED: called when user selects the item in the Tools picker\ncmdFunc:\tkNewtWorksDoItFunc,\n});\n\n\n// ----------\n// Extras\n\nconstant kExtrasSym\t:= 'extrasDrawer;\n\nDefineGlobalConstant('kExtrasProtoItem, { // for Extras _proto chain\ngetIndex: func(dropPt) // return index into visibleItems\nbegin\n\tlocal INT index := (dropPt.y - :GlobalBox().top - 22) div vSpacing;\n\tif overUp\n\tthen index\t// overview\n\telse begin\t// icon view\n\t\tlocal lb := :LocalBox(), cols := (lb.right - lb.left) div hSpacing;\n\t\t(index * cols) + (dropPt.x div hSpacing);\n\t\tend;\nend,\n\nviewGetDropTypesScript: func(dropPt)\nbegin\n//Print(dropPt);\n\tlocal INT index := :getIndex(dropPt);\n//Print(index);\n\n\tif index >= 0 and index < Length(visibleItems)\n\t\tand visibleItems[index].fEntry.app = kAppSymbol\n\tthen begin\n\t\tlocal app := GetRoot().(kAppSymbol);\n\t\tapp.extrasIndex := index;\t// stash for viewDropScript test\n\t\tapp:viewGetDropTypesScript(dropPt);\n\t\tend\n\telse inherited:?viewGetDropTypesScript(dropPt);\nend,\n\nviewFindTargetScript: func(dragInfo)\nif SetContains(dragInfo[0].types, 'text)\nthen self\nelse inherited:?viewFindTargetScript(dragInfo),\n\n\n//viewDragFeedBackScript:\tfunc(dragInfo,currentPoint,show) nil,\t// no drawing occurred\n\nviewDropScript: func(dropType, dropData, dropPt)\nbegin\n\tlocal app := GetRoot().(kAppSymbol);\n\tif app.extrasIndex = :getIndex(dropPt)\n\tthen app:newCode(\"drop app(code)\", nil, dropData.text, nil)\n\telse inherited:?viewDropScript(dropType, dropData, dropPt);\nend,\n\n//viewDropDoneScript:\t\tfunc() nil,\n});\n\n\n// ----------\n\nDefineGlobalConstant ('kAddPatchFunc, func(target, template)\nif target\nthen begin\n\t// init the patch\n\tlocal patch := EnsureInternal({}), sym, val;\n\n\t// copy all of the patched slots (including tag)\n\tforeach sym, val in template\n\tdo patch.(EnsureInternal(sym)) := val;\n\n\tpatch.(EnsureInternal('tag)) := EnsureInternal(kAppSymbol);\n\n\t// link into the target's proto chain\n\tpatch.(EnsureInternal('_proto)) := target._proto;\n\ttarget._proto := patch; // returns patch\n\tend\n);\n\n\nDefineGlobalConstant('kRemovePatchFunc, func(target)\nbegin\n\tlocal nextProto;\n\tif target\n\tthen while nextProto := target._proto\n\tdo  if nextProto.tag = kAppSymbol\n\t\tthen break target._proto := nextProto._proto\n\t\telse target := nextProto;\nend\n);\n\n\n// ----------\n\n\nInstallScript := func(partFrame)\nbegin\n\tlocal root := GetRoot();\n\tcall kAddPatchFunc with (root.(kNotesSym),   kNotesProtoItem);\n\tcall kAddPatchFunc with (root.(kExtrasSym), kExtrasProtoItem);\n\n\troot.(kNewtWorksSym):?RegNewtWorksTool(EnsureInternal(kAppSymbol), kToolFrame);\n\n\t//if kDebugOn then\n\t//AddDeferredCall(func() root.(kAppSymbol):open(), nil);\nend;\n\n\nRemoveScript := func(partFrame)\nbegin\n\tlocal root := GetRoot();\n\tcall kRemovePatchFunc with (root.(kNotesSym));\n\tcall kRemovePatchFunc with (root.(kExtrasSym));\n\troot.(kNewtWorksSym):?UnRegNewtWorksTool(kAppSymbol);\nend;\n\n/* TO DO?\n- insert gesture/drag letters to move over?\n- mask for cipherIcon?\n- lowercase testing\n- performance\n*/\n\n/*\ngetroot().|Crypto:TKnollSys|.codearea:getchildviews()[0]\n*/",
+   "chars": 11928
+  },
+  {
+   "file": "crypto-master.zip/crypto-master/source/Crypto.π.text",
+   "kind": "text",
+   "text": "",
+   "chars": 43668,
+   "textDownload": "unpacked/380da8a2ae41/Crypto._.txt",
+   "textSize": 43819,
+   "preview": "// Text of project Crypto.¹ written on 2/14/98 at 10:59 AM\n// Beginning of text file Project Data\n// Crypto 1.1\n// Copyright 1997-98. S. Weyer. All Rights Reserved Worldwide\n\n\nconstant kVersionNum  \t:= \"1.1\";\nconstant kBetaVersion \t:= \"\";\n\nDeclareGlobalFn('DeclareGlobalFn, 2);\nDeclareGlobalFn('DefineGlobalConstant,2);\nDeclareGlobalFn('IsGlobalConstant,1);\n\nDefineGlobalConstant('kVersionString,\n\tkVersionNum & kBetaVersion &\n\t(if kDebugOn then $D) &\n\t(if kProfileOn then $P) &\n\t(if not kIgnoreNativeKeyword then $N)\n);\nDefineGlobalConstant('kTitle, kAppName && kVersionString);\nDefineGlobalConstant"
+  },
+  {
+   "file": "crypto-master.zip/crypto-master/source/Project Data",
+   "kind": "text",
+   "text": "// Crypto 1.1\n// Copyright 1997-98. S. Weyer. All Rights Reserved Worldwide\n\n\nconstant kVersionNum  \t:= \"1.1\";\nconstant kBetaVersion \t:= \"\";\n\nDeclareGlobalFn('DeclareGlobalFn, 2);\nDeclareGlobalFn('DefineGlobalConstant,2);\nDeclareGlobalFn('IsGlobalConstant,1);\n\nDefineGlobalConstant('kVersionString,\n\tkVersionNum & kBetaVersion &\n\t(if kDebugOn then $D) &\n\t(if kProfileOn then $P) &\n\t(if not kIgnoreNativeKeyword then $N)\n);\nDefineGlobalConstant('kTitle, kAppName && kVersionString);\nDefineGlobalConstant('kVersion, if kDebugOn then kTitle && DateNTime(Time()) else kTitle);\n\nPrint(kVersion && DateNTime(time()));\nPrint(kAppSymbol);\n\nDefineGlobalConstant('kNameSym, \tIntern(kAppName));\nDefineGlobalConstant('kSoupName,\tSPrintObject(kAppSymbol));\nDefineGlobalConstant('kUPNAME,\t\tUPCASE(Clone(kAppName)));\nDefineGlobalConstant('kDocFileName, Downcase(SubStr(kAppName,0,5)) & \"doc\"); // cryptdoc\nDefineGlobalConstant('kBookISBN, \tkDocFileName & \".htm\");\nDefineGlobalConstant('kDocPkg, \t\tkDocFileName & \".pkg\");\n\nconstant kNewtsCapeSym := \t\t\t'|NewtsCape:NewtsCape|;\nconstant kNewtsCapeName := \t\t\t\"Newt's Cape\";\nconstant kOpen\t:=\t\t\t\t\t\"Open\";\n\nconstant cr := \"\\n\";\n\nDefineGlobalConstant('kAboutText,\nkTitle & cr & cr &\n\nkAppName && \"supports solving cryptogram, code,\ncipher (single character substitution) puzzles\nlike those in newspapers.  For directions,\nsee Help,\" && kBookISBN & $, && kDocPkg & \"\n\n\" &\nkAppName && \"is shareware ($10) \\u00A9\\u1997-98,\nS. Weyer. After several days of trial use,\nplease register.\n\nSteve Weyer\n17 Timber Knoll Dr.\nWashington Crossing, PA 18977-1052\nInternet: <A HREF=\\\"mailto:weyer@kagi.com\\\">weyer@kagi.com</A>\nAOL, CIS: SteveWeyer\n<A HREF=\\\"http://members.bellatlantic.net/~sweyer/newton/index.htm\\\">http://members.bellatlantic.net/~sweyer/newton/index.htm</A>\");\n\n\nDefineGlobalConstant('kSampleText,\n\"WELCOME TO\" && kUPNAME &\n\". THIS WILL APPEAR IN CODE FOR YOU TO SOLVE. HAVE FUN!\"\n);\n\n\nDefineGlobalConstant('kHelpText,\n\"To Enter Code\n• write (no kbd) uppercase letters directly in\nanswer; or select a cell and tap top A-Z row\n• Encode 'answer' and Move it to code area\n• drop Notepad/Newtworks text to answer/code\n• use crypex**.htm/.pkg Newton docs/books\n• tap\" && kAppName && \"in Notepad/Newtworks:Tools menu\n• xfer crypex**.slp to Crypto Soup with Slurpee\n\nTo Edit Answer\n• overwrite/scrub/Undo a letter; tap to Clear;\nClear Answer only, or Delete answer&code\n•\" && kAppName && \"beeps if letter already used,\nor substitutes and shows used letters at top\n• ? reveals an answer letter (if available)\n\nMore info:\" && kBookISBN & $, && kDocPkg);\n\n\nDefineGlobalConstant('kDrawStyle,\t// for AZkey, protoCharEdit\n\t{font: ROM_fontSystem10,\n\tjustification: 'center});\nDefineGlobalConstant('kDrawStyleR,\t// for AZfreq\n\t{font: ROM_fontSystem10,\n\tjustification: 'right});\nconstant kDrawWidth  := 10; // M,W wider\nconstant kDrawHeight := 11;\nconstant kDrawOffsetY:=  2;\n\nconstant kCellWidth \t:= 22;\t// width of a cell  (wide enough for M & W)\nconstant kCellHeight\t:= 33;\t// for protoCharEdit (high enough for code underneath. viewLineSpacing+11)\n\nDefineGlobalConstant('kTopMargin, (2 * kDrawHeight) - kDrawOffsetY);\t// ok to overlap a little\nDefineGlobalConstant('kBotMargin, 2 * kDrawHeight); \t// status bar\n\n\nconstant kSpace\t \t\t:= $ ;\nconstant kHelpChar\t\t:= $?;\nconstant kTooLongChar\t:= $…;\nconstant kBreakWordChar\t:= $~;\nconstant kNotEditable\t:= $_;\n\nDefineGlobalConstant('kAupper, Ord($A));\nDefineGlobalConstant('kAlower, Ord($a));\n\nconstant kNumLetters:= 26;\nconstant kLastLetter:= 25;\t// kNumLetters-1\nconstant kAlphabet\t:= \"ABCDEFGHIJKLMNOPQRSTUVWXYZ\";\nDefineGlobalConstant('kAlphaPunc, kAlphabet & \"?.,:;'()-!~\\\"\");\t// full editing\nDefineGlobalConstant('kAlphabetQ, kAlphabet & kHelpChar);\t\t// code editing w/ answer\n\n\nconstant kBookReaderSymbol\t\t:= 'Copperfield;\n//constant kHelpReaderSymbol\t:= 'tinyTim;\n\n\nDefineGlobalConstant('kMakeString, func(INT slen, fillCh) // like MakeArray\nbegin\n\tlocal str := MakeBinary((slen*2) + 2, 'string);\n\tlocal INT i;\n\tif fillCh\n\tthen for i:=0 to slen-1 do str[i] := fillCh;\n\tstr;\nend);\n\n\n/*\nDefineGlobalConstant('kUpchar, func(ch)\nbegin\n\tlocal INT code := Ord(ch) - kAlower;\n\tif code >= 0 and code <= kLastLetter\n\tthen kAlphabet[code]\t//Chr(code + kAupper)\n\telse ch;\nend);\n*/\n\nDefineGlobalConstant('kMyUpTrimString, func(str)\nif IsString(str)\nthen begin\n\t// get rid of leading, trailing and extra blanks in middle\n\t// but also convert cr,tab to space; lowercase to uppercase\n\n\tstr := StripInk(Clone(str), nil);\n\tlocal INT slen := StrLen(str), i := 0, code;\n\tlocal del, ch;\n\twhile i < slen\n\tdo begin\n\t\tif isWhiteSpace(ch := str[i])\n\t\tthen begin\n\t\t\tif not del\n\t\t\tthen str[del := i] := kSpace; // remember first \"space\" (convert)\n\t\t\tend\n\n\t\telse begin\n\t\t\t//str[i] := call kUpchar with (ch);\n\t\t\tif (code := Ord(ch) - kAlower) >= 0 and code <= kLastLetter\n\t\t\tthen str[i] := kAlphabet[code];\n\n\t\t\tif del and (del=0 or (del := del+1) < i)\n\t\t\tthen begin\n\t\t\t\tStrMunger(str, del, i-del, nil,0,nil);\n\t\t\t\tslen := slen-i+del; //StrLen(str);\n\t\t\t\ti := del-1;\t// +1 below\n\t\t\t\tend;\n\t\t\tdel := nil;\n\t\t\tend;\n\t\ti := i+1;\n\t\tend;\n\n\tif del\t// trim end\n\tthen StrMunger(str,del,nil, nil,0,nil);\n\tstr;\n\tend\nelse str\n);\n\n\nDefineGlobalConstant('kStrBreakPos, func(str, INT spos, INT charWid)\nbegin\t// return next \"line\" break position, given max charWid chars per line\n\tlocal INT slast := spos+charWid, slen := StrLen(str), i;\n\n\tif slast < slen\n\tthen begin // break on whitespace, end or -\n\t\tif isWhiteSpace(str[slast])\n\t\tthen return slast;\n\n\t\tfor i := slast-1 to spos by -1\n\t\tdo if not isAlphaNumeric(str[i])\n\t\tthen return i;\n\n\t\treturn slast-1;\t// break arbitrarily\n\t\tend;\nend);\n\n// usually called via AddDeferredCall\nDefineGlobalConstant('kResetLetters, func() // shared by viewSetupFormScript, setTextCode\nGetRoot().(kAppSymbol).lettersUsed := Array(kNumLetters, NIL)\n);\n\n/*\nDefineGlobalConstant('kIsUpper, func(ch)\nbegin\n\t//CharPos(kAlphabet, ch, 0)\n\tlocal INT code := Ord(ch) - kAupper;\n\tif code >= 0 and code <= kLastLetter\n\tthen code;\nend);\n*/\n\n\n// ----------\n// Register\n\nDefineGlobalConstant('kGetResource, func(name)\nbegin\n\tlocal rsc := OpenResFileX(HOME & kAppName & \".rsc\");\n\tlocal icon := GetPictAsBits(name,nil);\n\tCloseResFileX(rsc);\n\ticon;\nend);\n\nconstant kRegistrationPackage := '|Register:FlaSheridn|;\nconstant kSharewareFee := 10.00;\nDefineGlobalConstant('kRegisterIcon, call kGetResource with (\"RegisterMoneyButton\"));\n\nDefineGlobalConstant('kRegFrame,\n\t{package: kAppSymbol,\n\tprice:\t  kSharewareFee,\n\tplatform: 'Newton,\n\tVersion:  kVersionString,\n\tnotes:\t \"Thanks for registering\" && kAppName,\n\t});\n\n\n// ----------\n// Notes\n\nconstant kNotesSym \t\t\t:= 'paperroll;\nconstant kNotesName\t\t\t:= \"Notes\";\n\nDefineGlobalConstant ('kSourcePath,'[pathExpr: data,0,text]);\n\nDefineGlobalConstant('kNotesGetTitle, func(target)\n// for GetTitle slot of routeframe\nif target and IsString(target.(kSourcePath))\nthen kAppName\n);\n\n\nDefineGlobalConstant('kNotesRouteScript, func(target,targetView)\nif target\nthen begin\n\tlocal root := GetRoot();\n\troot.(kNotesSym):close();\n\troot.(kAppSymbol):newCode(kNotesName & $: && target.title, nil, target.(kSourcePath), nil);\n\tend\n);\n\n\nDefineGlobalConstant('kNotesRouteItem, { // for routeScript array (GetRouteScripts)\nGetTitle: \t\t\tkNotesGetTitle,\nicon:\t\t\t\tcall kGetResource with (\"cipherSmallicon\"), // rename?\ntag:\t\t\t\tkAppSymbol,\nrouteScript:\t\tkNotesRouteScript,\n});\n\n\nDefineGlobalConstant('kNotesProtoItem, { // for Notes _proto chain\nGetRouteScripts:\tfunc(targetInfo)\nbegin\n\tlocal routes := [kNotesRouteItem], oldRoutes;\n\tif oldRoutes := inherited:?GetRouteScripts(targetInfo)\n\tthen routes := SetUnion(routes, oldRoutes, true);\n\tSetUnion(routes, routeScripts, true);\nend\n});\n\n\n// ----------\n// NewtWorks\n\nconstant kNewtWorksSym\t\t:= 'NewtWorks;\nconstant kNewtWorksName\t\t:= \"NewtWorks\";\n\nDefineGlobalConstant('kNewtWorksDoItFunc, func(viewDefView, newtAppBase)\t// newtAppBase is unused\nbegin\n\t// check if anything is selected\n\tlocal range := viewDefView:GetHiliteRange();\n\n\t// if nothing is selected, treat it as 'Select All'\n\tif range.first = range.last\n\tthen begin\n\t  \trange.first := 0 ;\n\t  \trange.last \t:= viewDefView:GetCountCharacters() ;\n\t\tend;\n\tlocal str := viewDefView:GetRangeData(range, 'text);\n\tlocal title := newtAppBase.target.title;\n\n\t//local root := GetRoot();\n\tnewtAppBase:close(); //root.(kNewtWorksSym):close();\n\tGetRoot().(kAppSymbol):newCode(kNewtWorksName & $: && title, nil, str, nil);\nend);\n\n\nDefineGlobalConstant('kToolFrame,\t{ // see Rot13 example\ndataTypeSymbol: 'paper,\t\t// REQUIRED: ('paper for word processor; 'drawPaper for drawing app)\n\nitem: \t\t\tkAppName,\t// REQUIRED: appears in popup in tool picker.\n\n/*\nkeyCommand: {\t\t\t\t// optional\n\tchar:\t\t$1,\t\t\t// cmd-!\n\tshowchar:\t$!,\n\tmodifiers:\tkCommandModifier,\t//1 << 25\n\tkeyMessage:\tIntern(\"Do\" & kAppName),\n\n\tkeyFn:\t\tfunc(viewDefView)\n\t\t\t\t\tcall kNewtWorksDoItFunc with (viewDefView, nil),\t// newtAppBase is unused\n\tname:\t\tkAppName,\n\tcategory:\t\"General\",\n\t},\n*/\n\n// REQUIRED: called when user selects the item in the Tools picker\ncmdFunc:\tkNewtWorksDoItFunc,\n});\n\n\n// ----------\n// Extras\n\nconstant kExtrasSym\t:= 'extrasDrawer;\n\nDefineGlobalConstant('kExtrasProtoItem, { // for Extras _proto chain\ngetIndex: func(dropPt) // return index into visibleItems\nbegin\n\tlocal INT index := (dropPt.y - :GlobalBox().top - 22) div vSpacing;\n\tif overUp\n\tthen index\t// overview\n\telse begin\t// icon view\n\t\tlocal lb := :LocalBox(), cols := (lb.right - lb.left) div hSpacing;\n\t\t(index * cols) + (dropPt.x div hSpacing);\n\t\tend;\nend,\n\nviewGetDropTypesScript: func(dropPt)\nbegin\n//Print(dropPt);\n\tlocal INT index := :getIndex(dropPt);\n//Print(index);\n\n\tif index >= 0 and index < Length(visibleItems)\n\t\tand visibleItems[index].fEntry.app = kAppSymbol\n\tthen begin\n\t\tlocal app := GetRoot().(kAppSymbol);\n\t\tapp.extrasIndex := index;\t// stash for viewDropScript test\n\t\tapp:viewGetDropTypesScript(dropPt);\n\t\tend\n\telse inherited:?viewGetDropTypesScript(dropPt);\nend,\n\nviewFindTargetScript: func(dragInfo)\nif SetContains(dragInfo[0].types, 'text)\nthen self\nelse inherited:?viewFindTargetScript(dragInfo),\n\n\n//viewDragFeedBackScript:\tfunc(dragInfo,currentPoint,show) nil,\t// no drawing occurred\n\nviewDropScript: func(dropType, dropData, dropPt)\nbegin\n\tlocal app := GetRoot().(kAppSymbol);\n\tif app.extrasIndex = :getIndex(dropPt)\n\tthen app:newCode(\"drop app(code)\", nil, dropData.text, nil)\n\telse inherited:?viewDropScript(dropType, dropData, dropPt);\nend,\n\n//viewDropDoneScript:\t\tfunc() nil,\n});\n\n\n// ----------\n\nDefineGlobalConstant ('kAddPatchFunc, func(target, template)\nif target\nthen begin\n\t// init the patch\n\tlocal patch := EnsureInternal({}), sym, val;\n\n\t// copy all of the patched slots (including tag)\n\tforeach sym, val in template\n\tdo patch.(EnsureInternal(sym)) := val;\n\n\tpatch.(EnsureInternal('tag)) := EnsureInternal(kAppSymbol);\n\n\t// link into the target's proto chain\n\tpatch.(EnsureInternal('_proto)) := target._proto;\n\ttarget._proto := patch; // returns patch\n\tend\n);\n\n\nDefineGlobalConstant('kRemovePatchFunc, func(target)\nbegin\n\tlocal nextProto;\n\tif target\n\tthen while nextProto := target._proto\n\tdo  if nextProto.tag = kAppSymbol\n\t\tthen break target._proto := nextProto._proto\n\t\telse target := nextProto;\nend\n);\n\n\n// ----------\n\n\nInstallScript := func(partFrame)\nbegin\n\tlocal root := GetRoot();\n\tcall kAddPatchFunc with (root.(kNotesSym),   kNotesProtoItem);\n\tcall kAddPatchFunc with (root.(kExtrasSym), kExtrasProtoItem);\n\n\troot.(kNewtWorksSym):?RegNewtWorksTool(EnsureInternal(kAppSymbol), kToolFrame);\n\n\t//if kDebugOn then\n\t//AddDeferredCall(func() root.(kAppSymbol):open(), nil);\nend;\n\n\nRemoveScript := func(partFrame)\nbegin\n\tlocal root := GetRoot();\n\tcall kRemovePatchFunc with (root.(kNotesSym));\n\tcall kRemovePatchFunc with (root.(kExtrasSym));\n\troot.(kNewtWorksSym):?UnRegNewtWorksTool(kAppSymbol);\nend;\n\n/* TO DO?\n- insert gesture/drag letters to move over?\n- mask for cipherIcon?\n- lowercase testing\n- performance\n*/\n\n/*\ngetroot().|Crypto:TKnollSys|.codearea:getchildviews()[0]\n*/",
+   "chars": 11928
+  },
+  {
+   "file": "crypto-master.zip/crypto-master/crypto_src.zip/crypto_src_Folder/Crypto.π.text",
+   "kind": "text",
+   "text": "",
+   "chars": 43668,
+   "textDownload": "unpacked/380da8a2ae41/Crypto._.txt",
+   "textSize": 43819,
+   "preview": "// Text of project Crypto.¹ written on 2/14/98 at 10:59 AM\n// Beginning of text file Project Data\n// Crypto 1.1\n// Copyright 1997-98. S. Weyer. All Rights Reserved Worldwide\n\n\nconstant kVersionNum  \t:= \"1.1\";\nconstant kBetaVersion \t:= \"\";\n\nDeclareGlobalFn('DeclareGlobalFn, 2);\nDeclareGlobalFn('DefineGlobalConstant,2);\nDeclareGlobalFn('IsGlobalConstant,1);\n\nDefineGlobalConstant('kVersionString,\n\tkVersionNum & kBetaVersion &\n\t(if kDebugOn then $D) &\n\t(if kProfileOn then $P) &\n\t(if not kIgnoreNativeKeyword then $N)\n);\nDefineGlobalConstant('kTitle, kAppName && kVersionString);\nDefineGlobalConstant"
+  },
+  {
+   "file": "crypto-master.zip/crypto-master/crypto_src.zip/crypto_src_Folder/Project Data",
+   "kind": "text",
+   "text": "// Crypto 1.1\n// Copyright 1997-98. S. Weyer. All Rights Reserved Worldwide\n\n\nconstant kVersionNum  \t:= \"1.1\";\nconstant kBetaVersion \t:= \"\";\n\nDeclareGlobalFn('DeclareGlobalFn, 2);\nDeclareGlobalFn('DefineGlobalConstant,2);\nDeclareGlobalFn('IsGlobalConstant,1);\n\nDefineGlobalConstant('kVersionString,\n\tkVersionNum & kBetaVersion &\n\t(if kDebugOn then $D) &\n\t(if kProfileOn then $P) &\n\t(if not kIgnoreNativeKeyword then $N)\n);\nDefineGlobalConstant('kTitle, kAppName && kVersionString);\nDefineGlobalConstant('kVersion, if kDebugOn then kTitle && DateNTime(Time()) else kTitle);\n\nPrint(kVersion && DateNTime(time()));\nPrint(kAppSymbol);\n\nDefineGlobalConstant('kNameSym, \tIntern(kAppName));\nDefineGlobalConstant('kSoupName,\tSPrintObject(kAppSymbol));\nDefineGlobalConstant('kUPNAME,\t\tUPCASE(Clone(kAppName)));\nDefineGlobalConstant('kDocFileName, Downcase(SubStr(kAppName,0,5)) & \"doc\"); // cryptdoc\nDefineGlobalConstant('kBookISBN, \tkDocFileName & \".htm\");\nDefineGlobalConstant('kDocPkg, \t\tkDocFileName & \".pkg\");\n\nconstant kNewtsCapeSym := \t\t\t'|NewtsCape:NewtsCape|;\nconstant kNewtsCapeName := \t\t\t\"Newt's Cape\";\nconstant kOpen\t:=\t\t\t\t\t\"Open\";\n\nconstant cr := \"\\n\";\n\nDefineGlobalConstant('kAboutText,\nkTitle & cr & cr &\n\nkAppName && \"supports solving cryptogram, code,\ncipher (single character substitution) puzzles\nlike those in newspapers.  For directions,\nsee Help,\" && kBookISBN & $, && kDocPkg & \"\n\n\" &\nkAppName && \"is shareware ($10) \\u00A9\\u1997-98,\nS. Weyer. After several days of trial use,\nplease register.\n\nSteve Weyer\n17 Timber Knoll Dr.\nWashington Crossing, PA 18977-1052\nInternet: <A HREF=\\\"mailto:weyer@kagi.com\\\">weyer@kagi.com</A>\nAOL, CIS: SteveWeyer\n<A HREF=\\\"http://members.bellatlantic.net/~sweyer/newton/index.htm\\\">http://members.bellatlantic.net/~sweyer/newton/index.htm</A>\");\n\n\nDefineGlobalConstant('kSampleText,\n\"WELCOME TO\" && kUPNAME &\n\". THIS WILL APPEAR IN CODE FOR YOU TO SOLVE. HAVE FUN!\"\n);\n\n\nDefineGlobalConstant('kHelpText,\n\"To Enter Code\n• write (no kbd) uppercase letters directly in\nanswer; or select a cell and tap top A-Z row\n• Encode 'answer' and Move it to code area\n• drop Notepad/Newtworks text to answer/code\n• use crypex**.htm/.pkg Newton docs/books\n• tap\" && kAppName && \"in Notepad/Newtworks:Tools menu\n• xfer crypex**.slp to Crypto Soup with Slurpee\n\nTo Edit Answer\n• overwrite/scrub/Undo a letter; tap to Clear;\nClear Answer only, or Delete answer&code\n•\" && kAppName && \"beeps if letter already used,\nor substitutes and shows used letters at top\n• ? reveals an answer letter (if available)\n\nMore info:\" && kBookISBN & $, && kDocPkg);\n\n\nDefineGlobalConstant('kDrawStyle,\t// for AZkey, protoCharEdit\n\t{font: ROM_fontSystem10,\n\tjustification: 'center});\nDefineGlobalConstant('kDrawStyleR,\t// for AZfreq\n\t{font: ROM_fontSystem10,\n\tjustification: 'right});\nconstant kDrawWidth  := 10; // M,W wider\nconstant kDrawHeight := 11;\nconstant kDrawOffsetY:=  2;\n\nconstant kCellWidth \t:= 22;\t// width of a cell  (wide enough for M & W)\nconstant kCellHeight\t:= 33;\t// for protoCharEdit (high enough for code underneath. viewLineSpacing+11)\n\nDefineGlobalConstant('kTopMargin, (2 * kDrawHeight) - kDrawOffsetY);\t// ok to overlap a little\nDefineGlobalConstant('kBotMargin, 2 * kDrawHeight); \t// status bar\n\n\nconstant kSpace\t \t\t:= $ ;\nconstant kHelpChar\t\t:= $?;\nconstant kTooLongChar\t:= $…;\nconstant kBreakWordChar\t:= $~;\nconstant kNotEditable\t:= $_;\n\nDefineGlobalConstant('kAupper, Ord($A));\nDefineGlobalConstant('kAlower, Ord($a));\n\nconstant kNumLetters:= 26;\nconstant kLastLetter:= 25;\t// kNumLetters-1\nconstant kAlphabet\t:= \"ABCDEFGHIJKLMNOPQRSTUVWXYZ\";\nDefineGlobalConstant('kAlphaPunc, kAlphabet & \"?.,:;'()-!~\\\"\");\t// full editing\nDefineGlobalConstant('kAlphabetQ, kAlphabet & kHelpChar);\t\t// code editing w/ answer\n\n\nconstant kBookReaderSymbol\t\t:= 'Copperfield;\n//constant kHelpReaderSymbol\t:= 'tinyTim;\n\n\nDefineGlobalConstant('kMakeString, func(INT slen, fillCh) // like MakeArray\nbegin\n\tlocal str := MakeBinary((slen*2) + 2, 'string);\n\tlocal INT i;\n\tif fillCh\n\tthen for i:=0 to slen-1 do str[i] := fillCh;\n\tstr;\nend);\n\n\n/*\nDefineGlobalConstant('kUpchar, func(ch)\nbegin\n\tlocal INT code := Ord(ch) - kAlower;\n\tif code >= 0 and code <= kLastLetter\n\tthen kAlphabet[code]\t//Chr(code + kAupper)\n\telse ch;\nend);\n*/\n\nDefineGlobalConstant('kMyUpTrimString, func(str)\nif IsString(str)\nthen begin\n\t// get rid of leading, trailing and extra blanks in middle\n\t// but also convert cr,tab to space; lowercase to uppercase\n\n\tstr := StripInk(Clone(str), nil);\n\tlocal INT slen := StrLen(str), i := 0, code;\n\tlocal del, ch;\n\twhile i < slen\n\tdo begin\n\t\tif isWhiteSpace(ch := str[i])\n\t\tthen begin\n\t\t\tif not del\n\t\t\tthen str[del := i] := kSpace; // remember first \"space\" (convert)\n\t\t\tend\n\n\t\telse begin\n\t\t\t//str[i] := call kUpchar with (ch);\n\t\t\tif (code := Ord(ch) - kAlower) >= 0 and code <= kLastLetter\n\t\t\tthen str[i] := kAlphabet[code];\n\n\t\t\tif del and (del=0 or (del := del+1) < i)\n\t\t\tthen begin\n\t\t\t\tStrMunger(str, del, i-del, nil,0,nil);\n\t\t\t\tslen := slen-i+del; //StrLen(str);\n\t\t\t\ti := del-1;\t// +1 below\n\t\t\t\tend;\n\t\t\tdel := nil;\n\t\t\tend;\n\t\ti := i+1;\n\t\tend;\n\n\tif del\t// trim end\n\tthen StrMunger(str,del,nil, nil,0,nil);\n\tstr;\n\tend\nelse str\n);\n\n\nDefineGlobalConstant('kStrBreakPos, func(str, INT spos, INT charWid)\nbegin\t// return next \"line\" break position, given max charWid chars per line\n\tlocal INT slast := spos+charWid, slen := StrLen(str), i;\n\n\tif slast < slen\n\tthen begin // break on whitespace, end or -\n\t\tif isWhiteSpace(str[slast])\n\t\tthen return slast;\n\n\t\tfor i := slast-1 to spos by -1\n\t\tdo if not isAlphaNumeric(str[i])\n\t\tthen return i;\n\n\t\treturn slast-1;\t// break arbitrarily\n\t\tend;\nend);\n\n// usually called via AddDeferredCall\nDefineGlobalConstant('kResetLetters, func() // shared by viewSetupFormScript, setTextCode\nGetRoot().(kAppSymbol).lettersUsed := Array(kNumLetters, NIL)\n);\n\n/*\nDefineGlobalConstant('kIsUpper, func(ch)\nbegin\n\t//CharPos(kAlphabet, ch, 0)\n\tlocal INT code := Ord(ch) - kAupper;\n\tif code >= 0 and code <= kLastLetter\n\tthen code;\nend);\n*/\n\n\n// ----------\n// Register\n\nDefineGlobalConstant('kGetResource, func(name)\nbegin\n\tlocal rsc := OpenResFileX(HOME & kAppName & \".rsc\");\n\tlocal icon := GetPictAsBits(name,nil);\n\tCloseResFileX(rsc);\n\ticon;\nend);\n\nconstant kRegistrationPackage := '|Register:FlaSheridn|;\nconstant kSharewareFee := 10.00;\nDefineGlobalConstant('kRegisterIcon, call kGetResource with (\"RegisterMoneyButton\"));\n\nDefineGlobalConstant('kRegFrame,\n\t{package: kAppSymbol,\n\tprice:\t  kSharewareFee,\n\tplatform: 'Newton,\n\tVersion:  kVersionString,\n\tnotes:\t \"Thanks for registering\" && kAppName,\n\t});\n\n\n// ----------\n// Notes\n\nconstant kNotesSym \t\t\t:= 'paperroll;\nconstant kNotesName\t\t\t:= \"Notes\";\n\nDefineGlobalConstant ('kSourcePath,'[pathExpr: data,0,text]);\n\nDefineGlobalConstant('kNotesGetTitle, func(target)\n// for GetTitle slot of routeframe\nif target and IsString(target.(kSourcePath))\nthen kAppName\n);\n\n\nDefineGlobalConstant('kNotesRouteScript, func(target,targetView)\nif target\nthen begin\n\tlocal root := GetRoot();\n\troot.(kNotesSym):close();\n\troot.(kAppSymbol):newCode(kNotesName & $: && target.title, nil, target.(kSourcePath), nil);\n\tend\n);\n\n\nDefineGlobalConstant('kNotesRouteItem, { // for routeScript array (GetRouteScripts)\nGetTitle: \t\t\tkNotesGetTitle,\nicon:\t\t\t\tcall kGetResource with (\"cipherSmallicon\"), // rename?\ntag:\t\t\t\tkAppSymbol,\nrouteScript:\t\tkNotesRouteScript,\n});\n\n\nDefineGlobalConstant('kNotesProtoItem, { // for Notes _proto chain\nGetRouteScripts:\tfunc(targetInfo)\nbegin\n\tlocal routes := [kNotesRouteItem], oldRoutes;\n\tif oldRoutes := inherited:?GetRouteScripts(targetInfo)\n\tthen routes := SetUnion(routes, oldRoutes, true);\n\tSetUnion(routes, routeScripts, true);\nend\n});\n\n\n// ----------\n// NewtWorks\n\nconstant kNewtWorksSym\t\t:= 'NewtWorks;\nconstant kNewtWorksName\t\t:= \"NewtWorks\";\n\nDefineGlobalConstant('kNewtWorksDoItFunc, func(viewDefView, newtAppBase)\t// newtAppBase is unused\nbegin\n\t// check if anything is selected\n\tlocal range := viewDefView:GetHiliteRange();\n\n\t// if nothing is selected, treat it as 'Select All'\n\tif range.first = range.last\n\tthen begin\n\t  \trange.first := 0 ;\n\t  \trange.last \t:= viewDefView:GetCountCharacters() ;\n\t\tend;\n\tlocal str := viewDefView:GetRangeData(range, 'text);\n\tlocal title := newtAppBase.target.title;\n\n\t//local root := GetRoot();\n\tnewtAppBase:close(); //root.(kNewtWorksSym):close();\n\tGetRoot().(kAppSymbol):newCode(kNewtWorksName & $: && title, nil, str, nil);\nend);\n\n\nDefineGlobalConstant('kToolFrame,\t{ // see Rot13 example\ndataTypeSymbol: 'paper,\t\t// REQUIRED: ('paper for word processor; 'drawPaper for drawing app)\n\nitem: \t\t\tkAppName,\t// REQUIRED: appears in popup in tool picker.\n\n/*\nkeyCommand: {\t\t\t\t// optional\n\tchar:\t\t$1,\t\t\t// cmd-!\n\tshowchar:\t$!,\n\tmodifiers:\tkCommandModifier,\t//1 << 25\n\tkeyMessage:\tIntern(\"Do\" & kAppName),\n\n\tkeyFn:\t\tfunc(viewDefView)\n\t\t\t\t\tcall kNewtWorksDoItFunc with (viewDefView, nil),\t// newtAppBase is unused\n\tname:\t\tkAppName,\n\tcategory:\t\"General\",\n\t},\n*/\n\n// REQUIRED: called when user selects the item in the Tools picker\ncmdFunc:\tkNewtWorksDoItFunc,\n});\n\n\n// ----------\n// Extras\n\nconstant kExtrasSym\t:= 'extrasDrawer;\n\nDefineGlobalConstant('kExtrasProtoItem, { // for Extras _proto chain\ngetIndex: func(dropPt) // return index into visibleItems\nbegin\n\tlocal INT index := (dropPt.y - :GlobalBox().top - 22) div vSpacing;\n\tif overUp\n\tthen index\t// overview\n\telse begin\t// icon view\n\t\tlocal lb := :LocalBox(), cols := (lb.right - lb.left) div hSpacing;\n\t\t(index * cols) + (dropPt.x div hSpacing);\n\t\tend;\nend,\n\nviewGetDropTypesScript: func(dropPt)\nbegin\n//Print(dropPt);\n\tlocal INT index := :getIndex(dropPt);\n//Print(index);\n\n\tif index >= 0 and index < Length(visibleItems)\n\t\tand visibleItems[index].fEntry.app = kAppSymbol\n\tthen begin\n\t\tlocal app := GetRoot().(kAppSymbol);\n\t\tapp.extrasIndex := index;\t// stash for viewDropScript test\n\t\tapp:viewGetDropTypesScript(dropPt);\n\t\tend\n\telse inherited:?viewGetDropTypesScript(dropPt);\nend,\n\nviewFindTargetScript: func(dragInfo)\nif SetContains(dragInfo[0].types, 'text)\nthen self\nelse inherited:?viewFindTargetScript(dragInfo),\n\n\n//viewDragFeedBackScript:\tfunc(dragInfo,currentPoint,show) nil,\t// no drawing occurred\n\nviewDropScript: func(dropType, dropData, dropPt)\nbegin\n\tlocal app := GetRoot().(kAppSymbol);\n\tif app.extrasIndex = :getIndex(dropPt)\n\tthen app:newCode(\"drop app(code)\", nil, dropData.text, nil)\n\telse inherited:?viewDropScript(dropType, dropData, dropPt);\nend,\n\n//viewDropDoneScript:\t\tfunc() nil,\n});\n\n\n// ----------\n\nDefineGlobalConstant ('kAddPatchFunc, func(target, template)\nif target\nthen begin\n\t// init the patch\n\tlocal patch := EnsureInternal({}), sym, val;\n\n\t// copy all of the patched slots (including tag)\n\tforeach sym, val in template\n\tdo patch.(EnsureInternal(sym)) := val;\n\n\tpatch.(EnsureInternal('tag)) := EnsureInternal(kAppSymbol);\n\n\t// link into the target's proto chain\n\tpatch.(EnsureInternal('_proto)) := target._proto;\n\ttarget._proto := patch; // returns patch\n\tend\n);\n\n\nDefineGlobalConstant('kRemovePatchFunc, func(target)\nbegin\n\tlocal nextProto;\n\tif target\n\tthen while nextProto := target._proto\n\tdo  if nextProto.tag = kAppSymbol\n\t\tthen break target._proto := nextProto._proto\n\t\telse target := nextProto;\nend\n);\n\n\n// ----------\n\n\nInstallScript := func(partFrame)\nbegin\n\tlocal root := GetRoot();\n\tcall kAddPatchFunc with (root.(kNotesSym),   kNotesProtoItem);\n\tcall kAddPatchFunc with (root.(kExtrasSym), kExtrasProtoItem);\n\n\troot.(kNewtWorksSym):?RegNewtWorksTool(EnsureInternal(kAppSymbol), kToolFrame);\n\n\t//if kDebugOn then\n\t//AddDeferredCall(func() root.(kAppSymbol):open(), nil);\nend;\n\n\nRemoveScript := func(partFrame)\nbegin\n\tlocal root := GetRoot();\n\tcall kRemovePatchFunc with (root.(kNotesSym));\n\tcall kRemovePatchFunc with (root.(kExtrasSym));\n\troot.(kNewtWorksSym):?UnRegNewtWorksTool(kAppSymbol);\nend;\n\n/* TO DO?\n- insert gesture/drag letters to move over?\n- mask for cipherIcon?\n- lowercase testing\n- performance\n*/\n\n/*\ngetroot().|Crypto:TKnollSys|.codearea:getchildviews()[0]\n*/",
+   "chars": 11928
+  },
+  {
+   "file": "crypto-master.zip/crypto-master/.gitignore",
+   "kind": "text",
+   "text": "#For MacOS Ressource\n!._*",
+   "shared": true,
+   "chars": 25
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "crypto-master.zip",
+   "size": 121642,
+   "role": "archive",
+   "download": "added/development/source/CryptoSource/crypto-master.zip",
+   "added": true
+  },
+  {
+   "file": "LICENSE.txt",
+   "size": 1056,
+   "role": "document",
+   "kind": "text",
+   "download": "added/development/source/CryptoSource/LICENSE.txt",
+   "added": true
+  },
+  {
+   "file": "README.txt",
+   "size": 261,
+   "role": "document",
+   "kind": "text",
+   "download": "added/development/source/CryptoSource/README.txt",
+   "added": true
+  },
+  {
+   "file": "crypto-master.zip/crypto-master/crypto_src.zip",
+   "size": 42007,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "crypto-master.zip/crypto-master/crypto_src.zip/crypto_src_Folder/protoAboutText",
+   "size": 9124,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "crypto-master.zip/crypto-master/crypto_src.zip/crypto_src_Folder/aboutLayout",
+   "size": 1350,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "crypto-master.zip/crypto-master/crypto_src.zip/crypto_src_Folder/helpLayout",
+   "size": 876,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "crypto-master.zip/crypto-master/crypto_src.zip/crypto_src_Folder/CryptoMainLayout",
+   "size": 35733,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "crypto-master.zip/crypto-master/crypto_src.zip/crypto_src_Folder/Project Data",
+   "size": 11932,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "crypto-master.zip/crypto-master/crypto_src.zip/crypto_src_Folder/Crypto.rsc",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "crypto-master.zip/crypto-master/crypto_src.zip/crypto_src_Folder/protoCryptoCharEdit",
+   "size": 10444,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "crypto-master.zip/crypto-master/crypto_src.zip/crypto_src_Folder/Crypto.π.text",
+   "size": 45422,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "crypto-master.zip/crypto-master/crypto_src.zip/crypto_src_Folder/Crypto.π",
+   "size": 1656,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "crypto-master.zip/crypto-master/.gitignore",
+   "size": 26,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "crypto-master.zip/crypto-master/README.txt",
+   "size": 261,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "crypto-master.zip/crypto-master/crypto_src.sit",
+   "size": 39422,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "crypto-master.zip/crypto-master/crypto_src.sit/protoAboutText",
+   "size": 9124,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "crypto-master.zip/crypto-master/crypto_src.sit/aboutLayout",
+   "size": 1350,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "crypto-master.zip/crypto-master/crypto_src.sit/helpLayout",
+   "size": 876,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "crypto-master.zip/crypto-master/crypto_src.sit/CryptoMainLayout",
+   "size": 35733,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "crypto-master.zip/crypto-master/crypto_src.sit/Project Data",
+   "size": 11932,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "crypto-master.zip/crypto-master/crypto_src.sit/Crypto.rsc",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "crypto-master.zip/crypto-master/crypto_src.sit/protoCryptoCharEdit",
+   "size": 10444,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "crypto-master.zip/crypto-master/crypto_src.sit/Crypto.π.text",
+   "size": 45422,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "crypto-master.zip/crypto-master/crypto_src.sit/Crypto.π",
+   "size": 1656,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "crypto-master.zip/crypto-master/LICENSE.txt",
+   "size": 1056,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "crypto-master.zip/crypto-master/source/protoAboutText",
+   "size": 9124,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "crypto-master.zip/crypto-master/source/aboutLayout",
+   "size": 1350,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "crypto-master.zip/crypto-master/source/helpLayout",
+   "size": 876,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "crypto-master.zip/crypto-master/source/CryptoMainLayout",
+   "size": 35733,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "crypto-master.zip/crypto-master/source/Project Data",
+   "size": 11932,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "crypto-master.zip/crypto-master/source/Crypto.rsc",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "crypto-master.zip/crypto-master/source/protoCryptoCharEdit",
+   "size": 10444,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "crypto-master.zip/crypto-master/source/Crypto.π.text",
+   "size": 45422,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "crypto-master.zip/crypto-master/source/Crypto.π",
+   "size": 1656,
+   "role": "other",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

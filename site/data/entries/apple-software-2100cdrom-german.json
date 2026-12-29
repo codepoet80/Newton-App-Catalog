@@ -1,0 +1,374 @@
+{
+ "id": "apple-software-2100cdrom-german",
+ "docs": [
+  {
+   "file": "INSTALSW/QFWORKS/BITLESEN.TXT",
+   "kind": "text",
+   "text": "Hinweise zu QuickFigure Works Version 1.0-D 29.05.97=====================\nCopyright 1997, PelicanWare, Inc. Alle Recht vorbehalten\n\nInstallation ========\n\nNewton Works muß installiert sein, um QuickFigure Works benutzen zu können.\n\nQuickFigure Exchange erfordert Excel 5.0 oder neuer.\n\nAuf Macintosh Computern müssen sich die Dateien \"Apple Modem Tool\" und\n\"AppleTalk ADSP Tool\" im Erweiterungsordner des Systemordners befinden,\ndamit QuickFigure Exchange funktioniert. Falls Sie die Newton Connection Utility\noder Newton Backup Utility installiert haben, sollten sich diese Dateien bereits\nin den richtigen Ordnern befinden.\n\nKompatibilität =============\n\nQuickFigure Works 1.0 ist nicht kompatibel mit Tabellen, die in QuickFigure Pro,\ndem ebenfalls von PelicanWare entwickelten Tabellenkalkulationsprogramm, erstellt\nwurden. Zellen können jedoch von einer Tabelle in QuickFigure Works in eine Tabelle\nin QuickFigure Pro kopiert werden und umgekehrt.\n\nQuickFigure Works 1.0 wurde auf einem Apple eMate 300 und MessagePad 2000 in\nNewton 2.1 getestet. Mit Newton 2.x oder 2.0 ist es *nicht* kompatibel.\n\n\nBekannte Fehler und Probleme ============================\n\n1. Wenn große Ganzzahlen in einer Formel multipliziert werden, gibt Works aufgrund\neines Überlauffehlers ein falsches Ergebnis aus, wenn der Wert größer ist als\n536.870.912. Dieser Fehler tritt mit reellen Zahlen nicht auf. Sie können das Problem\nalso umgehen, indem Sie Zahlen, die Sie multiplizieren möchten, mit einem Dezimal-\ntrennzeichen (Komma) und einer Null versehen und sie so in reelle Zahlen verwandeln.\n\nWerte in Zellen werden stets als reelle Zahlen behandelt, das Problem tritt also nur in\nFormeln auf. Beispiel:\n\n=123456789*10 ergibt ein falsches Ergebnis, =123456789.0*10 führt jedoch zum\nrichtigen Ergebnis,\n\nWenn der Wert 123456789 in Zelle C2 eingegeben und dann =C2*10 in eine andere\nZelle eingetragen wird, ist das Ergebnis richtig (Werte in Zellen werden immer als\nreelle Zahlen behandelt).\n\n\nKommentare und Bemerkungen =====================\n\nBitte senden Sie Ihre Kommentare an:\n\nInternet:\t\tsupport@pelicanware.com\nCompuServe:\t\t70540,2422\nWeb:\t\t\thttp://www.pelicanware.com\n\nTel:\t+1 (503) 221-1148\nFax:\t+1 (503) 221-8709\n\nPostanschrift:\n\nPelicanWare, Inc.\n550 SW Park Ave\nSuite 270\nPortland, OR  97205\nU.S.A.\n\n==================================",
+   "chars": 2330
+  },
+  {
+   "file": "MP_DOKU/EINFUEHR.PDF",
+   "kind": "pdf",
+   "text": "",
+   "download": "added/apple/software/2100CDROM-German/MP_DOKU/EINFUEHR.PDF",
+   "chars": 58060,
+   "preview": "\nMessagePad 2100\n\nEinführung\n\n\nK Apple Computer, Inc.\nAnsprüche gegenüber Apple Computer in Anlehnung an die in diesem Handbuch beschriebenen Hard- oder\nSoftwareprodukte richten sich ausschließlich nach den Bestimmungen der Garantiekarte. Weitergehende Ansprüche sind ausgeschlossen, insbesondere übernimmt Apple Computer keine Gewähr für die Richtigkeit des\nInhalts dieses Handbuchs.\n© 1997 Apple Computer, Inc. Alle Rechte vorbehalten.\nApple Computer GmbH, Gutenbergstraße 1, D-85737 Ismaning, Telefon: 089/9 96 40-0\nApple Computer Gesellschaft mbH, Landstrasser Hauptstrasse 71/1. Stock, A-1030 W"
+  },
+  {
+   "file": "MP_DOKU/HANDBUCH.PDF",
+   "kind": "pdf",
+   "text": "",
+   "download": "added/apple/software/2100CDROM-German/MP_DOKU/HANDBUCH.PDF",
+   "chars": 359555,
+   "preview": "\nMessagePad 2100\n\nBenutzerhandbuch\n\n\nK Apple Computer, Inc.\nAnsprüche gegenüber Apple Computer in Anlehnung an die in diesem Handbuch beschriebenen Hard- oder\nSoftwareprodukte richten sich ausschließlich nach den Bestimmungen der Garantiekarte. Weitergehende Ansprüche sind ausgeschlossen, insbesondere übernimmt Apple Computer keine Gewähr für die Richtigkeit des\nInhalts dieses Handbuchs.\n© 1997 Apple Computer, Inc. Alle Rechte vorbehalten.\nApple Computer GmbH, Gutenbergstraße 1, D-85737 Ismaning, Telefon: 089/9 96 40-0\nApple Computer Gesellschaft mbH, Landstrasser Hauptstrasse 71/1. Stock, A-"
+  },
+  {
+   "file": "MP_DOKU/PRODUKTE.PDF",
+   "kind": "pdf",
+   "text": "",
+   "download": "added/apple/software/2100CDROM-German/MP_DOKU/PRODUKTE.PDF",
+   "chars": 373921,
+   "preview": "\n®\n\nApple MessagePad 2100\nDeutschsprachige Lösungen\nund Anwendungen\n\n\n2\n\n\nLÖSUNGEN UND ANWENDUNGEN\n\nSehr geehrte Messagepad Anwender,\nsehr geehrte Messagepad Interessenten,\nwir wollen Ihnen mit dieser Broschüre aufzeigen, daß auch für den deutschsprachigen Raum eine umfangreiche und vielfältige Software sowie für spezielle\nAnforderungen geeignetes Zubehör angeboten wird. Dadurch kann das\nMessagePad so eingesetzt werden, daß das Arbeiten in vielen Lebensbereichen\nerleichtert wird. Davon werden insbesondere auch die Berufe im Gesundheitswesen und im technischen und kaufmännischen Aussendienst p"
+  },
+  {
+   "file": "INSTALSW/ENROUTE/ENROUTE.PDF",
+   "kind": "pdf",
+   "text": "",
+   "download": "added/apple/software/2100CDROM-German/INSTALSW/ENROUTE/ENROUTE.PDF",
+   "chars": 106990,
+   "preview": "TM\n\nDIE\nFÜR\n\nFÜR\n\nE-MAIL-ANBINDUNG\n\nIHR\n\nNEWTON\n\nOS\n\nGERÄT\n\nPOP/SMTP-INTERNET-MAIL\n\n1\n\n\nNetstrategy Software Licence and\nLimited Warranty Agreement\n\n© 1996,1997 Netstrategy Software, Inc.\nAlle Rechte vorbehalten.\n140 Adelaide Street East\nToronto, Ontario\nCanada, M5C 1K9\n(416) 369 1996 telephone\n(416) 361 0451 fax\ne-mail: sales@netstrat.com\nwww: http://www.netstrat.com\n\nDEFINITIONS\n\nHandbuch für Version 1.1 D1\nEnRoute i-net Programmierung: Les R. Titze\nProjektmanagement: Robert Campos\nGrafikdesign: Arecibo, Toronto, Canada\nHerausgeber: Dr. Joe Maiolo\nBesonderer Dank an die Newton Systems Group\n"
+  },
+  {
+   "file": "INSTALSW/NETHOPPR/NTHPR301.PDF",
+   "kind": "pdf",
+   "text": "",
+   "download": "added/apple/software/2100CDROM-German/INSTALSW/NETHOPPR/NTHPR301.PDF",
+   "chars": 31979,
+   "preview": "NetHopper\nVersion 3.0\nBenutzerhandbuch\n\n\nALLPEN SOFT WARE INC. LIMITED SOFT WARE END USER\nLICENSE AGREEMENT AND LIMITED WARRANT Y:\nTHIS IS A LEGAL AGREEMENT BETWEEN ALLPEN SOFTWARE, INC. (\"ALLPEN\") AND YOU, THE END USER. CAREFULLY READ\nTHIS AGREEMENT BEFORE USING THIS PACKAGE. BY OPENING THIS DISK PACKAGE, YOU ARE AGREEING TO THE TERMS\nOF THIS AGREEMENT. IF YOU DO NOT AGREE TO THESE TERMS, DO NOT USE THE SOFTWARE.\n\nNETHOPPER SOFT WARE LICENSE\nThis software package is protected by federal copyright law and international treaty. Each software package license allows the\nuse of the software on a s"
+  },
+  {
+   "file": "INSTALSW/NEWTWORK/NWORKS.PDF",
+   "kind": "pdf",
+   "text": "",
+   "download": "added/apple/software/2100CDROM-German/INSTALSW/NEWTWORK/NWORKS.PDF",
+   "chars": 41011,
+   "preview": "Newton Works\nTextverarbeitungssystem\nBenutzerhandbuch\n\n\n\n\nK Apple Computer, Inc.\nAnsprüche gegenüber Apple Computer in Anlehnung an die in diesem Handbuch beschriebenen Hard- oder\nSoftwareprodukte richten sich ausschließlich nach den Bestimmungen der Garantiekarte. Weitergehende Ansprüche sind ausgeschlossen, insbesondere übernimmt Apple Computer keine Gewähr für die Richtigkeit des\nInhalts dieses Handbuchs.\n© 1997 Apple Computer, Inc. Alle Rechte vorbehalten.\nApple Computer GmbH, Gutenbergstraße 1, D-85737 Ismaning, Telefon: 089/9 96 40-0\nApple Computer Gesellschaft mbH, Landstrasser Hauptst"
+  },
+  {
+   "file": "INSTALSW/NIE/NIE.PDF",
+   "kind": "pdf",
+   "text": "",
+   "download": "added/apple/software/2100CDROM-German/INSTALSW/NIE/NIE.PDF",
+   "chars": 44109,
+   "preview": "Newton Internet Enabler\nBenutzerhandbuch\n\n\n\n\nK Apple Computer, Inc.\nAnsprüche gegenüber Apple Computer in Anlehnung an die in diesem Handbuch beschriebenen Hard- oder\nSoftwareprodukte richten sich ausschließlich nach den Bestimmungen der Garantiekarte. Weitergehende Ansprüche sind ausgeschlossen, insbesondere übernimmt Apple Computer keine Gewähr für die Richtigkeit des\nInhalts dieses Handbuchs.\n© 1997 Apple Computer, Inc. Alle Rechte vorbehalten.\nApple Computer GmbH, Gutenbergstraße 1, D-85737 Ismaning, Telefon: 089/9 96 40-0\nApple Computer Gesellschaft mbH, Landstrasser Hauptstrasse 71/1. S"
+  },
+  {
+   "file": "INSTALSW/QFWORKS/QFWORKS.PDF",
+   "kind": "pdf",
+   "text": "",
+   "download": "added/apple/software/2100CDROM-German/INSTALSW/QFWORKS/QFWORKS.PDF",
+   "chars": 82499,
+   "preview": "QUICK FIGURE\nWORKS\n™\n\nVersion 1.0\nBenutzerhandbuch\n\nPELICANWARE, INC.\n\n\nCopyright 1996 PelicanWare, Inc.\nAlle Rechte vorbehalten.\n\nQuickFigure Works Version 1.0\nHandbuchüberarbeitung: Dezember 1996\n\nQuickFigure ist ein eingetragenes Warenzeichen von PelicanWare, Inc.\nApple, das Apple Logo und Newton sind in den Vereinigten Staaten und anderen Ländern\neingetragene Warenzeichen von Apple Computer Inc.\nMessagePad und eMate sind Warenzeichen von Apple Computer Inc.\nMicrosoft ist ein eingetragenes Warenzeichen, und Windows ist ein Warenzeichen der\nMicrosoft Corporation.\n\n\nInhalt\nKapitel 1\nEinführun"
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "MessagePad_2100_DE_Hybrid.iso.zip",
+   "size": 53931016,
+   "role": "archive",
+   "download": "added/apple/software/2100CDROM-German/MessagePad_2100_DE_Hybrid.iso.zip",
+   "added": true
+  },
+  {
+   "file": "MessagePad_2100_DE_Hybrid.iso.zip/MessagePad_2100_DE_Hybrid.iso",
+   "size": 63076352,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "INSTALSW/BLBUNDLE.PKG",
+   "size": 22368,
+   "role": "package",
+   "download": "added/apple/software/2100CDROM-German/INSTALSW/BLBUNDLE.PKG",
+   "added": true
+  },
+  {
+   "file": "INSTALSW/BLNEWTON.PKG",
+   "size": 37488,
+   "role": "package",
+   "download": "added/apple/software/2100CDROM-German/INSTALSW/BLNEWTON.PKG",
+   "added": true
+  },
+  {
+   "file": "INSTALSW/HW_TOUR.PKG",
+   "size": 283284,
+   "role": "package",
+   "download": "added/apple/software/2100CDROM-German/INSTALSW/HW_TOUR.PKG",
+   "added": true
+  },
+  {
+   "file": "INSTALSW/NEWTTOUR.PKG",
+   "size": 321404,
+   "role": "package",
+   "download": "added/apple/software/2100CDROM-German/INSTALSW/NEWTTOUR.PKG",
+   "added": true
+  },
+  {
+   "file": "INSTALSW/ENROUTE/ENCORE~1.PKG",
+   "size": 160132,
+   "role": "package",
+   "download": "added/apple/software/2100CDROM-German/INSTALSW/ENROUTE/ENCORE~1.PKG",
+   "added": true
+  },
+  {
+   "file": "INSTALSW/ENROUTE/ENINET~1.PKG",
+   "size": 139692,
+   "role": "package",
+   "download": "added/apple/software/2100CDROM-German/INSTALSW/ENROUTE/ENINET~1.PKG",
+   "added": true
+  },
+  {
+   "file": "INSTALSW/ENROUTE/ENROUTE.PDF",
+   "size": 644907,
+   "download": "added/apple/software/2100CDROM-German/INSTALSW/ENROUTE/ENROUTE.PDF",
+   "role": "document",
+   "kind": "pdf",
+   "added": true
+  },
+  {
+   "file": "INSTALSW/ENROUTE/PLUGINS/GRFILTER.PKG",
+   "size": 10412,
+   "role": "package",
+   "download": "added/apple/software/2100CDROM-German/INSTALSW/ENROUTE/PLUGINS/GRFILTER.PKG",
+   "added": true
+  },
+  {
+   "file": "INSTALSW/ENROUTE/PLUGINS/POPLIST.PKG",
+   "size": 18588,
+   "role": "package",
+   "download": "added/apple/software/2100CDROM-German/INSTALSW/ENROUTE/PLUGINS/POPLIST.PKG",
+   "added": true
+  },
+  {
+   "file": "INSTALSW/ENROUTE/PLUGINS/REGELED.PKG",
+   "size": 83516,
+   "role": "package",
+   "download": "added/apple/software/2100CDROM-German/INSTALSW/ENROUTE/PLUGINS/REGELED.PKG",
+   "added": true
+  },
+  {
+   "file": "INSTALSW/ENROUTE/PLUGINS/REGFILTR.PKG",
+   "size": 18864,
+   "role": "package",
+   "download": "added/apple/software/2100CDROM-German/INSTALSW/ENROUTE/PLUGINS/REGFILTR.PKG",
+   "added": true
+  },
+  {
+   "file": "INSTALSW/ENROUTE/PLUGINS/TEXTCODE.PKG",
+   "size": 7848,
+   "role": "package",
+   "download": "added/apple/software/2100CDROM-German/INSTALSW/ENROUTE/PLUGINS/TEXTCODE.PKG",
+   "added": true
+  },
+  {
+   "file": "INSTALSW/ENROUTE/PLUGINS/UNTSHRFT.PKG",
+   "size": 33004,
+   "role": "package",
+   "download": "added/apple/software/2100CDROM-German/INSTALSW/ENROUTE/PLUGINS/UNTSHRFT.PKG",
+   "added": true
+  },
+  {
+   "file": "INSTALSW/ENROUTE/PLUGINS/URLAUFL.PKG",
+   "size": 7300,
+   "role": "package",
+   "download": "added/apple/software/2100CDROM-German/INSTALSW/ENROUTE/PLUGINS/URLAUFL.PKG",
+   "added": true
+  },
+  {
+   "file": "INSTALSW/GSMSETUP/GSMERCSN.PKG",
+   "size": 4524,
+   "role": "package",
+   "download": "added/apple/software/2100CDROM-German/INSTALSW/GSMSETUP/GSMERCSN.PKG",
+   "added": true
+  },
+  {
+   "file": "INSTALSW/GSMSETUP/GSMNOKIA.PKG",
+   "size": 4576,
+   "role": "package",
+   "download": "added/apple/software/2100CDROM-German/INSTALSW/GSMSETUP/GSMNOKIA.PKG",
+   "added": true
+  },
+  {
+   "file": "INSTALSW/GSMSETUP/GSMSIEMS.PKG",
+   "size": 4516,
+   "role": "package",
+   "download": "added/apple/software/2100CDROM-German/INSTALSW/GSMSETUP/GSMSIEMS.PKG",
+   "added": true
+  },
+  {
+   "file": "INSTALSW/GSMSETUP/NOKGSMNO.PKG",
+   "size": 6872,
+   "role": "package",
+   "download": "added/apple/software/2100CDROM-German/INSTALSW/GSMSETUP/NOKGSMNO.PKG",
+   "added": true
+  },
+  {
+   "file": "INSTALSW/NETHOPPR/NTHPR301.PDF",
+   "size": 155533,
+   "download": "added/apple/software/2100CDROM-German/INSTALSW/NETHOPPR/NTHPR301.PDF",
+   "role": "document",
+   "kind": "pdf",
+   "added": true
+  },
+  {
+   "file": "INSTALSW/NETHOPPR/NTHPR301.PKG",
+   "size": 401160,
+   "role": "package",
+   "download": "added/apple/software/2100CDROM-German/INSTALSW/NETHOPPR/NTHPR301.PKG",
+   "added": true
+  },
+  {
+   "file": "INSTALSW/NEWTWORK/NWORKS.PDF",
+   "size": 385632,
+   "download": "added/apple/software/2100CDROM-German/INSTALSW/NEWTWORK/NWORKS.PDF",
+   "role": "document",
+   "kind": "pdf",
+   "added": true
+  },
+  {
+   "file": "INSTALSW/NEWTWORK/WORKSD.PKG",
+   "size": 38540,
+   "role": "package",
+   "download": "added/apple/software/2100CDROM-German/INSTALSW/NEWTWORK/WORKSD.PKG",
+   "added": true
+  },
+  {
+   "file": "INSTALSW/NEWTWORK/WORKSDCD.PKG",
+   "size": 73540,
+   "role": "package",
+   "download": "added/apple/software/2100CDROM-German/INSTALSW/NEWTWORK/WORKSDCD.PKG",
+   "added": true
+  },
+  {
+   "file": "INSTALSW/NIE/INETENBL.PKG",
+   "size": 272696,
+   "role": "package",
+   "download": "added/apple/software/2100CDROM-German/INSTALSW/NIE/INETENBL.PKG",
+   "added": true
+  },
+  {
+   "file": "INSTALSW/NIE/INETSTUP.PKG",
+   "size": 65940,
+   "role": "package",
+   "download": "added/apple/software/2100CDROM-German/INSTALSW/NIE/INETSTUP.PKG",
+   "added": true
+  },
+  {
+   "file": "INSTALSW/NIE/ISPTMPLT.PKG",
+   "size": 15360,
+   "role": "package",
+   "download": "added/apple/software/2100CDROM-German/INSTALSW/NIE/ISPTMPLT.PKG",
+   "added": true
+  },
+  {
+   "file": "INSTALSW/NIE/NIE.PDF",
+   "size": 329303,
+   "download": "added/apple/software/2100CDROM-German/INSTALSW/NIE/NIE.PDF",
+   "role": "document",
+   "kind": "pdf",
+   "added": true
+  },
+  {
+   "file": "INSTALSW/QFWORKS/BITLESEN.TXT",
+   "size": 2403,
+   "role": "document",
+   "kind": "text",
+   "download": "added/apple/software/2100CDROM-German/INSTALSW/QFWORKS/BITLESEN.TXT",
+   "added": true
+  },
+  {
+   "file": "INSTALSW/QFWORKS/QFEXCH3.PKG",
+   "size": 55776,
+   "role": "package",
+   "download": "added/apple/software/2100CDROM-German/INSTALSW/QFWORKS/QFEXCH3.PKG",
+   "added": true
+  },
+  {
+   "file": "INSTALSW/QFWORKS/QFWORKS.PDF",
+   "size": 275755,
+   "download": "added/apple/software/2100CDROM-German/INSTALSW/QFWORKS/QFWORKS.PDF",
+   "role": "document",
+   "kind": "pdf",
+   "added": true
+  },
+  {
+   "file": "INSTALSW/QFWORKS/QFWORKS.PKG",
+   "size": 245464,
+   "role": "package",
+   "download": "added/apple/software/2100CDROM-German/INSTALSW/QFWORKS/QFWORKS.PKG",
+   "added": true
+  },
+  {
+   "file": "MP_DOKU/EINFUEHR.PDF",
+   "size": 6899580,
+   "download": "added/apple/software/2100CDROM-German/MP_DOKU/EINFUEHR.PDF",
+   "role": "document",
+   "kind": "pdf",
+   "added": true
+  },
+  {
+   "file": "MP_DOKU/HANDBUCH.PDF",
+   "size": 7534002,
+   "download": "added/apple/software/2100CDROM-German/MP_DOKU/HANDBUCH.PDF",
+   "role": "document",
+   "kind": "pdf",
+   "added": true
+  },
+  {
+   "file": "MP_DOKU/PRODUKTE.PDF",
+   "size": 1944067,
+   "download": "added/apple/software/2100CDROM-German/MP_DOKU/PRODUKTE.PDF",
+   "role": "document",
+   "kind": "pdf",
+   "added": true
+  },
+  {
+   "file": "SYSEXTRA/HP_IRDA.PKG",
+   "size": 5248,
+   "role": "package",
+   "download": "added/apple/software/2100CDROM-German/SYSEXTRA/HP_IRDA.PKG",
+   "added": true
+  },
+  {
+   "file": "SYSEXTRA/SAGMTELS.PKG",
+   "size": 4720,
+   "role": "package",
+   "download": "added/apple/software/2100CDROM-German/SYSEXTRA/SAGMTELS.PKG",
+   "added": true
+  },
+  {
+   "file": "SYSEXTRA/TDKSLCTR.PKG",
+   "size": 28976,
+   "role": "package",
+   "download": "added/apple/software/2100CDROM-German/SYSEXTRA/TDKSLCTR.PKG",
+   "added": true
+  },
+  {
+   "file": "SYSEXTRA/SWTREIBR/SW4500D.PKG",
+   "size": 14068,
+   "role": "package",
+   "download": "added/apple/software/2100CDROM-German/SYSEXTRA/SWTREIBR/SW4500D.PKG",
+   "added": true
+  },
+  {
+   "file": "SYSEXTRA/SWTREIBR/SW6500D.PKG",
+   "size": 14228,
+   "role": "package",
+   "download": "added/apple/software/2100CDROM-German/SYSEXTRA/SWTREIBR/SW6500D.PKG",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

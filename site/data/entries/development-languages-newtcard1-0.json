@@ -1,0 +1,187 @@
+{
+ "id": "development-languages-newtcard1-0",
+ "docs": [
+  {
+   "file": "LICENSE.txt",
+   "kind": "text",
+   "text": "MIT License\n\nCopyright (c) 2021 George Henne\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
+   "chars": 1068
+  },
+  {
+   "file": "README.TXT",
+   "kind": "text",
+   "text": "NewtCard 1.01 Read Me                                  March 15, 1998\n--------------------------------------------------------------------------------\n\nContents\n\n1. Installation\n2. Starting NewtCard\n3. Diskette Contents\n4. Adding Additional Sounds\n5. Moving stacks between systems\n6. Known Problems\n7. Support\n\n\n1. Installation\n---------------\n\nInstall the following packages on your Newton device, using the Newton Package\nInstaller or Newton Connection Utilities.\n\nNewtCard.pkg\nNewtDraw.pkg (only if you have a MessagePad. Do not install if you have an\neMate!)\nFrom the stacks folder:\n\tHome\n\tTour\n\nAfter installing, click on the home-stk.pkg and NewtCard Tour.pkg icons to\nunpack them. Its OK to delete these packages on the Newton once they are\nunpacked. For further information on installation, see the NewtCard Handbook.\n\n\n2. Starting NewtCard\n--------------------\n\nTap on the NewtCard icon in the Extras drawer. It will open to the Home stack\nif you have it installed.  To run one of the stacks you installed from the\nStacks Folder, tap the Overview button and select one.\n\n3. Diskette Contents\n--------------------\n\nThe diskette contains the following files:\nNewtCard.pkg  The NewtCard program\nNewtDraw.pkg  The Draw module for NewtCard. Only load this if you have\n              a MessagePad. The eMate already has this module built in.\nREADME.TXT    That's me!\nStacks        <dir>\n  address     An address book.\n  album       A Photo Album\n  dilbert     A collection of Dilbert cartoons. Formatted for the eMate.\n  dino        The cool card from the back of the NewtCard box.\n  flashCds    The Flash Cards example used in the NewtCard Handbook.\n  home        A Home stack you can modify\n  mathLand    A sample teaching application.\n  recipe      The Recipe stack used in the NewtCard Handbook.\n  Tour        A Tour of NewtCard features\nUtils         <dir>\n  PackIt.pkg  Stuffs your stack into a package that can be exported\n  Xport Lite  A collection of utilities (with their own README file) that\n              allow you to export stacks and import pictures.\n\n4.  Adding Additional Sounds and Stamps\n---------------------------------------\n\nYou can specifiy sounds to be played when opening or closing cards, backgrounds\nor the stack, as well as when a button is pressed.\n\nA variety of sounds are buit into the eMate and MessagePad. Additional sounds\ncan easily be added: here are a couple of sites with sounds that will work with\nNewtCard.\n\nhttp://deepfocus.com/newton/SoundIcons.shtml  system sounds, misc.\n\nhttp://www.tactile.com/downloads.html\t      a great collection of\nsounds, including Star Wars, Princess Bride, RoboCop, WarGames and more!\n\nYou can also expand the number of stamps that appear in the Draw module.\n\nVisit Tall Hill Software (http://home.earthlink.net/~kakes/tallhill/products/newton/stamps.html)\nfor Star Wars, Simpsons, and Star Trek sets.\n\nVisit Newton Underground (http://www.newton-underground.com/NU/software/index.shtml)\nfor their Youth Corruption Stamps.\n\n5. Moving stacks between systems\n--------------------------------\n\nThe PackIt option on the Action Slip can be used to turn the current soup into\na Newton package. The will take a few seconds for a small stack (longer for a\nlarge one), and requires that you have approximately twice the size of the\nStack left as free space.\n\nThe package can be moved to a Mac or PC desktop by using XPort.\n\nTo move a package from one Newton to another, you can beam it, email it, or\nsend it by any of the other Newton transports.\n\nThe packages are self extracting stacks. Once on the new Newton, tap on them,\nand they will turn into NewtCard stacks. When the extraction is complete, you\ncan delete the package: the information will have been transferred into the\nStores directory.\n\n\n6. Known Problems\n-----------------\n\nCheck the web site for the latest list of known problems.\n\n\n7. Support\n----------\n\nWe are fully committed to making NewtCard the essential tool for the Newton.\nAll products require support: especially those in their first release. Our\nsupport is internet based. We have a number of support methods in place for the\nproduct:\n\n1.\tUse the BBS: http://www.nsbasic.com/newtCard/wwwboard.html: Use this\nbulletin board to post questions, comments, and hints for all to read.\n\n2.\tEmail: Send all questions, problems and bug reports to support@nsbasic.com.\nSupport is provided to all registered users.\n\n3.\tDownload: ftp://ftp.nsbasic.com/pub/: We may use our ftp site to post\nupdates and additional stacks. A note will be put on the Latest News page\nwhenever we post something new here.",
+   "shared": true,
+   "chars": 4578
+  },
+  {
+   "file": "README1.1ST",
+   "kind": "text",
+   "text": "NewtCard 1.0 Read Me First                                \tMarch 15, 1998\n---------------------------------------------------------------------\nWelcome to Release 1.0 of NewtCard!  NewtCard lets you put text, drawings, pictures and sound into a stack of smart cards. Add buttons to navigate, fields to collect data and scripts to bring your project alive with the tap of a pen.\n\n\nGetting Started\n\nInstall the following packages on your Newton device:\n\nNewtCard.pkg\nNewtDraw.pkg (only if you have a MessagePad. Do not install if you have an eMate!)\nFrom the stacks folder:\n\thome-stk.pkg\n\tNewtCard Tour.pkg\n\nAfter installing, click on the home-stk.pkg and NewtCard Tour.pkg icons to unpack them. Its OK to delete these packages on the Newton once they are unpacked.\n\nCheck out the README.TXT file on the diskette for information on all files contained on the diskette.\n\n\nDocumentation\n\nThis page gives you just the absolute minimum you need to get started. Continue with the larger NewtCard Handbook for information on using NewtCard. The other book, the NS BASIC Handbook, will be needed once you start doing scripting.\n\nCheck the README.TXT file on the diskette for information that is too new to be in the Handbook.\n\n\nSupport\n\nWe are fully committed to making NewtCard the essential tool for the Newton. All products require support: especially those in their first release. Our support is internet based. We have a number of support methods in place for the product:\n\n1.\tUse the BBS: http://www.nsbasic.com/newtCard/wwwboard.html: Use this bulletin board to post questions, comments, and hints for all to read.\n\n2.\tEmail: Send all questions, problems and bug reports to support@nsbasic.com. Support is provided to all registered users.\n\n3.\tDownload: ftp://ftp.nsbasic.com/pub/: We may use our ftp site to post updates and additional stacks. A note will be put on the Latest News page whenever we post something new here.\n\n\nDont forget to register your copy!",
+   "shared": true,
+   "chars": 1959
+  },
+  {
+   "file": "Utils/XPort Lite/README",
+   "kind": "text",
+   "text": "X-Port Lite for NewtCard\nversion 2.03\nCopyright(C) 1996-7 Innovative Computer Solutions\n\n\nYou can use X-Port Lite to do the following:\n\n*) Download (import) PICT or BMP images to the Newton clipboard, so they can be pasted into a NewtCard stack.\n\n*) Upload (export) a stack which has been turned into a package by NewtCard and PackIt/PackMan.\n\n*) Download a Newton package to your Newton device.\n\n\nTo install X-Port:\n+++++++++++++++\n\nMacOS:\n\tX-Port for the Mac is a single file, which can be placed in any convenient location on your hard drive.  We recommend creating a new folder and then copying the X-Port application into that folder.  X-Port for the Mac requires System 7 or later.\n\nWindows:\n\tX-Port for Windows consists of one executable file and several DLLs.  To install on your desktop computer, create a new folder for X-Port and copy the files from the distribution disk into that folder.  You do not need to copy any of the files into a special location, and should you ever wish to uninstall X-Port for Windows you can simply delete the files - no special uninstall procedure is required.\n\nNewton:\n\tUse The Newton Package Installer, Newton Backup Utility, Newton Connection Utilities, or X-Port to download the \"X-Port.pkg\" Newton package to your Newton device.  No further installation steps are necessary.  Consult the documentation that came with your Newton device for more information on installing packages on your Newton.\n\n\nConfiguring X-Port\n+++++++++++++++++\n\nMacOS:\n\tYou can connect to your MacOS computer using either an AppleTalk or Serial connection.  Use the SETUP menu to choose the connection method.  If you choose Serial, you also need to specify the port to which your Newton is connected (all valid ports will be listed in the menu).  The \"Single Receive Mode\" and \"Batch Receive Mode\" setting is used only when receiving items from your Newton device, and controls X-Port's behavior after an item or group of items is received.  In \"Batch Receive Mode,\"  X-Port will immediately begin \"looking\" for another connection as soon as each connection is completed - this makes it easier to leave X-Port running in the background to receive multiple files.  In \"Single Receive Mode,\" X-Port will return to the main screen after each transmission.\n\n\nWindows:\n\tUse the CONFIG menu to specify the port to which your Newton is connected (COM1 through COM4).  The \"More Time/Less Time for Background tasks\" controls the amount of processing time given to other programs running on your computer.  If you regularly use other applications while X-Port is sending or receiving data in the background, you should set this to \"more time.\"  Otherwise, you should leave this setting on \"Less time\" - this will improve transmission speed significantly.  Unless directed to do otherwise by technical support, you should always leave the \"Package Download Mode\" set to \"Serial (38400 baud).\"  The \"Receive Once\" and \"Receive in Batches\" setting is used only when receiving items from your Newton device, and controls X-Port's behavior after an item or group of items is received.  If you select \"Receive in Batches,\"  X-Port will immediately begin \"looking\" for another connection as soon as each connection is completed - this makes it easier to leave X-Port running in the background to receive multiple files.  If you select \"Receive Once,\" X-Port will return to the main screen after each transmission.\n\n\nExporting a Package with X-Port\n+++++++++++++++++++++++++++++\n\nTo export a package from your Newton device to the desktop:\n\n1) Ensure your Newton device is connected to your Desktop and note the type of connection (serial or AppleTalk).\n\n2) Launch the X-Port Lite application on your desktop and verify that the connection settings are correct (ie; the correct port is selected).\n\n3) Press the \"Receive X-Port\" button and specify where you would like received file(s) to be placed.\n\n4) Open the extras drawer on your Newton, and select the file you would like to export (consult your Newton manual for information on how to select an icon).\n\n5) Choose \"X-Port\" from the routing (envelope) menu in the extras drawer, and wait while X-Port prepares the package for export.  When X-Port is ready, you will be presented with a standard \"routing\" slip.\n\n6) Verify and/or change the filename and connection method in the routing slip and tap the 'X-Port' button to send the item to your desktop.  You may also need to select \"now\" from a popup menu, depending on how your device is configured.\n\n7) The connection should proceed shortly.\n\n\nAbout X-Port\n++++++++++++\n\nX-Port Lite gives you just a small fraction of the functionality of the full version of X-Port.  With the full version of X-Port, you can :\n\n*) Move text documents (both ways) between your Windows or MacOS desktop computer and your Newton device.\n\n*) Move pictures (both ways) between your Windows or MacOS desktop computer and your Newton device.  Imported pictures may be placed in the clipboard, notepad, or Newton Works.  Pictures may be exported in PICT or BMP format.\n\n*) Import and Export Names, Dates, Todos, Calls, and Notes.  The export format for names is fully customizable by the user.\n\n*) Export Newton screen shots in PICT or BMP format to the desktop.\n\n*) Export Works documents with formatting in RTF (Rich Text) format to the desktop.\n\n*) Export notes from the notepad with formatting in RTF (Rich Text) format to the desktop.\n\n*) more!\n\nIf you've ever tried to export a single note to your desktop with NCU, you'll appreciate the simplicity of X-Port.  If you know how to print, you already know how to X-Port!  Simply start the desktop server, and you can send Newton items right from your application's routing (envelope) menu!\n\nFor more information about X-Port, or to order a copy, contact LandWare at (201) 261-7944, or on the web at http://www.landware.com .",
+   "shared": true,
+   "chars": 5865
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "LICENSE.txt",
+   "size": 1069,
+   "role": "document",
+   "kind": "text",
+   "download": "added/development/languages/NewtCard1.0/LICENSE.txt",
+   "added": true
+  },
+  {
+   "file": "NewtCard.pkg",
+   "size": 356416,
+   "role": "package",
+   "download": "added/development/languages/NewtCard1.0/NewtCard.pkg",
+   "added": true
+  },
+  {
+   "file": "NewtDraw.pkg (MP2K only!)",
+   "size": 170980,
+   "role": "package",
+   "download": "added/development/languages/NewtCard1.0/NewtDraw.pkg (MP2K only!)",
+   "added": true
+  },
+  {
+   "file": "README.TXT",
+   "size": 4585,
+   "role": "document",
+   "kind": "text",
+   "download": "added/development/languages/NewtCard1.0/README.TXT",
+   "added": true
+  },
+  {
+   "file": "README1.1ST",
+   "size": 1960,
+   "role": "document",
+   "kind": "text",
+   "download": "added/development/languages/NewtCard1.0/README1.1ST",
+   "added": true
+  },
+  {
+   "file": "Stacks/Address.pkg",
+   "size": 62504,
+   "role": "package",
+   "download": "added/development/languages/NewtCard1.0/Stacks/Address.pkg",
+   "added": true
+  },
+  {
+   "file": "Stacks/FlashCds.pkg",
+   "size": 65736,
+   "role": "package",
+   "download": "added/development/languages/NewtCard1.0/Stacks/FlashCds.pkg",
+   "added": true
+  },
+  {
+   "file": "Stacks/Home.pkg",
+   "size": 42544,
+   "role": "package",
+   "download": "added/development/languages/NewtCard1.0/Stacks/Home.pkg",
+   "added": true
+  },
+  {
+   "file": "Stacks/Recipe.pkg",
+   "size": 45336,
+   "role": "package",
+   "download": "added/development/languages/NewtCard1.0/Stacks/Recipe.pkg",
+   "added": true
+  },
+  {
+   "file": "Stacks/Tour.pkg",
+   "size": 234792,
+   "role": "package",
+   "download": "added/development/languages/NewtCard1.0/Stacks/Tour.pkg",
+   "added": true
+  },
+  {
+   "file": "Stacks/album.pkg",
+   "size": 161040,
+   "role": "package",
+   "download": "added/development/languages/NewtCard1.0/Stacks/album.pkg",
+   "added": true
+  },
+  {
+   "file": "Stacks/dilbert.pkg",
+   "size": 166696,
+   "role": "package",
+   "download": "added/development/languages/NewtCard1.0/Stacks/dilbert.pkg",
+   "added": true
+  },
+  {
+   "file": "Stacks/dino.pkg",
+   "size": 137784,
+   "role": "package",
+   "download": "added/development/languages/NewtCard1.0/Stacks/dino.pkg",
+   "added": true
+  },
+  {
+   "file": "Stacks/mathland.pkg",
+   "size": 111496,
+   "role": "package",
+   "download": "added/development/languages/NewtCard1.0/Stacks/mathland.pkg",
+   "added": true
+  },
+  {
+   "file": "Utils/PackIt.pkg",
+   "size": 79908,
+   "role": "package",
+   "download": "added/development/languages/NewtCard1.0/Utils/PackIt.pkg",
+   "added": true
+  },
+  {
+   "file": "Utils/XPort Lite/README",
+   "size": 5873,
+   "role": "document",
+   "kind": "text",
+   "download": "added/development/languages/NewtCard1.0/Utils/XPort Lite/README",
+   "added": true
+  },
+  {
+   "file": "Utils/XPort Lite/Newton/XPort.pkg",
+   "size": 182364,
+   "role": "package",
+   "download": "added/development/languages/NewtCard1.0/Utils/XPort Lite/Newton/XPort.pkg",
+   "added": true
+  },
+  {
+   "file": "Utils/XPort Lite/Windows/CDIL16.DLL",
+   "size": 28304,
+   "role": "other",
+   "download": "added/development/languages/NewtCard1.0/Utils/XPort Lite/Windows/CDIL16.DLL",
+   "added": true
+  },
+  {
+   "file": "Utils/XPort Lite/Windows/MNP.DLL",
+   "size": 31680,
+   "role": "other",
+   "download": "added/development/languages/NewtCard1.0/Utils/XPort Lite/Windows/MNP.DLL",
+   "added": true
+  },
+  {
+   "file": "Utils/XPort Lite/Windows/MNP16M.DLL",
+   "size": 5872,
+   "role": "other",
+   "download": "added/development/languages/NewtCard1.0/Utils/XPort Lite/Windows/MNP16M.DLL",
+   "added": true
+  },
+  {
+   "file": "Utils/XPort Lite/Windows/XP_NC203.exe",
+   "size": 227360,
+   "role": "other",
+   "download": "added/development/languages/NewtCard1.0/Utils/XPort Lite/Windows/XP_NC203.exe",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

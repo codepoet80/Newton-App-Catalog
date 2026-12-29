@@ -1,0 +1,2016 @@
+{
+ "id": "utilites-sbmutilities",
+ "docs": [
+  {
+   "file": "utils.zip/docu/readme.htm",
+   "kind": "html",
+   "text": "SBM Utilities for Newton\n\n \n\t•\tOverview\n\t•\tInstallation\n\t•\tOperation\n\t•\tRegister\n \nOverview\nThe SBM Utilities for Newton is a collection of tools comparable with the several Utilities for PC or Mac. The palette goes from tools for displaying informations over tools for backing up your data to tools for modifying the internal data of the Newton.\nIMPORTANT NOTE\nWith the SBM Utilities you can modify system internal data. Doing this can cause you Newton device to hang or crash. At the worst, you must do a cold boot with the result of a total data loss. If you are not completely sure you're doing the right thing, DON'T do it! The author of this program will not be responsible for any data loss or other bad things.\n \nInstallation\nPlease make a backup first. It's always a good idea to backup your device before you install a new program. Even if we have tested all of our programs very intense, because of the variety of existing programs and system configurations no one can guarantee that no problem will occur.\nTransfer the packages you will use to your Newton OS device by using an appropriate package installation program, like NBU, NCU or the Newton Package Installer.\nThere are four packages:\nUtilities.pkg or UTILS.PKG\nThe application itself. You must install this package.\nHeap.pkg or HEAP.PKG\nThe package for reporting the heap usage. This is optional.\nPrint.pkg or PRINT.PKG\nAdd the functionality for print and fax. This is optional.\nEmergency.pkg or EMERG.PKG\nThis is optional also. PLEASE read the documentation BEFORE your install this package!\n \nOperation\nConfig.\nPrograms\nStores\nSoups\nBattery\nDevice Info\nRegistry\nBackup\nRestore\nRecently used\nHeap\nCleaner\nDoctor\nEmergency\n \nRegister\nBefore you have registered SBM Utilities the program will run for 30 days only. In addition some functions - like restore - are disabled.\nIf you start SBM Utilities after installing it on your Newton OS device the registration screen appears. (If you wish to test the program only, simply dismiss the registration screen by tapping the close box.)\n\nEnter your Registration Number and tap on \"Register\". The Registration Number will contain numbers only. You can double tap the input line to display the numeric keyboard.\nTo get a registration number you have to pay the registration fee of $39. You can do this online via\nhttp://order.kagi.com/?4VT\nor using Newton Register by tapping on the \"Use Kagi\" button. As note please enter the name as given in the Owner Info settings or the Serial Number as shown in the registration slip (not the one from the back of your Newton). We will send you your Registration Number per email within the next few days.\nIf both methods are not acceptable for you, please read on http://www.kagi.com about the other possibilities. Please note that registering online or using Newton Register will accelerate the reception of your Registration Number.\n\nCopyright © 1998 Softwarebüro Müller\nLast modified: 24. Sep 98\nwebmaster@sbm.nu",
+   "chars": 2968
+  },
+  {
+   "file": "cardeject.zip/cardeject.htm",
+   "kind": "html",
+   "text": "Card Eject\n\t•\tOverview\n\t•\tInstallation\n\t•\tOperation\n\t•\tTroubleshooting\n \nOverview\nThis application will prepare storage cards for removing. Surely many of you have seen the message to re-insert the card while removing a storage card. By the use of Card Eject you can avoid this problem.\n \nInstallation\nPlease make a backup first. It's always a good idea to backup your device before you install a new program. Even if we have tested all of our programs very intense, because of the variety of existing programs and system configurations no one can guarantee that no problem will occur.\nTransfer the CardEject.pkg file to your Newton OS device by using an appropriate package installation program, like NBU, NCU or the Newton Package Installer.\nBe carefull that you install Card Eject into the internal store. Certainly you can imagine the confusion if you try to eject the storage card with Card Eject on it. Because of that we have arranged the program so you can use it only while it is filed on the internal store.\n \nOperation\nIn the extras drawer please tap on the icon of Card Eject.\n\nDepending on the number of inserted cards you will see a different screen. In the example above there are two cards inserted, one named \"Sicherung\" and another one which is simply named \"Karte\". On a MP 2x00 the Slot 2 is the upper right one and Slot 1 is the lower right one while you are holding the device in the normal orientation. Of course on a MP 120/130 there is one slot only - we can't work miracles :-)\n \nTo eject a card simply tap the button 'Eject' for the appropriate storage card. Depending on the number of programs on the storage card you will see a 'Please Wait...' message. Afterwards you can remove the storage card. Alternatively you can reactivate the card. This will bring you to the state which you have had directly after inserting the storage card.\n \nTroubleshooting\n\t•\tThere are no known problems.\n \n\nCopyright © 1998, 1999 Softwarebüro Müller\nThe SBM logo is a trademark of Softwarebüro Müller. All other trademarks and registered trademarks are the property of their respective owners.\n \nLast modified: August 10, 1999\nwebmaster@sbm.nu",
+   "chars": 2154
+  },
+  {
+   "file": "worksite.zip/WORKSITE.HTM",
+   "kind": "html",
+   "text": "Worksite AddOn\n\t•\tOverview\n\t•\tInstallation\n\t•\tOperation\n\t•\tTroubleshooting\n \nOverview\nWorksite AddOn expands the informations in a worksite by company, address and phone numbers. In addition on changing the worksite, the appropriate informations in the owner info are replaced by the data from the worksite. So the proper address and phone/fax numbers are printed on a fax for example.\nInstallation\nPlease make a backup first. It's always a good idea to backup your device before you install a new program. Even if we have tested all of our programs very intense, because of the variety of existing programs and system configurations no one can guarantee that no problem will occur.\nTranfer the Worksite.pkg file to your Newton OS device by using an appropriate package installation program, like NBU, NCU or the Newton Package Installer.\nOperation\nMany Newton users have noticed that entering a company name, an address and phone numbers is possible for owners but not for worksites. This will be a problem for users which are changing their worksite regularly. If you i.e. send a fax then for the sender the appropriate data from the owner will be transmitted. So also the fax number of the owner will be transmitted, even if the actual worksite will have a different one. The only solution till now was to create several owners with the appropriate informations in it. However there must be a unique name for each user to distinguish them in the appropriate picker. But if a different name is choosen then all the software which is registered on a owner name will loose it's registration at this moment.\nAfter installing Worksite AddOn you can enter a company name, an address and phone numbers (telephone, fax, mobile, ...) for each of the worksites in Extras/Owner-Info. To do this, first please choose the desired worksite and select 'All Infos' from 'Show'. Now you can choose 'Company', 'Address' and 'Phone' from 'Info' just as for owners and enter the appropriate data. If you change the worksite later, all these informations in the owner are replaced by the informations from the selected worksite.\nTroubleshooting\n\t•\tOn changing the worksite the informations for company, address and all phone numbers for the owner are replaced by the appropriate data of the new worksite. If one of these data was not entered for the worksite then it will be removed from the owner info too.\n\t•\tIf you change the informations for company, address or phone numbers in the owner then theses changes are not copied back into the workplace. This means that these changes are lost the next time you choose a worksite. So please change company, address and phone numbers always in the worksite and never in the onwer.\n \n\nCopyright © 1998, 1999 Softwarebüro Müller\nThe SBM logo is a trademark of Softwarebüro Müller. All other trademarks and registered trademarks are the property of their respective owners.\n \nLast modified: Juni 13, 1999\nwebmaster@sbm.nu",
+   "chars": 2947
+  },
+  {
+   "file": "worksruler.zip/worksruler.htm",
+   "kind": "html",
+   "text": "Works Auto-Ruler\n\t•\tOverview\n\t•\tInstallation\n\t•\tOperation\n\t•\tTroubleshooting\n \nOverview\nBy default a new Newton Works document of type Paper will be created without the ruler. Certainly each of you will work with ruler and so you must activate the ruler byself. This is what Works Auto-Ruler is for. If it is installed then a new Newton Works document of type Paper will be created with the ruler on automatically.\n \nInstallation\nPlease make a backup first. It's always a good idea to backup your device before you install a new program. Even if we have tested all of our programs very intense, because of the variety of existing programs and system configurations no one can guarantee that no problem will occur.\nTransfer the worksruler.pkg file to your Newton OS device by using an appropriate package installation program, like NBU, NCU or the Newton Package Installer. After installing you will find Works Auto-Ruler in the Extras, folder Extensions.\n \nOperation\nWithout Works Auto-Ruler Newton Works documents of type Paper are created without ruler. So you have to activate the ruler manually:\n\nWith Works Auto-Ruler installed a new Paper document will be created with ruler on automatically:\n\nWorks Auto-Ruler modifies the built-in Newton Works program and so it has no user interface byself. If you will restore the original behaviour of Newton Works then simply remove the extension.\n \nTroubleshooting\n\t•\tThere are no known problems.\n \n\nCopyright © 1998, 1999 Softwarebüro Müller\nThe SBM logo is a trademark of Softwarebüro Müller. All other trademarks and registered trademarks are the property of their respective owners.\n \nLast modified: August 22, 1999\nwebmaster@sbm.nu",
+   "chars": 1682
+  },
+  {
+   "file": "countries.zip/DOCU/cntries.htm",
+   "kind": "html",
+   "text": "Countries\n\t•\tOverview\n\t•\tInstallation\n\t•\tOperation\n\t◦\tModifying the data of a country\n\t◦\tAdd a new country\n\t◦\tRemove an existing country\n\t◦\tUsing the Euro currency\n\t•\tTroubleshooting\n\t•\tRegister\n \nOverview\nCountries is an extension to the preferences roll in setup. After installing you can change the countries existing in the Newton OS. You can add new countries too.\n \nInstallation\nPlease make a backup first. It's always a good idea to backup your device before you install a new program. Even if we have tested all of our programs very intense, because of the variety of existing programs and system configurations no one can guarantee that no problem will occur.\nTransfer the file Countries.pkg to your Newton OS device by using an appropriate package downloader, like NBU, NCU or the Newton Package Downloader.\nAfter installing you can find Countries in the extras folder 'Setup' by tapping 'Prefs'.\n \nOperation\nStart the program by selcting Countries from the preferences roll.\n\nModifying the data of a country\nSelect the desired country first. Now you can change belonging values.\nAdd a new country\nTo add a new country, choose 'New' from the action button, enter a name for the new country and tap 'Save'. Now can modify the newly created country as described above.\nRemove an existing country\nYou can delete a selected country by tapping the action button and select 'Delete'.\nUsing the Euro currency\nTo use the Euro currency, please choose in the Country specific settings in the Extras/Prefs. the appropriate country with the addition Euro. Now in the appropriate programs, like Newton Works, the EUR will be used for currency formatted numbers.\n \nTroubleshooting\n\t•\tIf you can't find Options in the 'Prefs', please try to scroll the list of Prefs. To do so, simply tap on the usual Up/Down arrow buttons.\n\t•\tTo avoid confusing other applications - like Time Zone - you can't delete a country that is built-in the Newton OS. Just as little you can delete a country with cities in it. Remove the cities first by using the Time Zone application.\n \nRegister\nBefore you have registered Countries the program will not save any changes you have made.\nIf you start Countries after installing it on your Newton OS device the registration screen appears. (If you wish to test the program only, simply dismiss the registration screen by tapping the close box.)\n\nEnter your Registration Number and tap on \"Register\". The Registration Number will contain numbers only. You can double tap the input line to display the numeric keyboard.\nTo get a registration number you have to pay the registration fee of $10. You can do this online via\nhttp://order.kagi.com/?4VT\nor using Newton Register by tapping on the \"Use Kagi\" button. As note please enter the name as given in the Owner Info settings or the Serial Number as shown in the registration slip (not the one from the back of your Newton). We will send you your Registration Number per email within the next few days.\nIf both methods are not acceptable for you, please read on http://www.kagi.com about the other possibilities. Please note that registering online or using Newton Register will accelerate the reception of your Registration Number.\n \n\nCopyright © 1998, 1999 Softwarebüro Müller\nThe SBM logo is a trademark of Softwarebüro Müller. All other trademarks and registered trademarks are the property of their respective owners.\n \nLast modified: Januar 24, 1999\nwebmaster@sbm.nu",
+   "chars": 3439
+  },
+  {
+   "file": "daylight.zip/docu/daylight.htm",
+   "kind": "html",
+   "text": "Daylight Savings\n\t•\tOverview\n\t•\tInstallation\n\t•\tOperation\n\t◦\tModifying a daylight saving time\n\t◦\tAdd a new daylight saving time\n\t◦\tAssigning a daylight saving to a country\n\t◦\tRemove a daylight saving\n\t•\tTroubleshooting\n \nOverview\nDaylight Savings is an extension to the preferences roll in setup. After installing you can change the various daylight saving times in the Newton. You can add new daylight savings too and assign a daylight saving to a country (the assignment to a city you do as usual with Time Zone). This becomes necessary since in some countries the daylight saving time was changed after finishing the Newton ROM or - as in Australia and New Zealand - the necessary daylight savings won't exist.\n \nInstallation\nPlease make a backup first. It's always a good idea to backup your device before you install a new program. Even if we have tested all of our programs very intense, because of the variety of existing programs and system configurations no one can guarantee that no problem will occur.\nTransfer the Dalight.pkg file to your Newton OS device by using an appropriate package installation program, like NBU, NCU or the Newton Package Installer.\nAfter installing you can find Daylight Savings in the extras folder 'Setup' by tapping 'Prefs.'.\n \nOperation\nStart the program by selecting 'Daylight Savings' from the preferences roll.\n\nModifying a daylight saving time\nSelect the desired daylight saving time by tapping in the list. Now you can change the offset and the points of beginning end ending.\nAdd a new daylight saving time\nTo add a new daylight saving, tap on the New button, choose a name for the new daylight saving and tap 'Save'. Now can select and change the new daylight saving from the list as described above.\nAssigning a daylight saving to a country\nIf you wish to assign a daylight saving to a country, tap on the action button and select 'Assign to a country' after selecting the daylight saving. Choose a country from the picker and tap assign.\nRemove a daylight saving\nYou can delete a selected daylight saving by tapping the action button and select 'Delete'. To avoid confusing other applications - like Time Zone - there must be done a little more work to delete the daylight saving. Because of this, you will see some progress slips.\n \nTroubleshooting\n\t•\tIf you can't find Daylight Savings in the 'Prefs', please try to scroll the list of Prefs. To do so, simply tap on the usual Up/Down arrow buttons.\n\t•\tIf you are low on memory, you can remove the application Daylight Savings after finishing your settings.\n \n\nCopyright © 1998 Softwarebüro Müller\nLast modified: 30. Sep 98\nwebmaster@sbm.nu",
+   "chars": 2641
+  },
+  {
+   "file": "dtmf.zip/docu/dtmf.htm",
+   "kind": "html",
+   "text": "DTMF Settings\n\t•\tOverview\n\t•\tInstallation\n\t•\tOperation\n\t•\tTroubleshooting\n\t•\tRegister\n \nOverview\nDTMF Settings is an extension to the preferences roll in setup. After installing you can change the volume and the speed for the touch tone dialing using the speaker.\n \nInstallation\nPlease make a backup first. It's always a good idea to backup your device before you install a new program. Even if we have tested all of our programs very intense, because of the variety of existing programs and system configurations no one can guarantee that no problem will occur.\nTransfer the DTMF.pkg file to your Newton OS device by using an appropriate package installation program, like NBU, NCU or the Newton Package Installer.\nAfter installing you can find DTMF Settings in the extras folder 'Setup' by tapping 'Prefs.'.\n \nOperation\nStart the program by selecting DTMF settings from the preferences roll.\n\nDrag the knob of a slider to change the appropriate value. If you wish to restore the original value simply tap on 'Volume' or 'Speed'.\n \nTroubleshooting\n\t•\tIf you can't find DTMF Settings in the 'Prefs', please try to scroll the list of Prefs. To do so, simply tap on the usual Up/Down arrow buttons.\n\t•\tATTENTION! It is possible that changing the volume and/or speed of the touch tone dialing is not allowed in your country.\n \nRegister\nBefore you have registered DTMF Settings, the program will not save any changes you have made.\nIf you start DTMF Settings after installing it on your Newton OS device, the registration screen appears. (If you wish to test the program only, simply dismiss the registration screen by tapping the close box.)\n\nEnter your Registration Number and tap on \"Register\". The Registration Number will contain numbers only. You can double tap the input line to display the numeric keyboard.\nTo get a registration number you have to pay the registration fee of $10. You can do this online via\nhttp://order.kagi.com/?4VT\nor using Newton Register by tapping on the \"Use Kagi\" button. As note please enter the name as given in the Owner Info settings or the Serial Number as shown in the registration slip (not the one from the back of your Newton). We will send you your Registration Number per email within the next few days.\nIf both methods are not acceptable for you, please read on http://www.kagi.com about the other possibilities. Please note that registering online or using Newton Register will accelerate the reception of your Registration Number.\n \n\nCopyright © 1998 Softwarebüro Müller\nLast modified: 30. Sep 98\nwebmaster@sbm.nu",
+   "chars": 2557
+  },
+  {
+   "file": "edselect.zip/docu/edselect.htm",
+   "kind": "html",
+   "text": "EDSelect\n\t•\tOverview\n\t•\tInstallation\n\t•\tOperation\n\t•\tTroubleshooting\n \nOverview\nThis little extension will add an 'All' button to the Extras Drawer. So you can select all displayed items with one tap. The most other builtin application have such a function, for the Extras Drawer it was probably forgotten.\n \nInstallation\nPlease make a backup first. It's always a good idea to backup your device before you install a new program. Even if we have tested all of our programs very intense, because of the variety of existing programs and system configurations no one can guarantee that no problem will occur.\nTransfer the EDSelect.pkg to your Newton OS device by using an appropriate package installation program, like NBU, NCU or the Newton Package Installer.\n \nOperation\nThe only user interface of EDSelect is the additional 'All' button in the Extras Drawer. Tapping on it will select all items in the selected folder. Tap again on it to deselect all.\n \nTroubleshooting\nIf you have installed a lot of applications adding buttons to the Extras Drawer, it is possible that you can't see all of them.\n \n\nCopyright © 1998 Softwarebüro Müller\nLast modified: 24. Sep 98\nwebmaster@sbm.nu",
+   "chars": 1180
+  },
+  {
+   "file": "iconedit.zip/docu/iconedit.htm",
+   "kind": "html",
+   "text": "Icon Editor for Newton\n\t•\tOverview\n\t•\tInstallation\n\t•\tOperation\n\t•\tTroubleshooting\n \nOverview\nThis is a little tool, written to demonstrate the ability to change icons with \"SBM Utilities\".\n \nInstallation\nPlease make a backup first. It's always a good idea to backup your device before you install a new program. Even if we have tested all of our programs very intense, because of the variety of existing programs and system configurations no one can guarantee that no problem will occur.\nTransfer the IconEdit.pkg file to your Newton OS device by using an appropriate package installation program, like NBU, NCU or the Newton Package Installer.\nAfter installing you will find the program in the Extras Drawer.\n \nOperation\nStart the program by tap on its icon in the Extras Drawer.\n\nOn top of the screen is a list with icons you save till now. In the lower part of the screen will be shown the name of the selected icon and you can see the icon zoomed by 5 and in original size. To the right of the big icon you can select the drawing color (the column with the pen at the top) and the filling color by tapping the little squares. The selected color is marked by a dotted frame.\nRight under the big icon (where you will do all the drawing) you can choose the drawing tool.\n \nPen\nThe pen will draw pixels as you move. Note that if you move too quickly not all pixels will be drawn.\n \nLine\nHold down the pen at the position where the line should start. Move the pen to the destination and lift it.\n \nRectangle\nHold down the pen at the position where you would have the first edge of the rectangle. Move the pen in the direction of the desired diagonale for the rectangle.\n \nOval\nLike rectangle but draws an oval.\n \nDotted rectangle and oval\nThere are also filled versions of rectangle and oval.\n \nEraser\nWith the eraser you can scrub out all the pixels of the icon.\n \nStatus bar\nThere are buttons in the status bar to create a new icon, to save modifications or to delete an existing icon.\n \nIcon Editor supports undo/redo for all the tools.\nThe size of the icons is restricted to 31x29 pixels. This is the recommendation for extras icons.\n \nTroubleshooting\nYou can't edit masks or work with gray icons as used in Newton OS 2.1. Also all the icons will be saved in one soup and there is no way to rename the icons.\n \n\nCopyright © 1998 Softwarebüro Müller\nLast modified: 26. Sep 98\nwebmaster@sbm.nu",
+   "chars": 2395
+  },
+  {
+   "file": "ioselect.zip/docu/ioselect.htm",
+   "kind": "html",
+   "text": "IOSelect\n\t•\tOverview\n\t•\tInstallation\n\t•\tOperation\n\t•\tTroubleshooting\n \nOverview\nThis little extension will add an 'All' button to the In/Out Box. So you can select all displayed items with one tap. The most other builtin application have such a function, for the In/Out Box it was probably forgotten.\n \nInstallation\nPlease make a backup first. It's always a good idea to backup your device before you install a new program. Even if we have tested all of our programs very intense, because of the variety of existing programs and system configurations no one can guarantee that no problem will occur.\nTransfer the IOSelect.pkg to your Newton OS device by using an appropriate package installation program, like NBU, NCU or the Newton Package Installer.\n \nOperation\nThe only user interface of IOSelect is the additional 'All' button in the In/Out Box. Tapping on it will select all items in the selected folder. Tap again on it to deselect all.\n \nTroubleshooting\nIf you have installed a lot of applications adding buttons to the In/Out Box, it is possible that you can't see all of them.\n \n\nCopyright © 1998 Softwarebüro Müller\nLast modified: 24. Sep 98\nwebmaster@sbm.nu",
+   "chars": 1168
+  },
+  {
+   "file": "layout.zip/docu/layout.htm",
+   "kind": "html",
+   "text": "Extras Layout\n\t•\tOverview\n\t•\tInstallation\n\t•\tOperation\n\t•\tTroubleshooting\n \nOverview\nThis little application installs an additional button \"Layout\" in the extras drawer. After tapping this button you can modify the spacing for the icons in the extras and in the button bar. Further you can set the font for displaying the text under the icons.\n \nInstallation\nPlease make a backup first. It's always a good idea to backup your device before you install a new program. Even if we have tested all of our programs very intense, because of the variety of existing programs and system configurations no one can guarantee that no problem will occur.\nTransfer the Layout.pkg file to your Newton OS device by using an appropriate package installation program, like NBU, NCU or the Newton Package Installer.\n \nOperation\nOpen the extras drawer and tap on the 'Layout' button.\n\nYou can change the horizontal and vertical spacing for the icons in the extras drawer by tapping the two left number controls. For changing the spacing of the icons in the button bar you will use the number control at the right.\nAlso you can change the font in family, size and style which will be used for the text in the extras drawer and the button bar.\nIf you have changed something, you will see the effect instantly.\n \nTroubleshooting\nNote that changing the horizontal spacing only will result in a visible change, if there will fit more or fewer icons in a row.\nYou can use builtin fonts only. This is to avoid problems which will occur if you remove a font used in extras.\nTap the 'Defaults' button to reset all settings to their default values.\n \n\nCopyright © 1998 Softwarebüro Müller\nLast modified: 26. Sep 98\nwebmaster@sbm.nu",
+   "chars": 1702
+  },
+  {
+   "file": "optionen.zip/docu/optionen.htm",
+   "kind": "html",
+   "text": "Options\n\t•\tOverview\n\t•\tInstallation\n\t•\tOperation\n\t◦\tActivate Freezing\n\t◦\tUndo-Redo instead of Undo-Undo\n\t◦\tClose Extras always\n\t◦\tBacklight if switch on\n\t◦\tBattery Warning at %\n\t◦\tCorrection info of the last x words\n\t◦\tNumber of clipboards\n\t•\tTroubleshooting\n \nOverview\nAfter installing this little application, you can change some undocumented options - like freeze - on Newton 2.x systems.\n \nInstallation\nPlease make a backup first. It's always a good idea to backup your device before you install a new program. Even if we have tested all of our programs very intense, because of the variety of existing programs and system configurations no one can guarantee that no problem will occur.\nTransfer the Options.pkg file to your Newton OS device by using an appropriate package installation program, like NBU, NCU or the Newton Package Installer.\nAfter installing you can find Options in the extras folder 'Setup' by tapping 'Prefs'.\n \nOperation\nStart Options by selecting it from the preferences roll.\n\nActivate Freezing\nWith this feature of the Newton 2.x system you can have applications loaded on your Newton device but not activated. Such applications don't occupy heap space. A froozen application is marked by a snowflake.\n \nUndo-Redo instead of Undo-Undo\nThis is what happens when you tap the Undo-Button.\n \nClose Extras always\nIf you tap on an application in the extras drawer, the extras drawer will normally close. Uncheck if you don't like that.\n \nBacklight if switch on\nIf you power on the Newton this option will switch the backlight on also. In addition you can specify the time range where the backlight should be on by automatic.\n \nBattery Warning at %\nBy default the Newton OS will warn you if the capacity of the batteries will reach 20%. Because todays high capacity batteries will run for a long time after that you can change the warning level. For use of normal NiCd accus the level should be somewhat higher (say 30%) because of the rapid voltage drop off.\n \nCorrection info of the last x words\nHere you can define the amount of words the Newton OS will save correction info for. On devices with small heap this value can be set smaller, on devices with large heap accordingly larger.\n \nNumber of clipboards\nBy default the Newton OS will provide one clipboard only. On Newton OS devices with system 2.1 you can have more than one clipboard.\n \nTroubleshooting\n\t•\tIf you can't find Options in the 'Prefs', please try to scroll the list of Prefs. To do so, simply tap on the usual Up/Down arrow buttons.\n\t•\tChanging the 'Number of clipboards' will work under system 2.1 only. In earlier version of the Newton OS the number of clipboards was not changable.\n\t•\tOf course all the backlight options are available on devices with backlight.\n\t•\tIf you can't see the backlight options even if your device has backlight, please make sure that you have installed the latest Newton system update.\n \n\nCopyright © 1998 Softwarebüro Müller\nLast modified: 18. Okt 98\nwebmaster@sbm.nu",
+   "chars": 2990
+  },
+  {
+   "file": "ppatch.zip/docu/ppatch.htm",
+   "kind": "html",
+   "text": "Prefs. Patch\n\t•\tOverview\n\t•\tInstallation\n\t•\tOperation\n\t•\tTroubleshooting\n \nOverview\n'Prefs. Patch' will correct the bug in the Newton OS regarding the partially scroll of the close box in the preferences roll.\n \nInstallation\nPlease make a backup first. It's always a good idea to backup your device before you install a new program. Even if we have tested all of our programs very intense, because of the variety of existing programs and system configurations no one can guarantee that no problem will occur.\nTransfer the PPatch.pkg file to your Newton OS device by using an appropriate package installation program, like NBU, NCU or the Newton Package Installer.\n \nOperation\nBecause it is a patch, it has no user interface. It will simply correct this:\n\nso you will see that\n\n \nTroubleshooting\nPrefs. Patch will install only on Newton OS 2.1 devices, because the bug which it should correct is only in this OS version.\n \n\nCopyright © 1998 Softwarebüro Müller\nLast modified: 24. Sep 98\nwebmaster@sbm.nu",
+   "chars": 1002
+  },
+  {
+   "file": "sdppp.zip/docu/sdragon.htm",
+   "kind": "html",
+   "text": "Speed Dragon/PPP\n\t•\tOverview\n\t•\tInstallation\n\t•\tOperation\n\t•\tTroubleshooting\n \nOverview\nThis is a modem setup for the Hagenuk Speed Dragon ISDN box for PPP connections.\n \nInstallation\nPlease make a backup first. It's always a good idea to backup your device before you install a new program. Even if we have tested all of our programs very intense, because of the variety of existing programs and system configurations no one can guarantee that no problem will occur.\nTransfer the SDPPP.pkg file to your Newton OS device by using an appropriate package installation program, like NBU, NCU or the Newton Package Installer. This is a so called 'Auto Remove' package. This means, it will install on your Newton, do some work and remove itself at the end.\n \nOperation\nThis program has no user interface. Instead you can select 'Speed Dragon/PPP' from the Modem picker i.E. in the preferences roll.\nThe modem setup will talk to the Speed Dragon with 115200 bit/s always. So you must set the data rate in the Speed Dragon fix on that. As an external ISDN adaptor the Speed Dragon has several link protocols. As the name shows up we have implemented the PPP variant. Contact us if you are wish to use another protocol.\n \nTroubleshooting\nIf you accidentally remove the Speed Dragon/PPP from the modem list, simply install the package again.\n \nCopyright © 1998 Softwarebüro Müller\n\nCopyright © 1998, 1999 Softwarebüro Müller\nThe SBM logo is a trademark of Softwarebüro Müller. All other trademarks and registered trademarks are the property of their respective owners.\n \nLast modified: März 10, 1999\nwebmaster@sbm.nu",
+   "chars": 1607
+  },
+  {
+   "file": "secret.zip/docu/secret.htm",
+   "kind": "html",
+   "text": "Secret\n\t•\tOverview\n\t•\tInstallation\n\t•\tOperation\n\t◦\tSettings\n\t•\tTroubleshooting\n\t•\tRegister\n\t•\tFrequently asked questions and answers\n \nOverview\nThis extension will add the ability of encrypting to the 'Notes' application and/or to HyperNewt. Additionally you can protect the Owner Info by encryption.\n \nInstallation\nPlease make a backup first. It's always a good idea to backup your device before you install a new program. Even if we have tested all of our programs very intense, because of the variety of existing programs and system configurations no one can guarantee that no problem will occur.\nTransfer the Secret.pkg file to your Newton OS device by using an appropriate package installation program, like NBU, NCU or the Newton Package Installer.\n \nOperation\nAfter installing you will find a little button with a lock in the button line of the notes.\n\nIn addition the action picker will be extended by 'Protect' and 'Unprotect'. These are present only if the notes is unlocked.\n\nThe lock in the button line shows the state of the notes application. If it is locked, the notes marked with 'Protect' are not available.\nTap on the lock button and you will be asked to enter a password - remember the password! After that the encrypted notes are being decrypted - if the password is the right one.\nThe notes application is now unlocked. Now you can protect or unprotect the desired notes using the action button. If you unprotect a note that was protected it will not be encrypted on locking the notes. Accordingly a protected note will be encrypted on locking the notes.\nIf you tap the lock button again - which will BTW display an opened lock now - you can change the password or lock the notes.\nOf course you have to know the old password if you want to change it. So no one can change your password if she/he will find your Newton unlocked.\nHave you select 'Lock' the marked notes will be encrypted and are disappearing from the display. Please note that the titles of the notes are not encrypted, so don't enter confidential informations there.\nSettings\n\nYou can choose to use Triple DES for encrypting the notes too. Especially for users of a MP2x00 the slower encryption should not be a problem.\nIn addition you can activate the encryption of the data in the 'Owner Info'. This is the place, where among other things, your credit card data and password for email accounts will be stored. If you have activated the encryption the owner info will get encrypted on switch off. On switch on it will decrypted after entering the valid password. To make sure you can use the Newton even if the owner info is encrypted the following parts are not included in the encryption:\nName, Address, Card Layout, Company, Email Address\nNote: Even if the Newton OS can set a PIN on using the 'Owner Info' application you can get access the data using a soup editor - like the one in the SBM Utilities. Only encryption can protect from that.\nYou can test the unregistered 'Secret' for 30 days. After that you can't encrypt data no more. Of course you can decrypt your encrypted data furthermore.\n \nTroubleshooting\nIf you are using HyperNewt, MoreInfo or another program which add functionality to the Notepad, please install both, the appropriate program and Secret, either internal or both on the same storage card.\n \nRegister\nThe unregistered 'Secret' will not encrypt notes no more after 30 days.\nIf you wish to test the program only, simply dismiss the registration screen by tapping the close box.\n\nEnter your Registration Number and tap on \"Register\". The Registration Number will contain numbers only. You can double tap the input line to display the numeric keyboard.\nTo get a registration number you have to pay the registration fee of $15. You can do this online via\nhttp://order.kagi.com/?4VT\nor using Newton Register by tapping on the \"Use Kagi\" button. As note please enter the name as given in the Owner Info settings or the Serial Number as shown in the registration slip (not the one from the back of your Newton). We will send you your Registration Number per email within the next few days.\nIf both methods are not acceptable for you, please read on http://www.kagi.com about the other possibilities. Please note that registering online or using Newton Register will accelerate the reception of your Registration Number.\n \nFrequently asked questions and answers:\nWhat encrypting method will be used?\nIts comprehensible that everyone wants to know how save is the data. We have decided to use the DES algorithm which is known for high security. In contrast to many other methods your data are not endangered by reengineering the encrypting program - besides it is unnecessary because the algorithm isn't a secret. By the way: Out implementation of the DES isn't a cripled one, it will use the full key length!\nNote: Even the DES is accepted as very secure and the program has been tested intense the author will not be responsible for any disadvantage because of 'cracking' encrypted informations.\nWhat is Triple DES?\nTriple DES will encrypt the data three times using the DES algorithm. There are different ways to do that. In Secret Triple DES EEE using three different keys is implemented.\nWhat a key length will be used?\nAccordingly to the DES specification a key of 64 bit will be used. Because 8 bit are used for parity checking, there are effective 56 Bit.\nTriple DES uses three keys each of 56 significantly bits. This will result in a key length of 112 up to 168 bit - depending which expert you will ask.\nWill that 'short' key be sufficient?\nIt depends on your security needs. There are special machines which can crack data encrypted with simple DES in only a few days.\nFor higher security, especially for data changing rarely, we recommend using Triple DES which isn't crackable today.\nHow fast is the encryption?\nWe have invested many hours of programming time only for optimizing the encrypting part. Depending on your Newton OS device the speed will be 4 KB up to 40 KB per second. On triple DES it will be a third.\nWill the password be saved somewhere in the Newton?\nOn locking the notes the password will be scrubbed out.\nCan I encrypt notes on storage cards too?\nEven it is possible we don't recommend that, because it can easily happen that the notes on the storage card will became a different password than the notes in internal store. This would be avoided by saving the password in the Newton - but that would be insecure.\nWhat happens if I nevertheless have encrypted notes stored on the card and now insert it?\nIt depends on the state of the notes application. If the notes application is unlocked the notes will be tried to decrypt with the same password as the internal notes. A message will appear if this fails. If the notes application is locked the notes on the card will remain locked also.\nWhat if I switch off the Newton with the notes application in unlocked state?\nThe notes will going encrypt automatically on switching off. This will happen also if the Newton goes sleep byself.\nWill the notes decrypt automatically on switch on also?\nWhy do you need that program then :-)\nWhy I can't assign different passwords to several notes?\nWe are thinking the encryption will be used chiefly to access the several passwords, PINs and other secret information on one touch. If you would use a different password on every note you even could remember the note itself. Of course provided that the passwords are proper passwords and not things that hackers are trying first!\nIf you have a different opinion on that, please tell us! On suffucient demand we will change that.\nWhat happens if I have encrypted notes and I remove the program 'Secret'? Is it possible to read my data now?\nNo! Only the titles of the notes are visible.\nI have forgotten the password. Can you help me to decrypt the notes?\nAs said: The password will not be stored in the Newton. Of course you can try systematic to find the password. For DES the statistic says it will take only 1000000000 years if you try one code per second.\nIf you mean, it is possible to find a Triple DES password by trying then think about that:\nAssumed you have a really fast computer which will take only one nanosecond per try. So you can try 1000000000 passwords per second. Although it will take about 1017 years. Even if you have one million of such computers, the time will reduce to 1011 years. Do you really want to wait so long?\n \n\nCopyright © 1998 Softwarebüro Müller\nThe SBM logo is a trademark of Softwarebüro Müller. All other trademarks and registered trademarks are the property of their respective owners.\n \nLast modified: 22. Nov 98\nwebmaster@sbm.nu",
+   "chars": 8649
+  },
+  {
+   "file": "secretna.zip/docu/SECRETNA.HTM",
+   "kind": "html",
+   "text": "Secret Names\n\t•\tOverview\n\t•\tInstallation\n\t•\tOperation\n\t◦\tSettings\n\t•\tTroubleshooting\n\t•\tRegister\n\t•\tFrequently asked questions and answers\n \nOverview\nThis extension will add the ability of encrypting to the 'Cardfile' application. Additionally you can protect the Owner Info by encryption.\n \nInstallation\nPlease make a backup first. It's always a good idea to backup your device before you install a new program. Even if we have tested all of our programs very intense, because of the variety of existing programs and system configurations no one can guarantee that no problem will occur.\nTransfer the Secretnames.pkg file to your Newton OS device by using an appropriate package installation program, like NBU, NCU or the Newton Package Installer.\nAfter installing Secret Names please reboot your Newton device by hitting the Reset-Button on the back.\n \nOperation\nAfter installing you will find a little button with a lock in the button line of the cardfile.\n\nIn addition the action picker will be extended by 'Protect' and 'Unprotect'. These are present only if the cardfile is unlocked.\n\nThe lock in the button line shows the state of the cardfile application. If it is locked, the names marked with 'Protect' are not available.\nTap on the lock button and you will be asked to enter a password - remember the password! After that the encrypted names are being decrypted - if the password is the right one.\nThe cardfile application is now unlocked. Now you can protect or unprotect the desired names using the action button. If you unprotect a name that was protected it will not be encrypted on locking the cardfile. Accordingly a protected name will be encrypted on locking the cardfile.\nIf you tap the lock button again - which will BTW display an opened lock now - you can change the password or lock the cardfile.\nOf course you have to know the old password if you want to change it. So no one can change your password if she/he will find your Newton unlocked.\nHave you select 'Lock' the marked names will be encrypted and are disappearing from the display.\nSettings\n\nYou can choose to use Triple DES for encrypting the names too. Especially for users of a MP2x00 the slower encryption should not be a problem.\nIn addition you can activate the encryption of the data in the 'Owner Info'. This is the place, where among other things, your credit card data and password for email accounts will be stored. If you have activated the encryption the owner info will get encrypted using Triple DES on switch off. On switch on it will decrypted after entering the valid password. To make sure you can use the Newton even if the owner info is encrypted the following parts are not included in the encryption:\nName, Address, Card Layout, Company, Email Address\nNote: Even if the Newton OS can set a PIN on using the 'Owner Info' application you can get access the data using a soup editor - like the one in the SBM Utilities. Only encryption can protect from that.\nYou can test the unregistered 'Secret Names' for 30 days. After that you can't encrypt data no more. Of course you can decrypt your encrypted data furthermore.\n \nTroubleshooting\n\t•\tIf you are using Secret too, please activate the Owner Info encryption on Secret Names only.\n\t•\tIf you are using MoreInfo or another program which add functionality to the Cardfile, please install both, the appropriate program and SecretNames, either internal or both on the same storage card.\n \nRegister\nThe unregistered 'Secret Names' will not encrypt names no more after 30 days.\nIf you wish to test the program only, simply dismiss the registration screen by tapping the close box.\n\nEnter your Registration Number and tap on \"Register\". The Registration Number will contain numbers only. You can double tap the input line to display the numeric keyboard.\nTo get a registration number you have to pay the registration fee of $15. You can do this online via\nhttp://order.kagi.com/?4VT\nor using Newton Register by tapping on the \"Use Kagi\" button. As note please enter the name as given in the Owner Info settings or the Serial Number as shown in the registration slip (not the one from the back of your Newton). We will send you your Registration Number per email within the next few days.\nIf both methods are not acceptable for you, please read on http://www.kagi.com about the other possibilities. Please note that registering online or using Newton Register will accelerate the reception of your Registration Number.\n \nFrequently asked questions and answers:\nWhat encrypting method will be used?\nIts comprehensible that everyone wants to know how save is the data. We have decided to use the DES algorithm which is known for high security. In contrast to many other methods your data are not endangered by reengineering the encrypting program - besides it is unnecessary because the algorithm isn't a secret. By the way: Our implementation of the DES isn't a cripled one, it will use the full key length!\nNote: Even the DES is accepted as very secure and the program has been tested intense the author will not be responsible for any disadvantage because of 'cracking' encrypted informations.\nWhat is Triple DES?\nTriple DES will encrypt the data three times using the DES algorithm. There are different ways to do that. In Secret Triple DES EEE using three different keys is implemented.\nWhat a key length will be used?\nAccordingly to the DES specification a key of 64 bit will be used. Because 8 bit are used for parity checking, there are effective 56 Bit.\nTriple DES uses three keys each of 56 significantly bits. This will result in a key length of 112 up to 168 bit - depending which expert you will ask.\nWill that 'short' key be sufficient?\nIt depends on your security needs. There are special machines which can crack data encrypted with simple DES in only a few days.\nFor higher security, especially for data changing rarely, we recommend using Triple DES which isn't crackable today.\nHow fast is the encryption?\nWe have invested many hours of programming time only for optimizing the encrypting part. Depending on your Newton OS device the speed will be 4 KB up to 40 KB per second. On triple DES it will be a third.\nWill the password be saved somewhere in the Newton?\nOn locking the cardfile the password will be scrubbed out.\nCan I encrypt names on storage cards too?\nEven it is possible we don't recommend that, because it can easily happen that the names on the storage card will became a different password than the names in internal store. This would be avoided by saving the password in the Newton - but that would be insecure.\nWhat happens if I nevertheless have encrypted names stored on the card and now insert it?\nIt depends on the state of the cardfile application. If the cardfile application is unlocked the names will be tried to decrypt with the same password as the internal names. A message will appear if this fails. If the cardfile application is locked the names on the card will remain locked also.\nWhat if I switch off the Newton with the cardfile application in unlocked state?\nThe names will going encrypt automatically on switching off. This will happen also if the Newton goes sleep byself.\nWill the names decrypt automatically on switch on also?\nWhy do you need that program then :-)\nWhy I can't assign different passwords to several names?\nWe are thinking the encryption will be used chiefly to access the several informations on one touch. If you would use a different password on every name you even could remember the name itself. Of course provided that the passwords are proper passwords and not things that hackers are trying first!\nWhat happens if I have encrypted names and I remove the program 'Secret'? Is it possible to read my data now?\nNo!\nI have forgotten the password. Can you help me to decrypt the names?\nAs said: The password will not be stored in the Newton. Of course you can try systematic to find the password. For DES the statistic says it will take only 1000000000 years if you try one code per second.\nIf you mean, it is possible to find a Triple DES password by trying then think about that:\nAssumed you have a really fast computer which will take only one nanosecond per try. So you can try 1000000000 passwords per second. Although it will take about 1017 years. Even if you have one million of such computers, the time will reduce to 1011 years. Do you really want to wait so long?\n \n\nCopyright © 1998 Softwarebüro Müller\nThe SBM logo is a trademark of Softwarebüro Müller. All other trademarks and registered trademarks are the property of their respective owners.\n \nLast modified: 22. Nov 98\nwebmaster@sbm.nu",
+   "chars": 8625
+  },
+  {
+   "file": "services.zip/docu/email.htm",
+   "kind": "html",
+   "text": "Email Systems\n\n \n\t•\tCheck installed email systems\n\t•\tAdd a new email system\n\t•\tRemove an existing email system\n\t•\tDefine an email system as the default\n\t•\tTroubleshooting\n \nCheck installed email systems\nSelect the desired email system. Right under the name of the email system you can see what will be happen with addresses of this type. In this example @t-online.de will be appended to the entered address. So if you use the type 'T-Online' for an address in cards you must not enter @t-online.de, because the Newton system will do this for you.\nNOTE: For some email systems, i.E. Compuserve, the creation of a complete address will need a function. In such a case 'Function' will appear under the email system. You can't define such email systems byself.\nAdd a new email system\nTo add a new email system, choose \"New\" from the action picker.\n\nEnter the desired description for the email system and define what should be appended to addresses of such a type. Now tap on 'Save'.\nRemove an existing email system\nTo remove an email system, select it and remove it with the action button.\nDefine an email system as the default\nYou can define an email system as the default. This email system will be the suggested one for new email addresses. Select the desired email system and choose 'Default' from the action picker.\nTroubleshooting\nBecause of the existing rests of the eWorld software, the default setting is meaningless on the MP120/130 - at least on the german one. This is not a bug of SBM Services, it's a bug of the Newton OS.\n\nCopyright © 1998 Softwarebüro Müller\nLast modified: 24. Sep 98\nwebmaster@sbm.nu",
+   "chars": 1613
+  },
+  {
+   "file": "services.zip/docu/kredit.htm",
+   "kind": "html",
+   "text": "Credit Card Types\n\n\t•\tCheck existing credit card types\n\t•\tAdd a new credit card type\n\t•\tRemove an existing credit card type\n\t•\tDefine an credit card type as the default\n\t•\tModifying an existing credit card type\n\t•\tTroubleshooting\n \nThis part of SBM Services will work together with the Credit Card Settings in the 'Owner Info'. If you don't know much about that, please read the Troubleshooting section.\n \nCheck existing credit card types\nSelect the desired credit card type. Right under the name of the credit card type you can see the appropriated access number. For a phone credit card there will be additional informations.\nPrefix national\nThe character(s) that should appear before the area code for numbers in your own country.\n \nPrefix international\nThe character(s) that should appear before the country code for dialing numbers not in your own country.\n \nAccess Suffix, Card Suffix, Phone Suffix\nBecause the processing of the informations in your phone credit card company will take some time, there will be one or more commas after the access number, the card number or the phone number for inserting a pause. Sometimes you must include other characters. Contact you phone credit card company for this informations.\n \nSequence\nThere are different structures of the numbers for different phone credit cards:\nAccess Number - Card Number - Phone Number\nor\nAccess Number - Phone Number - Card Number\nThe card number itself contains the number of the phone credit card and the appropriate PIN. Sometimes there will be no access number.\n \nAdd a new credit card type \nTo add a new credit card type, select \"New\" from the action picker.\n\nEnter the description for the credit card type and the area code and phone number for the access number. For a credit card tap on \"Save\" now. For a phone credit card tap on Phone Credit Card.\n\nFill in the additional categories as described under 'Check installed credit card types' and tap on Save.\nRemove an existing credit card type\nTo remove an credit card type, select it and remove it with the action button.\nDefine an credit card type as the default\nYou can define an credit card type as the default. This will be the suggested one for new credit cards. Select the desired credit card type and choose 'Default' from the action picker.\nModifying an existing credit card type\nIn addition you can choose to modify a card type with the action button.\nTroubleshooting\nHere are the steps to use a phone credit card:\n\t1\tCreate the appropriate credit card _type_ with SBM Services. As 'Access Number' type in the 1 800 xxxxx number. Please note that you must include the '1' before the '800'! Users not in USA have to replace the '1' with their appropriate prefix which will stand before the area codes.\n\t2\tOpen the Owner Info on your Newton, add a credit card of the created type and fill the 'Card Number' with the appropriate combination of phone credit card number and PIN (your phone card provider gives you that informations). The displayed phone number is taken from SBM Services and should not be modified here - because the current version of Services will not respect these changes :-)\n\t3\tIn the preferences roll go to 'Phone Numbers' and check 'New Number Generator' please.\n\t4\tNow the card will be listed under the dial assist slip and you can use it for dial your ISP or someone else.\n \n\nCopyright © 1998 Softwarebüro Müller\nLast modified: 24. Sep 98\nwebmaster@sbm.nu",
+   "chars": 3418
+  },
+  {
+   "file": "services.zip/docu/numbers.htm",
+   "kind": "html",
+   "text": "Phone Numbers\n\nAfter activating the new phone number generator you can specify the character(s) to be inserted between the phone number and the extension. By default it will be ',,,,' which make mostly a too long pause in dialing. Often you can replace that with one comma only.\nNOTE: Activating the New Phone Number Generator is necessary for use of the phone credit cards and telephone providers as described!\n\nCopyright © 1998 Softwarebüro Müller\nLast modified: 24. Sep 98\nwebmaster@sbm.nu",
+   "chars": 492
+  },
+  {
+   "file": "services.zip/docu/pager.htm",
+   "kind": "html",
+   "text": "Pager Types\n\n\t•\tCheck existing pager types\n\t•\tAdd a new pager type\n\t•\tRemove an existing pager type\n\t•\tDefine a pager type as the default\n \nCheck existing pager types\nSelect the desired pager type from the picker. There is no additional information for a pager type.\nAdd a new pager type\nTo add a new pager type, choose \"New\" from the action picker.\n\nEnter the desired description for the pager type and tap on \"Save\".\nRemove an existing pager type\nTo remove a pager type, select it and remove it with the action button.\nDefine a pager type as the default\nSelect the desired pager type from the picker and choose 'Default' from the action picker. This pager type will be the suggested one for new pager.\n\nCopyright © 1998 Softwarebüro Müller\nLast modified: 24. Sep 98\nwebmaster@sbm.nu",
+   "chars": 784
+  },
+  {
+   "file": "services.zip/docu/phone.htm",
+   "kind": "html",
+   "text": "Phone Types\n\n\t•\tCheck existing phone types\n\t•\tAdd a new phone type\n\t•\tRemove an existing phone type\n\t•\tDefine a phone type as the default\n \nCheck existing phone types\nSelect the desired phone type. Right under the name of the phone type you can see the shortcut for it.\nAdd a new phone type\nTo add a new phone type, select \"New\" from the action picker.\n\nEnter the description of the new phone type and define the shotcut. Now tap on \"Save\".\nRemove an existing phone type\nTo remove a phone type, select it and remove it with the action button.\nDefine a phone type as the default\nYou can define an phone type as the default. This phone type will be the suggested one for new phone numbers.\n\nCopyright © 1998 Softwarebüro Müller\nLast modified: 24. Sep 98\nwebmaster@sbm.nu",
+   "chars": 768
+  },
+  {
+   "file": "services.zip/docu/provider.htm",
+   "kind": "html",
+   "text": "Telephone Provider\n\nOften you have the possibility to make a connection using different providers (phone companies). Because of the different chargings of this providers there can be another provider for each time and each destination the cheapest one.\n\t•\tCheck existing providers\n\t•\tAdd a new provider\n\t•\tModify an existing provider\n\t•\tRemove an existing provider\n\t•\tDeactivate the providers for a workplace\n\t•\tDialing a phone number\n \nCheck existing providers\nSelect the desired provider from the picker. The access informations and charging structure will be displayed.\nAdd a new provider\nTo add a new provider choose 'New' from the action picker.\n\nEnter the description for that provider and tap on 'Save'.\nAfterwards you can enter the values belonging to it by choosing 'Modify' from the action picker.\nModify an existing provider\n\nFor Access please enter the access number of the provider. Maybe the provider will have a Pin (Personal Identifier Number). Depending on the provider you choose the sequence for dialing.\nSometimes a provider will have a different handling of the area code. Enter for Prefix nat. what string should be before the area code. For example in Germany every area codes will start with a zero. Analogous enter on Prefix int. the string before the country code for international calls.\nNow you can enter the charging structure of the provider. For doing so you define so-called ranges. A range will define the costs for a calling duration (usual one minute) in a charging zone on a certain day at a certain time.\nTap on 'New Range'. This will create a range from Monday-Sunday for the standard zone from 0.00 to 24.00. Tap in the table row on the days to choose the days (sorry, pictures only from German Newton OS).\n\nYou can change the zone by tapping on it in the table row. Analogous you can tap on the time and the costs to change them.\nIf you wish to remove a range, tap on the days in the table row and remove the checkmarks from all the days. The table row will be removed on close.\nYou can \"switch off\" a provider temporarily by removing the checkmark on 'Activated'.\nRemove an existing provider\nSelect the desired provider and choose 'Remove' from the action picker.\nDeactivate the providers for a workplace\nSometimes you wish to deactivate all providers for a workplace, i.e. for a workplace with a mobile phone. To do this, please open the Owner Info in the Extras Drawer. Select the desired workplace. The 'Info' button contains a command 'Phone Providers'. Choose that command.\n\nNow you can deactivate the providers.\nDialing a phone number\nStart dialing as usual. Therefore you can use the calling functions of the Newton as faxing or connecting to an internet provider using the telephone. You will see a phone slip like this (sorry, pictures only from German Newton OS).\n\nYou can see that the appropriate provider is set already (access number 09876). Selecting the provider is based on the actual time and the charging zone for that call. If there is no zone information available for the call then the default zone will be used.\nTo change the zone or to select a provider manually you can open the call options slip by tapping on the little telephone icon.\n\nAs usual you can choose the dialing suffix or the credit card. If you have no credit card selected then the data for the providers will be used.\nAt the bottom of the slip you can see the provider name and the costs.\nTo change the displayed zone simply tap on it and choose the right one from the list. Possibly the provider will change if another one will offer the same connection for better conditions. Of course your Newton will remember the zone informations so the right zone is selected if you make the same connection again.\nYou can of course disable the automatic selection of providers by tapping on \"Provider\" and choosing a provider byself. To disable all providers select \"None\" from the list. To re-activate the automatic selection choose \"Optimal\".\nIf you have select a provider manually or \"None\" you will see a flashing M right of the provider picker.\n\nCopyright © 1998 Softwarebüro Müller\nLast modified: 24. Sep 98\nwebmaster@sbm.nu",
+   "chars": 4152
+  },
+  {
+   "file": "services.zip/docu/services.htm",
+   "kind": "html",
+   "text": "SBM Services\n\t•\tOverview\n\t•\tInstallation\n\t•\tOperation\n\t•\tTroubleshooting\n\t•\tRegister\n \nOverview\nWith this addition to the configuration in the settings you can modify the email systems, credit card types, pager types and phone types. You can remove existing entries, add new entries and define a entry as default value.\nIn addition Services will modify the way of generating phone numbers in tree points:\n\t1\tYou can specify the character(s) to insert between phone number and extension.\n\t2\tFor the usage of phone credit card you will have extensive settings.\n\t3\tYou can define several telephone providers. The one which is the cheapest at the moment will be selected automatically for dialing.\n \nInstallation\nPlease make a backup first. It's always a good idea to backup your device before you install a new program. Even if we have tested all of our programs very intense, because of the variety of existing programs and system configurations no one can guarantee that no problem will occur.\nTranfer the Services.pkg file to your Newton OS device by using an appropriate package installation program, like NBU, NCU or the Newton Package Installer.\nAfter installing you will find SBM Services in the extras folder \"Settings\" under \"Prefs.\". Possibly you have filed 'Prefs.' in another folder.\n \nOperation\nPlease select the desired service from the preferences roll. \n\t•\tEmail Systems\n\t•\tCredit Card Types\n\t•\tPager Types\n\t•\tPhone Types\n\t•\tPhone Numbers\n\t•\tCharge Zones\n\t•\tTelephone Providers\n \nTroubleshooting\n\t•\tPlease not that the preferences roll is scrollable by using the Up/Down arrows on your Newton device. Since some of the services are at the bottom of the list, you have to hit the down arrow first to reach them.\n\t•\tIf your Names contains phone numbers of the 'International toll free' style, please make sure that you are using this form: Prefix international of the country where the toll free number is + 0800 + the phone number byself. This will give Services the chance to ommit all the phone provider stuff, because it is unnecessary and sometimes even wrong, for these cases.\nIn Germany this would be 0 for the Prefix international outgoing from Germany plus 0800 xxxxx, so it would result in 00800 xxxxx.\nWe don't know if the USA will have 'International toll free numbers'. If it is, then the format should be 0110800 xxxxx, where 011 stands for the Prefix international outgoing from the USA and 0800 xxxxx is the toll free phone number byself.\n \nRegister\nBefore you have registered Services the program will allow only 2 telephone providers and 2 charge zones.\nIf you wish to test the program only, simply dismiss the registration screen by tapping the close box.\n\nEnter your Registration Number and tap on \"Register\". The Registration Number will contain numbers only. You can double tap the input line to display the numeric keyboard.\nTo get a registration number you have to pay the registration fee of $15. You can do this online via\nhttp://order.kagi.com/?4VT\nor using Newton Register by tapping on the \"Use Kagi\" button. As note please enter the name as given in the Owner Info settings or the Serial Number as shown in the registration slip (not the one from the back of your Newton). We will send you your Registration Number per email within the next few days.\nIf both methods are not acceptable for you, please read on http://www.kagi.com about the other possibilities. Please note that registering online or using Newton Register will accelerate the reception of your Registration Number.\n \n\nCopyright © 1998 Softwarebüro Müller\nLast modified: 26. Sep 98\nwebmaster@sbm.nu",
+   "chars": 3604
+  },
+  {
+   "file": "services.zip/docu/zonen.htm",
+   "kind": "html",
+   "text": "Charge Zones\n\nUsually providers will charge depending on distance and network. This you can define here.\n\t•\tCheck existing charge zones\n\t•\tAdd a new charge zone\n\t•\tRemove an existing charge zone\n\t•\tDefine a charge zone as the default\n \nCheck existing charge zones\nSelect the desired charge zone from the picker. The shortcut for it will be displayed right under it.\nAdd a new charge zone\nTo add a new charge zone choose 'New' from the action picker.\n\nEnter the desired description for the charge zone and define the shortcut for it. Tap on 'Save' to store the informations.\nRemove an existing charge zone\nTo remove a charge zone choose \"Delete\" from the action picker.\nDefine a charge zone as the default\nYou can define one charge zone as the default. This one will be used as default when editing the providers.\n\nCopyright © 1998 Softwarebüro Müller\nLast modified: 24. Sep 98\nwebmaster@sbm.nu",
+   "chars": 893
+  },
+  {
+   "file": "SoupTransport.zip/docu/souptran.htm",
+   "kind": "html",
+   "text": "Soup Transport\n\t•\tOverview\n\t•\tInstallation\n\t•\tOperation\n\t•\tTroubleshooting\n\t•\tRegister\n \nOverview\nWith the Soup Transport application you can send soups, the Newton equivalent to files, using email or beam. If you have other transports installed, possibly you can make use of them too.\n \nInstallation\nPlease make a backup first. It's always a good idea to backup your device before you install a new program. Even if we have tested all of our programs very intense, because of the variety of existing programs and system configurations no one can guarantee that no problem will occur.\nTransfer the SoupTransport.pkg file to your Newton OS device by using an appropriate package installation program, like NBU, NCU or the Newton Package Installer.\n \nOperation\nStart the Soup Transport application by tapping its icon in the extras drawer.\n\nSelect the desired soup first. Below the table the number of entries (records) and there size will be displayed.\nTo send the soup, please choose the appropriate action from the action picker.\nOn the receiver site the data resides in the InBox until you choose to put it away by tapping the Put Away button. Because it is possible that the soup and/or some entries already exists you can choose what to do in such cases.\n\nFirstly you have to select the store where the soup should be stored. You do this by tapping the desired store in the list.\nSecondly you must decide what is to do if the soup already exists. You can choose to abort the whole operation, append the new data to the existing soup or replace the entire soup. The default after installing Soup Transport is 'Abort'. Soup Transport will remember you last setting over the time.\nAt last you have to decide what to do with an entry which have an ID that already exists in the destination soup. You can leave out the entry, assign a new ID to that entry or you can replace the existing entry with the new one. The default after installing Soup Transport is 'Leave out'. Soup Transport will remember you last setting over the time for that too.\n \nTroubleshooting\nTransports other than email and beam may or may not work. Its up to you to test this.\nDepending on your email program it is possible that you will see a textual statistic of the soup or not. We have provided this information always but not all email clients can display them.\n \nRegister\nBefore you have registered Soup Transport the program will run for 7 days only.\nIf you start Soup Transport after installing it on your Newton OS device the registration screen appears. (If you wish to test the program only, simply dismiss the registration screen by tapping the close box.)\n\nEnter your Registration Number and tap on \"Register\". The Registration Number will contain numbers only. You can double tap the input line to display the numeric keyboard.\nTo get a registration number you have to pay the registration fee of $15. You can do this online via\nhttp://order.kagi.com/?4VT\nor using Newton Register by tapping on the \"Use Kagi\" button. As note please enter the name as given in the Owner Info settings or the Serial Number as shown in the registration slip (not the one from the back of your Newton). We will send you your Registration Number per email within the next few days.\nIf both methods are not acceptable for you, please read on http://www.kagi.com about the other possibilities. Please note that registering online or using Newton Register will accelerate the reception of your Registration Number.\n \n\nCopyright © 1998 Softwarebüro Müller\nLast modified: 24. Sep 98\nwebmaster@sbm.nu",
+   "chars": 3559
+  },
+  {
+   "file": "tasks.zip/docu/tasks.htm",
+   "kind": "html",
+   "text": "Tasks\n\t•\tOverview\n\t•\tInstallation\n\t•\tOperation\n\t◦\tSettings\n\t•\tTroubleshooting\n\t◦\tHow to set a free position\n\t◦\tA program will not show up in the list\n \nOverview\nAfter installing this little extension, you can popup a list of running applications by tapping a special area near by the Names button.\n \nInstallation\nPlease make a backup first. It's always a good idea to backup your device before you install a new program. Even if we have tested all of our programs very intense, because of the variety of existing programs and system configurations no one can guarantee that no problem will occur.\nTransfer the Tasks.pkg file to your Newton OS device by using an appropriate package installation program, like NBU, NCU or the Newton Package Installer.\n \nOperation\nPopup the list of the running applications by tapping the marked area near by the Names button.\n\nIn landscape mode the position to tap is still the same.\nSimply select the desired application from the displayed list by tapping its name.\nSettings\nYou can suppress the icons and change the location of the Tasklist-Button by tapping Tasklist Settings:\n\nHere you can use the checkbox to decide whether the symbols will be displayed or not.\nTo change the location of the Tasks-Button you can either select one of the corners of the screen or fix the button on the Button Bar as shown in the picture at the top. As a alternative or you can decide to position the Tasks-Button free on the screen.\nNote: You set the location for each orientation separately!\n \nTroubleshooting\nHow to set a free position:\n\t1\tRotate the screen in the desired orientation (Extras-Rotate).\n\t2\tTap the Tasks-Button.\n\t3\tSelect \"Tasklist Setting\" from the popup.\n\t4\tSelect \"Free Position\" for the approriate orientation.\n\t5\tDrag the Tasklist-Button to the desired location.\n\t6\tClose the \"Tasklist Settings\".\nNote: You only can drag the Tasklist-Button if the \"Tasklist Settings\" is open!\nA program will not show up in the list\nSometimes a program is not included in the list, even if it runs. Please contact des developer of that program in such a case and ask for activating the 'Application Flag' for that application. Normally this is easy to do for the programmer.\n \n\nCopyright © 1998 Softwarebüro Müller\nLast modified: 24. Sep 98\nwebmaster@sbm.nu",
+   "chars": 2283
+  },
+  {
+   "file": "telpatch.zip/docu/telpatch.htm",
+   "kind": "html",
+   "text": "TelPatch\n\t•\tOverview\n\t•\tInstallation\n\t•\tOperation\n\t•\tTroubleshooting\n \nOverview\nTelPatch will suppress the annoying formatting of the phone numbers in the names application on newer Newton models like the MP 2100.\n \nInstallation\nPlease make a backup first. It's always a good idea to backup your device before you install a new program. Even if we have tested all of our programs very intense, because of the variety of existing programs and system configurations no one can guarantee that no problem will occur.\nTranfer the TelPatch.pkg file to your Newton OS device by using an appropriate package installation program, like NBU, NCU or the Newton Package Installer.\n \nOperation\nTelPatch will not have any user interface. It simply patches the Newton OS.\nDifferently from the MP120/130 the MessagePad 2100 will format the phone numbers you enter in \"Names\". The phone number 123456 with area code 0371 will be shown as 03 71 12 34 56. If this would affect displaying only, you could say it's an optical problem only, but the number will be stored in that format. Try to a \"Find\" for 123456 if the phone number is stored as 12 34 56! And to make the chaos perfect, if you bring your data from a MP120/130 on a MP2100 the numbers has not been formatted newly, so there are two different formattings.\nBecause of that and since many users has their own formatting scheme anyway, it would be desirable to turn off this high-handed formatting. That's what \"TelPatch\" is for. All phone numbers entered or edited in \"Names\" after installing this program will been stored as they are.\n \nTroubleshooting\nIf you wish to have the original formatting, simply remove TelPatch - no reset is needed.\nTelPatch will not affect any phone numbers entered before installing TelPatch. This means that a formatted number will stay formatted until you correct it byself. The same thing is for removing TelPatch. The numbers you've entered while TelPatch was installed wouldn't be reformatted automatically, you have to do this manually.\n \n\nCopyright © 1998 Softwarebüro Müller\nLast modified: 24. Sep 98\nwebmaster@sbm.nu",
+   "chars": 2097
+  },
+  {
+   "file": "utils.zip/docu/backup.htm",
+   "kind": "html",
+   "text": "This part of SBM Utilities is somewhat comparable to Newtons build-in \"Backup to Memory Card\" and yet not. Differently from the build-in one you can make several independent backups to the same memory card. And of course you can restore parts of one backup or a whole backup, even if it is a backup you've made long time ago.\nAlso differently from the build-in backup-tool you can backup your memory card to the internal store. In a Newton device with more than one card you also can backup one card to another.\nAs you select the desired source with the approriated picker, you will see soups and packages on this store in the two scrollable lists. You can select and deselect an item by tapping the small dotted box left from its name. All items with checkmarks are included in the backup.\nIf you want to include all soups or packages, select \"All Soups\" or \"All Packages\" from the action button.\n\nIf you don't want to include any soup or any package, just select the approriate from the action button.\nAs you start this part of SBM Utilities, the internal store is selected as the source and the first not write-protected card is the destination. If there is no memory card to write on, the internal store is also the destination. If this defaults are not what you want, simple select another source and/or destination by tapping the approriate pickers.\nYou start the backup by selecting \"Backup\" from the action button.\nNOTE: Removing unneeded backups is explained in \"Restore\".\nConfig.\nSelect Config. from the info button.\n\nRetain one Backup per Store only\nIf there is already a backup on the destinations store, this one will be deleted before the execution of the new back is started.\nAutom. Backup of internal Store\nAfter checking this the display will change.\n\nNow you can decide to backup the soups and/or the packages and if the Newton OS device should switch off after backup.\nIn addition you must select the destination of the backup.\nTapping on Time Planner shows the following floater. (Some text here is in German. Sorry for that, but we have only German MessagePad's)\n\nSelect the desired time and the belonging days and tap on Add.\n\nOf course you can have several different combinations of times and days.\nAt the desired time your Newton OS device will switch on byself, backup the data and switch off if need be.\n\nCopyright © 1998 Softwarebüro Müller\nLast modified: 24. Sep 98\nwebmaster@sbm.nu",
+   "chars": 2410
+  },
+  {
+   "file": "utils.zip/docu/battery.htm",
+   "kind": "html",
+   "text": "With the picker on top of the screen you can select the battery. By definition the main battery always is number 0. The backup battery - if there is one - has the number 1.\nFor some categories the value is \"Unknown\". By definition this meens, the battery manager in the Newton device dosn't provide this information. Although a categorie shows a value one time, it's possible in the next moment it shows \"Unknown\". The author was be able to observe this on a MP 130 in the categorie AC Power applied. This behavior is not a bug in SBM Utilities, it's by design of the Newton system.\n \n\nCopyright © 1998 Softwarebüro Müller\nLast modified: 24. Sep 98\nwebmaster@sbm.nu",
+   "chars": 665
+  },
+  {
+   "file": "utils.zip/docu/cleaner.htm",
+   "kind": "html",
+   "text": "Many programs saves preferences (settings) in your Newton device. Some programs saves data in soups too. Each newton book will store a \"bookmark\" as preference. Sometimes after deleting a program the preferences and/or soups will remain in the Newton device. Occasionally this is only carelessness of the programmer, in some cases it is indispensable.\nExamples for cases the preferences/soup will remain on your Newton device after removing the program:\n\t•\tThe programmer has failed to delete the preferences/soups.\n\t•\tThe program is for Newton 1.x systems.\n\t•\tYou have not removed the program from the extras drawer, but erased the complete storage card.\nThere are circumstances also the SBM Utilities will report preferences and soups as unnecessary by mistake. Examples:\n\t•\tThe programmer has not used the usual combination of program symbol plus develeoper signature.\n\t•\tThe program that belongs to the preferences/soups is filed on a storage card you have not inserted at the moment.\n\t•\tThe programmer has not removed the preferences/soup intentional, so they can be used if the program will be installed once again.\nTo avoid the annoying repeatedly listing of such preferences and soups - and to avoid the deleting by mistake - you can include these preferences and soups in a list of exceptions.\nSymbols\nSymbol\nKind\nAddition\n xxx (yyy)\nNewton-Book\nxxx: name, yyy: ISBN of the book\n xxx\nPreference\nxxx: internal name of the program\n xxx\nSoup\nxxx: name of the soup\n xxx  yyy\nIndex of a soup\nxxx: name of the soup, yyy: path of the index\n xxx  yyy\nSlot in Entry of a soup\nxxx: name of the soup, yyy: name of the slot\nDelete\nMark the preferences and soups you wish to delete with a checkmark by tapping on the appropriate line. Delete the selected items by selecting \"Delete\" from the action picker.\nList of Exceptions\nMark the desired items with a checkmark by tapping. Now select \"Add to Exceptions\" from the action picker. The selected items will be included in the list of exceptions. To edit this list at any time select \"Config.\" from the info button.\n\nHere you see the list of exceptions after including three items. To remove an entry mark it by tapping the list and tap on \"Remove\" afterwards.\n\nCopyright © 1998 Softwarebüro Müller\nLast modified: 24. Sep 98\nwebmaster@sbm.nu",
+   "chars": 2286
+  },
+  {
+   "file": "utils.zip/docu/config.htm",
+   "kind": "html",
+   "text": "Settings\n\nAsk before delete\nThere are different places, where something will be deleted. You can choose to be asked for the deletion or not.\nShow slots with values (slower)\nIn the frame editor you can display the slots with the appropriate values or not. Please note that - especially on the older Newton OS device - this can slow down the work significantly.\nWidth max. / Height max.\nYou can define the maximum width and height for the main screen of the SBM Utilities. There is a minimum of 240 x 320. Because this is the display size of a MP120/130 also, setting other values has no effect on this devices.\nRepetition delay / Repetition rate\nFor the navigator buttons in the module Soups - Entries you can configure a repetition. Note that the repetition rate is limited by the speed of you Newton device.\nAbout\n\nYou will see a window with information about the program and the copyright note.\n \n\nCopyright © 1998 Softwarebüro Müller\nLast modified: 24. Sep 98\nwebmaster@sbm.nu",
+   "chars": 979
+  },
+  {
+   "file": "utils.zip/docu/device.htm",
+   "kind": "html",
+   "text": "The IDs are abstract numbers; the author isn't be able to provide you with tables of manufacturer- or machine-IDs . The ROM Stage is a decimal integer indicating the language (English, French, German) and the stage of the ROM (alpha, beta or final). The rest explains by itself.\n \n\nCopyright © 1998 Softwarebüro Müller\nLast modified: 24. Sep 98\nwebmaster@sbm.nu",
+   "chars": 361
+  },
+  {
+   "file": "utils.zip/docu/doctor.htm",
+   "kind": "html",
+   "text": "With the modul \"Doctor\" you can check soups and packages, correct errors and print an error report.\n\nSometimes programs won't start because of defective soup entries or invalid data in soup entries. Even if frequently only the appropriate program can detect these error, there are cases where the \"Doctor\" can repair the soups.\nSelect the soups from the list. As usual you can select all or nothing with the action picker. Now start with \"Check Integrity\" from the action picker.\nThe following will be checked:\n\t•\tValues in the slots of the entries\n\t•\tAliases to soups\n\t•\tPackages (if selected)\nOf course you can define what should be done in the case of an error. Select \"Config.\" from the information button.\n\nYou define a standard action for the several errors. Further you can wish to be asked in the case of an error or not.\nFor invalid value\nThe value in a slot will be checked for validity. If you have selected \"Correct the value\" and the slot can't be set to a valid value, see \"No default value for slot\".\nCan't find soup alias\nSome soups contain data from other soups. For example for a meeting point an alias to names will be stored in the calendar. This will avoid wasting memory and in the case of changing the address the meeting point will change also.\nIf the address can't be found in the names, the soup alias will become invalid. There are some cases for this. The most frequently are:\n\t•\tThe address is deleted.\n\t•\tThe storage card with that address isn't inserted at the moment.\nSince a invalid soup alias has no effect - except of wasting some memory - this error will be ignored by default.\nNo default value for slot\nIf there is no default value for an invalid slot, you have several choices.\n\t•\tThe value of the slot can be set to \"Nothing\" - NIL for programmers. Depending on the program the error disappears or there will be a different error number.\n\t•\tThe slot can be removed byself. Also depending on the program the error disappears or there will be a different error number.\n\t•\tIn the worst case you can remove the whole entry from the soup. Mostly the program will run without an error after this.\nInvalid package or virus\nTill now there is no known virus for the Newton OS. But its possible to construct a virus in theory. If such an error will be reported, you should delete the package. Normally after reinstalling the package all will work ok.\nPrint an error report\nAfter checking the integrity you can print an error report (if you have \"Print.pkg\" installed). Choose \"Print report\" from the action picker. You can only print a report if there was at least one error.\n \n\nCopyright © 1998 Softwarebüro Müller\nLast modified: 24. Sep 98\nwebmaster@sbm.nu",
+   "chars": 2687
+  },
+  {
+   "file": "utils.zip/docu/emerg.htm",
+   "kind": "html",
+   "text": "How you can make a backup of your data, if the display of the Newton device is broken? You can't use any program that requires user interaction, because you can't see the display, perhaps the pen input is defective also.\nSometimes after installing a program your Newton device wouldn't operate proper no more and you can't even open the extras drawer to remove this program.\nSimply load the SBM Utilities package and the Emergency package on a storage card with enough capacity to backup the entire internal store. Of course you should do that BEFORE you are in trouble or you must ask a friend with a Newton device to load the packages on the card at the moment you running in trouble.\nThen insert this card in your Newton device. The backup will start after aprox. 20 seconds automatically. You will hear \"Backup completed\" when all the data are backuped. Now you can remove the storage card and restore the data to a new or repaired Newton device.\nPlease note:\n\t1\tYou must load the Emergency package on a storage card. If you try to load it on the internal store, you will see an appropriate message.\n\t2\tYou must have loaded the SBM Utilities on the same storage card or on the internal store.\n\t3\tEverytime you insert the storage card that contains the Emergency package or if you reboot your Newton device with this card inserted or if you file the Emergency package on a storage card, you will see a floater like this:\n\t4\tYou can abort the operation by tapping \"Stop\", but if your Newton device is protected with a password, you can't see the floater until you have entered the password! So don't leave the card inserted!\n\t5\tIf there is already a backup on the card, a new backup will be added. This means repeatedly insertion fills up the card quickly!\n\t6\tIn the case your Newton device will not operate proper no more because of a data problem you can tap on \"Start Utilities\" to run the SBM Utilities and try to get you Newton to shape up.\nThe result of the backup is the same as made a normal backup with the SBM Utilities, so you can restore the data with the SBM Utilities.\nYou can change the delay between card insert or reboot your Newton device and the automatic start of the emergency backup. To do this, simply tap the icon of the Emergency package. By default you can find it in the extras folder 'Extensions'.\n\n\nCopyright © 1998 Softwarebüro Müller\nLast modified: 24. Sep 98\nwebmaster@sbm.nu",
+   "chars": 2409
+  },
+  {
+   "file": "utils.zip/docu/entries.htm",
+   "kind": "html",
+   "text": "On top of the screen you will see the name and the size of the soup. Right under this there will be the frame editor (see chapter \"Stores\").\nThe rest of the screen show the size occupied by the entry, a slider for quickly jumping to another entry, the Modify Button and the \"Navigator\" - comparable to a CD-Player.\nAs usual the diamond-shaped knob of the slider is draggable. If you drag the knob, the display \"x of y\" with be updated instantly. The rest of the data wouldn't be updated till you lift the pen.\nThe meaning of the \"Navigator\"-buttons from the left to the right: first, previous, next and last entry in the soup.\nAction Button\n\nAdd Entry\nCreates a new entry only containing the slots _modTime and _uniqueID and jumps to this entry. Youp can modify the new entry by the \"Frame-Editor\"-commands Add Slot, Remove and Edit (These in the lower part of the modify-picker).\nRemove\nRemoves the current entry from the soup.\nCopy/Move\nYou can copy or move the current entry into another soup also.\n\nSelect the desired store and the destination soup. You can determine to retain the _uniqueID also. In the Newton system every entry of a soup will have a unique number. This is the _uniqueID. Now you tap on \"Move\" or \"Copy\". Moving copies the entry in the destination soup first. If there is no error, the entry will be removed from the source soup.\nRemove All\nRemoves all entries from the soup. If you have made a search before, the entries of the result will be deleted only.\nCopy/Move all\nCopies/moves all entries from one soup into another one. Handling is equivalent to copy/move one entry. If you have made a search before, the entries of the result will be copied/moved only.\nDuplicate\nDuplicates the current entry. Note that the slots _uniqueID and _modTime will not be duplicated. They exists in the new entry, but will have new values! This is because every entry must have an unique identification - the _uniqueID slot - and the slot _modTime always contains the time of the last modification.\nSearch\nFill in the search-floater with the desired slot value and tap \"Search\". As usual in Newton 2.x, the last items can be recalled by tapping the picker label. To select all entries simply specify no search value and tap \"Search\".\nAdd Slot\nRemove\nEdit\nSearch\nSee chapter \"Stores\"\n \n\nCopyright © 1998 Softwarebüro Müller\nLast modified: 24. Sep 98\nwebmaster@sbm.nu",
+   "chars": 2374
+  },
+  {
+   "file": "utils.zip/docu/heap.htm",
+   "kind": "html",
+   "text": "With this floater, wich will stay open even if you close SBM Utilities, you can watch the heap utilisation.\nThe upper number shows the amount of free heap in byte.\nThe other number can be used for determining the amount of heap the creation of an object will occupy. To do this, tap the \"R\" button (Reset) and the number will set to 0 (there is a little deviation possible). Now execute the desired operation (open an application, a view, create an object, ...) an watch the difference. The number will report the bytes occupied by the operation. If the number is less then zero, the operation has freed some heap.\n \n\nCopyright © 1998 Softwarebüro Müller\nLast modified: 24. Sep 98\nwebmaster@sbm.nu",
+   "chars": 697
+  },
+  {
+   "file": "utils.zip/docu/indexes.htm",
+   "kind": "html",
+   "text": "The first list contains the existing indexes for the soup. The size of the selected index will be displayed right under the list.\nAdditional you will see informations about the kind of index. Currently there can be three kinds of indexes: Single-slot, Multi-slot and Tags. For Single-slot and Tags Indexes the value \"Structure\" will be \"slot\", for Multi-slot it is \"multiSlot\". A Multi-slot index can contain index key values from different slots. Because of this, there will be a list at the bottom of the screen. In the most cases this list will containt one line only (Multi-slot indexes are rare). A line consists of the slot from wich to extract the index key, the type of the key, the order and the kind of sort table.\nAction Button\n\nRemove Index\nRemoves the selected index. Note that you cannot remove the _uniqueID-index, because of its importance for the Newton system.\nCreate Index\n\nFor a Single-slot index just specify the path for the index slot, choose the type (Integer, String, etc.), the order (ascending or descending) and the sort table. Then tap \"Save\" and the new index will be created.\nIf you would create a Tags index, tap of the picker showing \"Single Slot\" and choose \"Tags\". Fill in the path and tap \"Save\" to create the new index.\nIf you choose \"Multiple Slots\" from the picker, you can enter specifications for four index slots. SBM Utilities currently supports only four slot, even if the Newton 2.x system supports more. This shouldn't be a problem, because of the rarity of Multi-slot indexes with more slots.\n\nNote: For a Multi-slot index you can't specify a sort table.\n \n\nCopyright © 1998 Softwarebüro Müller\nLast modified: 24. Sep 98\nwebmaster@sbm.nu",
+   "chars": 1684
+  },
+  {
+   "file": "utils.zip/docu/programs.htm",
+   "kind": "html",
+   "text": "Package Informations\nFiling Button\nAction Button\nTool Button\nOn top of the screen you see a list of available stores. Here we have two stores: the internal one and a write protected card. As there can be more than one PC-Card slot, for every store will be an explanation. In our case the card is in slot 0 and is a Flash-Card named \"Karte\". You select the desired store simply by tapping in the list. Of course the list will be scrollable, if necessary.\nRight under the list of store will be located the list with programs installed on the selected store. This list will be scrollable if necessary too.\nUnder the list of programs there will be shown some details for the selected program. Strictly speaking these values are related to the package that contains the program.\nPkg. Size\nThe size of the package before compression\nCompr.\nIf the packages is a compressed one, you see the size after compression\nProtected\nShows the value of the \"protected flag\" in the package. This flag provides the ability of copy protection, but only if the appropriate software will respect it.\nVersion\nThe version number, the developer has set.\nCreated\nThe date of creation of the package\nLoaded\nThe date of loading the package in the Newton device\nCopyright\nThe copyright text the developer has set.\nIcon\nThe icon for the program in the extras drawer.\nFolder\nThe folder where the program is filed. You can change the folder by using the filing button.\nThe Filing button\nAfter tapping on this button you will see the filing slip.\n\nYou use this slip as described in your Newton Handbook. Note that - other than the extras drawer - SBM Utilities will try to move copy protected packages on another store if you wish that.\nThe Action Button\nAfter tapping on this button you will see a popup like this.\n\nRun\nStarts the program as you tap in Extras on its icon.\nModify name\n\nEnter the desired new name for the program in the extras drawer an tap \"Save\". If you don't wish to change the name, tap on the close box.\nCreate Alias\nYou will see a similar floater for entering the name of the alias. An alias is comparable to an alias in the MacOS or to a link under Windows. It makes an additional icon in the extras drawer. You can file this alias in a different folder and you can move the alias to a different store too.\nNote that - like in MacOS and Windows - the alias will not be deleted with the deletion of the original.\nChange Icon\nYou will see a list of icons you have created with \"Icon Editor\". Select one and tap of \"Save\" to change the icon. You can simply restore the original icon by tapping on \"Original-Icon\".\nNote that you can change the icons of the build-in applications also.\nLock (System 2.1 and higher)\nDragging the icon of the program in the extras drawer or into the button bar and back will be locked. In a window of the extras drawer locked icons are shown as the first, beginning top-left. In the button bar the locked icons are located at the left or at the top, depending on the orientation.\nEntsperren (System 2.1 and higher)\nCancels the lock described above.\nNOTE: Unlocking of \"Extras\" will be dangerous, since you can drag the Extras-icon from the button bar now. You can't open the extras without an additional program - like the SBM Utilities - no more!\nUn-freeze\nThis will taking back the freezing of the program if possible.\nFreeze\nThis will freeze the selected program if possible. A froozen program is marked by a snowflake icon. The advantage of freezing aprogram is that these program will not occupy heap. You can have froozen programs nearly without limit on your Newton device, but only a limited number of programs in normal state.\nDelete\nThe selected program or alias will be deleted if possible.\nTool Button\n\nYou can select another modul directly from the tool button. You must not close the actual modul first and then select another modul from the main screen.\n\nCopyright © 1998 Softwarebüro Müller\nLast modified: 24. Sep 98\nwebmaster@sbm.nu",
+   "chars": 3965
+  },
+  {
+   "file": "utils.zip/docu/recent.htm",
+   "kind": "html",
+   "text": "The Newton OS is able to save recently used items, i. E. for Callers, Email adresses or, as pictured, for Cities. In addition to the Newton OS the SBM Utilities can change the order of the entries and can remove one or all entries.\nTo remove all entries of a group select the group by tapping \"Items\" and choose \"Remove All\" from the action picker.\nTo move or remove a single entry select this entry in the list and choose the appropriate function from the action picker.\n\n\nCopyright © 1998 Softwarebüro Müller\nLast modified: 24. Sep 98\nwebmaster@sbm.nu",
+   "chars": 553
+  },
+  {
+   "file": "utils.zip/docu/register.htm",
+   "kind": "html",
+   "text": "Register\nBefore you have registered SBM Utilities the program will run for 30 days only. In addition some functions - like restore - are disabled.\nIf you start SBM Utilities after installing it on your Newton OS device the registration screen appears. (If you wish to test the program only, simply dismiss the registration screen by tapping the close box.)\n\nEnter your Registration Number and tap on \"Register\". The Registration Number will contain numbers only. You can double tap the input line to display the numeric keyboard.\nTo get a registration number you have to pay the registration fee of $39. You can do this online via\nhttp://order.kagi.com/?4VT\nor using Newton Register by tapping on the \"Use Kagi\" button. As note please enter the name as given in the Owner Info settings or the Serial Number as shown in the registration slip (not the one from the back of your Newton). We will send you your Registration Number per email within the next few days.\nIf both methods are not acceptable for you, please read on http://www.kagi.com about the other possibilities. Please note that registering online or using Newton Register will accelerate the reception of your Registration Number.\n\nCopyright © 1998 Softwarebüro Müller\nLast modified: 24. Sep 98\nwebmaster@sbm.nu",
+   "chars": 1273
+  },
+  {
+   "file": "utils.zip/docu/registry.htm",
+   "kind": "html",
+   "text": "This part of SBM Utilities is useful for developers only. You have direct access to the different registries like Soup Change or Sound. Here are all the registries you can display and at most modify.\n\nAn explanation of the usage of this part of the program is unnecessary, because of every experienced programmer will know what's to do. Anyone else should on no account use the action button.\n \n\nCopyright © 1998 Softwarebüro Müller\nLast modified: 24. Sep 98\nwebmaster@sbm.nu",
+   "chars": 475
+  },
+  {
+   "file": "utils.zip/docu/restore.htm",
+   "kind": "html",
+   "text": "This part of SBM Utilities is for restoring the data of a previously made backup.\nThe default source-store is the first card with a backup on it. If there is no such card, the internal store will be checked for a backup and selected if there is one. If there is no backup anywhere, SBM Utilities will give you a message. Right under the \"Source\"-picker you will see the picker for selecting one of the backup sets the selected source store contains. The last backup set on a source store will be used as the default.\nThe destination store is automatically set to the source of the selected backup set, but you can change that of course.\nThere are two lists, one with the soups and one with the packages the backup contains. You can select and deselect an item by tapping the small dotted box left from its name. All items with checkmarks will be restored.\nIf you want to include all soups or packages, select \" AllSoups\" or \"All Packages\" from the action button.\n\nIf you don't want to include any soup or any package, just select \"No Soups\" or \"No Packages\" and all the checkmarks disapears.\nYou start the restore by selecting \"Restore\".\nSince SBM Utilities will not automatically overwrite an existing backup, you should remove old backup sets if you need the occupied storage space.\nNOTE: After completing the restore, your Newton device will restart!\n \n\nCopyright © 1998 Softwarebüro Müller\nLast modified: 24. Sep 98\nwebmaster@sbm.nu",
+   "chars": 1436
+  },
+  {
+   "file": "utils.zip/docu/soups.htm",
+   "kind": "html",
+   "text": "On top of the screen you see a list of available stores. Here we have two stores: the internal one and a write protected card. As there can be more than one PC-Card slot, for every store you will got an explanation. In our case the card is in slot 0 and is a Flash-Card named \"Karte\". You select the desired store simply by tapping in the list. Of course the list will be scrollable, if necessary.\nRight under the list of stores you see the list of soups on the selected store. Select a soup by tapping its name. This will show you the number of entries, the size of the soup (including the space for indexes), the number of indexes and the space occupied by them and the soup signature.\nThe Additional Informations contains the frame returned by Soup:GetAllInfo. See chapter \"Stores\" for an explanation of use.\nAction Button\n\nRename Soup\nBrings up a floater with the \"Soup Definition Frame\".\n\nFor an old style soup (pre Newton 2.0) only the \"Soup Name\" is applicable.\nThe \"Soup Name\" is the internal name for the soup and must be unique on the Newton device. The \"Soup Name in Extras\" is the name shown in the extras folder stores. The \"Application Symbol\" is used for linking the soup with the application. The rest explains by itself.\nEdit Signature\nNOTE: Chaning the signature of a soup is very dangerous and be have negativ results for your data.\nEach soup on a Newton OS device will have a number as the signature for internal purposes.\nMove\n\nSelect the destination store an tap \"Move\".\nRemove\nRemoves the selected soup from the store.\nCopy\nBrings up the floater for modifying the \"Soup Definition Frame\". After tapping \"Save\" you can select the destination store.\nCreate\nBrings up a nearly empty \"Soup Definition Frame\". Fill it in and tap \"Save\".\nEdit Entries\nEdit Indexes\n \nAdd Info Slot\nRemove\nEdit\nSearch\nSee chapter \"Stores\".\n \n\nCopyright © 1998 Softwarebüro Müller\nLast modified: 24. Sep 98\nwebmaster@sbm.nu",
+   "chars": 1920
+  },
+  {
+   "file": "utils.zip/docu/stores.htm",
+   "kind": "html",
+   "text": "Store Information\nAction Button\nOn top of the screen you see a list of available stores. Here we have two stores: the internal one and a write protected card. As there can be more than one PC-Card slot, for every store will be an explanation. In our case the card is in slot 0 and is a Flash-Card named \"Karte\". You select the desired store simply by tapping in the list. Of course the list will be scrollable, if necessary.\nRight under the list of stores you see:\nPackages\nThe number of packages residing on the selected store. This includes inactive packages also.\nSoups\nThe number of soups on the selected store.\nSize\nThe size of the store in Byte and KByte.\nUsed\nThe used size of the store in Byte and KByte.\nUnused\nFree space on the store in Byte and KByte.\nSignature\nEach store on a Newton device will become assigned a number as a signature.\nDefault Store\nHere you can change the default store.\nAdditional Informations\nIn this area - the \"Frame Editor\" - the frame returned by Store:GetAllInfo will be displayed. This area is for display and modify too. On top you see the current position inside the frame. Tapping the little arrow will bring you one level up - just like in a file directory on a PC. With the help of the picker you can see the entire path from top to the current position in frame, and of course you can change the position directly.\nThe list in the middle contains the slots in the current level of the frame. Tapping one shows its type and value at the bottom. If the slot contains an array or a frame, you can go deeper in this structure by double-tapping on the slotname or tapping on the little down arrow.\n\nThis will bring you down in the frame or array hierarchie.\n\nFor all non-structural slot (integers, strings, ...) double-tapping opens the edit floater.\n\nSimply write the new desired value and tap \"Save\". Don't forget the double quotations marks for strings. A symbol must be preceded by a single quote. An integer must contain digits only. A real is a real if it contains a decimal point (yes, on a german Newton you must use a point too, not a comma!). Booleans can be true or nil.\nIf you will add a frame, simply type {} an tap \"Save\". Accordingly type [] for an array.\nAction Button\n\nOverview\nAfter choosing one of the transports from the Action picker, the routing slip for the transport is displayed. You can choose \"List of Soups\" or \"List of Programs\" from the Format picker. Both lists are in portrait and looks best on DIN A4 paper.\nThe List of Soups contains the following:\nInternal name, user visible name, size in byte, number of indexes, number of entries, name of the application that \"ownes\" the soup.\nThe List of Packages contains:\nIcon, name, size, compressed size, protected, version, date of creation, date of loading, folder\nRename Store\n\nWrite the desired new name an close the floater.\nEdit Signature\nNOTE: Changing the signature of a store is very dangerous and can have negativ effects for your data.\n\nErase\nThis will erase the entire store. You can't erase the internal store.\nAdd Info Slot\nThis command and the following commands relates to the frame edit area.\n\nEnter the name of new new slot you will add and tap \"Save\".\nRemove\nThe selected slot will be removed.\nEdit\nThis will brings up an floater similar to the edit floater described above. As distinct from this you can modify an entire frame or array too.\n\nSearch\nBrings up a floater for entering a slot name to search for.\n \n\nCopyright © 1998 Softwarebüro Müller\nLast modified: 24. Sep 98\nwebmaster@sbm.nu",
+   "chars": 3528
+  }
+ ],
+ "images": [
+  {
+   "file": "SoupTransport.zip/docu/souptran.gif",
+   "src": "media/3a5b21a7c97a/souptran.gif"
+  },
+  {
+   "file": "SoupTransport.zip/docu/options.gif",
+   "src": "media/e573ae4ceae7/options.gif"
+  },
+  {
+   "file": "SoupTransport.zip/docu/register.gif",
+   "src": "media/4483ab2ce51c/register.gif"
+  },
+  {
+   "file": "cardeject.zip/CardEject.GIF",
+   "src": "media/9d18ac48d274/CardEject.GIF"
+  },
+  {
+   "file": "countries.zip/DOCU/cntries.gif",
+   "src": "media/7b58175befe5/cntries.gif"
+  },
+  {
+   "file": "countries.zip/DOCU/register.gif",
+   "src": "media/a8c8c94037bb/register.gif"
+  },
+  {
+   "file": "daylight.zip/docu/daylight.gif",
+   "src": "media/37c87f460b33/daylight.gif"
+  },
+  {
+   "file": "dtmf.zip/docu/register.gif",
+   "src": "media/5943a4a4d37d/register.gif"
+  },
+  {
+   "file": "dtmf.zip/docu/dtmf.gif",
+   "src": "media/4ee1b4cec069/dtmf.gif"
+  },
+  {
+   "file": "iconedit.zip/docu/iconedit.gif",
+   "src": "media/7936ba5302f9/iconedit.gif"
+  },
+  {
+   "file": "layout.zip/docu/layout.gif",
+   "src": "media/98d9c1488372/layout.gif"
+  },
+  {
+   "file": "optionen.zip/docu/optionen.gif",
+   "src": "media/ee671dff1d4b/optionen.gif"
+  },
+  {
+   "file": "ppatch.zip/docu/ppatch1.gif",
+   "src": "media/16f3434ccdcf/ppatch1.gif"
+  },
+  {
+   "file": "ppatch.zip/docu/ppatch2.gif",
+   "src": "media/c7914f526cd6/ppatch2.gif"
+  },
+  {
+   "file": "secret.zip/docu/tasten.gif",
+   "src": "media/fa070fa97473/tasten.gif"
+  },
+  {
+   "file": "secret.zip/docu/einstell.gif",
+   "src": "media/da437e778efd/einstell.gif"
+  },
+  {
+   "file": "secret.zip/docu/aktionen.gif",
+   "src": "media/d499ac29b679/aktionen.gif"
+  },
+  {
+   "file": "secret.zip/docu/register.gif",
+   "src": "media/31de083a7f81/register.gif"
+  },
+  {
+   "file": "secretna.zip/docu/TASTEN.GIF",
+   "src": "media/5206e476fd62/TASTEN.GIF"
+  },
+  {
+   "file": "secretna.zip/docu/EINSTELL.GIF",
+   "src": "media/9b2342157664/EINSTELL.GIF"
+  },
+  {
+   "file": "secretna.zip/docu/AKTIONEN.GIF",
+   "src": "media/fc22676981d3/AKTIONEN.GIF"
+  },
+  {
+   "file": "secretna.zip/docu/REGISTER.GIF",
+   "src": "media/35bfa867f5db/REGISTER.GIF"
+  },
+  {
+   "file": "services.zip/docu/provtage.gif",
+   "src": "media/358fcf875b6a/provtage.gif"
+  },
+  {
+   "file": "services.zip/docu/call.gif",
+   "src": "media/1f5501cc073f/call.gif"
+  },
+  {
+   "file": "services.zip/docu/zonenn.gif",
+   "src": "media/ba898101148c/zonenn.gif"
+  },
+  {
+   "file": "services.zip/docu/zonen.gif",
+   "src": "media/21fb65b7e5e0/zonen.gif"
+  },
+  {
+   "file": "services.zip/docu/provider.gif",
+   "src": "media/4c725b9d65d3/provider.gif"
+  },
+  {
+   "file": "services.zip/docu/kreditn.gif",
+   "src": "media/6cd8c54b28a3/kreditn.gif"
+  },
+  {
+   "file": "services.zip/docu/telefon.gif",
+   "src": "media/b8fff2c05665/telefon.gif"
+  },
+  {
+   "file": "services.zip/docu/pager.gif",
+   "src": "media/83b34bf16065/pager.gif"
+  },
+  {
+   "file": "services.zip/docu/provideb.gif",
+   "src": "media/fd04d31f4353/provideb.gif"
+  },
+  {
+   "file": "services.zip/docu/provown.gif",
+   "src": "media/20005e3fc2bd/provown.gif"
+  },
+  {
+   "file": "services.zip/docu/email.gif",
+   "src": "media/4770e6339203/email.gif"
+  },
+  {
+   "file": "services.zip/docu/emailn.gif",
+   "src": "media/74b2b2cb0891/emailn.gif"
+  },
+  {
+   "file": "services.zip/docu/providen.gif",
+   "src": "media/f7e5555c195d/providen.gif"
+  },
+  {
+   "file": "services.zip/docu/kreditt.gif",
+   "src": "media/9ae2b009131a/kreditt.gif"
+  },
+  {
+   "file": "services.zip/docu/pagern.gif",
+   "src": "media/58077c77692b/pagern.gif"
+  },
+  {
+   "file": "services.zip/docu/kredit.gif",
+   "src": "media/bcc950c23ffd/kredit.gif"
+  },
+  {
+   "file": "services.zip/docu/register.gif",
+   "src": "media/4022e44d8517/register.gif"
+  },
+  {
+   "file": "services.zip/docu/telefonn.gif",
+   "src": "media/6635286d7eae/telefonn.gif"
+  },
+  {
+   "file": "services.zip/docu/numbers.gif",
+   "src": "media/cdf8d017c99a/numbers.gif"
+  },
+  {
+   "file": "services.zip/docu/callopt.gif",
+   "src": "media/dcefd93968cf/callopt.gif"
+  },
+  {
+   "file": "tasks.zip/docu/taskset.gif",
+   "src": "media/052114b2fbd8/taskset.gif"
+  },
+  {
+   "file": "tasks.zip/docu/tasks.gif",
+   "src": "media/fb6b922c5678/tasks.gif"
+  },
+  {
+   "file": "utils.zip/docu/cl_slot.gif",
+   "src": "media/06d809889058/cl_slot.gif"
+  },
+  {
+   "file": "utils.zip/docu/backupc1.gif",
+   "src": "media/6ed611e9367d/backupc1.gif"
+  },
+  {
+   "file": "utils.zip/docu/backupc2.gif",
+   "src": "media/8c58f258f5ca/backupc2.gif"
+  },
+  {
+   "file": "utils.zip/docu/docconf.gif",
+   "src": "media/37ef6d52b1f5/docconf.gif"
+  },
+  {
+   "file": "utils.zip/docu/backupc3.gif",
+   "src": "media/2c996cd71853/backupc3.gif"
+  },
+  {
+   "file": "utils.zip/docu/recent1.gif",
+   "src": "media/c95339e1de4d/recent1.gif"
+  },
+  {
+   "file": "utils.zip/docu/storeren.gif",
+   "src": "media/03b23ece4f24/storeren.gif"
+  },
+  {
+   "file": "utils.zip/docu/toolbutt.gif",
+   "src": "media/353f18dbd1cd/toolbutt.gif"
+  },
+  {
+   "file": "utils.zip/docu/restore.gif",
+   "src": "media/2a23eb6b1ce9/restore.gif"
+  },
+  {
+   "file": "utils.zip/docu/regpick.gif",
+   "src": "media/754eebeff2ef/regpick.gif"
+  },
+  {
+   "file": "utils.zip/docu/heap.gif",
+   "src": "media/263c5be47c23/heap.gif"
+  },
+  {
+   "file": "utils.zip/docu/destinat.gif",
+   "src": "media/3b52732156cb/destinat.gif"
+  },
+  {
+   "file": "utils.zip/docu/device.gif",
+   "src": "media/adeef8ecd40f/device.gif"
+  },
+  {
+   "file": "utils.zip/docu/cleaner1.gif",
+   "src": "media/7b902695db97/cleaner1.gif"
+  },
+  {
+   "file": "utils.zip/docu/zielsoup.gif",
+   "src": "media/34067e155bb9/zielsoup.gif"
+  },
+  {
+   "file": "utils.zip/docu/indexesa.gif",
+   "src": "media/d5bc3c2ed8a9/indexesa.gif"
+  },
+  {
+   "file": "utils.zip/docu/index2.gif",
+   "src": "media/407930ea1adb/index2.gif"
+  },
+  {
+   "file": "utils.zip/docu/about.gif",
+   "src": "media/cc3554fba4fb/about.gif"
+  },
+  {
+   "file": "utils.zip/docu/addslot.gif",
+   "src": "media/41dc81f7091c/addslot.gif"
+  },
+  {
+   "file": "utils.zip/docu/index1.gif",
+   "src": "media/271a063ddbc5/index1.gif"
+  },
+  {
+   "file": "utils.zip/docu/indexes.gif",
+   "src": "media/5fa12aeea7f3/indexes.gif"
+  },
+  {
+   "file": "utils.zip/docu/cleaner.gif",
+   "src": "media/b7eb38fcc2f3/cleaner.gif"
+  },
+  {
+   "file": "utils.zip/docu/filing.gif",
+   "src": "media/a5ac5c4dcab7/filing.gif"
+  },
+  {
+   "file": "utils.zip/docu/cl_book.gif",
+   "src": "media/6faaaa8943b3/cl_book.gif"
+  },
+  {
+   "file": "utils.zip/docu/storemod.gif",
+   "src": "media/937ff7d9ae4b/storemod.gif"
+  },
+  {
+   "file": "utils.zip/docu/backupc.gif",
+   "src": "media/bbb38887bd81/backupc.gif"
+  },
+  {
+   "file": "utils.zip/docu/soups.gif",
+   "src": "media/06b33434751c/soups.gif"
+  },
+  {
+   "file": "utils.zip/docu/entries.gif",
+   "src": "media/4dfbacf127d6/entries.gif"
+  },
+  {
+   "file": "utils.zip/docu/backupa.gif",
+   "src": "media/f6ac4530efa5/backupa.gif"
+  },
+  {
+   "file": "utils.zip/docu/cl_soup.gif",
+   "src": "media/3a8d38457aec/cl_soup.gif"
+  },
+  {
+   "file": "utils.zip/docu/cl_index.gif",
+   "src": "media/0fbe45e93d56/cl_index.gif"
+  },
+  {
+   "file": "utils.zip/docu/stores.gif",
+   "src": "media/4a692f4705a6/stores.gif"
+  },
+  {
+   "file": "utils.zip/docu/settings.gif",
+   "src": "media/6fd5200ebb4d/settings.gif"
+  },
+  {
+   "file": "utils.zip/docu/storesig.gif",
+   "src": "media/68823673f823/storesig.gif"
+  },
+  {
+   "file": "utils.zip/docu/batt0.gif",
+   "src": "media/3719e594d7cc/batt0.gif"
+  },
+  {
+   "file": "utils.zip/docu/cl_pref.gif",
+   "src": "media/d73a8803f187/cl_pref.gif"
+  },
+  {
+   "file": "utils.zip/docu/emerg.gif",
+   "src": "media/95179a3f99a4/emerg.gif"
+  },
+  {
+   "file": "utils.zip/docu/main.gif",
+   "src": "media/7bc717e067f5/main.gif"
+  },
+  {
+   "file": "utils.zip/docu/entrymod.gif",
+   "src": "media/15c6eca214b4/entrymod.gif"
+  },
+  {
+   "file": "utils.zip/docu/progname.gif",
+   "src": "media/d36111b3cfac/progname.gif"
+  },
+  {
+   "file": "utils.zip/docu/restorea.gif",
+   "src": "media/8f66116423a7/restorea.gif"
+  },
+  {
+   "file": "utils.zip/docu/recent.gif",
+   "src": "media/5ffe9557b02b/recent.gif"
+  },
+  {
+   "file": "utils.zip/docu/framed2.gif",
+   "src": "media/1d534c56623d/framed2.gif"
+  },
+  {
+   "file": "utils.zip/docu/framed3.gif",
+   "src": "media/a178b7dc8a78/framed3.gif"
+  },
+  {
+   "file": "utils.zip/docu/editslot.gif",
+   "src": "media/a507729760ba/editslot.gif"
+  },
+  {
+   "file": "utils.zip/docu/register.gif",
+   "src": "media/b5014cb3549c/register.gif"
+  },
+  {
+   "file": "utils.zip/docu/device1.gif",
+   "src": "media/fe9fd922ff0e/device1.gif"
+  },
+  {
+   "file": "utils.zip/docu/zeit.gif",
+   "src": "media/f742d3a30e30/zeit.gif"
+  },
+  {
+   "file": "utils.zip/docu/programs.gif",
+   "src": "media/6a4bb4b2d8d9/programs.gif"
+  },
+  {
+   "file": "utils.zip/docu/framed1.gif",
+   "src": "media/2bec09d6e76d/framed1.gif"
+  },
+  {
+   "file": "utils.zip/docu/registry.gif",
+   "src": "media/9cf1d0737d15/registry.gif"
+  },
+  {
+   "file": "utils.zip/docu/doctor.gif",
+   "src": "media/75460b295b99/doctor.gif"
+  },
+  {
+   "file": "utils.zip/docu/soupsmod.gif",
+   "src": "media/52caebeeb216/soupsmod.gif"
+  },
+  {
+   "file": "utils.zip/docu/paction.gif",
+   "src": "media/41c8687deba3/paction.gif"
+  },
+  {
+   "file": "utils.zip/docu/backup.gif",
+   "src": "media/36de10854927/backup.gif"
+  },
+  {
+   "file": "utils.zip/docu/soupdef.gif",
+   "src": "media/b601ce605580/soupdef.gif"
+  },
+  {
+   "file": "worksruler.zip/ruler.gif",
+   "src": "media/f3bc8c8646b8/ruler.gif"
+  },
+  {
+   "file": "worksruler.zip/noruler.gif",
+   "src": "media/af1bc1d1611d/noruler.gif"
+  }
+ ],
+ "files": [
+  {
+   "file": "SoupTransport.zip",
+   "size": 27905,
+   "role": "archive",
+   "download": "added/utilites/SBMUtilities/SoupTransport.zip",
+   "added": true
+  },
+  {
+   "file": "cardeject.zip",
+   "size": 7406,
+   "role": "archive",
+   "download": "added/utilites/SBMUtilities/cardeject.zip",
+   "added": true
+  },
+  {
+   "file": "countries.zip",
+   "size": 24385,
+   "role": "archive",
+   "download": "added/utilites/SBMUtilities/countries.zip",
+   "added": true
+  },
+  {
+   "file": "daylight.zip",
+   "size": 12403,
+   "role": "archive",
+   "download": "added/utilites/SBMUtilities/daylight.zip",
+   "added": true
+  },
+  {
+   "file": "dtmf.zip",
+   "size": 17699,
+   "role": "archive",
+   "download": "added/utilites/SBMUtilities/dtmf.zip",
+   "added": true
+  },
+  {
+   "file": "edselect.zip",
+   "size": 2977,
+   "role": "archive",
+   "download": "added/utilites/SBMUtilities/edselect.zip",
+   "added": true
+  },
+  {
+   "file": "iconedit.zip",
+   "size": 15050,
+   "role": "archive",
+   "download": "added/utilites/SBMUtilities/iconedit.zip",
+   "added": true
+  },
+  {
+   "file": "ioselect.zip",
+   "size": 2890,
+   "role": "archive",
+   "download": "added/utilites/SBMUtilities/ioselect.zip",
+   "added": true
+  },
+  {
+   "file": "layout.zip",
+   "size": 9442,
+   "role": "archive",
+   "download": "added/utilites/SBMUtilities/layout.zip",
+   "added": true
+  },
+  {
+   "file": "optionen.zip",
+   "size": 10158,
+   "role": "archive",
+   "download": "added/utilites/SBMUtilities/optionen.zip",
+   "added": true
+  },
+  {
+   "file": "ppatch.zip",
+   "size": 8918,
+   "role": "archive",
+   "download": "added/utilites/SBMUtilities/ppatch.zip",
+   "added": true
+  },
+  {
+   "file": "sdppp.zip",
+   "size": 3774,
+   "role": "archive",
+   "download": "added/utilites/SBMUtilities/sdppp.zip",
+   "added": true
+  },
+  {
+   "file": "secret.zip",
+   "size": 29797,
+   "role": "archive",
+   "download": "added/utilites/SBMUtilities/secret.zip",
+   "added": true
+  },
+  {
+   "file": "secretna.zip",
+   "size": 26801,
+   "role": "archive",
+   "download": "added/utilites/SBMUtilities/secretna.zip",
+   "added": true
+  },
+  {
+   "file": "services.zip",
+   "size": 92643,
+   "role": "archive",
+   "download": "added/utilites/SBMUtilities/services.zip",
+   "added": true
+  },
+  {
+   "file": "tasks.zip",
+   "size": 13583,
+   "role": "archive",
+   "download": "added/utilites/SBMUtilities/tasks.zip",
+   "added": true
+  },
+  {
+   "file": "telpatch.zip",
+   "size": 2873,
+   "role": "archive",
+   "download": "added/utilites/SBMUtilities/telpatch.zip",
+   "added": true
+  },
+  {
+   "file": "utils.zip",
+   "size": 306993,
+   "role": "archive",
+   "download": "added/utilites/SBMUtilities/utils.zip",
+   "added": true
+  },
+  {
+   "file": "worksite.zip",
+   "size": 4602,
+   "role": "archive",
+   "download": "added/utilites/SBMUtilities/worksite.zip",
+   "added": true
+  },
+  {
+   "file": "worksruler.zip",
+   "size": 17669,
+   "role": "archive",
+   "download": "added/utilites/SBMUtilities/worksruler.zip",
+   "added": true
+  },
+  {
+   "file": "SoupTransport.zip/SoupTransport.pkg",
+   "size": 37796,
+   "role": "package",
+   "download": "unpacked/4aed1a9ac070/SoupTransport.pkg",
+   "added": true
+  },
+  {
+   "file": "SoupTransport.zip/docu/souptran.gif",
+   "size": 4003,
+   "role": "image",
+   "src": "media/3a5b21a7c97a/souptran.gif",
+   "added": true
+  },
+  {
+   "file": "SoupTransport.zip/docu/options.gif",
+   "size": 3129,
+   "role": "image",
+   "src": "media/e573ae4ceae7/options.gif",
+   "added": true
+  },
+  {
+   "file": "SoupTransport.zip/docu/register.gif",
+   "size": 2704,
+   "role": "image",
+   "src": "media/4483ab2ce51c/register.gif",
+   "added": true
+  },
+  {
+   "file": "SoupTransport.zip/docu/souptran.htm",
+   "size": 5304,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "cardeject.zip/cardeject.htm",
+   "size": 3829,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "cardeject.zip/cardeject.pkg",
+   "size": 9264,
+   "role": "package",
+   "download": "unpacked/d1a15667c5c5/cardeject.pkg",
+   "added": true
+  },
+  {
+   "file": "cardeject.zip/CardEject.GIF",
+   "size": 1471,
+   "role": "image",
+   "src": "media/9d18ac48d274/CardEject.GIF",
+   "added": true
+  },
+  {
+   "file": "countries.zip/CNTRIES.PKG",
+   "size": 39608,
+   "role": "package",
+   "download": "unpacked/470be5f8d272/CNTRIES.PKG",
+   "added": true
+  },
+  {
+   "file": "countries.zip/DOCU/cntries.htm",
+   "size": 5503,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "countries.zip/DOCU/cntries.gif",
+   "size": 2967,
+   "role": "image",
+   "src": "media/7b58175befe5/cntries.gif",
+   "added": true
+  },
+  {
+   "file": "countries.zip/DOCU/register.gif",
+   "size": 2418,
+   "role": "image",
+   "src": "media/a8c8c94037bb/register.gif",
+   "added": true
+  },
+  {
+   "file": "daylight.zip/daylight.pkg",
+   "size": 17252,
+   "role": "package",
+   "download": "unpacked/49666bbda382/daylight.pkg",
+   "added": true
+  },
+  {
+   "file": "daylight.zip/docu/daylight.gif",
+   "size": 2931,
+   "role": "image",
+   "src": "media/37c87f460b33/daylight.gif",
+   "added": true
+  },
+  {
+   "file": "daylight.zip/docu/daylight.htm",
+   "size": 4232,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "dtmf.zip/DTMF.pkg",
+   "size": 27368,
+   "role": "package",
+   "download": "unpacked/53125fb03d83/DTMF.pkg",
+   "added": true
+  },
+  {
+   "file": "dtmf.zip/docu/dtmf.htm",
+   "size": 4161,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "dtmf.zip/docu/register.gif",
+   "size": 2911,
+   "role": "image",
+   "src": "media/5943a4a4d37d/register.gif",
+   "added": true
+  },
+  {
+   "file": "dtmf.zip/docu/dtmf.gif",
+   "size": 1254,
+   "role": "image",
+   "src": "media/4ee1b4cec069/dtmf.gif",
+   "added": true
+  },
+  {
+   "file": "edselect.zip/edselect.pkg",
+   "size": 0,
+   "role": "not a package",
+   "added": true
+  },
+  {
+   "file": "edselect.zip/docu/edselect.htm",
+   "size": 2284,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "iconedit.zip/Iconedit.pkg",
+   "size": 22212,
+   "role": "package",
+   "download": "unpacked/0906315484e1/Iconedit.pkg",
+   "added": true
+  },
+  {
+   "file": "iconedit.zip/docu/iconedit.gif",
+   "size": 4023,
+   "role": "image",
+   "src": "media/7936ba5302f9/iconedit.gif",
+   "added": true
+  },
+  {
+   "file": "iconedit.zip/docu/iconedit.htm",
+   "size": 4048,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "ioselect.zip/ioselect.pkg",
+   "size": 2996,
+   "role": "package",
+   "download": "unpacked/46ac5136dec5/ioselect.pkg",
+   "added": true
+  },
+  {
+   "file": "ioselect.zip/docu/ioselect.htm",
+   "size": 2269,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "layout.zip/layout.pkg",
+   "size": 9240,
+   "role": "package",
+   "download": "unpacked/799b1f8c83bb/layout.pkg",
+   "added": true
+  },
+  {
+   "file": "layout.zip/docu/layout.gif",
+   "size": 3762,
+   "role": "image",
+   "src": "media/98d9c1488372/layout.gif",
+   "added": true
+  },
+  {
+   "file": "layout.zip/docu/layout.htm",
+   "size": 2959,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "optionen.zip/optionen.pkg",
+   "size": 10736,
+   "role": "package",
+   "download": "unpacked/610b62a03a8e/optionen.pkg",
+   "added": true
+  },
+  {
+   "file": "optionen.zip/docu/optionen.htm",
+   "size": 5054,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "optionen.zip/docu/optionen.gif",
+   "size": 3009,
+   "role": "image",
+   "src": "media/ee671dff1d4b/optionen.gif",
+   "added": true
+  },
+  {
+   "file": "ppatch.zip/ppatch.pkg",
+   "size": 2968,
+   "role": "package",
+   "download": "unpacked/201cba8fa1ad/ppatch.pkg",
+   "added": true
+  },
+  {
+   "file": "ppatch.zip/docu/ppatch1.gif",
+   "size": 3125,
+   "role": "image",
+   "src": "media/16f3434ccdcf/ppatch1.gif",
+   "added": true
+  },
+  {
+   "file": "ppatch.zip/docu/ppatch2.gif",
+   "size": 3150,
+   "role": "image",
+   "src": "media/c7914f526cd6/ppatch2.gif",
+   "added": true
+  },
+  {
+   "file": "ppatch.zip/docu/ppatch.htm",
+   "size": 2307,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "sdppp.zip/sdppp.pkg",
+   "size": 4512,
+   "role": "package",
+   "download": "unpacked/8d80941e3786/sdppp.pkg",
+   "added": true
+  },
+  {
+   "file": "sdppp.zip/docu/sdragon.htm",
+   "size": 2883,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "secret.zip/secret.pkg",
+   "size": 38656,
+   "role": "package",
+   "download": "unpacked/91deeadd0b62/secret.pkg",
+   "added": true
+  },
+  {
+   "file": "secret.zip/docu/tasten.gif",
+   "size": 1152,
+   "role": "image",
+   "src": "media/fa070fa97473/tasten.gif",
+   "added": true
+  },
+  {
+   "file": "secret.zip/docu/einstell.gif",
+   "size": 2501,
+   "role": "image",
+   "src": "media/da437e778efd/einstell.gif",
+   "added": true
+  },
+  {
+   "file": "secret.zip/docu/aktionen.gif",
+   "size": 2050,
+   "role": "image",
+   "src": "media/d499ac29b679/aktionen.gif",
+   "added": true
+  },
+  {
+   "file": "secret.zip/docu/secret.htm",
+   "size": 11259,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "secret.zip/docu/register.gif",
+   "size": 2653,
+   "role": "image",
+   "src": "media/31de083a7f81/register.gif",
+   "added": true
+  },
+  {
+   "file": "secretna.zip/SECRETNA.PKG",
+   "size": 37044,
+   "role": "package",
+   "download": "unpacked/b843fc091e9a/SECRETNA.PKG",
+   "added": true
+  },
+  {
+   "file": "secretna.zip/docu/TASTEN.GIF",
+   "size": 486,
+   "role": "image",
+   "src": "media/5206e476fd62/TASTEN.GIF",
+   "added": true
+  },
+  {
+   "file": "secretna.zip/docu/EINSTELL.GIF",
+   "size": 1667,
+   "role": "image",
+   "src": "media/9b2342157664/EINSTELL.GIF",
+   "added": true
+  },
+  {
+   "file": "secretna.zip/docu/AKTIONEN.GIF",
+   "size": 1188,
+   "role": "image",
+   "src": "media/fc22676981d3/AKTIONEN.GIF",
+   "added": true
+  },
+  {
+   "file": "secretna.zip/docu/SECRETNA.HTM",
+   "size": 11359,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "secretna.zip/docu/REGISTER.GIF",
+   "size": 1785,
+   "role": "image",
+   "src": "media/35bfa867f5db/REGISTER.GIF",
+   "added": true
+  },
+  {
+   "file": "services.zip/services.pkg",
+   "size": 92376,
+   "role": "package",
+   "download": "unpacked/66feb3ae6d4d/services.pkg",
+   "added": true
+  },
+  {
+   "file": "services.zip/docu/provtage.gif",
+   "size": 1765,
+   "role": "image",
+   "src": "media/358fcf875b6a/provtage.gif",
+   "added": true
+  },
+  {
+   "file": "services.zip/docu/numbers.htm",
+   "size": 1256,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "services.zip/docu/services.htm",
+   "size": 5489,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "services.zip/docu/call.gif",
+   "size": 3046,
+   "role": "image",
+   "src": "media/1f5501cc073f/call.gif",
+   "added": true
+  },
+  {
+   "file": "services.zip/docu/zonenn.gif",
+   "size": 2068,
+   "role": "image",
+   "src": "media/ba898101148c/zonenn.gif",
+   "added": true
+  },
+  {
+   "file": "services.zip/docu/zonen.gif",
+   "size": 2112,
+   "role": "image",
+   "src": "media/21fb65b7e5e0/zonen.gif",
+   "added": true
+  },
+  {
+   "file": "services.zip/docu/provider.gif",
+   "size": 3595,
+   "role": "image",
+   "src": "media/4c725b9d65d3/provider.gif",
+   "added": true
+  },
+  {
+   "file": "services.zip/docu/kredit.htm",
+   "size": 5364,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "services.zip/docu/kreditn.gif",
+   "size": 2650,
+   "role": "image",
+   "src": "media/6cd8c54b28a3/kreditn.gif",
+   "added": true
+  },
+  {
+   "file": "services.zip/docu/telefon.gif",
+   "size": 2102,
+   "role": "image",
+   "src": "media/b8fff2c05665/telefon.gif",
+   "added": true
+  },
+  {
+   "file": "services.zip/docu/pager.gif",
+   "size": 2042,
+   "role": "image",
+   "src": "media/83b34bf16065/pager.gif",
+   "added": true
+  },
+  {
+   "file": "services.zip/docu/email.htm",
+   "size": 2912,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "services.zip/docu/provideb.gif",
+   "size": 3520,
+   "role": "image",
+   "src": "media/fd04d31f4353/provideb.gif",
+   "added": true
+  },
+  {
+   "file": "services.zip/docu/provown.gif",
+   "size": 778,
+   "role": "image",
+   "src": "media/20005e3fc2bd/provown.gif",
+   "added": true
+  },
+  {
+   "file": "services.zip/docu/email.gif",
+   "size": 2209,
+   "role": "image",
+   "src": "media/4770e6339203/email.gif",
+   "added": true
+  },
+  {
+   "file": "services.zip/docu/emailn.gif",
+   "size": 1971,
+   "role": "image",
+   "src": "media/74b2b2cb0891/emailn.gif",
+   "added": true
+  },
+  {
+   "file": "services.zip/docu/pager.htm",
+   "size": 1969,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "services.zip/docu/providen.gif",
+   "size": 1918,
+   "role": "image",
+   "src": "media/f7e5555c195d/providen.gif",
+   "added": true
+  },
+  {
+   "file": "services.zip/docu/kreditt.gif",
+   "size": 3599,
+   "role": "image",
+   "src": "media/9ae2b009131a/kreditt.gif",
+   "added": true
+  },
+  {
+   "file": "services.zip/docu/pagern.gif",
+   "size": 1843,
+   "role": "image",
+   "src": "media/58077c77692b/pagern.gif",
+   "added": true
+  },
+  {
+   "file": "services.zip/docu/kredit.gif",
+   "size": 3106,
+   "role": "image",
+   "src": "media/bcc950c23ffd/kredit.gif",
+   "added": true
+  },
+  {
+   "file": "services.zip/docu/provider.htm",
+   "size": 6423,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "services.zip/docu/zonen.htm",
+   "size": 2078,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "services.zip/docu/register.gif",
+   "size": 2690,
+   "role": "image",
+   "src": "media/4022e44d8517/register.gif",
+   "added": true
+  },
+  {
+   "file": "services.zip/docu/phone.htm",
+   "size": 1962,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "services.zip/docu/telefonn.gif",
+   "size": 1955,
+   "role": "image",
+   "src": "media/6635286d7eae/telefonn.gif",
+   "added": true
+  },
+  {
+   "file": "services.zip/docu/numbers.gif",
+   "size": 2072,
+   "role": "image",
+   "src": "media/cdf8d017c99a/numbers.gif",
+   "added": true
+  },
+  {
+   "file": "services.zip/docu/callopt.gif",
+   "size": 2927,
+   "role": "image",
+   "src": "media/dcefd93968cf/callopt.gif",
+   "added": true
+  },
+  {
+   "file": "tasks.zip/Tasks.pkg",
+   "size": 11756,
+   "role": "package",
+   "download": "unpacked/9dd62d818ea9/Tasks.pkg",
+   "added": true
+  },
+  {
+   "file": "tasks.zip/docu/tasks.htm",
+   "size": 4024,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "tasks.zip/docu/taskset.gif",
+   "size": 3285,
+   "role": "image",
+   "src": "media/052114b2fbd8/taskset.gif",
+   "added": true
+  },
+  {
+   "file": "tasks.zip/docu/tasks.gif",
+   "size": 3060,
+   "role": "image",
+   "src": "media/fb6b922c5678/tasks.gif",
+   "added": true
+  },
+  {
+   "file": "telpatch.zip/telpatch.pkg",
+   "size": 1988,
+   "role": "package",
+   "download": "unpacked/9358b5c75033/telpatch.pkg",
+   "added": true
+  },
+  {
+   "file": "telpatch.zip/docu/telpatch.htm",
+   "size": 3264,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "utils.zip/print.pkg",
+   "size": 20316,
+   "role": "package",
+   "download": "unpacked/58f9cb3708a8/print.pkg",
+   "added": true
+  },
+  {
+   "file": "utils.zip/utilities.pkg",
+   "size": 290304,
+   "role": "package",
+   "download": "unpacked/6fddac1fedda/utilities.pkg",
+   "added": true
+  },
+  {
+   "file": "utils.zip/heap.pkg",
+   "size": 4260,
+   "role": "package",
+   "download": "unpacked/e1e4e5794336/heap.pkg",
+   "added": true
+  },
+  {
+   "file": "utils.zip/soupicon.pkg",
+   "size": 1832,
+   "role": "package",
+   "download": "unpacked/10c402050f9a/soupicon.pkg",
+   "added": true
+  },
+  {
+   "file": "utils.zip/emergency.pkg",
+   "size": 20972,
+   "role": "package",
+   "download": "unpacked/1e6360ac32d7/emergency.pkg",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/cl_slot.gif",
+   "size": 855,
+   "role": "image",
+   "src": "media/06d809889058/cl_slot.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/backupc1.gif",
+   "size": 3142,
+   "role": "image",
+   "src": "media/6ed611e9367d/backupc1.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/config.htm",
+   "size": 2046,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/backup.htm",
+   "size": 3978,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/backupc2.gif",
+   "size": 2816,
+   "role": "image",
+   "src": "media/8c58f258f5ca/backupc2.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/docconf.gif",
+   "size": 4192,
+   "role": "image",
+   "src": "media/37ef6d52b1f5/docconf.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/backupc3.gif",
+   "size": 2973,
+   "role": "image",
+   "src": "media/2c996cd71853/backupc3.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/registry.htm",
+   "size": 1362,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/programs.htm",
+   "size": 6016,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/recent1.gif",
+   "size": 1881,
+   "role": "image",
+   "src": "media/c95339e1de4d/recent1.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/storeren.gif",
+   "size": 1535,
+   "role": "image",
+   "src": "media/03b23ece4f24/storeren.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/toolbutt.gif",
+   "size": 1975,
+   "role": "image",
+   "src": "media/353f18dbd1cd/toolbutt.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/doctor.htm",
+   "size": 3941,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/restore.gif",
+   "size": 5036,
+   "role": "image",
+   "src": "media/2a23eb6b1ce9/restore.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/regpick.gif",
+   "size": 2393,
+   "role": "image",
+   "src": "media/754eebeff2ef/regpick.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/recent.htm",
+   "size": 1442,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/heap.gif",
+   "size": 1307,
+   "role": "image",
+   "src": "media/263c5be47c23/heap.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/destinat.gif",
+   "size": 2041,
+   "role": "image",
+   "src": "media/3b52732156cb/destinat.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/device.gif",
+   "size": 4421,
+   "role": "image",
+   "src": "media/adeef8ecd40f/device.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/register.htm",
+   "size": 2192,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/cleaner1.gif",
+   "size": 2785,
+   "role": "image",
+   "src": "media/7b902695db97/cleaner1.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/emerg.htm",
+   "size": 3510,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/zielsoup.gif",
+   "size": 3771,
+   "role": "image",
+   "src": "media/34067e155bb9/zielsoup.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/indexesa.gif",
+   "size": 1169,
+   "role": "image",
+   "src": "media/d5bc3c2ed8a9/indexesa.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/index2.gif",
+   "size": 3084,
+   "role": "image",
+   "src": "media/407930ea1adb/index2.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/stores.htm",
+   "size": 6058,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/about.gif",
+   "size": 2812,
+   "role": "image",
+   "src": "media/cc3554fba4fb/about.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/addslot.gif",
+   "size": 1651,
+   "role": "image",
+   "src": "media/41dc81f7091c/addslot.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/index1.gif",
+   "size": 1862,
+   "role": "image",
+   "src": "media/271a063ddbc5/index1.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/indexes.gif",
+   "size": 3059,
+   "role": "image",
+   "src": "media/5fa12aeea7f3/indexes.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/battery.htm",
+   "size": 1442,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/cleaner.gif",
+   "size": 3355,
+   "role": "image",
+   "src": "media/b7eb38fcc2f3/cleaner.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/filing.gif",
+   "size": 2815,
+   "role": "image",
+   "src": "media/a5ac5c4dcab7/filing.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/soups.htm",
+   "size": 3688,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/cl_book.gif",
+   "size": 887,
+   "role": "image",
+   "src": "media/6faaaa8943b3/cl_book.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/entries.htm",
+   "size": 3794,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/storemod.gif",
+   "size": 2241,
+   "role": "image",
+   "src": "media/937ff7d9ae4b/storemod.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/readme.htm",
+   "size": 5062,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/backupc.gif",
+   "size": 2576,
+   "role": "image",
+   "src": "media/bbb38887bd81/backupc.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/soups.gif",
+   "size": 4735,
+   "role": "image",
+   "src": "media/06b33434751c/soups.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/entries.gif",
+   "size": 4759,
+   "role": "image",
+   "src": "media/4dfbacf127d6/entries.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/backupa.gif",
+   "size": 1889,
+   "role": "image",
+   "src": "media/f6ac4530efa5/backupa.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/cl_soup.gif",
+   "size": 884,
+   "role": "image",
+   "src": "media/3a8d38457aec/cl_soup.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/cl_index.gif",
+   "size": 856,
+   "role": "image",
+   "src": "media/0fbe45e93d56/cl_index.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/cleaner.htm",
+   "size": 4696,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/stores.gif",
+   "size": 4324,
+   "role": "image",
+   "src": "media/4a692f4705a6/stores.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/indexes.htm",
+   "size": 2933,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/settings.gif",
+   "size": 3368,
+   "role": "image",
+   "src": "media/6fd5200ebb4d/settings.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/storesig.gif",
+   "size": 1748,
+   "role": "image",
+   "src": "media/68823673f823/storesig.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/batt0.gif",
+   "size": 4093,
+   "role": "image",
+   "src": "media/3719e594d7cc/batt0.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/cl_pref.gif",
+   "size": 870,
+   "role": "image",
+   "src": "media/d73a8803f187/cl_pref.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/emerg.gif",
+   "size": 1962,
+   "role": "image",
+   "src": "media/95179a3f99a4/emerg.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/main.gif",
+   "size": 4309,
+   "role": "image",
+   "src": "media/7bc717e067f5/main.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/entrymod.gif",
+   "size": 2336,
+   "role": "image",
+   "src": "media/15c6eca214b4/entrymod.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/progname.gif",
+   "size": 2076,
+   "role": "image",
+   "src": "media/d36111b3cfac/progname.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/restorea.gif",
+   "size": 2090,
+   "role": "image",
+   "src": "media/8f66116423a7/restorea.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/heap.htm",
+   "size": 1468,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/recent.gif",
+   "size": 3198,
+   "role": "image",
+   "src": "media/5ffe9557b02b/recent.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/framed2.gif",
+   "size": 1694,
+   "role": "image",
+   "src": "media/1d534c56623d/framed2.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/restore.htm",
+   "size": 2465,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/framed3.gif",
+   "size": 1759,
+   "role": "image",
+   "src": "media/a178b7dc8a78/framed3.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/editslot.gif",
+   "size": 1945,
+   "role": "image",
+   "src": "media/a507729760ba/editslot.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/register.gif",
+   "size": 2686,
+   "role": "image",
+   "src": "media/b5014cb3549c/register.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/device.htm",
+   "size": 1216,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/device1.gif",
+   "size": 3337,
+   "role": "image",
+   "src": "media/fe9fd922ff0e/device1.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/zeit.gif",
+   "size": 1829,
+   "role": "image",
+   "src": "media/f742d3a30e30/zeit.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/programs.gif",
+   "size": 4800,
+   "role": "image",
+   "src": "media/6a4bb4b2d8d9/programs.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/framed1.gif",
+   "size": 1811,
+   "role": "image",
+   "src": "media/2bec09d6e76d/framed1.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/registry.gif",
+   "size": 4038,
+   "role": "image",
+   "src": "media/9cf1d0737d15/registry.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/doctor.gif",
+   "size": 3928,
+   "role": "image",
+   "src": "media/75460b295b99/doctor.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/soupsmod.gif",
+   "size": 2407,
+   "role": "image",
+   "src": "media/52caebeeb216/soupsmod.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/paction.gif",
+   "size": 1802,
+   "role": "image",
+   "src": "media/41c8687deba3/paction.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/backup.gif",
+   "size": 4677,
+   "role": "image",
+   "src": "media/36de10854927/backup.gif",
+   "added": true
+  },
+  {
+   "file": "utils.zip/docu/soupdef.gif",
+   "size": 3316,
+   "role": "image",
+   "src": "media/b601ce605580/soupdef.gif",
+   "added": true
+  },
+  {
+   "file": "worksite.zip/worksite.pkg",
+   "size": 5424,
+   "role": "package",
+   "download": "unpacked/214d8810e0c2/worksite.pkg",
+   "added": true
+  },
+  {
+   "file": "worksite.zip/WORKSITE.HTM",
+   "size": 4196,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "worksruler.zip/worksruler.pkg",
+   "size": 3180,
+   "role": "package",
+   "download": "unpacked/38dabd192f1e/worksruler.pkg",
+   "added": true
+  },
+  {
+   "file": "worksruler.zip/ruler.gif",
+   "size": 7276,
+   "role": "image",
+   "src": "media/f3bc8c8646b8/ruler.gif",
+   "added": true
+  },
+  {
+   "file": "worksruler.zip/worksruler.htm",
+   "size": 3389,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "worksruler.zip/noruler.gif",
+   "size": 6865,
+   "role": "image",
+   "src": "media/af1bc1d1611d/noruler.gif",
+   "added": true
+  }
+ ],
+ "notPackages": [
+  {
+   "file": "edselect.zip/edselect.pkg",
+   "why": "not a Newton package"
+  }
+ ]
+}

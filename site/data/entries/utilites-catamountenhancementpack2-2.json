@@ -1,0 +1,181 @@
+{
+ "id": "utilites-catamountenhancementpack2-2",
+ "docs": [
+  {
+   "file": "CatamountEnhancementPack.hqx/Catamount Enhancement Pack 2.2/Expansion/ReadMe",
+   "kind": "text",
+   "text": "Expansion 1.0\n\n\nAbout\n\nThe builtin word expansion is a cool idea which is built into the Newton OS, but the process of adding new word expansions is long. Expansion speeds this process up.\n\nExpansion also allows you to bypass the built-in 30 character limit and create expansion phrases of unlimited length.\n\n\nHow To\n\nInstall Expansion\nIn Notes write the short form then \"ex\" or \"expands\" then the expanded form and tap Assist.\n\nSome example:\n   cs ex Catamount Software\n   pock expands PocketMoney\n\n\nCurrent Problems in Newton OS 2.0\n\n1. You can have more than 15 words in a string passed to ParseUtter or you get\n\"The Assistant cannot interpret this.\"\n\n2. 10 word expressions take an unbearably long time when you have 1000+ names due\nto how IA tries to be intelligent.\n\n\nTO FIX the Current Problems in Newton OS 2.0\n\nInstall IGOR.pkg. IGOR is freeware developed by Catamount Software to fix the above problems.\n\n\nCost & Registering\n\nShareware $10.00\n\nPlease specify your EMAIL ADDRESS!!!\n\n\t* Pay by check, cash, or money order to the address below\n\n\t* Register on CompuServe GO:SWREG look for ID# xxxx\n\n\t* You can pay with a credit card via e-mail using the Newton program named\n\t\"Register\" written by Flash Sheridan.\n\n\nCS-Reg.pkg\n\nUse CS-Reg.pkg to enter your registration code:\n\t1. Install CS-Reg.pkg onto your Newton\n\t2. Run CS-Reg.pkg\n\t3. Select Expansion from the \"Application\" popup\n\t4. Enter your registration code\n\t5. Tap \"Register\"\n\n\nContact Information\n\nHardy Macia\nCatamount Software\nP.O. Box 8276\nEssex VT 05451, USA\n(802) 372-9512\n\nemail   : hardy@catamount.com\n\nURL : <http://www.catamount.com/>\n\n\nStandard Disclaimer\nExpansion is Copyright © 1995 by Catamount Software. It may  be\ndistributed freely for non-commercial purposes with this README.\nAll rights to this software are reserved by the Catamount Software.\nThe Catamount Software assumes no risk in the use of this software.",
+   "chars": 1899
+  },
+  {
+   "file": "CatamountEnhancementPack.hqx/Catamount Enhancement Pack 2.2/Igor/ReadMe",
+   "kind": "text",
+   "text": "IGOR 1.0\n\n\nAbout\n\nIGOR speeds up Intelligent Assistant and removes the 15 word limitation on a phrase.\n\nNewton Intelligent Assistant is a good idea, but the performance under 1.x of the Newton OS was unbearable.  Newton OS 2.0 fixes some problems, but there are still a few things that can be improved. IGOR was written to overcome these problems.\n\nOnly applications that register with IGOR will see the performance improvement.\n\n\nHow To\n\nInstall IGOR.pkg\nInstall packages that are IGOR aware. (Writer's Calc, Expansion, PM-IA, AssistTodos are a few programs that take advantage of IGOR)\n\n\nCost & Registering\n\nFreeware $0.00\n\n\nContact Information\n\nHardy Macia\nCatamount Software\nP.O. Box 8276\nEssex VT 05451, USA\n(802) 372-9512\n\nemail   : hardy@catamount.com\n\nURL : <http://www.catamount.com/>\n\n\nStandard Disclaimer\nIGOR is Copyright © 1995 by Catamount Software. It may  be\ndistributed freely for non-commercial purposes with this README.\nAll rights to this software are reserved by the Catamount Software.\nThe Catamount Software assumes no risk in the use of this software.",
+   "chars": 1075
+  },
+  {
+   "file": "CatamountEnhancementPack.hqx/Catamount Enhancement Pack 2.2/NameDropper-501/ReadMe",
+   "kind": "text",
+   "text": "NameDropper 5.01\n\n\nAbout\n\nNameDropper does one of four things.\n 1. Moves you to the Hilited name.\n 2. Add a blank name card.\n 3. Add a name card based on what you have selected.*\n 4. Add a name card based on Mailing a Text only version of the Name Card.*\n\n * Will also add any extra text to the notes area of the name card.\n\n** This is a 45 day demo. A registration code is required to continue use after 45 days.\n\n\nHow To\n\n1. Moves you to the selected name: (my idea). This is how I use NameDropper 99.9% of the time.\n\n\ta. Hilite a name*,\n\tb. tap the Names button,\n\tc. NameDropper moves you to that name card. It's that simple.\n\n*\ti) In Newton OS 1x, the hilited text must be the last name or a company name)\n\tii) In Newton OS 2.0 the hilited text must be the last name, company, first name, zip code - this depends on the sort order that is set in the Names-> i button->Prefs.\n\n\n2. Add a blank name card: (Ben Gottlieb's idea)\n\n\ta. Write \"New\" (in the Notepad for instance)\n\tb. Hilite \"New\"\n\tc. tap the Names button\n\td. NameDropper creates a blank name card for you to fill in.\n\t\t(notice that the country is automatically filled out for you,\n\t\t NameDropper uses whatever country you live in as the default)\n\n3. Add a name card based on what you have selected: (Leonard Hooks idea)\n\n\ta. I'm going to attach Leonard's (slightly edited) message board posting\n\tto explain this:\n\n\t\"I would like to see a shareware program that would allow me to write a\n\tnote, in a specific format, then select that text and tap the Names\n\tbutton, and have it automatically set up a new names file entry using\n\tthat info.  I frequently write notes of a persons name, address and\n\tphone and then have to do some gymnastics to cut and paste the info\n\tinto the Name file.\n\n\tHere's how my suggestion would work:  Let each line represent the line in the Names file.\n\n\tLine 1   First Name\n\tLine 2   Last Name\n\tLine 3   (if there are only numbers here assume this is name and phone info\n\t          only and create the record that way) otherwise, this is company name.\n\t          If the line is blank, skip it.\n\tLine 4   Address\n\tLine 5   City\n\tLine 6   State\n\tLine 7   Zip\n\tLine 8   Phone\n\tLine 9   Fax\n\n\tTherefore, if I entered the following:\n\n\t new\n\t Hardy\n\t Macia\n \t Catamount Software\n\t P.O. Box 8276\n\t Essex\n\t VT\n\t 05451\n\t 802 372-9512\n\n\tthen selected the text and dropped on the button, it would make a new record.\n\n\tAnother version would allow me to write:\n\n\t new\n\t Hardy\n\t Macia\n \t 802 372-9512\n \t 802 372-9512             /* I have the same fax line */\n\n\tthen when the Name Button is tapped, it would act accordingly.\"\n\n\tYet, another version would be to write: (for adding email addresses)\n\n\t new\n\t Hardy\n \t Macia\n \t hardy@catamount.com          /* you need the @ sign, or it will\n \t \t\t\t\t\t\t\t\t think it is an telephone number */\n\n\tthen when the Name Button is tapped, it would act accordingly.\"\n\n\n4. Add a name card based on what you have selected, but use with text generated by Mailing a Name card. I wrote this so that it could be used in conjunction with Aloha. (my idea)\n\n\tEach line is really one line from the Names Card. You must formatted it\n\tslightly to break apart first and last names, to break apart the city,\n\tstate, zip, and to add blank line for field that do not exist.\n\n\tThe lines required are:\n\tline 0 : card\n\tline 1 : salutation\n\tline 2 : first name\n\tline 3 : last name\n\tline 4 : title: title\n\tline 5 : company\n\tline 6 : address line 1\n\tline 7 : address line 2\n\tline 8 : city\n\tline 9 : state\n\tline 10 : zip code\n\tline 11 : country\n\tline 12 : phone: phone number\n\tline 13 : phone: phone number\n\tline 14 : phone: phone number\n\tline 15 : phone: phone number\n\tline 16 : birthday : birthday\n\tline 17 : email address:  email address\n\tline 18+ : notes\n\n\tSo, it would look like:\n\tcard\n\tMr.\n\tHardy\n\tMacia\n\tPresident\n\tCatamount Software\n\tP.O. Box 8276\n\n\tEssex\n\tVt\n\t05451\n\tUSA\n\tWork: 802 372-9512\n\tHome: (802) 372-9512\n\tFax: 802.372-9512\n\n\tbirthday: Mon 6/16\n\temail adress:  hardy@catamount.com\n\tauthor of: PocketMoney, MPG, Aloha, TimeLock\n\tAssistCalc,NameDropper, Drag, ScrollingDoPopup,\n\tNoPasswordInk,QuickPocket, EP-FPS, ChessClock, ...\n\n\nCost & Registering\n\nShareware $10.00\n\nPlease specify your EMAIL ADDRESS!!!\n\n\t* Pay by check, cash, or money order to the address below\n\n\t* Register on CompuServe GO:SWREG look for ID# 4452\n\n\t* You can pay with a credit card via e-mail using the Newton program named\n\t\"Register\" written by Flash Sheridan.\n\nCS-Reg.pkg\n\nUse CS-Reg.pkg to enter your registration code:\n\t1. Install CS-Reg.pkg onto your Newton\n\t2. Run CS-Reg.pkg\n\t3. Select NameDropper from the \"Application\" popup\n\t4. Enter your registration code\n\t5. Tap \"Register\"\n\nContact Information\n\nHardy Macia\nCatamount Software\nP.O. Box 8276\nEssex VT 05451, USA\n(802) 372-9512\n\nemail   : hardy@catamount.com\n\nURL : <http://www.catamount.com/>\n\n\nStandard Disclaimer\nNoteHopper is Copyright © 1995 by Catamount Software. It may  be distributed freely for non-commercial purposes with this README.  All rights to this software are reserved by Catamount Software. Catamount Software assumes no risk in the use of this software.",
+   "chars": 5110
+  },
+  {
+   "file": "CatamountEnhancementPack.hqx/Catamount Enhancement Pack 2.2/NoteHopper-20/ReadMe",
+   "kind": "text",
+   "text": "NoteHopper 2.0\n\n\nAbout\n\nNoteHopper allows you to navigate Notes. NoteHopper will take you to the first note, last note, previous note, next note, top of current note, a note at a specific date, and will allow you to go back to the last note you were at.\n\n\nHow To\n\nInstall NoteHopper (it will install a button in the Notes' status bar)\nTap NoteHopper icon and select your choice.\n\n\tAbout NoteHopper   : contact and version info\n ----------------\n Goto Date ...      : select a date to move the notepad to\n ----------------\n Previous Note      : goto the previous note\n Next Note          : goto the next note\n ----------------\n First Note         : goto the first note\n Last Note          : goto the last note\n ----------------\n Top of Current Note: goto the top of the current note\n Go Back            : returns you to the last note you had previously moved from\n\n\nCost & Registering\n\nShareware $10.00\n\nPlease specify your EMAIL ADDRESS!!!\n\n\t* Pay by check, cash, or money order to the address below\n\n\t* Register on CompuServe GO:SWREG look for ID# xxxx\n\n\t* You can pay with a credit card via e-mail using the Newton program named\n\t\"Register\" written by Flash Sheridan.\n\n\t* You can pay with a credit card via the web using by visiting my Register page <http://www.catamount.com/Register.html> and following the link for \"Web\" payments.\n\n\nCS-Reg.pkg\n\nUse CS-Reg.pkg to enter your registration code:\n\t1. Install CS-Reg.pkg onto your Newton\n\t2. Run CS-Reg.pkg\n\t3. Select NoteHopper from the \"Application\" popup\n\t4. Enter your registration code\n\t5. Tap \"Register\"\n\n\nContact Information\n\nHardy Macia\nCatamount Software\nP.O. Box 8276\nEssex VT 05451, USA\n\nemail   : hardy@catamount.com\n\nURL : <http://www.catamount.com>\n\n\nStandard Disclaimer\nNoteHopper is Copyright © 1995 by Catamount Software. It may  be distributed freely for non-commercial purposes with this README.  All rights to this software are reserved by Catamount Software. Catamount Software assumes no risk in the use of this software.",
+   "chars": 1993
+  },
+  {
+   "file": "CatamountEnhancementPack.hqx/Catamount Enhancement Pack 2.2/NoteScroller-402/ReadMe",
+   "kind": "text",
+   "text": "NoteScroller 4.02  (does not work on 1.x systems)\n\nAbout\n\nNoteScroller allows you customize how you scroll the NotePad. You can control the number of Pixels scrolled and have NoteScroller scroll continuously until you tell it to stop.\n\nHow To\n\nInstall NoteScroller (it will install a button in the Notes' status bar)\n\n• NoteScroller installs a button in the NotePad's status bar.\n\t\t•\tTap on the top arrow to scroll up\n\t\t•\tTap on the bottom arrow to scroll down\n\t\t•\tIf 'Continuous Scroll' is on just tap the button to stop the scrolling\n•\tAdjust NoteScroller's prefs by running the application.\n\t\t•\tSet the amount to scroll in Pixels.\n\t\t•\tCheck 'Continuous Scroll' if you want NoteScroller to scroll until you tell it to stop.\n\n\n* This is a 30 day demo. A registration code is required to continue use after 30 days.\n\n\nCost & Registering\n\nShareware $10.00\n\nPlease specify your EMAIL ADDRESS!!!\n\n\t* Pay by check, cash, or money order to the address below\n\n\t* Register on CompuServe GO:SWREG look for ID# 5203\n\n\t* You can pay with a credit card via e-mail using the Newton program named\n\t\"Register\" written by Flash Sheridan.\n\n\nCS-Reg.pkg\n\nUse CS-Reg.pkg to enter your registration code:\n\t1. Install CS-Reg.pkg onto your Newton\n\t2. Run CS-Reg.pkg\n\t3. Select NoteScroller from the \"Application\" popup\n\t4. Enter your registration code\n\t5. Tap \"Register\"\n\n\nContact Information\n\nHardy Macia\nCatamount Software\nP.O. Box 8276\nEssex VT 05451, USA\n(802) 372-9512\n\nemail   : hardy@catamount.com\n\nURL : <http://www.catamount.com/>\n\n\nVersion History\n\n4.02 - 12/12/95 -\n\tFixed -48809 bug when trying to scroll\n\n4.01 - 12/10/95 -\n\tFixed updating bug when user tries to scroll past the top of the first note.\n\n4.0 - 11/28/95 -\n\tRewrote version 3.0 so that NoteScroller only works with Newton OS 2.0, but it works a lot nicer. 4.0 will only work on NOS 2.0. Version 2.0 is suggested for users that have NOS 1.x.\n\n3.0 - 11/13/95 -\n\tAdded support for Newton OS 2.0\n\n2.0 - 7/29/95 -\n\t* CS-Reg.pkg supported added for registering of packages\n\n1.x - 5/1/95 -\n\t* replaced 2 buttons with one\n\t* added different scroll speeds\n\t\tline\n\t\thalf\n\t\tsmooth slow\n\t\tsmooth medium\n\t\tsmooth fast\n\n1.0 - 4/1/95 -\n\t* Initial release\n\n\nStandard Disclaimer\nNoteHopper is Copyright © 1995 by Catamount Software. It may  be\ndistributed freely for non-commercial purposes with this README.\nAll rights to this software are reserved by the Catamount Software.\nThe Catamount Software assumes no risk in the use of this software.",
+   "chars": 2480
+  },
+  {
+   "file": "CatamountEnhancementPack.hqx/Catamount Enhancement Pack 2.2/PlainJane 2.01/ReadMe",
+   "kind": "text",
+   "text": "Plain Jane 2.01\n\n\nAbout\n\nPlain Jane makes one entry screen out of three thereby speeding data entry. The address, city, state, zip, country, email and notes screen are combined into Plain Jane.\n\nHow To\n\nInstall Plain Jane.pkg.\nOpen Names\nTap New can to create a new person or company card.\nTap Add and select Plain Jane.\n\n\nCost & Registering\n\nShareware $10.00\n\nPlease specify your EMAIL ADDRESS!!!\n\n\t* Pay by check, cash, or money order to the address below\n\n\t* You can pay with a credit card via e-mail using the Newton program\n\t\"Register\" written by Flash Sheridan.\n\n\nCS-Reg.pkg\n\nUse CS-Reg.pkg to enter your registration code:\n\t1. Install CS-Reg.pkg onto your Newton\n\t2. Run CS-Reg.pkg\n\t3. Select Plain Jane from the \"Application\" popup\n\t4. Enter your registration code\n\t5. Tap \"Register\"\n\n\nContact Information\n\nHardy Macia\nCatamount Software\nP.O. Box 8276\nEssex VT 05451, USA\n(802) 372-9512\n\nemail   : hardy@catamount.com\n\nURL : <http://www.catamount.com>\n\n\nHistory\n\n2.01 - 11/9/96\n\tfixed justifictaion for MP2000\n\n2.0 - 6/25/96\n\tadded support for company cards\n\tsped up switching of the email address label\n\tadded company field\n\n1.0 - 11/27/95\n\tfirst version\n\n\nStandard Disclaimer\nPlain Jane is Copyright © 1995-6 by Catamount Software. It may  be distributed freely for non-commercial purposes with this README.  All rights to this software are reserved by Catamount Software. Catamount Software assumes no risk in the use of this software.",
+   "chars": 1446
+  },
+  {
+   "file": "CatamountEnhancementPack.hqx/Catamount Enhancement Pack 2.2/Writer's Calc-102/ReadMe",
+   "kind": "text",
+   "text": "Writer's Calc 1.02\n\n\nAbout\n\nI demonstrated a Newton PDA to my friend his first question was, \"Can it do math?\"\n\nOf course, Writer's Calc allows you to enter an expression anywhere that accepts text input and compute the answer by tapping the Assist button.  Try it!\n\n\nHow To\n\nThe valid Assist verbs are '=' and 'calc'. Try writing one of the examples below in the Notepad and tap Assist.\n\n\tSome examples are for use with the Assist button:\n\t\t2+2 =\n\t\tcalc 3/6\n\t\tsin(45) =\n\t\tcalc max(4+3,4*2)\n\t\t(log(12.4)-log(5.6))/(12.0 - 2.0) =\n\n* Please note, that for the Newton Intelligent Assistant to interpret the expression you MUST have a SPACE between the verb and the expression.\n\n* Some users have found that they can execute other Newton internal functions. If you do this you do so at your own risk. Some of these functions can really screw up your Newton. Please only use the documented functions.\n\nBecause you can use Newton script you can do the following:\n  \tx := 1;\n  \ty := 2;\n  \t(x-y)/(x+y) calc\n  This can be usefull if you have an expression that you want to plug multiple values into to find a bunch of answers. You only need to change 'x' in one place and then recalculate.\n\n\nErrors\n\nThe following text might also appear as an answer:\n\t“Did not compute” - you might see this if the expression you entered can not be interpretted.\n\t\t- check for  mispelled formulas,\n\t\t- check for 2 numbers with out an operator in between them. For example “4 + 5 5 + 2” - you will need to scrub out the space between the 5’s or you will need to insert an operator, or\n\t\t- check for decimals that do not start with 0.  You will need to enter “.2” as “0.2”\n\t“Not A Number” - square root of negative numbers will generate this answer.\n\t“positive infinity” or “negative infinity” - for instances of +/- ∞\n\t“Division by zero” - you divided by zero.\n\n\nFunctions\n\nThe following definitions are taken from the Newton Programmer's Guide.\n\n\tTrigometric Functions:\n\n\t\tacos(x) - arccosine of x\n\t\tasin(x) - arcsine of x\n\t\tatan(x) - arctangent of x\n\t\tcos(x) - cosine of x\n\t\tcosh(x) - hyperbolic cosine of x\n\t\tsin(x) - sine of x\n\t\tsinh(x) - hyperbolic sine of x\n\t\ttan(x) - tangent of x\n\t\ttanh(x) - hyperbolic tangent of x\n\t\thypot(x,y) - square root of the sum of the squares of x and y\n\n\t\t* the sin(),cos(),tan() ... functions want parameters in radians. To convert\n\t\tdegrees to radians multiply the degrees by pi/180.\n\n\tMiscellaneous Functions:\n\n\t\texp(x) - e to the x power\n\t\tlog(x) - log base-e of x\n\t\tlog10(x) - log base-10 of x\n\t\tpow(x,y) - x raised to the y power\n\t\tsqrt(x) - square root of x\n\t\tgamma(x) - gamma of x\n\t\tlgamma(x) - base-e logarithm of the absolute value of the gamma of x\n\t\tmax(a,b) - returns the maximum value either a or b\n\t\tmin(a,b) - returns the minimum value either a or b\n\t\tceiling(x) - rounds real numbers up to an integer\n\t\tfloor(x) - rounds down  real numbers to an integer\n\n\tFinacial Functions:\n\n\t\tannuity(rate, periods) - calculates the present value factore of an annuity at a given interest rate of the specified number of periods.\n\t\tcompound(rate,period) - compounded interest factor over the specified number of periods\n\n\nCurrent Problems in Newton OS 2.0\n\n1. You can have more than 15 words in a string passed to ParseUtter or you get\n\"The Assistant cannot interpret this.\"\n\n2. 10 word expressions take an unbearably long time when you have 1000+ names due\nto how IA tries to be intelligent.\n\n\nTO FIX the Current Problems in Newton OS 2.0\n\nInstall IGOR.pkg. IGOR is freeware developed by Catamount Software to fix the above problems.\n\n\nCost & Registering\n\nShareware $10.00\n\nPlease specify your EMAIL ADDRESS!!!\n\n\t* Pay by check, cash, or money order to the address below\n\n\t* Register on CompuServe GO:SWREG look for ID# ???. It's there I just don't know the number.\n\n\t* You can pay with a credit card via e-mail using the Newton program named\n\t\"Register\" written by Flash Sheridan.\n\n\nCS-Reg.pkg\n\nUse CS-Reg.pkg to enter your registration code:\n\t1. Install CS-Reg.pkg onto your Newton\n\t2. Run CS-Reg.pkg\n\t3. Select Writer's Calc from the \"Application\" popup\n\t4. Enter your registration code\n\t5. Tap \"Register\"\n\n\nContact Information\n\nHardy Macia\nCatamount Software\nP.O. Box 8276\nEssex VT 05451, USA\n(802) 372-9512\n\nemail   : hardy@catamount.com\n\nURL : <http://www.catamount.com>\n\n\nStandard Disclaimer\nWriter's Calc is Copyright © 1993-95 by Catamount Software. It may  be\ndistributed freely for non-commercial purposes with this README.\nAll rights to this software are reserved by the Catamount Software.\nThe Catamount Software assumes no risk in the use of this software.",
+   "chars": 4582
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "CatamountEnhancementPack.hqx",
+   "size": 105374,
+   "role": "archive",
+   "download": "added/utilites/CatamountEnhancementPack2.2/CatamountEnhancementPack.hqx",
+   "added": true
+  },
+  {
+   "file": "CatamountEnhancementPack.hqx/Catamount Enhancement Pack 2.2/Register 1.0.1",
+   "size": 65116,
+   "role": "package",
+   "download": "unpacked/7856380db7fa/Register 1.0.1.pkg",
+   "added": true
+  },
+  {
+   "file": "CatamountEnhancementPack.hqx/Catamount Enhancement Pack 2.2/Readme",
+   "size": 3732,
+   "role": "broken package",
+   "added": true
+  },
+  {
+   "file": "CatamountEnhancementPack.hqx/Catamount Enhancement Pack 2.2/CS-Reg.pkg",
+   "size": 26268,
+   "role": "package",
+   "download": "unpacked/ac284d4802b4/CS-Reg.pkg",
+   "added": true
+  },
+  {
+   "file": "CatamountEnhancementPack.hqx/Catamount Enhancement Pack 2.2/Expansion/Expansion.pkg",
+   "size": 6604,
+   "role": "package",
+   "download": "unpacked/9159efb72d21/Expansion.pkg",
+   "added": true
+  },
+  {
+   "file": "CatamountEnhancementPack.hqx/Catamount Enhancement Pack 2.2/Expansion/ReadMe",
+   "size": 1917,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "CatamountEnhancementPack.hqx/Catamount Enhancement Pack 2.2/NoteHopper-20/NoteHopper.pkg",
+   "size": 6776,
+   "role": "package",
+   "download": "unpacked/fd7aa620a174/NoteHopper.pkg",
+   "added": true
+  },
+  {
+   "file": "CatamountEnhancementPack.hqx/Catamount Enhancement Pack 2.2/NoteHopper-20/ReadMe",
+   "size": 2003,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "CatamountEnhancementPack.hqx/Catamount Enhancement Pack 2.2/Writer's Calc-102/ReadMe",
+   "size": 4608,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "CatamountEnhancementPack.hqx/Catamount Enhancement Pack 2.2/Writer's Calc-102/Writer's Calc.pkg",
+   "size": 7172,
+   "role": "package",
+   "download": "unpacked/adebb1eba20e/Writer_s Calc.pkg",
+   "added": true
+  },
+  {
+   "file": "CatamountEnhancementPack.hqx/Catamount Enhancement Pack 2.2/NoteScroller-402/NoteScroller.pkg",
+   "size": 10204,
+   "role": "package",
+   "download": "unpacked/5de8baee5ca2/NoteScroller.pkg",
+   "added": true
+  },
+  {
+   "file": "CatamountEnhancementPack.hqx/Catamount Enhancement Pack 2.2/NoteScroller-402/ReadMe",
+   "size": 2499,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "CatamountEnhancementPack.hqx/Catamount Enhancement Pack 2.2/Igor/IGOR.pkg",
+   "size": 3356,
+   "role": "package",
+   "download": "unpacked/1d87393a6123/IGOR.pkg",
+   "added": true
+  },
+  {
+   "file": "CatamountEnhancementPack.hqx/Catamount Enhancement Pack 2.2/Igor/ReadMe",
+   "size": 1088,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "CatamountEnhancementPack.hqx/Catamount Enhancement Pack 2.2/PlainJane 2.01/ReadMe",
+   "size": 1455,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "CatamountEnhancementPack.hqx/Catamount Enhancement Pack 2.2/PlainJane 2.01/PlainJane.pkg",
+   "size": 6324,
+   "role": "package",
+   "download": "unpacked/0de84442579a/PlainJane.pkg",
+   "added": true
+  },
+  {
+   "file": "CatamountEnhancementPack.hqx/Catamount Enhancement Pack 2.2/NameDropper-501/NameDropper.pkg",
+   "size": 11228,
+   "role": "package",
+   "download": "unpacked/b6f2eceb95e1/NameDropper.pkg",
+   "added": true
+  },
+  {
+   "file": "CatamountEnhancementPack.hqx/Catamount Enhancement Pack 2.2/NameDropper-501/ReadMe",
+   "size": 5140,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  }
+ ],
+ "notPackages": [
+  {
+   "file": "CatamountEnhancementPack.hqx/Catamount Enhancement Pack 2.2/Readme",
+   "why": "not a Newton package"
+  }
+ ]
+}
