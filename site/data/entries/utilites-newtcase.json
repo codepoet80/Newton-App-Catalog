@@ -8,10 +8,27 @@
    "chars": 21454
   },
   {
+   "file": "NewtCase-Docs.doc",
+   "kind": "word",
+   "text": "",
+   "chars": 48749,
+   "textDownload": "unpacked/807dc67ee053/NewtCase-Docs.txt",
+   "textSize": 56544,
+   "preview": "NewtCase 3.0\n\n\nWritten by Dan Rowley\nDocumentation by Tom Collins\n\n\n©1994-5 Innovative Computer Solutions\nAll Rights Reserved\n\n\nNewtCase 3.0\n©1994-5 Innovative Computer Solutions\nAll Rights Reserved\n\nManual Revision 12/7/95\n\n\nRegistration Number ____________\n\n\nNewtCase, SleepAid, NewtInfo, GestureLaunch, GestureScript, SoupKitchen, QuickPicker and “Izzy” the ICS newt are trademarks of\nInnovative Computer Solutions.\nApple, the Apple Logo and Newton are trademarks of Apple Computer Inc., registered in the United States and other countries.\nMessagePad is a trademark of Apple Computer Inc.\nNo newt"
+  },
+  {
    "file": "gl3/gl3script/pm.txt",
    "kind": "text",
    "text": "This zipfile contains 5 scripts for use with Catamounts\n(www.catamount.com) Pocketmoney.\n\nPM Slip: Brings ups a blank Pocketmoney Slip, just like PMButton\n\nPM Slip Account: Brings up a blank PM slip, but with the Account\nfilled in.  Takes one argument: account name.  Useful for entering\ncash transactions, or quick visa purchases, etc.\n\nPM Slip Item: This is for use with recurring transactions like\nbus fare, soft drinks, etc.  Can post with or without confirmation\nfrom you.  Takes a single argument which contains Account, category,\npayee, and amount.\n\nPM Slip Transfer: For use with ATM's, recurring savings transfers,\netc.  Brings up a slip with from and to accounts filled in, as well as\ncategory and amount.  Just make any necessary changes and you are\ndone.\nTakes one argument: From,To,Category,Amount\n\nPM Slip MPG-Permile: This implements a feature missing from\nCatamounts' MPG auto management software.  When you fill up, and enter\nthe transaction into MPG, this will post a savings transaction to you\nPM account.  As an example, I post at $0.08/mile to the Checking\naccount, category Putaway-Auto, Payee (ficticious) Auto-Savings.\nWhen my insurance bill comes due, I just delete payements to\nAuto-Savings to cover the cost of the insurance.  This takes your\ncar out of the cash flow equations, and provides a cushion against\nunexpected auto expenses.\n\n--\nRobert Sexton - robert@kudra.com, Cincinnati OH, USA\nAs a software development model, Anarchy does not scale well.  -Dave Welch",
    "chars": 1494
+  },
+  {
+   "file": "NewtCase-Docs.pdf",
+   "kind": "pdf",
+   "text": "",
+   "download": "added/utilites/NewtCase/NewtCase-Docs.pdf",
+   "chars": 44165,
+   "preview": "NewtCase 3.0\nWritten by Dan Rowley\nDocumentation by Tom Collins\n\n©1994-5 Innovative Computer Solutions\nAll Rights Reserved\n\n\nNewtCase 3.0\n©1994-5 Innovative Computer Solutions\nAll Rights Reserved\nManual Revision 12/7/95\nRegistration Number ____________\n\nNewtCase, SleepAid, NewtInfo, GestureLaunch, GestureScript,\nSoupKitchen, QuickPicker and “Izzy” the ICS newt are trademarks of\nInnovative Computer Solutions.\nApple, the Apple Logo and Newton are trademarks of Apple Computer\nInc., registered in the United States and other countries.\nMessagePad is a trademark of Apple Computer Inc.\nNo newts were "
   }
  ],
  "images": [],
@@ -209,6 +226,22 @@
    "size": 40908,
    "role": "package",
    "download": "unna/utilites/NewtCase/gl3/gl3script/task_scr.pkg"
+  },
+  {
+   "file": "NewtCase-Docs.doc",
+   "size": 90624,
+   "role": "document",
+   "kind": "word",
+   "download": "added/utilites/NewtCase/NewtCase-Docs.doc",
+   "added": true
+  },
+  {
+   "file": "NewtCase-Docs.pdf",
+   "size": 115785,
+   "download": "added/utilites/NewtCase/NewtCase-Docs.pdf",
+   "role": "document",
+   "kind": "pdf",
+   "added": true
   }
  ],
  "notPackages": [

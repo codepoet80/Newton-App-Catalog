@@ -181312,12 +181312,52 @@
      ],
      "download": "unna/internet/email/ICSTextEditor-IOBox/ICSTextEdit.pkg",
      "role": "main"
+    },
+    {
+     "file": "ICSTextEdit.sit/ICSTextEdit.pkg",
+     "sha1": "c6235f3311591f0dab3ed4b68a3b29cf57b26d52",
+     "size": 17808,
+     "name": "TextEdit:ICS",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a91999 ICS",
+     "created": "1999-06-08",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "Newton Toolkit 1.6.4; platform file Newton 2.1 v5",
+       "platform": "Newton 2.1"
+      }
+     ],
+     "download": "unpacked/c6235f331159/ICSTextEdit.pkg",
+     "role": "part"
     }
    ],
-   "docs": [],
+   "docs": [
+    {
+     "file": "readme.txt",
+     "kind": "text",
+     "chars": 2925
+    },
+    {
+     "file": "ICSTextEdit.sit/readme",
+     "kind": "text",
+     "chars": 2925
+    }
+   ],
    "images": 0,
-   "archives": [],
+   "archives": [
+    {
+     "file": "ICSTextEdit.sit",
+     "unpacked": true
+    }
+   ],
    "notPackages": [],
+   "updatedOn": "2026-12-29",
+   "provenance": "From the authors' own collection, github.com/tomlogic/ics-newton-software, December 2026; also at newtoncity.org. By Dan Rowley and Tom Collins (Innovative Computer Solutions), under the MIT License.",
    "title": "ICSText Editor-IOBox",
    "appSymbols": [],
    "kind": "extension",
@@ -181334,7 +181374,7 @@
     "basis": "inferred"
    },
    "signatures": [],
-   "summary": null,
+   "summary": "The ICS Text Editor for the IOBox by Dan Rowley Copyright (C) 1999 Innovative Computer Solutions All Rights Reserved The ICS Text Editor is an alternate viewer/editor for the Newton 2.0 In/Out box (IOBox) which can be used to view/edit text items like email. It's primary advantage over the standard editor is that it can handle arbitrarily large documents without much difficulty (and without\u2026",
    "description": "An extension, titled ICS Text Editor, for the In/Out Box.",
    "descriptionSource": "title"
   },
@@ -200852,9 +200892,22 @@
      "chars": 21454
     },
     {
+     "file": "NewtCase-Docs.doc",
+     "kind": "word",
+     "chars": 48749,
+     "textDownload": "unpacked/807dc67ee053/NewtCase-Docs.txt",
+     "textSize": 56544
+    },
+    {
      "file": "gl3/gl3script/pm.txt",
      "kind": "text",
      "chars": 1494
+    },
+    {
+     "file": "NewtCase-Docs.pdf",
+     "kind": "pdf",
+     "download": "added/utilites/NewtCase/NewtCase-Docs.pdf",
+     "chars": 44165
     }
    ],
    "images": 0,
@@ -200865,6 +200918,8 @@
      "why": "not a Newton package"
     }
    ],
+   "updatedOn": "2026-12-29",
+   "provenance": "From the authors' own collection, github.com/tomlogic/ics-newton-software, December 2026; also at newtoncity.org. By Dan Rowley and Tom Collins (Innovative Computer Solutions), under the MIT License.",
    "title": "NewtCase PkgMgr",
    "appSymbols": [
     "10061 Script:packman:ICS",
@@ -217651,6 +217706,50 @@
      ],
      "download": "unna/utilites/menus/BarKeep1.03/killbb31.pkg",
      "role": "part"
+    },
+    {
+     "file": "bk_103.sit/BK103s.pkg",
+     "sha1": "289927401216067d054bbc83a4ae08c0eef9dfa2",
+     "size": 41092,
+     "name": "BarKeep:ICS",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a91997 Innovative Computer Solutions.",
+     "created": "1997-09-08",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "Newton Toolkit 1.6.4b2c2; platform file Newton 2.1 v5",
+       "platform": "Newton 2.1"
+      }
+     ],
+     "download": "unpacked/289927401216/BK103s.pkg",
+     "role": "part"
+    },
+    {
+     "file": "bk_103.sit/KILLBB31.pkg",
+     "sha1": "02670743ddd4576cb9bdb3273c51716b92b830d8",
+     "size": 14396,
+     "name": "KillBBExtension:ICS",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a91996-97 ICS",
+     "created": "1997-09-07",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "Newton Toolkit 1.6.4b2c2; platform file Newton 2.1 v5",
+       "platform": "Newton 2.1"
+      }
+     ],
+     "download": "unpacked/02670743ddd4/KILLBB31.pkg",
+     "role": "part"
     }
    ],
    "docs": [
@@ -217658,11 +217757,23 @@
      "file": "readme.txt",
      "kind": "text",
      "chars": 12007
+    },
+    {
+     "file": "bk_103.sit/README",
+     "kind": "text",
+     "chars": 12007
     }
    ],
    "images": 0,
-   "archives": [],
+   "archives": [
+    {
+     "file": "bk_103.sit",
+     "unpacked": true
+    }
+   ],
    "notPackages": [],
+   "updatedOn": "2026-12-29",
+   "provenance": "From the authors' own collection, github.com/tomlogic/ics-newton-software, December 2026; also at newtoncity.org. By Dan Rowley and Tom Collins (Innovative Computer Solutions), under the MIT License.",
    "title": "BarKeep",
    "appSymbols": [],
    "kind": "extension",
@@ -218554,6 +218665,93 @@
      ],
      "download": "unna/utilites/menus/GestureLaunch3Demo/scripts3.pkg",
      "role": "main"
+    },
+    {
+     "file": "gl3demo.sit/gl3demo/KillBB31.pkg",
+     "sha1": "02670743ddd4576cb9bdb3273c51716b92b830d8",
+     "size": 14396,
+     "name": "KillBBExtension:ICS",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a91996-97 ICS",
+     "created": "1997-09-07",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "Newton Toolkit 1.6.4b2c2; platform file Newton 2.1 v5",
+       "platform": "Newton 2.1"
+      }
+     ],
+     "download": "unpacked/02670743ddd4/KillBB31.pkg",
+     "role": "main"
+    },
+    {
+     "file": "gl3demo.sit/gl3demo/scripts30.pkg",
+     "sha1": "938a844eb548d162e5a17ee6a2894effbeba68a4",
+     "size": 76244,
+     "name": "scripts:ICS",
+     "signature": "package1",
+     "version": 210,
+     "copyright": "\u00a91997 ICS",
+     "created": "1997-09-08",
+     "autoRemove": true,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "Newton Toolkit 1.6.4b2c2; platform file Newton 2.1 v5",
+       "platform": "Newton 2.1"
+      }
+     ],
+     "download": "unpacked/938a844eb548/scripts30.pkg",
+     "role": "main"
+    },
+    {
+     "file": "gl3demo.sit/gl3demo/NewStats.pkg",
+     "sha1": "ea5bead3880f1f990ce0d7629298da03566eccbf",
+     "size": 1948,
+     "name": "NewStats:ICS",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "1997 ICS",
+     "created": "1997-05-23",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": ":ObjectsNoDebug:NewStats.sym@0x00000394"
+      }
+     ],
+     "download": "unpacked/ea5bead3880f/NewStats.pkg",
+     "role": "main"
+    },
+    {
+     "file": "gl3demo.sit/gl3demo/GL30demo.pkg",
+     "sha1": "112e78487280de3ca73701156f7d9830261e6981",
+     "size": 133112,
+     "name": "BarKeep:ICS",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a91997 Innovative Computer Solutions.",
+     "created": "1997-09-08",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "Newton Toolkit 1.6.4b2c2; platform file Newton 2.1 v5",
+       "platform": "Newton 2.1"
+      }
+     ],
+     "download": "unpacked/112e78487280/GL30demo.pkg",
+     "role": "main"
     }
    ],
    "docs": [
@@ -218563,9 +218761,19 @@
      "chars": 15729
     },
     {
+     "file": "gl3demo.sit/gl3demo/README.pc",
+     "kind": "text",
+     "chars": 15783
+    },
+    {
      "file": "scripts.txt",
      "kind": "text",
      "chars": 12529
+    },
+    {
+     "file": "gl3demo.sit/gl3demo/scripts.txt",
+     "kind": "text",
+     "chars": 16058
     },
     {
      "file": "ncdocs.pdf",
@@ -218574,14 +218782,32 @@
      "chars": 72044
     },
     {
+     "file": "gl3demo.sit/gl3demo/NCDocs.pdf",
+     "kind": "pdf",
+     "download": "unpacked/c6c877810622/NCDocs.pdf",
+     "chars": 72044
+    },
+    {
      "file": "readme.mac",
+     "kind": "source",
+     "chars": 15783
+    },
+    {
+     "file": "gl3demo.sit/gl3demo/README.mac",
      "kind": "source",
      "chars": 15783
     }
    ],
    "images": 0,
-   "archives": [],
+   "archives": [
+    {
+     "file": "gl3demo.sit",
+     "unpacked": true
+    }
+   ],
    "notPackages": [],
+   "updatedOn": "2026-12-29",
+   "provenance": "From the authors' own collection, github.com/tomlogic/ics-newton-software, December 2026; also at newtoncity.org. By Dan Rowley and Tom Collins (Innovative Computer Solutions), under the MIT License.",
    "title": "Gesture Launch 3Demo",
    "appSymbols": [],
    "kind": "extension",
@@ -225862,6 +226088,48 @@
      ],
      "download": "unna/utilites/notes_enhancements/InLine1.2/InLine.pkg",
      "role": "main"
+    },
+    {
+     "file": "inLine-12.sit/InLine.pkg",
+     "sha1": "0c618cad6b45fe301eaa7b75514767feb3aee7b5",
+     "size": 8828,
+     "name": "InLineOutLine:ICS",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91994 Innovative Computer Solutions. All rights reserved.",
+     "created": "1994-12-04",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "unpacked/0c618cad6b45/InLine.pkg",
+     "role": "part"
+    },
+    {
+     "file": "inline12.zip/InLine.pkg",
+     "sha1": "0c618cad6b45fe301eaa7b75514767feb3aee7b5",
+     "size": 8828,
+     "name": "InLineOutLine:ICS",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91994 Innovative Computer Solutions. All rights reserved.",
+     "created": "1994-12-04",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "unpacked/0c618cad6b45/InLine.pkg",
+     "role": "part"
     }
    ],
    "docs": [
@@ -225871,14 +226139,40 @@
      "chars": 4242
     },
     {
+     "file": "inLine-12.sit/ReadMe.dos",
+     "kind": "text",
+     "chars": 4242
+    },
+    {
+     "file": "inline12.zip/ReadMe.dos",
+     "kind": "text",
+     "chars": 4242
+    },
+    {
      "file": "ReadMe.mac",
+     "kind": "source",
+     "chars": 4191
+    },
+    {
+     "file": "inLine-12.sit/ReadMe.mac",
      "kind": "source",
      "chars": 4191
     }
    ],
    "images": 0,
-   "archives": [],
+   "archives": [
+    {
+     "file": "inLine-12.sit",
+     "unpacked": true
+    },
+    {
+     "file": "inline12.zip",
+     "unpacked": true
+    }
+   ],
    "notPackages": [],
+   "updatedOn": "2026-12-29",
+   "provenance": "From the authors' own collection, github.com/tomlogic/ics-newton-software, December 2026; also at newtoncity.org. By Dan Rowley and Tom Collins (Innovative Computer Solutions), under the MIT License.",
    "title": "InLineOutLine",
    "appSymbols": [],
    "kind": "extension",
@@ -266527,6 +266821,310 @@
    "descriptionSource": "about"
   },
   {
+   "id": "utilites-newtcasepkgmgrdemo1-04",
+   "path": "utilites/NewtCasePkgMgrDemo1.04",
+   "category": [
+    "utilites"
+   ],
+   "folder": "NewtCasePkgMgrDemo1.04",
+   "packages": [
+    {
+     "file": "PkgMgr-Demo-104.sit/PkgMgr Demo 1.04/PkgMgr.pkg",
+     "sha1": "73f90cb7e3b24f6b69cf05b810f0ddffbcf77649",
+     "size": 79256,
+     "name": "NewtCasePkgMgr:ICS",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a91993-1995 ICS, All Rights Reserved.",
+     "created": "1996-04-07",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "ncpm:ICS",
+       "title": "NewtCase PkgMgr",
+       "viewSize": [
+        239,
+        319
+       ]
+      }
+     ],
+     "download": "unpacked/73f90cb7e3b2/PkgMgr.pkg",
+     "role": "main"
+    },
+    {
+     "file": "PkgMgr.pkg",
+     "sha1": "73f90cb7e3b24f6b69cf05b810f0ddffbcf77649",
+     "size": 79256,
+     "name": "NewtCasePkgMgr:ICS",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a91993-1995 ICS, All Rights Reserved.",
+     "created": "1996-04-07",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "ncpm:ICS",
+       "title": "NewtCase PkgMgr",
+       "viewSize": [
+        239,
+        319
+       ]
+      }
+     ],
+     "download": "added/utilites/NewtCasePkgMgrDemo1.04/PkgMgr.pkg",
+     "role": "part"
+    }
+   ],
+   "docs": [
+    {
+     "file": "ReadMe.PC",
+     "kind": "text",
+     "chars": 6456
+    },
+    {
+     "file": "PkgMgr-Demo-104.sit/PkgMgr Demo 1.04/ReadMe.PC",
+     "kind": "text",
+     "chars": 6456
+    },
+    {
+     "file": "ReadMe.Mac",
+     "kind": "source",
+     "chars": 6310
+    },
+    {
+     "file": "PkgMgr-Demo-104.sit/PkgMgr Demo 1.04/ReadMe.Mac",
+     "kind": "source",
+     "chars": 6310
+    }
+   ],
+   "images": 0,
+   "archives": [
+    {
+     "file": "PkgMgr-Demo-104.sit",
+     "unpacked": true
+    }
+   ],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-29",
+   "provenance": "From the authors' own collection, github.com/tomlogic/ics-newton-software, December 2026; also at newtoncity.org. By Dan Rowley and Tom Collins (Innovative Computer Solutions), under the MIT License.",
+   "title": "NewtCase Package Manager 1.04 (demo)",
+   "appSymbols": [
+    "ncpm:ICS"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "2.0",
+    "os1": false,
+    "os20": true,
+    "os21": true,
+    "mp100": false,
+    "mp120_20": true,
+    "mp2000": true,
+    "emate": true,
+    "viewSize": [
+     239,
+     319
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "ICS"
+   ],
+   "summary": "NewtCase Package Manager Demo Version (C)1995-6 Innovative Computer Solutions, All Rights Reserved Written by Dan Rowley, Documentation by Tom Collins Overview -------- In addition to adding new features to the Extras Drawer, the Package Manager provides an alternate interface for managing your packages. When installed, your Extras Drawer lets you freeze and thaw packages in groups and launch\u2026",
+   "icon": "icons/utilites-newtcasepkgmgrdemo1-04.png",
+   "genericIcon": false,
+   "note": "This demo stops working 30 days after you install it. The full version 1.2 is in the entry NewtCase PkgMgr.",
+   "curated": [
+    "note",
+    "title"
+   ],
+   "description": "Freezes and thaws packages in groups to save memory, launches frozen ones, and shows details of every package. A demo of part of the NewtCase 3.0 suite.",
+   "descriptionSource": "hand"
+  },
+  {
+   "id": "utilites-newtcasepkgmgrdemo1-09",
+   "path": "utilites/NewtCasePkgMgrDemo1.09",
+   "category": [
+    "utilites"
+   ],
+   "folder": "NewtCasePkgMgrDemo1.09",
+   "packages": [
+    {
+     "file": "ncpm109d.pkg",
+     "sha1": "9e062e31569880346ba08d48571eea189c137738",
+     "size": 80092,
+     "name": "NewtCasePkgMgr:ICS",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a91993-1995 ICS, All Rights Reserved...",
+     "created": "1997-05-08",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "ncpm:ICS",
+       "title": "NewtCase PkgMgr",
+       "viewSize": [
+        239,
+        319
+       ],
+       "iconPro": true
+      }
+     ],
+     "download": "added/utilites/NewtCasePkgMgrDemo1.09/ncpm109d.pkg",
+     "role": "main"
+    },
+    {
+     "file": "pmdemo19.sit/ncpm109d.pkg",
+     "sha1": "9e062e31569880346ba08d48571eea189c137738",
+     "size": 80092,
+     "name": "NewtCasePkgMgr:ICS",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a91993-1995 ICS, All Rights Reserved...",
+     "created": "1997-05-08",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "ncpm:ICS",
+       "title": "NewtCase PkgMgr",
+       "viewSize": [
+        239,
+        319
+       ],
+       "iconPro": true
+      }
+     ],
+     "download": "unpacked/9e062e315698/ncpm109d.pkg",
+     "role": "part"
+    },
+    {
+     "file": "pmdemo19.zip/NCPM109D.PKG",
+     "sha1": "9e062e31569880346ba08d48571eea189c137738",
+     "size": 80092,
+     "name": "NewtCasePkgMgr:ICS",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a91993-1995 ICS, All Rights Reserved...",
+     "created": "1997-05-08",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "ncpm:ICS",
+       "title": "NewtCase PkgMgr",
+       "viewSize": [
+        239,
+        319
+       ],
+       "iconPro": true
+      }
+     ],
+     "download": "unpacked/9e062e315698/NCPM109D.PKG",
+     "role": "part"
+    }
+   ],
+   "docs": [
+    {
+     "file": "ReadMe.PC",
+     "kind": "text",
+     "chars": 7643
+    },
+    {
+     "file": "pmdemo19.sit/ReadMe.PC",
+     "kind": "text",
+     "chars": 7643
+    },
+    {
+     "file": "pmdemo19.zip/README.PC",
+     "kind": "text",
+     "chars": 7643
+    },
+    {
+     "file": "ReadMe.Mac",
+     "kind": "source",
+     "chars": 7645
+    },
+    {
+     "file": "pmdemo19.sit/ReadMe.Mac",
+     "kind": "source",
+     "chars": 7645
+    },
+    {
+     "file": "pmdemo19.zip/README.MAC",
+     "kind": "source",
+     "chars": 7645
+    }
+   ],
+   "images": 0,
+   "archives": [
+    {
+     "file": "pmdemo19.sit",
+     "unpacked": true
+    },
+    {
+     "file": "pmdemo19.zip",
+     "unpacked": true
+    }
+   ],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-29",
+   "provenance": "From the authors' own collection, github.com/tomlogic/ics-newton-software, December 2026; also at newtoncity.org. By Dan Rowley and Tom Collins (Innovative Computer Solutions), under the MIT License.",
+   "title": "NewtCase Package Manager 1.09 (demo)",
+   "appSymbols": [
+    "ncpm:ICS"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "2.0",
+    "os1": false,
+    "os20": true,
+    "os21": true,
+    "mp100": false,
+    "mp120_20": true,
+    "mp2000": true,
+    "emate": true,
+    "viewSize": [
+     239,
+     319
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "ICS"
+   ],
+   "summary": "NewtCase Package Manager Demo Version (C)1995-7 Innovative Computer Solutions, All Rights Reserved Written by Dan Rowley, Documentation by Tom Collins ***Introduction In addition to adding new features to the Extras Drawer, the NewtCase Package Manager provides an alternate interface for managing your packages. This is a Demo version of the Package Manager. It will expire 30-days after you\u2026",
+   "icon": "icons/utilites-newtcasepkgmgrdemo1-09.png",
+   "genericIcon": false,
+   "note": "This demo stops working 30 days after you install it. The full version 1.2 is in the entry NewtCase PkgMgr.",
+   "curated": [
+    "note",
+    "title"
+   ],
+   "description": "Freezes and thaws packages in groups to save memory, launches frozen ones, and shows details of every package. A later demo, from 1997, of part of the NewtCase 3 suite.",
+   "descriptionSource": "hand"
+  },
+  {
    "id": "utilites-newtinfo0-9b8",
    "path": "utilites/NewtInfo0.9B8",
    "category": [
@@ -269359,6 +269957,137 @@
    "descriptionSource": "about"
   },
   {
+   "id": "utilites-dates-enhancements-whattodo1-0",
+   "path": "utilites/dates_enhancements/WhatToDo1.0",
+   "category": [
+    "utilites",
+    "dates_enhancements"
+   ],
+   "folder": "WhatToDo1.0",
+   "packages": [
+    {
+     "file": "WhatToDo-10.sit/WhatToDo-10/WhatToDo.pkg",
+     "sha1": "811c9df55679789d02d4fd708b4816cf15eb4058",
+     "size": 55000,
+     "name": "WhatToDO:ICS",
+     "signature": "package1",
+     "version": 100,
+     "copyright": "\u00a91996 ICS",
+     "created": "1996-10-14",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "WhatToDo:ICS",
+       "title": "What to Do",
+       "viewSize": [
+        220,
+        220
+       ]
+      }
+     ],
+     "download": "unpacked/811c9df55679/WhatToDo.pkg",
+     "role": "main"
+    },
+    {
+     "file": "WhatToDo.pkg",
+     "sha1": "811c9df55679789d02d4fd708b4816cf15eb4058",
+     "size": 55000,
+     "name": "WhatToDO:ICS",
+     "signature": "package1",
+     "version": 100,
+     "copyright": "\u00a91996 ICS",
+     "created": "1996-10-14",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "WhatToDo:ICS",
+       "title": "What to Do",
+       "viewSize": [
+        220,
+        220
+       ]
+      }
+     ],
+     "download": "added/utilites/dates_enhancements/WhatToDo1.0/WhatToDo.pkg",
+     "role": "part"
+    }
+   ],
+   "docs": [
+    {
+     "file": "Readme.PC",
+     "kind": "text",
+     "chars": 8721
+    },
+    {
+     "file": "WhatToDo-10.sit/WhatToDo-10/Readme.PC",
+     "kind": "text",
+     "chars": 8721
+    },
+    {
+     "file": "Readme.Mac",
+     "kind": "source",
+     "chars": 8647
+    },
+    {
+     "file": "WhatToDo-10.sit/WhatToDo-10/Readme.Mac",
+     "kind": "source",
+     "chars": 8647
+    }
+   ],
+   "images": 0,
+   "archives": [
+    {
+     "file": "WhatToDo-10.sit",
+     "unpacked": true
+    }
+   ],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-29",
+   "provenance": "From the authors' own collection, github.com/tomlogic/ics-newton-software, December 2026; also at newtoncity.org. By Dan Rowley and Tom Collins (Innovative Computer Solutions), under the MIT License.",
+   "title": "What to Do 1.0",
+   "appSymbols": [
+    "WhatToDo:ICS"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "2.0",
+    "os1": false,
+    "os20": true,
+    "os21": true,
+    "mp100": false,
+    "mp120_20": true,
+    "mp2000": true,
+    "emate": true,
+    "viewSize": [
+     220,
+     220
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "ICS"
+   ],
+   "summary": "What to Do\u2122 ToDo enhancement for Newton 2.0 by Dan Rowley <dan@newts.com> Copyright 1996, Innovative Computer Solutions Version: 1.0 Released: 10/20/96 ***What is What to Do? What to Do is an enhancement for the built-in ToDo manager which provides several powerful new features: *) The ability to add notes to a ToDo item. *) The ability to add several ToDo items in succession, without having to\u2026",
+   "icon": "icons/utilites-dates-enhancements-whattodo1-0.png",
+   "genericIcon": false,
+   "note": "Shareware with a 14-day trial. The authors now publish registration codes for everyone, at github.com/tomlogic/ics-newton-software.",
+   "curated": [
+    "note",
+    "title"
+   ],
+   "description": "Adds to the built-in To Do list: notes on items, several new items in a row, and quick entry without opening Dates. From October 1996.",
+   "descriptionSource": "hand"
+  },
+  {
    "id": "utilites-formulas-enhancements-taxcalc1-3",
    "path": "utilites/formulas_enhancements/TaxCalc1.3",
    "category": [
@@ -269859,6 +270588,434 @@
    ],
    "description": "A small palette of characters that are hard to write by hand, which you can drag anywhere.",
    "descriptionSource": "about"
+  },
+  {
+   "id": "utilites-menus-barkeep1-0",
+   "path": "utilites/menus/BarKeep1.0",
+   "category": [
+    "utilites",
+    "menus"
+   ],
+   "folder": "BarKeep1.0",
+   "packages": [
+    {
+     "file": "KillBB10.pkg",
+     "sha1": "4d6bbbbbe6a81f830e575d2b9cf00faacf260bde",
+     "size": 14324,
+     "name": "KillBBExtension:ICS",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a91996-97 ICS",
+     "created": "1997-05-28",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "added/utilites/menus/BarKeep1.0/KillBB10.pkg",
+     "role": "part"
+    },
+    {
+     "file": "bk10.pkg",
+     "sha1": "eb497795fd0827e51ea4c4a1186fa0b8cb178c53",
+     "size": 39880,
+     "name": "BarKeep:ICS",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a91997 Innovative Computer Solutions.",
+     "created": "1997-05-28",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "added/utilites/menus/BarKeep1.0/bk10.pkg",
+     "role": "main"
+    },
+    {
+     "file": "bk_10.sit/KillBB10.pkg",
+     "sha1": "4d6bbbbbe6a81f830e575d2b9cf00faacf260bde",
+     "size": 14324,
+     "name": "KillBBExtension:ICS",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a91996-97 ICS",
+     "created": "1997-05-28",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "unpacked/4d6bbbbbe6a8/KillBB10.pkg",
+     "role": "part"
+    },
+    {
+     "file": "bk_10.sit/bk10.pkg",
+     "sha1": "eb497795fd0827e51ea4c4a1186fa0b8cb178c53",
+     "size": 39880,
+     "name": "BarKeep:ICS",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a91997 Innovative Computer Solutions.",
+     "created": "1997-05-28",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "unpacked/eb497795fd08/bk10.pkg",
+     "role": "part"
+    },
+    {
+     "file": "bk_10.zip/KILLBB10.PKG",
+     "sha1": "4d6bbbbbe6a81f830e575d2b9cf00faacf260bde",
+     "size": 14324,
+     "name": "KillBBExtension:ICS",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a91996-97 ICS",
+     "created": "1997-05-28",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "unpacked/4d6bbbbbe6a8/KILLBB10.PKG",
+     "role": "part"
+    },
+    {
+     "file": "bk_10.zip/BK10.PKG",
+     "sha1": "eb497795fd0827e51ea4c4a1186fa0b8cb178c53",
+     "size": 39880,
+     "name": "BarKeep:ICS",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a91997 Innovative Computer Solutions.",
+     "created": "1997-05-28",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "unpacked/eb497795fd08/BK10.PKG",
+     "role": "part"
+    }
+   ],
+   "docs": [
+    {
+     "file": "README.txt",
+     "kind": "text",
+     "chars": 10982
+    },
+    {
+     "file": "bk_10.sit/README",
+     "kind": "text",
+     "chars": 10982
+    },
+    {
+     "file": "bk_10.sit/README_PC",
+     "kind": "text",
+     "chars": 10981
+    },
+    {
+     "file": "bk_10.zip/README",
+     "kind": "text",
+     "chars": 10982
+    },
+    {
+     "file": "bk_10.zip/README_P",
+     "kind": "text",
+     "chars": 10981
+    }
+   ],
+   "images": 0,
+   "archives": [
+    {
+     "file": "bk_10.sit",
+     "unpacked": true
+    },
+    {
+     "file": "bk_10.zip",
+     "unpacked": true
+    }
+   ],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-29",
+   "provenance": "From the authors' own collection, github.com/tomlogic/ics-newton-software, December 2026; also at newtoncity.org. By Dan Rowley and Tom Collins (Innovative Computer Solutions), under the MIT License.",
+   "title": "BarKeep 1.0",
+   "appSymbols": [],
+   "kind": "extension",
+   "compat": {
+    "minOS": "2.1",
+    "os1": false,
+    "os20": false,
+    "os21": true,
+    "mp100": false,
+    "mp120_20": false,
+    "mp2000": true,
+    "emate": false,
+    "viewSize": null,
+    "basis": "inferred"
+   },
+   "signatures": [],
+   "summary": "BarKeep\u00c5 Buttonbar enhancement for the MessagePad 2000 by Dan Rowley <dan@newts.com> Copyright \u00a91997, Innovative Computer Solutions Version : 1.0 Released : 5/31/97 ***A note about this version of BarKeep Although this is the first publicly released non-beta version of BarKeep, it is most assuredly not the last. We ran out of time to implement all of the features we wanted to implement, and we\u2026",
+   "note": "Version 1.03 is a separate entry, and newer. The authors now publish registration codes for everyone, at github.com/tomlogic/ics-newton-software.",
+   "curated": [
+    "compat",
+    "kind",
+    "note",
+    "title"
+   ],
+   "description": "Moves and restyles the button bar on the MessagePad 2000: any side of the screen, with room for more icons, and different settings for each way up. The first release, from May 1997.",
+   "descriptionSource": "hand"
+  },
+  {
+   "id": "utilites-menus-gesturelaunch2-01",
+   "path": "utilites/menus/GestureLaunch2.01",
+   "category": [
+    "utilites",
+    "menus"
+   ],
+   "folder": "GestureLaunch2.01",
+   "packages": [
+    {
+     "file": "GScripts-Full.sit/GScripts-Full/scripts.pkg",
+     "sha1": "4d51328d0f8a834f998a7b382d934ca75084cfda",
+     "size": 32248,
+     "name": "scripts:ICS",
+     "signature": "package1",
+     "version": 210,
+     "copyright": "\u00a91993-1996 Innovative Computer Solutions. All rights reserved.",
+     "created": "1996-07-14",
+     "autoRemove": true,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "unpacked/4d51328d0f8a/scripts.pkg",
+     "role": "main"
+    },
+    {
+     "file": "GScripts-Lite.sit/GScripts-Lite/scripts.pkg",
+     "sha1": "e4e3e43015df647df4c67f93b4f017b4ea02b65e",
+     "size": 22908,
+     "name": "scripts:ICS",
+     "signature": "package1",
+     "version": 210,
+     "copyright": "\u00a91993-1996 Innovative Computer Solutions. All rights reserved.",
+     "created": "1996-07-14",
+     "autoRemove": true,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "unpacked/e4e3e43015df/scripts.pkg",
+     "role": "main"
+    },
+    {
+     "file": "GestureLaunch-201.sit/scripts.pkg",
+     "sha1": "e4e3e43015df647df4c67f93b4f017b4ea02b65e",
+     "size": 22908,
+     "name": "scripts:ICS",
+     "signature": "package1",
+     "version": 210,
+     "copyright": "\u00a91993-1996 Innovative Computer Solutions. All rights reserved.",
+     "created": "1996-07-14",
+     "autoRemove": true,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "unpacked/e4e3e43015df/scripts.pkg",
+     "role": "main"
+    },
+    {
+     "file": "GestureLaunch-201.sit/GestureLaunch 2.01/gLaunch.pkg",
+     "sha1": "067850b353389e415630392f975f077b3c5d924b",
+     "size": 22128,
+     "name": "GL2Lite:ICS",
+     "signature": "package1",
+     "version": 2,
+     "copyright": "\u00a91995-6 Innovative Computer Solutions. All rights reserved.",
+     "created": "1996-04-06",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "unpacked/067850b35338/gLaunch.pkg",
+     "role": "main"
+    },
+    {
+     "file": "gLaunch.pkg",
+     "sha1": "067850b353389e415630392f975f077b3c5d924b",
+     "size": 22128,
+     "name": "GL2Lite:ICS",
+     "signature": "package1",
+     "version": 2,
+     "copyright": "\u00a91995-6 Innovative Computer Solutions. All rights reserved.",
+     "created": "1996-04-06",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "added/utilites/menus/GestureLaunch2.01/gLaunch.pkg",
+     "role": "main"
+    },
+    {
+     "file": "scripts.pkg",
+     "sha1": "e4e3e43015df647df4c67f93b4f017b4ea02b65e",
+     "size": 22908,
+     "name": "scripts:ICS",
+     "signature": "package1",
+     "version": 210,
+     "copyright": "\u00a91993-1996 Innovative Computer Solutions. All rights reserved.",
+     "created": "1996-07-14",
+     "autoRemove": true,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "added/utilites/menus/GestureLaunch2.01/scripts.pkg",
+     "role": "main"
+    }
+   ],
+   "docs": [
+    {
+     "file": "ReadMe.PC",
+     "kind": "text",
+     "chars": 5173
+    },
+    {
+     "file": "GestureLaunch-201.sit/GestureLaunch 2.01/ReadMe.PC",
+     "kind": "text",
+     "chars": 5173
+    },
+    {
+     "file": "GScripts-Full.sit/GScripts-Full/ReadMe.Win",
+     "kind": "text",
+     "chars": 4410
+    },
+    {
+     "file": "GScripts-Lite.sit/GScripts-Lite/ReadMe.Win",
+     "kind": "text",
+     "chars": 4410
+    },
+    {
+     "file": "ReadMe.Mac",
+     "kind": "source",
+     "chars": 5156
+    },
+    {
+     "file": "GestureLaunch-201.sit/GestureLaunch 2.01/ReadMe.Mac",
+     "kind": "source",
+     "chars": 5156
+    },
+    {
+     "file": "GScripts-Full.sit/GScripts-Full/ReadMe.Mac",
+     "kind": "source",
+     "chars": 4410
+    },
+    {
+     "file": "GScripts-Lite.sit/GScripts-Lite/ReadMe.Mac",
+     "kind": "source",
+     "chars": 4410
+    }
+   ],
+   "images": 0,
+   "archives": [
+    {
+     "file": "GScripts-Full.sit",
+     "unpacked": true
+    },
+    {
+     "file": "GScripts-Lite.sit",
+     "unpacked": true
+    },
+    {
+     "file": "GestureLaunch-201.sit",
+     "unpacked": true
+    }
+   ],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-29",
+   "provenance": "From the authors' own collection, github.com/tomlogic/ics-newton-software, December 2026; also at newtoncity.org. By Dan Rowley and Tom Collins (Innovative Computer Solutions), under the MIT License.",
+   "title": "GestureLaunch Lite 2.01",
+   "appSymbols": [],
+   "kind": "extension",
+   "compat": {
+    "minOS": "2.0",
+    "os1": false,
+    "os20": true,
+    "os21": true,
+    "mp100": false,
+    "mp120_20": true,
+    "mp2000": true,
+    "emate": true,
+    "viewSize": null,
+    "basis": "inferred"
+   },
+   "signatures": [],
+   "summary": "GestureLaunch Lite (C)1995 Innovative Computer Solutions, All Rights Reserved Written by Dan Rowley, Documentation by Tom Collins < Overview > GestureLaunch is ICS's answer to button bars and package launchers. Now you can assign up to four actions to each built-in button for a total of 24 different actions that are always available and don't take up as much heap or screen space as a button bar.\u2026",
+   "note": "Install both packages: gLaunch.pkg and scripts.pkg. The scripts package removes itself once it has done its work. The authors now publish registration codes for everyone, at github.com/tomlogic/ics-newton-software.",
+   "curated": [
+    "kind",
+    "note",
+    "title"
+   ],
+   "description": "Gives each of the built-in buttons below the screen up to four extra actions, set off by gestures, to open programs or run small scripts. This is the Lite version, from 1995.",
+   "descriptionSource": "hand"
   },
   {
    "id": "utilites-menus-hiddenmenus1-0",
@@ -273272,6 +274429,139 @@
    ],
    "description": "Sets separate sleep times for battery and AC power, puts the Newton to sleep even when an application keeps it awake, and adds a corner to tap for sleep.",
    "descriptionSource": "about"
+  },
+  {
+   "id": "utilites-power-sleepaid2-1",
+   "path": "utilites/power/SleepAid2.1",
+   "category": [
+    "utilites",
+    "power"
+   ],
+   "folder": "SleepAid2.1",
+   "packages": [
+    {
+     "file": "SleepAid-21.sit/SleepAid 2.1/SleepAid.pkg",
+     "sha1": "b2a3e93cf1be0a7e3ae05f0b16efc463369e4c32",
+     "size": 22068,
+     "name": "SleepAid:ICS",
+     "signature": "package1",
+     "version": 210,
+     "copyright": "\u00a91994-6 Innovative Computer Solutions",
+     "created": "1996-07-05",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "SleepAid:ICS",
+       "title": "SleepAid",
+       "viewSize": [
+        200,
+        150
+       ],
+       "viewJustify": 80
+      }
+     ],
+     "download": "unpacked/b2a3e93cf1be/SleepAid.pkg",
+     "role": "main"
+    },
+    {
+     "file": "SleepAid.pkg",
+     "sha1": "b2a3e93cf1be0a7e3ae05f0b16efc463369e4c32",
+     "size": 22068,
+     "name": "SleepAid:ICS",
+     "signature": "package1",
+     "version": 210,
+     "copyright": "\u00a91994-6 Innovative Computer Solutions",
+     "created": "1996-07-05",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "SleepAid:ICS",
+       "title": "SleepAid",
+       "viewSize": [
+        200,
+        150
+       ],
+       "viewJustify": 80
+      }
+     ],
+     "download": "added/utilites/power/SleepAid2.1/SleepAid.pkg",
+     "role": "part"
+    }
+   ],
+   "docs": [
+    {
+     "file": "ReadMe.PC",
+     "kind": "text",
+     "chars": 8466
+    },
+    {
+     "file": "SleepAid-21.sit/SleepAid 2.1/ReadMe.PC",
+     "kind": "text",
+     "chars": 8466
+    },
+    {
+     "file": "ReadMe.Mac",
+     "kind": "source",
+     "chars": 8568
+    },
+    {
+     "file": "SleepAid-21.sit/SleepAid 2.1/ReadMe.Mac",
+     "kind": "source",
+     "chars": 8568
+    }
+   ],
+   "images": 0,
+   "archives": [
+    {
+     "file": "SleepAid-21.sit",
+     "unpacked": true
+    }
+   ],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-29",
+   "provenance": "From the authors' own collection, github.com/tomlogic/ics-newton-software, December 2026; also at newtoncity.org. By Dan Rowley and Tom Collins (Innovative Computer Solutions), under the MIT License.",
+   "title": "SleepAid 2.1",
+   "appSymbols": [
+    "SleepAid:ICS"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "2.0",
+    "os1": false,
+    "os20": true,
+    "os21": true,
+    "mp100": false,
+    "mp120_20": true,
+    "mp2000": true,
+    "emate": true,
+    "viewSize": [
+     200,
+     150
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "ICS"
+   ],
+   "summary": "SleepAid 2.1 (C)1994-5 Innovative Computer Solutions, All Rights Reserved Written by Dan Rowley, Documentation/Icons by Tom Collins < Overview > SleepAid covers all aspects of power management on your OS 2.0 Newton. It replaces the default \"Sleep\" preferences allowing you to set two sleep times - one for battery and one for AC. Users with backlit Newtons can set two separate backlight timeouts.\u2026",
+   "icon": "icons/utilites-power-sleepaid2-1.png",
+   "genericIcon": false,
+   "note": "Delete any earlier SleepAid first. For Newton OS 1.x, use SleepAid 1.3.",
+   "curated": [
+    "note",
+    "title"
+   ],
+   "description": "Power management for Newton OS 2.0 and later: separate sleep and backlight times for battery and mains power, one-tap sleep in a screen corner, and a free memory reading in another.",
+   "descriptionSource": "hand"
   },
   {
    "id": "utilites-system-enhancements-appmemory2-1",

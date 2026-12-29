@@ -1,6 +1,19 @@
 {
  "id": "internet-email-icstexteditor-iobox",
- "docs": [],
+ "docs": [
+  {
+   "file": "readme.txt",
+   "kind": "text",
+   "text": "The ICS Text Editor for the IOBox\nby Dan Rowley\nCopyright (C) 1999 Innovative Computer Solutions\nAll Rights Reserved\n\n\nThe ICS Text Editor is an alternate viewer/editor for the\nNewton 2.0 In/Out box (IOBox) which can be used to view/edit\ntext items like email.  It's primary advantage over the\nstandard editor is that it can handle arbitrarily large\ndocuments without much difficulty (and without running out\nof heap), and should be able to view large text documents\nmuch more quickly than the standard viewer or other available\nviewers.\n\nThe ICS Text Editor is pretty much a release of a product\nthat was never finished, so there are rough edges and\nbehaviors which could be considered 'sub-optimal.'  Rather\nthan just shelve the project altogether, we decided to release\nit as unsupported freeware.\n\nDISCLAIMER OF WARRANTY -\n\tThis software is provided AS-IS without any warranty of any\n\tkind.  No warranties are made or implied regarding\n\tmerchantability or fitness to a particular purpose.\n\nThis software is FREEWARE and provided as a gift to the\nnewton community.  As such, it is UNSUPPORTED software -\nno updates are anticipated, and no technical support of\nany kind is available.\n\nIf you are a developer and would like to take over development\nof the ICS Text Editor, please contact the author, Dan Rowley,\ndirectly at dan@newts.com.  We would prefer that the editor\nremained free, and must retain ICS credit and attribution.\n\nTo use the ICS Text Editor, simply install it to your Newton\nusing the usual methods (NCU, MBU, Newton Package Installer,\nX-Port, etc).  Next time you view an eligible item in the\nInBox or Outbox, you can choose the ICS Text Editor from the\n\"Show\" popup  menu.  If there is no \"show\" menu or the ICS\nText Editor does not appear in the menu, then that item is\nnot an eligible item.  When viewing in the InBox, you are\nusually not permitted to edit the text, but you can select\ntext (for an email reply, for instance).  When editing large\ndocuments, you will notice a pause when scrolling to another\npage if you have made a change - this is the editor saving\nyour changes and is normal.  This pause will tend to increase\nwith the size of the document, but will only occur if you have\nactually made a change to the current page.\n\nThe scroll bar and scroll arrows at the right of the screen\noperate mostly as you would expect them to.  The scroll bar is\nproportional when idle, but not when you are actually dragging\nit.  You will notice that when you drag the scrollbar, the\ntext is not scrolled line-by-line, but can actually begin in\nthe middle of the line.  This is a limitation of the current\nscrolling mechanism.  Tapping on the up or down arrows will\nscroll by approximately one page-full of text.  You can not\ndrag-select beyond the edge of the current page, and scrolling\nwill cause the current selection to be cancelled.  Thus, there\nis no way to select more than one page-full of text.",
+   "chars": 2925
+  },
+  {
+   "file": "ICSTextEdit.sit/readme",
+   "kind": "text",
+   "text": "The ICS Text Editor for the IOBox\nby Dan Rowley\nCopyright (C) 1999 Innovative Computer Solutions\nAll Rights Reserved\n\n\nThe ICS Text Editor is an alternate viewer/editor for the\nNewton 2.0 In/Out box (IOBox) which can be used to view/edit\ntext items like email.  It's primary advantage over the\nstandard editor is that it can handle arbitrarily large\ndocuments without much difficulty (and without running out\nof heap), and should be able to view large text documents\nmuch more quickly than the standard viewer or other available\nviewers.\n\nThe ICS Text Editor is pretty much a release of a product\nthat was never finished, so there are rough edges and\nbehaviors which could be considered 'sub-optimal.'  Rather\nthan just shelve the project altogether, we decided to release\nit as unsupported freeware.\n\nDISCLAIMER OF WARRANTY -\n\tThis software is provided AS-IS without any warranty of any\n\tkind.  No warranties are made or implied regarding\n\tmerchantability or fitness to a particular purpose.\n\nThis software is FREEWARE and provided as a gift to the\nnewton community.  As such, it is UNSUPPORTED software -\nno updates are anticipated, and no technical support of\nany kind is available.\n\nIf you are a developer and would like to take over development\nof the ICS Text Editor, please contact the author, Dan Rowley,\ndirectly at dan@newts.com.  We would prefer that the editor\nremained free, and must retain ICS credit and attribution.\n\nTo use the ICS Text Editor, simply install it to your Newton\nusing the usual methods (NCU, MBU, Newton Package Installer,\nX-Port, etc).  Next time you view an eligible item in the\nInBox or Outbox, you can choose the ICS Text Editor from the\n\"Show\" popup  menu.  If there is no \"show\" menu or the ICS\nText Editor does not appear in the menu, then that item is\nnot an eligible item.  When viewing in the InBox, you are\nusually not permitted to edit the text, but you can select\ntext (for an email reply, for instance).  When editing large\ndocuments, you will notice a pause when scrolling to another\npage if you have made a change - this is the editor saving\nyour changes and is normal.  This pause will tend to increase\nwith the size of the document, but will only occur if you have\nactually made a change to the current page.\n\nThe scroll bar and scroll arrows at the right of the screen\noperate mostly as you would expect them to.  The scroll bar is\nproportional when idle, but not when you are actually dragging\nit.  You will notice that when you drag the scrollbar, the\ntext is not scrolled line-by-line, but can actually begin in\nthe middle of the line.  This is a limitation of the current\nscrolling mechanism.  Tapping on the up or down arrows will\nscroll by approximately one page-full of text.  You can not\ndrag-select beyond the edge of the current page, and scrolling\nwill cause the current selection to be cancelled.  Thus, there\nis no way to select more than one page-full of text.",
+   "chars": 2925
+  }
+ ],
  "images": [],
  "files": [
   {
@@ -8,6 +21,35 @@
    "size": 17808,
    "role": "package",
    "download": "unna/internet/email/ICSTextEditor-IOBox/ICSTextEdit.pkg"
+  },
+  {
+   "file": "ICSTextEdit.sit",
+   "size": 10662,
+   "role": "archive",
+   "download": "added/internet/email/ICSTextEditor-IOBox/ICSTextEdit.sit",
+   "added": true
+  },
+  {
+   "file": "ICSTextEdit.sit/readme",
+   "size": 2942,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "ICSTextEdit.sit/ICSTextEdit.pkg",
+   "size": 17808,
+   "role": "package",
+   "download": "unpacked/c6235f331159/ICSTextEdit.pkg",
+   "added": true
+  },
+  {
+   "file": "readme.txt",
+   "size": 2942,
+   "role": "document",
+   "kind": "text",
+   "download": "added/internet/email/ICSTextEditor-IOBox/readme.txt",
+   "added": true
   }
  ],
  "notPackages": []
