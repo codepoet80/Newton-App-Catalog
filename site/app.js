@@ -74,6 +74,10 @@
   var shown = PAGE;
   var $ = function (id) { return document.getElementById(id); };
 
+  // a note is plain text, except that [words](http://...) is a link
+  function noteHTML(s) {
+    return esc(s).replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, '<a href="$2">$1</a>');
+  }
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
@@ -237,7 +241,7 @@
     if (e.requiredBy && e.requiredBy.length) {
       h += '<p class="needs">Needed by ' + linkList(e.requiredBy.map(function (id) { return byId[id]; }).filter(Boolean)) + '.</p>';
     }
-    if (e.note) h += '<p class="note">' + esc(e.note) + '</p>';
+    if (e.note) h += '<p class="note">' + noteHTML(e.note) + '</p>';
     if (e.origin === 'added' || e.updatedOn) {
       h += '<p class="provenance">' + (e.origin === 'added' ? 'Added to this catalog' : 'Files added to this entry') +
         (e.addedOn || e.updatedOn ? ' on ' + esc(e.addedOn || e.updatedOn) : '') + '.' +

@@ -58,7 +58,7 @@ Hand corrections by entry id, laid over the generated catalog on every run of
 
 - `description`: shown above the readme as the entry's About text.
 - `alsoIn`: more categories the entry shows under (`["games"]`).
-- `note`: one line shown on the entry page.
+- `note`: one line shown on the entry page. `[words](http://...)` makes a link.
 - `roles`: the role of single packages, by file, where the guess is wrong:
   `{"Game2000.pkg": "alt"}` (`alt`: another complete version of the software).
 - `requires`: what the software needs installed: entry ids, or the name of
