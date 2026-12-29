@@ -333,7 +333,7 @@
   "Gust": "\u00ae , Kevin D. Gustavson",
   "Hamodi": "SoftWave, Inc.",
   "VaV": "Vers a Versa. By Theo Heselmans",
-  "DreamSoft": "DreamSoft Ltd.",
+  "DreamSoft": "DreamSoft",
   "KAUi": "KAUi Software, Inc.",
   "CMason": "Chris Mason <cmason@ros.res.cmu.edu>",
   "Figgles": "Figgles",
@@ -390,6 +390,9 @@
   "DJBenn": "DJBenn",
   "LRT": "Les R. Titze",
   "NEWTDEV": "Public domain",
+  "DIVA": "Marcela Seguel",
+  "Jeremy Wyld": "Jeremy Wyld",
+  "Alpine": "Alison Schondorf",
   "Gravity": "Gravity",
   "DISOFT": "DISOFT",
   "REXMERE": "REXMERE",
@@ -399,16 +402,18 @@
   "MakeItSo": "MakeItSo",
   "ics": "Innovative Computer Solutions",
   "fstltna": "Marisa Giancarla",
+  "JLAFF": "Joseph Laffey",
   "SDog": "Smart Dog Software",
   "Baklava": "Baklava",
+  "MCH": "MCH",
   "TOM": "Thomas Cherry",
   "Tom": "Thomas Cherry",
   "PWA": "P. Arthur",
   "codepoet80": "codepoet80",
+  "SRL_Data": "Ted Ling and SRL Data",
   "OpenAI": "kcupit; developed with ChatGPT Astra & Sol",
   "TOUHOU": "vladkorotnev",
   "JMT": "JMT",
-  "Jeremy Wyld": "Jeremy Wyld",
   "RedBoxSw": "Fantastica UK Ltd, Portions",
   "HGP": "HGP",
   "ARROYO": "ARROYO",
@@ -420,7 +425,6 @@
   "MJN": "MJN",
   "NIMH-bps": "NIMH-bps",
   "SanSoft": "SanSoft",
-  "MCH": "MCH",
   "John": "John",
   "Highwire": "Highwire",
   "Gregory J. Wayman": "Gregory J. Wayman",
@@ -249019,6 +249023,81 @@
    "descriptionSource": "about"
   },
   {
+   "id": "games-aces",
+   "path": "games/Aces",
+   "category": [
+    "games"
+   ],
+   "folder": "Aces",
+   "packages": [
+    {
+     "file": "Aces.pkg",
+     "sha1": "5eaf3ed2829b7ac86247ef2ac59b01bcb2d7fd57",
+     "size": 57156,
+     "name": "Aces:DIVA",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91995 Marcela Seguel. All rights reserved.",
+     "created": "1995-10-03",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "Aces:DIVA",
+       "title": "Aces",
+       "viewSize": [
+        240,
+        336
+       ]
+      }
+     ],
+     "download": "added/games/Aces/Aces.pkg",
+     "role": "main"
+    }
+   ],
+   "docs": [],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-28",
+   "provenance": "Read with Package Dumper from the GamesCard image shared by Marisa Giancarla at newtoncity.org.",
+   "title": "Aces",
+   "appSymbols": [
+    "Aces:DIVA"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "1.x",
+    "os1": true,
+    "os20": true,
+    "os21": true,
+    "mp100": true,
+    "mp120_20": true,
+    "mp2000": true,
+    "emate": false,
+    "viewSize": [
+     240,
+     336
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "DIVA"
+   ],
+   "summary": null,
+   "icon": "icons/games-aces.png",
+   "genericIcon": false,
+   "curated": [
+    "title"
+   ],
+   "description": "A very simple solitaire game: deal four cards and remove the lowest cards of the same suit. Shareware by Marcela Seguel, 1995.",
+   "descriptionSource": "hand"
+  },
+  {
    "id": "games-blackbox",
    "path": "games/BlackBox",
    "category": [
@@ -249142,6 +249221,232 @@
    ],
    "description": "Fire beams into the black box, see where they come out, and work out where the deflecting objects are hidden.",
    "descriptionSource": "about"
+  },
+  {
+   "id": "games-blocks",
+   "path": "games/Blocks",
+   "category": [
+    "games"
+   ],
+   "folder": "Blocks",
+   "packages": [
+    {
+     "file": "Blocks.pkg",
+     "sha1": "72f86d3eb76637045c36797603c54c5904cdd6d1",
+     "size": 66096,
+     "name": "Blocks:DIVA",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91993-1995 Marcela Seguel",
+     "created": "1995-09-28",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "Blocks:DIVA",
+       "title": "Blocks",
+       "viewSize": [
+        240,
+        336
+       ]
+      }
+     ],
+     "download": "added/games/Blocks/Blocks.pkg",
+     "role": "main"
+    }
+   ],
+   "docs": [],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-28",
+   "provenance": "Read with Package Dumper from the GamesCard image shared by Marisa Giancarla at newtoncity.org.",
+   "title": "Blocks",
+   "appSymbols": [
+    "Blocks:DIVA"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "1.x",
+    "os1": true,
+    "os20": true,
+    "os21": true,
+    "mp100": true,
+    "mp120_20": true,
+    "mp2000": true,
+    "emate": false,
+    "viewSize": [
+     240,
+     336
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "DIVA"
+   ],
+   "summary": null,
+   "icon": "icons/games-blocks.png",
+   "genericIcon": false,
+   "curated": [
+    "title"
+   ],
+   "description": "A puzzle in which you find ways to make all the pieces fit in the box. Shareware by Marcela Seguel, 1995.",
+   "descriptionSource": "hand"
+  },
+  {
+   "id": "games-bomb1-0-1",
+   "path": "games/Bomb1.0.1",
+   "category": [
+    "games"
+   ],
+   "folder": "Bomb1.0.1",
+   "packages": [
+    {
+     "file": "Bomb.pkg",
+     "sha1": "d7743f4fbc28e28f636b420078493f5e56e39298",
+     "size": 52752,
+     "name": "Bomb Game:DreamSoft",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91994 DreamSoft. All rights reserved.",
+     "created": "1994-11-29",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "form",
+       "app": "Bomb Game:DreamSoft",
+       "title": "Bomb!",
+       "viewSize": [
+        190,
+        230
+       ],
+       "viewJustify": 0
+      }
+     ],
+     "download": "added/games/Bomb1.0.1/Bomb.pkg",
+     "role": "main"
+    }
+   ],
+   "docs": [],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-28",
+   "provenance": "Read with Package Dumper from the GamesCard image shared by Marisa Giancarla at newtoncity.org.",
+   "title": "Bomb!",
+   "appSymbols": [
+    "Bomb Game:DreamSoft"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "1.x",
+    "os1": true,
+    "os20": true,
+    "os21": true,
+    "mp100": true,
+    "mp120_20": true,
+    "mp2000": true,
+    "emate": true,
+    "viewSize": [
+     190,
+     230
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "DreamSoft"
+   ],
+   "summary": null,
+   "icon": "icons/games-bomb1-0-1.png",
+   "genericIcon": false,
+   "curated": [
+    "title"
+   ],
+   "description": "Take turns placing bombs on a grid. A square with enough bombs explodes and claims its neighbours, and the last player left wins. Free, by Steve Sims of DreamSoft, 1994.",
+   "descriptionSource": "hand"
+  },
+  {
+   "id": "games-boppin",
+   "path": "games/Boppin",
+   "category": [
+    "games"
+   ],
+   "folder": "Boppin",
+   "packages": [
+    {
+     "file": "Boppin.pkg",
+     "sha1": "fe877fcbdf75ea8707877d7b02ed16c2afb8e251",
+     "size": 22124,
+     "name": "Boppin:Jeremy Wyld",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91993 Jeremy Wyld. All rights reserved.",
+     "created": null,
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "a test package",
+       "app": "Boppin:Jeremy Wyld",
+       "title": "Boppin'",
+       "viewSize": [
+        240,
+        336
+       ]
+      }
+     ],
+     "download": "added/games/Boppin/Boppin.pkg",
+     "role": "main"
+    }
+   ],
+   "docs": [],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-28",
+   "provenance": "Read with Package Dumper from the GamesCard image shared by Marisa Giancarla at newtoncity.org.",
+   "title": "Boppin'",
+   "appSymbols": [
+    "Boppin:Jeremy Wyld"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "1.x",
+    "os1": true,
+    "os20": true,
+    "os21": true,
+    "mp100": true,
+    "mp120_20": true,
+    "mp2000": true,
+    "emate": false,
+    "viewSize": [
+     240,
+     336
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "Jeremy Wyld"
+   ],
+   "summary": null,
+   "icon": "icons/games-boppin.png",
+   "genericIcon": false,
+   "curated": [
+    "title"
+   ],
+   "description": "Tap the beavers on the head as they pop up, at the level you choose. By Jeremy Wyld, 1993.",
+   "descriptionSource": "hand"
   },
   {
    "id": "games-bricksfull",
@@ -249350,6 +249655,154 @@
    ],
    "description": "Guide a hungry bug to its food by placing obstacles where it should turn, before it runs out of energy. Freeware by Namba One Systems.",
    "descriptionSource": "about"
+  },
+  {
+   "id": "games-buzzwordbingo",
+   "path": "games/BuzzwordBingo",
+   "category": [
+    "games"
+   ],
+   "folder": "BuzzwordBingo",
+   "packages": [
+    {
+     "file": "Buzzword.pkg",
+     "sha1": "7603f4e42c2cff9ae432cac2345b86688bdf16e3",
+     "size": 32940,
+     "name": "Buzzword:Chris2x",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91994 Apple Computer. All rights reserved.",
+     "created": "1994-03-19",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "form",
+       "app": "Buzzword:Chris2x",
+       "title": "Buzzword",
+       "viewSize": [
+        235,
+        331
+       ]
+      }
+     ],
+     "download": "added/games/BuzzwordBingo/Buzzword.pkg",
+     "role": "main"
+    }
+   ],
+   "docs": [],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-28",
+   "provenance": "Read with Package Dumper from the GamesCard image shared by Marisa Giancarla at newtoncity.org.",
+   "title": "Buzzword Bingo",
+   "appSymbols": [
+    "Buzzword:Chris2x"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "1.x",
+    "os1": true,
+    "os20": true,
+    "os21": true,
+    "mp100": true,
+    "mp120_20": true,
+    "mp2000": true,
+    "emate": false,
+    "viewSize": [
+     235,
+     331
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "Chris2x"
+   ],
+   "summary": null,
+   "icon": "icons/games-buzzwordbingo.png",
+   "genericIcon": false,
+   "curated": [
+    "title"
+   ],
+   "description": "Bingo for dull meetings, based on an idea from the comic strip Dilbert. Shareware by Chris Christensen, 1994.",
+   "descriptionSource": "hand"
+  },
+  {
+   "id": "games-checkers",
+   "path": "games/Checkers",
+   "category": [
+    "games"
+   ],
+   "folder": "Checkers",
+   "packages": [
+    {
+     "file": "Checkers.pkg",
+     "sha1": "3593684394239480cace65d9b18c6a44b310f8b3",
+     "size": 23716,
+     "name": "CheckersPkg",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91993 Daniel Sefton. All rights reserved.",
+     "created": null,
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "a test package",
+       "app": "CheckersSym",
+       "title": "Checkers",
+       "viewSize": [
+        235,
+        331
+       ]
+      }
+     ],
+     "download": "added/games/Checkers/Checkers.pkg",
+     "role": "main"
+    }
+   ],
+   "docs": [],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-28",
+   "provenance": "Read with Package Dumper from the GamesCard image shared by Marisa Giancarla at newtoncity.org.",
+   "title": "Checkers",
+   "appSymbols": [
+    "CheckersSym"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "1.x",
+    "os1": true,
+    "os20": true,
+    "os21": true,
+    "mp100": true,
+    "mp120_20": true,
+    "mp2000": true,
+    "emate": false,
+    "viewSize": [
+     235,
+     331
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [],
+   "summary": null,
+   "icon": "icons/games-checkers.png",
+   "genericIcon": false,
+   "curated": [
+    "title"
+   ],
+   "description": "Checkers for two players on one Newton. Free, by Daniel Sefton of Ravenwood Software, 1993.",
+   "descriptionSource": "hand"
   },
   {
    "id": "games-columbosmysterycapers",
@@ -249624,6 +250077,157 @@
    "descriptionSource": "files"
   },
   {
+   "id": "games-flip",
+   "path": "games/Flip",
+   "category": [
+    "games"
+   ],
+   "folder": "Flip",
+   "packages": [
+    {
+     "file": "Flip.pkg",
+     "sha1": "453e1c5ebf725fc19c26d4cb026844e5f736a401",
+     "size": 22128,
+     "name": "flip:Alpine",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a9 1995, Alison Schondorf",
+     "created": "1995-10-03",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "form",
+       "app": "flip:Alpine",
+       "title": "Flip",
+       "viewSize": [
+        240,
+        336
+       ]
+      }
+     ],
+     "download": "added/games/Flip/Flip.pkg",
+     "role": "main"
+    }
+   ],
+   "docs": [],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-28",
+   "provenance": "Read with Package Dumper from the GamesCard image shared by Marisa Giancarla at newtoncity.org.",
+   "title": "Flip",
+   "appSymbols": [
+    "flip:Alpine"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "1.x",
+    "os1": true,
+    "os20": true,
+    "os21": true,
+    "mp100": true,
+    "mp120_20": true,
+    "mp2000": true,
+    "emate": false,
+    "viewSize": [
+     240,
+     336
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "Alpine"
+   ],
+   "summary": null,
+   "icon": "icons/games-flip.png",
+   "genericIcon": false,
+   "curated": [
+    "title"
+   ],
+   "description": "A puzzle of squares, triangles or hexagons: each tap changes the color of several shapes, and the goal is to make the whole surface one color. Freeware by Alison Schondorf, 1995.",
+   "descriptionSource": "hand"
+  },
+  {
+   "id": "games-hangman1-0-1",
+   "path": "games/Hangman1.0.1",
+   "category": [
+    "games"
+   ],
+   "folder": "Hangman1.0.1",
+   "packages": [
+    {
+     "file": "Hangman.pkg",
+     "sha1": "a74b9732d6a85c1008b27c4c9913db75a039e6be",
+     "size": 39724,
+     "name": "Hangman:DreamSoft",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91994 DreamSoft. All rights reserved.",
+     "created": "1994-11-29",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "form",
+       "app": "Hangman:DreamSoft",
+       "title": "Hangman",
+       "viewSize": [
+        220,
+        123
+       ],
+       "viewJustify": 16
+      }
+     ],
+     "download": "added/games/Hangman1.0.1/Hangman.pkg",
+     "role": "main"
+    }
+   ],
+   "docs": [],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-28",
+   "provenance": "Read with Package Dumper from the GamesCard image shared by Marisa Giancarla at newtoncity.org.",
+   "title": "Hangman (DreamSoft)",
+   "appSymbols": [
+    "Hangman:DreamSoft"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "1.x",
+    "os1": true,
+    "os20": true,
+    "os21": true,
+    "mp100": true,
+    "mp120_20": true,
+    "mp2000": true,
+    "emate": true,
+    "viewSize": [
+     220,
+     123
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "DreamSoft"
+   ],
+   "summary": null,
+   "icon": "icons/games-hangman1-0-1.png",
+   "genericIcon": false,
+   "curated": [
+    "title"
+   ],
+   "description": "Guess the word letter by letter. A free demonstration game by Steve Sims of DreamSoft, 1994.",
+   "descriptionSource": "hand"
+  },
+  {
    "id": "games-inorder",
    "path": "games/InOrder",
    "category": [
@@ -249773,6 +250377,81 @@
    ],
    "description": "A freeware game from 1993 by Gravity, made as a design and programming test on the first Newtons.",
    "descriptionSource": "about"
+  },
+  {
+   "id": "games-jumble",
+   "path": "games/Jumble",
+   "category": [
+    "games"
+   ],
+   "folder": "Jumble",
+   "packages": [
+    {
+     "file": "Jumble.pkg",
+     "sha1": "872d1e056642b1879ebec2b13755e32150328561",
+     "size": 91996,
+     "name": "Jumble:SAS",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91995 Stand Alone, Inc.  All rights reserved.",
+     "created": "1996-09-20",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "Jumble:SAS",
+       "title": "Jumble",
+       "viewSize": [
+        232,
+        312
+       ]
+      }
+     ],
+     "download": "added/games/Jumble/Jumble.pkg",
+     "role": "main"
+    }
+   ],
+   "docs": [],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-28",
+   "provenance": "Read with Package Dumper from the GamesCard image shared by Marisa Giancarla at newtoncity.org.",
+   "title": "Jumble",
+   "appSymbols": [
+    "Jumble:SAS"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "1.x",
+    "os1": true,
+    "os20": true,
+    "os21": true,
+    "mp100": true,
+    "mp120_20": true,
+    "mp2000": true,
+    "emate": true,
+    "viewSize": [
+     232,
+     312
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "SAS"
+   ],
+   "summary": null,
+   "icon": "icons/games-jumble.png",
+   "genericIcon": false,
+   "curated": [
+    "title"
+   ],
+   "description": "A word search with many ready-made puzzles, which can also make new ones. By Stand Alone, Inc. This is the demo, which stops working after 30 days.",
+   "descriptionSource": "hand"
   },
   {
    "id": "games-kidsmath2-0",
@@ -250299,6 +250978,74 @@
    "descriptionSource": "about"
   },
   {
+   "id": "games-life1-4",
+   "path": "games/Life1.4",
+   "category": [
+    "games"
+   ],
+   "folder": "Life1.4",
+   "packages": [
+    {
+     "file": "Life.pkg",
+     "sha1": "a16674f75b1e52a1748772ffeaed8cd931784c70",
+     "size": 61208,
+     "name": "Life:Newt",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a9 1995-96, Steve Weyer",
+     "created": "1995-12-31",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "form",
+       "app": "Life:Newt",
+       "title": "Life 1.4"
+      }
+     ],
+     "download": "added/games/Life1.4/Life.pkg",
+     "role": "main"
+    }
+   ],
+   "docs": [],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-28",
+   "provenance": "Read with Package Dumper from the GamesCard image shared by Marisa Giancarla at newtoncity.org.",
+   "title": "Life 1.4",
+   "appSymbols": [
+    "Life:Newt"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "1.x",
+    "os1": true,
+    "os20": true,
+    "os21": true,
+    "mp100": true,
+    "mp120_20": true,
+    "mp2000": true,
+    "emate": true,
+    "viewSize": null,
+    "basis": "inferred"
+   },
+   "signatures": [
+    "Newt"
+   ],
+   "summary": null,
+   "icon": "icons/games-life1-4.png",
+   "genericIcon": false,
+   "curated": [
+    "title"
+   ],
+   "description": "An earlier version of Steve Weyer's Game of Life, with six variations of the program. Freeware, 1996.",
+   "descriptionSource": "hand"
+  },
+  {
    "id": "games-life1-5",
    "path": "games/Life1.5",
    "category": [
@@ -250393,6 +251140,81 @@
    "descriptionSource": "files"
   },
   {
+   "id": "games-lifekeeper",
+   "path": "games/LifeKeeper",
+   "category": [
+    "games"
+   ],
+   "folder": "LifeKeeper",
+   "packages": [
+    {
+     "file": "LifeKeeper.pkg",
+     "sha1": "11129fb017142df2b83e97b72ed7147508016092",
+     "size": 10920,
+     "name": "LifeKeeper:StJ",
+     "signature": "package0",
+     "version": 340,
+     "copyright": "\u00a91996 St. John Morrison",
+     "created": "1996-02-27",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "LifeKeeper:StJ",
+       "title": "LifeKeeper",
+       "viewSize": [
+        206,
+        148
+       ]
+      }
+     ],
+     "download": "added/games/LifeKeeper/LifeKeeper.pkg",
+     "role": "main"
+    }
+   ],
+   "docs": [],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-28",
+   "provenance": "Read with Package Dumper from the GamesCard image shared by Marisa Giancarla at newtoncity.org.",
+   "title": "LifeKeeper",
+   "appSymbols": [
+    "LifeKeeper:StJ"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "1.x",
+    "os1": true,
+    "os20": true,
+    "os21": true,
+    "mp100": true,
+    "mp120_20": true,
+    "mp2000": true,
+    "emate": true,
+    "viewSize": [
+     206,
+     148
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "StJ"
+   ],
+   "summary": null,
+   "icon": "icons/games-lifekeeper.png",
+   "genericIcon": false,
+   "curated": [
+    "title"
+   ],
+   "description": "Keeps score in Magic: The Gathering duels. By St. John Morrison, 1996.",
+   "descriptionSource": "hand"
+  },
+  {
    "id": "games-litton1-1",
    "path": "games/Litton1.1",
    "category": [
@@ -250484,6 +251306,66 @@
    "descriptionSource": "about"
   },
   {
+   "id": "games-lotterynumberpick4",
+   "path": "games/LotteryNumberPick4",
+   "category": [
+    "games"
+   ],
+   "folder": "LotteryNumberPick4",
+   "packages": [
+    {
+     "file": "LotteryNumberPick4.pkg",
+     "sha1": "1f4fc87b813f6c293d8b1e5859e86f748f997d29",
+     "size": 5268,
+     "name": "LotteryNumberPick4:HeyWired",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91993-1994 Apple Computer. All rights reserved.",
+     "created": "1994-11-20",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "added/games/LotteryNumberPick4/LotteryNumberPick4.pkg",
+     "role": "main"
+    }
+   ],
+   "docs": [],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-28",
+   "provenance": "Read with Package Dumper from the GamesCard image shared by Marisa Giancarla at newtoncity.org.",
+   "title": "Lottery Number Pick 4",
+   "appSymbols": [],
+   "kind": "extension",
+   "compat": {
+    "minOS": "1.x",
+    "os1": true,
+    "os20": true,
+    "os21": true,
+    "mp100": true,
+    "mp120_20": true,
+    "mp2000": true,
+    "emate": true,
+    "viewSize": null,
+    "basis": "inferred"
+   },
+   "signatures": [],
+   "summary": null,
+   "curated": [
+    "title"
+   ],
+   "description": "A lottery number picker by Jason Grazado, 1994. The shareware fee is 20% of your winnings.",
+   "descriptionSource": "hand"
+  },
+  {
    "id": "games-lunacy1-0",
    "path": "games/Lunacy1.0",
    "category": [
@@ -250569,6 +251451,82 @@
    ],
    "description": "A sliding tile puzzle: move the large square tile from the upper right of the field to the upper left.",
    "descriptionSource": "about"
+  },
+  {
+   "id": "games-magicpad",
+   "path": "games/MagicPad",
+   "category": [
+    "games"
+   ],
+   "folder": "MagicPad",
+   "packages": [
+    {
+     "file": "MagicPad.pkg",
+     "sha1": "3d1d1fb5b06a61e5c503994560627fb94b258cfd",
+     "size": 18564,
+     "name": "Magic Pad:SAS",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a91996 Stand Alone, Inc.",
+     "created": "1996-12-13",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "Magic Pad:SAS",
+       "title": "Magic Pad",
+       "viewSize": [
+        222,
+        96
+       ],
+       "viewJustify": 80
+      }
+     ],
+     "download": "added/games/MagicPad/MagicPad.pkg",
+     "role": "main"
+    }
+   ],
+   "docs": [],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-28",
+   "provenance": "Read with Package Dumper from the GamesCard image shared by Marisa Giancarla at newtoncity.org.",
+   "title": "Magic Pad",
+   "appSymbols": [
+    "Magic Pad:SAS"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "2.0",
+    "os1": false,
+    "os20": true,
+    "os21": true,
+    "mp100": false,
+    "mp120_20": true,
+    "mp2000": true,
+    "emate": true,
+    "viewSize": [
+     222,
+     96
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "SAS"
+   ],
+   "summary": null,
+   "icon": "icons/games-magicpad.png",
+   "genericIcon": false,
+   "curated": [
+    "title"
+   ],
+   "description": "A score keeper drawn as an abacus, for two or more players, with coin flip and random number buttons. By Stand Alone, Inc., 1996.",
+   "descriptionSource": "hand"
   },
   {
    "id": "games-mancala1-1",
@@ -252242,6 +253200,82 @@
    "descriptionSource": "about"
   },
   {
+   "id": "games-newtlibs1-3",
+   "path": "games/NewtLibs1.3",
+   "category": [
+    "games"
+   ],
+   "folder": "NewtLibs1.3",
+   "packages": [
+    {
+     "file": "NewtLibs.pkg",
+     "sha1": "c1271839fcf2b75183aa4d309f70fa2701456929",
+     "size": 23296,
+     "name": "NewtLibs!!",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a91998 by Bernie Bernstone",
+     "created": "1998-06-16",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "LibReader:BBUnLtd",
+       "title": "NewtLibs!!",
+       "viewSize": [
+        188,
+        164
+       ],
+       "viewJustify": 80
+      }
+     ],
+     "download": "added/games/NewtLibs1.3/NewtLibs.pkg",
+     "role": "main"
+    }
+   ],
+   "docs": [],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-28",
+   "provenance": "Read with Package Dumper from the GamesCard image shared by Marisa Giancarla at newtoncity.org.",
+   "title": "NewtLibs!!",
+   "appSymbols": [
+    "LibReader:BBUnLtd"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "2.0",
+    "os1": false,
+    "os20": true,
+    "os21": true,
+    "mp100": false,
+    "mp120_20": true,
+    "mp2000": true,
+    "emate": true,
+    "viewSize": [
+     188,
+     164
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "BBUnLtd"
+   ],
+   "summary": null,
+   "icon": "icons/games-newtlibs1-3.png",
+   "genericIcon": true,
+   "curated": [
+    "title"
+   ],
+   "description": "Pick a story, or import one from Notes, and read it with your own words filled in. By Bernie Bernstone, 1998.",
+   "descriptionSource": "hand"
+  },
+  {
    "id": "games-newtsol",
    "path": "games/NewtSol",
    "category": [
@@ -253218,6 +254252,151 @@
    "descriptionSource": "files"
   },
   {
+   "id": "games-pairs1-0-1",
+   "path": "games/Pairs1.0.1",
+   "category": [
+    "games"
+   ],
+   "folder": "Pairs1.0.1",
+   "packages": [
+    {
+     "file": "Pairs.pkg",
+     "sha1": "653d0e6b0a01d9c8a00a1ee3efecf9a9afb931f8",
+     "size": 27688,
+     "name": "Pairs:DreamSoft",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91994 DreamSoft. All rights reserved.",
+     "created": "1994-11-29",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "form",
+       "app": "Pairs:DreamSoft",
+       "title": "Pairs",
+       "viewSize": [
+        187,
+        195
+       ],
+       "viewJustify": 0
+      }
+     ],
+     "download": "added/games/Pairs1.0.1/Pairs.pkg",
+     "role": "main"
+    }
+   ],
+   "docs": [],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-28",
+   "provenance": "Read with Package Dumper from the GamesCard image shared by Marisa Giancarla at newtoncity.org.",
+   "title": "Pairs",
+   "appSymbols": [
+    "Pairs:DreamSoft"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "1.x",
+    "os1": true,
+    "os20": true,
+    "os21": true,
+    "mp100": true,
+    "mp120_20": true,
+    "mp2000": true,
+    "emate": true,
+    "viewSize": [
+     187,
+     195
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "DreamSoft"
+   ],
+   "summary": null,
+   "icon": "icons/games-pairs1-0-1.png",
+   "genericIcon": false,
+   "curated": [
+    "title"
+   ],
+   "description": "A card matching game: find all the pairs as fast as you can. Free, by Steve Sims of DreamSoft, 1994.",
+   "descriptionSource": "hand"
+  },
+  {
+   "id": "games-picofermibagels1-3",
+   "path": "games/PicoFermiBagels1.3",
+   "category": [
+    "games"
+   ],
+   "folder": "PicoFermiBagels1.3",
+   "packages": [
+    {
+     "file": "PFB.pkg",
+     "sha1": "14887939eb7849e3175fc3719025596f9d1814e6",
+     "size": 19464,
+     "name": "PFB:Newt",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a9 1995-96, Steve Weyer",
+     "created": "1995-12-31",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "form",
+       "app": "PFB:Newt",
+       "title": "PFB 1.3",
+       "viewJustify": 0
+      }
+     ],
+     "download": "added/games/PicoFermiBagels1.3/PFB.pkg",
+     "role": "main"
+    }
+   ],
+   "docs": [],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-28",
+   "provenance": "Read with Package Dumper from the GamesCard image shared by Marisa Giancarla at newtoncity.org.",
+   "title": "Pico Fermi Bagels",
+   "appSymbols": [
+    "PFB:Newt"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "1.x",
+    "os1": true,
+    "os20": true,
+    "os21": true,
+    "mp100": true,
+    "mp120_20": true,
+    "mp2000": true,
+    "emate": true,
+    "viewSize": null,
+    "basis": "inferred"
+   },
+   "signatures": [
+    "Newt"
+   ],
+   "summary": null,
+   "icon": "icons/games-picofermibagels1-3.png",
+   "genericIcon": false,
+   "curated": [
+    "title"
+   ],
+   "description": "Guess the secret number from the clues pico, fermi and bagels. Postcardware by Steve Weyer, 1996.",
+   "descriptionSource": "hand"
+  },
+  {
    "id": "games-poker",
    "path": "games/Poker",
    "category": [
@@ -253466,6 +254645,149 @@
    ],
    "description": "A simple game of chance for up to six people, who write their names on bullets and pass the gun around.",
    "descriptionSource": "about"
+  },
+  {
+   "id": "games-samegame-dejavu",
+   "path": "games/SameGame-DejaVu",
+   "category": [
+    "games"
+   ],
+   "folder": "SameGame-DejaVu",
+   "packages": [
+    {
+     "file": "SameGame.pkg",
+     "sha1": "b943330f23dc04c1429baabf2a54ca982845b0b2",
+     "size": 24808,
+     "name": "SameGame:DejaVu",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a9 1995-98, Jorj Bauer",
+     "created": "1998-04-28",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "form",
+       "app": "SameGame:DejaVu",
+       "title": "SameGame"
+      }
+     ],
+     "download": "added/games/SameGame-DejaVu/SameGame.pkg",
+     "role": "main"
+    }
+   ],
+   "docs": [],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-28",
+   "provenance": "Read with Package Dumper from the GamesCard image shared by Marisa Giancarla at newtoncity.org.",
+   "title": "SameGame (1998)",
+   "appSymbols": [
+    "SameGame:DejaVu"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "2.0",
+    "os1": false,
+    "os20": true,
+    "os21": true,
+    "mp100": false,
+    "mp120_20": true,
+    "mp2000": true,
+    "emate": true,
+    "viewSize": null,
+    "basis": "inferred"
+   },
+   "signatures": [
+    "DejaVu"
+   ],
+   "summary": null,
+   "icon": "icons/games-samegame-dejavu.png",
+   "genericIcon": false,
+   "curated": [
+    "title"
+   ],
+   "description": "The later, shareware version of Jorj Bauer's tile clearing puzzle.",
+   "descriptionSource": "hand"
+  },
+  {
+   "id": "games-scrambled",
+   "path": "games/Scrambled",
+   "category": [
+    "games"
+   ],
+   "folder": "Scrambled",
+   "packages": [
+    {
+     "file": "Scrambled.pkg",
+     "sha1": "dc5c46debab967180e8f81d35728bdb52bdf2dd2",
+     "size": 33764,
+     "name": "Scrambled:JLAFF",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91993 Joseph Laffey. All rights reserved.",
+     "created": null,
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "a test package",
+       "app": "Scrambled:JLAFF",
+       "title": "Scrambled",
+       "viewSize": [
+        239,
+        347
+       ]
+      }
+     ],
+     "download": "added/games/Scrambled/Scrambled.pkg",
+     "role": "main"
+    }
+   ],
+   "docs": [],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-28",
+   "provenance": "Read with Package Dumper from the GamesCard image shared by Marisa Giancarla at newtoncity.org.",
+   "title": "Scrambled",
+   "appSymbols": [
+    "Scrambled:JLAFF"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "1.x",
+    "os1": true,
+    "os20": true,
+    "os21": true,
+    "mp100": false,
+    "mp120_20": false,
+    "mp2000": true,
+    "emate": false,
+    "viewSize": [
+     239,
+     347
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "JLAFF"
+   ],
+   "summary": null,
+   "icon": "icons/games-scrambled.png",
+   "genericIcon": false,
+   "curated": [
+    "title"
+   ],
+   "description": "A word game by Joseph Laffey, 1993. Unregistered copies stop after ten words.",
+   "descriptionSource": "hand"
   },
   {
    "id": "games-settlers",
@@ -253808,6 +255130,82 @@
    ],
    "description": "A small action game based on the Apple II game SnakeByte, with rocks added to make it harder.",
    "descriptionSource": "about"
+  },
+  {
+   "id": "games-sokoban0-9",
+   "path": "games/Sokoban0.9",
+   "category": [
+    "games"
+   ],
+   "folder": "Sokoban0.9",
+   "packages": [
+    {
+     "file": "Sokoban.pkg",
+     "sha1": "b48b7a74b3bbd86ad7659c9a0e7f4faa8583f51c",
+     "size": 82684,
+     "name": "sokoban:MCH",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a91997 Apple Computer, Inc. All rights reserved.",
+     "created": "1999-05-06",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "sokoban:MCH",
+       "title": "sokoban",
+       "viewSize": [
+        320,
+        434
+       ],
+       "iconPro": true
+      }
+     ],
+     "download": "added/games/Sokoban0.9/Sokoban.pkg",
+     "role": "main"
+    }
+   ],
+   "docs": [],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-28",
+   "provenance": "Read with Package Dumper from the GamesCard image shared by Marisa Giancarla at newtoncity.org.",
+   "title": "Sokoban",
+   "appSymbols": [
+    "sokoban:MCH"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "2.0",
+    "os1": false,
+    "os20": true,
+    "os21": true,
+    "mp100": false,
+    "mp120_20": false,
+    "mp2000": true,
+    "emate": false,
+    "viewSize": [
+     320,
+     434
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "MCH"
+   ],
+   "summary": null,
+   "icon": "icons/games-sokoban0-9.png",
+   "genericIcon": false,
+   "curated": [
+    "title"
+   ],
+   "description": "The classic game of pushing crates into place, by Michael Haider, 1999.",
+   "descriptionSource": "hand"
   },
   {
    "id": "games-soundlib",
@@ -254259,6 +255657,81 @@
    "descriptionSource": "about"
   },
   {
+   "id": "games-spirit1-0",
+   "path": "games/Spirit1.0",
+   "category": [
+    "games"
+   ],
+   "folder": "Spirit1.0",
+   "packages": [
+    {
+     "file": "Spirit.pkg",
+     "sha1": "10ba08da8470a98775d5a6ff54aea5a0f89ab7ff",
+     "size": 73724,
+     "name": "Spirit:Lunar",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91995 Lunar Engineering Corporation.  All rights reserved.",
+     "created": "1995-06-18",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "form",
+       "app": "Spirit:Lunar",
+       "title": "Spirit",
+       "viewSize": [
+        183,
+        123
+       ]
+      }
+     ],
+     "download": "added/games/Spirit1.0/Spirit.pkg",
+     "role": "main"
+    }
+   ],
+   "docs": [],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-28",
+   "provenance": "Read with Package Dumper from the GamesCard image shared by Marisa Giancarla at newtoncity.org.",
+   "title": "Spirit",
+   "appSymbols": [
+    "Spirit:Lunar"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "1.x",
+    "os1": true,
+    "os20": true,
+    "os21": true,
+    "mp100": true,
+    "mp120_20": true,
+    "mp2000": true,
+    "emate": true,
+    "viewSize": [
+     183,
+     123
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "Lunar"
+   ],
+   "summary": null,
+   "icon": "icons/games-spirit1-0.png",
+   "genericIcon": false,
+   "curated": [
+    "title"
+   ],
+   "description": "A small window of quotations to page through. Free, by Ashish Mishra of Lunar Engineering, 1995.",
+   "descriptionSource": "hand"
+  },
+  {
    "id": "games-sudoku",
    "path": "games/SuDoku",
    "category": [
@@ -254333,6 +255806,79 @@
    ],
    "description": "A pad for working out Su Doku puzzles, by Simon Bell. Its source code was published with it.",
    "descriptionSource": "files"
+  },
+  {
+   "id": "games-tapboard1-0",
+   "path": "games/TapBoard1.0",
+   "category": [
+    "games"
+   ],
+   "folder": "TapBoard1.0",
+   "packages": [
+    {
+     "file": "TapBoard.pkg",
+     "sha1": "26c57634938ba7dac09aa73b48b467e56d8a13c2",
+     "size": 32548,
+     "name": "TapBoard App",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91993 Harry R. Chesley. All rights reserved.",
+     "created": null,
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "a test package",
+       "app": "TBSym",
+       "title": "TapBoard",
+       "viewSize": [
+        187,
+        283
+       ]
+      }
+     ],
+     "download": "added/games/TapBoard1.0/TapBoard.pkg",
+     "role": "main"
+    }
+   ],
+   "docs": [],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-28",
+   "provenance": "Read with Package Dumper from the GamesCard image shared by Marisa Giancarla at newtoncity.org.",
+   "title": "TapBoard",
+   "appSymbols": [
+    "TBSym"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "1.x",
+    "os1": true,
+    "os20": true,
+    "os21": true,
+    "mp100": true,
+    "mp120_20": true,
+    "mp2000": true,
+    "emate": true,
+    "viewSize": [
+     187,
+     283
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [],
+   "summary": null,
+   "icon": "icons/games-tapboard1-0.png",
+   "genericIcon": false,
+   "curated": [
+    "title"
+   ],
+   "description": "Tic-tac-toe, Gomoku and a game of flipping trapped pieces, against the Newton. Free, by Harry R. Chesley, 1993.",
+   "descriptionSource": "hand"
   },
   {
    "id": "games-windfall",
@@ -254414,6 +255960,187 @@
     "title"
    ],
    "description": "Swap fruit, leaves and acorns to line up three or more and fill your baskets before the swaps run out. The wind changes every level, and pieces fall whichever way it blows. A new game, written in 2026 for the MessagePad 2000 and 2100.",
+   "descriptionSource": "hand"
+  },
+  {
+   "id": "games-wordgrid",
+   "path": "games/WordGrid",
+   "category": [
+    "games"
+   ],
+   "folder": "WordGrid",
+   "packages": [
+    {
+     "file": "WordGrid.pkg",
+     "sha1": "94a75ce34e864266a4df0051f0ded01d4e18f7cc",
+     "size": 204628,
+     "name": "WordGrid:SRL_Data",
+     "signature": "package1",
+     "version": 3,
+     "copyright": "\u00a91997 Ted Ling and SRL Data.  All rights reserved.",
+     "created": "1997-08-21",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "WordGrid:SRL_Data",
+       "title": "WordGrid",
+       "viewSize": [
+        240,
+        320
+       ],
+       "viewJustify": 80
+      }
+     ],
+     "download": "added/games/WordGrid/WordGrid.pkg",
+     "role": "main"
+    }
+   ],
+   "docs": [],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-28",
+   "provenance": "Read with Package Dumper from the GamesCard image shared by Marisa Giancarla at newtoncity.org.",
+   "title": "WordGrid",
+   "appSymbols": [
+    "WordGrid:SRL_Data"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "2.0",
+    "os1": false,
+    "os20": true,
+    "os21": true,
+    "mp100": false,
+    "mp120_20": true,
+    "mp2000": true,
+    "emate": true,
+    "viewSize": [
+     240,
+     320
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "SRL_Data"
+   ],
+   "summary": null,
+   "icon": "icons/games-wordgrid.png",
+   "genericIcon": false,
+   "curated": [
+    "title"
+   ],
+   "description": "Find words by drawing a line through neighbouring letters in a grid. Version 3.0, shareware by Ted Ling and SRL Data, 1997.",
+   "descriptionSource": "hand"
+  },
+  {
+   "id": "games-hangman-wsu",
+   "path": "games/hangMan-WSU",
+   "category": [
+    "games"
+   ],
+   "folder": "hangMan-WSU",
+   "packages": [
+    {
+     "file": "hangMan.pkg",
+     "sha1": "7ef80b9a0c43157c00a7073bbc503acada7aeb05",
+     "size": 42404,
+     "name": "hangMan:WSU-JCS",
+     "signature": "package0",
+     "version": 21,
+     "copyright": "\u00a91995-96 newton@eecs.wsu.edu",
+     "created": "1996-02-09",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "hangMan:WSU-JCS",
+       "title": "hangMan",
+       "viewSize": [
+        240,
+        330
+       ]
+      }
+     ],
+     "download": "added/games/hangMan-WSU/hangMan.pkg",
+     "role": "main"
+    },
+    {
+     "file": "hangXfer.pkg",
+     "sha1": "733f6985e431e17a1f16d197f92bc50810029eb3",
+     "size": 28720,
+     "name": "hangXfer:WSU-JCS",
+     "signature": "package0",
+     "version": 21,
+     "copyright": "\u00a91995-96 newton@eecs.wsu.edu",
+     "created": "1996-02-09",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "hangXfer:WSU-JCS",
+       "title": "hangXfer",
+       "viewSize": [
+        200,
+        86
+       ]
+      }
+     ],
+     "download": "added/games/hangMan-WSU/hangXfer.pkg",
+     "role": "part"
+    }
+   ],
+   "docs": [],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-28",
+   "provenance": "Read with Package Dumper from the GamesCard image shared by Marisa Giancarla at newtoncity.org.",
+   "title": "hangMan (Washington State University)",
+   "appSymbols": [
+    "hangMan:WSU-JCS",
+    "hangXfer:WSU-JCS"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "1.x",
+    "os1": true,
+    "os20": true,
+    "os21": true,
+    "mp100": true,
+    "mp120_20": true,
+    "mp2000": true,
+    "emate": true,
+    "viewSize": [
+     240,
+     330
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "WSU-JCS"
+   ],
+   "summary": null,
+   "icon": "icons/games-hangman-wsu.png",
+   "genericIcon": false,
+   "note": "The Dictionary packages in the entry Ahorcados-hangman are by the same authors.",
+   "curated": [
+    "note",
+    "title"
+   ],
+   "description": "A hangman word game by J. Schlimmer and G. Allen of Washington State University, 1996, with its hangXfer companion.",
    "descriptionSource": "hand"
   },
   {
