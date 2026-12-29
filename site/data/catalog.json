@@ -221126,6 +221126,34 @@
      ],
      "download": "unna/utilites/menus/DashBoard1.51/Scripting/DBScriptSamples.pkg",
      "role": "part"
+    },
+    {
+     "file": "FSSNGen/FSSNGen.pkg",
+     "sha1": "53d82feee3a06982a384c6669c8c4939dc3be087",
+     "size": 8156,
+     "name": "FSSNGen:SIG",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a91998 Five Speed Software CONFIDENTIAL-DON'T FUCKING DISTRIBUTE",
+     "created": "1998-06-30",
+     "autoRemove": false,
+     "copyProtected": true,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": ":Objects:FSSNGen.sym@0x00001800",
+       "app": "FSSNGen:FiveSpeed",
+       "title": "FSSNGen",
+       "viewSize": [
+        -18,
+        280
+       ],
+       "viewJustify": 112
+      }
+     ],
+     "download": "added/utilites/menus/DashBoard1.51/FSSNGen/FSSNGen.pkg",
+     "role": "part"
     }
    ],
    "docs": [
@@ -221134,6 +221162,12 @@
      "kind": "pdf",
      "download": "unna/utilites/menus/DashBoard1.51/Read Me.pdf",
      "chars": 6070
+    },
+    {
+     "file": "FSSNGen/README.pdf",
+     "kind": "pdf",
+     "download": "added/utilites/menus/DashBoard1.51/FSSNGen/README.pdf",
+     "chars": 828
     },
     {
      "file": "Scripting/AboutTheScripts.pdf",
@@ -221157,11 +221191,14 @@
    "images": 0,
    "archives": [],
    "notPackages": [],
+   "updatedOn": "2026-12-29",
+   "provenance": "Serial number generator from newtoncity.org, December 2026.",
    "title": "Dash Board",
    "appSymbols": [
     "DBScriptSamples:FiveSpeed",
     "DashBoard:FiveSpeed",
-    "DashBoardPrefs:FiveSpeed"
+    "DashBoardPrefs:FiveSpeed",
+    "FSSNGen:FiveSpeed"
    ],
    "kind": "application",
    "compat": {
@@ -221185,6 +221222,11 @@
    "summary": "Dash Board 1.5.1 Read Me Five Speed Software, Inc. http://www.fivespeed.com September 10, 1999 This document is designed to give you a quick overview of Dash Board 1.5.1. Dash Board 1.5.1 is a maintenance update which provides bug fixes and increased reliability over Dash Board 1.5. For more details, consult the Dash Board User\u2019s Guide. What is Dash Board? Dash Board is a replacement for the\u2026",
    "icon": "icons/utilites-menus-dashboard1-51.png",
    "genericIcon": false,
+   "note": "To unlock Dash Board, use the serial number generator here, FSSNGen. Five Speed Software's program was later released free of charge; it also covers Wake Up Call.",
+   "curated": [
+    "note",
+    "roles"
+   ],
    "description": "A replacement for the MessagePad 2000 and 2100 button bar, with hierarchical menus, NewtonScript scripting, many shortcuts and a Letter Launcher that runs a shortcut, program or script from a single handwritten letter.",
    "descriptionSource": "about"
   },
@@ -241583,6 +241625,34 @@
      "role": "part"
     },
     {
+     "file": "SHAREWARE/BATTSHP/FS-REG.PKG",
+     "sha1": "003b570fba79ed960170da1c756dcb142428c8a0",
+     "size": 9320,
+     "name": "FS-Reg:ATOW",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91996 Foundation Systems.",
+     "created": "1996-06-30",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "FS-Reg:ATOW",
+       "title": "FS-Reg",
+       "viewSize": [
+        210,
+        125
+       ],
+       "viewJustify": 16
+      }
+     ],
+     "download": "added/apple/software/Newton96CD/SHAREWARE/BATTSHP/FS-REG.PKG",
+     "role": "part"
+    },
+    {
      "file": "SHAREWARE/BOXER/BOXER.PKG",
      "sha1": "9c5d17949213506fadebd2c8fc749df9f94c3ddf",
      "size": 221608,
@@ -241965,6 +242035,7 @@
     "Cols:SlM",
     "ExpensePlus:EXPIT",
     "FCRetrieverP:BLABS",
+    "FS-Reg:ATOW",
     "JADG",
     "Leverage:Fulcrum",
     "NamePrinter:NJD",
@@ -251162,23 +251233,30 @@
    ],
    "folder": "ProgrammingForTheNewtonDisk",
    "packages": [],
-   "docs": [],
+   "docs": [
+    {
+     "file": "Programming for the Newton.pdf",
+     "kind": "pdf",
+     "download": "added/development/documentation/ProgrammingForTheNewtonDisk/Programming for the Newton.pdf",
+     "chars": 512648
+    }
+   ],
    "images": 0,
    "archives": [],
    "notPackages": [],
    "origin": "added",
    "addedOn": "2026-12-28",
-   "provenance": "From UNNA's incoming uploads (www.unna.org/incoming), which were never filed in its archive.",
-   "title": "Programming for the Newton (Disk)",
+   "provenance": "From UNNA's incoming uploads (www.unna.org/incoming), which were never filed in its archive. The book is from newtoncity.org, December 2026.",
+   "title": "Programming for the Newton (book and disk)",
    "appSymbols": [],
    "kind": "document",
    "signatures": [],
-   "summary": null,
+   "summary": "LIMITED WARRANTY AND DISCLAIMER OF LIABILITY ACADEMIC PRESS, INC. (\"AP\") AND ANYONE ELSE WHO HAS BEEN INVOLVED IN THE CREATION OR PRODUCTION OF THE ACCOMPANYING CODE (\"THE PRODUCT\") CANNOT AND DO NOT WARRANT THE PERFORMANCE OR RESULTS THAT MAY BE OBTAINED BY USING THE PRODUCT. THE PRODUCT IS SOLD \"AS IS\" WITHOUT WARRANTY OF ANY KIND (EXCEPT AS HEREAFTER DESCRIBED), EITHER EXPRESSED OR IMPLIED,\u2026",
    "curated": [
     "title"
    ],
-   "description": "An image of the Macintosh disk that came with the book Programming for the Newton.",
-   "descriptionSource": "files"
+   "description": "Programming for the Newton: Software Development with NewtonScript, by Julie McKeehan and Neil Rhodes (1994, 403 pages), with an image of the Macintosh disk that came with it.",
+   "descriptionSource": "hand"
   },
   {
    "id": "development-languages-lisp",
@@ -302151,6 +302229,85 @@
    "descriptionSource": "hand"
   },
   {
+   "id": "utilites-fs-reg",
+   "path": "utilites/FS-Reg",
+   "category": [
+    "utilites"
+   ],
+   "folder": "FS-Reg",
+   "packages": [
+    {
+     "file": "FS-Reg.pkg",
+     "sha1": "c3f46dd915162268cbd4633e79f0e210dc3ac313",
+     "size": 10456,
+     "name": "FS-Reg:ATOW",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91996 Foundation Systems.",
+     "created": "1996-07-18",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "FS-Reg:ATOW",
+       "title": "FS-Reg",
+       "viewSize": [
+        210,
+        125
+       ],
+       "viewJustify": 16
+      }
+     ],
+     "download": "added/utilites/FS-Reg/FS-Reg.pkg",
+     "role": "main"
+    }
+   ],
+   "docs": [],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-29",
+   "provenance": "From Newton City's GamesCard, December 2026.",
+   "title": "Foundation Systems Register",
+   "appSymbols": [
+    "FS-Reg:ATOW"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "1.x",
+    "os1": true,
+    "os20": true,
+    "os21": true,
+    "mp100": true,
+    "mp120_20": true,
+    "mp2000": true,
+    "emate": true,
+    "viewSize": [
+     210,
+     125
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "ATOW"
+   ],
+   "summary": null,
+   "icon": "icons/utilites-fs-reg.png",
+   "genericIcon": false,
+   "note": "It does not make codes: it is where you enter one you have.",
+   "curated": [
+    "kind",
+    "note",
+    "title"
+   ],
+   "description": "Enters registration codes for Foundation Systems shareware, such as AlarmClock, Battleship and the Stanford map.",
+   "descriptionSource": "hand"
+  },
+  {
    "id": "utilites-heapit1-0",
    "path": "utilites/HeapIt1.0",
    "category": [
@@ -304146,6 +304303,35 @@
    "folder": "SBMUtilities",
    "packages": [
     {
+     "file": "RegCode.pkg",
+     "sha1": "5a6aee91bdd6d805f59a19e53a95956b5d6907a1",
+     "size": 3872,
+     "name": "RegCode:SBM",
+     "signature": "package1",
+     "version": 200,
+     "copyright": "\u00a91998 Softwareb\u00fcro M\u00fcller.  All rights reserved.",
+     "created": "1999-09-15",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "Newton Toolkit 1.6.4; platform file Newton 2.0 v5",
+       "platform": "Newton 2.0",
+       "app": "RegCode:SBM",
+       "title": "RegCode",
+       "viewSize": [
+        224,
+        128
+       ],
+       "viewJustify": 16
+      }
+     ],
+     "download": "added/utilites/SBMUtilities/RegCode.pkg",
+     "role": "part"
+    },
+    {
      "file": "SoupTransport.zip/SoupTransport.pkg",
      "sha1": "4aed1a9ac07007a7abac25680b560a9c9aa196ca",
      "size": 37796,
@@ -305022,6 +305208,7 @@
    "appSymbols": [
     "CardEject:SBM",
     "IconEditor:SBM",
+    "RegCode:SBM",
     "Soup Transport:SBM",
     "Utilities:Heap:SBM",
     "Utilities:SBM"
@@ -305049,7 +305236,7 @@
    "summary": "SBM Utilities for Newton \u2022 Overview \u2022 Installation \u2022 Operation \u2022 Register Overview The SBM Utilities for Newton is a collection of tools comparable with the several Utilities for PC or Mac. The palette goes from tools for displaying informations over tools for backing up your data to tools for modifying the internal data of the Newton. IMPORTANT NOTE With the SBM Utilities you can modify system\u2026",
    "icon": "icons/utilites-sbmutilities.png",
    "genericIcon": false,
-   "note": "Each archive holds one utility. Several are shareware and ask for a registration code.",
+   "note": "Each archive holds one utility. Several are shareware and ask for a registration code: RegCode.pkg, also by the developer, makes them.",
    "curated": [
     "note",
     "title"
