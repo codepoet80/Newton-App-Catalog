@@ -1,0 +1,86 @@
+{
+ "id": "utilites-menus-smallextras2-1-1",
+ "docs": [
+  {
+   "file": "SmallExtras-2.1.1.sit/SmallExtras-2.1.1/Definitions",
+   "kind": "text",
+   "text": "DefConst ('kDefaultPreferences, {\n\tlocation: 'topLeft,\n\twidth: 4, height: 4,\n\tcolor: vfFillWhite,\n\tstartupOnBoot: nil,\n});\n\nInstallScript := func(partFrame)\nbegin\n\tif GetAppPrefs (kAppSymbol, kDefaultPreferences).startupOnBoot\n\tthen AddDelayedCall (func () GetRoot().(kAppSymbol):Open(), nil, 10000);\nend;\n\nRemoveScript := func(partFrame)\nbegin\nend;",
+   "chars": 349
+  },
+  {
+   "file": "SmallExtras-2.1.1.sit/SmallExtras-2.1.1/Version",
+   "kind": "text",
+   "text": "constant kVersion := \"2.1.1\"",
+   "chars": 28
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "SmallExtras-2.1.1.sit",
+   "size": 14204,
+   "role": "archive",
+   "download": "added/utilites/menus/SmallExtras2.1.1/SmallExtras-2.1.1.sit",
+   "added": true
+  },
+  {
+   "file": "Small Extras.pkg",
+   "size": 16940,
+   "role": "package",
+   "download": "added/utilites/menus/SmallExtras2.1.1/Small Extras.pkg",
+   "added": true
+  },
+  {
+   "file": "SmallExtras-2.1.1.sit/SmallExtras-2.1.1/Preferences View",
+   "size": 6537,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "SmallExtras-2.1.1.sit/SmallExtras-2.1.1/.DS_Store",
+   "size": 6148,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "SmallExtras-2.1.1.sit/SmallExtras-2.1.1/Resources",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "SmallExtras-2.1.1.sit/SmallExtras-2.1.1/Main View",
+   "size": 8700,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "SmallExtras-2.1.1.sit/SmallExtras-2.1.1/Version",
+   "size": 28,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "SmallExtras-2.1.1.sit/SmallExtras-2.1.1/Small Extras",
+   "size": 2030,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "SmallExtras-2.1.1.sit/SmallExtras-2.1.1/Small Extras.pkg",
+   "size": 16940,
+   "role": "package",
+   "download": "unpacked/cc994f75d3d7/Small Extras.pkg",
+   "added": true
+  },
+  {
+   "file": "SmallExtras-2.1.1.sit/SmallExtras-2.1.1/Definitions",
+   "size": 350,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

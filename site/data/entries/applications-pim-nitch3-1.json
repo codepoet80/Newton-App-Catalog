@@ -1,0 +1,263 @@
+{
+ "id": "applications-pim-nitch3-1",
+ "docs": [
+  {
+   "file": "Nitch-3.1.zip/Nitch.sit/Nitch/.hgtags",
+   "kind": "text",
+   "text": "245b116857e138973854487eb9651db4d624965f 2.3\n7bdb7c9e3d39ff9e9ff655bd4555cc4d2e42eb75 3.0\n08a69ac5195a7e36813a4a6e21f26ff67b85594c 3.0.1",
+   "chars": 136
+  },
+  {
+   "file": "Nitch-3.1.zip/Nitch.sit/Nitch/Definitions",
+   "kind": "text",
+   "text": "constant kICVCTransportSymbol := '|IC/VC:40hz|;\nconstant kProjDataDefSym := '|NitchProjStat:40Hz|;\nconstant kProjectListSym := '|NitchProject:40Hz|;\nconstant kEditorViewDefSym := 'default;\nconstant kNoTitle := \"(no title)\";\nconstant kSoupName := \"Nitch Data\";\nconstant kWaitingMarker := \"W:\";\nDefConst ('kAboutMessage, \"Version\"\n\t&& kVersion &\n\t\"\\n\\n© 2007-\" & Date (Time ()).year &&\"Eckhart Köppen.\" &&\n\t\"Source code available at http://40hz.org/\");\n\n\nOpenResFile (home & \"Icon\");\nDefConst ('kProjectIcon, GetPictAsBits (\"Project\", nil));\nDefConst ('kActionIcon, GetPictAsBits (\"Action\", nil));\nDefConst ('kSmallActionIcon, GetPictAsBits (\"Small Action\", nil));\nDefConst ('kSmallLinkedIcon, GetPictAsBits (\"Linked\", nil));\nDefConst ('kTapBarButton, GetPictAsBits (\"TapBar Button 2\", nil));\nDefConst ('kDatePopupBits, GetPictAsBits (\"Date Popup\", nil));\nDefConst ('kWaitingIcon, GetPictAsBits (\"Waiting\", nil));\nDefConst ('kSmallWaitingIcon, GetPictAsBits (\"Small Waiting\", nil));\nDefConst ('kSmallGoalIcon, GetPictAsBits (\"Enabler\", nil));\nCloseResFile ();\n\nconstant kDecorationNone := 1;\nconstant kDecorationStart := 2;\nconstant kDecorationEnd := 4;\nconstant kDecorationGoal := 8;\nconstant kDecorationDue := 16;\n\nconstant kDay := 24 * 60;\n\nDefConst ('kSetDecoration, func (array) if Length (array) > 0 then begin\n\tarray[0].decoration := Bor (array[0].decoration, kDecorationStart);\n\tarray[Length (array) - 1].decoration := Bor (array[Length (array) - 1].decoration, kDecorationEnd);\nend);\n\nDefConst ('kDefaultPrefs, {\n\tfSearchFolders: nil,\n\tfSomedayFolders: nil,\n\tfGoalsFolders: nil,\n\tfCompletedPerDay: [],\n\tfRoles: [],\n\tlabels: ['prefs],\n\tfLastTopActions: 0,\n\tfLastTopProjects: 0,\n\tfLastTopWaitingFor: 0,\n\tfLastTopSomeday: 0,\n\tfLastTopGoals: 0,\n\tfSNPCompatibility: nil\n});\n\nDefConst ('kNitchSoupDef, {\n\tname: kSoupName,\n\tuserName: kSoupName,\n\townerApp: kAppSymbol,\n\townerAppName: \"Nitch\",\n\tuserDescr: \"Data for the Nitch application\",\n\tindexes: [\n\t\t{structure: 'slot, path: 'labels, type: 'tags}\n\t]\n});\n\nDefConst ('kGetPrefs, func () begin\n\tlocal u, e;\n\n\tu := RegUnionSoup (kAppSymbol, kNitchSoupDef);\n\tp := u:Query ({tagSpec: {equal: 'prefs}}):Entry ();\n\tif not p then p := u:AddToDefaultStoreXmit (kDefaultPrefs, nil);\n\treturn p;\nend);\n\nDefConst ('kActionType, func (item) begin\n\tforeach topic in item.topics do\n\t\tif topic.mtgDone then begin\n\t\t\tif BeginsWith (topic.text, kWaitingMarker) then return 'waiting else return 'action\n\t\tend;\n\treturn nil;\nend);\n\nDefConst ('kHasNextAction, func (item) foreach topic in item.topics do if topic.mtgDone and not BeginsWith (topic.text, kWaitingMarker) then return true);\n\nDefConst ('kGeneralCursor, {\n\tfItems: [],\n\tfIndex: 0,\n\tfTop: 0,\n\tfNumSelected: 0,\n\n\tEntry: func () begin\n\t\tif fTop + fIndex < Length (fItems) then return fItems[fTop + fIndex];\n\tend,\n\n\tNext: func () begin\n\t\tif fTop + fIndex < Length (fItems) - 1 then begin\n\t\t\tfIndex := fIndex + 1;\n\t\t\tfItems[fTop + fIndex];\n\t\tend\n\tend,\n\n\tMove: func (delta) begin\n\t\tfIndex := Min (Max (fTop + fIndex + delta, 0), Length (fItems) - fTop - 1);\n\t\treturn fItems[fTop + fIndex];\n\tend,\n\n\tGoToKey: func (index) begin\n\t\tfIndex := index;\n\t\treturn fItems[fTop + fIndex];\n\tend,\n\n\tClone:func() begin\n\t\tlocal c := Clone (self);\n\t\tc.fIndex := 0;\n\t\treturn c;\n\tend,\n\n\tToggleSelected: func () begin\n\t\tlocal item;\n\n\t\titem := fItems[fTop + fIndex];\n\t\titem.selected := not item.selected;\n\t\tfNumSelected := fNumSelected + if item.selected then 1 else -1;\n\tend,\n});\n\nDefConst ('kSoupChangeCallback, func (soupNameString,appSymbol,changeTypeSymbol,changeData) begin\n\tlocal app := GetRoot().(kAppSymbol);\n\n\tif Visible (app) and appSymbol <> kAppSymbol then begin\n\t\tif Visible (app.vActionsView.vOverview) then app.vActionsView.vOverview:MRefreshView ();\n\t\telse if Visible (app.vProjectsView.vOverview) then app.vProjectsView.vOverview:MRefreshView ();\n\t\telse if Visible (app.vGoalsView.vOverview) then app.vGoalsView.vOverview:MRefreshView ();\n\t\telse if Visible (app.vRolesView.vOverview) then app.vRolesView.vOverview:MRefreshView ();\n\t\telse if Visible (app.vWaitingForView.vOverview) then app.vWaitingForView.vOverview:MRefreshView ();\n\t\telse if Visible (app.vSomedayView.vOverview) then app.vSomedayView.vOverview:MRefreshView ();\n\tend\nend);\n\nDefConst ('kSortFunc, {\n\taction: '[pathExpr: action],\n\tproject: '[pathExpr: project],\n\tmodTime: '[pathExpr: modTime],\n\trandom: func (element) return chr (random (32, 128)) & chr (random (32, 128));\n});\n\nDefConst ('kCaretPickFunction, func (item) begin\n\tlocal v;\n\n\tif item.index = 2 then begin\n\t\tv := BuildContext ({\n\t\t\t_proto: protoDatePopup,\n\t\t\tpickActionScript: func (date) begin\n\t\t\t\tPostKeyString (GetView ('viewFrontKey),\n\t\t\t\t\t\" \" & ShortDateStr (date[0], ROM_dateTimeStrSpecs.numericDateStrSpec));\n\t\t\tend,\n\t\t});\n\t\tv:New ([Time ()], GetCaretBox (), v);\n\tend else begin\n\t\tinherited:?pickActionScript (item);\n\tend\nend);\n\nDefConst ('kCaretPopup, {\n\tbits: kDatePopupBits.bits,\n\twidth: 1,\n\theight: 1,\n\tbounds: kDatePopupBits.bounds,\n\twords: [\"Test\"],\n});\n\nDefConst ('kStringToDate, func (s) begin\n\tif GetLocale().localeSym = '|Germany:LogicTools| then begin\n\t\ts := Clone (s);\n\t\tStrReplace (s, \".\", \"/\", nil)\n\tend;\n \treturn StringToDate (s)\nend);\n\nDefConst ('kHTMLify, func (t) begin\n\tStrReplace (t, \"&\", \"&amp;\", nil);\n\tStrReplace (t, \"\\\"\", \"&quot;\", nil);\n\tStrReplace (t, \">\", \"&gt;\", nil);\n\tStrReplace (t, \"<\", \"&lt;\", nil);\nend);\n\nDefConst ('kGetNotesQuery, func (folder, symbol) begin\n\tlocal e, s;\n\n\ts := {};\n\tif symbol then s.validTest := func (e) e.class = symbol;\n\te := call kGetPrefs with ().(folder);\n\tif e = nil then s.tagSpec := {equal: []};\n\telse if e <> 'all then s.tagSpec := {all: [e]};\n\treturn GetUnionSoup (\"Notes\"):Query (s);\nend);\n\nDefConst ('kShowProjectNote, func (e) begin\n\tif e then begin\n\t\tGetRoot ().paperroll:Open ();\n\t\tAddDeferredSend (GetRoot ().paperroll, 'ShowFoundItem, [e, ROM_SoupFinder]);\n\tend\nend);\n\nDefConst ('kCompareEntryAlias, func (a1, a2) a1 and a2 and a1[1] = a2[1] and a1[2] = a2[2]);\n\nSetPartFrameSlot ('button, {\n\t_proto: protoPictureButton,\n\tbuttonClickScript: func() begin\n\t\tGetRoot().(kAppSymbol):Open();\n\tend,\n\tviewBounds: {left:0, right:13, top:0, bottom:13},\n\ticon: kTapBarButton,\n\ttitle: kAppName,\n});\n\nDefConst ('kNewButton, {\n\t_proto: protoPopupButton,\n\ttext: \"  New\",\n\tpopup: [\"Project\"],\n\tPickActionScript: func (index) begin\n\t\tif index = 0 then AddDeferredSend (vNewProject, 'Open, nil);\n\t\tinherited:PickActionScript (index);\n\tend\n});\n\nDefConst ('kInfoButton, {\n\t_proto: protoInfoButton,\n\tDoInfoPrefs: func() begin\n\t\tvPreferences:Open ();\n\tend,\n\tDoInfoAbout: func() begin\n\t\t:Notify (kNotifyQAlert, kAppName, kAboutMessage);\n\tend\n});",
+   "chars": 6610
+  },
+  {
+   "file": "Nitch-3.1.zip/Nitch.sit/Nitch/Install and Remove",
+   "kind": "text",
+   "text": "InstallScript := func(partFrame)\nbegin\n\tlocal dataDefSym := EnsureInternal(kProjDataDefSym);\n\tlocal d, v, i;\n\n\tGetRoot().paperroll:Close();\n\n\td := call kGetPrefs with ();\n\tforeach i, v in kDefaultPrefs do if not HasSlot (d, i) then d.(i) := v;\n\tEntryChangeXmit (d, nil);\n\n\td := {\n\t\t_proto: GetDataDefs ('checklist),\n\t\ticon: kProjectIcon,\n\t\tsymbol: kProjDataDefSym,\n\t\tname: \"Project\",\n\t\tdescription: \"Project\",\n\t\tMakeNewEntry: func() begin local d := inherited:?MakeNewEntry(); d.class := kProjDataDefSym; return d end,\n\t};\n\tRegDataDef(dataDefSym, d);\n\tforeach i in GetViewDefs ('checklist) do RegisterViewDef(i, dataDefSym);\n\n\tcall kRegTapBarButtonFunc with (kAppSymbol, partFrame.button);\n\n\td := GetRoot ()._caretPopup;\n\tGetRoot ()._caretPopup := {\n\t\tpopup: Clone (d.popup),\n\t\tpickActionScript: kCaretPickFunction,\n\t\t_proto: d\n\t};\n\tAddArraySlot (GetRoot ()._caretPopup.popup, kCaretPopup);\n\n\tRegisterViewDef (kActiveProjectsRouteScript, kProjectListSym);\n\tRegisterViewDef (kAllProjectsRouteScriptText, kProjectListSym);\n\tRegisterViewDef (kAllProjectsRouteScriptOPML, kProjectListSym);\n\tRegisterViewDef (kAllProjectsRouteScriptFreeMind, kProjectListSym);\nend;\n\nRemoveScript := func(removeFrame)\nbegin\n\tlocal dataDefSym := EnsureInternal(kProjDataDefSym);\n\n\tGetRoot().paperroll:Close();\n\n\tforeach i in GetViewDefs (dataDefSym) do UnRegisterViewDef (i.symbol, dataDefSym);\n\tcall kUnRegTapBarButtonFunc with (kAppSymbol);\n\n\tRemoveSlot (GetRoot (), '_caretPopup);\n\n\tUnregisterViewDef (kAllProjectsRouteScriptOPMLSym, kProjectListSym);\n\tUnregisterViewDef (kAllProjectsRouteScriptFreeMindSym, kProjectListSym);\n\tUnregisterViewDef (kAllProjectsRouteScriptTextSym, kProjectListSym);\n\tUnregisterViewDef (kActiveProjectsRouteScriptSym, kProjectListSym);\nend;",
+   "chars": 1748
+  },
+  {
+   "file": "Nitch-3.1.zip/Nitch.sit/Nitch/Nitch.text",
+   "kind": "text",
+   "text": "",
+   "chars": 93818,
+   "textDownload": "unpacked/bb24a0991d7b/Nitch.txt",
+   "textSize": 93821,
+   "preview": "// Text of project Nitch written on 15.11.2009 at 12:52\n// Beginning of text file Version\nconstant kVersion := \"3.0\"\n@\n// End of text file Version\n// Beginning of text file Definitions\nconstant kICVCTransportSymbol := '|IC/VC:40hz|;\nconstant kProjDataDefSym := '|NitchProjStat:40Hz|;\nconstant kProjectListSym := '|NitchProject:40Hz|;\nconstant kEditorViewDefSym := 'default;\nconstant kNoTitle := \"(no title)\";\nconstant kSoupName := \"Nitch Data\";\nconstant kWaitingMarker := \"W:\";\nDefConst ('kAboutMessage, \"Version\"\n\t&& kVersion &\n\t\"\\n\\n© 2007-\" & Date (Time ()).year &&\"Eckhart Köppen.\" &&\n\t\"Source co"
+  },
+  {
+   "file": "Nitch-3.1.zip/Nitch.sit/Nitch/Route Scripts",
+   "kind": "text",
+   "text": "constant kOPMLMIMEType := \"text/x-opml\";\nconstant kOPMLSuffix := \"opml\";\n\nconstant kFreeMindMIMEType := \"application/x-freemind\";\nconstant kFreeMindSuffix := \"mm\";\nconstant kFreeMindGoal := \"<icon BUILTIN=\\\"full-1\\\"/>\";\nconstant kFreeMindAction := \"<icon BUILTIN=\\\"messagebox_warning\\\"/>\";\n\nconstant kTextSuffix := \"txt\";\nconstant kTextMIMEType := \"text/plain\";\nconstant kICVCSymbol := '|IC/VC:40hz|;\n\nconstant kAllProjectsRouteScriptOPMLSym := '|NitchAllPrjRouteOPML:40Hz|;\nconstant kAllProjectsRouteScriptTextSym := '|NitchAllPrjRouteText:40Hz|;\nconstant kAllProjectsRouteScriptFreemindSym := '|NitchAllPrjRouteFreeMind:40Hz|;\nconstant kActiveProjectsRouteScriptSym := '|NitchActivePrjRoute:40Hz|;\n\nDefConst ('kAllProjectsRouteScriptFreemind, {\n\t_proto: protoRoutingFormat,\n\ttitle: \"All Projects (FreeMind)\",\n\tsymbol: kAllProjectsRouteScriptFreeMindSym,\n\tdataTypes: ['text],\n\n\tSetupItem: func (item, targetInfo) begin\n\t\titem.body := {\n\t\t\tclass: 'text,\n\t\t\ttitle: \"Nitch Projects (FreeMind)\",\n\t\t\ttext: :GetText (item)\n\t\t};\n\t\titem.body.(kICVCSymbol) := {\n\t\t\tmimeType: kFreeMindMIMEType,\n\t\t\tsuffix: kFreeMindSuffix,\n\t\t\tsendAsUTF: true\n\t\t};\n\n\t\treturn item;\n\tend,\n\n\tGetText: func (target) begin\n\t\tlocal c, e, text, i, j, t;\n\n\t\ttext := \"<map version=\\\"0.9.0\\\"><node TEXT=\\\"Projects\\\">\";\n\t\tc := call kGetNotesQuery with ('fSearchFolders, kProjDataDefSym);\n\t\te := c:Entry ();\n\t\twhile e do begin\n\t\t\tif e.class = kProjDataDefSym then begin\n\t\t\t\tt := Clone (e.title);\n\t\t\t\tcall kHTMLify with (t);\n\t\t\t\ttext := text & \"<node TEXT=\\\"\" & t & \"\\\">\";\n\t\t\t\tfor i := 0 to Length (e.topics) - 1 do begin\n\t\t\t\t\tt := Clone (e.topics[i].text);\n\t\t\t\t\tcall kHTMLify with (t);\n\t\t\t\t\ttext := text & \"<node TEXT=\\\"\" & t & \"\\\">\";\n\t\t\t\t\tif e.topics[i].mtgDone then text := text & kFreeMindAction;\n\t\t\t\t\tif i = Length (e.topics) - 1 then d := e.topics[i].level;\n\t\t\t\t\telse d := e.topics[i].level - e.topics[i + 1].level + 1;\n\t\t\t\t\tfor j := 1 to d do text := text & \"</node>\";\n\t\t\t\tend;\n\t\t\t\ttext := text & \"</node>\";\n\t\t\tend;\n\t\t\te := c:Next ();\n\t\tend;\n\t\ttext := text & \"</node></map>\";\n\t\treturn text;\n\tend,\n\n\tTextScript: func (item, ignore) begin\n\t\treturn item.body.text;\n\tend\n});\n\nDefConst ('kAllProjectsRouteScriptText, {\n\t_proto: protoRoutingFormat,\n\ttitle: \"All Projects (Text)\",\n\tsymbol: kAllProjectsRouteScriptTextSym,\n\tdataTypes: ['text],\n\n\tSetupItem: func (item, targetInfo) begin\n\t\titem.body := {\n\t\t\tclass: 'text,\n\t\t\ttitle: \"Nitch Projects (Text)\",\n\t\t\ttext: :GetText (item)\n\t\t};\n\t\titem.body.(kICVCSymbol) := {\n\t\t\tmimeType: kTextMIMEType,\n\t\t\tsuffix: kTextSuffix,\n\t\t\tsendAsUTF: true\n\t\t};\n\n\t\treturn item;\n\tend,\n\n\tGetText: func (target) begin\n\t\tlocal c, e, text, i, j, t, d;\n\n\t\ttext := \"\";\n\t\tc := call kGetNotesQuery with ('fSearchFolders, kProjDataDefSym);\n\t\te := c:Entry ();\n\t\twhile e do begin\n\t\t\tif e.class = kProjDataDefSym then begin\n\t\t\t\ttext := text & \"* \" & e.title & unicodeCR & unicodeLF;\n\t\t\t\tfor i := 0 to Length (e.topics) - 1 do begin\n\t\t\t\t\tfor j := 1 to e.topics[i].level do text := text && $ ;\n\t\t\t\t\ttext := text & \"* \" & (if e.topics[i].mtgDone then \"TODO \") & e.topics[i].text & unicodeCR & unicodeLF;\n\t\t\t\tend;\n\t\t\tend;\n\t\t\te := c:Next ();\n\t\tend;\n\t\treturn text;\n\tend,\n\n\tTextScript: func (item, ignore) begin\n\t\treturn item.body.text;\n\tend\n});\n\nDefConst ('kAllProjectsRouteScriptOPML, {\n\t_proto: protoRoutingFormat,\n\ttitle: \"All Projects (OPML)\",\n\tsymbol: kAllProjectsRouteScriptOPMLSym,\n\tdataTypes: ['text],\n\n\tSetupItem: func (item, targetInfo) begin\n\t\titem.body := {\n\t\t\tclass: 'text,\n\t\t\ttitle: \"Nitch Projects (OPML)\",\n\t\t\ttext: :GetText (item)\n\t\t};\n\t\titem.body.(kICVCSymbol) := {\n\t\t\tmimeType: kOPMLMIMEType,\n\t\t\tsuffix: kOPMLSuffix,\n\t\t\tsendAsUTF: true\n\t\t};\n\n\t\treturn item;\n\tend,\n\n\tGetText: func (target) begin\n\t\tlocal c, e, text, i, j, t;\n\n\t\ttext := \"<?xml version=\\\"1.0\\\" encoding=\\\"ISO-8859-1\\\"?>\" & unicodeCR & unicodeLF & \"<opml version=\\\"1.0\\\">\"  & unicodeCR & unicodeLF & \"<head><title>All Projects</title></head><body>\";\n\t\tc := call kGetNotesQuery with ('fSearchFolders, kProjDataDefSym);\n\t\te := c:Entry ();\n\t\twhile e do begin\n\t\t\tif e.class = kProjDataDefSym then begin\n\t\t\t\tt := Clone (e.title);\n\t\t\t\tcall kHTMLify with (t);\n\t\t\t\ttext := text & \"<outline text=\\\"\" & t & \"\\\">\" & unicodeCR & unicodeLF;\n\t\t\t\tfor i := 0 to Length (e.topics) - 1 do begin\n\t\t\t\t\tt := Clone (e.topics[i].text);\n\t\t\t\t\tcall kHTMLify with (t);\n\t\t\t\t\ttext := text & \"<outline text=\\\"\" & t & \"\\\"\" &\n\t\t\t\t\t\t(if e.topics[i].mtgDone then \" _status=\\\"checked\\\"\") & $> & unicodeCR & unicodeLF;\n\t\t\t\t\tif i = Length (e.topics) - 1 then d := e.topics[i].level;\n\t\t\t\t\telse d := e.topics[i].level - e.topics[i + 1].level + 1;\n\t\t\t\t\tfor j := 1 to d do text := text & \"</outline>\" & unicodeCR & unicodeLF;\n\t\t\t\tend;\n\t\t\t\ttext := text & \"</outline>\" & unicodeCR & unicodeLF;\n\t\t\tend;\n\t\t\te := c:Next ();\n\t\tend;\n\t\ttext := text & \"</body></opml>\" & unicodeCR & unicodeLF;\n\t\treturn text;\n\tend,\n\n\tTextScript: func (item, ignore) begin\n\t\treturn item.body.text;\n\tend\n});\n\nDefConst ('kActiveProjectsRouteScript, {\n\t_proto: protoRoutingFormat,\n\ttitle: \"Next Actions\",\n\tsymbol: kActiveProjectsRouteScriptSym,\n\n\tSetupItem: func (item, targetInfo) begin\n\t\tlocal text, action;\n\n\t\titem.body.title := \"Next Actions\";\n\t\titem.body.(kICVCSymbol) := {\n\t\t\tsendAsUTF: true,\n\t\t\tsuffix: kTextSuffix,\n\t\t\tmimeType: kTextMIMEType\n\t\t};\n\n\t\ttext := \"\";\n\t\tforeach action in targetInfo.target.fItems do begin\n\t\t\ttext := text & action.project & $: && action.action & unicodeCR & unicodeLF;\n\t\tend;\n\t\titem.body.text := text;\n\n\t\treturn item;\n\tend,\n\n\tTextScript: func (item, ignore) begin\n\t\treturn item.body.text;\n\tend\n});",
+   "chars": 5512
+  },
+  {
+   "file": "Nitch-3.1.zip/Nitch.sit/Nitch/TapBarModule.def",
+   "kind": "text",
+   "text": "/*====================================================================\n\tTapBarModule.def\t\tTapBar Module Interface file.\n\n\t©1995-1996 Yosuke \"Basuke\" Suzuki.\n\n\tDate\t\tWho\t\t\tComment\n\t--------------------------------------------------------------\n\t5/9/96\t\tBasuke\t\tAPI 1.0 release\n\n\t8/8/96\t\tBasuke\t\tAdd kOpenTapBarModulePrefFunc\n\t9/3/96\t\tBasuke\t\t[BUGFIX] Clean up buttons\n\t9/7/96\t\tBasuke\t\tChange \"TB\" Button behavior\n\t9/8/96\t\tBasuke\t\tAdd \"indivisual Position\" option to\n\t\t\t\t\t\t\tFloating Palette\n\t10/16/96\tBasuke\t\tRemove kOpenTapBarModulePrefFunc\n\n\t11/7/96\t\tBasuke\t\tAPI 1.1 release\n\n  ====================================================================*/\n\n// ---------------------------------------------\n//\tkTapBarAppSym\n// ---------------------------------------------\n//\t\tsymbol of TapBar application\n\n\tconstant kTapBarAppSym := '|TapBar:BASUKE|;\n\n\n// ---------------------------------------------\n//\tkTapBarModuleRegistrySym\n// ---------------------------------------------\n//\t\tsymbol of module registry\n\n\tDefineGlobalConstant('kTapBarModuleRegistrySym,\n\t\t\t\tIntern(\"Module:\"&kTapBarAppSym));\n\n\n// ---------------------------------------------\n//\tkReallyEnsureInternalFunc : internal use\n// ---------------------------------------------\n//\t\tEnsureInternal only if it installed on external memory\n\n\tDefineGlobalConstant('kReallyEnsureInternalFunc,\n\tfunc(object)\n\tbegin\n\t\tlocal onInternal :=\n\t\t\t\t\t(GetVBOStore(ObjectPkgRef(object)) = GetStores()[0]);\n\n\t\tif onInternal then\n\t\t\tobject;\n\t\telse\n\t\t\tEnsureInternal(object);\n\tend);\n\n\n// ---------------------------------------------\n//\tkGetTapBarCoreFunc\n// ---------------------------------------------\n//\t\tfunction to get TapBar core object\n\n\tDefineGlobalConstant('kGetTapBarCoreFunc,\n\t\t\tfunc() GetGlobalVar(kTapBarAppSym));\n\n\n// ---------------------------------------------\n//\tkGetTapBarModuleRegistryFunc : internal use\n// ---------------------------------------------\n//\t\tfunction to get module registry frame\n\n\tconstant kDefaultModuleRegistry := '{\n\t\tbuttons:\t{},\t\t// actual button templates\n\t\tprefs:\t\t{},\t\t// pref panel templates\n\t\tpalettes:\t{},\t\t// palette definitions\n\t\ticons:\t\t{},\t\t// icon for bar\n\t};\n\n\n\tDefineGlobalConstant('kGetTapBarModuleRegistryFunc,\n\tfunc()\n\tbegin\n\t\tif NOT GlobalVarExists(kTapBarModuleRegistrySym) then\n\t\tbegin\n\t\t\tlocal value := TotalClone(kDefaultModuleRegistry);\n\t\t\tDefGlobalVar(kTapBarModuleRegistrySym, value);\n\t\tend;\n\t\telse\n\t\t\tGetGlobalVar(kTapBarModuleRegistrySym);\n\tend);\n\n\n// ---------------------------------------------\n//\tkNotifyTapBarButtonRegistryFunc : internal use\n// ---------------------------------------------\n//\t\tfunction to notify change of button registry\n\n\tDefineGlobalConstant('kNotifyTapBarButtonRegistryFunc,\n\tfunc(what, who)\n\tbegin\n\t\tif what then\n\t\tbegin\n\t\t\tlocal core := call kGetTapBarCoreFunc with ();\n\t\t\tif core then\n\t\t\t\tcore:PrefChanged(what, who);\n\t\tend\n\tend);\n\n\n// ---------------------------------------------\n//\tkRegTapBarSymbolFunc : internal use\n// ---------------------------------------------\n//\t\tfunction to register frmae into slot\n\n\tDefineGlobalConstant('kRegTapBarSymbolFunc,\n\tfunc(frameBase, sym, frame, event)\n\tbegin\n\t\tif sym AND frame then\n\t\tbegin\n\t\t\tlocal registry;\n\n\t\t\tregistry := (call kGetTapBarModuleRegistryFunc with ());\n\n\t\t\tif NOT HasSlot(registry, frameBase) then\n\t\t\tbegin\n\t\t\t\tframeBase := EnsureInternal(frameBase);\n\t\t\t\tregistry.(frameBase) := {};\n\t\t\tend;\n\n\t\t\tsym := EnsureInternal(sym);\n\t\t\tregistry.(frameBase).(sym) := frame;\n\n\t\t\tcall kNotifyTapBarButtonRegistryFunc with (event, sym);\n\n\t\t\tsym;\n\t\tend\n\tend);\n\n\n// ---------------------------------------------\n//\tkUnRegTapBarSymbolFunc : internal use\n// ---------------------------------------------\n//\t\tfunction to register frmae from slot\n\n\tDefineGlobalConstant('kUnRegTapBarSymbolFunc,\n\tfunc(frameBase, sym, event)\n\tbegin\n\t\tif sym then\n\t\tbegin\n\t\t\tlocal registry := (call kGetTapBarModuleRegistryFunc with ());\n\n\t\t\tRemoveSlot(registry.(frameBase), sym);\n\n\t\t\tcall kNotifyTapBarButtonRegistryFunc with (event, sym);\n\t\tend\n\tend);\n\n\n// ---------------------------------------------\n//\tkRegTapBarButtonFunc\n// ---------------------------------------------\n//\t\tfunction to register button\n\n\tDefineGlobalConstant('kRegTapBarButtonFunc,\n\tfunc(sym, button)\n\t\tcall kRegTapBarSymbolFunc with ('buttons, sym, button, 'buttonAdded));\n\n\n// ---------------------------------------------\n//\tkUnRegTapBarButtonFunc\n// ---------------------------------------------\n//\t\tfunction to unregister button\n\n\tDefineGlobalConstant('kUnRegTapBarButtonFunc,\n\tfunc(sym)\n\t\tcall kUnRegTapBarSymbolFunc with ('buttons, sym, 'buttonRemoved));\n\n\n// ---------------------------------------------\n//\tkRegTapBarPrefFunc\n// ---------------------------------------------\n//\t\tfunction to register pref panel\n\n\tDefineGlobalConstant('kRegTapBarPrefFunc,\n\tfunc(sym, pref)\n\t\tcall kRegTapBarSymbolFunc with ('prefs, sym, pref, 'prefAdded));\n\n\n// ---------------------------------------------\n//\tkUnRegTapBarPrefFunc\n// ---------------------------------------------\n//\t\tfunction to unregister pref panel\n\n\tDefineGlobalConstant('kUnRegTapBarPrefFunc,\n\tfunc(sym)\n\t\tcall kUnRegTapBarSymbolFunc with ('prefs, sym, 'prefRemoved));\n\n\n// ---------------------------------------------\n//\tkGetTapBarModulePrefsFunc\n// ---------------------------------------------\n//\t\tfunction to get pref frame of each module\n\n\tDefineGlobalConstant('kGetTapBarModulePrefsFunc,\n\tfunc(symbol)\n\tbegin\n\t\tlocal core := call kGetTapBarCoreFunc with ();\n\t\tif core then\n\t\t\tcore:GetTapBarModulePref(symbol);\n\t\telse\n\t\t\t{};\n\tend);\n\n\tDefineGlobalConstant('kGetTapBarModulePrefFunc, kGetTapBarModulePrefsFunc);\n\n\n// ---------------------------------------------\n//\tkSetTapBarModulePrefsFunc\n// ---------------------------------------------\n//\t\tfunction to set pref frame of each module\n\n\tDefineGlobalConstant('kSetTapBarModulePrefsFunc,\n\tfunc(symbol, value)\n\tbegin\n\t\tlocal core := call kGetTapBarCoreFunc with ();\n\t\tif core then\n\t\t\tcore:SetTapBarModulePref(symbol, value);\n\tend);\n\n\tDefineGlobalConstant('kSetTapBarModulePrefFunc, kSetTapBarModulePrefsFunc);\n\n\n// ---------------------------------------------\n//\tkTapBarCreateNewBarFunc\t\t: 1.1 or later\n// ---------------------------------------------\n//\t\tfunction to create new bar\n\n\tDefineGlobalConstant('kTapBarCreateNewBarFunc,\n\tfunc(groupSym, barPrefFrame)\n\tbegin\n\t\tif groupSym then\n\t\tbegin\n\t\t\tif NOT HasSlot(barPrefFrame, 'version)\n\t\t\t OR ClassOf(barPrefFrame.version) <> 'int then\n\t\t\tbegin\n\t\t\t\tbarPrefFrame := Clone(barPrefFrame);\n\t\t\t\tbarPrefFrame.version := 0;\n\t\t\tend;\n\n\t\t\tlocal core := call kGetTapBarCoreFunc with ();\n\t\t\tif core then\n\t\t\tbegin\n\t\t\t\tcore:CreateNewBar(groupSym, barPrefFrame);\n\t\t\tend\n\t\t\telse\n\t\t\tbegin\n\t\t\t\tcall kRegTapBarSymbolFunc\n\t\t\t\t\t\t with ('bars, groupSym, barPrefFrame, nil);\n\t\t\tend\n\t\tend\n\tend);\n\n\n// ---------------------------------------------\n//\tkTapBarAddOntoStatusBarFunc\t\t: not yet\n// ---------------------------------------------\n//\t\tfunction to add button onto status bar\n\n\tDefineGlobalConstant('kTapBarAddOntoStatusBarFunc,\n\tfunc(sym)\n\tbegin\n\tend);",
+   "chars": 7034
+  },
+  {
+   "file": "Nitch-3.1.zip/Nitch.sit/Nitch/Version",
+   "kind": "text",
+   "text": "constant kVersion := \"3.1\"",
+   "chars": 26
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Nitch-3.1.zip",
+   "size": 108126,
+   "role": "archive",
+   "download": "added/applications/pim/Nitch3.1/Nitch-3.1.zip",
+   "added": true
+  },
+  {
+   "file": "Nitch-3.1.zip/Nitch.pkg",
+   "size": 68136,
+   "role": "package",
+   "download": "unpacked/4cedf16d485a/Nitch.pkg",
+   "added": true
+  },
+  {
+   "file": "Nitch-3.1.zip/Nitch.sit",
+   "size": 84253,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Nitch-3.1.zip/Nitch.sit/Nitch/Nitch.pkg",
+   "size": 68136,
+   "role": "package",
+   "download": "unpacked/4cedf16d485a/Nitch.pkg",
+   "added": true
+  },
+  {
+   "file": "Nitch-3.1.zip/Nitch.sit/Nitch/Roles Proto",
+   "size": 5748,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Nitch-3.1.zip/Nitch.sit/Nitch/Preferences View",
+   "size": 10660,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Nitch-3.1.zip/Nitch.sit/Nitch/.DS_Store",
+   "size": 6148,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Nitch-3.1.zip/Nitch.sit/Nitch/Goals Proto",
+   "size": 10814,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Nitch-3.1.zip/Nitch.sit/Nitch/Actions View",
+   "size": 3293,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Nitch-3.1.zip/Nitch.sit/Nitch/Someday View",
+   "size": 4187,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Nitch-3.1.zip/Nitch.sit/Nitch/Projects View",
+   "size": 1403,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Nitch-3.1.zip/Nitch.sit/Nitch/.hgtags",
+   "size": 137,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "Nitch-3.1.zip/Nitch.sit/Nitch/Route Scripts",
+   "size": 5527,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "Nitch-3.1.zip/Nitch.sit/Nitch/New Role View",
+   "size": 1078,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Nitch-3.1.zip/Nitch.sit/Nitch/Nitch.text",
+   "size": 94550,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "Nitch-3.1.zip/Nitch.sit/Nitch/Goal Project Selection Proto",
+   "size": 5027,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Nitch-3.1.zip/Nitch.sit/Nitch/Version",
+   "size": 26,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "Nitch-3.1.zip/Nitch.sit/Nitch/New Project View",
+   "size": 2799,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Nitch-3.1.zip/Nitch.sit/Nitch/Project Goal Transport",
+   "size": 782,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Nitch-3.1.zip/Nitch.sit/Nitch/Input View Proto",
+   "size": 1885,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Nitch-3.1.zip/Nitch.sit/Nitch/Projects View Proto",
+   "size": 6476,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Nitch-3.1.zip/Nitch.sit/Nitch/Nitch",
+   "size": 9624,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Nitch-3.1.zip/Nitch.sit/Nitch/Install and Remove",
+   "size": 1756,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "Nitch-3.1.zip/Nitch.sit/Nitch/Actions View Proto",
+   "size": 14984,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Nitch-3.1.zip/Nitch.sit/Nitch/Next Action List",
+   "size": 13927,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Nitch-3.1.zip/Nitch.sit/Nitch/Icon",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Nitch-3.1.zip/Nitch.sit/Nitch/TapBarModule.def",
+   "size": 7076,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "Nitch-3.1.zip/Nitch.sit/Nitch/Roles View",
+   "size": 4361,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Nitch-3.1.zip/Nitch.sit/Nitch/Project Selection Proto",
+   "size": 5493,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Nitch-3.1.zip/Nitch.sit/Nitch/Definitions",
+   "size": 6630,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "Nitch-3.1.zip/Nitch.sit/Nitch/Waiting For View",
+   "size": 2655,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Nitch-3.1.zip/Nitch.sit/Nitch/Goals View",
+   "size": 4377,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Nitch.pkg",
+   "size": 68136,
+   "role": "package",
+   "download": "added/applications/pim/Nitch3.1/Nitch.pkg",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

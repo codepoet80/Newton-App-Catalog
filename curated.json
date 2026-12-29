@@ -419,7 +419,8 @@
   "VtHick": "Catamount Software",
   "Newt": "S. Weyer",
   "fstltna": "Marisa Giancarla",
-  "EAG": "Eagan Rackley"
+  "EAG": "Eagan Rackley",
+  "40Hz": "Eckhart Köppen"
  },
  "games-windfall": {
   "title": "Windfall"
@@ -1288,6 +1289,207 @@
    "mp100": false,
    "mp120_20": false,
    "emate": false
+  }
+ },
+ "internet-ntox1-9": {
+  "title": "NTox 1.9"
+ },
+ "internet-web-browsers-courier1-1-1": {
+  "title": "Courier 1.1.1",
+  "requires": [
+   "apple-software-internet",
+   "internet-nhttplib3-5",
+   "internet-ntox1-9"
+  ],
+  "note": "IC/VC and ZLib are optional: IC/VC installs packages you download, and ZLib speeds up compressed pages."
+ },
+ "internet-raissa1-2": {
+  "title": "Raissa 1.2",
+  "requires": [
+   "apple-software-internet",
+   "internet-nhttplib3-5",
+   "internet-ntox1-9"
+  ]
+ },
+ "drivers-irda-icvc2-6": {
+  "title": "IC/VC 2.6",
+  "requires": [
+   "internet-nhttplib3-5",
+   "internet-ntox1-9"
+  ]
+ },
+ "drivers-irda-neo1-0-3": {
+  "title": "Neo 1.0.3",
+  "requires": [
+   "internet-ntox1-9"
+  ],
+  "note": "Infrared also needs Nitro, and Bluetooth needs Blunt.",
+  "compat": {
+   "minOS": "2.1",
+   "os1": false,
+   "os20": false,
+   "mp100": false,
+   "mp120_20": false
+  }
+ },
+ "drivers-bluetooth-blunt1-0": {
+  "title": "Blunt 1.0",
+  "kind": "driver",
+  "compat": {
+   "minOS": "2.1",
+   "os1": false,
+   "os20": false,
+   "mp100": false,
+   "mp120_20": false
+  },
+  "note": "Install the one Blunt package made for your Newton (US MessagePad 2000/2100, German 2100 or eMate) and Bluetooth Setup. Add the NIE module for Internet access. Only some 16-bit Bluetooth cards work: 40hz.org has a list."
+ },
+ "drivers-bluetooth-blunt2": {
+  "title": "Blunt 2 (early version)",
+  "kind": "driver",
+  "compat": {
+   "minOS": "2.1",
+   "os1": false,
+   "os20": false,
+   "mp100": false,
+   "mp120_20": false
+  },
+  "note": "For developers. To use Bluetooth, choose Blunt 1.0. Remove Blunt 1.0 and its settings before trying this one."
+ },
+ "applications-pim-nitch3-1": {
+  "title": "Nitch 3.1"
+ },
+ "applications-pim-flashpoint0-2-1": {
+  "title": "Flashpoint 0.2.1"
+ },
+ "applications-pim-projectstationery1-0-2": {
+  "title": "Project Stationery 1.0.2"
+ },
+ "applications-pim-nextactionstationery1-0": {
+  "title": "Next Action Stationery 1.0"
+ },
+ "applications-pim-gtdstationery1-0": {
+  "title": "GTD Stationery 1.0"
+ },
+ "applications-madnewton1-1": {
+  "title": "MAD Max 1.1",
+  "requires": [
+   "internet-nhttplib3-5"
+  ],
+  "compat": {
+   "minOS": "2.1",
+   "os1": false,
+   "os20": false,
+   "mp100": false,
+   "mp120_20": false,
+   "emate": false
+  },
+  "note": "Install both packages: MAD Max.pkg and MP3Codec.pkg."
+ },
+ "applications-essen1-3-1": {
+  "title": "Essen 1.3.1",
+  "requires": [
+   "internet-ntox1-9"
+  ]
+ },
+ "utilites-menus-smallextras2-1-1": {
+  "title": "Small Extras 2.1.1"
+ },
+ "drivers-printer-lprdriver": {
+  "title": "LPR Driver",
+  "kind": "driver",
+  "requires": [
+   "apple-software-internet"
+  ],
+  "note": "Install both packages: LPR Setup.pkg and LPRDriver.pkg."
+ },
+ "utilites-patches-patch712000": {
+  "title": "Patch 712000 (US MessagePad 2000 and 2100)",
+  "kind": "extension",
+  "compat": {
+   "minOS": "2.1",
+   "os1": false,
+   "os20": false,
+   "mp100": false,
+   "mp120_20": false,
+   "emate": false
+  },
+  "note": "WARNING: only for the US MessagePad 2000 and 2100. On any other model, or if it goes wrong, a system patch can leave a Newton unable to start and erase everything on it, and the only cure is a temporary ROM board swap. It is permanent: even a brain wipe does not remove it. Before installing, back up your Newton, clear its alarms with the included Y2010 Diagnostic, remove Fix2010, and read the readme. It comes without warranty. In our test in the Einstein emulator it installed and restarted, but the Newton came back empty, although the readme says data is kept. It has not been tested on a real Newton for this catalog."
+ },
+ "utilites-patches-patch732000": {
+  "title": "Patch 732000 (eMate 300)",
+  "kind": "extension",
+  "compat": {
+   "minOS": "2.1",
+   "os1": false,
+   "os20": false,
+   "mp100": false,
+   "mp120_20": false,
+   "mp2000": false,
+   "emate": true
+  },
+  "note": "WARNING: only for the eMate 300. On any other model, or if it goes wrong, a system patch can leave a Newton unable to start and erase everything on it, and the only cure is a temporary ROM board swap. It is permanent: even a brain wipe does not remove it. Before installing, back up your Newton, clear its alarms with the included Y2010 Diagnostic, remove Fix2010, and read the readme. It comes without warranty. It has not been tested for this catalog."
+ },
+ "utilites-patches-patch742000": {
+  "title": "Patch 742000 (German MessagePad 2100)",
+  "kind": "extension",
+  "compat": {
+   "minOS": "2.1",
+   "os1": false,
+   "os20": false,
+   "mp100": false,
+   "mp120_20": false,
+   "emate": false
+  },
+  "note": "WARNING: only for the German MessagePad 2100. On any other model, or if it goes wrong, a system patch can leave a Newton unable to start and erase everything on it, and the only cure is a temporary ROM board swap. It is permanent: even a brain wipe does not remove it. Before installing, back up your Newton, clear its alarms with the included Y2010 Diagnostic, remove Fix2010, and read the readme. It comes without warranty. It has not been tested for this catalog."
+ },
+ "utilites-patches-patchremover": {
+  "title": "Patch Remover",
+  "kind": "extension",
+  "compat": {
+   "minOS": "2.1",
+   "os1": false,
+   "os20": false,
+   "mp100": false,
+   "mp120_20": false,
+   "emate": true
+  },
+  "note": "For testing patches, and not needed in normal use. It changes the Newton's system software, so back up first. It also removes the fix for the year 2010 problem."
+ },
+ "development-source-patchsources": {
+  "title": "Year 2010 patch source code",
+  "kind": "document",
+  "note": "WARNING: the packages inside are build results, not releases. Do not install them: use the finished patch for your model.",
+  "compat": {
+   "minOS": "2.1",
+   "os1": false,
+   "os20": false,
+   "mp100": false,
+   "mp120_20": false
+  },
+  "roles": {
+   "Patch-Sources.zip/Patch/Patch.pkg": "part",
+   "Patch-Sources.zip/Patch/ROMPatch.pkg": "part",
+   "Patch-Sources.zip/Patch/RExPatch.pkg": "part"
+  }
+ },
+ "development-tools-newtongcctools": {
+  "title": "Newton GCC Tools",
+  "kind": "document",
+  "note": "NewtonOS2.1Glue.sit has the link libraries for calling Newton OS 2.1 itself, one for each model."
+ },
+ "development-tools-rdcl0-1": {
+  "title": "RDCL 0.1",
+  "kind": "document"
+ },
+ "development-source-40hzexperiments": {
+  "title": "40Hz experiments",
+  "kind": "document"
+ },
+ "applications-pim-project80": {
+  "roles": {
+   "P80E.PKG": "main",
+   "Project80.sit/Project80/Project80D.pkg": "part"
   }
  }
 }

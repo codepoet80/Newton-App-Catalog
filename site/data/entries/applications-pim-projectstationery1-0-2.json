@@ -1,0 +1,112 @@
+{
+ "id": "applications-pim-projectstationery1-0-2",
+ "docs": [
+  {
+   "file": "ProjectStationery-1.0.2.zip/ProjectStationery.sit/ProjectStationery/Definitions",
+   "kind": "text",
+   "text": "constant kProjDataDefSym := '|ProjStat:40Hz|;\nconstant kEditorViewDefSym := 'default;\nconstant kLinkFixName := \"Fix DM Links:40hz\";\n\nOpenResFile (home & \"Icon\");\nDefConst ('kProjectIcon, GetPictAsBits (\"Project\", nil));\nDefConst ('kActionIcon, GetPictAsBits (\"Action\", nil));\nDefConst ('kSmallActionIcon, GetPictAsBits (\"Small Action\", nil));\nDefConst ('kSmallLinkedIcon, GetPictAsBits (\"Linked\", nil));\nCloseResFile ();\n\nDefConst ('kPatchFunc, func (target, template, symbol, delay)\nbegin\n\t// init the patch\n\tlocal patch := EnsureInternal ({});\n\n\t// add all of the patched slots\n\tforeach sym, val in template do patch.(EnsureInternal(sym)) := template.(sym);\n\n\t// add the tag slot\n\tpatch.(EnsureInternal(symbol)) := patch;\n\n\t// save the original _proto slot\n\tpatch.(EnsureInternal ('_proto)) := target._proto;\n\n\t// link p into the target's proto chain\n\tif not delay\n\tthen target._proto := patch;\n\telse AddDelayedCall (func (t, p) begin t._proto := p end, [target, patch], delay);\n\n\treturn patch;\nend);\n\nDefConst ('kRouteNewAction, {\n\ticon: kActionIcon,\n\tGetTitle: func (target) return \"Next Action\",\n\tRouteScript: func (target, targetView)\n\tbegin\n\t\tlocal selections, s, text, v;\n\n\t\tselections := GetHiliteOffsets();\n\t\tif selections and Length (selections) > 0 then begin\n\t\t\ts := selections[0];\n\t\t\ttext := s[0]:ExtractRangeAsRichString(s[1], s[2] - s[1]);\n\t\t\tif IsRichString (text) then text := nil;\n\t\tend;\n\t\tv := BuildContext ({_proto: GetLayout (\"Create Action View\")});\n\t\tv.target := target;\n\t\tv.title := text;\n\t\tv:Open ();\n\tend,\n});\n\nDefConst ('kRoutePatchTemplate, {\n\tGetRouteScripts: func(targetInfo)\n\tbegin\n\t\tlocal scripts, entry, myScripts;\n\n\t\tscripts := inherited:?GetRouteScripts(targetInfo);\n\t\tif targetInfo.target and targetInfo.target.class = kProjDataDefSym then begin\n\t\t\tentry := GetTargetCursor (targetInfo.target, nil):Entry ();\n\t\t\tmyScripts := [kRouteNewAction, 'pickSeparator];\n\t\t\tif scripts then return SetUnion (myScripts, scripts, true);\n\t\t\telse return SetUnion (myScripts, GetVariable (self, 'routescripts), true);\n\t\tend else begin\n\t\t\tif scripts then return scripts;\n\t\t\telse return GetVariable (self,'routescripts);\n\t\tend\n\tend\n});\n\nDefConst ('kAbstractFunc, func(item, bounds)\nbegin\n\tlocal dataDef;\n\n\tdataDef := GetEntryDataDef(item);\n\tif dataDef.Abstract then dataDef:Abstract (GetRoot().paperroll, item, bounds)\n\telse inherited:?Abstract(item, bounds);\nend);\n\nDefConst ('kProjectAbstractFunc, func (app, item, bounds)\nbegin\n\tlocal title, folder, store, icon, firstLineWidth, a, flagged;\n\n\tif app.hiliteCount and item = app.hiliteEntry then begin\n\t\tapp.hilitedIndex := app.hiliteCount;\n\t\tapp.hiliteCount := app.hiliteCount + 1;\n\tend;\n\n\ticon := GetEntryDataDef(item).icon;\n\tif item.title then title := Clone (item.title) else title := \"(no title)\";\n\tfirstLineWidth := bounds.right - (bounds.left + 16 + 2);\n\tif app.showStoreName and length(GetStores()) > 1\n\tthen firstLineWidth := firstLineWidth - StrFontWidth(store, ROM_fontsystem9);\n\n\tif item.|Links:SAS| then begin\n\t\tforeach a in item.|Links:SAS| do begin\n\t\t\tif a.class = 'todo then flagged := true; break;\n\t\tend;\n\tend;\n\n\tif flagged then a := [\n\t\tOffsetShape(MakeShape(icon), bounds.left, bounds.top + 2),\n\t\tOffsetShape(MakeShape(kSmallActionIcon), bounds.left + 15, bounds.top + 2),\n\t\tMakeText(StyledStrTruncate(title, firstLineWidth, ROM_fontsystem9bold), bounds.left + 27 + 2, bounds.top + 2, bounds.right, bounds.top + 12)];\n\telse a := [\n\t\tOffsetShape(MakeShape(icon), bounds.left, bounds.top + 2),\n\t\tMakeText(StyledStrTruncate(title, firstLineWidth, ROM_fontsystem9bold), bounds.left + 16 + 2, bounds.top + 2, bounds.right, bounds.top + 12)];\n\n\tif item.|Links:SAS| and Length (item.|Links:SAS|) > 0 then AddArraySlot (a, OffsetShape (MakeShape (kSmallLinkedIcon), bounds.right - 13, bounds.top + 2));\n\n/*\n\tif app.showStoreName and length(GetStores()) > 1\n\tthen begin\n\t\tstore := EntryStore(item):GetName();\n\tend;\n\n\tif store then begin\n\t\tAddArraySlot(a, {font: ROM_fontsystem9, justification: 'right});\n\t\tAddArraySlot(a, MakeText(store, bounds.left, bounds.top, bounds.right - 2, bounds.top + 11));\n\tend;\n*/\n\n\tif app.labelsFilter = '_all and item.labels and bounds.bottom - bounds.top > 16\n\tthen begin\n\t\tfolder := userConfiguration.userFolders.(item.labels);\n\t\tif folder\n\t\tthen begin\n\t\t\tAddArraySlot(a, {font: ROM_fontsystem9, justification: 'right});\n\t\t\tAddArraySlot(a, MakeText(folder, bounds.left + 16 + 12 + 16 + 16, bounds.top + 16, bounds.right - 2, bounds.top + 25));\n\t\tend;\n\tend;\n\n\treturn a;\nend);\n\nDefConst ('kFixDMLinks, func () begin\n\tlocal target, cursor, todo, topic, link, backLink, d;\n\n\tcursor := GetUnionSoup (\"To Do List\"):Query ({});\n\ttodo := cursor:Entry ();\n\twhile todo do begin\n\t\tforeach topic in todo.topics do begin\n\t\t\tif topic.|Links:SAS| then foreach link in topic.|Links:SAS| do begin\n\t\t\t\ttarget := ResolveEntryAlias (link.alias);\n\t\t\t\tif target and target.|Links:SAS| then foreach backLink in target.|Links:SAS| do begin\n\t\t\t\t\tif backLink.topicID = topic.id then begin\n\t\t\t\t\t\tbackLink.mtgStartDate := todo.date;\n\t\t\t\t\t\tbackLink.alias := MakeEntryAlias (todo);\n\t\t\t\t\t\tEntryChangeXmit (target, nil);\n\t\t\t\t\tend\n\t\t\t\tend\n\t\t\tend;\n\t\tend;\n\t\ttodo := cursor:Next ();\n\tend;\n\n\td := Date (Time ());\n\td.hour := 3;\n\td.minute := 2;\n\tAddAlarm (kLinkFixName,\n\t\tTotalMinutes (d) + 24 * 60,\n\t\tnil,\n\t\tkFixDMLinks,\n\t\tnil);\nend);",
+   "chars": 5307
+  },
+  {
+   "file": "ProjectStationery-1.0.2.zip/ProjectStationery.sit/ProjectStationery/Install and Remove",
+   "kind": "text",
+   "text": "DefConst ('kAboutMessage, \"Project Stationery\\n\\nVersion\"\n\t&& kVersion &\n\t\"\\n\\n© 2007-\" & Date (Time ()).year &&\"Eckhart Köppen.\" &&\n\t\"Source code available at http://40hz.org/\");\n\nSetPartFrameSlot ('text, kAppName);\nSetPartFrameSlot ('TapAction, func () begin\n   GetRoot():Notify(kNotifyAlert, kAppName, kAboutMessage);\n   return nil;\nend);\n\nInstallScript := func(partFrame, removeFrame)\nbegin\n\tlocal dataDefSym := EnsureInternal(kProjDataDefSym);\n\tlocal d, v, i, l;\n\n\tGetRoot().paperroll:Close();\n\tremoveframe.(EnsureInternal('patch1)) := call kPatchFunc with (GetRoot().paperroll, kRoutePatchTemplate, kAppSymbol, nil);\n\n\tl := GetRoot().paperroll.allLayouts;\n\tGetRoot().paperroll.allLayouts := {\n\t\tdefault: l.default,\n\t\toverview: {\n\t\t\t_proto: l.overview,\n\t\t\tAbstract: kAbstractFunc}\n\t\t};\n\n\tremoveframe.(EnsureInternal('patch2)) := GetRoot().paperroll.allLayouts.overview;\n\n\td := {\n\t\t_proto: GetDataDefs ('list),\n\t\ticon: kProjectIcon,\n\t\tsymbol: kProjDataDefSym,\n\t\tname: \"Project\",\n\t\tdescription: \"Project\",\n\t\tMakeNewEntry: func() begin local d := inherited:?MakeNewEntry(); d.class := kProjDataDefSym; return d end,\n\t\tAbstract: kProjectAbstractFunc\n\t};\n\tRegDataDef(dataDefSym, d);\n\tforeach i in GetViewDefs ('list) do RegisterViewDef(i, dataDefSym);\n\n\td := Date (Time ());\n\td.hour := 3;\n\td.minute := 2;\n\tAddAlarm (kLinkFixName,\n\t\tTotalMinutes (d) + 24 * 60,\n\t\tnil,\n\t\tkFixDMLinks,\n\t\tnil);\nend;\n\nRemoveScript := func(removeFrame)\nbegin\n\tlocal dataDefSym := EnsureInternal(kProjDataDefSym);\n\tlocal v, i;\n\n\tGetRoot().paperroll:Close();\n\n\tif removeframe.patch1 then ReplaceObject(removeframe.patch1, removeframe.patch1._proto);\n\tif HasSlot (GetRoot().paperroll, 'allLayouts) then RemoveSlot (GetRoot().paperroll, 'allLayouts);\n\tforeach i in GetViewDefs (dataDefSym) do UnRegisterViewDef (i.symbol, dataDefSym);\n\tRemoveAlarm (kLinkFixName);\nend;",
+   "chars": 1841
+  },
+  {
+   "file": "ProjectStationery-1.0.2.zip/ProjectStationery.sit/ProjectStationery/Version",
+   "kind": "text",
+   "text": "constant kVersion := \"1.0.2\"",
+   "chars": 28
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "ProjectStationery-1.0.2.zip",
+   "size": 20541,
+   "role": "archive",
+   "download": "added/applications/pim/ProjectStationery1.0.2/ProjectStationery-1.0.2.zip",
+   "added": true
+  },
+  {
+   "file": "Project Stationery.pkg",
+   "size": 12556,
+   "role": "package",
+   "download": "added/applications/pim/ProjectStationery1.0.2/Project Stationery.pkg",
+   "added": true
+  },
+  {
+   "file": "ProjectStationery-1.0.2.zip/ProjectStationery.sit",
+   "size": 14209,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "ProjectStationery-1.0.2.zip/ProjectStationery.sit/ProjectStationery/Project Stationery",
+   "size": 2122,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "ProjectStationery-1.0.2.zip/ProjectStationery.sit/ProjectStationery/.DS_Store",
+   "size": 6148,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "ProjectStationery-1.0.2.zip/ProjectStationery.sit/ProjectStationery/Icon\r",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "ProjectStationery-1.0.2.zip/ProjectStationery.sit/ProjectStationery/Create Action View",
+   "size": 4759,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "ProjectStationery-1.0.2.zip/ProjectStationery.sit/ProjectStationery/Project Stationery.pkg",
+   "size": 12556,
+   "role": "package",
+   "download": "unpacked/6f79dd2f3d14/Project Stationery.pkg",
+   "added": true
+  },
+  {
+   "file": "ProjectStationery-1.0.2.zip/ProjectStationery.sit/ProjectStationery/Version",
+   "size": 28,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "ProjectStationery-1.0.2.zip/ProjectStationery.sit/ProjectStationery/Install and Remove",
+   "size": 1848,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "ProjectStationery-1.0.2.zip/ProjectStationery.sit/ProjectStationery/Icon",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "ProjectStationery-1.0.2.zip/ProjectStationery.sit/ProjectStationery/Definitions",
+   "size": 5326,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "ProjectStationery-1.0.2.zip/Project Stationery.pkg",
+   "size": 12556,
+   "role": "package",
+   "download": "unpacked/6f79dd2f3d14/Project Stationery.pkg",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

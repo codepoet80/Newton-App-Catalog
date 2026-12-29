@@ -1,0 +1,43 @@
+{
+ "id": "utilites-patches-patch742000",
+ "docs": [
+  {
+   "file": "Patch-742000.zip/Patch-742000/README.txt",
+   "kind": "text",
+   "text": "CONTENTS\n\nThis is the native system level patch version 742000 for the German MessagePad\n2100D. The patch contains a fix for the Newton's 2010 problem.\n\nThe files in this patch are:\n\n * Patch 74200.pkg - the actual patch.\n * Y2010 Diagnostic.pkg - a diagosis tool for the Y2010 problem.\n\nCOMPATIBILITY\n\nThis patch only works on the German MessagePad 2100D. Do not install it on any\nother model!\n\nINSTALLATION\n\nThe patch is installed like any other Newton package, e.g. using NCU, NCX or\nany other installation tool. After installation, the Newton prompts for a\nreboot. After the reboot, the Newton OS patch level is updated to 742000.\n\nThe recommended installation steps are:\n\n 1. Create a backup of the Newton\n 2. Install the Y2010 Diagnostic.pkg file\n 3. Install the Patch 742000.pkg file and reboot the Newton\n 4. Launch the Y2010 Diagnostic tool and check whether the times for scheduled\n    alarms are sensible\n\nThe patch process does not modify or delete any data (such as a brain wipe),\nand the Newton is ready to be used after the patch was applied.\n\nTROUBLESHOOTING\n\nIF THE NEWTON FAILS TO REBOOT AFTER PATCH INSTALLATION, PLEASE CONTACT\n<eck@40hz.org> IMMEDIATELY! The actual patch process is very sensitive and\ncan only be reverted by replacing the ROM board with a board from a German\nMessagePad 2100 or an eMate.\n\nIf the Newton shows strange behaviour related to alarms and other time related\nfunctions, please contact <eck@40hz.org>.\n\nIf the Newton enters an endless alarm loop, it is possible to clear all alarms\nusing the Y2010 Diagnostic application. Alarms have to be re-entered manually\nafterwards.",
+   "chars": 1617
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Patch-742000.zip",
+   "size": 15794,
+   "role": "archive",
+   "download": "added/utilites/patches/Patch742000/Patch-742000.zip",
+   "added": true
+  },
+  {
+   "file": "Patch-742000.zip/Patch-742000/Patch 742000.pkg",
+   "size": 42080,
+   "role": "package",
+   "download": "unpacked/17cc965c5470/Patch 742000.pkg",
+   "added": true
+  },
+  {
+   "file": "Patch-742000.zip/Patch-742000/README.txt",
+   "size": 1618,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "Patch-742000.zip/Patch-742000/Y2010 Diagnostic.pkg",
+   "size": 8356,
+   "role": "package",
+   "download": "unpacked/23f7548dd649/Y2010 Diagnostic.pkg",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

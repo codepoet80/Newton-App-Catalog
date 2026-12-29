@@ -1,0 +1,117 @@
+{
+ "id": "applications-essen1-3-1",
+ "docs": [
+  {
+   "file": "Essen-1.3.1.sit/Essen-1.3.1/Definitions",
+   "kind": "text",
+   "text": "OpenResFile (home & \"Resources\");\nDefConst ('kSmallIcon, GetPictAsBits (\"Small Icon\", nil));\nCloseResFile ();\n\nconstant kSuperSymbol := kAppSymbol;\nconstant kDataSymbol := kAppSymbol;\nconstant kAppTitle := \"Essen\";\nconstant kLineHeight := 16;\nconstant kMX2MIMEType := '|text/x-mx2+xml|;\n\nDefConst ('kUnits, {\n\tpinch: [\"pinch\", \"pinches\"],\n\ttsp: [\"tsp\", \"tsp\", \"teaspoon\", \"teaspoons\"],\n\ttbsp: [\"tbsp\", \"tbsp\", \"tablespoon\", \"tablespoons\"],\n\tcup: [\"cup\", \"cups\"],\n\toz: [\"oz\", \"oz\", \"ounce\", \"ounces\"],\n\tml: [\"ml\", \"ml\", \"milliliter\", \"milliliters\", \"millilitre\", \"millilitres\"],\n\tdl: [\"dl\", \"dl\", \"deciliter\", \"deciliters\", \"decilitre\", \"decilitres\"],\n\tl: [\"l\", \"l\", \"liter\", \"liters\", \"litre\", \"litres\"],\n\tg: [\"g\", \"g\", \"gram\", \"grams\", \"gramm\", \"gramme\", \"grammes\"],\n\tkg: [\"kg\", \"kg\", \"kilogram\", \"kilograms\", \"kilogramm\", \"kilogramme\", \"kilogrammes\"],\n});\n\nDeclareUnit ('|NTox:40Hz|, 1, 8, {\n\tparse: 0\n});\n\nSetPartFrameSlot ('button, {\n\t_proto: protoPictureButton,\n\tbuttonClickScript: func() begin\n\t\tGetRoot().(kAppSymbol):Open();\n\tend,\n\tviewBounds: {left:0, right:13, top:0, bottom:13},\n\ticon: kSmallIcon,\n\ttitle: kAppName,\n});",
+   "chars": 1130
+  },
+  {
+   "file": "Essen-1.3.1.sit/Essen-1.3.1/Install & Remove",
+   "kind": "text",
+   "text": "// Copyright ©1995 Apple Computer, Inc.  All rights reserved.\n\nInstallScript := func(partFrame)\n\tbegin\n\t\tlocal theApp := partFrame.theForm;\n\n\t\tpartFrame.removeFrame := theApp:NewtInstallScript(partFrame.theForm);\n\t\tRegAppClasses (kAppSymbol, [kMX2MIMEType, '|text/plain|]);\n\t\tcall kRegTapBarButtonFunc with (kAppSymbol, partFrame.button);\n\tend;\n\nRemoveScript := func(partFrame)\n\tbegin\n\t\t(partFrame.removeFrame):NewtRemoveScript(removeFrame);\n\t\tUnRegTheseAppClasses (kAppSymbol, [kMX2MIMEType, '|text/plain|]);\n\t\tcall kUnRegTapBarButtonFunc with (kAppSymbol);\n\tend;",
+   "chars": 564
+  },
+  {
+   "file": "Essen-1.3.1.sit/Essen-1.3.1/Version",
+   "kind": "text",
+   "text": "constant kVersion := \"1.3.1\"",
+   "chars": 28
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Essen-1.3.1.sit",
+   "size": 27773,
+   "role": "archive",
+   "download": "added/applications/Essen1.3.1/Essen-1.3.1.sit",
+   "added": true
+  },
+  {
+   "file": "Essen-1.3.1.sit/Essen-1.3.1/Essen",
+   "size": 4348,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Essen-1.3.1.sit/Essen-1.3.1/baseView",
+   "size": 19941,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Essen-1.3.1.sit/Essen-1.3.1/Essen.pkg",
+   "size": 24064,
+   "role": "package",
+   "download": "unpacked/3335fca0b44d/Essen.pkg",
+   "added": true
+  },
+  {
+   "file": "Essen-1.3.1.sit/Essen-1.3.1/Resources",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Essen-1.3.1.sit/Essen-1.3.1/Default Layout",
+   "size": 1882,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Essen-1.3.1.sit/Essen-1.3.1/Version",
+   "size": 28,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "Essen-1.3.1.sit/Essen-1.3.1/Recipe DataDef",
+   "size": 6551,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Essen-1.3.1.sit/Essen-1.3.1/Overview Layout",
+   "size": 3020,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Essen-1.3.1.sit/Essen-1.3.1/Recipe ViewDef",
+   "size": 5532,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Essen-1.3.1.sit/Essen-1.3.1/Definitions",
+   "size": 1132,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "Essen-1.3.1.sit/Essen-1.3.1/Install & Remove",
+   "size": 567,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "Essen-1.3.1.sit/Essen-1.3.1/defaultEntryView",
+   "size": 1037,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Essen.pkg",
+   "size": 24064,
+   "role": "package",
+   "download": "added/applications/Essen1.3.1/Essen.pkg",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

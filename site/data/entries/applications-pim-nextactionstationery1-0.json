@@ -1,0 +1,154 @@
+{
+ "id": "applications-pim-nextactionstationery1-0",
+ "docs": [
+  {
+   "file": "NAStationery-1.0.zip/NAStationery.sit/NAStationery/Constants",
+   "kind": "text",
+   "text": "constant kDataDefSym := '|NA:40Hz|;\nconstant kActionDataDefSym := '|NA:40Hz|;\nconstant kProjDataDefSym := '|NA:Proj:40Hz|;\nconstant kEditorViewDefSym := 'default;",
+   "chars": 162
+  },
+  {
+   "file": "NAStationery-1.0.zip/NAStationery.sit/NAStationery/Definitions",
+   "kind": "text",
+   "text": "OpenResFile (home & \"Icon\");\nDefConst ('kActionIcon, GetPictAsBits (\"action\", nil));\nDefConst ('kSmallActionIcon, GetPictAsBits (\"Small Action\", nil));\nDefConst ('kEnablerIcon, GetPictAsBits (\"Enabler\", nil));\nDefConst ('kProjectIcon, GetPictAsBits (\"Project\", nil));\nCloseResFile ();\n\nDefConst ('kPatchFunc, func(target,template,symbol)\nbegin\n\t// init the patch\n\tlocal patch := EnsureInternal ({});\n\n\t// add all of the patched slots\n\tforeach sym, val in template do patch.(EnsureInternal(sym)) := template.(sym);\n\n\t// add the tag slot\n\tpatch.(EnsureInternal(symbol)) := patch;\n\n\t// link p into the target's proto chain\n\tpatch.(EnsureInternal ('_proto)) := target._proto;\n\ttarget._proto := patch; // returns patch\nend);\n\nDefConst ('kRouteNewAction, {\n\ticon: kActionIcon,\n\tGetTitle: func (target) return \"Next Action\",\n\tRouteScript: func (target, targetView)\n\tbegin\n\t\tlocal selections, s, text, v;\n\n\t\tselections := GetHiliteOffsets();\n\t\tif selections and Length (selections) > 0 then begin\n\t\t\ts := selections[0];\n\t\t\ttext := s[0]:ExtractRangeAsRichString(s[1], s[2] - s[1]);\n\t\t\tif IsRichString (text) then text := nil;\n\t\tend;\n\t\tv := BuildContext ({_proto: GetLayout (\"Create Action View\")});\n\t\tv.target := target;\n\t\tv.title := text;\n\t\tv:Open ();\n\tend,\n});\n\nDefConst ('kRoutePatchTemplate, {\n\tGetRouteScripts: func(targetInfo)\n\tbegin\n\t\tlocal scripts, entry, myScripts;\n\n\t\tscripts := inherited:?GetRouteScripts(targetInfo);\n\t\tif targetInfo.target then begin\n\t\t\tentry := GetTargetCursor (targetInfo.target, nil):Entry ();\n\t\t\tmyScripts := [kRouteNewAction, 'pickSeparator];\n\t\t\tif scripts then return SetUnion (myScripts, scripts, true);\n\t\t\telse return SetUnion (myScripts, GetVariable (self, 'routescripts), true);\n\t\tend else begin\n\t\t\tif scripts then return scripts;\n\t\t\telse return GetVariable (self,'routescripts);\n\t\tend\n\tend\n});\n\nDefConst ('kAbstractFunc, func(item, bounds)\nbegin\n\tlocal dataDef;\n\n\tdataDef := GetEntryDataDef(item);\n\tif dataDef.Abstract then dataDef:Abstract (GetRoot().paperroll, item, bounds)\n\telse inherited:?Abstract(item, bounds);\nend);\n\nDefConst ('kProjectAbstractFunc, func (app, item, bounds)\nbegin\n\tlocal title, folder, store, icon, firstLineWidth, daysLeft, h, m, l, c, d, a, e;\n\n\tif app.hiliteCount and item = app.hiliteEntry then begin\n\t\tapp.hilitedIndex := app.hiliteCount;\n\t\tapp.hiliteCount := app.hiliteCount + 1;\n\tend;\n\n\tif app.showStoreName and length(GetStores()) > 1\n\tthen begin\n\t\tstore := EntryStore(item):GetName();\n\tend;\n\n\ticon := GetEntryDataDef(item).icon;\n\ttitle := Clone (item.title);\n\tfirstLineWidth := bounds.right - (bounds.left + 16 + 2);\n\tif app.showStoreName and length(GetStores()) > 1\n\tthen firstLineWidth := firstLineWidth - StrFontWidth(store, ROM_fontsystem9);\n\ta := [\n\t\tOffsetShape(MakeShape(icon), bounds.left, bounds.top + 2),\n\t\tMakeText(StyledStrTruncate(title, firstLineWidth, ROM_fontsystem9bold), bounds.left + 16 + 2, bounds.top, bounds.right, bounds.top + 11)];\n\n\tif store then begin\n\t\tAddArraySlot(a, {font: ROM_fontsystem9, justification: 'right});\n\t\tAddArraySlot(a, MakeText(store, bounds.left, bounds.top, bounds.right - 2, bounds.top + 11));\n\tend;\n\n\tif item.('|Links:SAS|)\n\tthen begin\n\t\tc := 0;\n\t\td := 0;\n\t\tforeach l in item.('|Links:SAS|) do if l.class = 'paperroll then begin\n\t\t\te := ResolveEntryAlias (l.alias);\n\t\t\tif e and e.class = kActionDataDefSym then begin\n\t\t\t\tc := c + 1;\n\t\t\t\td := d + e.(kActionDataDefSym).effort;\n\t\t\tend;\n\t\tend else if l.class = 'todo then c := c + 1;\n\n\t\tif c > 0 then begin\n\t\t\tAddArraySlot(a, OffsetShape (MakeShape (kSmallActionIcon), bounds.left + 16 + 12, bounds.top + 16));\n\t\t\tAddArraySlot(a, {font: ROM_fontsystem9});\n\t\t\tAddArraySlot(a, MakeText($: && c,\n\t\t\t\tbounds.left + 16 + 12 + 16, bounds.top + 16, bounds.left + 16 + 12 + 16, bounds.top + 25));\n\t\t\tif d > 0 then begin\n\t\t\t\th := d div 60;\n\t\t\t\tm := d mod 60;\n\t\t\t\tAddArraySlot (a, [{font: ROM_fontsystem9}, MakeText (h & \":\" & if m < 10 then \"0\" & m else m,\n\t\t\t\t\tbounds.left + 16 + 12 + 16 + 24, bounds.top + 16, bounds.right, bounds.top + 25)]);\n\t\t\tend;\n\t\tend;\n\tend;\n\n\tif app.labelsFilter = '_all and item.labels\n\tthen begin\n\t\tfolder := userConfiguration.userFolders.(item.labels);\n\t\tif folder\n\t\tthen begin\n\t\t\tAddArraySlot(a, {font: ROM_fontsystem9, justification: 'right});\n\t\t\tAddArraySlot(a, MakeText(folder, bounds.left + 16 + 12 + 16 + 16, bounds.top + 16, bounds.right - 2, bounds.top + 25));\n\t\tend;\n\tend;\n\n\treturn a;\nend);",
+   "chars": 4379
+  },
+  {
+   "file": "NAStationery-1.0.zip/NAStationery.sit/NAStationery/Install and Remove",
+   "kind": "text",
+   "text": "InstallScript := func(partFrame, removeFrame)\nbegin\n\tlocal dataDefSym := EnsureInternal(kDataDefSym);\n\tlocal d, v, i;\n\n\tGetRoot().paperroll:Close();\n\n\tRegDataDef(dataDefSym,\n\t\tGetLayout(\"Next Action DataDef\"));\n\tRegisterViewDef(\n\t\tGetLayout(\"Next Action DefaultViewDef\"),\n\t\tdataDefSym\n\t);\n\n\tremoveframe.(EnsureInternal('patch1)) :=\n\t\tcall kPatchFunc with (GetRoot().paperroll, kRoutePatchTemplate, kAppSymbol);\n\n\tl := GetRoot().paperroll.allLayouts;\n\tGetRoot().paperroll.allLayouts := {\n\t\tdefault: l.default,\n\t\toverview: {\n\t\t\t_proto: l.overview,\n\t\t\tAbstract: kAbstractFunc}\n\t\t};\n\n\tremoveframe.(EnsureInternal('patch2)) := GetRoot().paperroll.allLayouts.overview;\n\n\td := {\n\t\t_proto: GetDataDefs ('checklist),\n\t\ticon: kProjectIcon,\n\t\tsymbol: kProjDataDefSym,\n\t\tname: \"Project\",\n\t\tdescription: \"Project\",\n\t\tMakeNewEntry: func() begin local d := inherited:?MakeNewEntry(); d.class := kProjDataDefSym; return d end,\n//\t\tStringExtract: func (item, a) if item.title then item.title else \"\"\n\t\tAbstract: kProjectAbstractFunc\n\t};\n\tv := GetViewDefs ('checklist);\n\n\tdataDefSym := EnsureInternal(kProjDataDefSym);\n\tRegDataDef(dataDefSym, d);\n\tforeach i in v do RegisterViewDef(i, dataDefSym);\nend;\n\nRemoveScript := func(removeFrame)\nbegin\n\tGetRoot().paperroll:Close();\n\n\tif removeframe.patch1 then ReplaceObject(removeframe.patch1, removeframe.patch1._proto);\n\tif HasSlot (GetRoot().paperroll, 'allLayouts) then RemoveSlot (GetRoot().paperroll, 'allLayouts);\n\n\tUnRegisterViewDef(kEditorViewDefSym, kDataDefSym);\n\tUnRegDataDef(kDataDefSym);\n\n\tUnRegisterViewDef(kEditorViewDefSym, kProjDataDefSym);\n\tUnRegDataDef(kProjDataDefSym);\n\nend;",
+   "chars": 1621
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "NAStationery-1.0.zip",
+   "size": 32049,
+   "role": "archive",
+   "download": "added/applications/pim/NextActionStationery1.0/NAStationery-1.0.zip",
+   "added": true
+  },
+  {
+   "file": "NAStationery-1.0.zip/NAStationery.sit",
+   "size": 25089,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NAStationery-1.0.zip/NAStationery.sit/NAStationery/Next Action Stationery",
+   "size": 3176,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NAStationery-1.0.zip/NAStationery.sit/NAStationery/.DS_Store",
+   "size": 6148,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NAStationery-1.0.zip/NAStationery.sit/NAStationery/Next Action DefaultViewDef",
+   "size": 3633,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NAStationery-1.0.zip/NAStationery.sit/NAStationery/Icon\r",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NAStationery-1.0.zip/NAStationery.sit/NAStationery/Next Action DataDef",
+   "size": 6493,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NAStationery-1.0.zip/NAStationery.sit/NAStationery/Constants",
+   "size": 163,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "NAStationery-1.0.zip/NAStationery.sit/NAStationery/Create Action View",
+   "size": 4759,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NAStationery-1.0.zip/NAStationery.sit/NAStationery/@8215.stream",
+   "size": 531,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NAStationery-1.0.zip/NAStationery.sit/NAStationery/Next Action Stationery.pkg",
+   "size": 16444,
+   "role": "package",
+   "download": "unpacked/fe32e2572b38/Next Action Stationery.pkg",
+   "added": true
+  },
+  {
+   "file": "NAStationery-1.0.zip/NAStationery.sit/NAStationery/Install and Remove",
+   "size": 1630,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "NAStationery-1.0.zip/NAStationery.sit/NAStationery/@8216.stream",
+   "size": 2954,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NAStationery-1.0.zip/NAStationery.sit/NAStationery/Icon",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NAStationery-1.0.zip/NAStationery.sit/NAStationery/Definitions",
+   "size": 4396,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "NAStationery-1.0.zip/NAStationery.sit/NAStationery/Project DataDef",
+   "size": 4607,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NAStationery-1.0.zip/NAStationery.sit/NAStationery/Project DefaultViewDef",
+   "size": 1955,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NAStationery-1.0.zip/NAStationery.sit/NAStationery/@8214.stream",
+   "size": 1776,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NAStationery-1.0.zip/Next Action Stationery.pkg",
+   "size": 16444,
+   "role": "package",
+   "download": "unpacked/fe32e2572b38/Next Action Stationery.pkg",
+   "added": true
+  },
+  {
+   "file": "Next Action Stationery.pkg",
+   "size": 16444,
+   "role": "package",
+   "download": "added/applications/pim/NextActionStationery1.0/Next Action Stationery.pkg",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

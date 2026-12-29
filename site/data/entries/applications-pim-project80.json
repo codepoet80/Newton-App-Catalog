@@ -1,6 +1,25 @@
 {
  "id": "applications-pim-project80",
- "docs": [],
+ "docs": [
+  {
+   "file": "Project80.sit/Project80/Definitions",
+   "kind": "text",
+   "text": "constant kSuperSymbol := kAppSymbol;\nconstant kDataSymbol := kAppSymbol;\nDefConst ('kSoupName, SPrintObject (kAppSymbol));\n\nconstant kMaxApplicationWidth := 240;\nconstant kMaxApplicationHeight := 336;\n\nconstant kAppTitle := \"Project80\";\n\nconstant kAchievementPriorities := '{day: 2, week: 1.5, month: 1.25, total: 1};\n\nif Language = 'Deutsch then\nbegin\n\tDefConst ('kAchievementBases, '{day: \"Tag\", week: \"Woche\", month: \"Monat\", total: \"Gesamt\"});\n\tDefConst ('kStrDataDefDescr, \"Eine Project80 Aufgabe\");\n\tDefConst ('kStrPrevTimes, \"vorige Zeiten\");\n\tDefConst ('kStrMonth, \"Monat\");\n\tDefConst ('kStrWeek, \"Woche\");\n\tDefConst ('kStrDay, \"Tag\");\n\tDefConst ('kStrActive, \"in Bearbeitung\");\n\tDefConst ('kStrActive2, \"aktiv\");\n\tDefConst ('kStrProject, \"Projekt\");\n\tDefConst ('kStrBasePriority, \"Grundpriorität:\");\n\tDefConst ('kStrTimes, \"Zeiten\");\n\tDefConst ('kStrTotal, \"Gesamt\");\n\tDefConst ('kStrPlan, \"Soll:\");\n\tDefConst ('kStrTask, \"Aufgabe\");\n\tDefConst ('kStrTasks, \"Aufgaben\");\n\tDefConst ('kStrSums, \"Summen\");\n\tDefConst ('kStrAllTasks, \"Alle Aufgaben\");\n\tDefConst ('kStrSort, \"  Sortieren\");\n\tDefConst ('kStrPriority, \"Priorität\");\n\tDefConst ('kStrHoursDay, \"h/Tag\");\n\tDefConst ('kStrHoursWeek, \"h/Woche\");\n\tDefConst ('kStrHoursMonth, \"h/Monat\");\nend\nelse if Language = 'English then\nbegin\n\tDefConst ('kAchievementBases, '{day: \"Day\", week: \"Week\", month: \"Month\", total: \"Total\"});\n\tDefConst ('kStrDataDefDescr, \"A Project80 Task\");\n\tDefConst ('kStrPrevTimes, \"Previous Times\");\n\tDefConst ('kStrMonth, \"Month\");\n\tDefConst ('kStrWeek, \"Week\");\n\tDefConst ('kStrDay, \"Day\");\n\tDefConst ('kStrActive, \"Active\");\n\tDefConst ('kStrActive2, \"active\");\n\tDefConst ('kStrProject, \"Project\");\n\tDefConst ('kStrBasePriority, \"Base Priority:\");\n\tDefConst ('kStrTimes, \"Times\");\n\tDefConst ('kStrTotal, \"Total\");\n\tDefConst ('kStrPlan, \"Plan:\");\n\tDefConst ('kStrTask, \"Task\");\n\tDefConst ('kStrTasks, \"Tasks\");\n\tDefConst ('kStrSums, \"Totals\");\n\tDefConst ('kStrAllTasks, \"All Tasks\");\n\tDefConst ('kStrSort, \"  Sort\");\n\tDefConst ('kStrPriority, \"Priority\");\n\tDefConst ('kStrHoursDay, \"h/Day\");\n\tDefConst ('kStrHoursWeek, \"h/Week\");\n\tDefConst ('kStrHoursMonth, \"h/Month\");\nend;\n\nDefConst ('kUseToDo, nil);\nDefConst ('kUseLog, nil);",
+   "chars": 2211
+  },
+  {
+   "file": "Project80.sit/Project80/Install & Remove",
+   "kind": "text",
+   "text": "InstallScript := func(partFrame)\nbegin\n\tlocal theApp, d;\n\n\ttheApp := partFrame.theForm;\n\tpartFrame.removeFrame := theApp:NewtInstallScript(partFrame.theForm);\n\td := Date (Time ());\n\td.hour := 0;\n\td.minute := 1;\n\tAddAlarm (kAppSymbol & \":1\",\n\t\tTotalMinutes (d) + 24 * 60, [kNotifyLog, \"\", \"\"],\n\t\tfunc () begin GetRoot ().(kAppSymbol):resetCallback () end,\n\t\tnil);\nend;\n\nRemoveScript := func(partFrame)\nbegin\n\t(partFrame.removeFrame):NewtRemoveScript(removeFrame);\n\tRemoveAlarm (kAppSymbol & \":1\");\nend;",
+   "chars": 501
+  },
+  {
+   "file": "Project80.sit/Project80/Project 80 Definitions",
+   "kind": "text",
+   "text": "UndefineGlobalConstant ('kUseLog);\nDefConst ('kUseLog, true);",
+   "chars": 61
+  }
+ ],
  "images": [],
  "files": [
   {
@@ -8,6 +27,174 @@
    "size": 30076,
    "role": "package",
    "download": "unna/applications/pim/Project80/P80E.PKG"
+  },
+  {
+   "file": "Project80.sit",
+   "size": 58734,
+   "role": "archive",
+   "download": "added/applications/pim/Project80/Project80.sit",
+   "added": true
+  },
+  {
+   "file": "Project80.sit/Project80/newtP80CheckBox",
+   "size": 2267,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Project80.sit/Project80/Sums Layout",
+   "size": 3604,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Project80.sit/Project80/AboutBox",
+   "size": 603,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Project80.sit/Project80/baseView",
+   "size": 20698,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Project80.sit/Project80/Resources",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Project80.sit/Project80/Description ViewDef",
+   "size": 1674,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Project80.sit/Project80/Timing ViewDef",
+   "size": 10573,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Project80.sit/Project80/Default Layout",
+   "size": 3379,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Project80.sit/Project80/SortButton",
+   "size": 1573,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Project80.sit/Project80/InfoButton Proto",
+   "size": 477,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Project80.sit/Project80/Project80",
+   "size": 4002,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Project80.sit/Project80/Project80D.pkg",
+   "size": 30148,
+   "role": "package",
+   "download": "unpacked/b0489fb1b92e/Project80D.pkg",
+   "added": true
+  },
+  {
+   "file": "Project80.sit/Project80/Project80E.pkg",
+   "size": 30076,
+   "role": "package",
+   "download": "unpacked/ac02fe480e8a/Project80E.pkg",
+   "added": true
+  },
+  {
+   "file": "Project80.sit/Project80/Print Format",
+   "size": 922,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Project80.sit/Project80/newtSliderProto",
+   "size": 1978,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Project80.sit/Project80/Project 80 Definitions",
+   "size": 61,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "Project80.sit/Project80/DataDef",
+   "size": 2196,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Project80.sit/Project80/PrefsBox",
+   "size": 835,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Project80.sit/Project80/newtListViewProto",
+   "size": 2171,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Project80.sit/Project80/Overview Layout",
+   "size": 5124,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Project80.sit/Project80/Project80E",
+   "size": 3758,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Project80.sit/Project80/Project80D",
+   "size": 3758,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Project80.sit/Project80/Definitions",
+   "size": 2211,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "Project80.sit/Project80/Previous Times ViewDef",
+   "size": 3257,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Project80.sit/Project80/Install & Remove",
+   "size": 504,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "Project80.sit/Project80/Tasks ViewDef",
+   "size": 1840,
+   "role": "other",
+   "added": true
   }
  ],
  "notPackages": []

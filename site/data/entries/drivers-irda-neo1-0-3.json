@@ -1,0 +1,192 @@
+{
+ "id": "drivers-irda-neo1-0-3",
+ "docs": [
+  {
+   "file": "Neo-1.0.3.zip/Neo.sit/Neo/Definitions",
+   "kind": "text",
+   "text": "OpenResFile (home & \"Resources\");\nDefConst ('kIrDAIcon, GetPictAsBits (\"IrDA\", nil));\nDefConst ('kOBEXIcon, GetPictAsBits (\"OBEX\", nil));\nDefConst ('kEthernetIcon, GetPictAsBits (\"Ethernet\", nil));\nDefConst ('kInetIcon, GetPictAsBits (\"Inet\", nil));\nDefConst ('kInetSmallIcon, GetPictAsBits (\"Inet Small\", nil));\nDefConst ('kBTIcon, GetPictAsBits (\"BT Small\", nil));\nDefConst ('kBTSmallIcon, GetPictAsBits (\"BT Small Icon\", nil));\nCloseResFile ();\n\nconstant kVBOThreshold\t:= 30000;\nconstant kDefaultPacketSize := 2048;\n\nconstant kConnect\t\t:= 0x00;\nconstant kDisconnect\t:= 0x01;\nconstant kPut\t\t\t:= 0x02;\nconstant kGet\t\t\t:= 0x03;\nconstant kSetPath\t\t:= 0x05;\nconstant kContinue \t\t:= 0x10;\nconstant kSuccess \t\t:= 0x20;\nconstant kFinal\t\t\t:= 0x80;\nconstant kAbort \t\t:= 0xFF;\n\nconstant kHeaderSize\t:= 3;\n\nconstant kOBEXVersion\t:= 0x12;\n\nconstant kUnicodeStr\t:= 0x00;\nconstant kByteSequence\t:= 0x01;\nconstant kByteValue\t\t:= 0x02;\nconstant kLongValue\t\t:= 0x03;\n\nconstant kHICount\t\t:= 0;\nconstant kHIName\t\t:= 1;\nconstant kHIType \t\t:= 2;\nconstant kHILength\t\t:= 3;\nconstant kHITimeStamp\t:= 4;\nconstant kHIDescription\t:= 5;\nconstant kHITarget\t\t:= 6;\nconstant kHIHttpHeader\t:= 7;\nconstant kHIBody\t\t:= 8;\nconstant kHIEndOfBody \t:= 9;\nconstant kHIWho\t\t\t:= 10;\nconstant kHIConnectionID\t:= 11;\nconstant kHIAppParameters \t:= 12;\nconstant kHIAuthChallenge \t:= 13;\nconstant kHIAuthResponse\t:= 14;\nconstant kHIClass\t\t\t:= 15;\n\nconstant kIrDATransportSymbol := '|IrOBEX:40hz|;\nconstant kTCPTransportSymbol := '|TCPOBEX:40hz|;\nconstant kBtTransportSymbol := '|BtOBEX:40hz|;\nconstant kICVCSymbol := '|IC/VC:40hz|;\n\nDefConst('kSimpleTextViewDefSym, intern(\"TextViewDef:\"&kAppSymbol));\n\nconstant kTextVersionNumber := 1;\nconstant kMaxTextHeight := 20000;\n\nDefConst('kDiscoveryOptions, {\n\tlabel: kCMOIrDADiscoveryInformation, // IrDA discovery information\n\ttype: 'option,\n\topCode: opSetRequired,\n\tdata: {\n\t\targlist: [\n\t\t\tkIrDA8ProbeSlot,\n\t\t\t0x2582,\n\t\t\t0xFFFFFFF,\n\t\t\t0,\n\t\t\ttrue,\n\t\t],\n\t\ttypelist: [\n\t\t\t'struct,\n\t\t\t'uLong, // num probe slots, default is 8\n\t\t\t'uLong, // my service hint, default is PDA\n\t\t\t'uLong, // service hint mask\n\t\t\t'uLong, // returned devAddr of peer device\n\t\t\t'uLong, // use standard media busy check?\n\t\t],\n\t}\n});\n\nDefConst('kOBEXConnectOptions, {\n\tlabel: kCMOIrDAConnectInformation,\n\ttype: 'option,\n\topCode: opSetRequired,\n\tdata: {\n\t\targlist: [\n\t\t\t0,\n\t\t\t0,\n\t\t\t4,\n\t\t\t4,\n\t\t\t\"OBEX\",\n\t\t\t\"OBEX\",\n\t\t],\n\t\ttypelist: [\n\t\t\t'struct,\n\t\t\t'uLong, // my lsap id, default is 0\n\t\t\t'uLong, // peer lsap id, default is 0\n\t\t\t'uLong, // my name length, default is 1\n\t\t\t'uLong, // peer name length, default is 1\n\t\t\t['array, 'char, 0], // my name, default is \"X\"\n\t\t\t['array, 'char, 0], // peer name, default is \"X\"\n\t\t],\n\t}\n});\n\nDefConst('kOBEXIrXferConnectOptions, {\n\tlabel: kCMOIrDAConnectInformation,\n\ttype: 'option,\n\topCode: opSetRequired,\n\tdata: {\n\t\targlist: [\n\t\t\t0,\n\t\t\t0,\n\t\t\t11,\n\t\t\t11,\n\t\t\t\"OBEX:IrXfer\",\n\t\t\t\"OBEX:IrXfer\",\n\t\t],\n\t\ttypelist: [\n\t\t\t'struct,\n\t\t\t'uLong, // my lsap id, default is 0\n\t\t\t'uLong, // peer lsap id, default is 0\n\t\t\t'uLong, // my name length, default is 1\n\t\t\t'uLong, // peer name length, default is 1\n\t\t\t['array, 'char, 0], // my name, default is \"X\"\n\t\t\t['array, 'char, 0], // peer name, default is \"X\"\n\t\t],\n\t},\n});\n\nDefConst('kConnectStatusViewTemplate, {\n\t_proto: protoStatusTemplate,\n\tpeer: nil,\n\tCancelRequest: func (why) peer:MCancelConnect (),\n\tinitialSetup: {\n\t\tname: 'vStatus,\n\t\tappSymbol: kAppSymbol,\n\t\tvalues: {\n\t\t\tstatusText: \"Looking for receiver...\",\n\t\t\ticon: ROM_routeBeamIcon,\n\t\t\tclosebox: nil,\n\t\t}\n\t}\n});\n\nDefConst('kListenStatusViewTemplate, {\n\t_proto: protoStatusTemplate,\n\tpeer: nil,\n\tCancelRequest: func (why) peer:MCancelConnect (),\n\tinitialSetup: {\n\t\tname: 'vStatus,\n\t\tappSymbol: kAppSymbol,\n\t\tvalues: {\n\t\t\tstatusText: \"Looking for sender...\",\n\t\t\ticon: ROM_routeBeamIcon,\n\t\t\tclosebox: nil,\n\t\t}\n\t}\n});\n\nDefConst('kTCPListenStatusViewTemplate, {\n\t_proto: protoStatusTemplate,\n\tpeer: nil,\n\tCancelRequest: func (why) peer:MCancelConnect (),\n\tinitialSetup: {\n\t\tname: 'vStatus,\n\t\tappSymbol: kAppSymbol,\n\t\tvalues: {\n\t\t\tstatusText: \"Waiting for sender...\",\n\t\t\ticon: kInetIcon,\n\t\t\tclosebox: nil,\n\t\t}\n\t}\n});\n\nDefConst('kSendStatusViewTemplate, {\n\t_proto: protoStatusTemplate,\n\tpeer: nil,\n\tCancelRequest: func (why) peer:MCancelPut (why),\n\tinitialSetup: {\n\t\tname: 'vProgress,\n\t\tappSymbol: kAppSymbol,\n\t\tvalues: {\n\t\t\tstatusText: \"Sending\",\n\t\t\ticon: ROM_routeBeamIcon,\n\t\t\tprogress: 0,\n\t\t\tclosebox: nil,\n\t\t}\n\t}\n});\n\nDefConst('kReceiveStatusViewTemplate, {\n\t_proto: protoStatusTemplate,\n\tpeer: nil,\n\tCancelRequest: func (why) peer:MCancelHandlePut (why),\n\tSetTitle: func (title) begin\n\t\t:ViewSet ({\n\t\t\tname: 'vProgress,\n\t\t\tvalues: {\n\t\t\t\ttitleText: \"Receiving\" && title\n\t\t\t}\n\t\t});\n\tend,\n\tSetProgress: func (progress, min, max) begin\n\t\t:ViewSet ({\n\t\t\tname: 'vProgress,\n\t\t\tvalues: {\n\t\t\t\tprogress: [progress, min, max]\n\t\t\t}\n\t\t});\n\tend,\n\tinitialSetup: {\n\t\tname: 'vProgress,\n\t\tappSymbol: kAppSymbol,\n\t\tvalues: {\n\t\t\tstatusText: \"Receiving\",\n\t\t\ticon: ROM_routeBeamIcon,\n\t\t\tprogress: 0,\n\t\t\tclosebox: nil,\n\t\t}\n\t}\n});\n\nDefConst('kReceiveStatusViewTemplateGauge, {\n\t_proto: protoStatusTemplate,\n\tpeer: nil,\n\tCancelRequest: func (why) peer:MCancelHandlePut (why),\n\tSetTitle: func (title) begin\n\t\t:ViewSet ({\n\t\t\tname: 'vBarber,\n\t\t\tvalues: {\n\t\t\t\ttitleText: \"Receiving\" && title\n\t\t\t}\n\t\t});\n\tend,\n\tSetProgress: func (progress, min, max) begin\n\t\t:ViewSet ({\n\t\t\tname: 'vBarber,\n\t\t\tvalues: {\n\t\t\t\tbarber: true\n\t\t\t}\n\t\t});\n\tend,\n\tinitialSetup: {\n\t\tname: 'vBarber,\n\t\tappSymbol: kAppSymbol,\n\t\tvalues: {\n\t\t\tstatusText: \"Receiving\",\n\t\t\ticon: ROM_routeBeamIcon,\n\t\t\tbarber: true,\n\t\t\tclosebox: nil,\n\t\t}\n\t}\n});\n\n\nSetPartFrameSlot ('btButton, {\n\t_proto: protoPictureButton,\n\tbuttonClickScript: func() begin\n\t\tGetRoot().iobox:Open ();\n\t\tGetRoot().iobox:TransportCall (\n\t\t\tGetRoot().(kBtTransportSymbol),\n\t\t\t'ReceiveRequest,\n\t\t\t[{cause: 'user}]);\n\tend,\n\tviewBounds: {left:0, right:13, top:0, bottom:13},\n\ticon: kBTSmallIcon,\n\ttitle: \"Receive BtOBEX\",\n});\n\n\nSetPartFrameSlot ('irButton, {\n\t_proto: protoPictureButton,\n\tbuttonClickScript: func() begin\n\t\tGetRoot().iobox:Open ();\n\t\tGetRoot().iobox:TransportCall (\n\t\t\tGetRoot().(kIrDATransportSymbol),\n\t\t\t'ReceiveRequest,\n\t\t\t[{cause: 'user}]);\n\tend,\n\tviewBounds: {left:0, right:13, top:0, bottom:13},\n\ticon: kIrDAIcon,\n\ttitle: \"Receive IrOBEX\",\n});\n\nSetPartFrameSlot ('tcpButton, {\n\t_proto: protoPictureButton,\n\tbuttonClickScript: func() begin\n\t\tGetRoot().iobox:Open ();\n\t\tGetRoot().iobox:TransportCall (\n\t\t\tGetRoot().(kTCPTransportSymbol),\n\t\t\t'ReceiveRequest,\n\t\t\t[{cause: 'user}]);\n\tend,\n\tviewBounds: {left:0, right:13, top:0, bottom:13},\n\ticon: kInetSmallIcon,\n\ttitle: \"Receive TCPOBEX\",\n});",
+   "chars": 6606
+  },
+  {
+   "file": "Neo-1.0.3.zip/Neo.sit/Neo/Install & Remove Scripts",
+   "kind": "text",
+   "text": "SetPartFrameSlot( 'theIrDATransport, GetLayout(\"IrDA Transport\"));\nSetPartFrameSlot( 'theTCPTransport, GetLayout(\"TCP Transport\"));\nSetPartFrameSlot( 'theBtTransport, GetLayout(\"Bluetooth Transport\"));\n\nDefConst ('kAboutMessage, \"OBEX Transports\\n\\nVersion\"\n\t&& kVersion &\n\t\"\\n\\n© 2001-\" & Date (Time ()).year &&\"Eckhart Köppen.\" &&\n\t\"Source code available at http://40hz.org/Neo/\");\n\nSetPartFrameSlot ('text, kAppName);\nSetPartFrameSlot ('TapAction, func () begin\n   GetRoot():Notify(kNotifyAlert, kAppName, kAboutMessage);\n   return nil;\nend);\n\nSetPartFrameSlot( 'DeletionScript, func()\n\tbegin\n\t\tDeleteTransport(kIrDATransportSymbol);\n\t\tDeleteTransport(kTCPTransportSymbol);\n\t\tDeleteTransport(kBtTransportSymbol);\n\tend);\n\nInstallScript := func(partFrame,removeFrame)\n\tbegin\n\t\tRegTransport (kIrDATransportSymbol, partFrame.theIrDATransport);\n\t\tRegTransport (kTCPTransportSymbol, partFrame.theTCPTransport);\n\t\tRegTransport (kBtTransportSymbol, partFrame.theBtTransport);\n\t\tcall kRegTapBarButtonFunc with (kBtTransportSymbol, partFrame.btButton);\n\t\tcall kRegTapBarButtonFunc with (kIrDATransportSymbol, partFrame.irButton);\n\t\tcall kRegTapBarButtonFunc with (kTCPTransportSymbol, partFrame.tcpButton);\n\tend;\n\n\nRemoveScript := func(removeFrame)\n\tbegin\n\t\tUnRegTransport(kIrDATransportSymbol);\n\t\tUnRegTransport(kTCPTransportSymbol);\n\t\tUnRegTransport(kBtTransportSymbol);\n\t\tcall kUnRegTapBarButtonFunc with (kBtTransportSymbol);\n\t\tcall kUnRegTapBarButtonFunc with (kIrDATransportSymbol);\n\t\tcall kUnRegTapBarButtonFunc with (kTCPTransportSymbol);\n\tend;",
+   "chars": 1545
+  },
+  {
+   "file": "Neo-1.0.3.zip/Neo.sit/Neo/Version",
+   "kind": "text",
+   "text": "constant kVersion := \"1.0.3\"",
+   "chars": 28
+  },
+  {
+   "file": "Neo-1.0.3.zip/Neo.sit/Neo/NIE Public API",
+   "kind": "text",
+   "text": "//\tNIE 2.0 public platform file API definitions\n//\tCopyright 1997 Apple Computer, Inc.\n//\tAll rights reserved.\n//\tby Jim Schram\n\nif not knownGlobalFunctions.InetGrabLinkVerbose\nor not globalFnHelpStrings.InetGrabLinkVerbose then\n\tbegin\n\t\tknownGlobalFunctions.DNSCancelRequests := 2;\n\t\tknownGlobalFunctions.DNSGetAddressFromName := 3;\n\t\tknownGlobalFunctions.DNSGetMailAddressFromName := 3;\n\t\tknownGlobalFunctions.DNSGetMailServerNameFromDomainName := 3;\n\t\tknownGlobalFunctions.DNSGetNameFromAddress := 3;\n\t\tknownGlobalFunctions.InetAddNewLinkEntry := 1;\n\t\tknownGlobalFunctions.InetAddNewLinkEntryInternal := 1;\n\t\tknownGlobalFunctions.InetCancelCurrentRequest := 1;\n\t\tknownGlobalFunctions.InetCancelLink := 3;\n\t\tknownGlobalFunctions.InetDisconnectLink := 3;\n\t\tknownGlobalFunctions.InetDisplayStatus := 3;\n\t\tknownGlobalFunctions.InetGetAllLinksStatus := 0;\n\t\tknownGlobalFunctions.InetGetDefaultLinkID := 0;\n\t\tknownGlobalFunctions.InetGetLinkEntry := 1;\n\t\tknownGlobalFunctions.InetGetLinkStatus := 1;\n\t\tknownGlobalFunctions.InetGrabLink := 3;\n\t\tknownGlobalFunctions.InetOpenConnectionSlip := 3;\n\t\tknownGlobalFunctions.InetReleaseLink := 3;\n\t\tknownGlobalFunctions.InetSetDefaultLinkID := 1;\n\t\tknownGlobalFunctions.InetGetExceptionError := 1;\n\t\tknownGlobalFunctions.InetGetErrorString := 1;\n\t\tknownGlobalFunctions.InetBuildStatusFrame := 6;\n\t\tknownGlobalFunctions.InetObjectToString := 1;\n\t\tknownGlobalFunctions.RegInetLinkStatusChange := 3;\n\t\tknownGlobalFunctions.UnRegInetLinkStatusChange := 1;\n\t\tknownGlobalFunctions.InetIPAddressToString := 1;\n\t\tknownGlobalFunctions.InetIPStringToAddress := 1;\n\t\tknownGlobalFunctions.InetIsSameIPAddress := 2;\n\t\tknownGlobalFunctions.InetIsSameIPAddressStr := 2;\n\t\tknownGlobalFunctions.InetIsValidIPAddress := 1;\n\t\tknownGlobalFunctions.InetIsValidIPAddressStr := 1;\n\t\tknownGlobalFunctions.InetIsZeroIPAddress := 1;\n\t\tknownGlobalFunctions.InetGetIPAddress := 1;\n\t\tknownGlobalFunctions.InetGrabLinkVerbose := 3;\n\t\tknownGlobalFunctions.InetReleaseLinkVerbose := 3;\n\n\t\tglobalFnHelpStrings.DNSCancelRequests := ['globalFn, \"(clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.DNSGetAddressFromName := ['globalFn, \"(name, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.DNSGetMailAddressFromName := ['globalFn, \"(name, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.DNSGetMailServerNameFromDomainName := ['globalFn, \"(name, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.DNSGetNameFromAddress := ['globalFn, \"(address, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetAddNewLinkEntry := ['globalFn, \"(newLinkInfo) linkID or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetAddNewLinkEntryInternal := ['globalFn, \"(newLinkInfo) linkID or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetCancelCurrentRequest := ['globalFn, \"(linkID)\", 'Run];\n\t\tglobalFnHelpStrings.InetCancelLink := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetDisconnectLink := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetDisplayStatus := ['globalFn, \"(linkID, statusView, statusFrame) statusView\", 'Run];\n\t\tglobalFnHelpStrings.InetGetAllLinksStatus := ['globalFn, \"() linksStatusFrame\", 'Run];\n\t\tglobalFnHelpStrings.InetGetDefaultLinkID := ['globalFn, \"() linkID\", 'Run];\n\t\tglobalFnHelpStrings.InetGetLinkEntry := ['globalFn, \"(linkID) linkEntry\", 'Run];\n\t\tglobalFnHelpStrings.InetGetLinkStatus := ['globalFn, \"(linkID) statusSymbol\", 'Run];\n\t\tglobalFnHelpStrings.InetGrabLink := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetOpenConnectionSlip := ['globalFn, \"(linkID, clientFrame, clientSymbol) view or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetReleaseLink := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetSetDefaultLinkID := ['globalFn, \"(linkID) linkID or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetGetExceptionError := ['globalFn, \"(exception) number\", 'Run];\n\t\tglobalFnHelpStrings.InetGetErrorString := ['globalFn, \"(error) string\", 'Run];\n\t\tglobalFnHelpStrings.InetBuildStatusFrame := ['globalFn, \"(linkID, infoStatus, infoError, infoText1, infoText2, infoText3) statusFrame\", 'Run];\n\t\tglobalFnHelpStrings.InetObjectToString := ['globalFn, \"(obj) string\", 'Run];\n\t\tglobalFnHelpStrings.RegInetLinkStatusChange := ['globalFn, \"(uniqueSymbol, clientFrame, clientSymbol) uniqueSymbol\", 'Run];\n\t\tglobalFnHelpStrings.UnRegInetLinkStatusChange := ['globalFn, \"(uniqueSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetIPAddressToString := ['globalFn, \"(address) string\", 'Run];\n\t\tglobalFnHelpStrings.InetIPStringToAddress := ['globalFn, \"(addressStr) address\", 'Run];\n\t\tglobalFnHelpStrings.InetIsSameIPAddress := ['globalFn, \"(address1, address2) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetIsSameIPAddressStr := ['globalFn, \"(addressStr1, addressStr2) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetIsValidIPAddress := ['globalFn, \"(address) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetIsValidIPAddressStr := ['globalFn, \"(addressStr) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetIsZeroIPAddress := ['globalFn, \"(address) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetGetIPAddress := ['globalFn, \"(whichAddress) address\", 'Run];\n\t\tglobalFnHelpStrings.InetGrabLinkVerbose := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetReleaseLinkVerbose := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\tend;",
+   "shared": true,
+   "chars": 5417
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Neo-1.0.3.zip",
+   "size": 89585,
+   "role": "archive",
+   "download": "added/drivers/irda/Neo1.0.3/Neo-1.0.3.zip",
+   "added": true
+  },
+  {
+   "file": "Neo-1.0.3.zip/Neo.sit",
+   "size": 64320,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Neo-1.0.3.zip/Neo.sit/Neo/Install & Remove Scripts",
+   "size": 1549,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "Neo-1.0.3.zip/Neo.sit/Neo/TCP Preferences",
+   "size": 4033,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Neo-1.0.3.zip/Neo.sit/Neo/Bluetooth Preferences",
+   "size": 4033,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Neo-1.0.3.zip/Neo.sit/Neo/.DS_Store",
+   "size": 6148,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Neo-1.0.3.zip/Neo.sit/Neo/TCP Route Slip",
+   "size": 975,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Neo-1.0.3.zip/Neo.sit/Neo/IrDA Transport",
+   "size": 8417,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Neo-1.0.3.zip/Neo.sit/Neo/Neo",
+   "size": 8042,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Neo-1.0.3.zip/Neo.sit/Neo/Bluetooth Transport",
+   "size": 8945,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Neo-1.0.3.zip/Neo.sit/Neo/IrDA Preferences",
+   "size": 7345,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Neo-1.0.3.zip/Neo.sit/Neo/Resources",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Neo-1.0.3.zip/Neo.sit/Neo/Bluetooth Route Slip",
+   "size": 4466,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Neo-1.0.3.zip/Neo.sit/Neo/protoOBEXServer",
+   "size": 15565,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Neo-1.0.3.zip/Neo.sit/Neo/NIE Public API",
+   "size": 5420,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "Neo-1.0.3.zip/Neo.sit/Neo/Version",
+   "size": 28,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "Neo-1.0.3.zip/Neo.sit/Neo/protoSerialTransport",
+   "size": 22033,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Neo-1.0.3.zip/Neo.sit/Neo/protoOBEXBase",
+   "size": 14173,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Neo-1.0.3.zip/Neo.sit/Neo/Neo.pkg",
+   "size": 67480,
+   "role": "package",
+   "download": "unpacked/21d40d604193/Neo.pkg",
+   "added": true
+  },
+  {
+   "file": "Neo-1.0.3.zip/Neo.sit/Neo/TCP Transport",
+   "size": 24730,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Neo-1.0.3.zip/Neo.sit/Neo/About Box",
+   "size": 855,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Neo-1.0.3.zip/Neo.sit/Neo/Definitions",
+   "size": 6612,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "Neo-1.0.3.zip/Neo.sit/Neo/protoOBEXClient",
+   "size": 17141,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Neo-1.0.3.zip/Neo.pkg",
+   "size": 67480,
+   "role": "package",
+   "download": "unpacked/21d40d604193/Neo.pkg",
+   "added": true
+  },
+  {
+   "file": "Neo.pkg",
+   "size": 67480,
+   "role": "package",
+   "download": "added/drivers/irda/Neo1.0.3/Neo.pkg",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

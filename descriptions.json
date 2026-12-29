@@ -1464,8 +1464,8 @@
   "source": "about"
  },
  "applications-pim-project80": {
-  "text": "A task and project list manager for the Newton.",
-  "source": "files"
+  "text": "A task and time manager: give each task a priority and planned hours, then mark it active while you work on it. In English and German, with source code.",
+  "source": "hand"
  },
  "applications-pim-reminder": {
   "text": "A utility that reminds you of personal and contact information, such as birthday gifts or incomplete calls, meant to be used alongside Dates, Names and similar apps.",
@@ -9153,6 +9153,102 @@
  },
  "games-newtonlodge": {
   "text": "Six small games played on the nine windows of an inn at night: Bedtime, Lamplighter, Three Windows, Where's the Cat?, Night Watch and Music Box. A new game, written in 2026 for the MessagePad 2000 and 2100.",
+  "source": "hand"
+ },
+ "internet-ntox1-9": {
+  "text": "A small library other programs use to read XML and HTML. Courier, Raissa, IC/VC, Neo and Essen need it. Source code is included.",
+  "source": "hand"
+ },
+ "internet-web-browsers-courier1-1-1": {
+  "text": "A simple web browser and RSS reader for Newton OS 2.1. It keeps pages much as Notes keeps notes, so you can read them offline.",
+  "source": "hand"
+ },
+ "internet-raissa1-2": {
+  "text": "A news and headline reader for RSS 0.91 and 1.0 feeds, with folders and scheduled updates. Source code is included.",
+  "source": "hand"
+ },
+ "drivers-irda-icvc2-6": {
+  "text": "Sends names and dates as vCard, iCalendar or vCalendar, and imports them from the In Box. It also installs packages that arrive there, and reads and writes OPML outlines.",
+  "source": "hand"
+ },
+ "drivers-irda-neo1-0-3": {
+  "text": "Exchanges items with phones, handhelds and computers using OBEX, over infrared, Bluetooth or a network, on Newton OS 2.1.",
+  "source": "hand"
+ },
+ "drivers-bluetooth-blunt1-0": {
+  "text": "Bluetooth for Newton OS 2.1, through a suitable PC Card. It connects to the Internet through a phone or computer, and with Neo it sends and receives items.",
+  "source": "hand"
+ },
+ "drivers-bluetooth-blunt2": {
+  "text": "An unfinished rewrite of the Blunt Bluetooth driver, from April 2008, with source code. The author calls it a very incomplete pre-alpha: finding devices and pairing should work, but little else.",
+  "source": "hand"
+ },
+ "applications-pim-nitch3-1": {
+  "text": "Getting Things Done with the built-in Notepad: projects are checklists in Notes, and Nitch gathers their next actions in one view. Source code is included.",
+  "source": "hand"
+ },
+ "applications-pim-flashpoint0-2-1": {
+  "text": "Organizes tasks the Getting Things Done way, with projects and subprojects, next actions, things you are waiting for, and reviews. Source code is included.",
+  "source": "hand"
+ },
+ "applications-pim-projectstationery1-0-2": {
+  "text": "Adds a project form to the built-in Notepad, for managing projects and their actions with Notes and the To Do list. Source code is included.",
+  "source": "hand"
+ },
+ "applications-pim-nextactionstationery1-0": {
+  "text": "Adds forms for projects and next actions to the built-in Notepad, for working the Getting Things Done way. Source code is included.",
+  "source": "hand"
+ },
+ "applications-pim-gtdstationery1-0": {
+  "text": "Adds Getting Things Done forms for projects and next actions to the built-in Notepad. Next Action Stationery, from later in 2007, grew out of it. Source code is included.",
+  "source": "hand"
+ },
+ "applications-madnewton1-1": {
+  "text": "An MP3 player for the MessagePad 2000 and 2100, for files and for Internet radio streams. It is built on a port of the MAD decoder, and source code is included.",
+  "source": "hand"
+ },
+ "applications-essen1-3-1": {
+  "text": "A recipe reader. It takes recipes in the MX2 format from the In Box, lists them by letter, and can send the ingredients as a shopping list. Source code is included.",
+  "source": "hand"
+ },
+ "utilites-menus-smallextras2-1-1": {
+  "text": "Opens the Extras Drawer as a pop-up menu, folders and all, when you tap a corner of the screen. For Newton OS 2.0 and later. Source code is included.",
+  "source": "hand"
+ },
+ "drivers-printer-lprdriver": {
+  "text": "Prints to network printers that accept LPR. Add each printer in LPR Setup, and it then appears in the print slip. Source code is included.",
+  "source": "hand"
+ },
+ "utilites-patches-patch712000": {
+  "text": "A system patch that fixes the Newton's year 2010 problem, updated in January 2025 to keep dates right until 2040. It includes Apple's own 717260 update.",
+  "source": "hand"
+ },
+ "utilites-patches-patch732000": {
+  "text": "A system patch that fixes the Newton's year 2010 problem on the eMate 300. Updated in January 2025.",
+  "source": "hand"
+ },
+ "utilites-patches-patch742000": {
+  "text": "A system patch that fixes the Newton's year 2010 problem on the German MessagePad 2100, updated in January 2025 to keep dates right until 2040.",
+  "source": "hand"
+ },
+ "utilites-patches-patchremover": {
+  "text": "Removes every installed system patch from a MessagePad 2000, 2100 or eMate 300, returning it to its original Newton OS. It clears all alarms first.",
+  "source": "hand"
+ },
+ "development-source-patchsources": {
+  "text": "Source code for Eckhart Köppen's Newton OS system patches, as published in October 2026.",
+  "source": "hand"
+ },
+ "development-tools-newtongcctools": {
+  "text": "Tools, headers and libraries for building Newton C++ code on a Mac with GCC, instead of the Newton C++ Tools. From 2007. Needs an ARM version of GCC and the Lua language.",
+  "source": "hand"
+ },
+ "development-tools-rdcl0-1": {
+  "text": "A library for connecting a desktop computer to a Newton, written in Ruby. Newer code is at github.com/ekoeppen/RDCL.",
+  "source": "hand"
+ },
+ "development-source-40hzexperiments": {
+  "text": "Unfinished code for developers, with source: a serial chip driver, a serial endpoint with some IrCOMM support, a start on speech recognition (TRex), and a Unicode converter.",
   "source": "hand"
  }
 }

@@ -1,0 +1,208 @@
+{
+ "id": "internet-raissa1-2",
+ "docs": [
+  {
+   "file": "Raissa-1.2.sit/Raissa-1.2/Definitions",
+   "kind": "text",
+   "text": "OpenResFile (home & \"Icons\");\nDefConst ('kSmallIcon, GetPictAsBits (\"Small Icon\", nil));\nDefConst ('kUpdateIcon, GetPictAsBits (\"Update\", nil));\nCloseResFile ();\n\nconstant kSuperSymbol := kAppSymbol;\nconstant kDataSymbol := kAppSymbol;\nDefConst ('kSoupName, SPrintObject (kAppSymbol));\n\nDefConst ('kNumericDateString, GetDateStringSpec ([[kElementDay, kFormatNumeric],\n\t\t\t\t\t[kElementMonth, kFormatNumeric],\n\t\t\t\t\t[kElementYear, kFormatNumeric]]));\n\nSetLocalizationFrame ({\n\tDeutsch: {\n\t\tallChannels: \"Alle Channels\",\n\t\tchannel: \"Channel\",\n\t\tchannels: \"Channels\",\n\t\toverviewName: \"Übersicht\",\n\t\ttitle: \"Titel\",\n\t\tnew: \"Neu\",\n\t}\n});\n\nDeclareUnit ('|NHttpLib:40Hz|, 3, 0,\n\t{\n\t\tprotoHttpLib: 0,\n\t}\n);\n\nDeclareUnit ('|NTox:40Hz|, 1, 8, {\n\tparse: 0,\n});\n\n\nSetPartFrameSlot ('button, {\n\t_proto: protoPictureButton,\n\tbuttonClickScript: func() begin\n\t\tGetRoot().(kAppSymbol):Open();\n\tend,\n\tviewBounds: {left:0, right:13, top:0, bottom:13},\n\ticon: kSmallIcon,\n\ttitle: kAppName,\n});",
+   "chars": 970
+  },
+  {
+   "file": "Raissa-1.2.sit/Raissa-1.2/Install & Remove",
+   "kind": "text",
+   "text": "InstallScript := func(partFrame)\nbegin\n\tlocal theApp;\n\n\ttheApp := partFrame.theForm;\n\tpartFrame.removeFrame := theApp:NewtInstallScript(theApp);\n\tRegisterViewDef (partFrame.theForm.textFormat, kAppSymbol);\n\tRegisterViewDef (partFrame.theForm.printFormat, kAppSymbol);\n\tcall kRegTapBarButtonFunc with (kAppSymbol, partFrame.button);\nend;\n\nRemoveScript := func(partFrame)\nbegin\n\t(partFrame.removeFrame):NewtRemoveScript(removeFrame);\n\tUnRegisterViewDef ('raissaTextFormat, kAppSymbol);\n\tUnRegisterViewDef ('raissaPrintFormat, kAppSymbol);\n\tcall kUnRegTapBarButtonFunc with (kAppSymbol);\nend;",
+   "chars": 589
+  },
+  {
+   "file": "Raissa-1.2.sit/Raissa-1.2/Version",
+   "kind": "text",
+   "text": "constant kVersion := \"1.2\";",
+   "chars": 27
+  },
+  {
+   "file": "Raissa-1.2.sit/Raissa-1.2/CVS/Entries",
+   "kind": "text",
+   "text": "/Base View/1.10/Tue Apr 23 03:46:24 2002//\n/Default Layout/1.5/Wed Apr 24 22:51:29 2002//\n/Definitions/1.4/Mon Nov  5 07:14:57 2001//\n/Icons/1.2/Mon Nov  5 07:16:52 2001/-kb/\n/Install & Remove/1.4/Tue Apr 23 03:54:26 2002//\n/Overview Layout/1.3/Fri Sep  7 04:16:05 2001//\n/Paragraph Proto/1.3/Fri Apr  5 22:23:20 2002//\n/Preferences View/1.1/Wed Apr 24 22:37:19 2002/-kb/\n/Print Format/1.1/Thu Oct 18 04:41:13 2001/-kb/\n/Raissa/1.5/Fri Apr  5 21:52:25 2002//\nD",
+   "chars": 460
+  },
+  {
+   "file": "Raissa-1.2.sit/Raissa-1.2/CVS/Repository",
+   "kind": "text",
+   "text": "/home/cvs/Raissa",
+   "chars": 16
+  },
+  {
+   "file": "Raissa-1.2.sit/Raissa-1.2/NIE Public API",
+   "kind": "text",
+   "text": "//\tNIE 2.0 public platform file API definitions\n//\tCopyright 1997 Apple Computer, Inc.\n//\tAll rights reserved.\n//\tby Jim Schram\n\nif not knownGlobalFunctions.InetGrabLinkVerbose\nor not globalFnHelpStrings.InetGrabLinkVerbose then\n\tbegin\n\t\tknownGlobalFunctions.DNSCancelRequests := 2;\n\t\tknownGlobalFunctions.DNSGetAddressFromName := 3;\n\t\tknownGlobalFunctions.DNSGetMailAddressFromName := 3;\n\t\tknownGlobalFunctions.DNSGetMailServerNameFromDomainName := 3;\n\t\tknownGlobalFunctions.DNSGetNameFromAddress := 3;\n\t\tknownGlobalFunctions.InetAddNewLinkEntry := 1;\n\t\tknownGlobalFunctions.InetAddNewLinkEntryInternal := 1;\n\t\tknownGlobalFunctions.InetCancelCurrentRequest := 1;\n\t\tknownGlobalFunctions.InetCancelLink := 3;\n\t\tknownGlobalFunctions.InetDisconnectLink := 3;\n\t\tknownGlobalFunctions.InetDisplayStatus := 3;\n\t\tknownGlobalFunctions.InetGetAllLinksStatus := 0;\n\t\tknownGlobalFunctions.InetGetDefaultLinkID := 0;\n\t\tknownGlobalFunctions.InetGetLinkEntry := 1;\n\t\tknownGlobalFunctions.InetGetLinkStatus := 1;\n\t\tknownGlobalFunctions.InetGrabLink := 3;\n\t\tknownGlobalFunctions.InetOpenConnectionSlip := 3;\n\t\tknownGlobalFunctions.InetReleaseLink := 3;\n\t\tknownGlobalFunctions.InetSetDefaultLinkID := 1;\n\t\tknownGlobalFunctions.InetGetExceptionError := 1;\n\t\tknownGlobalFunctions.InetGetErrorString := 1;\n\t\tknownGlobalFunctions.InetBuildStatusFrame := 6;\n\t\tknownGlobalFunctions.InetObjectToString := 1;\n\t\tknownGlobalFunctions.RegInetLinkStatusChange := 3;\n\t\tknownGlobalFunctions.UnRegInetLinkStatusChange := 1;\n\t\tknownGlobalFunctions.InetIPAddressToString := 1;\n\t\tknownGlobalFunctions.InetIPStringToAddress := 1;\n\t\tknownGlobalFunctions.InetIsSameIPAddress := 2;\n\t\tknownGlobalFunctions.InetIsSameIPAddressStr := 2;\n\t\tknownGlobalFunctions.InetIsValidIPAddress := 1;\n\t\tknownGlobalFunctions.InetIsValidIPAddressStr := 1;\n\t\tknownGlobalFunctions.InetIsZeroIPAddress := 1;\n\t\tknownGlobalFunctions.InetGetIPAddress := 1;\n\t\tknownGlobalFunctions.InetGrabLinkVerbose := 3;\n\t\tknownGlobalFunctions.InetReleaseLinkVerbose := 3;\n\n\t\tglobalFnHelpStrings.DNSCancelRequests := ['globalFn, \"(clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.DNSGetAddressFromName := ['globalFn, \"(name, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.DNSGetMailAddressFromName := ['globalFn, \"(name, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.DNSGetMailServerNameFromDomainName := ['globalFn, \"(name, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.DNSGetNameFromAddress := ['globalFn, \"(address, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetAddNewLinkEntry := ['globalFn, \"(newLinkInfo) linkID or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetAddNewLinkEntryInternal := ['globalFn, \"(newLinkInfo) linkID or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetCancelCurrentRequest := ['globalFn, \"(linkID)\", 'Run];\n\t\tglobalFnHelpStrings.InetCancelLink := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetDisconnectLink := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetDisplayStatus := ['globalFn, \"(linkID, statusView, statusFrame) statusView\", 'Run];\n\t\tglobalFnHelpStrings.InetGetAllLinksStatus := ['globalFn, \"() linksStatusFrame\", 'Run];\n\t\tglobalFnHelpStrings.InetGetDefaultLinkID := ['globalFn, \"() linkID\", 'Run];\n\t\tglobalFnHelpStrings.InetGetLinkEntry := ['globalFn, \"(linkID) linkEntry\", 'Run];\n\t\tglobalFnHelpStrings.InetGetLinkStatus := ['globalFn, \"(linkID) statusSymbol\", 'Run];\n\t\tglobalFnHelpStrings.InetGrabLink := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetOpenConnectionSlip := ['globalFn, \"(linkID, clientFrame, clientSymbol) view or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetReleaseLink := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetSetDefaultLinkID := ['globalFn, \"(linkID) linkID or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetGetExceptionError := ['globalFn, \"(exception) number\", 'Run];\n\t\tglobalFnHelpStrings.InetGetErrorString := ['globalFn, \"(error) string\", 'Run];\n\t\tglobalFnHelpStrings.InetBuildStatusFrame := ['globalFn, \"(linkID, infoStatus, infoError, infoText1, infoText2, infoText3) statusFrame\", 'Run];\n\t\tglobalFnHelpStrings.InetObjectToString := ['globalFn, \"(obj) string\", 'Run];\n\t\tglobalFnHelpStrings.RegInetLinkStatusChange := ['globalFn, \"(uniqueSymbol, clientFrame, clientSymbol) uniqueSymbol\", 'Run];\n\t\tglobalFnHelpStrings.UnRegInetLinkStatusChange := ['globalFn, \"(uniqueSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetIPAddressToString := ['globalFn, \"(address) string\", 'Run];\n\t\tglobalFnHelpStrings.InetIPStringToAddress := ['globalFn, \"(addressStr) address\", 'Run];\n\t\tglobalFnHelpStrings.InetIsSameIPAddress := ['globalFn, \"(address1, address2) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetIsSameIPAddressStr := ['globalFn, \"(addressStr1, addressStr2) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetIsValidIPAddress := ['globalFn, \"(address) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetIsValidIPAddressStr := ['globalFn, \"(addressStr) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetIsZeroIPAddress := ['globalFn, \"(address) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetGetIPAddress := ['globalFn, \"(whichAddress) address\", 'Run];\n\t\tglobalFnHelpStrings.InetGrabLinkVerbose := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetReleaseLinkVerbose := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\tend;",
+   "shared": true,
+   "chars": 5417
+  },
+  {
+   "file": "Raissa-1.2.sit/Raissa-1.2/CVS/Root",
+   "kind": "text",
+   "text": ":pserver:koeppen@opencvs.wi-inf.uni-essen.de:/home/cvs",
+   "shared": true,
+   "chars": 54
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Raissa-1.2.sit",
+   "size": 43249,
+   "role": "archive",
+   "download": "added/internet/Raissa1.2/Raissa-1.2.sit",
+   "added": true
+  },
+  {
+   "file": "Raissa-1.2.sit/Raissa-1.2/Headline Proto",
+   "size": 429,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Raissa-1.2.sit/Raissa-1.2/Base View",
+   "size": 16717,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Raissa-1.2.sit/Raissa-1.2/Raissa",
+   "size": 5536,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Raissa-1.2.sit/Raissa-1.2/Preferences View",
+   "size": 12206,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Raissa-1.2.sit/Raissa-1.2/.DS_Store",
+   "size": 6148,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Raissa-1.2.sit/Raissa-1.2/Paragraph Proto",
+   "size": 3962,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Raissa-1.2.sit/Raissa-1.2/Raissa.pkg",
+   "size": 33896,
+   "role": "package",
+   "download": "unpacked/c3688a290fa3/Raissa.pkg",
+   "added": true
+  },
+  {
+   "file": "Raissa-1.2.sit/Raissa-1.2/Default Layout",
+   "size": 12459,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Raissa-1.2.sit/Raissa-1.2/NIE Public API",
+   "size": 5420,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "Raissa-1.2.sit/Raissa-1.2/Version",
+   "size": 27,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "Raissa-1.2.sit/Raissa-1.2/Print Format",
+   "size": 309,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Raissa-1.2.sit/Raissa-1.2/Icons",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Raissa-1.2.sit/Raissa-1.2/Overview Layout",
+   "size": 1969,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Raissa-1.2.sit/Raissa-1.2/Alarm View",
+   "size": 587,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Raissa-1.2.sit/Raissa-1.2/.FBCIndex",
+   "size": 38912,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Raissa-1.2.sit/Raissa-1.2/Definitions",
+   "size": 972,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "Raissa-1.2.sit/Raissa-1.2/Install & Remove",
+   "size": 591,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "Raissa-1.2.sit/Raissa-1.2/.FBCLockFolder/.FBCSemaphoreFile",
+   "size": 6,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Raissa-1.2.sit/Raissa-1.2/CVS/Repository",
+   "size": 17,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "Raissa-1.2.sit/Raissa-1.2/CVS/Entries",
+   "size": 461,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "Raissa-1.2.sit/Raissa-1.2/CVS/Root",
+   "size": 55,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "Raissa-1.2.sit/Raissa-1.2/CVS/Tag",
+   "size": 1,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "Raissa.pkg",
+   "size": 33896,
+   "role": "package",
+   "download": "added/internet/Raissa1.2/Raissa.pkg",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

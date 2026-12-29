@@ -1,0 +1,212 @@
+{
+ "id": "internet-web-browsers-courier1-1-1",
+ "docs": [
+  {
+   "file": "Courier-1.1.1.zip/Courier.sit/Courier/Definitions",
+   "kind": "text",
+   "text": "OpenResFile (home & \"Icons\");\nDefConst ('kGoIcon, GetPictAsBits (\"Go\", nil));\nDefConst ('kUpdateIcon, GetPictAsBits (\"Update\", nil));\nDefConst ('kHomeIcon, GetPictAsBits (\"Home\", nil));\nDefConst ('kBackIcon, GetPictAsBits (\"Back\", nil));\nDefConst ('kForwardIcon, GetPictAsBits (\"Forward\", nil));\nDefConst ('kHistoryIcon, GetPictAsBits (\"History\", nil));\nDefConst ('kSmallIcon, GetPictAsBits (\"Small Icon\", nil));\nDefConst ('kSearchIcon, GetPictAsBits (\"Search\", nil));\nCloseResFile ();\n\nconstant kMaxHistoryEntries := 15;\nconstant kScrollOverlap := 12;\nconstant kMaxUnzipOutput := 20480;\nconstant kMaxUnzipInput := 512;\n\nconstant kSuperSymbol := kAppSymbol;\nconstant kDataSymbol := kAppSymbol;\nDefConst ('kDefaultSearchSites, [\n\t{name: \"Google\", url: \"www.google.com/search?q=%s\"},\n\t{name: \"Yahoo\", url: \"search.yahoo.com/bin/search?p=%s\"},\n\t{name: \"Dictionary\", url: \"dictionary.reference.com/search?q=%s\"},\n\t{name: \"Wikipedia\", url: \"en.wikipedia.org/wiki/%s\"},\n\t{name: \"NewtonTalk\", url: \"marc.theaimsgroup.com/?l=newtontalk&w=2&r=1&q=b&s=%s\"},\n\t{name: \"IMDb\", url: \"www.imdb.com/find?tt=on;nm=on;mx=20;q=%s\"},\n]);\nDefConst ('kSoupName, SPrintObject (kAppSymbol));\nDefConst ('kCacheSoupName, \"Courier Cache:40Hz\");\n\nDefConst ('kNumericDateString, GetDateStringSpec ([[kElementDay, kFormatNumeric],\n\t[kElementMonth, kFormatNumeric],\n\t[kElementYear, kFormatNumeric]]));\n\nDeclareUnit ('|NHttpLib:40Hz|, 3, 2,\n\t{\n\t\tprotoHttpLib: 0,\n\t\tprotoNHttpLibTransport: 1,\n\t}\n);\n\nDeclareUnit ('|NTox:40Hz|, 1, 8, {\n\tparse: 0,\n\tparseHTML: 1\n});\n\nDefConst ('kCacheSoupDef, {\n\tname: kCacheSoupName,\n\tuserName: \"Courier Cache\",\n\townerApp: kAppSymbol,\n\townerAppName: kAppName,\n\tuserDescr: \"Courier HTML Cache\",\n\tindexes: [\n\t\t{structure: 'slot, path: 'accessTime, type: 'int, order: 'ascending},\n\t\t{structure: 'slot, path: 'urlHash, type: 'int},\n\t],\n});\n\nDefConst ('kParserProto, {\n\teditor: nil,\n\ttext: \"\",\n\tstyle: {family: 'espy, face: 0, size: 10},\n\ttitle: \"\",\n\ttitleField: nil,\n\tisTitle: nil,\n\tatBeginning: true,\n\tlastAttrName: \"\",\n\tsize: 0,\n\tanchors: nil,\n\tlastAnchor: nil,\n\tparse: UR ('|NTox:40Hz|, 'parseHTML),\n\n\twordCallback: func (word) begin\n\t\tif not isTitle then begin\n\t\t\tif StrLen (text) > 500 then begin\n\t\t\t\teditor:replace ({first: size, last: size},\n\t\t\t\t\t{text: text, styles: [StrLen (text), style]}, nil);\n\n\t\t\t\tsize := size + StrLen (text);\n\t\t\t\ttext := \"\";\n\t\t\tend else begin\n\t\t\t\tif atBeginning then begin\n\t\t\t\t\tword := TrimString (word);\n\t\t\t\t\tif StrLen (word) > 0 then atBeginning := nil;\n\t\t\t\tend;\n\t\t\t\ttext := text & word;\n\t\t\tend\n\t\tend else begin\n\t\t\tif isTitle then title := title & word;\n\t\tend\n\tend,\n\n\telementCallback: func (element) begin\n\t\tif StrEqual (element, \"title\") then begin\n\t\t\tisTitle := true;\n\t\tend else if StrEqual (element, \"/title\") then begin\n\t\t\tisTitle := nil;\n\t\t\tSetValue (titleField, 'text, \"\\t\" & title);\n\t\tend else if StrEqual (element, \"a\") then begin\n\t\t\tlastAnchor := {start: size + StrLen (text)};\n\t\tend else if StrEqual (element, \"/a\") then begin\n\t\t\tlastAnchor.stop := size + StrLen (text);\n\t\t\tAddArraySlot (anchors, lastAnchor);\n\t\tend\n\tend,\n\n\tstyleCallback: func (newStyle) begin\n\t\teditor:replace ({first: size, last: size},\n\t\t\t{text: text, styles: [StrLen (text), style]}, nil);\n\n\t\tsize := size + StrLen (text);\n\t\ttext := \"\";\n\n\t\tstyle := {family: 'espy, face: 0, size: 10};\n\t\tstyle.face := BAnd (newStyle, 0x0000000f);\n\tend,\n\n\tattrNameCallback: func (name) begin\n\t\tlastAttrName := name;\n\tend,\n\n\tattrValCallback: func (val) begin\n\t\tif StrEqual (lastAttrName, \"href\") then lastAnchor.href := TrimString (val);\n\tend,\n});\n\nDefConst ('kRSSParserProto, {\n\teditor: nil,\n\ttargetView: nil,\n\tanchors: nil,\n\titem: nil,\n\tsize: 0,\n\tstring: \"\",\n\ttopic: {title: nil, description: nil, link: nil},\n\tparse: UR ('|NTox:40Hz|, 'parse),\n\n\telementCallback: func (s) begin\n\t\tif StrEqual (s, \"item\") then begin\n\t\t\titem := true;\n\t\t\ttopic := {title: \"\", description: \"\", link: \"\"};\n\t\tend;\n\t\telse if StrEqual (s, \"/item\") then begin\n\t\t\titem := nil;\n\n\t\t\tAddArraySlot (anchors, {start: size, stop: size + StrLen (topic.title), href: topic.link});\n\t\t\ttopic.title := topic.title & unicodeCR & unicodeCR;\n\t\t\teditor:replace ({first: size, last: size}, {\n\t\t\t\ttext: topic.title,\n\t\t\t\tstyles: [StrLen (topic.title), {family: 'espy, face: kFaceBold + kFaceUnderline, size: 10}]\n\t\t\t}, nil);\n\t\t\tsize := size + StrLen (topic.title);\n\n\t\t\tif StrLen (topic.description) > 0 then begin\n\t\t\t\ttopic.description := topic.description & unicodeCR & unicodeCR;\n\t\t\t\teditor:replace ({first: size, last: size}, {\n\t\t\t\t\ttext: topic.description,\n\t\t\t\t\tstyles: [StrLen (topic.description), {family: 'espy, face: 0, size: 10}]\n\t\t\t\t}, nil);\n\t\t\t\tsize := size + StrLen (topic.description);\n\t\t\tend;\n\t\tend;\n\t\telse if item and (StrEqual (s, \"title\") or StrEqual (s, \"description\") or StrEqual (s, \"link\")) then begin\n\t\t\tstring := \"\";\n\t\tend;\n\t\telse if StrEqual (s, \"/title\") then begin\n\t\t\tif item then topic.title := string; else title := string;\n\t\t\tstring := \"\";\n\t\tend;\n\t\telse if item and StrEqual (s, \"/description\") then begin\n\t\t\ttopic.description := string;\n\t\t\tstring := \"\";\n\t\tend;\n\t\telse if item and StrEqual (s, \"/link\") then begin\n\t\t\ttopic.link := TrimString (string);\n\t\t\tstring := \"\";\n\t\tend;\n\tend,\n\n\twordCallback: func (s) if item then begin\n\t\tstring := string & s & \" \";\n\tend,\n});\n\nDefConst ('kBasicInputSpec, {\n\tcontentTypes: [\"*\"],\n\tspec: {\n\t\tasync:\t\ttrue,\n\t\treqTimeout:\t10000,\t\t// timeout in 10 seconds\n\t\tform:\t\t'bytes,\n\t\ttermination: {\n\t\t\t\tbyteCount: 256,\n\t\t\t\tendSequence: \">\"\n\t\t\t},\n\t\tInputScript: func(ep, data, terminator, options) begin\n\t\t\t\tfBytesRead := fBytesRead + Length (data);\n\t\t\t\tfUpdates := fUpdates + 1;\n\t\t\t\tif fUpdates mod 20 = 0 then :MDisplayStatus (\"Receiving\", \"Receiving\" && fRemoteFileName);\n\t\t\t\tcall parser.parse with (parser, data, Length (data));\n\t\t\t\tif fLimit and parser.size > fLimit then :MDisconnect ();\n\t\t\tend,\n\t}\n});\n\nDefConst ('kZIPInputSpec, {\n    contentTypes: [\"*\"],\n    contentEncoding: \"gzip\",\n    spec: {\n        async: true,\n        partialFrequency: 100,\n        form: 'bytes,\n        reqTimeout: 30000,\n\t    termination: {byteCount: 10240},\n\n        PartialScript: func (ep, data) begin\n        \tlocal i, b, n;\n\n        \tif fFirst then begin\n        \t\tArrayRemoveCount (data, 0, 10);\n        \t\tfFirst := nil;\n        \tend;\n\n        \twhile Length (data) > 0 do begin\n        \t\tn := min (Length (data), kMaxUnzipInput);\n            \tfUnzipper.zstreamf.next_in := 0;\n            \tfUnzipper.zstreamf.avail_in := n;\n\n\t\t\t\tforeach i, b in data do begin\n\t\t\t\t\tif i = n then break;\n            \t\tStuffByte (fUnzipper.zstreamf.bin_in, i, b);\n            \tend;\n\n            \tfUnzipper.zstreamf.avail_out := kMaxUnzipOutput;\n            \tfUnzipper:Inflate ('no);\n            \tfUnzipper.zstreamf.next_out := 0;\n        \t\tArrayRemoveCount (data, 0, n);\n\n\t\t\t\tn := kMaxUnzipOutput - fUnzipper.zstreamf.avail_out;\n            \tfBytesRead := fBytesRead + n;\n\n\t\t\t\tcall parser.parse with (parser, fUnzipper.zstreamf.bin_out, n);\n            end;\n\n\t\t\tfUpdates := fUpdates + 1;\n\t\t\tif fUpdates mod 20 = 0 then :MDisplayStatus (\"Receiving\", \"Receiving\" && fRemoteFileName);\n\t\t\tif fLimit and parser.size > fLimit then :MDisconnect ();\n\n        \tep:FlushPartial ();\n        end,\n    }\n});\n\nDefConst ('kFSMProto, {\n\t_proto: UR ('|NHttpLib:40Hz|, 'protoHttpLib),\n\tfLimit: nil,\n\tfDownloadItem: nil,\n\n\tfBodyInputSpecs: [kBasicInputSpec],\n\n\tMConnectionClosed: func () begin\n\t\tlocal parser, t, i, p;\n\n\t\tif fDownloadItem then begin\n\t\t\ti := fDownloadItem;\n\t\t\tfDownloadItem := nil;\n\t\t\tapp:MDownloadLink (i);\n\t\tend else if not app.fCurrentCursor and app.fFSM.parser then begin\n\t\t\tparser := app.fFSM.parser;\n\n\t\t\tparser.editor:replace ({first: parser.size, last: parser.size}, {text: parser.text}, nil);\n\t\t\tparser.editor:SetHiliteRange ({first: 0, last: 0}, true, nil);\n\n\t\t\tt := app.fCurrentTarget;\n\t\t\tt.anchors := parser.anchors;\n\t\t\tif t.historyIndex >= Length (t.history) then t.historyIndex := Length (t.history) - 1;\n\n\t\t\tp := t.history[t.historyIndex];\n\t\t\tp.title := parser.title;\n\n\t\t\tapp:MSaveCurrentPage ();\n\n\t\t\tEntryChangeXmit (t, nil);\n\n\t\t\tapp.fFSM.parser := nil;\n\t\t\tapp.fCurrentTarget := nil;\n\t\tend;\n\tend,\n\n\tMHeadersComplete: func () begin\n\t\tif fContentType then begin\n\t\t\tif StrEqual (fContentType, \"text/html\") or\n\t\t\t\tStrEqual (fContentType, \"text/plain\") then begin\n\t\t\t\tparser := {\n\t\t\t\t\teditor: editor,\n\t\t\t\t\ttargetView: targetView,\n\t\t\t\t\ttext: \"\", style: {family: 'espy, face: 0, size: 10},\n\t\t\t\t\ttitle: \"\", titleField: targetView.title, isTitle: nil,\n\t\t\t\t\tatBeginning: true, lastAttrName: \"\",\n\t\t\t\t\tsize: 0,\n\t\t\t\t\tanchors: Array (0, nil),\n\t\t\t\t\tlastAnchor: nil,\n\t\t\t\t\t_proto: kParserProto\n\t\t\t\t};\n\t\t\t\treturn true;\n\t\t\tend else if StrEqual (fContentType, \"text/xml\") or\n\t\t\t\tStrEqual (fContentType, \"application/rss\") or\n\t\t\t\tStrEqual (fContentType, \"application/xml\") or\n\t\t\t\tStrEqual (fContentType, \"application/xml+rss\") or\n\t\t\t\tStrEqual (fContentType, \"application/rdf+xml\") or\n\t\t\t\tStrEqual (fContentType, \"application/rss+xml\") then begin\n\t\t\t\tparser := {\n\t\t\t\t\teditor: editor,\n\t\t\t\t\ttargetView: targetView,\n\t\t\t\t\ttitle: \"\", titleField: targetView.title,\n\t\t\t\t\tsize: 0,\n\t\t\t\t\tanchors: Array (0, nil),\n\t\t\t\t\titem: nil,\n\t\t\t\t\tstring: \"\",\n\t\t\t\t\ttopic: {title: nil, description: nil, link: nil},\n\t\t\t\t\t_proto: kRSSParserProto\n\t\t\t\t};\n\t\t\t\treturn true;\n\t\t\tend\n\t\t\telse fDownloadItem := {\n\t\t\t\thost: fRemoteHostName,\n\t\t\t\tport: fRemotePort,\n\t\t\t\tname: fRemoteFileName,\n\t\t\t\ttype: fContentType,\n\t\t\t\tsize: fContentLength\n\t\t\t};\n\t\tend;\n\t\treturn nil;\n\tend,\n});\n\nDefConst ('kZIPFSMProto, {\n\t_proto: kFSMProto,\n    fUnzipper: nil,\n\n    fExtraHeaders: [\"Accept-Encoding: gzip\"],\n\tfFirst: true,\n\n\tfBodyInputSpecs: [kZIPInputSpec, kBasicInputSpec],\n\n   \tMConnectionClosed: func () begin\n   \t\tinherited:?MConnectionClosed ();\n\t\tif fUnzipper then fUnzipper:InflateEnd ();\n   \tend,\n\n   \tMHeadersComplete: func () begin\n   \t\tlocal r;\n\n   \t\tr := inherited:?MHeadersComplete ();\n   \t\tif r and fContentEncoding and StrEqual (fContentEncoding, \"gzip\") then begin\n\t\t\tfUnzipper := {_proto: UR (kZLibSymbol, 'ProtoInflateStream)};\n\t\t\tfUnzipper:InflateInit2 (-15);\n\t\t\tfUnzipper.zstreamf.bin_in := MakeBinary (kMaxUnzipInput, 'binary);\n\t\t\tfUnzipper.zstreamf.bin_out := MakeBinary (kMaxUnzipOutput, 'binary);\n\t\tend;\n\t\treturn r;\n   \tend,\n});\n\nSetPartFrameSlot ('button, {\n\t_proto: protoPictureButton,\n\tbuttonClickScript: func() begin\n\t\tGetRoot().(kAppSymbol):Open();\n\tend,\n\tviewBounds: {left:0, right:13, top:0, bottom:13},\n\ticon: kSmallIcon,\n\ttitle: kAppName,\n});",
+   "chars": 10386
+  },
+  {
+   "file": "Courier-1.1.1.zip/Courier.sit/Courier/Install & Remove",
+   "kind": "text",
+   "text": "InstallScript := func(partFrame)\nbegin\n\tlocal theApp, soup, s;\n\n\ttheApp := partFrame.theForm;\n\tpartFrame.removeFrame := theApp:NewtInstallScript(theApp);\n\tcall kRegTapBarButtonFunc with (kAppSymbol, partFrame.button);\n\n\tsoup := GetUnionSoup (kSoupName);\n\tif soup then foreach s in soup:GetSoupList () do s:AddIndexXmit ({structure: 'slot, path: 'title, type: 'string}, nil);\n\n\tsoup := GetUnionSoup (kCacheSoupName);\n\tif soup then foreach s in soup:GetSoupList () do s:AddIndexXmit ({structure: 'slot, path: 'urlHash, type: 'int}, nil);\nend;\n\nRemoveScript := func(partFrame)\nbegin\n\t(partFrame.removeFrame):NewtRemoveScript(removeFrame);\n\tcall kUnRegTapBarButtonFunc with (kAppSymbol);\nend;",
+   "chars": 688
+  },
+  {
+   "file": "Courier-1.1.1.zip/Courier.sit/Courier/mDNS.unit",
+   "kind": "text",
+   "text": "// ==============================\n// Fichier:\t\t\tmDNS.unit\n// Projet:\t\t\t(Desktop Connection Library)\n// Ecrit par:\t\tPaul Guyot (pguyot@kallisys.net)\n//\n// Créé le:\t\t\t1/5/2004\n// Tabulation:\t\t4 espaces\n//\n// Copyright (c) 2004, Paul Guyot.\n// All rights reserved.\n//\n// Redistribution and use in source and binary forms, with or without\n// modification, are permitted provided that the following conditions\n// are met:\n//\n// * Redistributions of source code must retain the above copyright\n//   notice and the following disclaimer.\n// * Redistributions in binary form must reproduce the above\n//   copyright notice and the following disclaimer in the\n//   documentation and/or other materials provided with the\n//   distribution.\n// * Neither the name of Kallisys nor the names of its contributors\n//   may be used to endorse or promote products derived from this\n//   software without specific prior written permission.\n//\n// THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS\n// \"AS IS\" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT\n// LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR\n// A PARTICULAR PURPOSE ARE DISCLAIMED.  IN NO EVENT SHALL THE COPYRIGHT\n// HOLDERS OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,\n// SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT\n// LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,\n// DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY\n// THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT\n// (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE\n// OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.\n// ===========\n// $Id: mDNS.unit,v 1.2 2004/05/02 10:33:45 paul Exp $\n// ===========\n\n\n// Public interface to mDNS APIs.\n\nDefConst( 'kMDNSSymbol, '|mDNS:Kallisys| );\nDefConst( 'kMDNSMajor, 1 );\nDefConst( 'kMDNSMinor, 0 );\n\n// Constants used in mDNS APIs.\nDefConst( 'kDNSAddressType, 1 );\t// This one should be defined by NIE.\nDefConst( 'kDNSServicePtrType, 3 );\nDefConst( 'kDNSServiceInfoType, 4 );\n\n// ServicePtr records include the following slots:\n// targetDomainName:\trequest name\n// resultDomainName:\tanswer name\n// resultType: \t\t\tkDNSServicePtrType\n// resultServiceName:\tthe name of the service instance\n// ttl:\t\t\t\t\tthe TTL of the result, 0 if the service disappeared\n\n// ServiceInfo records include the following slots:\n// targetDomainName:\trequest name\n// resultDomainName:\tanswer name\n// resultType: \t\t\tkDNSServiceInfoType\n// resultServiceName:\tthe name of the service instance\n// resultTargetName:\tthe domain name of the service instance\n// resultPort:\t\t\tthe port of the service instance\n// resultWeight:\t\tthe service instance weight\n// resultPriority:\t\tthe service instance priority\n// ttl:\t\t\t\t\tthe TTL of the result, 0 if the service disappeared\n//\n// Additionally, the following slots may be defined:\n// resultTargetAddress:\tthe IP address of the service instance.\n\nDeclareUnit( kMDNSSymbol, kMDNSMajor, kMDNSMinor,\n{\n\t//\n\t// Attach( inLinkID )\n\t//\n\t// This method increases the reference counter to the mDNS endpoint and creates\n\t// it if required.\n\t// You *must* call it before any other operation.\n\t//\n\tAttach: 0,\n\n\t//\n\t// Detach()\n\t//\n\t// This method queues a procrastinated call to decrease the reference counter\n\t// and to delete the endpoint if it reached 0.\n\t//\n\tDetach: 1,\n\n\t//\n\t// GetAddressFromName( name, clientContext, clientCallback )\n\t//\n\t// Resolve a name using mDNS.\n\t// This function takes three parameters and it has exactly the same semantics as\n\t// DNSGetAddressFromName. Although the results are not exactly similar to those\n\t// returned by DNSGetAddressFromName, they contain everything NIE 2.0\n\t// documentation mentions by DNSGetAddressFromName.\n\t//\n\tGetAddressFromName: 2,\n\n\t//\n\t// StartServiceDiscovery( serviceName, serviceSym, context, completionSym )\n\t//\n\t// Start the discovery of service serviceName.\n\t//\n\t// serviceName: fully qualified service, e.g. ._newton-dock._tcp.local\n\t// serviceSym: unique symbol identifying the service\n\t// context: frame with a callback method completionSym\n\t// result: undefined.\n\t//\n\t// The callback has the same semantics as NIE DNS callbacks: when a service\n\t// appears or disappears or when an error occurs, context.(completionSym) is\n\t// called with first an array of results and second NIL if everything was ok\n\t// or an error.\n\t//\n\t// The records are ServicePtr or ServiceInfo records.\n\t//\n\tStartServiceDiscovery: 3,\n\n\t//\n\t// StopServiceDiscovery( serviceSym )\n\t//\n\t// Stop the discovery of service identified by serviceSym when\n\t// StartServiceDiscovery was called.\n\t//\n\t// serviceSym: unique symbol that was passed to StartServiceDiscovery.\n\t// result: undefined.\n\t//\n\tStopServiceDiscovery: 4,\n\n\t//\n\t// GetServiceInfo( instanceName, context, completionSym )\n\t//\n\t// Get information about a specific service.\n\t//\n\t// instanceName: fully qualified instance of the service, e.g.\n\t//\t\t\t\t\tDroopy._newton-dock._tcp._local\n\t// context: frame with a callback method completionSym\n\t// result: undefined.\n\t//\n\t// The callback has the same semactics as NIE DNS callbacks.\n\t// The records are ServiceInfo records.\n\t//\n\tGetServiceInfo: 5\n});\n\n// ============================================================================== //\n//         *** A NEW KIND OF PROGRAMMING ***                                      //\n//                                                                                //\n// Do you want the instant respect that comes from being able to use technical    //\n// terms that nobody understands?  Do you want to strike fear and loathing into   //\n// the hearts of DP managers everywhere?  If so, then let the Famous Programmers' //\n// School lead you on... into the world of professional computer programming.     //\n// They say a good programmer can write 20 lines of effective program per day.    //\n// With our unique training course, we'll show you how to write 20 lines of code  //\n// and lots more besides.  Our training course covers every programming language  //\n// in existence, and some that aren't.  You'll learn why the on/off switch for a  //\n// computer is so important, what the words *fatal error* mean, and who and what  //\n// you should blame when you make a mistake.                                      //\n//                                                                                //\n//         Yes, I want the brochure describing this incredible offer.             //\n//         I enclose $1000 is small unmarked bills to cover the cost of           //\n//         postage and handling. (No live poultry, please.)                       //\n//                                                                                //\n// *** Our Slogan:  Top down programming for the masses. ***                      //\n// ============================================================================== //",
+   "chars": 6926
+  },
+  {
+   "file": "Courier-1.1.1.zip/Courier.sit/Courier/Version",
+   "kind": "text",
+   "text": "constant kVersion := \"1.1.1\";",
+   "chars": 29
+  },
+  {
+   "file": "Courier-1.1.1.zip/Courier.sit/Courier/ZLib.unit",
+   "kind": "text",
+   "text": "/*\n\tFile:\t\tZLib.unit\n\tProject:\tZLib - Public NewtonScript Interface\n*/\n\nDefConst( 'kZLibVersionStr, \"1.1.4\" );\nDefConst( 'kZLibSymbol, '|ZLib:Kallisys| );\nDefConst( 'kZLibMajor, 1 );\nDefConst( 'kZLibMinor, 0 );\n\nDeclareUnit( kZLibSymbol, kZLibMajor, kZLibMinor,\n{\n// GetZLibVersion: func ()\n// You may want to compare the result of this function with kZLibVersion\n\tGetZLibVersion:\t0,\n// ProtoDeflateStream: frame with five slots\n//\tDeflateInit: func( inLevel ),\n//\tDeflateInit2: func( inLevel, inMethod, inWindowBits, inMemLevel, inStrategy ),\n//\tDeflate: func( inFlush ),\n//\tDeflateEnd: func(),\n//\tDeflateReset: func()\n// Cf doc.\n\tProtoDeflateStream: 1,\n// ProtoInflateStream: frame with five slots\n//\tInflateInit: func(),\n//\tInflateInit2: func( inWindowBits ),\n//\tInflate: func( inFlush ),\n//\tInflateEnd: func(),\n//\tInflateReset: func()\n// Cf doc.\n\tProtoInflateStream: 2\n} );",
+   "chars": 877
+  },
+  {
+   "file": "Courier-1.1.1.zip/Courier.sit/Courier/NIE Public API",
+   "kind": "text",
+   "text": "//\tNIE 2.0 public platform file API definitions\n//\tCopyright 1997 Apple Computer, Inc.\n//\tAll rights reserved.\n//\tby Jim Schram\n\nif not knownGlobalFunctions.InetGrabLinkVerbose\nor not globalFnHelpStrings.InetGrabLinkVerbose then\n\tbegin\n\t\tknownGlobalFunctions.DNSCancelRequests := 2;\n\t\tknownGlobalFunctions.DNSGetAddressFromName := 3;\n\t\tknownGlobalFunctions.DNSGetMailAddressFromName := 3;\n\t\tknownGlobalFunctions.DNSGetMailServerNameFromDomainName := 3;\n\t\tknownGlobalFunctions.DNSGetNameFromAddress := 3;\n\t\tknownGlobalFunctions.InetAddNewLinkEntry := 1;\n\t\tknownGlobalFunctions.InetAddNewLinkEntryInternal := 1;\n\t\tknownGlobalFunctions.InetCancelCurrentRequest := 1;\n\t\tknownGlobalFunctions.InetCancelLink := 3;\n\t\tknownGlobalFunctions.InetDisconnectLink := 3;\n\t\tknownGlobalFunctions.InetDisplayStatus := 3;\n\t\tknownGlobalFunctions.InetGetAllLinksStatus := 0;\n\t\tknownGlobalFunctions.InetGetDefaultLinkID := 0;\n\t\tknownGlobalFunctions.InetGetLinkEntry := 1;\n\t\tknownGlobalFunctions.InetGetLinkStatus := 1;\n\t\tknownGlobalFunctions.InetGrabLink := 3;\n\t\tknownGlobalFunctions.InetOpenConnectionSlip := 3;\n\t\tknownGlobalFunctions.InetReleaseLink := 3;\n\t\tknownGlobalFunctions.InetSetDefaultLinkID := 1;\n\t\tknownGlobalFunctions.InetGetExceptionError := 1;\n\t\tknownGlobalFunctions.InetGetErrorString := 1;\n\t\tknownGlobalFunctions.InetBuildStatusFrame := 6;\n\t\tknownGlobalFunctions.InetObjectToString := 1;\n\t\tknownGlobalFunctions.RegInetLinkStatusChange := 3;\n\t\tknownGlobalFunctions.UnRegInetLinkStatusChange := 1;\n\t\tknownGlobalFunctions.InetIPAddressToString := 1;\n\t\tknownGlobalFunctions.InetIPStringToAddress := 1;\n\t\tknownGlobalFunctions.InetIsSameIPAddress := 2;\n\t\tknownGlobalFunctions.InetIsSameIPAddressStr := 2;\n\t\tknownGlobalFunctions.InetIsValidIPAddress := 1;\n\t\tknownGlobalFunctions.InetIsValidIPAddressStr := 1;\n\t\tknownGlobalFunctions.InetIsZeroIPAddress := 1;\n\t\tknownGlobalFunctions.InetGetIPAddress := 1;\n\t\tknownGlobalFunctions.InetGrabLinkVerbose := 3;\n\t\tknownGlobalFunctions.InetReleaseLinkVerbose := 3;\n\n\t\tglobalFnHelpStrings.DNSCancelRequests := ['globalFn, \"(clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.DNSGetAddressFromName := ['globalFn, \"(name, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.DNSGetMailAddressFromName := ['globalFn, \"(name, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.DNSGetMailServerNameFromDomainName := ['globalFn, \"(name, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.DNSGetNameFromAddress := ['globalFn, \"(address, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetAddNewLinkEntry := ['globalFn, \"(newLinkInfo) linkID or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetAddNewLinkEntryInternal := ['globalFn, \"(newLinkInfo) linkID or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetCancelCurrentRequest := ['globalFn, \"(linkID)\", 'Run];\n\t\tglobalFnHelpStrings.InetCancelLink := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetDisconnectLink := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetDisplayStatus := ['globalFn, \"(linkID, statusView, statusFrame) statusView\", 'Run];\n\t\tglobalFnHelpStrings.InetGetAllLinksStatus := ['globalFn, \"() linksStatusFrame\", 'Run];\n\t\tglobalFnHelpStrings.InetGetDefaultLinkID := ['globalFn, \"() linkID\", 'Run];\n\t\tglobalFnHelpStrings.InetGetLinkEntry := ['globalFn, \"(linkID) linkEntry\", 'Run];\n\t\tglobalFnHelpStrings.InetGetLinkStatus := ['globalFn, \"(linkID) statusSymbol\", 'Run];\n\t\tglobalFnHelpStrings.InetGrabLink := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetOpenConnectionSlip := ['globalFn, \"(linkID, clientFrame, clientSymbol) view or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetReleaseLink := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetSetDefaultLinkID := ['globalFn, \"(linkID) linkID or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetGetExceptionError := ['globalFn, \"(exception) number\", 'Run];\n\t\tglobalFnHelpStrings.InetGetErrorString := ['globalFn, \"(error) string\", 'Run];\n\t\tglobalFnHelpStrings.InetBuildStatusFrame := ['globalFn, \"(linkID, infoStatus, infoError, infoText1, infoText2, infoText3) statusFrame\", 'Run];\n\t\tglobalFnHelpStrings.InetObjectToString := ['globalFn, \"(obj) string\", 'Run];\n\t\tglobalFnHelpStrings.RegInetLinkStatusChange := ['globalFn, \"(uniqueSymbol, clientFrame, clientSymbol) uniqueSymbol\", 'Run];\n\t\tglobalFnHelpStrings.UnRegInetLinkStatusChange := ['globalFn, \"(uniqueSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetIPAddressToString := ['globalFn, \"(address) string\", 'Run];\n\t\tglobalFnHelpStrings.InetIPStringToAddress := ['globalFn, \"(addressStr) address\", 'Run];\n\t\tglobalFnHelpStrings.InetIsSameIPAddress := ['globalFn, \"(address1, address2) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetIsSameIPAddressStr := ['globalFn, \"(addressStr1, addressStr2) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetIsValidIPAddress := ['globalFn, \"(address) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetIsValidIPAddressStr := ['globalFn, \"(addressStr) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetIsZeroIPAddress := ['globalFn, \"(address) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetGetIPAddress := ['globalFn, \"(whichAddress) address\", 'Run];\n\t\tglobalFnHelpStrings.InetGrabLinkVerbose := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetReleaseLinkVerbose := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\tend;",
+   "shared": true,
+   "chars": 5417
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Courier-1.1.1.zip",
+   "size": 86110,
+   "role": "archive",
+   "download": "added/internet/web-browsers/Courier1.1.1/Courier-1.1.1.zip",
+   "added": true
+  },
+  {
+   "file": "Courier-1.1.1.zip/Courier.sit",
+   "size": 61969,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Courier-1.1.1.zip/Courier.sit/Courier/Search Site Editor",
+   "size": 2539,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Courier-1.1.1.zip/Courier.sit/Courier/Base View",
+   "size": 26656,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Courier-1.1.1.zip/Courier.sit/Courier/Preferences View",
+   "size": 6501,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Courier-1.1.1.zip/Courier.sit/Courier/Courier",
+   "size": 7568,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Courier-1.1.1.zip/Courier.sit/Courier/.DS_Store",
+   "size": 6148,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Courier-1.1.1.zip/Courier.sit/Courier/Page Info View",
+   "size": 2390,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Courier-1.1.1.zip/Courier.sit/Courier/ZLib.unit",
+   "size": 877,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "Courier-1.1.1.zip/Courier.sit/Courier/GoTo URL View",
+   "size": 1281,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Courier-1.1.1.zip/Courier.sit/Courier/newtPageTitle",
+   "size": 170,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Courier-1.1.1.zip/Courier.sit/Courier/Seach Sites Layout",
+   "size": 2186,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Courier-1.1.1.zip/Courier.sit/Courier/Default Layout",
+   "size": 18234,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Courier-1.1.1.zip/Courier.sit/Courier/mDNS Button",
+   "size": 12488,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Courier-1.1.1.zip/Courier.sit/Courier/NIE Public API",
+   "size": 5420,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "Courier-1.1.1.zip/Courier.sit/Courier/Download View",
+   "size": 3343,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Courier-1.1.1.zip/Courier.sit/Courier/Courier.pkg",
+   "size": 60528,
+   "role": "package",
+   "download": "unpacked/97fd40f39365/Courier.pkg",
+   "added": true
+  },
+  {
+   "file": "Courier-1.1.1.zip/Courier.sit/Courier/Version",
+   "size": 29,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "Courier-1.1.1.zip/Courier.sit/Courier/Icons",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Courier-1.1.1.zip/Courier.sit/Courier/Overview Layout",
+   "size": 1975,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Courier-1.1.1.zip/Courier.sit/Courier/mDNS.unit",
+   "size": 6938,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "Courier-1.1.1.zip/Courier.sit/Courier/Definitions",
+   "size": 10461,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "Courier-1.1.1.zip/Courier.sit/Courier/Search View",
+   "size": 6011,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Courier-1.1.1.zip/Courier.sit/Courier/Install & Remove",
+   "size": 692,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "Courier-1.1.1.zip/Courier.pkg",
+   "size": 60528,
+   "role": "package",
+   "download": "unpacked/97fd40f39365/Courier.pkg",
+   "added": true
+  },
+  {
+   "file": "Courier.pkg",
+   "size": 60528,
+   "role": "package",
+   "download": "added/internet/web-browsers/Courier1.1.1/Courier.pkg",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

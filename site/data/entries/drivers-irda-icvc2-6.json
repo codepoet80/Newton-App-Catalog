@@ -1,0 +1,250 @@
+{
+ "id": "drivers-irda-icvc2-6",
+ "docs": [
+  {
+   "file": "ICVC-2.6.zip/ICVC.sit/ICVC/Definitions",
+   "kind": "text",
+   "text": "OpenResFile (home & \"Resources\");\nDefConst ('kUpdateIcon, GetPictAsBits (\"Update\", nil));\nDefConst ('kICVCIcon, GetPictAsBits (\"ICVC\", nil));\nDefConst ('kCalendarIcon, GetPictAsBits (\"Calendar Icon\", nil));\nCloseResFile ();\n\nconstant kCalSymbol := '|Cal:IC/VC:40hz|;\nconstant kAppClasses := '|Classes:IC/VC:40hz|;\nconstant kTransportSymbol := '|IC/VC:40hz|;\nconstant kTransportName := \"IC/VC\";\nconstant kDockTransportSymbol := '|DockTransport:40hz|;\nconstant kDockTransportName := \"Dock Transport\";\nconstant kChunkSize := 20480;\nconstant kReserveSize := 150000;\nconstant kICVCid := '|SID:IC/VC:40hz|;\n\nconstant kUseProgressViews := true;\n\nDefConst ('kInputSpec, {\n    async: true,\n    reqTimeout: 30000,\n\n    form: 'binary,\n\n    InputScript: func (ep, data, terminator, options) begin\n   \t\tlocal offset;\n\n   \t\toffset := fBytesRead;\n    \tfBytesRead := fBytesRead + Length (data);\n    \t:MDisplayStatus (\"Receiving Body\", \"Receiving \" & fItem.title);\n\n    \tBinaryMunger (fItem.data, offset, Length (data), data, 0, nil);\n\t\tClearVBOCache (fItem.data);\n\n    \tif fBytesRead = fContentLength then begin\n    \t\tfURLList[fURLListPosition - 1].entry.body := fItem;\n    \t\tEntryChangeXmit (fURLList[fURLListPosition - 1].entry, nil);\n    \t\tep:SetInputSpec (nil);\n\t\t\tAddDeferredSend (self, MDisconnect, nil);\n    \tend else begin\n    \t\tprint (kChunkSize && fContentLength && fBytesRead);\n    \t\tif kChunkSize > fContentLength - fBytesRead\n    \t\tthen SetLength (target.data, fContentLength - fBytesRead);\n    \tend;\n    end,\n});\n\nDefConst ('kHTTPLibProto, {\n\t_proto: UR ('|NHttpLib:40hz|, 'protoNHttpLib),\n\n\tMHeadersComplete: func () begin\n\t\tlocal item, vbo, type, i, name, r;\n\n\t\tr := true;\n\t\tif not fContentType and not fContentLength then begin\n\t\t\tGetRoot():Notify (kNotifyAlert, kAppName,\n\t\t\t\t\"The content type or content length is not known.\\n\" &\n\t\t\t\t\"Download cancelled.\");\n\t\t\tr := nil;\n\t\tend else begin\n\t\t\ti := GetDefaultStore ():TotalSize () - GetDefaultStore ():UsedSize ();\n\t\t\tif fContentLength > i - kReserveSize then begin\n\t\t\t\tGetRoot():Notify (kNotifyAlert, kAppName,\n\t\t\t\t\t\"Not enough storage space on \" & GetDefaultStore ().name &\n\t\t\t\t\t\"\\nDownload cancelled.\");\n\t\t\tr := nil;\n\t\t\tend else begin\n\t\t\t\tvbo := GetDefaultStore ():NewVBO ('binary, fContentLength);\n\t\t\t\tname := Clone (fRemoteFileName);\n\t\t\t\ttype := fApp:MFixContentType (fContentType, fRemoteFileName);\n\n\t\t\t\ti := StrLen (name) - 1;\n\t\t\t\twhile i > 0 and name[i] <> $/ do i := i - 1;\n\t\t\t\tif i + 1 < StrLen (name)\n\t\t\t\tthen name := SubStr (name, i + 1, nil);\n\t\t\t\telse name := \"index.html\";\n\n\t\t\t\tfItem := {\n\t\t\t\t\tclass: type,\n\t\t\t\t\tdata: vbo\n\t\t\t\t};\n\n\t\t\t\tfBodyInputSpecs[0].spec.target := {\n\t\t\t\t\tdata: MakeBinary (Min (fContentLength, kChunkSize), 'binary)\n\t\t\t\t};\n\t\t\tend\n\t\tend;\n\t\treturn r;\n\tend,\n\n\tMGetMultipleComplete: func () begin\n\t\tinherited:?MGetMultipleComplete ();\n\t\tAddDeferredSend (fApp, 'MFetchDone, nil);\n\tend,\n});\n\nDefConst ('kParser, {\n\tfData: nil,\n\tfPos: 0,\n\tfLength: 0,\n\tfLine: nil,\n\tfState: 'outsideItem,\n\tfItemstack: nil,\n\tfItem: nil,\n\tfCurrent: nil,\n\tfItemTypes: ['VEVENT, 'VCARD],\n\tfConverter: UnicodeCvt.UTF8ToUnicode,\n\tfIsUnicode: nil,\n\tfUnicodeLE: nil,\n\n\tMParse: func (data) begin\n\t\tlocal m;\n\n\t\tfData := data;\n\t\tfPos := 0;\n\t\tfItem := {};\n\t\tfItemStack := Array (1, nil);\n\n\t\tm := ExtractWord (fData, 0);\n\t\tif ClassOf (fData) = 'string or m = -2 or m = -257 then begin\n\t\t\tfIsUnicode := true;\n\t\t\tif not ClassOf (fData) = 'string then begin\n\t\t\t\tif m = -2 then call UnicodeCvt.UnicodeBEToUnicodeLE with (fData);\n\t\t\t\tSetLength (fData, Length (fData) + 2);\n\t\t\t\tSetClass (fData, 'string);\n\t\t\t\tfPos := 2;\n\t\t\tend;\n\t\t\tfLength := StrLen (fData);\n\t\tend else begin\n\t\t\tfLength := Length (fData);\n\t\tend;\n\n\t\twhile fPos < fLength do begin\n\t\t\tif fIsUnicode then :MGetLineUnicode () else :MGetLine ();\n\t\t\t:MSplitLine ();\n\t\t\t:MHandleLine ();\n\t\tend;\n\tend,\n\n\tMGetLine: func () begin\n\t\tlocal j, more;\n\n\t\tmore := nil;\n\t\tfLine := \"\";\n\t\trepeat\n\t\t\tj := 0;\n\t\t\twhile fPos + j < fLength and ExtractByte (fData, fPos + j) <> 10 do j := j + 1;\n\t\t\tif fPos + j < fLength then j := j + 1;\n\t\t\ts := TrimString (call fConverter with (fData, fPos, j - 2));\n\t\t\tfLine := fLine & s;\n\t\t\tfPos := fPos + j;\n\t\t\tif fPos < fLength and (ExtractByte (fData, fPos) = 9 or ExtractByte (fData, fPos) = 32)\n\t\t\tthen begin more := true; fLine := fLine & $ ; end\n\t\t\telse more := nil;\n\t\tuntil not (fPos < fLength) or not more;\n\tend,\n\n\tMGetLineUniCode: func () begin\n\t\tlocal j, more;\n\n\t\tmore := nil;\n\t\tfLine := \"\";\n\t\trepeat\n\t\t\tj := CharPos (fData, unicodeLF, fPos);\n\t\t\tif j then j := j + 1; else j := fLength;\n\t\t\ts := TrimString (SubStr (fData, fPos, j - fPos));\n\t\t\tfLine := fLine & s;\n\t\t\tfPos := j;\n\t\t\tif fPos < fLength and (fData[fPos] = $\\09 or fData[fPos] = $ )\n\t\t\tthen begin more := true; fLine := fLine & $ ; end\n\t\t\telse more := nil;\n\t\tuntil not (fPos < fLength) or not more;\n\tend,\n\n\tMSplitLine: func () begin\n\t\tif :MCheckLineValid () then begin\n\t\t\t:MGetName ();\n\t\t\t:MGetValue ();\n\t\tend;\n\tend,\n\n\tMGetName: func () begin\n\t\tlocal s, i, j, n, z, group;\n\n\t\ts := 0;\n\t\ti := StrPos (fLine, \":\", 0);\n\n\t\tj := StrPos (fLine, \".\", 0);\n\t\tif j and j < i then begin\n\t\t\tgroup := Intern (SubStr (fLine, 0, j));\n\t\t\ts := j + 1;\n\t\tend;\n\n\t\tj := StrPos (fLine, \";\", 0);\n\t\tif not j or j > i then n := SubStr (fLine, s, i - s);\n\t\telse n := SubStr (fLine, s, j - s);\n\t\tn := Intern (TrimString (n));\n\t\tfCurrent := {value: \"\"};\n\t\tif group then begin\n\t\t\tfCurrent.group := group;\n\t\t\tif not fItem.groups then fItem.groups := {};\n\t\t\tif not fItem.groups.(group) then fItem.groups.(group) := {};\n\t\t\tfItem.groups.(group).(n) := fCurrent;\n\t\tend;\n\n\t\tif not fItem.(n) then begin\n\t\t\tfItem.(n) := fCurrent;\n\t\tend else begin\n\t\t\tif not IsArray (fItem.(n)) then begin\n\t\t\t\tz := fItem.(n);\n\t\t\t\tfItem.(n) := Array (0, nil);\n\t\t\t\tAddArraySlot (fitem.(n), z);\n\t\t\tend;\n\t\t\tAddArraySlot (fItem.(n), fCurrent);\n\t\tend;\n\n\t\tif j and j < i then :MGetParameters (j + 1, i);\n\tend,\n\n\tMGetParameters: func (start, stop) begin\n\t\tlocal i, j, n, v, p;\n\n\t\twhile start < stop do begin\n\t\t\ti := start;\n\t\t\twhile i < stop and fLine[i] <> $; do begin\n\t\t\t\ti := i + 1;\n\t\t\tend;\n\n\t\t\tj := start;\n\t\t\twhile j < i and fLine[j] <> $= do begin\n\t\t\t\tj := j + 1;\n\t\t\tend;\n\n\t\t\tif j < i then begin\n\t\t\t\tn := Intern (SubStr (fLine, start, j - start));\n\t\t\t\tv := SubStr (fLine, j + 1, i - j);\n\t\t\tend else begin\n\t\t\t\tn := Intern (SubStr (fLine, start, i - start ));\n\t\t\t\tv := \"\";\n\t\t\tend;\n\n\t\t\tif not fCurrent.parameters then fCurrent.parameters := Array (0, nil);\n\t\t\tp := {};\n\t\t\tp.(n) := v;\n\t\t\tAddArraySlot (fCurrent.parameters, p);\n\n\t\t\tstart := i + 1;\n\t\tend\n\tend,\n\n\tMGetValue: func () begin\n\t\tlocal i;\n\n\t\ti := StrPos (fLine, \":\", 0);\n\t\tfCurrent.value := SubStr (fLine, i + 1, nil);\n\t\tStrReplace(fCurrent.value, \"\\\\n\", \"\\n\", nil);\n\t\tStrReplace(fCurrent.value, \"\\\\;\", \";\", nil);\n\t\tStrReplace(fCurrent.value, \"\\\\,\", \",\", nil);\n\t\tStrReplace(fCurrent.value, \"\\\\:\", \":\", nil);\n\t\tTrimString (fCurrent.value);\n\tend,\n\n\tMCheckLineValid: func () begin\n\t\tlocal r, v, t;\n\n\t\tr := nil;\n\t\tif BeginsWith (fLine, \"BEGIN:\") then begin\n\t\t\tAddArraySlot (fItemStack, Intern (SubStr (fLine, 6, nil)));\n\t\t\tif SetContains (fItemTypes, fItemStack[Length (fItemStack) - 1])\n\t\t\tthen fItem := {};\n\t\tend else if BeginsWith (fLine, \"END:\") then begin\n\t\t\tif SetContains (fItemTypes, fItemStack[Length (fItemStack) - 1])\n\t\t\tthen :MItemComplete ();\n\t\t\tArrayRemoveCount (fItemStack, Length (fItemStack) - 1, 1);\n\t\tend else\n\t\t\tif SetContains (fItemTypes, fItemStack[Length (fItemStack) - 1])\n\t\t\tthen r := true;\n\n\t\treturn r;\n\tend,\n\n\tMHandleLine: func () begin\n\tend,\n\n\tMItemComplete: func () begin\n\tend,\n});",
+   "chars": 7487
+  },
+  {
+   "file": "ICVC-2.6.zip/ICVC.sit/ICVC/iCalendar Format Definition",
+   "kind": "text",
+   "text": "constant kiCalendarFormatSymbol := '|iCalendarFormat:ICVC:40Hz|;\n\nDefConst ('kDayOfWeek, 0);\nDefConst ('kDateInMonth, 2);\nDefConst ('kDateInYear, 3);\nDefConst ('kPeriod, 4);\n\nDefConst ('kiCalendarFormat, {\n\t_proto: protoRoutingFormat,\n\tsymbol: kiCalendarFormatSymbol,\n\ttitle: \"iCalendar\",\n\tversionString: \"VERSION:2.0\",\n\tstoreAlias: nil,\n\tmyType: '|text.calendar|,\n\tdataTypes: [\n\t\t'text\n\t],\n\n\tSetupItem: func (item, targetInfoFrame) begin\n\t\tlocal body, b, target, cursor;\n\n\t\tbody := {class: myType, title: \"Calendar\", text: \"\"};\n\t\tif TargetIsCursor (targetInfoFrame.target)\n\t\tthen begin\n\t\t\tcursor := GetTargetCursor (targetInfoFrame.target, nil);\n\t\t\ttarget := cursor:Entry ();\n\t\t\twhile target do begin\n\t\t\t\tif target.class = 'todo then b := :SetupSingleTodo (target);\n\t\t\t\telse b := :SetupSingleItem (target);\n\t\t\t\tbody.text := body.text & b.text;\n\t\t\t\ttarget := cursor:Next ();\n\t\t\tend;\n\t\tend else begin\n\t\t\tif not targetInfoFrame.target.mtgStartDate\n\t\t\tthen begin\n\t\t\t\tbody := {class: myType, title: \"Calendar\", text: \"\"};\n\t\t\t\tbody.text := body.text & :CollectFromSoup (\"Calendar\");\n\t\t\t\tbody.text := body.text & :CollectFromSoup (\"Calendar Notes\");\n\t\t\t\tbody.text := body.text & :CollectFromSoup (\"Repeat Meetings\");\n\t\t\t\tbody.text := body.text & :CollectFromSoup (\"To Do List\");\n\t\t\tend;\n\t\t\telse body := :SetupSingleItem (targetInfoFrame.target);\n\t\tend;\n\n\t\titem.body := body;\n\t\titem.body.text :=\n\t\t\t\"BEGIN:VCALENDAR\" & unicodeCR & unicodeLF &\n\t\t\t\"PRODID:-//40Hz//NONSGML ICVC//EN\" & unicodeCR & unicodeLF &\n\t\t\tversionString & unicodeCR & unicodeLF &\n\t\t\titem.body.text &\n\t\t\t\"END:VCALENDAR\" & unicodeCR & unicodeLF;\n\n\t\treturn item;\n\tend,\n\n\tCollectFromSoup: func (soupName) begin\n\t\tlocal b, target, cursor, topic;\n\n\t\tcursor := GetUnionSoup (soupName):Query (nil);\n\t\ttarget := cursor:Entry ();\n\t\twhile target do begin\n\t\t\tif target.class = 'todo then b := b & :SetupSingleTodo (target).text;\n\t\t\telse if target.class = 'meeting then b := b & :SetupSingleItem (target).text;\n\t\t\ttarget := cursor:Next ();\n\t\tend;\n\t\treturn b;\n\tend,\n\n\tSetupSingleTodo: func (target) begin\n\t\tlocal body, topic, topics, t, d;\n\n\t\tbody := {class: myType};\n\n\t\tif target.entryAlias\n\t\tthen target := ResolveEntryAlias (target.entryAlias);\n\n\t\tif target.topic then begin\n\t\t\ttopics := [target.topic];\n\t\t\tbody.title := topic.mtgText;\n\t\tend else topics := target.topics;\n\n\t\tforeach topic in topics do begin\n\t\t\tt := t &\n\t\t\t\t\"BEGIN:VTODO\" & unicodeCR & unicodeLF &\n\t\t\t\t\"SUMMARY:\" & call UnicodeCvt.ToVCard with (topic.text) & unicodeCR & unicodeLF &\n\t\t\t\t\"PRIORITY:\" & (if topic.|priority:sas|\n\t\t\t\t\tthen (Floor (topic.|priority:sas| / 3 * 2 + 1.5))\n\t\t\t\t\telse topic.mtgPriority)\n\t\t\t\t\t& unicodeCR & unicodeLF;\n\n\t\t\td := Date (topic.date);\n\t\t\tt := t & \"DTSTART:\" &\n\t\t\t\td.year & :Align2Digits (d.month) & :Align2Digits (d.date) & \"T\" &\n\t\t\t\t:Align2Digits (d.hour) & :Align2Digits (d.minute) & :Align2Digits (d.second) & unicodeCR & unicodeLF;\n\n\t\t\tif topic.labels and IsSymbol (topic.labels) then t := t &\n\t\t\t\t\"CATEGORIES:\" & call UnicodeCvt.ToVCard with (GetFolderStr (topic.labels)) & unicodeCR & unicodeLF;\n\n\t\t\tt := t &\n\t\t\t\t\"END:VTODO\" & unicodeCR & unicodeLF;\n\t\tend;\n\n\t\tbody.text := t;\n\t\treturn body;\n\tend,\n\n\tSetupSingleItem: func (target) begin\n\t\tlocal body;\n\n\t\tbody := {class: myType};\n\n\t\tif target.entryAlias\n\t\tthen target := ResolveEntryAlias (target.entryAlias);\n\n\t\tif target.repeatTemplate then target := target.repeatTemplate;\n\n\t\tbody.text :=\n\t\t\t\"BEGIN:VEVENT\" & unicodeCR & unicodeLF &\n\t\t\t:AddSummary (target) &\n\t\t\t// :AddLocation (target) &\n\t\t\t// :AddAttendees (target) &\n\t\t\t(if not target.repeatType then :AddMeetingData (target)\n\t\t\telse :AddRepeatMeetingData (target)) &\n\t\t\t\"END:VEVENT\" & unicodeCR & unicodeLF;\n\n\t\tbody.title := target.mtgText;\n\n\t\treturn body;\n\tend,\n\n\tAddSummary: func (item) begin\n\t\treturn \"SUMMARY:\" &\n\t\t\tcall UnicodeCvt.ToVCard with (item.mtgText) &\n\t\t\tunicodeCR & unicodeLF;\n\tend,\n\n\tAddAttendees: func (item) begin\n\t\tlocal line;\n\n\t\tline := \"ATTENDEE:\" & unicodeCR & unicodeLF;\n\t\treturn line;\n\tend,\n\n\tAddLocation: func (item) begin\n\t\tlocal line;\n\n\t\tline := \"LOCATION:\" & unicodeCR & unicodeLF;\n\t\treturn line;\n\tend,\n\n\tAddMeetingData: func (frame) begin\n\t\tlocal line, d, e, v;\n\n\t\td := Date (frame.mtgStartDate);\n\t\te := Date (frame.mtgStartDate + frame.mtgDuration);\n\t\tif frame.mtgDuration > 0 then begin\n\t\tline := \"DTSTART:\" &\n\t\t\td.year & :Align2Digits (d.month) & :Align2Digits (d.date) & \"T\" &\n\t\t\t:Align2Digits (d.hour) & :Align2Digits (d.minute) & :Align2Digits (d.second) & unicodeCR & unicodeLF &\n\t\t\t\"DTEND:\" &\n\t\t\te.year & :Align2Digits (e.month) & :Align2Digits (e.date) & \"T\" &\n\t\t\t:Align2Digits (e.hour) & :Align2Digits (e.minute) & :Align2Digits (e.second) & unicodeCR & unicodeLF;\n\t\tend else begin\n\t\tline := \"DTSTART:\" & d.year & :Align2Digits (d.month) & :Align2Digits (d.date) & unicodeCR & unicodeLF &\n\t\t\t\"DTEND:\" & \te.year & :Align2Digits (e.month) & :Align2Digits (e.date) & unicodeCR & unicodeLF &\n\t\t\t\"TRANSP:TRANSPARENT\" & unicodeCR & unicodeLF;\n\t\tend;\n\t\treturn line;\n\tend,\n\n\tAddRepeatMeetingData: func (frame) begin\n\t\tlocal line, r, u, d, e, s;\n\n\t\tif frame.mtgStopDate <> kForever then begin\n\t\t\td := Date (frame.mtgStopDate);\n\t\t\tu :=\n\t\t\t\t\";UNTIL=\" &\n\t\t\t\td.year & :Align2Digits (d.month) & :Align2Digits (d.date) & \"T\" &\n\t\t\t\t:Align2Digits (d.hour) & :Align2Digits (d.minute) & :Align2Digits (d.second);\n\t\tend;\n\n\t\tr := \"RRULE:FREQ=\";\n\t\tif frame.repeatType = kDayOfWeek and BAnd (frame.mtgInfo, kEveryWeek) = kEveryWeek then begin\n\t\t\tr := r & \"WEEKLY;BYDAY=\"; s := \"\";\n\t\t\tif BAnd (frame.mtgInfo, kSunday) <> 0 then begin r := r & \"SU\"; s := \",\"; end;\n\t\t\tif BAnd (frame.mtgInfo, kMonday) <> 0 then begin r := r & s & \"MO\"; s := \",\"; end;\n\t\t\tif BAnd (frame.mtgInfo, kTuesday) <> 0 then begin r := r & s & \"TU\"; s := \",\"; end;\n\t\t\tif BAnd (frame.mtgInfo, kWednesday) <> 0 then begin r := r & s & \"WE\"; s := \",\"; end;\n\t\t\tif BAnd (frame.mtgInfo, kThursday) <> 0 then begin r := r & s & \"TH\"; s := \",\"; end;\n\t\t\tif BAnd (frame.mtgInfo, kFriday) <> 0 then begin r := r & s & \"FR\"; s := \",\"; end;\n\t\t\tif BAnd (frame.mtgInfo, kSaturday) <> 0 then r := r & s & \"SA\";\n\t\t\tr := r & u;\n\t\tend else if frame.repeatType = kDateInMonth then begin\n\t\t\tr := r & \"MONTHLY;BYMONTHDAY=\" & frame.mtgInfo & u;\n\t\tend else if frame.repeatType = kDateInYear then begin\n\t\t\tr := r & \"MONTHLY;INTERVAL=12;BYMONTHDAY=\" & BAnd (frame.mtgInfo, 0xFF) & u;\n\t\tend else if frame.repeatType = kPeriod then begin\n\t\t\tr := r & \"DAILY;INTERVAL=\" & BAnd (frame.mtgInfo, 0xFF) & u;\n\t\tend else begin\n\t\t\tGetRoot ():Notify (kNotifyAlert, \"IC/VC\", \"Recurrence not compatible with iCalendar\");\n\t\tend;\n\n\t\td := Date (frame.mtgStartDate);\n\t\tif frame.repeatType = kPeriod then begin\n\t\t\tv := Date ((frame.mtgInfo >> 8) * 1440);\n\t\t\td.date := v.date;\n\t\t\td.month := v.month;\n\t\tend;\n\n\t\te := Date (frame.mtgStartDate + frame.mtgDuration);\n\t\tline :=\n\t\t\t\"DTSTART:\" &\n\t\t\td.year & :Align2Digits (d.month) & :Align2Digits (d.date) & \"T\" &\n\t\t\t:Align2Digits (d.hour) & :Align2Digits (d.minute) & :Align2Digits (d.second) & unicodeCR & unicodeLF &\n\t\t\t\"DTEND:\" &\n\t\t\te.year & :Align2Digits (e.month) & :Align2Digits (e.date) & \"T\" &\n\t\t\t:Align2Digits (e.hour) & :Align2Digits (e.minute) & :Align2Digits (e.second) & unicodeCR & unicodeLF &\n\t\t\tr & unicodeCR & unicodeLF;\n\n\t\treturn line;\n\tend,\n\n\tAlign2Digits: func (number) begin\n\t\tif number < 10 then \"0\" & number else NumberStr (number)\n\tend\n});",
+   "chars": 7310
+  },
+  {
+   "file": "ICVC-2.6.zip/ICVC.sit/ICVC/Install & Remove",
+   "kind": "text",
+   "text": "/*\nDefConst ('kAboutMessage, \"vCard & iCal Import/Export\\n\\nVersion\"\n\t&& kVersion &\n\t\"\\n\\n© 2001-\" & Date (Time ()).year &&\"Eckhart Köppen.\" &&\n\t\"Source code available at http://40hz.org/ICVC/\");\n\nSetPartFrameSlot ('text, kAppName);\nSetPartFrameSlot ('TapAction, func () begin\n   GetRoot():Notify(kNotifyAlert, kAppName, kAboutMessage);\n   return nil;\nend);\n*/\n\nInstallScript := func (partFrame)\nbegin\n\tpartFrame.removeFrame := (partFrame.theForm):NewtInstallScript (partFrame.theForm);\n\n\tRegisterViewDef (kvCardFormat, '|text.directory|);\n\tRegisterViewDef (kvCardFormat, 'person);\n\tRegisterViewDef (kvCardFormat, 'company);\n\tRegisterViewDef (kvCardFormat, 'cardfileOverviewprint);\n\n\tRegisterViewDef (kiCalendarFormat, '|text.calendar|);\n\tRegisterViewDef (kiCalendarFormat, 'meeting);\n\tRegisterViewDef (kiCalendarFormat, 'calendarOverview);\n\tRegisterViewDef (kiCalendarFormat, '|Schedule:DateMan:SAS|);\n\n\tRegisterViewDef (kvCalendarFormat, '|text.x-vcalendar|);\n\tRegisterViewDef (kvCalendarFormat, 'meeting);\n\tRegisterViewDef (kvCalendarFormat, 'calendarOverview);\n\tRegisterViewDef (kvCalendarFormat, '|Schedule:DateMan:SAS|);\n\n\tRegisterViewDef (GetLayout (\"URL Slot Editor\"), 'person);\n\tRegisterViewDef (GetLayout (\"Title Slot Editor\"), 'person);\n\tRegisterViewDef (GetLayout (\"Department Slot Editor\"), 'person);\n\tRegisterViewDef (GetLayout (\"IM Slot Editor\"), 'person);\n\tRegisterViewDef (GetLayout (\"URL Slot Editor\"), 'company);\n\tRegisterViewDef (GetLayout (\"Department Slot Editor\"), 'company);\n\n\tRegisterViewDef (kOPMLFormat, 'list);\n\tRegisterViewDef (kOPMLFormat, 'checklist);\n\n\tRegAppClasses (kTransportSymbol, [\n\t\t'|text/directory|,\n\t\t'|text/calendar|,\n\t\t'|text/x-vcard|,\n\t\t'|text/x-vcalendar|,\n\t\t'|text/x-opml|,\n\t\t'|application/x-newton-compatible-pkg|,\n\t\t'|application/x-newton-package|]);\n\n\tRegTransport (kTransportSymbol, GetLayout(\"Put Away Transport\"));\n\tRegTransport (kDockTransportSymbol, GetLayout(\"Dock Transport\"));\nend;\n\nRemoveScript := func (partFrame)\nbegin\n\t(partFrame.removeFrame):NewtRemoveScript (removeFrame);\n\n\tUnregisterViewDef (kvCardFormatSymbol, 'cardfileOverviewprint);\n\tUnregisterViewDef (kvCardFormatSymbol, 'person);\n\tUnregisterViewDef (kvCardFormatSymbol, 'company);\n\tUnregisterViewDef (kvCardFormatSymbol, '|text.directory|);\n\n\tUnRegisterViewDef (kiCalendarFormatSymbol, '|text.calendar|);\n\tUnRegisterViewDef (kiCalendarFormatSymbol, 'meeting);\n\tUnRegisterViewDef (kiCalendarFormatSymbol, 'calendarOverview);\n\tUnRegisterViewDef (kiCalendarFormatSymbol, '|Schedule:DateMan:SAS|);\n\n\tUnRegisterViewDef (kvCalendarFormatSymbol, '|text.x-vcalendar|);\n\tUnRegisterViewDef (kvCalendarFormatSymbol, 'meeting);\n\tUnRegisterViewDef (kvCalendarFormatSymbol, 'calendarOverview);\n\tUnRegisterViewDef (kvCalendarFormatSymbol, '|Schedule:DateMan:SAS|);\n\n\tUnRegisterViewDef (kURLSlotEditorSymbol, 'person);\n\tUnRegisterViewDef (kTitleSlotEditorSymbol, 'person);\n\tUnRegisterViewDef (kDepartmentSlotEditorSymbol, 'person);\n\tUnRegisterViewDef (kIMSlotEditorSymbol, 'person);\n\tUnRegisterViewDef (kURLSlotEditorSymbol, 'company);\n\tUnRegisterViewDef (kDepartmentSlotEditorSymbol, 'company);\n\n\tUnRegisterViewDef (kOPMLFormatSymbol, 'list);\n\tUnRegisterViewDef (kOPMLFormatSymbol, 'checklist);\n\n\tUnRegTheseAppClasses (kTransportSymbol, [\n\t\t'|text/directory|,\n\t\t'|text/calendar|,\n\t\t'|text/x-vcard|,\n\t\t'|text/x-vcalendar|,\n\t\t'|text/x-opml|,\n\t\t'|application/x-newton-compatible-pkg|,\n\t\t'|application/x-newton-package|]);\n\n\tUnRegTransport (kTransportSymbol);\n\tUnRegTransport (kDockTransportSymbol);\nend;",
+   "chars": 3508
+  },
+  {
+   "file": "ICVC-2.6.zip/ICVC.sit/ICVC/NHttpLib Declaration",
+   "kind": "text",
+   "text": "DeclareUnit ('|NHttpLib:40Hz|, 3, 4,\n\t{\n\t\tprotoNHttpLib: 0,\n\t\tprotoNHttpLibTransport: 1\n\t}\n);",
+   "chars": 93
+  },
+  {
+   "file": "ICVC-2.6.zip/ICVC.sit/ICVC/ntox Declaration",
+   "kind": "text",
+   "text": "DeclareUnit('|NTox:40Hz|, 1, 8, {\n\tparse: 0,\n\tparseHTML: 1\n});",
+   "chars": 62
+  },
+  {
+   "file": "ICVC-2.6.zip/ICVC.sit/ICVC/OPML Format Definition",
+   "kind": "text",
+   "text": "constant kOPMLFormatSymbol := '|OPMLFormat:ICVC:40Hz|;\nconstant kOPMLMIMEType := \"text/x-opml\";\nconstant kOPMLSuffix := \"opml\";\n\nDefConst ('kOPMLFormat, {\n\t_proto: protoRoutingFormat,\n\tsymbol: kOPMLFormatSymbol,\n\ttitle: \"OPML\",\n\n\tdataTypes: [\n\t\t'text,\n\t],\n\n\tSetupItem: func (item, targetInfoFrame) begin\n\t\tlocal body, b, target, cursor, h;\n\n\t\tif TargetIsCursor (targetInfoFrame.target) then begin\n\t\t\tbody := {\n\t\t\t\tclass: '|text.x-opml|,\n\t\t\t\ttitle: \"Multiple Notes\",\n\t\t\t\ttext: \"\",\n\t\t\t};\n\t\t\tbody.(kTransportSymbol) := {\n\t\t\t\tmimeType: kOPMLMIMEType,\n\t\t\t\tsuffix: kOPMLSuffix,\n\t\t\t\tsendAsUTF: true,\n\t\t\t};\n\t\t\tcursor := GetTargetCursor (targetInfoFrame.target, nil);\n\t\t\ttarget := cursor:Entry ();\n\t\t\twhile target do begin\n\t\t\t\tb := :SetupSingleItem (target);\n\t\t\t\tbody.text := body.text & b.text;\n\t\t\t\ttarget := cursor:Next ();\n\t\t\tend;\n\t\tend else begin\n\t\t\tbody := :SetupSingleItem (targetInfoFrame.target);\n\t\tend;\n\n\t\titem.body := body;\n\n\t\treturn item;\n\tend,\n\n\tSetupSingleItem: func (target) begin\n\t\tlocal text, i, j, d, t;\n\n\t\ttext := \"<?xml version=\\\"1.0\\\"?><opml version=\\\"1.0\\\"><head><title>\" &\n\t\t\t(if target.title then target.title else \"Untitled\") &\n\t\t\t\"</title></head><body>\";\n\t\tfor i := 0 to Length (target.topics) - 1 do begin\n\t\t\tt := Clone (target.topics[i].text);\n\t\t\tStrReplace (t, \"&\", \"&amp;\", nil);\n\t\t\tStrReplace (t, \"\\\"\", \"&quot;\", nil);\n\t\t\tStrReplace (t, \">\", \"&gt;\", nil);\n\t\t\tStrReplace (t, \"<\", \"&lt;\", nil);\n\t\t\ttext := text & \"<outline text=\\\"\" & t & \"\\\"\" &\n\t\t\t\t(if target.topics[i].mtgDone then \" _status=\\\"checked\\\"\") &\n\t\t\t\t\">\\n\";\n\t\t\tif i = Length (target.topics) - 1 then d := target.topics[i].level;\n\t\t\telse d := target.topics[i].level - target.topics[i + 1].level + 1;\n\t\t\tfor j := 1 to d do text := text & \"</outline>\";\n\t\tend;\n\t\ttext := text & \"</body></opml>\";\n\n\t\treturn {\n\t\t\ttitle: if target.title then target.title else \"Untitled\",\n\t\t\tclass: '|text.x-opml|,\n\t\t\ttext: text,\n\t\t\tkTransportSymbol: {\n\t\t\t\tmimeType: kOPMLMIMEType,\n\t\t\t\tsuffix: kOPMLSuffix,\n\t\t\t\tsendAsUTF: true,\n\t\t\t}\n\t\t}\n\tend,\n});",
+   "chars": 2003
+  },
+  {
+   "file": "ICVC-2.6.zip/ICVC.sit/ICVC/vCalendar Format Definition",
+   "kind": "text",
+   "text": "constant kvCalendarFormatSymbol := '|vCalendarFormat:ICVC:40Hz|;\n\nDefConst ('kvCalendarFormat, {\n\t_proto: kiCalendarFormat,\n\tsymbol: kvCalendarFormatSymbol,\n\ttitle: \"vCalendar\",\n\tversionString: \"VERSION:1.0\",\n\tstoreAlias: nil,\n\tmyType: '|text.x-vcalendar|,\n\tdataTypes: [\n\t\t'text\n\t],\n\n\tAddRepeatMeetingData: func (frame) begin\n\t\tlocal line, r, u, d, e, s;\n\n\t\tif frame.mtgStopDate <> kForever then begin\n\t\t\td := Date (frame.mtgStopDate);\n\t\t\tu :=\n\t\t\t\t\" \" &\n\t\t\t\td.year & :Align2Digits (d.month) & :Align2Digits (d.date) & \"T\" &\n\t\t\t\t:Align2Digits (d.hour) & :Align2Digits (d.minute) & :Align2Digits (d.second);\n\t\tend;\n\n\t\tr := \"RRULE:\";\n\t\tif frame.repeatType = kDayOfWeek and BAnd (frame.mtgInfo, kEveryWeek) = kEveryWeek then begin\n\t\t\tr := r & \"W1\";\n\t\t\tif BAnd (frame.mtgInfo, kSunday) <> 0 then r := r & \" SU\";\n\t\t\tif BAnd (frame.mtgInfo, kMonday) <> 0 then r := r & \" MO\";\n\t\t\tif BAnd (frame.mtgInfo, kTuesday) <> 0 then r := r & \" TU\";\n\t\t\tif BAnd (frame.mtgInfo, kWednesday) <> 0 then r := r & \" WE\";\n\t\t\tif BAnd (frame.mtgInfo, kThursday) <> 0 then r := r & \" TH\";\n\t\t\tif BAnd (frame.mtgInfo, kFriday) <> 0 then r := r & \" FR\";\n\t\t\tif BAnd (frame.mtgInfo, kSaturday) <> 0 then r := r & \" SA\";\n\t\t\tr := r & u;\n\t\tend else if frame.repeatType = kDateInMonth then begin\n\t\t\tr := r & \"MD1 \" & frame.mtgInfo & u;\n\t\tend else if frame.repeatType = kDateInYear then begin\n\t\t\tr := r & \"YM1 \" & frame.mtgInfo >> 8 & u;\n\t\tend else if frame.repeatType = kPeriod then begin\n\t\t\tr := r & \"D\" & BAnd (frame.mtgInfo, 0xFF) & u;\n\t\tend else begin\n\t\t\tGetRoot ():Notify (kNotifyAlert, \"IC/VC\", \"Recurrence not compatible with iCalendar\");\n\t\tend;\n\n\t\td := Date (frame.mtgStartDate);\n\t\tif frame.repeatType = kPeriod then begin\n\t\t\tv := Date ((frame.mtgInfo >> 8) * 1440);\n\t\t\td.date := v.date;\n\t\t\td.month := v.month;\n\t\tend;\n\n\t\te := Date (frame.mtgStartDate + frame.mtgDuration);\n\t\tline :=\n\t\t\t\"DTSTART:\" &\n\t\t\td.year & :Align2Digits (d.month) & :Align2Digits (d.date) & \"T\" &\n\t\t\t:Align2Digits (d.hour) & :Align2Digits (d.minute) & :Align2Digits (d.second) & unicodeCR & unicodeLF &\n\t\t\t\"DTEND:\" &\n\t\t\te.year & :Align2Digits (e.month) & :Align2Digits (e.date) & \"T\" &\n\t\t\t:Align2Digits (e.hour) & :Align2Digits (e.minute) & :Align2Digits (e.second) & unicodeCR & unicodeLF &\n\t\t\tr & unicodeCR & unicodeLF;\n\n\t\treturn line;\n\tend,\n});",
+   "chars": 2289
+  },
+  {
+   "file": "ICVC-2.6.zip/ICVC.sit/ICVC/vCard Format Definition",
+   "kind": "text",
+   "text": "constant kvCardFormatSymbol := '|vCardFormat:ICVC:40Hz|;\nconstant kURLSlotEditorSymbol := '|URL:ICVC:40Hz|;\nconstant kDepartmentSlotEditorSymbol := '|Department:ICVC:40Hz|;\nconstant kTitleSlotEditorSymbol := '|Title:ICVC:40Hz|;\nconstant kIMSlotEditorSymbol := '|IM:ICVC:40Hz|;\nDefConst ('kIMProviders, [\"AIM\", \"Jabber\", \"MSN\", \"ICQ\", \"Yahoo\"]);\nDefConst ('kIMProviderSymbols, {\n\t|X-AIM|: \"AIM\",\n\t|X-JABBER|: \"Jabber\",\n\t|X-MSN|: \"MSN\",\n\t|X-ICQ|:\"ICQ\",\n\t|X-YAHOO|: \"Yahoo\"\n});\n\nDefConst ('kvCardFormat, {\n\t_proto: protoRoutingFormat,\n\tsymbol: kvCardFormatSymbol,\n\ttitle: \"vCard\",\n\tcurrentItem: 0,\n\n\tdataTypes: [\n\t\t'text,\n\t],\n\n\tSetupItem: func (item, targetInfoFrame) begin\n\t\tlocal body, b, target, cursor;\n\n\t\tif TargetIsCursor (targetInfoFrame.target) then begin\n\t\t\tbody := {class: '|text.directory|, title: \"Multiple Cards.vcf\", text: \"\"};\n\t\t\tcursor := GetTargetCursor (targetInfoFrame.target, nil);\n\t\t\ttarget := cursor:Entry ();\n\t\t\twhile target do begin\n\t\t\t\tb := :SetupSingleItem (target);\n\t\t\t\tbody.text := body.text & b.text;\n\t\t\t\ttarget := cursor:Next ();\n\t\t\tend;\n\t\tend else begin\n\t\t\tbody := :SetupSingleItem (targetInfoFrame.target);\n\t\tend;\n\n\t\titem.body := body;\n\n\t\treturn item;\n\tend,\n\n\tSetupSingleItem: func (target) begin\n\t\tlocal body;\n\n\t\tbody := :SetupData (target);\n\t\tif target.class = 'company then :SetupCompany (target, body);\n\t\telse if target.class = 'person then :SetupPerson (target, body);\n\t\tbody.text := body.text & \"END:VCARD\" & unicodeCR & unicodeLF;\n\n\t\treturn body;\n\tend,\n\n\tSetupData: func (t)\n\tbegin\n\t\tlocal body, d, g, n, s;\n\n\t\tbody := {class: '|text.directory|};\n\n\t\td := \"BEGIN:VCARD\" & unicodeCR & unicodeLF &\n\t\t\t\"VERSION:3.0\" & unicodeCR & unicodeLF &\n\t\t\t:AddAddress (t, \"pref\");\n\n\t\tif t.addresses then foreach address in t.addresses do d := d & :AddAddress (address, nil);\n\t\tif t.phones then foreach phone in t.phones do d := d & :AddPhone (phone);\n\t\tif t.emailAddrs then foreach email in t.emailAddrs do d := d & :AddEmail (email.email);\n\t\tif t.email then d := d & :AddEmail (t.email);\n\t\tif t.notes then d := d & :AddNotes (t.notes);\n\t\tif t.(kURLSlotEditorSymbol)\tthen d := d & \"URL:\" & t.(kURLSlotEditorSymbol) & unicodeCR & unicodeLF;\n\t\tif t.company or t.(kDepartmentSlotEditorSymbol) then begin\n\t\t\td := d & \"ORG;CHARSET=UTF-8:\";\n\t\t\tif t.company then d := d & call UnicodeCvt.ToVCard with (t.company);\n\t\t\tif t.(kDepartmentSlotEditorSymbol) then d := d & $; & call UnicodeCvt.ToVCard with (t.(kDepartmentSlotEditorSymbol));\n\t\t\td := d & unicodeCR & unicodeLF;\n\t\tend;\n\t\tif t.names then foreach n in t.names do begin\n\t\t\ts := nil;\n\t\t\tg := \"item\" & Random (0, 100);\n\t\t\td := d & g & ParamStr (\"^0^?1^1 ||^?2^2 ||^?3^3||\", [\".X-ABRELATEDNAMES;CHARSET=UTF-8:\", n.honorific, n.first, n.last]) & unicodeCR & unicodeLF;\n\t\t\tif n.title then d := d & g & \".X-ABLabel;CHARSET=UTF-8:_$!<\" & n.title & \">!$_\" & unicodeCR & unicodeLF;\n\t\tend;\n\t\tif t.(kIMSlotEditorSymbol) then foreach n in t.(kIMSlotEditorSymbol) do begin\n\t\t\td := d & \"X-\" & Upcase (Clone (n.provider)) & $: & n.account & unicodeCR & unicodeLF;\n\t\tend;\n\n\t\tbody.text := d;\n\n\t\treturn body;\n\tend,\n\n\tSetupPerson: func (t, body)\n\tbegin\n\t\tbody.title := t.name.first && t.name.last;\n\t\tbody.text := body.text &\n\t\t\t\"N;CHARSET=UTF-8:\" &\n\t\t\tcall UnicodeCvt.ToVCard with (t.name.last) & $; &\n\t\t\tcall UnicodeCvt.ToVCard with (t.name.first) & unicodeCR & unicodeLF &\n\t\t\t\"FN;CHARSET=UTF-8:\" &\n\t\t\tcall UnicodeCvt.ToVCard with (t.name.first) &&\n\t\t\tcall UnicodeCvt.ToVCard with (t.name.last) & unicodeCR & unicodeLF;\n\n\t\tif t.bday then body.text := body.text & :AddBDay (t.bday);\n\t\tif t.(kTitleSlotEditorSymbol)\n\t\tthen body.text := body.text & \"TITLE;CHARSET=UTF-8:\" &\n\t\t\tcall UnicodeCvt.ToVCard with (t.(kTitleSlotEditorSymbol)) & unicodeCR & unicodeLF;\n\tend,\n\n\tSetupCompany: func (t, body)\n\tbegin\n\t\tbody.title := t.company;\n\t\tbody.text := body.text &\n\t\t\t\"FN;CHARSET=UTF-8:\" &\n\t\t\tcall UnicodeCvt.ToVCard with (t.company) & unicodeCR & unicodeLF;\n\tend,\n\n\tAddAddress: func (frame, type)\n\tbegin\n\t\tlocal line, s;\n\n\t\tline := \"item\" & currentItem & \".X-ABLabel:home\" & unicodeCR & unicodeLF & \"item\" & currentItem;\n\t\tcurrentItem := currentItem + 1;\n\t\tif type then line := line & \".ADR;CHARSET=UTF-8;TYPE=\" & type;\n\t\telse line := line & \".ADR;CHARSET=UTF-8\";\n\n\t\tline := line & \":;;\" & call UnicodeCvt.ToVCard with (frame.address);\n\t\tif frame.address and StrLen (frame.address) > 0 then s := $,;\n\t\tif frame.address2 and StrLen (frame.address2) > 0 then line := line & s & call UnicodeCvt.ToVCard with (frame.address2);\n\n\t\tline := line & \";\" &\n\t\t\tcall UnicodeCvt.ToVCard with (frame.city) & \";\" &\n\t\t\tcall UnicodeCvt.ToVCard with (frame.region) & \";\" &\n\t\t\tcall UnicodeCvt.ToVCard with (frame.postal_code) & \";\" &\n\t\t\tcall UnicodeCvt.ToVCard with (frame.country) & \";\" & unicodeCR & unicodeLF;\n\n\t\tif not EndsWith (line, \":;;;;;;;\" & unicodeCR & unicodeLF)\n\t\tthen return line;\n\t\telse return nil;\n\tend,\n\n\tAddEmail: func (frame)\n\tbegin\n\t\tlocal line;\n\n\t\tline := \"item\" & currentItem & \".EMAIL:\" &\n\t\t\tcall UnicodeCvt.ToVCard with (frame) &\n\t\t\tunicodeCR & unicodeLF;\n\t\tcurrentItem := currentItem + 1;\n\t\treturn line;\n\tend,\n\n\tAddBDay: func (time)\n\tbegin\n\t\tlocal line, date;\n\n\t\tdate := Date (time);\n\t\tline := \"BDAY:\" &\n\t\t\tdate.year & \"-\" &\n\t\t\t(if date.month < 10 then $0 else nil) & date.month & \"-\" &\n\t\t\t(if date.date < 10 then $0 else nil) & date.date & unicodeCR & unicodeLF;\n\t\treturn line;\n\tend,\n\n\tAddPhone: func (phone)\n\tbegin\n\t\tlocal line, type;\n\n\t\ttype := ClassOf (phone);\n\t\tif type = 'phone then type := \"voice\"\n\t\telse if type = 'workPhone then type := \"work\"\n\t\telse if type = 'homePhone then type := \"home\"\n\t\telse if type = 'faxPhone or type = 'homeFaxPhone then type := \"fax\"\n\t\telse if type = 'carPhone then type := \"car\"\n\t\telse if type = 'mobilePhone then type := \"cell\"\n\t\telse type := \"voice\";\n\n\t\tline := \"item\" & currentItem & \".TEL;TYPE=\" & type & \":\" &\n\t\t\tcall UnicodeCvt.ToVCard with (phone) &\n\t\t\tunicodeCR & unicodeLF;\n\t\tcurrentItem := currentItem + 1;\n\t\treturn line;\n\tend,\n\n\tAddNotes: func (notes)\n\tbegin\n\t\tlocal note, nl;\n\n\t\tline := \"NOTE;CHARSET=UTF-8:\";\n\t\tnl := nil;\n\t\tforeach note in notes do begin\n\t\t\tline := line & nl;\n\t\t\tline := line & call UnicodeCvt.ToVCard with (note.text);\n\t\t\tnl := \"\\\\n\";\n\t\tend;\n\t\treturn line & unicodeCR & unicodeLF;\n\tend,\n});",
+   "chars": 6207
+  },
+  {
+   "file": "ICVC-2.6.zip/ICVC.sit/ICVC/Version",
+   "kind": "text",
+   "text": "constant kVersion := \"2.6\"",
+   "chars": 26
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "ICVC-2.6.zip",
+   "size": 105881,
+   "role": "archive",
+   "download": "added/drivers/irda/ICVC2.6/ICVC-2.6.zip",
+   "added": true
+  },
+  {
+   "file": "ICVC-2.6.zip/ICVC.pkg",
+   "size": 84176,
+   "role": "package",
+   "download": "unpacked/be6de6990587/ICVC.pkg",
+   "added": true
+  },
+  {
+   "file": "ICVC-2.6.zip/ICVC.sit",
+   "size": 71305,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "ICVC-2.6.zip/ICVC.sit/ICVC/vCalendar Format Definition",
+   "size": 2299,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "ICVC-2.6.zip/ICVC.sit/ICVC/.DS_Store",
+   "size": 6148,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "ICVC-2.6.zip/ICVC.sit/ICVC/URL Slot Editor",
+   "size": 1253,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "ICVC-2.6.zip/ICVC.sit/ICVC/Resources",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "ICVC-2.6.zip/ICVC.sit/ICVC/OPML Format Definition",
+   "size": 2014,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "ICVC-2.6.zip/ICVC.sit/ICVC/Default Layout",
+   "size": 3182,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "ICVC-2.6.zip/ICVC.sit/ICVC/ICVC.pkg",
+   "size": 84176,
+   "role": "package",
+   "download": "unpacked/be6de6990587/ICVC.pkg",
+   "added": true
+  },
+  {
+   "file": "ICVC-2.6.zip/ICVC.sit/ICVC/ntox Declaration",
+   "size": 63,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "ICVC-2.6.zip/ICVC.sit/ICVC/Put Away Transport",
+   "size": 59115,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "ICVC-2.6.zip/ICVC.sit/ICVC/Put Away Prefs",
+   "size": 13526,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "ICVC-2.6.zip/ICVC.sit/ICVC/iCalendar Format Definition",
+   "size": 7373,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "ICVC-2.6.zip/ICVC.sit/ICVC/ICVC",
+   "size": 9390,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "ICVC-2.6.zip/ICVC.sit/ICVC/Main View",
+   "size": 9792,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "ICVC-2.6.zip/ICVC.sit/ICVC/Version",
+   "size": 26,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "ICVC-2.6.zip/ICVC.sit/ICVC/Dock Transport",
+   "size": 1956,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "ICVC-2.6.zip/ICVC.sit/ICVC/vCard Format Definition",
+   "size": 6249,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "ICVC-2.6.zip/ICVC.sit/ICVC/Dock Transport Route Slip",
+   "size": 185,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "ICVC-2.6.zip/ICVC.sit/ICVC/IM Slot Editor",
+   "size": 1985,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "ICVC-2.6.zip/ICVC.sit/ICVC/Overview Layout",
+   "size": 2285,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "ICVC-2.6.zip/ICVC.sit/ICVC/About Box",
+   "size": 881,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "ICVC-2.6.zip/ICVC.sit/ICVC/Definitions",
+   "size": 7556,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "ICVC-2.6.zip/ICVC.sit/ICVC/Title Slot Editor",
+   "size": 1313,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "ICVC-2.6.zip/ICVC.sit/ICVC/Install & Remove",
+   "size": 3517,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "ICVC-2.6.zip/ICVC.sit/ICVC/NHttpLib Declaration",
+   "size": 94,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "ICVC-2.6.zip/ICVC.sit/ICVC/Department Slot Editor",
+   "size": 1351,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "ICVC.pkg",
+   "size": 84176,
+   "role": "package",
+   "download": "added/drivers/irda/ICVC2.6/ICVC.pkg",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

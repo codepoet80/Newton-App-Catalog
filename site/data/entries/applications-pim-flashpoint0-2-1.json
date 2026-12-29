@@ -1,0 +1,178 @@
+{
+ "id": "applications-pim-flashpoint0-2-1",
+ "docs": [
+  {
+   "file": "Flashpoint-0.2.1.zip/Flashpoint.sit/Flashpoint/Definitions",
+   "kind": "text",
+   "text": "OpenResFile (home & \"Resources\");\nDefConst ('kActionIcon, GetPictAsBits (\"Action\", nil));\nDefConst ('kMoveIcon, GetPictAsBits (\"Move\", nil));\nDefConst ('kWaitingIcon, GetPictAsBits (\"Waiting\", nil));\nDefConst ('kSmallIcon, GetPictAsBits (\"Tapbar Icon\", nil));\nDefConst ('kLeafIcon, GetPictAsBits (\"Leaf\", nil));\nDefConst ('kToNotesIcon, GetPictAsBits (\"To Notes\", nil));\nDefConst ('kTabLeft, GetPictAsBits (\"Tab Left\", nil));\nDefConst ('kTabLeftSelected, GetPictAsBits (\"Tab Selected Left\", nil));\nDefConst ('kTabRight, GetPictAsBits (\"Tab Right\", nil));\nDefConst ('kTabRightSelected, GetPictAsBits (\"Tab Selected Right\", nil));\nCloseResFile ();\n\nconstant kFlashpointProject := '|Project:Flashpoint:40Hz|;\nconstant kFlashpointActionList := '|Actions:Flashpoint:40Hz|;\nconstant kFlashpointProjectList := '|Projects:Flashpoint:40Hz|;\nconstant kPriorityMax := 1000000;\n\nDefConst ('kFixedStringToDate, func (string) begin\n\tlocal day, month, year, tok, r, f;\n\n\tr := StringToDate (string);\n\tif not r and string and StrLen (string) > 0 then begin\n\t\ttok := StrTokenize (string, \" -/.\");\n\t\tday := call tok with ();\n\t\tmonth := call tok with ();\n\t\tyear := call tok with ();\n\t\tif day and year and month then begin\n\t\t\tf := {\n\t\t\t\tdate: Floor (StringToNumber (day)),\n\t\t\t\tmonth: Floor (StringToNumber (month)),\n\t\t\t\tyear: Floor (StringToNumber (year)),\n\t\t\t\thour: 0,\n\t\t\t\tminute: 0,\n\t\t\t\tsecond: 0};\n\t\t\tif f.year < 2000 then f.year := f.year + 2000;\n\t\t\tr := TotalMinutes (f);\n\t\t\tif r = 0 then r := nil;\n\t\tend;\n\tend;\n\treturn r;\nend);\n\nDefConst ('kDelFromSubPrjList, func (button) begin\n\tlocal sub, base;\n\n\tif button then begin\n\t\tbase := GetRoot ().(kAppSymbol);\n\t\tforeach sub in base.vMainViewContainer.vProjectView.vSubViewContainer.vSubProjectView.vOverview.cursor.fItems do begin\n\t\t\tif sub.selected then begin\n\t\t\t\tbase:MDeleteSubproject (base.fProjectSoupIdCursor:GoToKey (sub.id));\n\t\t\tend\n\t\tend;\n\t\tbase:MRefreshView ();\n\tend\nend);\n\nDefConst ('kDelFromPrjView, func (button) begin\n\tlocal parent, base;\n\n\tif button then begin\n\t\tbase := GetRoot ().(kAppSymbol);\n\t\tparent := base.target.parentProject;\n\t\tbase:MDeleteSubProject (base.target);\n\t\tbase.fCurrentProject := base.fProjectSoupIdCursor:GoToKey (parent);\n\t\tbase:MRetarget ();\n\t\tAddDeferredSend (base, 'MRefreshView, nil);\n\tend\nend);\n\nDefConst ('kBaseRouteScripts, [\n]);\n\nDefConst ('kProjectViewRouteScripts, [\n\t{\n\t\ttag: 'projectView,\n\t\ticon: kMoveIcon,\n\t\ttitle: \"Move\",\n\t\tRouteScript: func (target, targetView)\n\t\t\tif target.id <> 0\n\t\t\tthen targetView:MShowMoveProjectPicker (target);\n\t\t\telse targetView:Notify (kNotifyAlert, \"Error\", \"Cannot move toplevel project\")\n\t},\n\t{\n\t\ttag: 'projectView,\n\t\ticon: @291,\n\t\ttitle: \"Delete\",\n\t\tRouteScript: func (target, targetView) AsyncConfirm (\"Delete project\" && target.title && \"and all subprojects? (Can't undo)\", 'okCancel, kDelFromPrjView);\n\t},\n]);\n\nDefConst ('kNextActionRouting, [\n\t{\n\t\ttag: 'nextActionView,\n\t\ticon: @763,\n\t\ttitle: \"Done\",\n\t\tRouteScript: func (target, targetView) begin\n\t\t\ttargetView.vMainViewContainer.vProjectView.vSubViewContainer.vNextActionView:MClearAction();\n\t\tend,\n\t},\n/*\t{\n\t\ttag: 'nextActionView,\n\t\ticon: kToNotesIcon,\n\t\ttitle: \"To Notes\",\n\t\tRouteScript: func (target, targetView) nil\n\t} */\n]);\n\nDefConst ('kProjectListViewRouteScripts, [\n/*\t{\n\t\ttag: 'projectView,\n\t\ticon: @291,\n\t\ttitle: \"Delete\",\n\t\tRouteScript: func (target, targetView) nil\n\t} */\n]);\n\nDefConst ('kNextActionListRouting, [\n/*\t{\n\t\ttag: 'projectView,\n\t\ticon: @291,\n\t\ttitle: \"Delete\",\n\t\tRouteScript: func (target, targetView) nil\n\t} */\n]);\n\nDefConst ('kNextActionListRoutingNoSelection, [\n/*\t{\n\t\ttag: 'projectView,\n\t\ticon: @291,\n\t\ttitle: \"Delete\",\n\t\tRouteScript: func (target, targetView) nil\n\t} */\n]);\n\nDefConst ('kSubProjectRouting, [\n\t{\n\t\ttag: 'subProjectView,\n\t\ticon: @292,\n\t\ttitle: \"Add Subproject\",\n\t\tRouteScript: func (target, targetView) targetView:?MAddSubproject (target);\n\t},\n\t{\n\t\ttag: 'subProjectView,\n\t\ticon: @291,\n\t\ttitle: \"Delete Subproject\",\n\t\tRouteScript: func (target, targetView) AsyncConfirm (\"Delete project and all subprojects? (Can't undo)\", 'okCancel, kDelFromSubPrjList);\n\t},\n]);\n\nDefConst ('kSubProjectRoutingNoSelection, [\n\t{\n\t\ttag: 'subProjectView,\n\t\ticon: @292,\n\t\ttitle: \"Add Subproject\",\n\t\tRouteScript: func (target, targetView) targetView:?MAddSubproject (target);\n\t},\n]);\n\nDefConst ('kGeneralCursor, {\n\tfItems: [],\n\tfIndex: 0,\n\tfTop: 0,\n\tfNumSelected: 0,\n\n\tEntry: func () begin\n\t\tif fTop + fIndex < Length (fItems) then return fItems[fTop + fIndex];\n\tend,\n\n\tNext: func () begin\n\t\tif fTop + fIndex < Length (fItems) - 1 then begin\n\t\t\tfIndex := fIndex + 1;\n\t\t\tfItems[fTop + fIndex];\n\t\tend\n\tend,\n\n\tMove: func (delta) begin\n\t\tfIndex := Min (Max (fTop + fIndex + delta, 0), Length (fItems) - fTop - 1);\n//\t\tfIndex := Min (Max (fTop + fIndex + delta, 0), Length (fItems) - 1);\n\t\treturn fItems[fTop + fIndex];\n\tend,\n\n\tGoToKey: func (index) begin\n\t\tfIndex := index;\n\t\treturn fItems[fTop + fIndex];\n\tend,\n\n\tClone:func() begin\n\t\tlocal c := Clone (self);\n\t\tc.fIndex := 0;\n\t\treturn c;\n\tend,\n\n\tToggleSelected: func () begin\n\t\tlocal item;\n\n\t\titem := fItems[fTop + fIndex];\n\t\titem.selected := not item.selected;\n\t\tfNumSelected := fNumSelected + if item.selected then 1 else -1;\n\tend,\n});\n\nDefConst ('kProjectSoupDefinition, {\n\tname: \"Flashpoint Projects:40Hz\",\n\tuserName: \"Flashpoint Projects\",\n\townerApp: kAppSymbol,\n\townerAppName: kAppName,\n\tuserDescr: \"Flashpoint Projects\",\n\tindexes: [\n\t\t{structure: 'slot, path: 'title, type: 'string},\n\t\t{structure: 'slot, path: 'priority, type: 'int},\n\t\t{structure: 'slot, path: 'id, type: 'int},\n\t\t{structure: 'slot, path: 'parentProject, type: 'int},\n\t\t{structure: 'slot, path: '[pathExpr: nextAction, type], type: 'symbol},\n\t]\n});\n\nDefConst ('kProjectTemplate, {\n\ttitle: \"\",\n\tid: 0,\n\tpriority: 50,\n\tnextAction: nil,\n\tparentProject: nil,\n\tnotes: nil,\n\tcurrentView: 'vSubProjectView,\n\tsubProjects: [],\n\tclass: kFlashpointProject\n});\n\nDefConst ('kNextActionTemplate, {\n\ttitle: \"\",\n\ttype: 'nextAction,\n\tdue: nil,\n\tplaces: nil,\n});\n\nDefConst ('kPrefsTemplate, {\n\tlastProject: nil,\n\tcurrentView: 'vProjectView,\n});\n\nDefConst ('kActionListRoutingFormat, {\n\t_proto: protoFrameFormat,\n\tsymbol: kFlashpointActionList,\n\ttitle: \"Action List\",\n\tSetupItem: func (item, targetFrame) begin\n\t\tlocal a, t, n;\n\n\t\tt := \"\";\n\t\tn := targetFrame.target.data.fNumSelected;\n\t\tforeach a in targetFrame.target.data.fItems do begin\n\t\t\tif n = 0 or a.selected then\tt := t & a.title & unicodeCR && $  & a.project & unicodeCR & unicodeCR\n\t\tend;\n\t\titem.body := t;\n\t\treturn item;\n\tend,\n\tTextScript: func (item, target) begin\n\t\treturn item.body;\n\tend\n});\n\nSetPartFrameSlot ('button, {\n\t_proto: protoPictureButton,\n\tbuttonClickScript: func() begin\n\t\tGetRoot().(kAppSymbol):Open();\n\tend,\n\tviewBounds: {left:0, right:13, top:0, bottom:13},\n\ticon: kSmallIcon,\n\ttitle: kAppName,\n});",
+   "chars": 6772
+  },
+  {
+   "file": "Flashpoint-0.2.1.zip/Flashpoint.sit/Flashpoint/Flashpoint.text",
+   "kind": "text",
+   "text": "// Text of project Flashpoint written on 29.10.2006 at 11:46\n// Beginning of file Subproject View\nvSubProjectView :=\n    {viewBounds: {left: 0, top: 0, right: 0, bottom: 0},\n     viewFlags: 0,\n     viewFormat: 0,\n     viewJustify: 240,\n     debug: \"vSubProjectView\",\n     viewClass: 74 /* clView */\n    };\n\nvOverview :=\n    {viewBounds: {left: 0, top: 0, right: 0, bottom: 0},\n     maxLines: 0,\n     numLines: 0,\n     pieces: nil,\n     hilitedIndex: nil,\n     cursor: nil,\n     Abstract:\n       func(item,bbox)\n       begin\n       \tInherited:?Abstract(item,bbox);\n       \treturn MakeText (item, selectIndent, bbox.top, bbox.right, bbox.top + 12);\n       end,\n     viewSetupChildrenScript:\n       func()\n       begin\n       \t:SetupAbstracts (cursor);\n       end,\n     viewSetupFormScript:\n       // be sure to call inherited:?ViewSetupFormScript()\n       func()\n       begin\n       \tinherited:?ViewSetupFormScript();\n       \tcursor := {\n       \t\titems: [\"eins\", \"zwei\", \"drei\", \"vier\"],\n       \t\tindex: 0,\n       \t\tEntry:func()\n       \t\t\tbegin\n       \t\t\t\tif index < Length(items) then\n       \t\t\t\titems[index];\n       \t\t\tend,\n       \t\tNext: func()\n       \t\t\tif index < Length(items)-1 then\n       \t\t\tbegin\n       \t\t\t\tindex := index + 1;\n       \t\t\t\titems[index];\n       \t\t\tend,\n       \t\tMove: func(delta)\n       \t\t\tbegin\n       \t\t\t\tindex := Min(Max(index + delta, 0),\n       \t\t\t\tLength (items) - 1) ;\n       \t\t\t\titems[index];\n       \t\t\tend,\n       \t\tClone:func()\n       \t\t\tClone(self)\n       \t};\n       end,\n     HitItem:\n       func(index, x, y)\n       begin\n       \tinherited:?HitItem(index, x, y);\n       end,\n     SelectItem:\n       func(index)\n       begin\n       \tprint (index);\n       end,\n     lineHeight: 14,\n     viewJustify: 240,\n     debug: \"vOverview\",\n     _proto: @191 /* protoOverview */\n    };\nAddStepForm(vSubProjectView, vOverview);\nStepDeclare(vSubProjectView, vOverview, 'vOverview);\n\n\nconstant |layout_Subproject View| := vSubProjectView;\n// End of file Subproject View\n// Beginning of file Next Action View\nnextActionView :=\n    {viewBounds: {left: 0, top: 0, right: 0, bottom: 0},\n     viewFlags: 0,\n     viewFormat: 0,\n     viewJustify: 240,\n     debug: \"nextActionView\",\n     viewClass: 74 /* clView */\n    };\n\nnextActionView_v377_0 :=\n    {viewBounds: {left: 6, top: 0, right: 100, bottom: 16},\n     viewFlags: 515,\n     popup:\n       [\n       \t\"Next Action\",\n       \t\"Waiting For\"\n       ],\n     pickActionScript:\n       func(itemSelected)\n       begin\n       \tinherited:?pickActionScript(itemSelected);\t\t// this method is defined internally\n       end,\n     viewFormat: 67108865,\n     viewJustify: 8388612,\n     viewFont: ROM_fontSystem10Bold,\n     viewSetupDoneScript:\n       func()\n       begin\n       \t:SetText (\"Next Action\");\n       \tinherited:?viewSetupDoneScript ();\n       end,\n     text: \"Next Action\",\n     SetBounds:\n       func ()\n       begin\n       \tviewBounds := {left: 6, right: 0, top: 0, bottom: 16};\n       \tviewBounds.right := 6 + StrFontWidth (text, viewFont);\n       \treturn viewBounds;\n       end,\n     viewDrawScript:\n       func()\n       begin\n       end,\n     Padtext:\n       func (s)\n       begin\n       \tif not BeginsWith (s, \"\\ufc01\\u\")\n       \tthen return \"\\ufc01\\u\" && s;\n       \telse return s;\n       end,\n     _proto: @377 /* protoPopInPlace */\n    };\nAddStepForm(nextActionView, nextActionView_v377_0);\n\n\nnextActionView_v185_0 :=\n    {viewBounds: {left: 8, top: 0, right: -8, bottom: 64},\n     viewJustify: 8396976,\n     _proto: @185 /* protoInputLine */\n    };\nAddStepForm(nextActionView, nextActionView_v185_0);\n\n\nconstant |layout_Next Action View| := nextActionView;\n// End of file Next Action View\n// Beginning of file Notes View\nvNotesView :=\n    {viewBounds: {left: 0, top: 0, right: 0, bottom: 0},\n     viewFlags: 1,\n     viewFormat: 0,\n     viewJustify: 240,\n     debug: \"vNotesView\",\n     viewClass: 74 /* clView */\n    };\n\nvEditView :=\n    {viewFlags: 1,\n     viewFormat: 337,\n     viewBounds: {left: 0, top: 0, right: 0, bottom: -32},\n     viewJustify: 240,\n     debug: \"vEditView\",\n     viewClass: 77 /* clEditView */\n    };\nAddStepForm(vNotesView, vEditView);\nStepDeclare(vNotesView, vEditView, 'vEditView);\n\n\nconstant |layout_Notes View| := vNotesView;\n// End of file Notes View\n// Beginning of file Links View\nvLinksView :=\n    {viewBounds: {left: 0, top: 0, right: 0, bottom: 0},\n     viewFlags: 1,\n     viewFormat: 0,\n     viewJustify: 240,\n     debug: \"vLinksView\",\n     viewClass: 74 /* clView */\n    };\n\n\nconstant |layout_Links View| := vLinksView;\n// End of file Links View\n// Beginning of file Project View\nvProjectView :=\n    {viewBounds: {left: 0, top: 16, right: 0, bottom: -16},\n     viewFlags: 1,\n     viewFormat: 0,\n     viewJustify: 240,\n     kSubviews: ['vSubProjectView, 'vNextActionView, 'vNotesView, 'vLinksView],\n     fCurrentView: 'vSubProjectView,\n     viewSetupDoneScript:\n       func()\n       begin\n       \tvSubViewContainer:MOpenSubView (fCurrentView);\n       end,\n     debug: \"vProjectView\",\n     viewClass: 74 /* clView */\n    };\n\nvProjectView_v185_0 :=\n    {viewBounds: {left: 8, top: 0, right: -8, bottom: 48},\n     viewJustify: 8388656,\n     _proto: @185 /* protoInputLine */\n    };\nAddStepForm(vProjectView, vProjectView_v185_0);\n\n\nvProjectView_v218_0 :=\n    {text: \"Priority\",\n     viewBounds: {left: 8, top: 4, right: 60, bottom: 20},\n     viewJustify: 8396932,\n     viewFont: ROM_fontSystem10Bold,\n     _proto: @218 /* protoStaticText */\n    };\nAddStepForm(vProjectView, vProjectView_v218_0);\n\n\nvProjectView_v212_0 :=\n    {\n     changedSlider:\n       func()\n       begin\n       end,\n     viewBounds: {left: 0, top: 1, right: 80, bottom: 11},\n     viewSetupFormScript:\n       func()\n       begin\n       \t// set the initial values for the slider\n       end,\n     viewValue: 50,\n     viewJustify: 5216,\n     _proto: @212 /* protoSlider */\n    };\nAddStepForm(vProjectView, vProjectView_v212_0);\n\n\nvProjectView_v74_0 :=\n    {viewBounds: {left: 8, top: 16, right: -8, bottom: 18},\n     viewFlags: 1,\n     viewFormat: 5,\n     viewJustify: 8368,\n     viewClass: 74 /* clView */\n    };\nAddStepForm(vProjectView, vProjectView_v74_0);\n\n\nvProjectView_v377_0 :=\n    {text: \"Subprojects\",\n     viewBounds: {left: 16, top: 0, right: 58, bottom: 13},\n     viewFormat: 67109457\n     ,\n     viewFont: ROM_fontSystem10Bold,\n     viewJustify: 8392768,\n     popup:\n       [\n       \t\"Subprojects\",\n       \t\"Next Action\",\n       \t\"Notes\",\n       \t\"Links\"\n       ],\n     viewFlags: 515,\n     pickActionScript:\n       func(itemSelected)\n       begin\n       \tinherited:?pickActionScript(itemSelected);\t\t// this method is defined internally\n       \tfCurrentView := kSubViews[itemSelected];\n       \tvSubviewContainer:MOpenSubView (kSubViews[itemSelected]);\n       end,\n     Padtext:\n       func (s)\n       begin\n       \tif not BeginsWith (s, \"\\ufc01\\u\")\n       \tthen return \"\\ufc01\\u\" && s;\n       \telse return s;\n       end,\n     viewDrawScript:\n       func()\n       begin\n       end,\n     viewSetupDoneScript:\n       func()\n       begin\n       \tforeach i, v in kSubViews do if fCurrentView = v then :SetText (popup[i]);\n       \tinherited:?viewSetupDoneScript ();\n       end,\n     SetBounds:\n       func ()\n       begin\n       \tviewBounds := {left: 16, right: 0, top: 0, bottom: 13};\n       \tviewBounds.right := StrFontWidth (text, viewFont) + 20;\n       \treturn viewBounds;\n       end,\n     _proto: @377 /* protoPopInPlace */\n    };\nAddStepForm(vProjectView, vProjectView_v377_0);\n\n\nvSubviewContainer :=\n    {viewBounds: {left: 8, top: 96, right: -8, bottom: 0},\n     viewFlags: 1,\n     viewFormat: 0,\n     viewJustify: 240,\n     MOpenSubView:\n       func (viewSym)\n       begin\n       \tif vCurrentView and Visible (vCurrentView) then vCurrentView:Close ();\n       \tvCurrentView := self.(viewSym);\n       \tvCurrentView:Open ();\n       end,\n     vCurrentView: nil,\n     debug: \"vSubviewContainer\",\n     viewClass: 74 /* clView */\n    };\nAddStepForm(vProjectView, vSubviewContainer);\nStepDeclare(vProjectView, vSubviewContainer, 'vSubviewContainer);\nvSubProjectView := LinkedSubview(vSubProjectView,\n    {viewBounds: {left: 24, top: 32, right: 208, bottom: 48},\n     debug: \"vSubProjectView\"\n    });\nAddStepForm(vSubviewContainer, vSubProjectView);\nStepDeclare(vSubviewContainer, vSubProjectView, 'vSubProjectView);\nvNextActionView := LinkedSubview(nextActionView,\n    {viewBounds: {left: 24, top: 56, right: 208, bottom: 72},\n     debug: \"vNextActionView\"\n    });\nAddStepForm(vSubviewContainer, vNextActionView);\nStepDeclare(vSubviewContainer, vNextActionView, 'vNextActionView);\nvNotesView := LinkedSubview(vNotesView,\n    {viewBounds: {left: 24, top: 80, right: 208, bottom: 96},\n     debug: \"vNotesView\"\n    });\nAddStepForm(vSubviewContainer, vNotesView);\nStepDeclare(vProjectView, vNotesView, 'vNotesView);\nvLinksView := LinkedSubview(vLinksView,\n    {viewBounds: {left: 24, top: 104, right: 208, bottom: 120},\n     debug: \"vLinksView\"\n    });\nAddStepForm(vSubviewContainer, vLinksView);\nStepDeclare(vProjectView, vLinksView, 'vLinksView);\n\n\nconstant |layout_Project View| := vProjectView;\n// End of file Project View\n// Beginning of file Main View\nbase :=\n    {viewBounds: {left: 0, top: 0, right: 0, bottom: 0},\n     viewFormat: 81,\n     viewJustify: 240,\n     viewFlags: 1,\n     declareSelf: 'base,\n     debug: \"base\",\n     viewClass: 74 /* clView */\n    };\n\nbase_v74_0 :=\n    {viewBounds: {left: 0, top: 0, right: 0, bottom: 15},\n     viewFlags: 1,\n     viewFormat: 5,\n     viewJustify: 48,\n     viewClass: 74 /* clView */\n    };\nAddStepForm(base, base_v74_0);\n\nbase_v74_0_v218_0 :=\n    {text: \"Date & Time\",\n     viewBounds: {left: 4, top: 1, right: 80, bottom: 13},\n     viewTransferMode: 2,\n     _proto: @218 /* protoStaticText */\n    };\nAddStepForm(base_v74_0, base_v74_0_v218_0);\n\n\nbase_v74_0_v74_0 :=\n    {viewBounds: {left: -118, top: -12, right: 0, bottom: 0},\n     viewFlags: 1,\n     viewFormat: 1,\n     viewJustify: 160,\n     viewClass: 74 /* clView */\n    };\nAddStepForm(base_v74_0, base_v74_0_v74_0);\n\nbase_v74_0_v74_0_v76_0 :=\n    {\n     icon:\n       MakePixFamily(\n           GetResourceFromFile({filename:\n                 \"Hybris:Users:koeppen:Documents:Newton:Flashpoint:Resources\",\n                 resource: 129}),\n           GetResourceFromFile({filename: \":\\u2206000A00F700D800EA\", resource:\n                 }),\n           [\n            {rsrcSpec:\n             GetResourceFromFile({filename:\n                   \"Hybris:Users:koeppen:Documents:Newton:Flashpoint:Resources\",\n                   resource: 129}),\n             bitDepth: 1},\n            {rsrcSpec:\n             GetResourceFromFile({filename: \":\\u2206000A00F700D800EA\", resource:\n                   }),\n             bitDepth: 2},\n            {rsrcSpec:\n             GetResourceFromFile({filename: \":\\u2206000A00F700D800EA\", resource:\n                   }),\n             bitDepth: 4},\n            {rsrcSpec:\n             GetResourceFromFile({filename: \":\\u2206000A00F700D800EA\", resource:\n                   }),\n             bitDepth: 8}]);,\n     viewBounds: {left: 0, top: 0, right: 9, bottom: 12},\n     viewFlags: 1,\n     viewFormat: 1,\n     viewJustify: 0,\n     viewClass: 76 /* clPictureView */\n    };\nAddStepForm(base_v74_0_v74_0, base_v74_0_v74_0_v76_0);\n\n\nbase_v74_0_v74_0_v377_0 :=\n    {text: \"Project Structure\",\n     viewBounds: {left: 0, top: 0, right: 100, bottom: 12},\n     viewFormat: 67108865\n     ,\n     viewFont: ROM_fontSystem10Bold,\n     viewJustify: 8389668,\n     popup:\n       [\n       \t\"Project Structure\",\n       \t\"Next Actions\",\n       \t\"Places\"\n       ],\n     viewFlags: 515,\n     pickActionScript:\n       func(itemSelected)\n       begin\n       \tinherited:?pickActionScript(itemSelected);\t\t// this method is defined internally\n       end,\n     Padtext:\n       func (s)\n       begin\n       \tif not BeginsWith (s, \"\\ufc01\\u\")\n       \tthen return \"\\ufc01\\u\" && s;\n       \telse return s;\n       end,\n     viewDrawScript:\n       func()\n       begin\n       end,\n     viewSetupDoneScript:\n       func()\n       begin\n       \t:SetText (\"Project Structure\");\n       \tinherited:?viewSetupDoneScript ();\n       end,\n     SetBounds:\n       func ()\n       begin\n       \tviewBounds := {left: 0, right: 0, top: 0, bottom: 12};\n       \tviewBounds.right := StrFontWidth (text, viewFont);\n       \t:Parent ().viewBounds := {left: - viewBounds.right - 18, top: -12, right: 0, bottom: 0};\n       \t:Parent ():SyncView ();\n       \treturn viewBounds;\n       end,\n     _proto: @377 /* protoPopInPlace */\n    };\nAddStepForm(base_v74_0_v74_0, base_v74_0_v74_0_v377_0);\n\n\nbase_v74_0_v74_0_v76_0 :=\n    {\n     icon:\n       MakePixFamily(\n           GetResourceFromFile({filename:\n                 \"Hybris:Users:koeppen:Documents:Newton:Flashpoint:Resources\",\n                 resource: 128}),\n           GetResourceFromFile({filename: \":\\u2206000A00F700D800EA\", resource:\n                 }),\n           [\n            {rsrcSpec:\n             GetResourceFromFile({filename:\n                   \"Hybris:Users:koeppen:Documents:Newton:Flashpoint:Resources\",\n                   resource: 128}),\n             bitDepth: 1},\n            {rsrcSpec:\n             GetResourceFromFile({filename: \":\\u2206000A00F700D800EA\", resource:\n                   }),\n             bitDepth: 2},\n            {rsrcSpec:\n             GetResourceFromFile({filename: \":\\u2206000A00F700D800EA\", resource:\n                   }),\n             bitDepth: 4},\n            {rsrcSpec:\n             GetResourceFromFile({filename: \":\\u2206000A00F700D800EA\", resource:\n                   }),\n             bitDepth: 8}]);,\n     viewBounds: {left: 0, top: 0, right: 11, bottom: 12},\n     viewFlags: 1,\n     viewFormat: 1,\n     viewJustify: 1056,\n     viewClass: 76 /* clPictureView */\n    };\nAddStepForm(base_v74_0_v74_0, base_v74_0_v74_0_v76_0);\n\n\nbase_v74_0 :=\n    {viewBounds: {left: 2, top: -14, right: -2, bottom: -12},\n     viewFlags: 1,\n     viewFormat: 5,\n     viewJustify: 176,\n     viewClass: 74 /* clView */\n    };\nAddStepForm(base, base_v74_0);\n\n\nbase_v163_0 :=\n    {viewBounds: {left: -18, top: -16, right: -5, bottom: -3},\n     _proto: @163 /* protoLargeClosebox */\n    };\nAddStepForm(base, base_v163_0);\n\n\nbase_v478_0 :=\n    {viewFlags: 515,\n     viewJustify: 134,\n     viewBounds: {left: 6, top: -16, right: 19, bottom: -3},\n     _proto: @478 /* protoInfoButton */\n    };\nAddStepForm(base, base_v478_0);\n\n\nprojectView := LinkedSubview(vProjectView,\n    {viewBounds: {left: 16, top: 40, right: 56, bottom: 72},\n     debug: \"projectView\"\n    });\nAddStepForm(base, projectView);\nStepDeclare(base, projectView, 'projectView);\n\n\nconstant |layout_Main View| := base;\n// End of file Main View",
+   "chars": 14624
+  },
+  {
+   "file": "Flashpoint-0.2.1.zip/Flashpoint.sit/Flashpoint/Install & Remove",
+   "kind": "text",
+   "text": "InstallScript := func (partFrame)\nbegin\n\tcall kRegTapBarButtonFunc with (kAppSymbol, partFrame.button);\n\tRegisterViewDef (kActionListRoutingFormat, kFlashpointActionList);\nend;\n\nRemoveScript := func (partFrame)\nbegin\n\tUnregisterViewDef (kFlashpointActionList, kFlashpointActionList);\nend;",
+   "chars": 288
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Flashpoint-0.2.1.zip",
+   "size": 74263,
+   "role": "archive",
+   "download": "added/applications/pim/Flashpoint0.2.1/Flashpoint-0.2.1.zip",
+   "added": true
+  },
+  {
+   "file": "Flashpoint-0.2.1.zip/Flashpoint.pkg",
+   "size": 51404,
+   "role": "package",
+   "download": "unpacked/6c024061eb36/Flashpoint.pkg",
+   "added": true
+  },
+  {
+   "file": "Flashpoint-0.2.1.zip/Flashpoint.sit",
+   "size": 55390,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Flashpoint-0.2.1.zip/Flashpoint.sit/Flashpoint/Flashpoint.pkg",
+   "size": 51404,
+   "role": "package",
+   "download": "unpacked/6c024061eb36/Flashpoint.pkg",
+   "added": true
+  },
+  {
+   "file": "Flashpoint-0.2.1.zip/Flashpoint.sit/Flashpoint/.DS_Store",
+   "size": 6148,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Flashpoint-0.2.1.zip/Flashpoint.sit/Flashpoint/Flashpoint",
+   "size": 6188,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Flashpoint-0.2.1.zip/Flashpoint.sit/Flashpoint/Subproject View",
+   "size": 5782,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Flashpoint-0.2.1.zip/Flashpoint.sit/Flashpoint/Action List Proto",
+   "size": 8844,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Flashpoint-0.2.1.zip/Flashpoint.sit/Flashpoint/Resources",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Flashpoint-0.2.1.zip/Flashpoint.sit/Flashpoint/Notes View",
+   "size": 4411,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Flashpoint-0.2.1.zip/Flashpoint.sit/Flashpoint/Project List View",
+   "size": 6766,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Flashpoint-0.2.1.zip/Flashpoint.sit/Flashpoint/Waiting For List View",
+   "size": 770,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Flashpoint-0.2.1.zip/Flashpoint.sit/Flashpoint/Main View",
+   "size": 24019,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Flashpoint-0.2.1.zip/Flashpoint.sit/Flashpoint/Links View",
+   "size": 276,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Flashpoint-0.2.1.zip/Flashpoint.sit/Flashpoint/Project Selection View",
+   "size": 4487,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Flashpoint-0.2.1.zip/Flashpoint.sit/Flashpoint/Next Action View",
+   "size": 10318,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Flashpoint-0.2.1.zip/Flashpoint.sit/Flashpoint/Next Action List View",
+   "size": 770,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Flashpoint-0.2.1.zip/Flashpoint.sit/Flashpoint/Definitions",
+   "size": 6797,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "Flashpoint-0.2.1.zip/Flashpoint.sit/Flashpoint/protoTabs",
+   "size": 3652,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Flashpoint-0.2.1.zip/Flashpoint.sit/Flashpoint/Flashpoint.text",
+   "size": 14674,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "Flashpoint-0.2.1.zip/Flashpoint.sit/Flashpoint/Install & Remove",
+   "size": 290,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "Flashpoint-0.2.1.zip/Flashpoint.sit/Flashpoint/Project View",
+   "size": 11145,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Flashpoint-0.2.1.zip/Flashpoint.sit/Flashpoint/Backup/Project View",
+   "size": 12922,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Flashpoint.pkg",
+   "size": 51404,
+   "role": "package",
+   "download": "added/applications/pim/Flashpoint0.2.1/Flashpoint.pkg",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

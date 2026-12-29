@@ -1,0 +1,364 @@
+{
+ "id": "utilites-patches-patchremover",
+ "docs": [
+  {
+   "file": "PatchRemover-000000.zip/README.txt",
+   "kind": "text",
+   "text": "This package removes all patches from any NewtonOS 2.1 device.\nTo remove patches, install the \"Patch Remover.pkg\" file.\nThe tool will also clear any alarms to avoid the Year 2010 bug.",
+   "chars": 183
+  },
+  {
+   "file": "PatchRemover-000000.zip/PatchRemover.sit/PatchRemover/README.txt",
+   "kind": "text",
+   "text": "This package removes all patches from any NewtonOS 2.1 device.\nTo remove patches, install the \"Patch Remover.pkg\" file.\nThe tool will also clear any alarms to avoid the Year 2010 bug.",
+   "chars": 183
+  },
+  {
+   "file": "PatchRemover-000000.zip/PatchRemover.sit/PatchRemover/common.txt",
+   "kind": "text",
+   "text": "constant kPatchVersion      := 0x00010005;\n\nconstant kPatchManufacturer := 0x01000000; // Apple\n\nconstant kMachineTypeMP     := 0x10003000; // MP 2x00\nconstant kMachineTypeeMate  := 0x10004000; // eMate\n\nconstant kBaseROMVersion    := 0x00020003; // NOS 2.1\nconstant kBaseROMStageUS    := 0x00008000; // US\nconstant kBaseROMStageD     := 0x00038000; // D",
+   "chars": 354
+  },
+  {
+   "file": "PatchRemover-000000.zip/PatchRemover.sit/PatchRemover/Makefile",
+   "kind": "text",
+   "text": "#   File:       Makefile\n#   Target:     ROMPatch.stream, RExPatch.stream, RegisterPatch.ntkc\n#   Sources:    Patch1.s,RExPatch.s\n#   Created:    12/17/00\n#\tModified:\t12/26/00\n\n\n###############################################################################\n\nobjdir = \":Objects:\"\nasmincludes = -i\":includes\"\n\n###############################################################################\n\n{objdir}RExStrmHead.o\tƒ\tRExStrmHead.s\n\tarm6asm {asmincludes} RExStrmHead.s {objdir}RExStrmHead.o\n{objdir}RExStrmHead.bin\tƒƒ\t{objdir}RExStrmHead.o\n\tarmlink -BIN -Output {objdir}RExStrmHead.bin {objdir}RExStrmHead.o\n\tFileDiv -b -n 13 {objdir}RExStrmHead.bin # strip the ending of three bytes\n\n{objdir}RExMMU.o\tƒ\tRExMMU.s\n\tarm6asm {asmincludes} RExMMU.s {objdir}RExMMU.o\n{objdir}RExMMU.bin\tƒƒ\t{objdir}RExMMU.o\n\tarmlink -BIN -Output {objdir}RExMMU.bin {objdir}RExMMU.o\n\nRExPatch\tƒƒ\t{objdir}RExStrmHead.bin ∂\n\t\t\t\t{objdir}RExMMU.bin\n\n\tcatenate ∂\n\t\t{objdir}RExStrmHead.bin01 ∂\n\t\t{objdir}RExMMU.bin ∂\n\t\t> RExPatch.stream\n\n\tsetfile -c NTP1 -t STRM RExPatch.stream\n\n###############################################################################\n\n{objdir}ROMStrmHead.o\tƒ\tROMStrmHead.s\n\tarm6asm {asmincludes} ROMStrmHead.s {objdir}ROMStrmHead.o\n{objdir}ROMStrmHead.bin\tƒƒ\t{objdir}ROMStrmHead.o\n\tarmlink -BIN -Output {objdir}ROMStrmHead.bin {objdir}ROMStrmHead.o\n\tFileDiv -b -n 13 {objdir}ROMStrmHead.bin # strip the ending of three bytes\n\n{objdir}ROMMMU.o\tƒ\tROMMMU.s\n\tarm6asm {asmincludes} ROMMMU.s {objdir}ROMMMU.o\n{objdir}ROMMMU.bin\tƒƒ\t{objdir}ROMMMU.o\n\tarmlink -BIN -Output {objdir}ROMMMU.bin {objdir}ROMMMU.o\n\nROMPatch\tƒƒ\t{objdir}ROMStrmHead.bin ∂\n\t\t\t\t{objdir}ROMMMU.bin\n\n\tcatenate {objdir}ROMStrmHead.bin01 ∂\n\t\t\t{objdir}ROMMMU.bin ∂\n\t\t\t> ROMPatch.stream\n\n\tsetfile -c NTP1 -t STRM ROMPatch.stream",
+   "chars": 1779
+  },
+  {
+   "file": "PatchRemover-000000.zip/PatchRemover.sit/PatchRemover/Patch.txt",
+   "kind": "text",
+   "text": "SetPartFrameSlot ('PatchMunger, ReadStreamFile (HOME & \"PatchMunger.stream\"));\nSetPartFrameSlot ('PatchMungerD, ReadStreamFile (HOME & \"PatchMungerD.stream\"));\nSetPartFrameSlot ('PatchMungereMate, ReadStreamFile (HOME & \"PatchMungereMate.stream\"));\n\nDefConst ('kClearSingleSoup, func (name) begin\n\tlocal c, e;\n\n\tc := GetUnionSoup (name):Query (nil);\n\te := c:Entry ();\n\twhile e do begin\n\t\tif e.mtgAlarm then begin\n\t\t\te.mtgAlarm := nil;\n\t\t\tEntryChangeXmit (e, nil);\n\t\tend;\n\t\te := c:Next ();\n\tend;\nend);\n\nDefConst ('kClearAlarms, func () begin\n\tlocal soup, e, c, t;\n\n\tforeach soup in GetUnionSoup (\"SystemAlarmSoup\"):GetSoupList () do begin\n\t\tsoup:RemoveAllEntriesXmit (nil);\n\tend;\n\n\tforeach soup in [\"Repeat Meetings\", \"Repeat Notes\", \"Calendar\", \"Calendar Notes\"] do call kClearSingleSoup with (soup);\n\n\tc := GetUnionSoup (\"To Do List\"):Query (nil);\n\te := c:Entry ();\n\twhile e do begin\n\t\tforeach t in e.topics do begin\n\t\t\tif t.remindForDate then begin\n\t\t\t\tRemoveSlot (t, 'remindForDate);\n\t\t\t\tEntryChangeXmit (e, nil);\n\t\t\tend;\n\t\tend;\n\t\te := c:Next ();\n\tend;\nend);\n\nSetPartFrameSlot('DoNotInstall,\nfunc()\nbegin\n\tlocal machineInfo, r;\n\n\tmachineInfo := Gestalt (kGestalt_SystemInfo);\n\tif machineInfo.machineType <> kMachineTypeMP and machineInfo.machineType <> kMachineTypeeMate then begin\n\t\tGetRoot():Notify(3, kAppName, \"\\nThis System Update can only be installed on a MessagePad 2000, 2100 or eMate.\");\n\t\tr := true;\n\tend;\n\tif ModalConfirm (\"This patch removes all alarms. Do you want to proceed?\", 'yesNo) then begin\n\t\tcall kClearAlarms with ();\n\tend else begin\n\t\tr := true;\n\tend;\n\n\treturn r;\nend);\n\nInstallScript := func (part, removeFrame)\nbegin\n\tlocal machineInfo, r;\n\n\tmachineInfo := Gestalt (kGestalt_SystemInfo);\n\n\tif machineInfo.machineType = kMachineTypeMP then begin\n\t\tif machineInfo.ROMStage = kBaseROMStageUS\n\t\tthen r := part:PatchMunger()\n\t\telse r := part:PatchMungerD()\n\tend else if machineInfo.machineType = kMachineTypeeMate then begin\n\t\tr := part:PatchMungereMate()\n\tend;\n\n\tif r = nil\n\tthen begin\n\t\tModalConfirm(\"Patch installed. Tap Ok to restart after five seconds.\", [{value: nil, text: \"Ok\"}]);\n\t\tAddDelayedCall(functions.Reboot, nil, 5000);\n\tend\n\telse GetRoot():Notify(3, kAppName, \"An error has occured during loading; probably out of memory.\\nThe System Update was not installed.\");\nend;",
+   "chars": 2308
+  },
+  {
+   "file": "PatchRemover-000000.zip/PatchRemover.sit/PatchRemover/RExPatch.txt",
+   "kind": "text",
+   "text": "DefineGlobalConstant('kRExPatch, ReadStreamFile(HOME&\"RExPatch.stream\"));\n\nSetPartFrameSlot ('RegisterPatch, ReadStreamFile (HOME & \"RegisterPatch.stream\"));\nSetPartFrameSlot ('RegisterPatchD, ReadStreamFile (HOME & \"RegisterPatchD.stream\"));\nSetPartFrameSlot ('RegisterPatcheMate, ReadStreamFile (HOME & \"RegisterPatcheMate.stream\"));\n\nSetPartFrameSlot('DoNotInstall,\nfunc()\nbegin\n\treturn nil;\nend);\n\nSetPartFrameSlot('PatchData,\n{\n\tcode: kRExPatch,\n\tsymFile: NIL,\n});\n\nInstallScript := func (part, removeFrame)\nbegin\n\tlocal machineInfo, r;\n\n\tmachineInfo := Gestalt (kGestalt_SystemInfo);\n\n\tif machineInfo.machineType = kMachineTypeMP then begin\n\t\tif machineInfo.ROMStage = kBaseROMStageUS\n\t\tthen r := part:RegisterPatch(part.PatchData.code, kPatchVersion, Length(part.PatchData.code), 1)\n\t\telse r := part:RegisterPatchD(part.PatchData.code, kPatchVersion, Length(part.PatchData.code), 1)\n\tend else if machineInfo.machineType = kMachineTypeeMate then begin\n\t\tr := part:RegisterPatcheMate(part.PatchData.code, kPatchVersion, Length(part.PatchData.code), 1)\n\tend;\n\n\tif r <> nil\n\tthen GetRoot():Notify(3, kAppName, \"An error has occured during REx loading; probably out of memory.\\nThe System Update was not installed.\");\n\treturn\nend",
+   "chars": 1231
+  },
+  {
+   "file": "PatchRemover-000000.zip/PatchRemover.sit/PatchRemover/ROMPatch.txt",
+   "kind": "text",
+   "text": "DefineGlobalConstant ('kROMPatch, ReadStreamFile(HOME&\"ROMPatch.stream\"));\n\nSetPartFrameSlot ('RegisterPatch, ReadStreamFile (HOME & \"RegisterPatch.stream\"));\nSetPartFrameSlot ('RegisterPatchD, ReadStreamFile (HOME & \"RegisterPatchD.stream\"));\nSetPartFrameSlot ('RegisterPatcheMate, ReadStreamFile (HOME & \"RegisterPatcheMate.stream\"));\n\nSetPartFrameSlot('DoNotInstall,\nfunc()\nbegin\n\treturn nil\nend);\n\nSetPartFrameSlot('PatchData,\n{\n\tcode: kROMPatch,\n\tsymFile: NIL,\n});\n\nInstallScript := func (part, removeFrame)\nbegin\n\tlocal machineInfo, r;\n\n\tmachineInfo := Gestalt (kGestalt_SystemInfo);\n\n\tif machineInfo.machineType = kMachineTypeMP then begin\n\t\tif machineInfo.ROMStage = kBaseROMStageUS\n\t\tthen r := part:RegisterPatch(part.PatchData.code, kPatchVersion, Length(part.PatchData.code), 0)\n\t\telse r := part:RegisterPatchD(part.PatchData.code, kPatchVersion, Length(part.PatchData.code), 0)\n\tend else if machineInfo.machineType = kMachineTypeeMate then begin\n\t\tr := part:RegisterPatcheMate(part.PatchData.code, kPatchVersion, Length(part.PatchData.code), 0)\n\tend;\n\n\tif r <> nil\n\tthen GetRoot():Notify(3, kAppName, \"An error has occured during ROM loading; probably out of memory.\\nThe System Update was not installed.\");\n\treturn\nend",
+   "chars": 1231
+  },
+  {
+   "file": "PatchRemover-000000.zip/PatchRemover.sit/PatchRemover/RExMMU.s",
+   "kind": "source",
+   "text": ";\n;\n;\tRExMMU.s\n;\tFrom address 0x01E00000\n;\n\n\tINCLUDE package.a\n\tINCLUDE page.a\n\n\tAREA RExMMU, CODE\n\tENTRY\n\nMMUTable\nL0000000\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000010\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000020\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000030\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000040\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000050\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000060\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000070\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000080\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000090\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00000a0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00000b0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00000c0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00000d0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00000e0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00000f0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000100\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000110\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000120\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000130\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000140\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000150\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000160\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000170\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000180\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000190\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00001a0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00001b0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00001c0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00001d0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00001e0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00001f0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000200\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000210\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000220\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000230\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000240\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000250\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000260\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000270\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000280\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000290\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00002a0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00002b0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00002c0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00002d0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00002e0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00002f0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000300\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000310\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000320\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000330\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000340\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000350\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000360\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000370\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000380\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000390\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00003a0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00003b0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00003c0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00003d0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00003e0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00003f0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000400\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000410\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000420\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000430\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000440\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000450\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000460\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000470\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000480\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000490\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00004a0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00004b0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00004c0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00004d0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00004e0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00004f0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000500\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000510\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000520\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000530\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000540\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000550\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000560\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000570\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000580\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000590\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00005a0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00005b0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00005c0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00005d0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00005e0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00005f0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000600\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000610\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000620\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000630\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000640\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000650\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000660\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000670\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000680\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000690\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00006a0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00006b0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00006c0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00006d0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00006e0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00006f0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000700\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000710\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000720\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000730\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000740\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000750\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000760\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000770\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000780\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000790\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00007a0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00007b0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00007c0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00007d0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00007e0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00007f0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000800\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000810\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000820\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000830\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000840\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000850\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000860\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000870\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000880\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000890\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00008a0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00008b0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00008c0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00008d0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00008e0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00008f0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000900\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000910\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000920\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000930\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000940\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000950\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000960\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000970\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000980\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000990\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00009a0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00009b0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00009c0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00009d0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00009e0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL00009f0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000a00\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000a10\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000a20\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000a30\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000a40\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000a50\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000a60\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000a70\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000a80\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000a90\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000aa0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000ab0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000ac0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000ad0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000ae0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000af0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000b00\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000b10\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000b20\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000b30\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000b40\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000b50\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000b60\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000b70\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000b80\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000b90\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000ba0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000bb0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000bc0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000bd0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000be0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000bf0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000c00\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000c10\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000c20\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000c30\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000c40\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000c50\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000c60\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000c70\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000c80\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000c90\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000ca0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000cb0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000cc0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000cd0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000ce0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000cf0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000d00\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000d10\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000d20\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000d30\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000d40\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000d50\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000d60\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000d70\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000d80\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000d90\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000da0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000db0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000dc0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000dd0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000de0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000df0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000e00\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000e10\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000e20\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000e30\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000e40\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000e50\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000e60\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000e70\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000e80\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000e90\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000ea0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000eb0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000ec0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000ed0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000ee0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000ef0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000f00\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000f10\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000f20\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000f30\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000f40\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000f50\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000f60\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000f70\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000f80\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000f90\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000fa0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000fb0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000fc0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000fd0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000fe0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000ff0\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\n\n\tEND",
+   "chars": 15481
+  },
+  {
+   "file": "PatchRemover-000000.zip/PatchRemover.sit/PatchRemover/RExStrmHead.s",
+   "kind": "source",
+   "text": ";\n;\n;\tRExStrmHead.s\n;\tFrom address 0x01E00000\n;\n;\tAuthor\t\tJonathan Kipling Knight\n;\tCreated\t\t12/26/2000\n;\tModified\t12/27/2000\n;\n;\n\n\tINCLUDE stream.a\n\n\tAREA RExStrmHead, CODE\n\tENTRY\nstart\t; create Newton Streamed Object Format header\n\tDCB kNSOFversion\t\t; NSOF version\n\tDCB kBinaryObjectOp\t\t; binary streamed object\n\tNSOFSize 0x1000\t\t\t; size of binary\n\tNSOFSymbol (\"code\")\t\t; class of binary\n\n\tEND",
+   "chars": 395
+  },
+  {
+   "file": "PatchRemover-000000.zip/PatchRemover.sit/PatchRemover/ROMMMU.s",
+   "kind": "source",
+   "text": "",
+   "chars": 33005,
+   "textDownload": "unpacked/9750bc69be99/ROMMMU.txt",
+   "textSize": 33005,
+   "preview": ";\n;\n;\tROMMMU.s\n;\n\n\tINCLUDE page.a\n\n\tAREA ROMMMU, CODE\n\n; patches of 0x2000 - 0x01a00000\nL0000000\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000010\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000020\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000030\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000040\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000050\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000060\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\nL0000070\tDCD 0xfffffaae, 0xfffffaae, 0xfffffaae, 0xfffffaae\n\n; patches of 0x3000 - 0x01a2000"
+  },
+  {
+   "file": "PatchRemover-000000.zip/PatchRemover.sit/PatchRemover/ROMStrmHead.s",
+   "kind": "source",
+   "text": ";\n;\n;\tROMStrmHead.s\n;\n;\tAuthor\t\tJonathan Kipling Knight\n;\tCreated\t\t12/26/2000\n;\tModified\t12/26/2000\n;\n;\n\n\tINCLUDE stream.a\n\n\tAREA ROMStrmHead, CODE\n\tENTRY\nstart\t; create Newton Streamed Object Format header\n\tDCB kNSOFversion\t\t; NSOF version\n\tDCB kBinaryObjectOp\t\t; binary streamed object\n\tNSOFSize 0x2000\t\t\t; size of binary = 2 MMU pages\n\tNSOFSymbol (\"code\")\t\t; class of binary\n\n\tEND",
+   "chars": 383
+  },
+  {
+   "file": "PatchRemover-000000.zip/PatchRemover.sit/PatchRemover/includes/package.a",
+   "kind": "source",
+   "text": ";\n;\tpackage.a\n;\n;\tpackage definitions include file for assembler\n;\n;\n\nkCompressPkgFlag\t\tEQU 0x00000000\nkUnknown1PkgFlag\t\tEQU 0x01000000\nkFasterComprPkgFlag\t\tEQU 0x02000000\nkRelocatePkgFlag\t\tEQU 0x04000000\nkUnknown2PkgFlag\t\tEQU 0x08000000\nkDontCompressPkgFlag\tEQU 0x10000000\nkUnknown3PkgFlag\t\tEQU 0x20000000\nkCopyProtectedPkgFlag\tEQU 0x40000000\nkAutoRemovePkgFlag\t\tEQU 0x80000000\n\nkProtocolPart\t\t\tEQU\t0x00000000\nkFramesPart\t\t\t\tEQU\t0x00000001\nkRawPart\t\t\t\tEQU\t0x00000002\nkRelocationPart\t\t\tEQU\t0x00000004\nkUnknownPart\t\t\tEQU\t0x00000008\n\nkAutoLoadPartFlag\t\tEQU\t0x00000010\nkAutoRemovePartFlag\t\tEQU\t0x00000020\nkCompressedPartFlag\t\tEQU\t0x00000040\nkNotifyPartFlag\t\t\tEQU\t0x00000080\n\nkRawPartType\t\t\tEQU\t0x00000000\nkFormPartType\t\t\tEQU\t0x666F726D\t; \"form\"\nkBookPartType\t\t\tEQU\t0x626F6F6B\t; \"book\"\nkAutoPartType\t\t\tEQU\t0x6175746F\t; \"auto\"\nkStorePartType\t\t\tEQU\t0x736F7570\t; \"soup\"\nkFontPartType\t\t\tEQU\t0x666F6E74\t; \"font\"\nkDictionaryPartType\t\tEQU\t0x64696374\t; \"dict\"\n\nkNILRef\t\t\tEQU 0x02\nkTRUERef\t\tEQU 0x1A\n\nkIntegerRef\t\tEQU 0x0\nkPointerRef\t\tEQU 0x1\nkImmediateRef\tEQU 0x2\nkMagicPtrRef\tEQU 0x3\n\nkCharacterRef\tEQU 0x6\n\nkBinaryObject\tEQU 0x00\nkArrayObject\tEQU 0x01\nkFrameObject\tEQU 0x03\n\n\tMACRO\n\tInfoRef $offset, $size\n\n\tDCD (($offset):SHL:16 + $size)\n\n\tMEND\n\n\tMACRO\n\tUnicodeCString $str\n\n\tLCLA i\ni\tSETA 0\n\n\tWHILE i<:LEN:$str\n\t\tDCB 0,(($str:LEFT:(i+1)):RIGHT:1)\t; assumes characters are first 256 ASCII\ni\t\tSETA i+1\n\tWEND\n\tDCB 0,0\n\n\tMEND\n\n\tMACRO\n\tIntegerRef $n\n\n\tDCD\t(($n):SHL:2 + kIntegerRef)\n\n\tMEND\n\n\tMACRO\n\tImmediateRef $n\n\n\tDCD\t(($n):SHL:2 + kImmediateRef)\n\n\tMEND\n\n\tMACRO\n\tPointerRef $n\n\n\tDCD\t($n + kPointerRef)\n\n\tMEND\n\n\tMACRO\n\tNILRef\n\n\tImmediateRef 0\t\t\t; NIL\n\n\tMEND\n\n\tMACRO\n\tObjectHeader $size, $type\n\n\tDCD\t(($size):SHL:8 + 0x40 + ($type))\n\tDCD\t0\n\n\tMEND\n\n\tMACRO\n\tBinaryFiller $byte\n\n\tLCLA i\ni\tSETA 4 - {PC} + ({PC}:SHR:2):SHL:2\n\t[ i = 4\ni\tSETA 0\n\t]\n\n\tWHILE i>0\n\t\tDCB ($byte)\ni\t\tSETA i-1\n\tWEND\n\n\tMEND\n\n\tMACRO\n\tUnicodeCStringObject $str\n\n\tObjectHeader (12+((:LEN:($str))*2)+2), kBinaryObject\n\tPointerRef 0x003C13A4 ; 'string symbol inside ROM of MP2100\n\tUnicodeCString ($str)\n\tBinaryFiller 0xBA\n\n\tMEND\n\n\tMACRO\n\tSymbolObject $str\n\n\tLCLA hash\nhash\tSETA 0\n\t; insert hash code here\n\tObjectHeader (12+(:LEN:$str)+1+4), kBinaryObject\n\tImmediateRef 0x15554\n\tDCD hash\n\tDCB $str,0\n\tBinaryFiller 0xBF\n\n\tMEND\n\n\tMACRO\n\tFnObject $instr, $lits, $numLocals, $numArgs\n\n\tObjectHeader 0x20, kFrameObject\n\tPointerRef 0x01A8C680   ; function map in Patch4\n\tImmediateRef 0xC\t    ; function class\n\tPointerRef $instr\t    ; instruction bytecode\n\tPointerRef $lits\t    ; literals array\n\tNILRef\t\t\t   \t\t; argFrame\n\tIntegerRef (($numLocals):SHL:16 + ($numArgs))\t; numArgs integer\n\n\tMEND\n\n\tMACRO\n\tUnicodeCInfoRef $copyright\n\n\tInfoRef gDataPos,(:LEN:($copyright) + 1)*2\n\ngDataPos\tSETA gDataPos + (:LEN:($copyright) + 1)*2\n\tMEND\n\n\tMACRO\n\tASCIIInfoRef $copyright\n\n\tInfoRef gDataPos,:LEN:($copyright)\n\ngDataPos\tSETA gDataPos + :LEN:($copyright)\n\tMEND\n\n\tMACRO\n\tASCIICInfoRef $copyright\n\n\tInfoRef gDataPos,:LEN:($copyright)+1\n\ngDataPos\tSETA gDataPos + :LEN:($copyright)+1\n\tMEND\n\n\tMACRO\n\tPartEntry $partComprSize=0, $partSize=0, $partType, $partFlags, $notifyMsg=\"\"\n\n\tDCD gPartPos\t\t; part offset\n\tDCD $partComprSize\t; part compressed size\n\tDCD $partSize\t\t; part uncompressed size\n\tDCD $partType\t\t; part type\n\tDCD 0\t\t\t\t; reserved\n\tDCD $partFlags\n\t[ (($partFlags):AND:kNotifyPartFlag) <> 0\n\tASCIIInfoRef $notifyMsg ; Notification message\n\t|\n\tInfoRef 0,0\t\t\t; empty notification message\n\t]\n\tInfoRef 0,0\t\t\t; compression info-ref\n\ngPartPos\tSETA gPartPos + $partSize\n\n\tMEND\n\n\tMACRO\n\tPkgHeader $target=1, $pkgType=\"xxxx\", $pkgFlags=kDontCompressPkgFlag, $version=1, $copyright=\"\", $name=\"\", $size, $creation=0, $header, $numParts=1\n\n\tGBLA gPartPos\ngPartPos\tSETA 0\n\tGBLA dataPos\ngDataPos\tSETA 0\n\n\t[ ($target) = 1\n\tDCB \"package0\"\t; NOS 1.x\n\t|\n\tDCB \"package1\"\t; NOS 2.x\n\t]\n\tDCB $pkgType\n\tDCD $pkgFlags\n\tDCD $version\t; version\n\tUnicodeCInfoRef ($copyright)\n\tUnicodeCInfoRef ($name)\n\tDCD $size\t\t; package size\n\tDCD\t$creation\t; creation date 32-bit unsigned integer (seconds since midnight January 1, 1904)\n\tDCD\t0\t\t\t; time stamp 30-bit signed integer (minutes since midnight January 1, 1904)\n\tDCD 0\t\t\t; reserved\n\tDCD $header\t\t; header size\n\tDCD $numParts\t; number of parts\n\n\tMEND\n\n\tMACRO\n\tJUMPTABLE $Name, $Address\n$Name\n\tLDR PC, RefTo_$Name\nRefTo_$Name DCD $Address\n\tEXPORT $Name\n\tMEND\n\n\tMACRO\n\tREFVAR $Name, $Value\nRef0_$Name\n\tDCD $Value\nRef1_$Name\n\tDCD Ref0_$Name\n$Name\n\tDCD Ref1_$Name\n\tMEND\n\n\tEND",
+   "chars": 4428
+  },
+  {
+   "file": "PatchRemover-000000.zip/PatchRemover.sit/PatchRemover/includes/project.a",
+   "kind": "source",
+   "text": ";\n;\tproject.a\n;\n;\tproject definitions for PatchRemover\n;\n;\n\n\tEND",
+   "chars": 64
+  },
+  {
+   "file": "PatchRemover-000000.zip/PatchRemover.sit/PatchRemover/includes/Bytecode.a",
+   "kind": "source",
+   "text": ";\n;\n;\tBytecode.a\n;\n;\tAuthor\t\tJonathan Kipling Knight\n;\tCreated\t\t12/27/2000\n;\tModified\t12/27/2000\n;\n;\n\n\n; Primitive Functions\n\naddFn\t\t\t\tEQU 0x00\nsubtractFn\t\t\tEQU 0x01\narefFn\t\t\t\tEQU 0x02\nsetArefFn\t\t\tEQU 0x03\nequalsFn\t\t\tEQU 0x04\nnotFn\t\t\t\tEQU 0x05\nnotEqualsFn\t\t\tEQU 0x06\nmultiplyFn\t\t\tEQU 0x07\ndivideFn\t\t\tEQU 0x08\ndivFn\t\t\t\tEQU 0x09\nlessThanFn\t\t\tEQU 0x0A\ngreaterThanFn\t\tEQU 0x0B\ngreaterOrEqualFn\tEQU 0x0C\nlessOrEqualFn\t\tEQU 0x0D\nbitAndFn\t\t\tEQU 0x0E\nbitOrFn\t\t\t\tEQU 0x0F\nbitNotFn\t\t\tEQU 0x10\nnewIteratorFn\t\tEQU 0x11\nlengthFn\t\t\tEQU 0x12\ncloneFn\t\t\t\tEQU 0x13\nsetClassFn\t\t\tEQU 0x14\naddArraySlotFn\t\tEQU 0x15\nstringerFn\t\t\tEQU 0x16\nhasPathFn\t\t\tEQU 0x17\nclassOfFn\t\t\tEQU 0x18\n\n\n\tMACRO\n\tBytecode $class, $num\n\n\t[ $num<7\n\tDCB $class:SHL:3 + $num\n\t|\n\tDCB $class:SHL:3 + 7\n\tDCB ($num:SHR:8):AND:0xFF\n\tDCB $num:AND:0xFF\n\t]\n\n\tMEND\n\n\n\tMACRO\n\tPop\n\tBytecode 0x00, 0\n\tMEND\n\n\tMACRO\n\tDup\n\tBytecode 0x00, 1\n\tMEND\n\n\tMACRO\n\tReturn\n\tBytecode 0x00, 2\n\tMEND\n\n\tMACRO\n\tPushSelf\n\tBytecode 0x00, 3\n\tMEND\n\n\tMACRO\n\tSetLexScope\n\tBytecode 0x00, 4\n\tMEND\n\n\tMACRO\n\tIterNext\n\tBytecode 0x00, 5\n\tMEND\n\n\tMACRO\n\tIterDone\n\tBytecode 0x00, 6\n\tMEND\n\n\tMACRO\n\tPopHandlers\n\tBytecode 0x00, 7\n\tMEND\n\n\t; 0x01 - 0x02 classes are undefined\n\n\tMACRO\n\tPush $n\n\tBytecode 0x03, $n ; 0x18 + $n\n\tMEND\n\n\tMACRO\n\tPushConstant $n\n\tBytecode 0x04, $n ; 0x20 + $n\n\tMEND\n\n\tMACRO\n\tPushInteger $n\n\tPushConstant $n:SHL:2\n\tMEND\n\n\tMACRO\n\tPushMagicPointer $n\n\tASSERT $n>=0\n\tASSERT $n<4096\n\tPushConstant $n:SHL:2 + 0x3\n\tMEND\n\n\tMACRO\n\tPushCharacter $n\n\tPushConstant $n:SHL:4 + 0x6\n\tMEND\n\n\tMACRO\n\tPushTrue\n\tPushConstant 0x1A\n\tMEND\n\n\tMACRO\n\tPushNIL\n\tPushConstant 0x2\n\tMEND\n\n\tMACRO\n\tCall $n\n\tBytecode 0x05, $n\n\tMEND\n\n\tMACRO\n\tInvoke $n\n\tBytecode 0x06, $n\n\tMEND\n\n\tMACRO\n\tSend $n\n\tBytecode 0x07, $n\n\tMEND\n\n\tMACRO\n\tSendIfDefined $n\n\tBytecode 0x08, $n\n\tMEND\n\n\tMACRO\n\tResend $n\n\tBytecode 0x09, $n\n\tMEND\n\n\tMACRO\n\tResendIfDefined $n\n\tBytecode 0x0A, $n  ; 0x50 + $n\n\tMEND\n\n\tMACRO\n\tBranch $n\n\tBytecode 0x0B, $n\n\tMEND\n\n\tMACRO\n\tBranchIfTrue $n\n\tBytecode 0x0C, $n\n\tMEND\n\n\tMACRO\n\tBranchIfFalse $n\n\tBytecode 0x0D, $n\n\tMEND\n\n\tMACRO\n\tFindVar $n\n\tBytecode 0x0E, $n\n\tMEND\n\n\tMACRO\n\tGetVar $n\n\tBytecode 0x0F, $n\n\tMEND\n\n\tMACRO\n\tMakeFrame $n\n\tBytecode 0x10, $n\n\tMEND\n\n\tMACRO\n\tMakeArray $n\n\tBytecode 0x11, $n\n\tMEND\n\n\tMACRO\n\tGetPath $n\n\tASSERT $n<2\n\tASSERT $n>=0\n\tBytecode 0x12, $n\n\tMEND\n\n\tMACRO\n\tSetPath $n\n\tASSERT $n<2\n\tASSERT $n>=0\n\tBytecode 0x13, $n\n\tMEND\n\n\tMACRO\n\tSetVar $n\n\tBytecode 0x14, $n\n\tMEND\n\n\tMACRO\n\tFindSetVar $n\n\tBytecode 0x15, $n  ; 0xA8 + $n\n\tMEND\n\n\tMACRO\n\tIncrVar $n\n\tBytecode 0x16, $n\n\tMEND\n\n\tMACRO\n\tBranchIfNotDone $n\n\tBytecode 0x17, $n\n\tMEND\n\n\tMACRO\n\tPrimitiveFn $n\n\tBytecode 0x18, $n\n\tMEND\n\n\tMACRO\n\tNewHandlers $n\n\tBytecode 0x19, $n\n\tMEND\n\n\t; 0x1A - 0x1F classes are undefined\n\n\tEND",
+   "shared": true,
+   "chars": 2689
+  },
+  {
+   "file": "PatchRemover-000000.zip/PatchRemover.sit/PatchRemover/includes/page.a",
+   "kind": "source",
+   "text": ";\n;\n;\tPage.a\n;\n;\tinclude for creating MMU tables for NOS\n;\n;\n\n\n; FILL will fill n*4 bytes with a word\n\tMACRO\n\tFILL\t$n,$word\n\n\tLCLA i\ni\tSETA 0\n\tWHILE i<$n\n\t\tDCD\t$word\ni \t\tSETA i + 1\n\tWEND\n\tMEND\n\n; LoadPage will create a MMU Table entry that loads page n*0x1000 into memory\n\tMACRO\n\tLoadPage\t$n\n\n\tDCD\t$n:SHL:12 + 0xAAE\n\tMEND\n\n; DontLoadPages will create num entries in a MMU Table that does not load a page\n\tMACRO\n\tDontLoadPages\t$num\n\n\tFILL $num,0xFFFFFAAE\n\tMEND\n\n\n\tEND",
+   "shared": true,
+   "chars": 466
+  },
+  {
+   "file": "PatchRemover-000000.zip/PatchRemover.sit/PatchRemover/includes/sound.a",
+   "kind": "source",
+   "text": ";\n;\n; sound.a\n; Newton sound definitions\n;\n; Author: Jonathan Kipling Knight\n; Created: 01/11/01\n; Modified: 01/11/01\n;\n;\n\n\tMACRO\n\tDTMFHeader $type, $numLoops, $numBlocks\n\n\tObjectHeader (($numBlocks)*20+12+10), kBinaryObject\n\tPointerRef 0x003D49BC ; 'TDTMFCodec in ROM\n\tDCB\t0,1\t\t\t\t\t\t; parameter block type (always 1)\n\tDCB\t(($type):SHR:8),(($type):AND:0xFF)     \t\t; synthesis type (0-4)\n\tDCB\t0,0\t\t\t\t\t\t; reserved (always 0)\n\tDCB\t(($numLoops):SHR:8),(($numLoops):AND:0xFF)\t; loop count\n\tDCB\t(($numBlocks):SHR:8),(($numBlocks):AND:0xFF)\t; Number of DTMF tone blocks\n\n\tMEND\n\n\tMACRO\n\tDTMFBlock $freq, $freqFrac, $sustainAmp, $lead, $attack, $decay, $sustain, $release, $peakAmp, $trail\n\n\tDCB\t(($freq):SHR:8),(($freq):AND:0xFF)\t\t; frequency integer part\n\tDCB\t(($freqFrac):SHR:8),(($freqFrac):AND:0xFF)     \t; frequency fractional part\n\tDCB\t(($sustainAmp):SHR:8),(($sustainAmp):AND:0xFF)\t; sustain amplitude\n\tDCB\t(($lead):SHR:8),(($lead):AND:0xFF)\t\t; leading silence in ms\n\tDCB\t(($attack):SHR:8),(($attack):AND:0xFF)\t\t; attack in ms\n\tDCB\t(($decay):SHR:8),(($decay):AND:0xFF)\t\t; decay in ms\n\tDCB\t(($sustain):SHR:8),(($sustain):AND:0xFF)       \t; sustain in ms\n\tDCB\t(($release):SHR:8),(($release):AND:0xFF)       \t; release in ms\n\tDCB\t(($peakAmp):SHR:8),(($peakAmp):AND:0xFF)       \t; peak amplitude\n\tDCB\t(($trail):SHR:8),(($trail):AND:0xFF)\t\t; trailing silence in ms\n\n\tMEND\n\n\tEND",
+   "shared": true,
+   "chars": 1370
+  },
+  {
+   "file": "PatchRemover-000000.zip/PatchRemover.sit/PatchRemover/includes/stream.a",
+   "kind": "source",
+   "text": ";\n;\n; stream.a\n; Newton Streamed Object Format (NSOF) definitions\n;\n; Author: Jonathan Kipling Knight\n; Created: 12/26/2000\n; Modified: 12/27/2000\n;\n;\n\n\nkNSOFversion\t\tEQU 2\nkMagicNumber\t\tEQU 0xFF\n\nkImmediateOp\t\tEQU 0\nkCharacterOp\t\tEQU 1\nkUnicodeCharacterOp\tEQU 2\nkBinaryObjectOp\t\tEQU 3\nkArrayOp\t\t\tEQU 4\nkPlainArrayOp\t\tEQU 5\nkFrameOp\t\t\tEQU 6\nkSymbolOp\t\t\tEQU 7\nkStringOp\t\t\tEQU 8\nkPrecedentOp\t\tEQU 9\nkNILOp\t\t\t\tEQU 10\nkSmallRectOp\t\tEQU 11\nkLargeBinaryOp\t\tEQU 12\n\n\tMACRO\n\tNSOFSize $n\n\n\t[ $n >= kMagicNumber\n\t\tDCB kMagicNumber\n\t\tDCB ($n:SHR:24):AND:0xFF\n\t\tDCB ($n:SHR:16):AND:0xFF\n\t\tDCB ($n:SHR:8):AND:0xFF\n\t\tDCB ($n:SHR:0):AND:0xFF\n\t|\n\t\tDCB $n\n\t]\n\n\tMEND\n\n\tMACRO\n\tNSOFString $str\n\n\tDCB\t\t\tkStringOp\n\tNSOFSize\t:LEN:$str\n\tDCB\t\t\t$str\n\n\tMEND\n\n\tMACRO\n\tNSOFSymbol $str\n\n\tDCB\t\t\tkSymbolOp\n\tNSOFSize\t:LEN:$str\n\tDCB\t\t\t$str\n\n\tMEND\n\n\tMACRO\n\tNSOFNil\n\n\tDCB\t\t\tkNILOp\n\n\tMEND\n\n\tMACRO\n\tNSOFCharacter $n\n\n\t[ $n < kMagicNumber\n\tDCB\t\t\tkCharacterOp\n\tDCB\t\t\t$n\n\t|\n\tDCB\t\t\tkUnicodeCharacterOp\n\tDCB\t\t\t($n:SHR:8):AND:0xFF\n\tDCB\t\t\t$n:AND:0xFF\n\t]\n\n\tMEND\n\n\tMACRO\n\tNSOFImmediate $r\n\n\t[ $r<kMagicNumber\n\tDCB\t\t\tkImmediateOp\n\tDCB\t\t\t$r\n\t|\n\tDCB\t\t\tkImmediateOp\n\tDCB\t\t\tkMagicNumber\n\tDCB\t\t\t($r:SHR:24):AND:0xFF\n\tDCB\t\t\t($r:SHR:16):AND:0xFF\n\tDCB\t\t\t($r:SHR:8):AND:0xFF\n\tDCB\t\t\t$r:AND:0xFF\n\t]\n\n\tMEND\n\n\tMACRO\n\tNSOFMagicPointer $n\n\n\tNSOFImmediate $n:SHL:2 + 0x11\n\n\tMEND\n\n\tMACRO\n\tNSOFInteger $n\n\n\tNSOFImmediate $n:SHL:2 + 0x00\n\n\tMEND\n\n\tMACRO\n\tNSOFTrue\n\n\tNSOFImmediate 0x1A\n\n\tMEND\n\n\tMACRO\n\tNSOFBinaryHeader $size, $class\n\n\tDCB\t\t\tkBinaryObjectOp\n\tNSOFSize\t$size\n\tNSOFSymbol\t$class\n\n\tMEND\n\n\tEND",
+   "shared": true,
+   "chars": 1535
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "PatchRemover-000000.zip",
+   "size": 37139,
+   "role": "archive",
+   "download": "added/utilites/patches/PatchRemover/PatchRemover-000000.zip",
+   "added": true
+  },
+  {
+   "file": "PatchRemover-000000.zip/Patch Remover.pkg",
+   "size": 28596,
+   "role": "package",
+   "download": "unpacked/eba15686168f/Patch Remover.pkg",
+   "added": true
+  },
+  {
+   "file": "PatchRemover-000000.zip/ROMPatch.pkg",
+   "size": 12092,
+   "role": "package",
+   "download": "unpacked/499a8eca5b1e/ROMPatch.pkg",
+   "added": true
+  },
+  {
+   "file": "PatchRemover-000000.zip/README.txt",
+   "size": 184,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "PatchRemover-000000.zip/PatchRemover.sit",
+   "size": 30418,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "PatchRemover-000000.zip/PatchRemover.sit/PatchRemover/RExMMU.s",
+   "size": 15483,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "PatchRemover-000000.zip/PatchRemover.sit/PatchRemover/RegisterPatch.stream",
+   "size": 335,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "PatchRemover-000000.zip/PatchRemover.sit/PatchRemover/PatchMunger.stream",
+   "size": 1339,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "PatchRemover-000000.zip/PatchRemover.sit/PatchRemover/.DS_Store",
+   "size": 6148,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "PatchRemover-000000.zip/PatchRemover.sit/PatchRemover/ROMPatch",
+   "size": 764,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "PatchRemover-000000.zip/PatchRemover.sit/PatchRemover/RExPatch.stream",
+   "size": 4109,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "PatchRemover-000000.zip/PatchRemover.sit/PatchRemover/RExPatch.txt",
+   "size": 1234,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "PatchRemover-000000.zip/PatchRemover.sit/PatchRemover/ROMStrmHead.s",
+   "size": 383,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "PatchRemover-000000.zip/PatchRemover.sit/PatchRemover/RegisterPatchD.stream",
+   "size": 335,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "PatchRemover-000000.zip/PatchRemover.sit/PatchRemover/Patch Remover.pkg",
+   "size": 28596,
+   "role": "package",
+   "download": "unpacked/eba15686168f/Patch Remover.pkg",
+   "added": true
+  },
+  {
+   "file": "PatchRemover-000000.zip/PatchRemover.sit/PatchRemover/ROMPatch.stream",
+   "size": 8205,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "PatchRemover-000000.zip/PatchRemover.sit/PatchRemover/Makefile",
+   "size": 1785,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "PatchRemover-000000.zip/PatchRemover.sit/PatchRemover/RExStrmHead.s",
+   "size": 395,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "PatchRemover-000000.zip/PatchRemover.sit/PatchRemover/PatchMungerD.stream",
+   "size": 1339,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "PatchRemover-000000.zip/PatchRemover.sit/PatchRemover/ROMPatch.txt",
+   "size": 1233,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "PatchRemover-000000.zip/PatchRemover.sit/PatchRemover/common.txt",
+   "size": 355,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "PatchRemover-000000.zip/PatchRemover.sit/PatchRemover/ROMPatch.pkg",
+   "size": 12092,
+   "role": "package",
+   "download": "unpacked/499a8eca5b1e/ROMPatch.pkg",
+   "added": true
+  },
+  {
+   "file": "PatchRemover-000000.zip/PatchRemover.sit/PatchRemover/RegisterPatcheMate.stream",
+   "size": 335,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "PatchRemover-000000.zip/PatchRemover.sit/PatchRemover/README.txt",
+   "size": 184,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "PatchRemover-000000.zip/PatchRemover.sit/PatchRemover/Patch.txt",
+   "size": 2313,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "PatchRemover-000000.zip/PatchRemover.sit/PatchRemover/ROMMMU.s",
+   "size": 33007,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "PatchRemover-000000.zip/PatchRemover.sit/PatchRemover/PatchMungereMate.stream",
+   "size": 1339,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "PatchRemover-000000.zip/PatchRemover.sit/PatchRemover/RExPatch.pkg",
+   "size": 7996,
+   "role": "package",
+   "download": "unpacked/cdb1bce7bf23/RExPatch.pkg",
+   "added": true
+  },
+  {
+   "file": "PatchRemover-000000.zip/PatchRemover.sit/PatchRemover/Patch Remover",
+   "size": 1632,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "PatchRemover-000000.zip/PatchRemover.sit/PatchRemover/RExPatch",
+   "size": 764,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "PatchRemover-000000.zip/PatchRemover.sit/PatchRemover/includes/sound.a",
+   "size": 1376,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "PatchRemover-000000.zip/PatchRemover.sit/PatchRemover/includes/page.a",
+   "size": 470,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "PatchRemover-000000.zip/PatchRemover.sit/PatchRemover/includes/stream.a",
+   "size": 1566,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "PatchRemover-000000.zip/PatchRemover.sit/PatchRemover/includes/package.a",
+   "size": 4472,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "PatchRemover-000000.zip/PatchRemover.sit/PatchRemover/includes/Bytecode.a",
+   "size": 2733,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "PatchRemover-000000.zip/PatchRemover.sit/PatchRemover/includes/project.a",
+   "size": 65,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "PatchRemover-000000.zip/RExPatch.pkg",
+   "size": 7996,
+   "role": "package",
+   "download": "unpacked/cdb1bce7bf23/RExPatch.pkg",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}
