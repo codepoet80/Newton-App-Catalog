@@ -259928,6 +259928,27 @@
    "folder": "NewtSol",
    "packages": [
     {
+     "file": "NewtSolAcesUp.pkg",
+     "sha1": "428e23c2ae488e6bbfa758f430d721058c4625ac",
+     "size": 5992,
+     "name": "NewtSolAcesUp:fstltna",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "(C) 2026 Marisa Giancarla",
+     "created": "2026-12-29",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "A Newton Toolkit applica"
+      }
+     ],
+     "download": "added/games/NewtSol/NewtSolAcesUp.pkg",
+     "role": "part"
+    },
+    {
      "file": "NewtSolPyramid.pkg",
      "sha1": "8f98631f8f963a86cb77b26e69c75bfd69bc52bf",
      "size": 6680,
@@ -259946,6 +259967,27 @@
       }
      ],
      "download": "added/games/NewtSol/NewtSolPyramid.pkg",
+     "role": "part"
+    },
+    {
+     "file": "NewtSolScorpion.pkg",
+     "sha1": "3f78815eae488d888055910761f4b5155e367619",
+     "size": 5400,
+     "name": "NewtSolScorpion:fstltna",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "(C) 2026 Marisa Giancarla",
+     "created": "2026-12-29",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "A Newton Toolkit applica"
+      }
+     ],
+     "download": "added/games/NewtSol/NewtSolScorpion.pkg",
      "role": "part"
     },
     {
@@ -259971,13 +260013,13 @@
     },
     {
      "file": "NewtSolYukon.pkg",
-     "sha1": "81b94daa27929b5e09c91c35dc7cf66be3175509",
-     "size": 3776,
+     "sha1": "0a259d87891d06b9c96de86c27c53b3c8405873f",
+     "size": 4144,
      "name": "NewtSolYukon:fstltna",
      "signature": "package0",
      "version": 1,
      "copyright": "(C) 2026 Marisa Giancarla",
-     "created": "2026-12-27",
+     "created": "2026-12-29",
      "autoRemove": false,
      "copyProtected": false,
      "parts": [
@@ -259991,14 +260033,14 @@
      "role": "part"
     },
     {
-     "file": "NewtSol_1.3.pkg",
-     "sha1": "f0930c46f425208f9fda0e07a4536c3bb8d965d0",
-     "size": 56784,
+     "file": "NewtSol_1.4.pkg",
+     "sha1": "b7480d0e1a60d312102f843cfdd00dd945a1b51f",
+     "size": 57192,
      "name": "NewtSol:fstltna",
      "signature": "package0",
      "version": 1,
      "copyright": "(C) 2026 Marisa Giancarla",
-     "created": "2026-12-27",
+     "created": "2026-12-29",
      "autoRemove": false,
      "copyProtected": false,
      "parts": [
@@ -260015,7 +260057,7 @@
        "viewJustify": 0
       }
      ],
-     "download": "added/games/NewtSol/NewtSol_1.3.pkg",
+     "download": "added/games/NewtSol/NewtSol_1.4.pkg",
      "role": "main"
     }
    ],
@@ -260023,12 +260065,12 @@
     {
      "file": "ReadMe-Credits.txt",
      "kind": "text",
-     "chars": 891
+     "chars": 932
     },
     {
      "file": "README.md",
      "kind": "text",
-     "chars": 4092
+     "chars": 4274
     },
     {
      "file": "LICENSE.txt",
@@ -260044,7 +260086,7 @@
    "notPackages": [],
    "origin": "added",
    "addedOn": "2026-12-28",
-   "provenance": "Version 1.3, from newtoncity.org, December 2026. By Marisa Giancarla, under the GNU GPL 3.0. Source code: github.com/fstltna/NewtSol",
+   "provenance": "Version 1.4, from the author's GitHub repository, December 2026; also at newtoncity.org. By Marisa Giancarla, under the GNU GPL 3.0. Source code: github.com/fstltna/NewtSol",
    "title": "NewtSol",
    "appSymbols": [
     "NewtSol:fstltna"
@@ -260068,13 +260110,13 @@
    "signatures": [
     "fstltna"
    ],
-   "summary": "NewtSol 1.3 Solitaire, with room for more games. For the MessagePad 2000 and 2100 (Newton OS 2.1). By Marisa Giancarla. NewtSol is the game itself. The other three packages each add a game to it. ORIGINAL SOURCE This is a copy. The original, and any newer version, is at Newton City: https://newtoncity.org/index.php/downloads/2208-our-apps/2214-newtsol Source code:\u2026",
+   "summary": "NewtSol 1.4 Solitaire, with room for more games. For the MessagePad 2000 and 2100 (Newton OS 2.1). By Marisa Giancarla. NewtSol is the game itself. The other five packages each add a game to it. ORIGINAL SOURCE This is a copy. The original, and any newer version, is at Newton City: https://newtoncity.org/index.php/downloads/2208-our-apps/2214-newtsol Source code:\u2026",
    "icon": "icons/games-newtsol.png",
    "genericIcon": false,
    "curated": [
     "compat"
    ],
-   "description": "Solitaire with Klondike, FreeCell, Golf and TriPeaks built in, plus hints, undo and rules for each game. Spider, Pyramid and Yukon are separate packages that add to it. A new game, written in 2026 for the MessagePad 2000 and 2100.",
+   "description": "Solitaire with Klondike, FreeCell, Golf and TriPeaks built in, plus hints, undo and rules for each game. Aces Up, Pyramid, Scorpion, Spider and Yukon are separate packages that add to it. A new game, written in 2026 for the MessagePad 2000 and 2100.",
    "descriptionSource": "hand"
   },
   {
@@ -260395,14 +260437,14 @@
    "folder": "NewtonDelve",
    "packages": [
     {
-     "file": "NewtonDelve_1.0.3.pkg",
-     "sha1": "7b6a9864cbec6f9e7b4a335439f7cbd62c40f3e1",
-     "size": 255848,
+     "file": "NewtonDelve_1.0.4.pkg",
+     "sha1": "c75809fecd80d3819f43fd18e554b36732bab05b",
+     "size": 256152,
      "name": "NewtonDelve:fstltna",
      "signature": "package0",
      "version": 1,
      "copyright": "(C) 2026 Marisa Giancarla",
-     "created": "2026-12-27",
+     "created": "2026-12-29",
      "autoRemove": false,
      "copyProtected": false,
      "parts": [
@@ -260419,7 +260461,7 @@
        "viewJustify": 0
       }
      ],
-     "download": "added/games/NewtonDelve/NewtonDelve_1.0.3.pkg",
+     "download": "added/games/NewtonDelve/NewtonDelve_1.0.4.pkg",
      "role": "main"
     }
    ],
@@ -260448,7 +260490,7 @@
    "notPackages": [],
    "origin": "added",
    "addedOn": "2026-12-28",
-   "provenance": "Version 1.0.3, from newtoncity.org, December 2026. By Marisa Giancarla, under the GNU GPL 3.0. Source code: github.com/fstltna/NewtonDelve",
+   "provenance": "Version 1.0.4, from the author's GitHub repository, December 2026; also at newtoncity.org. By Marisa Giancarla, under the GNU GPL 3.0. Source code: github.com/fstltna/NewtonDelve",
    "title": "NewtonDelve",
    "appSymbols": [
     "NewtonDelve:fstltna"
@@ -260472,7 +260514,7 @@
    "signatures": [
     "fstltna"
    ],
-   "summary": "NewtonDelve 1.0.3 A dungeon crawl, the Newton version of HollyDelve. For the MessagePad 2000 and 2100 (Newton OS 2.1). By Marisa Giancarla. ORIGINAL SOURCE This is a copy. The original, and any newer version, is at Newton City: https://newtoncity.org/index.php/downloads/2208-our-apps/2213-newtondelve Source code: https://github.com/fstltna/NewtonDelve FILES NewtonDelve_1.0.3.pkg README.md the\u2026",
+   "summary": "NewtonDelve 1.0.4 A dungeon crawl, the Newton version of HollyDelve. For the MessagePad 2000 and 2100 (Newton OS 2.1). By Marisa Giancarla. ORIGINAL SOURCE This is a copy. The original, and any newer version, is at Newton City: https://newtoncity.org/index.php/downloads/2208-our-apps/2213-newtondelve Source code: https://github.com/fstltna/NewtonDelve FILES NewtonDelve_1.0.4.pkg README.md the\u2026",
    "icon": "icons/games-newtondelve.png",
    "genericIcon": false,
    "curated": [
@@ -260876,14 +260918,14 @@
    "folder": "NewtonRanger",
    "packages": [
     {
-     "file": "NewtonRanger_1.0.2.pkg",
-     "sha1": "b79c19f2db2bc54611ca32468a90ab6c94cc44af",
-     "size": 92880,
+     "file": "NewtonRanger_1.0.3.pkg",
+     "sha1": "821f0d94e3bcb9880f013231dc550e403abb43d3",
+     "size": 93552,
      "name": "NewtonRanger:fstltna",
      "signature": "package0",
      "version": 1,
      "copyright": "(C) 2026 Marisa Giancarla",
-     "created": "2026-12-26",
+     "created": "2026-12-29",
      "autoRemove": false,
      "copyProtected": false,
      "parts": [
@@ -260900,7 +260942,7 @@
        "viewJustify": 0
       }
      ],
-     "download": "added/games/NewtonRanger/NewtonRanger_1.0.2.pkg",
+     "download": "added/games/NewtonRanger/NewtonRanger_1.0.3.pkg",
      "role": "main"
     }
    ],
@@ -260929,7 +260971,7 @@
    "notPackages": [],
    "origin": "added",
    "addedOn": "2026-12-28",
-   "provenance": "Version 1.0.2, from newtoncity.org, December 2026. By Marisa Giancarla, under the GNU GPL 3.0. Source code: github.com/fstltna/NewtonRanger",
+   "provenance": "Version 1.0.3, from the author's GitHub repository, December 2026; also at newtoncity.org. By Marisa Giancarla, under the GNU GPL 3.0. Source code: github.com/fstltna/NewtonRanger",
    "title": "NewtonRanger",
    "appSymbols": [
     "NewtonRanger:fstltna"
@@ -260953,7 +260995,7 @@
    "signatures": [
     "fstltna"
    ],
-   "summary": "NewtonRanger 1.0.2 A turn-based space patrol game. For the MessagePad 2000 and 2100 (Newton OS 2.1). By Marisa Giancarla. ORIGINAL SOURCE This is a copy. The original, and any newer version, is at Newton City: https://newtoncity.org/index.php/downloads/2208-our-apps/2211-newtonranger Source code: https://github.com/fstltna/NewtonRanger FILES NewtonRanger_1.0.2.pkg README.md the author's own\u2026",
+   "summary": "NewtonRanger 1.0.3 A turn-based space patrol game. For the MessagePad 2000 and 2100 (Newton OS 2.1). By Marisa Giancarla. ORIGINAL SOURCE This is a copy. The original, and any newer version, is at Newton City: https://newtoncity.org/index.php/downloads/2208-our-apps/2211-newtonranger Source code: https://github.com/fstltna/NewtonRanger FILES NewtonRanger_1.0.3.pkg README.md the author's own\u2026",
    "icon": "icons/games-newtonranger.png",
    "genericIcon": false,
    "curated": [
