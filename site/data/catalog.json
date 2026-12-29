@@ -254302,14 +254302,14 @@
    "folder": "NewtonGammon",
    "packages": [
     {
-     "file": "NewtonGammon_1.0.4.pkg",
-     "sha1": "afbcd9c38ae1b712d3908cfca499b56212529bd6",
-     "size": 84152,
+     "file": "NewtonGammon_1.0.6.pkg",
+     "sha1": "f3305bd82da03f1642a257280f9b7b96008955ce",
+     "size": 85120,
      "name": "NewtonGammon:fstltna",
      "signature": "package0",
      "version": 1,
      "copyright": "(C) 2026 Marisa Giancarla",
-     "created": "2026-12-26",
+     "created": "2026-12-29",
      "autoRemove": false,
      "copyProtected": false,
      "parts": [
@@ -254326,7 +254326,7 @@
        "viewJustify": 0
       }
      ],
-     "download": "added/games/NewtonGammon/NewtonGammon_1.0.4.pkg",
+     "download": "added/games/NewtonGammon/NewtonGammon_1.0.6.pkg",
      "role": "main"
     }
    ],
@@ -254339,7 +254339,7 @@
     {
      "file": "README.md",
      "kind": "text",
-     "chars": 5860
+     "chars": 5989
     },
     {
      "file": "LICENSE.txt",
@@ -254355,7 +254355,7 @@
    "notPackages": [],
    "origin": "added",
    "addedOn": "2026-12-28",
-   "provenance": "Version 1.0.4, from newtoncity.org, December 2026. By Marisa Giancarla, under the GNU GPL 3.0. Source code: github.com/fstltna/NewtonGammon",
+   "provenance": "Version 1.0.6, from the author's GitHub repository, December 2026; also at newtoncity.org. By Marisa Giancarla, under the GNU GPL 3.0. Source code: github.com/fstltna/NewtonGammon",
    "title": "NewtonGammon",
    "appSymbols": [
     "NewtonGammon:fstltna"
@@ -254379,7 +254379,7 @@
    "signatures": [
     "fstltna"
    ],
-   "summary": "NewtonGammon 1.0.4 A client for FIBS, the First Internet Backgammon Server. For the MessagePad 2000 and 2100 (Newton OS 2.1). By Marisa Giancarla. ORIGINAL SOURCE This is a copy. The original, and any newer version, is at Newton City: https://newtoncity.org/index.php/downloads/2208-our-apps/2210-newtongammon Source code: https://github.com/fstltna/NewtonGammon FILES NewtonGammon_1.0.4.pkg\u2026",
+   "summary": "NewtonGammon 1.0.6 A client for FIBS, the First Internet Backgammon Server. For the MessagePad 2000 and 2100 (Newton OS 2.1). By Marisa Giancarla. ORIGINAL SOURCE This is a copy. The original, and any newer version, is at Newton City: https://newtoncity.org/index.php/downloads/2208-our-apps/2210-newtongammon Source code: https://github.com/fstltna/NewtonGammon FILES NewtonGammon_1.0.6.pkg\u2026",
    "icon": "icons/games-newtongammon.png",
    "genericIcon": false,
    "requires": [
@@ -254402,33 +254402,31 @@
    "folder": "NewtonGo",
    "packages": [
     {
-     "file": "NewtonGo_1.4.0.pkg",
-     "sha1": "7bafee7caf72c4101bd36fde33207f61323a9a81",
-     "size": 70672,
-     "name": "NewtonGo:fstltna",
-     "signature": "package1",
-     "version": 140,
-     "copyright": "\u00a92026 Marisa Giancarla - https://newtoncity.org",
-     "created": "2026-12-21",
+     "file": "NewtonGo_1.4.3.pkg",
+     "sha1": "345aaf1ed372549a318da0383e63dab62aee4686",
+     "size": 83080,
+     "name": "Go:fstltna",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "(C) 2026 Marisa Giancarla",
+     "created": "2026-12-29",
      "autoRemove": false,
      "copyProtected": false,
      "parts": [
       {
        "type": "form",
        "kind": "frames",
-       "info": "Newton Toolkit 1.6.4b3; platform file Newton 2.1 v5",
-       "platform": "Newton 2.1",
-       "app": "NewtonGo:fstltna",
-       "title": "NewtonGo",
+       "info": "A Newton Toolkit applica",
+       "app": "Go:fstltna",
+       "title": "Go",
        "viewSize": [
         240,
         320
        ],
-       "viewJustify": 0,
-       "iconPro": true
+       "viewJustify": 0
       }
      ],
-     "download": "added/games/NewtonGo/NewtonGo_1.4.0.pkg",
+     "download": "added/games/NewtonGo/NewtonGo_1.4.3.pkg",
      "role": "main"
     }
    ],
@@ -254441,7 +254439,7 @@
     {
      "file": "README.md",
      "kind": "text",
-     "chars": 7503
+     "chars": 8764
     },
     {
      "file": "LICENSE.txt",
@@ -254457,10 +254455,10 @@
    "notPackages": [],
    "origin": "added",
    "addedOn": "2026-12-28",
-   "provenance": "Version 1.4.0, from newtoncity.org, December 2026. By Marisa Giancarla, under the GNU GPL 3.0. Source code: github.com/fstltna/NewtonGo",
-   "title": "NewtonGo",
+   "provenance": "Version 1.4.3, from the author's GitHub repository, December 2026; also at newtoncity.org. By Marisa Giancarla, under the GNU GPL 3.0. Source code: github.com/fstltna/NewtonGo",
+   "title": "Newton Go",
    "appSymbols": [
-    "NewtonGo:fstltna"
+    "Go:fstltna"
    ],
    "kind": "application",
    "compat": {
@@ -254481,13 +254479,109 @@
    "signatures": [
     "fstltna"
    ],
-   "summary": "NewtonGo 1.4.0 The game of Go. For the MessagePad 2000 and 2100 (Newton OS 2.1). By Marisa Giancarla. ORIGINAL SOURCE This is a copy. The original, and any newer version, is at Newton City: https://newtoncity.org/index.php/downloads/2208-our-apps/2209-newtongo Source code: https://github.com/fstltna/NewtonGo FILES NewtonGo_1.4.0.pkg README.md the author's own readme: how to play, and how to build\u2026",
+   "summary": "NewtonGo 1.4.3 The game of Go. For the MessagePad 2000 and 2100 (Newton OS 2.1). By Marisa Giancarla. ORIGINAL SOURCE This is a copy. The original, and any newer version, is at Newton City: https://newtoncity.org/index.php/downloads/2208-our-apps/2209-newtongo Source code: https://github.com/fstltna/NewtonGo FILES NewtonGo_1.4.3.pkg README.md the author's own readme: how to play, and how to build\u2026",
    "icon": "icons/games-newtongo.png",
    "genericIcon": false,
    "curated": [
     "compat"
    ],
    "description": "The game of Go on 9x9, 13x13 and 19x19 boards. Play a friend on one Newton, play against the Newton itself, or go online to IGS (Pandanet) and similar servers through Newton Internet Enabler. A new game, written in 2026 for the MessagePad 2000 and 2100.",
+   "descriptionSource": "hand"
+  },
+  {
+   "id": "games-newtonlodge",
+   "path": "games/NewtonLodge",
+   "category": [
+    "games"
+   ],
+   "folder": "NewtonLodge",
+   "packages": [
+    {
+     "file": "NewtonLodge_1.0.0.pkg",
+     "sha1": "06a47cfe85b8ad41ed6d2a3349ac98c117883c4c",
+     "size": 62408,
+     "name": "NewtonLodge:fstltna",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "(C) 2026 Marisa Giancarla",
+     "created": "2026-12-29",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit applica",
+       "app": "NewtonLodge:fstltna",
+       "title": "NewtonLodge",
+       "viewSize": [
+        240,
+        320
+       ],
+       "viewJustify": 0
+      }
+     ],
+     "download": "added/games/NewtonLodge/NewtonLodge_1.0.0.pkg",
+     "role": "main"
+    }
+   ],
+   "docs": [
+    {
+     "file": "ReadMe-Credits.txt",
+     "kind": "text",
+     "chars": 800
+    },
+    {
+     "file": "README.md",
+     "kind": "text",
+     "chars": 2639
+    },
+    {
+     "file": "LICENSE.txt",
+     "kind": "text",
+     "shared": true,
+     "chars": 35128,
+     "textDownload": "unpacked/0ab3587a6a9d/LICENSE.txt",
+     "textSize": 35128
+    }
+   ],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-29",
+   "provenance": "Version 1.0.0, from the author's GitHub repository, December 2026; also at newtoncity.org. By Marisa Giancarla, under the GNU GPL 3.0. Source code: github.com/fstltna/NewtonLodge",
+   "title": "NewtonLodge",
+   "appSymbols": [
+    "NewtonLodge:fstltna"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "2.1",
+    "os1": false,
+    "os20": false,
+    "os21": true,
+    "mp100": false,
+    "mp120_20": false,
+    "mp2000": true,
+    "emate": false,
+    "viewSize": [
+     240,
+     320
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "fstltna"
+   ],
+   "summary": "NewtonLodge 1.0.0 Six small games played on the nine windows of an inn at night. For the MessagePad 2000 and 2100 (Newton OS 2.1). By Marisa Giancarla. ORIGINAL SOURCE This is a copy. The original, and any newer version, is at Newton City: https://newtoncity.org/index.php/downloads/2208-our-apps/2217-newtonlodge Source code: https://github.com/fstltna/NewtonLodge FILES NewtonLodge_1.0.0.pkg\u2026",
+   "icon": "icons/games-newtonlodge.png",
+   "genericIcon": false,
+   "curated": [
+    "compat",
+    "title"
+   ],
+   "description": "Six small games played on the nine windows of an inn at night: Bedtime, Lamplighter, Three Windows, Where's the Cat?, Night Watch and Music Box. A new game, written in 2026 for the MessagePad 2000 and 2100.",
    "descriptionSource": "hand"
   },
   {
@@ -257556,14 +257650,14 @@
    "folder": "NewtonHotline",
    "packages": [
     {
-     "file": "NewtonHotline_1.0.2.pkg",
-     "sha1": "421c80aa2e58ae8f69873040093f826078854ea0",
-     "size": 70264,
+     "file": "NewtonHotline_1.0.3.pkg",
+     "sha1": "47a6b5548567855fabf4016dec1a57c59cd22566",
+     "size": 70440,
      "name": "NewtonHotline:fstltna",
      "signature": "package0",
      "version": 1,
      "copyright": "(C) 2026 Marisa Giancarla",
-     "created": "2026-12-28",
+     "created": "2026-12-29",
      "autoRemove": false,
      "copyProtected": false,
      "parts": [
@@ -257580,7 +257674,7 @@
        "viewJustify": 0
       }
      ],
-     "download": "added/internet/NewtonHotline/NewtonHotline_1.0.2.pkg",
+     "download": "added/internet/NewtonHotline/NewtonHotline_1.0.3.pkg",
      "role": "main"
     }
    ],
@@ -257609,7 +257703,7 @@
    "notPackages": [],
    "origin": "added",
    "addedOn": "2026-12-28",
-   "provenance": "Version 1.0.2, from the author's GitHub repository, December 2026; also at newtoncity.org. By Marisa Giancarla, under the GNU GPL 3.0. Source code: github.com/fstltna/NewtonHotline",
+   "provenance": "Version 1.0.3, from the author's GitHub repository, December 2026; also at newtoncity.org. By Marisa Giancarla, under the GNU GPL 3.0. Source code: github.com/fstltna/NewtonHotline",
    "title": "NewtonHotline",
    "appSymbols": [
     "NewtonHotline:fstltna"
@@ -257633,7 +257727,7 @@
    "signatures": [
     "fstltna"
    ],
-   "summary": "NewtonHotline 1.0.2 A chat-only Hotline client. For the MessagePad 2000 and 2100 (Newton OS 2.1). By Marisa Giancarla. ORIGINAL SOURCE This is a copy. The original, and any newer version, is at Newton City: https://newtoncity.org/index.php/downloads/2208-our-apps/2216-newtonhotline Source code: https://github.com/fstltna/NewtonHotline FILES NewtonHotline_1.0.2.pkg README.md the author's own\u2026",
+   "summary": "NewtonHotline 1.0.3 A chat-only Hotline client. For the MessagePad 2000 and 2100 (Newton OS 2.1). By Marisa Giancarla. ORIGINAL SOURCE This is a copy. The original, and any newer version, is at Newton City: https://newtoncity.org/index.php/downloads/2208-our-apps/2216-newtonhotline Source code: https://github.com/fstltna/NewtonHotline FILES NewtonHotline_1.0.3.pkg README.md the author's own\u2026",
    "icon": "icons/internet-newtonhotline.png",
    "genericIcon": false,
    "requires": [

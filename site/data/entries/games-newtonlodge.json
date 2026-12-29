@@ -1,0 +1,62 @@
+{
+ "id": "games-newtonlodge",
+ "docs": [
+  {
+   "file": "ReadMe-Credits.txt",
+   "kind": "text",
+   "text": "NewtonLodge 1.0.0\nSix small games played on the nine windows of an inn at night.\nFor the MessagePad 2000 and 2100 (Newton OS 2.1).\n\nBy Marisa Giancarla.\n\nORIGINAL SOURCE\nThis is a copy. The original, and any newer version, is at Newton City:\n  https://newtoncity.org/index.php/downloads/2208-our-apps/2217-newtonlodge\nSource code:\n  https://github.com/fstltna/NewtonLodge\n\nFILES\n  NewtonLodge_1.0.0.pkg\n  README.md    the author's own readme: how to play, and how to build it\n  LICENSE.txt  the license\n\nLICENSE\nFree software under the GNU General Public License, version 3. You may use,\nshare and change it under the terms in LICENSE.txt. The packages here are\nexactly as the author published them.\n\nCopied from Newton City in December 2026 for the Newton App Catalog,\nhttps://www.newtonarchive.org/",
+   "chars": 800
+  },
+  {
+   "file": "README.md",
+   "kind": "text",
+   "text": "# NewtonLodge\n\nVersion 1.0.0. See [CHANGELOG.md](CHANGELOG.md) for what changed in each version.\n\nSix small games for the MessagePad 2000/2100 (Newton OS 2.1), all played on the nine windows of an inn at night. Made for the upright screen; it fits sideways too.\n\n![Bedtime, Three Windows and Where's the Cat?, from the test simulator](screenshots.png)\n\n## The games\n\n| Game | What you do |\n|---|---|\n| Bedtime | Tapping a window switches it and its neighbors. Make them all dark |\n| Lamplighter | Repeat the order the windows lit up in. It gets one longer each time |\n| Three Windows | Three cats in a row beats the innkeeper's curtains |\n| Where's the Cat? | Work out which three rooms the cat went through, in order, in eight guesses |\n| Night Watch | Tap each window that lights up before it goes dark |\n| Music Box | Play a tune of up to 60 notes and hear it again. It is kept |\n\n**Games** chooses one, **New** begins again. **Hear** and **Play** appear where there is something to hear. The **i** button has Help, About and Prefs (sound). Records are saved; a game in progress is not.\n\n## Installing\n\nInstall `NewtonLodge.pkg` (about 62 KB) like any other package.\n\n## Files\n\n`NewtonLodge.pkg` is the package. `NewtonLodge.ns` and `NewtonLodge.f` (Mac line ends, for NTK) are joined from `src/` by `python3 pkg/join.py`: change things in `src/`. `tools/` makes the sounds and the icon, `tests/` has a simulated Newton.\n\n## Building with NTK 1.6.4\n\n1. **File > New Project**, then **Project > Settings**: Application Name `NewtonLodge`, Application Symbol `NewtonLodge:fstltna`, Platform `Newton 2.1`.\n2. Add `NewtonLodge.f` to the project.\n3. **File > New Layout**, draw one plain **clView**, save it as `NewtonLodge.lyt`, add it and mark it as the main layout. Keep `NewtonLodge.f` above it.\n4. Give the clView an **afterScript** slot:\n\n   ```\n   foreach slot, val in kLgBase do thisView.(slot) := val;\n   ```\n\n5. For the icon, copy `icon/NewtonLodge Icons` with its `.rsrc` and `.finf` entries into the BasiliskII shared folder and add it to the project.\n6. **Project > Build Package**.\n\n## Building without NTK\n\nBuild [tntk](https://github.com/ekoeppen/tntk) with `pkg/newt0-fixes.patch` applied, as in NewtonGo's README, then:\n\n    python3 pkg/build.py ../tntk/build/tntk ../tntk/examples/native\n\n## What's been tested\n\n`python3 tests/test_game.py` plays all six games in a simulated Newton; with `-p` it plays the compiled package.\n\nIn Einstein, it has been run and looks right.\n\n**Not tested yet:** a real Newton (including its speed and sound), and building in NTK.\n\n## License\n\nGPL v3, see `LICENSE`. (C) 2026 Marisa Giancarla",
+   "chars": 2639
+  },
+  {
+   "file": "LICENSE.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 35128,
+   "textDownload": "unpacked/0ab3587a6a9d/LICENSE.txt",
+   "textSize": 35128,
+   "preview": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU General Public License is a free, copyleft license for\nsoftware and other kinds of works.\n\n  The licenses for most software and other practical works are designed\nto take away your freedom to share and change the works.  By contrast,\nthe GNU General Public License is intended to guara"
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "LICENSE.txt",
+   "size": 35149,
+   "role": "document",
+   "kind": "text",
+   "download": "added/games/NewtonLodge/LICENSE.txt",
+   "added": true
+  },
+  {
+   "file": "NewtonLodge_1.0.0.pkg",
+   "size": 62408,
+   "role": "package",
+   "download": "added/games/NewtonLodge/NewtonLodge_1.0.0.pkg",
+   "added": true
+  },
+  {
+   "file": "README.md",
+   "size": 2640,
+   "role": "document",
+   "kind": "text",
+   "download": "added/games/NewtonLodge/README.md",
+   "added": true
+  },
+  {
+   "file": "ReadMe-Credits.txt",
+   "size": 801,
+   "role": "document",
+   "kind": "text",
+   "download": "added/games/NewtonLodge/ReadMe-Credits.txt",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}
