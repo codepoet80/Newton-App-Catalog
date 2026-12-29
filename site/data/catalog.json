@@ -29535,6 +29535,7 @@
     "internet-newtchatfull",
     "internet-newtonhotline",
     "internet-raissa1-2",
+    "internet-email-mailv6-0-0",
     "internet-web-browsers-courier1-1-1",
     "internet-web-browsers-oboe"
    ]
@@ -264420,6 +264421,94 @@
     "title"
    ],
    "description": "A news and headline reader for RSS 0.91 and 1.0 feeds, with folders and scheduled updates. Source code is included.",
+   "descriptionSource": "hand"
+  },
+  {
+   "id": "internet-email-mailv6-0-0",
+   "path": "internet/email/MailV6.0.0",
+   "category": [
+    "internet",
+    "email"
+   ],
+   "folder": "MailV6.0.0",
+   "packages": [
+    {
+     "file": "MailV-6.0.0.pkg",
+     "sha1": "039e9cf2e933f5dac273824987f5cee1bc4dc42c",
+     "size": 199148,
+     "name": "mail:simple",
+     "signature": "package1",
+     "version": 600,
+     "copyright": "\u00a91997-2008 Simon Bell. All rights reserved.",
+     "created": "2026-11-20",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": ":Objects:SM.sym@0x00007E30",
+       "title": "Mail V",
+       "iconPro": true
+      }
+     ],
+     "download": "added/internet/email/MailV6.0.0/MailV-6.0.0.pkg",
+     "role": "main"
+    }
+   ],
+   "docs": [
+    {
+     "file": "ReadMe-Credits.txt",
+     "kind": "text",
+     "chars": 654
+    },
+    {
+     "file": "README.md",
+     "kind": "text",
+     "chars": 4992
+    },
+    {
+     "file": "LICENSE.md",
+     "kind": "text",
+     "chars": 9787
+    }
+   ],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-29",
+   "provenance": "Version 6.0.0, from github.com/fstltna/MailV, December 2026; also at newtoncity.org. By Simon Bell, updated by Marisa Giancarla, under the Open Software License 2.1.",
+   "title": "Mail V 6.0",
+   "appSymbols": [],
+   "kind": "extension",
+   "compat": {
+    "minOS": "2.0",
+    "os1": false,
+    "os20": true,
+    "os21": true,
+    "mp100": false,
+    "mp120_20": true,
+    "mp2000": true,
+    "emate": true,
+    "viewSize": null,
+    "basis": "inferred"
+   },
+   "signatures": [],
+   "summary": "Mail V 6.0.0 An email program for the Newton (IMAP, POP and SMTP). By Simon Bell. Version 6.0.0 is an updated build by Marisa Giancarla. ORIGINAL SOURCE This is a copy. The original, and any newer version, is at: https://github.com/fstltna/MailV Also at Newton City: https://newtoncity.org/index.php/downloads/3-newton/13-internet FILES MailV-6.0.0.pkg README.md what changed, and how to build it\u2026",
+   "icon": "icons/internet-email-mailv6-0-0.png",
+   "genericIcon": false,
+   "requires": [
+    "apple-software-internet"
+   ],
+   "note": "It works from the In/Out Box and has no app to open. Remove any older Mail V first.",
+   "curated": [
+    "kind",
+    "note",
+    "requires",
+    "title"
+   ],
+   "description": "An email program for IMAP, POP and SMTP. This is Marisa Giancarla's 2026 update of Simon Bell's Mail V, with fixes for modern mail servers and for crashes on unusual messages.",
    "descriptionSource": "hand"
   },
   {
