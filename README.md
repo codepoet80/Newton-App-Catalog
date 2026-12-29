@@ -42,6 +42,8 @@ Inferred per entry (`compat` in `catalog.json`), marked `basis: inferred`:
 - **emate** (eMate 300, 480 x 320): the main view is at most about 320 high.
 
 An app that opened in the emulator is marked as tested on the MessagePad 2000.
+Results from a real Newton, for apps the emulator could not open, are kept by hand in
+`site/data/real-newton.json`; those that opened are marked as tested on that model.
 
 ## Layout
 

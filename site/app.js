@@ -69,7 +69,7 @@
       '<div class="title">' + esc(e.title) + (e.firstPublished >= 2026 ? ' <span class="added" title="First published in ' + esc(e.firstPublished) + '">new</span>' : '') + '</div>' +
       (m ? '<div class="matched">includes ' + esc(m.name) + (m.role && m.role !== 'part' ? ' (' + esc(ROLES[m.role] || m.role) + ')' : '') + '</div>' : '') +
       '<div class="sub">' + esc(KINDS[e.kind] || e.kind) + (e.compat && e.compat.minOS ? ' · ' + esc(e.compat.minOS) + '+' : '') +
-      (e.compat && e.compat.tested ? ' · <span title="Opened in the emulator">&#10003;</span>' : '') + '</div></a>';
+      (e.compat && e.compat.tested ? ' · <span title="' + (e.run && e.run.opened ? 'Opened in the emulator' : 'Opened on a real Newton') + '">&#10003;</span>' : '') + '</div></a>';
   }
   var shown = PAGE;
   var $ = function (id) { return document.getElementById(id); };
@@ -264,6 +264,11 @@
         '<p class="sub">' + (e.descriptionSource === 'title' ? 'Description inferred from file name.' :
           'Description inferred from files.') + '</p>' : '') + '</div>' : '';
     if (shots || blurb) h += '<div class="lead">' + shots + blurb + '</div>';
+    if (e.real) {
+      h += '<h2>Tested on a real Newton</h2><p class="sub">' + (e.real.opened ? 'Opened' : 'Did not work') + ' on a ' +
+        esc(e.real.device) + ' (' + esc(e.real.os) + ')' + (e.real.result ? ': ' + esc(e.real.result) : '') + '.' +
+        (e.real.screenshot ? ' The screenshot was taken on it.' : '') + '</p>';
+    }
     if (e.run && e.run.installs) {
       // extensions, drivers, fonts: installed, not opened
       h += '<h2>Emulator Compatibility</h2><p class="sub">Installed in Einstein (MessagePad 2000, Newton 2.1):</p><ul class="installs">' +
@@ -676,14 +681,33 @@
     });
   }
 
+  // real-newton.json: what happened on a real Newton, for apps the emulator could not open
+  function mergeReal(data, tests) {
+    if (!tests) return;
+    data.entries.forEach(function (e) {
+      var r = tests[e.id];
+      if (!r) return;
+      e.real = r;
+      if (!r.opened) return;
+      if (r.screenshot && !(e.screenshots && e.screenshots.length)) e.screenshots = [r.screenshot];
+      if (e.compat) {
+        e.compat.tested = e.compat.tested || {};
+        e.compat.tested[r.badge] = true;
+      }
+    });
+  }
+
   getJSON('config.json', function (cfg) {
     config = cfg || {};
   getJSON('home.json', function (h) {
     home = h || {};
   getJSON('data/catalog.json', function (data) {
     getJSON('data/emulator.json', function (runs) {
+    getJSON('data/real-newton.json', function (tests) {
       merge(data, runs);
+      mergeReal(data, tests);
       init(data);
+    });
     });
   });
   });
