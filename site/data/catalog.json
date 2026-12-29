@@ -319,6 +319,7 @@
   "ON": "On Technology, Inc.",
   "Gicque": "Trois Gicqu\u00e8 Studios",
   "packman:ICS": "Innovative Computer Solutions",
+  "JMT": "JMT",
   "Ascribe": "Ascribe Software, Inc.",
   "OzNUG": "OzNUG Australia",
   "StJ": "St. John Morrison",
@@ -414,7 +415,6 @@
   "SRL_Data": "Ted Ling and SRL Data",
   "OpenAI": "kcupit; developed with ChatGPT Astra & Sol",
   "TOUHOU": "vladkorotnev",
-  "JMT": "JMT",
   "RedBoxSw": "Fantastica UK Ltd, Portions",
   "HGP": "HGP",
   "ARROYO": "ARROYO",
@@ -200505,20 +200505,199 @@
      ],
      "download": "unna/utilites/NewtCase1.2/NewtCase 1.2.pkg",
      "role": "main"
+    },
+    {
+     "file": "Bookcase.pkg",
+     "sha1": "0218b5ad0c23e733966a479fb12b8978015082f7",
+     "size": 10676,
+     "name": "Bookcase:JMT",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91994 Apple Computer. All rights reserved.",
+     "created": "1994-08-09",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "Bookcase:JMT",
+       "title": "Bookcase",
+       "viewSize": [
+        212,
+        168
+       ]
+      }
+     ],
+     "download": "added/utilites/NewtCase1.2/Bookcase.pkg",
+     "role": "part"
+    },
+    {
+     "file": "NewtCase-12.sit/NewtCase.pkg",
+     "sha1": "cded6257baed3f16f00d9a6c6cc264ddb6753fd0",
+     "size": 39328,
+     "name": "NewtCase:ICS",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91994 Innovative Computer Solutions. All rights reserved.",
+     "created": "1995-02-21",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "form",
+       "app": "newtcase:ICS",
+       "title": "NewtCase",
+       "viewSize": [
+        236,
+        315
+       ]
+      }
+     ],
+     "download": "unpacked/cded6257baed/NewtCase.pkg",
+     "role": "part"
+    },
+    {
+     "file": "NewtCase-12.sit/Bookcase.pkg",
+     "sha1": "0218b5ad0c23e733966a479fb12b8978015082f7",
+     "size": 10676,
+     "name": "Bookcase:JMT",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91994 Apple Computer. All rights reserved.",
+     "created": "1994-08-09",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "Bookcase:JMT",
+       "title": "Bookcase",
+       "viewSize": [
+        212,
+        168
+       ]
+      }
+     ],
+     "download": "unpacked/0218b5ad0c23/Bookcase.pkg",
+     "role": "part"
+    },
+    {
+     "file": "nwtcse12.zip/NWTCSE12.PKG",
+     "sha1": "cded6257baed3f16f00d9a6c6cc264ddb6753fd0",
+     "size": 39328,
+     "name": "NewtCase:ICS",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91994 Innovative Computer Solutions. All rights reserved.",
+     "created": "1995-02-21",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "form",
+       "app": "newtcase:ICS",
+       "title": "NewtCase",
+       "viewSize": [
+        236,
+        315
+       ]
+      }
+     ],
+     "download": "unpacked/cded6257baed/NWTCSE12.PKG",
+     "role": "part"
+    },
+    {
+     "file": "nwtcse12.zip/BOOKCASE.PKG",
+     "sha1": "0218b5ad0c23e733966a479fb12b8978015082f7",
+     "size": 10676,
+     "name": "Bookcase:JMT",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91994 Apple Computer. All rights reserved.",
+     "created": "1994-08-09",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit application",
+       "app": "Bookcase:JMT",
+       "title": "Bookcase",
+       "viewSize": [
+        212,
+        168
+       ]
+      }
+     ],
+     "download": "unpacked/0218b5ad0c23/BOOKCASE.PKG",
+     "role": "part"
     }
    ],
    "docs": [
     {
+     "file": "ReadMe.WRI",
+     "kind": "word",
+     "chars": 36824,
+     "textDownload": "unpacked/ccfb34b89cd8/ReadMe.txt",
+     "textSize": 59532
+    },
+    {
+     "file": "NewtCase-12.sit/ReadMe.WRI",
+     "kind": "word",
+     "chars": 36824,
+     "textDownload": "unpacked/ccfb34b89cd8/ReadMe.txt",
+     "textSize": 59532
+    },
+    {
+     "file": "nwtcse12.zip/README.WRI",
+     "kind": "word",
+     "chars": 36824,
+     "textDownload": "unpacked/ccfb34b89cd8/README.txt",
+     "textSize": 59532
+    },
+    {
      "file": "NewtCase 1.2 Documentation.txt",
      "kind": "text",
      "chars": 12346
+    },
+    {
+     "file": "ReadMe.Mac",
+     "kind": "source",
+     "chars": 12472
+    },
+    {
+     "file": "NewtCase-12.sit/ReadMe.Mac",
+     "kind": "source",
+     "chars": 12472
     }
    ],
    "images": 0,
-   "archives": [],
+   "archives": [
+    {
+     "file": "NewtCase-12.sit",
+     "unpacked": true
+    },
+    {
+     "file": "nwtcse12.zip",
+     "unpacked": true
+    }
+   ],
    "notPackages": [],
+   "updatedOn": "2026-12-28",
+   "provenance": "From UNNA (www.unna.org), where it was filed after the 2006 copy this catalog began with.",
+   "atUnna": true,
    "title": "NewtCase",
    "appSymbols": [
+    "Bookcase:JMT",
     "newtcase:ICS"
    ],
    "kind": "application",
@@ -200538,13 +200717,14 @@
     "basis": "inferred"
    },
    "signatures": [
-    "ICS"
+    "ICS",
+    "JMT"
    ],
-   "summary": "NewtCase 1.2(C)1994 Innovative Computer Solutions, All Rights ReservedWritten by Dan Rowley, Documentation/Graphics by Tom CollinsATTENTION: Please read this file entirely, especially the Warnings and Disclaimers section. If you do not understand how NewtCase works, you may run into some surprises. Archived packages ARE NOT BACKED UP through the Connection Kit. DO NOT archive packages with\u2026",
+   "summary": "NewtCase 1.2 (C)1994-5 Innovative Computer Solutions, All Rights Reserved Written by Dan Rowley, Documentation/Graphics by Tom Collins ATTENTION: Please read this file entirely, especially the Warnings and Disclaimers section. If you do not understand how NewtCase works, you may run into some surprises. Archived packages ARE NOT BACKED UP through the Connection Kit. DO NOT archive packages with\u2026",
    "icon": "icons/utilites-newtcase1-2.png",
    "genericIcon": false,
-   "description": "A utility for the Newton with accompanying documentation and warnings on its use.",
-   "descriptionSource": "files"
+   "description": "Archives packages to save memory and tidy the Extras drawer, and launches or reinstalls them when needed. By Innovative Computer Solutions, 1994. Comes with Tibbott's Bookcase 1.2, for managing Newton books.",
+   "descriptionSource": "about"
   },
   {
    "id": "utilites-newttools",
@@ -213683,6 +213863,90 @@
      ],
      "download": "unna/utilites/hwr_enhancements/GraffitiPatch1.6/GP16-Top.pkg",
      "role": "part"
+    },
+    {
+     "file": "GraffitiPatch-16.sit/GP16-Top.pkg",
+     "sha1": "6ff31f0c73df7fb65937ceecaa58f22749ee5e9b",
+     "size": 9616,
+     "name": "GraffitiPatch:ICS",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91995 Innovative Computer Solutions",
+     "created": "1995-07-17",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "unpacked/6ff31f0c73df/GP16-Top.pkg",
+     "role": "part"
+    },
+    {
+     "file": "GraffitiPatch-16.sit/GP16-Rgt.pkg",
+     "sha1": "8bc7eb2177478f59ec41c0a813834700675d1991",
+     "size": 9624,
+     "name": "GraffitiPatch:ICS",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91995 Innovative Computer Solutions",
+     "created": "1995-07-17",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "unpacked/8bc7eb217747/GP16-Rgt.pkg",
+     "role": "part"
+    },
+    {
+     "file": "gpatch16.zip/GP16-TOP.PKG",
+     "sha1": "6ff31f0c73df7fb65937ceecaa58f22749ee5e9b",
+     "size": 9616,
+     "name": "GraffitiPatch:ICS",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91995 Innovative Computer Solutions",
+     "created": "1995-07-17",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "unpacked/6ff31f0c73df/GP16-TOP.PKG",
+     "role": "part"
+    },
+    {
+     "file": "gpatch16.zip/GP16-RGT.PKG",
+     "sha1": "8bc7eb2177478f59ec41c0a813834700675d1991",
+     "size": 9624,
+     "name": "GraffitiPatch:ICS",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91995 Innovative Computer Solutions",
+     "created": "1995-07-17",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "unpacked/8bc7eb217747/GP16-RGT.PKG",
+     "role": "part"
     }
    ],
    "docs": [
@@ -213692,14 +213956,41 @@
      "chars": 13760
     },
     {
+     "file": "gpatch16.zip/README.WRI",
+     "kind": "word",
+     "chars": 13760
+    },
+    {
+     "file": "GraffitiPatch-16.sit/ReadMe.WRI",
+     "kind": "word",
+     "chars": 13760
+    },
+    {
      "file": "ReadMe.mac",
+     "kind": "source",
+     "chars": 7778
+    },
+    {
+     "file": "GraffitiPatch-16.sit/ReadMe.mac",
      "kind": "source",
      "chars": 7778
     }
    ],
    "images": 0,
-   "archives": [],
+   "archives": [
+    {
+     "file": "GraffitiPatch-16.sit",
+     "unpacked": true
+    },
+    {
+     "file": "gpatch16.zip",
+     "unpacked": true
+    }
+   ],
    "notPackages": [],
+   "updatedOn": "2026-12-28",
+   "provenance": "From UNNA (www.unna.org), where it was filed after the 2006 copy this catalog began with.",
+   "atUnna": true,
    "title": "GraffitiPatch",
    "appSymbols": [],
    "kind": "extension",
@@ -229314,6 +229605,48 @@
      ],
      "download": "unna/utilites/patches/PrefsPatch1.2/PrefsPatch.pkg",
      "role": "main"
+    },
+    {
+     "file": "PrefsPatch-12.sit/PrefsPatch.pkg",
+     "sha1": "52405032777d575fc0a0d1227505ad7900365d95",
+     "size": 4776,
+     "name": "PrefsPatch:ICS",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91994 Innovative Computer Solutions",
+     "created": "1994-12-04",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "unpacked/52405032777d/PrefsPatch.pkg",
+     "role": "part"
+    },
+    {
+     "file": "prfpch12.zip/PrefsPatch.pkg",
+     "sha1": "52405032777d575fc0a0d1227505ad7900365d95",
+     "size": 4776,
+     "name": "PrefsPatch:ICS",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "\u00a91994 Innovative Computer Solutions",
+     "created": "1994-12-04",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "unpacked/52405032777d/PrefsPatch.pkg",
+     "role": "part"
     }
    ],
    "docs": [
@@ -229323,14 +229656,41 @@
      "chars": 4026
     },
     {
+     "file": "PrefsPatch-12.sit/ReadMe.dos",
+     "kind": "text",
+     "chars": 4026
+    },
+    {
+     "file": "prfpch12.zip/ReadMe.dos",
+     "kind": "text",
+     "chars": 4026
+    },
+    {
      "file": "ReadMe.mac",
+     "kind": "source",
+     "chars": 3994
+    },
+    {
+     "file": "PrefsPatch-12.sit/ReadMe.mac",
      "kind": "source",
      "chars": 3994
     }
    ],
    "images": 0,
-   "archives": [],
+   "archives": [
+    {
+     "file": "PrefsPatch-12.sit",
+     "unpacked": true
+    },
+    {
+     "file": "prfpch12.zip",
+     "unpacked": true
+    }
+   ],
    "notPackages": [],
+   "updatedOn": "2026-12-28",
+   "provenance": "From UNNA (www.unna.org), where it was filed after the 2006 copy this catalog began with.",
+   "atUnna": true,
    "title": "PrefsPatch",
    "appSymbols": [],
    "kind": "extension",
