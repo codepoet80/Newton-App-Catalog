@@ -6,6 +6,12 @@
    "kind": "text",
    "text": "nBattleship 2.5Last Update: March 9, 1998Copyright 1995-1998 Foundation Systems and Adam Tow\n\nAbout nBattleship\n\nnBattleship brings the classic game of sink or be sunk to yourNewton! The object is to sink your opponent's ships she sinks yours.With nBattleship for the Newton, you can take on computer opponentsranging from easy to downright vicious. Or, you may bump headsagainst human opponents, using either one or two Newtons.In nBattleship, you hide your ships -- carrier (length 5), Battleship (4),cruiser (3), submarine (3), and destroyer (2) -- on a 10x10 grid. Afteryour opponent does the same, you alternate turns trying to destroy eachothers ships. The first person who sinks all of her opponent'sships wins.nBattleship is FREE for use by the entire Newton community!nBattleship Features\n\n  o FREE.  o IR-Enabled. Never again is your Newton an island for games!\nPlay against a friend anytime, anywhere! Great way to break the\nice at user group meetings, to pass the time during meetings and\nclasses, or to impress your friends!  o Multiple Computer AI's. Ranging from easy to hard, these AI's keep\nthe challenge fresh and exciting!  o Two-Player support. Share one Newton or use two and an IR connection!  o Landscape and portrait screen orientation support!  o On-Line Help. Leave the manual at home!System Requirements\n\nnBattleship requires Newton OS 2.x and 45K of storage space.Installing nBattleship\n\nnBattleship is installed like any Newton package, using the NewtonBackup Utility (NBU), the Newton Connection Utilities (NCU), orany third-party package downloading utility.When installed, nBattleship's icon will appear in your ExtrasDrawer in the Unfiled Icons folder.Starting a Game\n\nThere are several preferences you can configure in nBattleship. Many ofthem depend on the number of players in the game.1) One player:   o Difficulty. Choose the difficulty of your computer opponent.   o Go First. Choose whether you want to attack first or let your\nopponent attack first.   o Turn Speed. Choose the delay between turns.   2) Two players:   o Comm. Choose whether you are playing nBattleship with one Newton or two.   o Go First (2 Newtons only). When connected to the remote Newton, selecting\n'yes' means your Newton will connect. Selecting 'no' means your Newton will\nlisten and accept a remote connection. When playing an IR game, make sure\none person has selected 'yes' and the other 'no'.   o Turn Speed (1 Newton only). Choose the delay before switching to\nthe other player's turn.   3) All Games   o Notify when ships are sunk. If check, nBattleship will play a sound\nto notify you when you or the opponent has sunk a ship.\nDeploying Your Fleet\n\nWhen you have finished configuring the game, tap on the 'Play' button located on the status bar.The game view will now appear, with ships on the left or topmost grid.These are your ships. You may move your ships anywhere on the grid so aslong as they do not overlap one another.1) To move a ship, simply drag you ship around the map.2) To rotate a ship, simply tap on the ship you wish to rotate. If the ship   does not rotate, it is probably due to the fact that a ship cannot   be rotated or moved beyond the map borders.When you are satisfied with your ship positions, tap the 'Deploy' buttonto start playing the game.Playing the Game\n\nThe enemy map now appears. Depending on the status of the 'Go First' pref,either you or your opponent will attack first. To attack, simply tapon a blank, white square on the opponent's map. If you hit a ship,an explosion sound will result and the square will turn black,else you will hear a whoosh sound while the square turns grey. If youhave checked the 'Notify when ships are sunk' checkbox, a beep will ringeverytime a ship is sunk.You and your opponent alternate turns attacking. Whoever destroys heropponent's ships first wins.If you wish to play another game, tap on the Info button and select'New Game' to bring up the new game dialog box.Getting Help\n\nYou may, at any time, select the Help option under the Info button.A screen will appear containing a popup picker. Choose the topicyou are interested in for helpful hints and suggestions on how to playand configure nBattleship.Known Problems\n\n1) IR communications can sometimes pose problems. Since the Newton hardware   currently does not support full-duplex IR connections, nBattleship has   to simulate such connections; therefore, by sending and   receiving rapidly (i.e. tapping the screens at a very fast rate), you   and your opponent may confuse the IR hardware into dropping the connection.   Follow these rules to achieve the most stable IR connection:\no Be sure to keep the Newtons under a meter (3 feet) apart. The closer\nthey are the more reliable the connection will be.\no Make sure that there is nothing blocking the IR ports of each Newton.\no Be sure to wait until the send icon (the icon for\nbeaming) before you attempt to attack your opponent.Pricing and Availability\n\nnBattleship is free. You can always find the latest version ofnBattleship at Foundation System's website: http://www.tow.com/Contacting Foundation Systems\n\nFoundation Systems is committed to creating synergy within theNewton community. Its products are dedicated to those who becomesuccessful by helping other people become successful.If you have any questions and comments regarding nBattleship, or anyother product by Foundation Systems, please contact us at:\tInternet:\tsupport@tow.com\tWWW:\t\thttp://www.tow.com/\t\tMail:\t\tFoundation Systems\nPO Box 2330\nStanford, CA 94309-2330\nUSA",
    "chars": 5538
+  },
+  {
+   "file": "nbattleship-2.5-source.sit.hqx/nBattleship 2.5 Code/Project Data",
+   "kind": "text",
+   "text": "constant kSharewareFee := 0;\nconstant kVersionStr := \"2.5\";\nconstant kAppTitle := \"nBattleship\" && kVersionStr;\nconstant kHelpTitle := \"nBattleship Help\";\n\n\n\t/*********** Game Messages ***********/\n\n\nconstant kHelp_About := \"Welcome to the classic game of sink or be sunk, nBattleship for\" &&\n\t\t\t\t\t\t\t\t\"the Newton!\\n\\nThe help view provides information concerning\" &&\n\t\t\t\t\t\t\t\t\"nBattleship's features and controls. Simply choose the topic you\" &&\n\t\t\t\t\t\t\t\t\"wish to view from from the popup above.\";\n\nconstant kHelp_Game := \"1. Human-Computer — Three levels of difficulty.\\n\\n\" &\n\t\t\t\t\t\t\t  \"2. Human-Human — Play using one Newton.\\n\\n\" &\n\t\t\t\t\t\t\t  \"3. Human-Human — Play with two Newtons and an infrared connection!\";\n\nconstant kHelp_Deploy := \"1. Rotating ships — Tap on the ship's icon.\\n\\n\" &\n\t\t\t\t\t\t\t\t \"2. Moving ships — Drag the ships's icon around the map.\\n\\n\" &\n\t\t\t\t\t\t\t\t \"Note: nBattleship rotates ships clockwise from the top-left corner.\" &&\n\t\t\t\t\t\t\t\t \"Ships will not rotate if doing so will make them exceed map borders.\";\n\nconstant kHelp_Play := \"1. While playing, if the game view ever becomes distorted, tap\" &&\n\t\t\t\t\t\t\t  \"on the 'Refresh' button to redraw the maps.\\n\" &\n\t\t\t\t\t\t\t  \"2. Uncheck 'Notify when ships are sunk' for added fear and excitement!\\n\" &\n\t\t\t\t\t\t\t  \"3. Adjust the 'Turn Speed' preference for faster or slower play.\\n\";\n\nconstant kHelp_IR := \"1. Make sure one player has 'yes' selected for the 'Go First' preference\" &&\n\t\t\t\t\t\t\t\"and the other has selected 'no.'\\n\" &\n\t\t\t\t\t\t\t\"2. Keep the Newtons under a meter apart (the closer they are, the more reliable\" &&\n\t\t\t\t\t\t\t\"the connection).\\n\"\n\t\t\t\t\t\t\t\"3. Verify that there are no objects blocking the IR ports during play\\n\" &\n\t\t\t\t\t\t\t\"4. Wait until you see the beam icon appear on the status bar before\" &&\n\t\t\t\t\t\t\t\"attacking your opponent.\";\n\nconstant kNotify_Rotate := \"Your ship will extend beyond the map if rotation proceeds. Since\" &&\n\t\t\t\t\t\t\t\t\t\"nBattleship rotates clockwise from the top left corner, you will\" &&\n\t\t\t\t\t\t\t\t\t\"need to reposition your ship before rotating.\";\n\n\t/*********** Picture Resources ***********/\n\nOpenResFile(home&\"Resources\");\n\tDefConst('kVCarrierPict, GetNamedResource(\"PICT\", \"vCarrier\", 'picture));\n\tDefConst('kHCarrierPict, GetNamedResource(\"PICT\", \"hCarrier\", 'picture));\n\tDefConst('kVBattleshipPict, GetNamedResource(\"PICT\", \"vBattleship\", 'picture));\n\tDefConst('kHBattleshipPict, GetNamedResource(\"PICT\", \"hBattleship\", 'picture));\n\tDefConst('kVCruiserPict, GetNamedResource(\"PICT\", \"vCruiser\", 'picture));\n\tDefConst('kHCruiserPict, GetNamedResource(\"PICT\", \"hCruiser\", 'picture));\n\tDefConst('kVSubmarinePict, GetNamedResource(\"PICT\", \"vSubmarine\", 'picture));\n\tDefConst('kHSubmarinePict, GetNamedResource(\"PICT\", \"hSubmarine\", 'picture));\n\tDefConst('kVDestroyerPict, GetNamedResource(\"PICT\", \"vDestroyer\", 'picture));\n\tDefConst('kHDestroyerPict, GetNamedResource(\"PICT\", \"hDestroyer\", 'picture));\n\n\tDefConst('kPortraitPict, GetPictAsBits(\"portrait\", nil));\n\tDefConst('kLandscapePict, GetPictAsBits(\"landscape\",nil));\n\tDefConst('kReceiveIcon, GetPictAsBits(\"receive\",nil));\n\n\tDefConst('kHitSound, GetSound11(\"hit\"));\n\tDefConst('kMissSound, GetSound11(\"miss\"));\nCloseResFile();\n\n\n\t/*********** Ship Constants ***********/\n\nconstant kCarrierLen := 5;\nconstant kBattleshipLen := 4;\nconstant kCruiserLen := 3;\nconstant kSubmarineLen := 3;\nconstant kDestroyerLen := 2;\nconstant kTotalShipLens := 17;\n\nconstant kShipHeight := 11;\nconstant kCarrierWidth := 59;\nconstant kBattleshipWidth := 47;\nconstant kCruiserWidth := 35;\nconstant kSubmarineWidth := 35;\nconstant kDestroyerWidth := 23;\n\nconstant kHorizontal := 0;\nconstant kVertical := 1;\n\n\n\t/*********** Application Constants ***********/\n\nDefConst('kPrefsFrame, {numPlayers: 1, goFirst: 0, difficulty: 'medium,  type: 1,\n\t\t\t\t\t\t\t\tdisplaySpeed: 1500, notifySinking: true, date: nil,\n\t\t\t\t\t\t\t\tregCode: nil, ownerName: nil, currentPlayer: 'player,\n\t\t\t\t\t\t\t\tmapType: 'deploy, opponentTurn: nil});\n\nDefConst('kDefaultCoordinate, {visible: nil, opponent: nil,\n\t\t\t\t\t\t\t\t\t\t playerVisible: nil, player: nil});\n\nDefConst('kDefaultShips,{\tcarrier: {type: 'carrier, len: kCarrierLen, sunk: nil },\n\t\t\t\t\t\t\t\t\tBattleship:{type: 'Battleship, len: kBattleshipLen, sunk: nil },\n\t\t\t\t\t\t\t\t\tcruiser:{type: 'cruiser, len: kCruiserLen, sunk: nil },\n\t\t\t\t\t\t\t\t\tsubmarine:{ type: 'submarine, len: kSubmarineLen, sunk: nil },\n\t\t\t\t\t\t\t\t\tdestroyer:{ type: 'destroyer, len: kDestroyerLen, sunk: nil }});\n\nDefConst('kDefaultAI, {coordArr: nil, found: nil, currCoord: nil,\n\t\t\t\t\t\t\t  reverse: nil, currDir: nil, index: 0});\n\nDefConst('kDefaultEndPointOptions, [{ label:\tkCMSSlowIR,\n\t\t\t  \t\t\t\t\t\t\t\t\t  type:\t'service,\n\t\t\t\t\t\t\t  \t\t\t\t\t  opCode:\topSetRequired,\n\t\t\t \t\t\t\t\t\t\t\t\t  result: nil,}]);\n\n// This is the IRDA endpoint options\n\n// DefConst('kDefaultEndPointOptionsIRDA, [{ label:\tkIrda,\n//\t\t\t  \t\t\t\t\t\t\t\t\t  type:\t'service,\n//\t\t\t\t\t\t\t  \t\t\t\t\t  opCode:\topSetRequired,\n//\t\t\t \t\t\t\t\t\t\t\t\t  result: nil,}]);\n\n\t/*********** Map Dimension Constants ***********/\n\nconstant kNumSquares := 10;\nconstant kSquareWidth := 12;\nconstant kMapSize := 121;\n\n\t/*********** Picture Constants ***********/\n\nconstant kVCarrier := 0;\nconstant kHCarrier := 1;\nconstant kVBattleship := 2;\nconstant kHBattleship := 3;\nconstant kVCruiser := 4;\nconstant kHCruiser := 5;\nconstant kVSubmarine := 6;\nconstant kHSubmarine := 7;\nconstant kVDestroyer := 8;\nconstant kHDestroyer := 9;\n\n\n\t/*********** Communication Constants ***********/\n\nconstant kMiss := 0;\n\nconstant kAction_Connect := 'connect;\nconstant kAction_Listen := 'listen;\n\nconstant kState_Disconnected := 0;\t// ready-to-go (default state)\nconstant kState_Listen := 1;\t\t// preparation for (asynchronous) listen\nconstant kState_Listening := 2;\t\t// in-process of (asynchronous) listen\nconstant kState_Connect := 3;\t\t// preparation for (asynchronous) connect\nconstant kState_Connecting := 4;\t// in-process of (asynchronous) connect\nconstant kState_Connected := 5;\t\t// connected (requires disconnect)\nconstant kState_Disconnecting := 6;\t// in-process of (asynchronous) disconnect\n\nconstant kInstantiateOptions := 0;\nconstant kConnectOptions := 1;\n\nconstant kError_Acceptance := \"There was an error in accepting the connection.\";\nconstant kError_Unbind := \"There was an error while unbinding the endpoint. You may have to restart your Newton.\";\nconstant kError_Bind := \"There was an error while binding to the endpoint. You may have to restart your Newton.\";\nconstant kError_Instantiate := \"There was an error instantiating the endpoint. You may have to restart your Newton\";\nconstant kError_Dispose := \"There was an error disposing the endpoint. You may have to restart your Newton\";\nconstant kError_NoResponse := \"Connection not established. No response.\";\nconstant kError_Send := \"There was a sending error. Your connection has been disconnected.\";\nconstant kError_Timeout := \"The connection seems to have timed out.\";\nconstant kError_PortInUse := \"Another application seems to be using the communications port\";\nconstant kError_LostConnection := \"The connection seems to have dropped.\";",
+   "chars": 7005
   }
  ],
  "images": [],
@@ -28,6 +34,87 @@
    "role": "document",
    "kind": "text",
    "download": "unna/games/nBattleship2.5/readme.txt"
+  },
+  {
+   "file": "nbattleship-2.5-source.sit.hqx",
+   "size": 100493,
+   "role": "archive",
+   "download": "added/games/nBattleship2.5/nbattleship-2.5-source.sit.hqx",
+   "added": true
+  },
+  {
+   "file": "nbattleship-2.5-source.sit.hqx/nBattleship 2.5 Code/about.t",
+   "size": 1683,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "nbattleship-2.5-source.sit.hqx/nBattleship 2.5 Code/main.t",
+   "size": 70698,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "nbattleship-2.5-source.sit.hqx/nBattleship 2.5 Code/help.t",
+   "size": 2833,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "nbattleship-2.5-source.sit.hqx/nBattleship 2.5 Code/map.pt",
+   "size": 6535,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "nbattleship-2.5-source.sit.hqx/nBattleship 2.5 Code/map.t",
+   "size": 4546,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "nbattleship-2.5-source.sit.hqx/nBattleship 2.5 Code/Battleship.pkg",
+   "size": 65476,
+   "role": "package",
+   "download": "unpacked/29d035b45a81/Battleship.pkg",
+   "added": true
+  },
+  {
+   "file": "nbattleship-2.5-source.sit.hqx/nBattleship 2.5 Code/PT_ship",
+   "size": 5110,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "nbattleship-2.5-source.sit.hqx/nBattleship 2.5 Code/Resources",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "nbattleship-2.5-source.sit.hqx/nBattleship 2.5 Code/Battleship",
+   "size": 2744,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "nbattleship-2.5-source.sit.hqx/nBattleship 2.5 Code/Project Data",
+   "size": 7062,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "nbattleship-2.5-source.sit.hqx/nBattleship 2.5 Code/gameDialog.t",
+   "size": 6235,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "nbattleship-2.5-source.sit.hqx/nBattleship 2.5 Code/mapView.t",
+   "size": 13502,
+   "role": "other",
+   "added": true
   }
  ],
  "notPackages": []

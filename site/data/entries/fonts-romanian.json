@@ -1,0 +1,50 @@
+{
+ "id": "fonts-romanian",
+ "docs": [
+  {
+   "file": "RomanianFonts.sit/ ReadMe",
+   "kind": "text",
+   "text": "These Newton font packages were converted from Napoca 18-point, Apuseni 18-point, and Ciula 18-point, with permission from the author. When using a Newton word procesor such as Works, make sure you select the 18-point versions of these fonts in order to ensure readability on the MessagePad screen.\n\nThese fonts have been tested only on MessagePad 2100 running OS2.1.\n\nPLEASE SEND YOUR SHAREWARE FEE TO PAUL HODOR (SEE BELOW).\n\nFile scanned with Norton AntiVirus for Mac 5.0.2.\n\nB.D.Case\ncase.42@osu.edu\n\n(Below is original READ ME from Romanian fonts for Mac)\n---------------------------------\nJune 8, 1996\n\n\nTHE CIULA FONT FOR MACINTOSH\n\n\nContents of this document:\n     1. IMPORTANT NOTICE\n     2. What is the Ciula font?\n     3. Installing the font\n     4. Using Ciula\n     5. Windows compatibility\n     6. Other Romanian fonts with Ciula encoding\n     7. Trademarks\n\n\n1. IMPORTANT NOTICE\n\nCopyright and ownership of the Romanian font \"Ciula\" belongs to:\n     Paul Hodor\n     7352 Whipple St.\n     Pittsburgh, PA 15218\n     USA\n     hodor+@andrew.cmu.edu\n\nThe font can be copied and distributed freely with the following restrictions:\n     - All files (including this one) must be copied together.\n     - Font and files may not be modified in any way.\n     - No fee may be charged for the font.\n     - Inclusion of the font in any commercial product requires specific written permission of the copyright owner.\n\nFiles included with this distribution:\n     - READ ME - this file\n     - Ciula.suit - the Ciula font in TrueType format\n     - Ciula - the Ciula font in PostScript Type 1 format\n     - Ciula.bmap - a bitmap font to be used with the PostScript version\n     - sample.gif - sample file in GIF format of other available Romanian fonts with Ciula encoding (see the end of this document)\n\nThe font is provided with no warranty. Use it at your own risk.\n\n\n2. What is the Ciula font?\n\nCiula is an easy to use Romanian font that permits direct typing of Romanian characters. Other \"international\" fonts require using modifier keys or other fancy keybord wizardry that slows typing down. Ciula circumvents this problem by an intuitive reassignement of keys of the standard American keybord. Romanian characters ar thus typed by single keystrokes, and modifier keys are used for rare English characters. This vastly increases typing speed and gives the keybord a Romanian feel.\n\n\n3. Installing the font\n\nIf you are using TrueType fonts, simply drag the file \"Ciula.suit\" over the System Folder icon. The font is now ready to use.\n\nIn the case of the PostScript version, drag the files \"Ciula\" and \"Ciula.bmap\" into the System Folder. To make the font available for use you have to run a utility program like \"Type 1 Enabler\" provided with your system software. Check your computer's user documentation for more details.\n\nIf the installation was successful the following should read correctly:\nYknyarii kncqlyayi cu wowoni.\n\n\n4. Using Ciula\n\nTyping with Ciula is straight-forward. The position of characters with diacritics on the keyboard is next to the respective characters without diacritics. This makes the keyboard mapping easy to remember. The following table describes the key assignements:\n\n-----------------------------------------------------------\nTo obtain          Press the key(s)        Decimal code\nthe cahracter                           (for the advanced)\n-----------------------------------------------------------\n    q                    q                     113\n    å                 Option-a                 140\n    k                    k                     107\n    w                    w                     119\n    y                    y                     121\n\n    Q                 Shift-q                   81\n    Å              Shift-Option-a              129\n    K                 Shift-k                   75\n    W                 Shift-w                   87\n    Y                 Shift-y                   89\n\n    k                 Option-k                  251\n    q                 Option-q                  207\n    w                 Option-w                  183\n    y                 Option-y                  180\n\n    K              Shift-Option-k               240\n    Q              Shift-Option-q               206\n    W              Shift-Option-w               227\n    Y              Shift-Option-y               231\n-----------------------------------------------------------\n\nIn addition, the following Macintosh special characters are remapped:\n\n------------------------------------------------------------------------\nCharacter    standard           Ciula          standard        Ciula\n             keystroke        keystroke      decimal code   decimal code\n------------------------------------------------------------------------\n    ∑        Option-w      Shift-Option-s        183           234\n    „     Shift-Option-w       Option-'          227           190\n    ¥        Option-y          Option-h          180           250\n         Shift-Option-k   Shift-Option-l        240           241\n------------------------------------------------------------------------\n\n\n5. Windows compatibility\n\nCiula for Macintosh provides almost full compatibility with the Windows font version when using the Romanian and English alphabets, digits, and ASCII symbols. The only character that doesn't convert properly is capital Å. Using other symbols (with decimal codes above 127) creates the same incompatibilities as do standard fonts.\n\nA simple way to transfer a Ciula file between a Macintosh and a PC is saving it as a plain text file, opening it on the second computer with the favorite word processor, and reapplying the Ciula font.\n\n\n6. Other Romanian fonts with Ciula encoding\n\nCurrently there are eight fonts belonging to three families that are built using Ciula encoding:\n\n     Apuseni - regular     A sans serif font similar to Helvetica\n             - bold\n\n     Ciula   - regular     A monowidth font (typewriter look)\n             - bold\n\n     Napoca  - regular     A Roman serif font\n             - bold\n             - italic\n             - bold italic\n\nA sample of these fonts is provided in GIF format in the file \"sample.gif\". They are available in both TrueType and PostScript format. They can be obtained by sending $15.00 for the whole set to the following address. Please specify Macintosh or Windows format.\n\nPaul Hodor\n7352 Whipple St.\nPittsburgh, PA 15218\nUSA\n\n\n7. Trademarks\n\nPostScript is a registered trademark of Adobe Systems, Inc. Macintosh is a registered trademark and TrueType is a trademark of Apple Computer, Inc. Windows is a trademark of Microsoft Corporation.",
+   "chars": 6649
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "RomanianFonts.sit",
+   "size": 15042,
+   "role": "archive",
+   "download": "added/fonts/Romanian/RomanianFonts.sit",
+   "added": true
+  },
+  {
+   "file": "RomanianFonts.sit/apuseni18.pkg",
+   "size": 7360,
+   "role": "package",
+   "download": "unpacked/7d3eefac176c/apuseni18.pkg",
+   "added": true
+  },
+  {
+   "file": "RomanianFonts.sit/ciula18.pkg",
+   "size": 6892,
+   "role": "package",
+   "download": "unpacked/83535ac45c3c/ciula18.pkg",
+   "added": true
+  },
+  {
+   "file": "RomanianFonts.sit/napoca18.pkg",
+   "size": 6984,
+   "role": "package",
+   "download": "unpacked/c49d8c61e227/napoca18.pkg",
+   "added": true
+  },
+  {
+   "file": "RomanianFonts.sit/ ReadMe",
+   "size": 6653,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

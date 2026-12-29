@@ -8,12 +8,78 @@
    "chars": 4668
   },
   {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/Localization Folder/Localization",
+   "kind": "text",
+   "text": "DefConst('SetClassReturningFunc,func(object,classSymbol)\nbegin\n\tSetClass(object,classSymbol);\n\tobject;\nend);\n\ncLocFrame :=\n{\n\tCalifornia: cLocCalifornia,\n};\n\nSetLocalizationFrame(cLocFrame);",
+   "chars": 190
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/newtToDo Utilities/Project Data",
+   "kind": "text",
+   "text": "constant kVersionStr := \"1.0\";\nconstant kAppTitle := kAppName && kVersionStr;\nconstant kSharewareFee := 0;\n\nOpenResFile(HOME&\"Resources\");\n\tDefConst('kIcon1, GetPictAsBits(\"appIcon\", nil));\n\tDefConst('kIcon2, GetPictAsBits(\"appIcon2\", nil));\nCloseResFile();",
+   "chars": 257
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/Text Files/Install&Remove Scripts",
+   "kind": "text",
+   "text": "DefConst('kUserSoupName, \"newtToDo Tasks\");\nDefConst('kSoupPackageName, \"Soups:\" & kPackageName);\n\nDefConst('kExtraIconParamFrame, {\tsoupNames: [kSoupName],\n\t\t\t\t\t\t\t\t\t\t\t\ttext: kUserSoupName,\n\t\t\t\t\t\t\t\t\t\t\t\townerApp: kAppSymbol,\n\t\t\t\t\t\t\t\t\t\t\t\tapp: kAppSymbol,\n\t\t\t\t\t\t\t\t\t\t\t});\n\nInstallScript := func(partFrame)\nbegin\n\tlocal ed := GetRoot().extrasDrawer;\n\tlocal theStore := GetStores()[0];\n\n\ttry if Length(ed:GetExtraIcons('SoupEntry, kSoupPackageName, theStore)) = 0 then\n\t\tcall kAddExtraIconFunc with ('SoupEntry, kExtraIconParamFrame, kSoupPackageName, theStore);\n\tonexception |evt.ex| do nil;\n\n\tpartFrame.removeFrame := partFrame.theForm:NewtInstallScript(partFrame.theForm);\n\n\tAddDeferredCall(func() GetRoot().(kAppSymbol):Install(), nil);\n//\tAddDeferredCall(func() GetRoot().(kAppSymbol):Open(), nil);\nend;\n\n\nRemoveScript := func(partFrame)\nbegin\n\tUnRegSoupChange(kToDoSoupName, kAppSymbol);\n\t(partFrame.removeFrame):NewtRemoveScript(removeFrame);\nend;\n\n\nSetPartFrameSlot('DeletionScript, func() begin\n\tlocal ed := GetRoot().extrasDrawer;\n\tlocal theStore := GetStores()[0];\n\n\tforeach icon in ed:GetExtraIcons('SoupEntry, kSoupPackageName, theStore) do\n\t\ted:RemoveExtraIcon(icon);\n\tend\n);",
+   "chars": 1183
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/Text Files/Project Data",
+   "kind": "text",
+   "text": "constant kVersionStr := \"1.11\";\nconstant kAppTitle := \"newtToDo\" && kVersionStr;\nconstant kSharewareFee := 0;\n\n\nconstant kSuperSymbol := kAppSymbol;\nconstant kDataSymbol := kAppSymbol;\n\nconstant kMaxPixelScrollSpeed := 30;\nconstant kDefaultToDoPriority := 10;\nconstant kCompletedPriority := 10;\nconstant kDragNDropVersion := 1;\n\nconstant kEntryDefaultHeight := 210;\nconstant kDefaultViewDefHeight := 210;\nconstant kSubtasksViewDefHeight := 100;\nconstant kNotesViewDefHeight := 64;\nconstant kDataDefHeight := 210;\n\nconstant kDefaultVPercentage := 85;\nconstant kDefaultHPercentage := 85;\n\nconstant kMaxScrollSpeed := 15;\n\n\t// Task and Reminder Constants\n\nconstant kAlarmKey := \"Reminder:ToDo:ATOW\";\nconstant kAlarmOn := 1;\nconstant kAlarmOff := 0;\nconstant kCompleted := 1;\nconstant kUncompleted := 0;\n\n\nconstant kTaskPrintFormatSym := '|Task:PrintFormat:ATOW|;\nconstant kTaskListPrintFormatSym := '|TaskList:PrintFormat:ATOW|;\n\nDefConst('kDefaultPrefs,\n\t{\n\t\tsort: 0,\n\n\t\tshowToolbar: nil,\n\t\tshowPriorities: true,\n\t\tshowDueDates: true,\n\t\tshowFolders: true,\n\t\tshowStoreName: nil,\n\t\tshowDatesDividers: true,\n\t\tshowTasks: nil,\n\n\t\tvPercentage: 85,\n\t\thPercentage: 85,\n\n\t\tbackdropButton: true,\n\t\topenToOverview: nil,\n\t\tconfirmAssistCompletion: true,\n\t\tuseNotifyIcon: nil,\n\t\tnumBeeps: 3,\n\t\tflashAndBeep: true,\n\t\tbeepWithReminderViewOpen: nil,\n\t});\n\n\n\t// Callback function used in application alarms\n\nDefConst('kCallBackFunction, func(taskAlias) begin\n\tlocal app := GetRoot().('|ToDo:ATOW|);\n\n\tif app then app:RemindMe(taskAlias);\nend);",
+   "chars": 1525
+  },
+  {
    "file": "ntd10.pdf",
    "kind": "pdf",
    "text": "",
    "download": "unna/applications/pim/NewtToDo/ntd10.pdf",
    "chars": 40947,
    "preview": "U’ G\n\nTD\n .\n\n\nF S\n© 1997-1998 Foundation Systems. All Rights Reserved.\nPO Box 2330\nStanford, CA 94309-2330\nhttp://www.tow.com/\nEvery effort has been made to ensure that the information presented in this manual is accurate. Foundation Systems\nis not responsible for printing or clerical errors.\nApple, Newton, MessagePad, eMate, the Light bulb logo, and Macintosh are registered trademarks of Apple\nComputer, Inc., registered in the U.S. and other countries.\nMicrosoft is a trademark, and Windows is a registered trademark of Microsoft Corp.\nMention of third-part"
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/Localization Folder/Localization_California.f",
+   "kind": "source",
+   "text": "/*\n * cLocCalifornia\n * --------------\n * Localization constants for English version of newtToDo.\n *\n * Last Update: January 1, 1998\n * Foundation Systems and Adam Tow\n *\n */\n\nDefConst('cLocCalifornia,\n\t{\n\t\tappAll: \"All Tasks\",\n\n\t\tappObject:\t{\n\t\t\t\t\t\t\tsingular: \"Task\",\n\t\t\t\t\t\t\tplural: \"Tasks\",\n\t\t\t\t\t\t},\n\n\n\t\t\t/***********************************\n\t\t\t * Overview Localization Constants *\n\t\t\t ***********************************/\n\n\t\tsort:\t{\n\t\t\t\t\ttitle: \" Sort\",\n\t\t\t\t\tpd: \"Priority, Due Date\",\n\t\t\t\t\tdp: \"Due Date, Priority\",\n\t\t\t\t\tcp: \"Folder, Priority\",\n\t\t\t\t\tcd: \"Folder, Due Date\",\n\t\t\t\t},\n\n\t\tshow:\t{\n\t\t\t\t\ttitle: \" Show\",\n\t\t\t\t\tfolders: \"Folders\",\n\t\t\t\t\tdueDates: \"Due Dates\",\n\t\t\t\t\tpriorities: \"Priorities\",\n\t\t\t\t\tstoreName: \"Store Name\",\n\n\t\t\t\t\tDatesDividers: \"Dividers\",\n\t\t\t\t\tcompleted: \"Completed Tasks\",\n\n\t\t\t\t\tallTasks: \"All tasks\",\n\t\t\t\t\tfutureTasks: \"Future\",\n\t\t\t\t\tpastTasks: \"Past\",\n\t\t\t\t\ttodaysTasks: \"Today\",\n\t\t\t\t\ttomorrowsTasks: \"Tomorrow\",\n\t\t\t\t},\n\n\t\trouting:\t{\n\t\t\t\t\t\tduplicate: \"Duplicate\",\n\t\t\t\t\t\tdelete: \"Delete\",\n\n\t\t\t\t\t\tcomplete: \"Mark Completed\",\n\t\t\t\t\t\tuncomplete: \"Mark Uncompleted\",\n\t\t\t\t\t\tnoPriority: \"Set Priority To None\",\n\n\t\t\t\t\t\tchangeDate: \"Change Date\",\n\t\t\t\t\t\tclearCompletedTasks: \"Clear Completed Tasks\",\n\n\t\t\t\t\t\tassist: \"Assist\",\n\t\t\t\t\t},\n\n\t\ttime:\t{\n\t\t\t\t\ttoday: \"Today\",\n\t\t\t\t\tyesterday: \"Yesterday\",\n\t\t\t\t\ttomorrow: \"Tomorrow\",\n\t\t\t\t},\n\n\n\t\t\t/*************************************\n\t\t\t * Stationery Localization Constants *\n\t\t\t *************************************/\n\n\t\tdataDef: {\n\t\t\t\t\tdescription: \"A newtToDo Task\",\n\t\t\t\t\tname: \"Task\",\n\t\t\t\t\tuntitled: \"Untitled Task\",\n\n\t\t\t\t\t\t// Text displayed when mailing tasks\n\n\t\t\t\t\ttextScriptTitle: \"Task:\",\n\t\t\t\t\ttextScriptPriority: \"Priority:\",\n\t\t\t\t\ttextScriptDueDate: \"Due Date:\",\n\t\t\t\t},\n\n\t\tviewDef:\t{\n\t\t\t\t\t\tname: \"Task Info\",\n\t\t\t\t\t\ttitleLine: \"Task\",\n\t\t\t\t\t\tpriority: \"Priority\",\n\t\t\t\t\t\tdueDate: \"Due Date\",\n\t\t\t\t\t\tcompleted: \"Completed\",\n\n\t\t\t\t\t\trepeatPicker: \"Repeat\",\n\n\t\t\t\t\t\treminderToggle: \"Reminder\",\n\t\t\t\t\t\treminderFrequency: \"Frequency\",\n\t\t\t\t\t\treminderTime: \"When\",\n\n\t\t\t\t\t\tfrequencyPicker: {\n\t\t\t\t\t\t\t\t\t\t\t\t\tminutes: \"minutes\",\n\t\t\t\t\t\t\t\t\t\t\t\t\thours: \"hours\",\n\t\t\t\t\t\t\t\t\t\t\t\t\tdays: \"days\",\n\t\t\t\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\tactionPicker: \"Action\",\n\t\t\t\t\t},\n\n\t\tpriorities:\t{\n\t\t\t\t\t\t\tone: \"One\",\n\t\t\t\t\t\t\ttwo: \"Two\",\n\t\t\t\t\t\t\tthree: \"Three\",\n\t\t\t\t\t\t\tfour: \"Four\",\n\t\t\t\t\t\t\tfive: \"Five\",\n\t\t\t\t\t\t\tsix: \"Six\",\n\t\t\t\t\t\t\tseven: \"Seven\",\n\t\t\t\t\t\t\teight: \"Eight\",\n\t\t\t\t\t\t\tnine: \"Nine\",\n\t\t\t\t\t\t\tnone: \"None\",\n\t\t\t\t\t\t\tcompleted: \"Completed\",\n\t\t\t\t\t\t},\n\n\t\treminder:\t{\n\t\t\t\t\t\t\tnone: \"None\",\n\t\t\t\t\t\t\tatTime: \"At time\",\n\t\t\t\t\t\t\tfiveMinutes: \"Every 5 minutes\",\n\t\t\t\t\t\t\tfifteenMinutes: \"Every 15 minutes\",\n\t\t\t\t\t\t\tthirtyMinutes: \"Every 30 minutes\",\n\t\t\t\t\t\t\thour: \"Every hour\",\n\t\t\t\t\t\t\tday: \"Every day\",\n\n\t\t\t\t\t\t\tevery: \"Every\",\n\t\t\t\t\t\t\tdayStr: \"days\",\n\t\t\t\t\t\t\thourStr: \"hours\",\n\t\t\t\t\t\t\tminuteStr: \"minutes\",\n\t\t\t\t\t\t\tother: \"Other\",\n\t\t\t\t\t\t},\n\n\t\tactionPicker:\t{\n\t\t\t\t\t\t\t\treminder: \"Open reminder view\",\n\t\t\t\t\t\t\t},\n\n\t\tsubTasksViewDef:\t{\n\t\t\t\t\t\t\t\t\tname: \"Subtasks\",\n\t\t\t\t\t\t\t\t},\n\n\t\tnotesViewDef:\t{\n\t\t\t\t\t\t\t\tname: \"Notes\",\n\t\t\t\t\t\t\t},\n\n\n\t\t\t/****************************************\n\t\t\t * Miscellaneous Localization Constants *\n\t\t\t ****************************************/\n\n\t\tauxButton: {\n\t\t\t\t\t\t\ttext: \" ToDo\",\n\t\t\t\t\t\t\tnewTask: \"New Task\",\n\t\t\t\t\t\t\topenApp: \"Open newtToDo\",\n\t\t\t\t\t\t},\n\n\t\tinfoButton:\t{\n\t\t\t\t\t\t\thideToolbar: \"Hide Toolbar\",\n\t\t\t\t\t\t\timportToDos: \"Import To Do's\",\n\t\t\t\t\t\t\tshowToolbar: \"Show Toolbar\",\n\t\t\t\t\t\t},\n\n\t\tpreferences:\t{\n\t\t\t\t\t\t\t\ttitle: \"Preferences\",\n\n\n\t\t\t\t\t\t\t\tgeneral: \"General\",\n\t\t\t\t\t\t\t\tdisplay: \"Display\",\n\n\t\t\t\t\t\t\t\tinternal: \"Always store new tasks internally\",\n\t\t\t\t\t\t\t\tleftHanded: \"Left handed\",\n\t\t\t\t\t\t\t\tfullScreen: \"Use full screen\",\n\t\t\t\t\t\t\t\tbackdropButton: \"Show button in backdrop app\",\n\t\t\t\t\t\t\t\tdefaultPriority: \"Default priority\",\n\t\t\t\t\t\t\t\trollPastTasks: \"Roll past tasks to today\",\n\t\t\t\t\t\t\t\topenToOverview: \"Open to Overview on startup\",\n\t\t\t\t\t\t\t\tconfirmAssistCompletion: \"Confirm completion when using Assist\",\n\t\t\t\t\t\t\t\tuseNotifyIcon: \"Use notify icon when reminding\",\n\t\t\t\t\t\t\t\treminderSoundPicker: \"Reminder sound\",\n\t\t\t\t\t\t\t\tnumBeeps: \"Number of beeps\",\n\t\t\t\t\t\t\t\tflashAndBeep: \"Flash screen when reminding\",\n\t\t\t\t\t\t\t\tbeepWithReminderViewOpen: \"Flash/Beep while reminder view open\",\n\t\t\t\t\t\t\t},\n\n\t\treminderView:\t{\n\t\t\t\t\t\t\t\tcompleteButton: \"Completed\",\n\t\t\t\t\t\t\t\tassistButton: \"Assist\",\n\t\t\t\t\t\t\t},\n\n\n\t\t\t/****************************************************\n\t\t\t * Error and Dialog Messages Localization Constants *\n\t\t\t ****************************************************/\n\n\t\tmessages:\t{\n\n\t\t\t\t\t\t\t\t// Store errors\n\n\t\t\t\t\t\t\tcardFull: \"The memory card is full.\",\n\t\t\t\t\t\t\tinternalFull: \"The internal store is full.\",\n\t\t\t\t\t\t\taddNewStationeryFailed: \"A problem occuring while trying to add this task.\",\n\n\t\t\t\t\t\t\t\t// Importing built-in to-do's\n\n\t\t\t\t\t\t\timportToDoSoupQuestion: \"NewtToDo would like to import your existing To Do's into the NewtToDo soup.\",\n\t\t\t\t\t\t\timportingToDoSoup: \"Importing To Do Entries\",\n\t\t\t\t\t\t\timportMessage: \"To Do entries imported into the NewtToDo soup.\",\n\n\t\t\t\t\t\t\t\t// Completed tasks\n\n\t\t\t\t\t\t\tconfirmAssistCompletion: \"Do you want to mark this task as completed?\",\n\t\t\t\t\t\t\tclearCompletedTasks: \"Delete all completed, non-repeating tasks? (Can't Undo)\",\n\t\t\t\t\t\t\tclearingTasks: \"Deleting completed tasks\",\n\n\t\t\t\t\t\t\t\t// Update repeat info message when changing due dates\n\n\t\t\t\t\t\t\tupdateRepeatInfo: \"You have changed the due date of a repeating task. If you want to change the day on which this task repeats, please update its repeat information.\",\n\n\t\t\t\t\t\t\t\t// Message the notify icon displays when reminding\n\n\t\t\t\t\t\t\tnotifyIcon: \"Reminder\",\n\n\t\t\t\t\t\t\t\t// Rolling past tasks to today\n\n\t\t\t\t\t\t\trollPastTasks: \"Rolling past tasks\",\n\n\t\t\t\t\t\t\tsortPrefsChangedMsg: \"Sort preferences have been changed from Past to Today to display new item.\",\n\t\t\t\t\t\t},\n\t}\n);",
+   "chars": 5725
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/Text Files/Buttons.f",
+   "kind": "source",
+   "text": "/* kMyNewtInfoButton\n * -----------------\n * Based on the newtInfoButton. Code added to build the aux\n * items.\n *\n */\n\nDefConst('kMyNewtInfoButton,\n\t{\n\t\t_proto: newtInfoButton,\n\t\tDoInfoAux:func(auxArray,index) begin\n\t\t\tlocal app := GetRoot().(kAppSymbol);\n\n\t\t\tif index = 0 then begin\n\t\t\t\tapp:ImportToDoSoup(true);\n\t\t\t\tapp:Resort(true);\n\t\t\tend;\n\t\t\telse if index = 1 then begin\n\t\t\t\tapp:PrefsUpdate('showToolbar, if app:PrefsLookup('showToolbar) then nil else true);\n\t\t\t\tapp:RedoChildren();\n\t\t\t\tif app:PrefsLookup('showToolbar) then app.toolbar:Open() else app.toolbar:Close();\n\t\t\t\tAddDeferredSend(GetRoot(), 'Dirty, nil);\n\t\t\tend;\n\t\tend,\n\t\tGenInfoAuxItems: func() begin\n\t\t\tlocal app := GetRoot().(kAppSymbol);\n\t\t\tlocal arr := [ LocObj(\"\", '[pathExpr: infoButton, importToDos]) ];\n\n\t\t\tif app:PrefsLookup('showToolbar) then\n\t\t\t\tAddArraySlot(arr,  LocObj(\"\", '[pathExpr: infoButton, hideToolbar]));\n\t\t\telse AddArraySlot(arr, LocObj(\"\", '[pathExpr: infoButton, showToolbar]));\n\n\t\t\tarr;\n\t\tend,\n\t\tDoInfoHelp: nil,\n\t}\n);\n\nDefConst('kSortButton,\n\t{\n\t\t_proto: protoPopupButton,\n\t\tviewBounds: { left: 7, top: 0, bottom: 0, right: 67 },\n\t\ttext: LocObj(\"\", '[pathExpr: sort, title]),\n\t\tpickActionScript: func(itemSelected) begin\n\t\t\tlocal app := GetRoot().(kAppSymbol);\n\n\t\t\tapp:PrefsUpdate('sort, itemSelected);\n\t\t\tapp:Resort(true);\n\n\t\t\tinherited:?pickActionScript(itemSelected);\n\t\tend,\n\n\t\tbuttonClickScript: func() begin\n\t\t\tlocal sorter := newtAppBase:PrefsLookup('sort);\n\n\t\t\tself.popup := [\n\t\t\t\t\t{ item: LocObj(\"\", '[pathExpr: sort, dp]), mark: if sorter = 0 then kCheckMarkChar else nil, },\n\t\t\t\t\t{ item: LocObj(\"\", '[pathExpr: sort, pd]), mark: if sorter = 1 then kCheckMarkChar else nil, },\n\t\t\t\t\t{ item: LocObj(\"\", '[pathExpr: sort, cd]), mark: if sorter = 2 then kCheckMarkChar else nil, },\n\t\t\t\t\t{ item: LocObj(\"\", '[pathExpr: sort, cp]), mark: if sorter = 3 then kCheckMarkChar else nil, },\n\t\t\t\t];\n\n\t\t\tinherited:?ButtonClickScript();\t// call the inherited version to do popup\n\t\tend,\n\t}\n);\n\nDefConst('kShowButton,\n\t{\n\t\t_proto: protoPopupButton,\n\t\tviewBounds: { left: 7, top: 0, bottom: 0, right: 67 },\n\t\ttext: LocObj(\"\", '[pathExpr: show, title]),\n\t\tpickActionScript: func(itemSelected) begin\n\t\t\tlocal app := GetRoot().(kAppSymbol);\n\n\t\t\tif itemSelected < 6 then begin\n\t\t\t\tlocal val := app:PrefsLookup(popup[itemSelected].sym);\n\n\t\t\t\tapp:PrefsUpdate(popup[itemSelected].sym, if val then nil else true);\n\t\t\tend;\n\t\t\telse app:PrefsUpdate(popup[itemSelected].sym, popup[itemSelected].val);\n\n\t\t\tif itemSelected > 6 or popup[itemSelected].sym = 'showCompleted then\n\t\t\t\tapp:Resort(nil);\n\t\t\tapp:RedoChildren();\n\n\n\t\t\tinherited:?pickActionScript(itemSelected);\n\t\tend,\n\n\t\tbuttonClickScript: func() begin\n\t\t\tlocal app := newtAppBase;\n\n\t\t\tself.popup := [\n\t\t\t\t\t{ item: LocObj(\"\", '[pathExpr: show, priorities]), mark: if app:PrefsLookup('showPriorities) then kCheckMarkChar else nil, sym: 'showPriorities},\n\t\t\t\t\t{ item: LocObj(\"\", '[pathExpr: show, dueDates]), mark: if app:PrefsLookup('showDueDates) then kCheckMarkChar else nil, sym: 'showDueDates, },\n\t\t\t\t\t{ item: LocObj(\"\", '[pathExpr: show, folders]), mark: if app:PrefsLookup('showFolders) then kCheckMarkChar else nil, sym: 'showFolders },\n\t\t\t\t\t{ item: LocObj(\"\", '[pathExpr: show, storeName]), mark: if app:PrefsLookup('showStoreName) then kCheckMarkChar else nil, sym: 'showStoreName },\n\t\t\t\t\t{ item: LocObj(\"\", '[pathExpr: show, completed]), mark: if app:PrefsLookup('showCompleted) then kCheckMarkChar else nil, sym: 'showCompleted },\n\t\t\t\t\t{ item: LocObj(\"\", '[pathExpr: show, datesDividers]), mark: if app:PrefsLookup('showDatesDividers) then kCheckMarkChar else nil, sym: 'showDatesDividers },\n\t\t\t\t\t'pickSeparator,\n\t\t\t\t\t{ item: LocObj(\"\", '[pathExpr: show, allTasks]), mark: if not app:PrefsLookup('showTasks) then kCheckMarkChar else nil, sym: 'showTasks, val: nil, },\n\t\t\t\t\t{ item: LocObj(\"\", '[pathExpr: show, pastTasks]), mark: if app:PrefsLookup('showTasks) = 'past then kCheckMarkChar else nil, sym: 'showTasks, val: 'past, },\n\t\t\t\t\t{ item: LocObj(\"\", '[pathExpr: show, todaysTasks]), mark: if app:PrefsLookup('showTasks) = 'today then kCheckMarkChar else nil, sym: 'showTasks, val: 'today },\n\t\t\t\t\t{ item: LocObj(\"\", '[pathExpr: show, tomorrowsTasks]), mark: if app:PrefsLookup('showTasks) = 'tomorrow then kCheckMarkChar else nil, sym: 'showTasks, val: 'tomorrow },\n\t\t\t\t\t{ item: LocObj(\"\", '[pathExpr: show, futureTasks]), mark: if app:PrefsLookup('showTasks) = 'future then kCheckMarkChar else nil, sym: 'showTasks, val: 'future, },\n\n\t\t\t\t];\n\n\t\t\tinherited:?ButtonClickScript();\t// call the inherited version to do popup\n\t\tend,\n\t}\n);\n\nDefConst('kBulletButton,\n\t{\n\t\t_proto: protoPictureButton,\n\t\ticon: kBulletIcon,\n\t\tviewBounds: { left: 7, top: 0, bottom: 0, right: 24 },\n\t\tbuttonClickScript: func() PostKeyString(GetKeyView(), \"\\n•\"),\n\t}\n);",
+   "chars": 4780
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/Text Files/icons.f",
+   "kind": "source",
+   "text": "OpenResFile(HOME&\"Resources\");\n\tDefConst('kP1, GetPictAsBits(\"priority1\", nil));\n\tDefConst('kP2, GetPictAsBits(\"priority2\", nil));\n\tDefConst('kP3, GetPictAsBits(\"priority3\", nil));\n\tDefConst('kP4, GetPictAsBits(\"priority4\", nil));\n\tDefConst('kP5, GetPictAsBits(\"priority5\", nil));\n\tDefConst('kP6, GetPictAsBits(\"priority6\", nil));\n\tDefConst('kP7, GetPictAsBits(\"priority7\", nil));\n\tDefConst('kP8, GetPictAsBits(\"priority8\", nil));\n\tDefConst('kP9, GetPictAsBits(\"priority9\", nil));\n\tDefConst('kP0, GetPictAsBits(\"stationeryIcon\", nil));\n\tDefConst('kCompletedIcon, GetPictAsBits(\"completed\", nil));\n\tDefConst('kCompletedButton, GetPictAsBits(\"completedButton\", nil));\n\tDefConst('kSelectedIcon, GetPictAsBits(\"selectedIcon\", nil));\n\n\tDefConst('kAppIcon, GetPictAsBits(\"appIcon\", nil));\n\tDefConst('kAlarmIcon, GetPictAsBits(\"alarmIcon\", nil));\n\tDefConst('kRepeatIcon, GetPictAsBits(\"repeatIcon\", nil));\n\tDefConst('kNoteIcon, GetPictAsBits(\"noteIcon\", nil));\n\tDefConst('kSubtaskIcon, GetPictAsBits(\"subtaskIcon\", nil));\n\n\tDefConst('kMarkIcon, GetPictAsBits(\"markIcon\", nil));\n\tDefConst('kUnmarkIcon, GetPictAsBits(\"unmarkIcon\", nil));\n\tDefConst('kImportingToDoIcon, GetPictAsBits(\"appIcon\", nil));\n\tDefConst('kChangeDateIcon, GetPictAsBits(\"changeDateIcon\", nil));\n\tDefConst('kBulletIcon, GetPictAsBits(\"bulletIcon\", nil));\n\tDefConst('kResizerIcon, GetPictAsBits(\"resizerIcon\", nil));\n\tDefConst('kClearCompletedTasksIcon, GetPictAsBits(\"clearCompletedTasksIcon\", nil));\n\tDefConst('kAssistIcon, GetPictAsBits(\"assistIcon\", nil));\n\n\tDefConst('kSisterIcon, GetPictAsBits(\"sisterIcon\", nil));\n\tDefConst('kDaughterIcon, GetPictAsBits(\"daughterIcon\", nil));\n\tDefConst('kAuntIcon, GetPictAsBits(\"auntIcon\", nil));\n\n\tDefConst('kPrefsGeneral, GetPictAsBits(\"PrefsGeneral\", nil));\n\tDefConst('kPrefsDisplay, GetPictAsBits(\"PrefsDisplay\", nil));\nCloseResFile();\n\nDefConst('kPriorityIconArray,\n\t[\n\t\tkP0, kP1, kP2, kP3, kP4, kP5, kP6, kP7, kP8, kP9, kP0, kCompletedButton\n\t]\n);",
+   "chars": 1958
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/Text Files/Key Commands.f",
+   "kind": "source",
+   "text": "DefConst('kMyInfoKeyCommand, {\n\tchar: $i,\n\tmodifiers: kCommandModifier,\n\tkeyMessage: '_Info,\n\tname: \"Info\",\n\tcategory: \"General\",\n});\n\nDefConst('kMySortKeyCommand, {\n\tchar: $s,\n\tmodifiers: kCommandModifier+kOptionModifier,\n\tkeyMessage: '_Sort,\n\tname: \"Sort\",\n\tcategory: \"General\",\n});\n\nDefConst('kMyShowKeyCommand, {\n\tchar: $s,\n\tmodifiers: kCommandModifier,\n\tkeyMessage: '_Show,\n\tname: \"Show\",\n\tcategory: \"General\",\n});\n\nDefConst('kMyPriorityKeyCommand, {\n\tchar: $d,\n\tmodifiers: kCommandModifier,\n\tkeyMessage: '_Priority,\n\tname: \"Priority\",\n\tcategory: \"Editing\",\n});\n\nDefConst('kMyReminderKeyCommand, {\n\tchar: $r,\n\tmodifiers: kCommandModifier+kOptionModifier,\n\tkeyMessage: '_Reminder,\n\tname: \"Reminder\",\n\tcategory: \"Editing\",\n});\n\nDefConst('kMyRepeatKeyCommand, {\n\tchar: $r,\n\tmodifiers: kCommandModifier+kOptionModifier+kControlModifier,\n\tkeyMessage: '_Repeat,\n\tname: \"Repeat\",\n\tcategory: \"Editing\",\n});",
+   "chars": 903
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/Text Files/newtToDo Aux Button.f",
+   "kind": "source",
+   "text": "DefConst('kGetHilitedTextFunc, func() begin\n\tlocal hilites := GetHiliteOffsets();\n\n\tif hilites and Length(hilites) = 1 then begin\n\t\tlocal hilite := hilites[0];\n\t\tlocal theView := hilite[0];\n\t\tlocal range := theView:?GetHiliteRange();\n\n\t\tif range then\t\t\t\t\t\t\t\t\t\t\t\t// protoTXView\n\t\t\treturn theView:GetRangeData(range, 'text);\n\t\telse begin\t\t\t\t\t\t\t\t\t\t\t\t\t// clParagraphView\n\t\t\tlocal hiliteStart := hilite[1];\n\t\t\tlocal hiliteEnd := hilite[2];\n\t\t\tlocal hiliteLen := hiliteEnd - hiliteStart;\n\n\t\t\treturn SubStr(theView.text, hiliteStart, hiliteLen);\n\t\tend;\n\tend;\n\telse nil;\nend);\n\n\nDefConst('kAuxButton,\n\t{\n\t\t_proto: protoPopupButton,\n\t\ttag: kAppSymbol,\n\t\tdestApp: nil,\n\t\ttext: LocObj(\"\", '[pathExpr: auxButton, text]),\n\t\tbuttonClickScript: func() begin\n\t\t\tlocal app := GetRoot().(kAppSymbol);\n\t\t\tlocal showCompleted := app:?PrefsLookup('showCompleted);\n\t\t\tlocal tds := GetUnionSoup(kSoupName);\n\t\t\tlocal c := tds:Query({\ttype: 'index,\n\t\t\t\t\t\t\t\t\t\t\tindexPath: [[pathExpr: kDataSymbol, 'dueDate],\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t[pathExpr: kDataSymbol, 'priority ],\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t[pathExpr: kDataSymbol, 'completed]],\n\t\t\t\t\t\t\t\t\t\t\tindexValidTest: func(arr) arr[0] = Time() div 1440 * 1440 and if showCompleted then true else arr[2] = kUncompleted,\n\t\t\t\t\t\t\t\t\t\t});\n\t\t\tlocal e := c:Entry();\n\t\t\tlocal icon;\n\t\t\tlocal newTaskStr := call kGetHilitedTextFunc with ();\n\t\t\tlocal str := if newTaskStr then LocObj(\"\", '[pathExpr: auxButton, newTask]) & \":\" && TrimString(newTaskStr)\n\t\t\t\t\t\t\t else LocObj(\"\", '[pathExpr: auxButton, newTask]);\n\n\t\t\tself.popup := [ str, LocObj(\"\", '[pathExpr: auxButton, openApp]), 'pickSeparator];\n\n\t\t\twhile e do begin\n\t\t\t\tif e.(kDataSymbol).completed = kCompleted then icon := kPriorityIconArray[11]\n\t\t\t\telse try icon := kPriorityIconArray[e.(kDataSymbol).priority]\n\t\t\t\tonexception |evt.ex| do icon := kPriorityIconArray[0];\n\n\t\t\t\tAddArraySlot(popup, {icon: icon, item: e.(kDataSymbol).title, alias: MakeEntryAlias(e), indent: 24, });\n\t\t\t\te := c:next();\n\t\t\tend;\n\t\t\tinherited:?ButtonClickScript();\n\t\tend,\n\t\tpickActionScript: func(itemSelected) begin\n\t\t\tlocal app := GetRoot().(kAppSymbol);\n\n\t\t\tif itemSelected = 0 then begin\n\t\t\t\tlocal hilitedText := call kGetHilitedTextFunc with ();\n\n\t\t\t\tif hilitedText then begin\n\t\t\t\t\tlocal tokfunc := StrTokenize(Clone(hilitedText), \"\\n\");\n\t\t\t\t\tlocal taskText := call tokFunc with ();\n\n\t\t\t\t\twhile taskText do begin\n\t\t\t\t\t\tapp:NewTask(TrimString(taskText), nil, nil, nil);\n\t\t\t\t\t\ttaskText := call tokFunc with ();\n\t\t\t\t\tend;\n\t\t\t\tend;\n\t\t\t\telse begin\n\t\t\t\t\tif not Visible(app) then app:Open();\n\t\t\t\t\tapp:MoveBehind(nil);\n\t\t\t\t\tAddDeferredSend(app, 'AddEntryFromStationery, [kDataSymbol]);\n\t\t\t\tend;\n\t\t\tend;\n\t\t\telse if itemSelected = 1 then app:Open();\n\t\t\telse begin\n\t\t\t\tlocal task := ResolveEntryAlias(self.popup[itemSelected].alias);\n\n\t\t\t\tif task then app:ShowReminder(task);\n\t\t\tend;\n\t\t\tinherited:?PickActionScript(itemSelected);\n\t\tend,\n\t}\n);",
+   "chars": 2852
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/Text Files/Soup Definitions.f",
+   "kind": "source",
+   "text": "constant kSoupName := kAppString;\nconstant kToDoSoupName := \"To Do List\";\n\n\t// RepeatType constants\n\nconstant kDayOfWeek := 0;\nconstant kWeekInMonth := 1;\nconstant kDateInMonth := 2;\nconstant kDateInYear := 3;\nconstant kPeriod := 4;\nconstant kNever := 5;\nconstant kWeekInYear := 7;\n\n\n/* kDefaultStationeryFrame\n * ----------------------\n * Frame that will be used for all stationery entries.\n *\n */\n\nDefConst('kDefaultStationeryFrame,\n\t{\n\t\tclass: kDataSymbol,\n\t\tviewStationery: kDataSymbol,\n\t\theight: kEntryDefaultHeight,\n\t\ttimeStamp: nil,\n\t\ttitle: nil,\n\n\t\tnotes: nil,\t\t\t\t\t// for the notes type stationery component\n\t\ttopics: [],\t\t\t\t\t// for the checklist type stationery component\n\n\t\tversion: kVersionStr,\n\n\t\t/* Repeat information will consist of the following slots:\n\t\t * -------------------------------------------------------\n\t\t * repeatType: kDayOfWeek (0), kWeekInMonth (1), kDateInMonth (2), kDateInYear (3),\n\t\t *\t\t\t\t\tkPeriod (4), kNever (5), kWeekInYear (7)\n\t\t * mtgInfo: Packed integer containing information determining when the repeating task should occur\n\t\t * mtgStartDate: initial date of repeating task. Should be identical with (kDataSymbol).dueDate slot.\n\t\t *\n\t\t * Note: There are other slots reserved for use by the system.\n\t\t *\n\t\t */\n\t});\n\nDefConst('kDataTemplate, '{\n\n\t\t\t// Task Information\n\n\t\tcompleted: 0,\n\t\tdueDate: nil,\n\t\tpriority: 3,\n\t\ttitle: nil,\n\n\t\t\t// Reminder Information\n\n\t\treminder: 0,\n\t\treminderType: nil,\n\t\treminderValue: nil,\n\t\treminderTime: nil,\n\t\treminderAction: nil,\n\t});\n\n\nDefConst('kToDoSoupDef,\n\t{\n\t\t_proto: newtSoup,\n\t\tsoupName: kSoupName,\n\t\tsoupIndices: [\n\t\t\t\t\t\t{\tstructure: 'multiSlot, path: [[pathExpr: kDataSymbol, 'dueDate], [ pathExpr: kDataSymbol, 'priority ], [ pathExpr: kDataSymbol, 'completed ]], type: ['int, 'int, 'int], },\n\t\t\t\t\t\t{\tstructure: 'multiSlot, path: [[ pathExpr: kDataSymbol, 'priority ], [pathExpr: kDataSymbol, 'dueDate], [ pathExpr: kDataSymbol, 'completed ]], type: ['int, 'int, 'int], },\n\t\t\t\t\t\t{\tstructure: 'multiSlot, path: ['labels, [pathExpr: kDataSymbol, 'dueDate], [ pathExpr: kDataSymbol, 'completed ]], type: ['symbol, 'int, 'int],},\n\t\t\t\t\t\t{\tstructure: 'multiSlot, path: ['labels, [ pathExpr: kDataSymbol, 'priority ], [ pathExpr: kDataSymbol, 'completed ]], type: ['symbol, 'int, 'int], },\n\t\t\t\t\t\t{\tstructure: 'slot, path: [ pathExpr: kDataSymbol, 'reminder ], type: 'int, },\n\t\t\t\t\t ],\n\n\t\tsoupQuery: {\n\t\t\t\t\t\ttype: 'index,\n\t\t\t\t\t\tindexPath: [[pathExpr: kAppSymbol, 'priority ], [pathExpr: kDataSymbol, 'dueDate], [pathExpr: kAppSymbol, 'completed]],\n\t\t\t\t\t},\n\n\t\tsoupDescr: \"newtToDo Soup\",\n\n\t\tCreateBlankEntry: func() begin\n\t\t\tlocal app := GetRoot().(kAppSymbol);\n\t\t\tlocal newEntry := Clone(kDefaultStationeryFrame);\n\t\t\tlocal time := Time() div 1440 * 1440;\n\t\t\tlocal defaultPriority := app:PrefsLookup('defaultPriority);\n\n\t\t\tnewEntry.title := ShortDate(Time());\n\t\t\tnewEntry.timeStamp := Time();\n\t\t\tnewEntry.labels := if app.labelsFilter = '_all then nil else Clone(app.labelsFilter);\n\n\t\t\tnewEntry.(kDataSymbol) := Clone(kDataTemplate);\t\t// Add the newtToDo Information Frame\n\n\t\t\tif defaultPriority then\n\t\t\t\tnewEntry.(kDataSymbol).priority := Clone(defaultPriority);\n\t\t\tnewEntry.(kDataSymbol).dueDate := time;\n\t\t\tnewEntry.mtgStartDate := time;\t\t\t\t\t\t// for repeating tasks\n\n\t\t\tnewEntry;\n\t\tend,\n\t});",
+   "chars": 3267
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/Text Files/To Do HyperLink Manager.f",
+   "kind": "source",
+   "text": "constant kAuthorName := \"Foundation Systems\";\nconstant kCreationDate := 49445207;\t// January 3, 1998\nconstant kHLMSoupName := \"HyperLink Manager\";\nconstant kHLMVersion := 2.2;\nconstant kHyperNewtAppSymbol := '|HyperNewt:ATOW|;\n\n\nDefConst('kDefaultSoupHyperLinkInfoFrame,\n\t{\n\t\tsoupname: nil,\n\t\ttimestamp: nil,\n\t});\n\n\nDefConst('kToDoSaveHyperLinkFunc, func(entry) begin\n\tlocal hyperlinkinfo := Clone(kDefaultSoupHyperLinkInfoFrame);\n\tlocal priority := entry.(kDataSymbol).priority;\n\tlocal title, icon;\n\n\tif entry.(kDataSymbol).title then\n\t\ttitle := ShortDate(entry.(kDataSymbol).dueDate) & \":\" && Clone(entry.(kDataSymbol).title);\n\telse title := LocObj(\"\", '[pathExpr: dataDef, untitled]);\n\n\tif entry.(kDataSymbol).completed = 1 then icon := Clone(kCompletedIcon);\n\telse if priority then begin\n\t\tif priority = 1 then icon := Clone(kP1);\n\t\telse if priority = 2 then icon := Clone(kP2);\n\t\telse if priority = 3 then icon := Clone(kP3);\n\t\telse if priority = 4 then icon := Clone(kP4);\n\t\telse if priority = 5 then icon := Clone(kP5);\n\t\telse if priority = 6 then icon := Clone(kP6);\n\t\telse if priority = 7 then icon := Clone(kP7);\n\t\telse if priority = 8 then icon := Clone(kP8);\n\t\telse if priority = 9 then icon := Clone(kP9);\n\t\telse if priority = 10 then icon := Clone(kP0);\n\tend;\n\telse icon := Clone(kP0);\n\n\thyperlinkinfo._alias := MakeEntryAlias(entry);\n\thyperlinkinfo.class := ClassOf(entry);\n\thyperlinkinfo.soupName := kSoupName;\n\n\treturn { title: title, icon: icon, hyperlinkinfo: hyperlinkinfo };\nend);\n\n\nDefConst('kToDoShowHyperLinkFunc, func(hyperlinkInfo) begin\n\tlocal entry := EntryFromObj(hyperlinkinfo);\n\tlocal app := GetRoot().(kHyperNewtAppSymbol);\n\n\tif entry then begin\n\t\tlocal app := GetRoot().(kAppSymbol);\n\n\t\tapp:ShowReminder(entry);\n\n\t\treturn true;\n\tend;\n\treturn nil;\nend);\n\n\nDefConst('kToDoHyperLinkManager,\n\t{\tsoupname: kSoupName,\n\t\tSaveHyperLink: kToDoSaveHyperLinkFunc,\n\t\tShowHyperLink: kToDoShowHyperLinkFunc,\n\t\tversion: kHLMVersion,\n\t\tauthor: kAuthorName,\n\t\tcreationDate: kCreationDate,\n\t}\n);",
+   "chars": 2010
   },
   {
    "file": "newtonid/newtonid.txt",
@@ -79,6 +145,284 @@
    "size": 27268,
    "role": "package",
    "download": "unna/applications/pim/NewtToDo/newtonid/nid20.pkg"
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx",
+   "size": 181703,
+   "role": "archive",
+   "download": "added/applications/pim/NewtToDo/newttodo-1.11-source.sit.hqx",
+   "added": true
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/newtToDo 1.11.pkg",
+   "size": 109160,
+   "role": "package",
+   "download": "unpacked/d415e62f08e8/newtToDo 1.11.pkg",
+   "added": true
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/Resources",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/newtToDo 1.11",
+   "size": 12078,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/Protos/PT_PrefsOverview",
+   "size": 8780,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/Protos/PT_toolbar",
+   "size": 1010,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/Protos/PT_navigationToolbar",
+   "size": 11099,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/Protos/PT_TaskButton",
+   "size": 1727,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/Protos/PT_CheckAllButton",
+   "size": 2011,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/Protos/PT_reminderView",
+   "size": 16070,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/Protos/PT_SubTasksButton",
+   "size": 1251,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/Protos/PT_NotesButton",
+   "size": 1709,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/Protos/PT_PrefsRollItem",
+   "size": 1308,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/Text Files/Install&Remove Scripts",
+   "size": 1189,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/Text Files/icons.f",
+   "size": 1962,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/Text Files/Soup Definitions.f",
+   "size": 3309,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/Text Files/newtToDo Aux Button.f",
+   "size": 2885,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/Text Files/Key Commands.f",
+   "size": 904,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/Text Files/Project Data",
+   "size": 1532,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/Text Files/Buttons.f",
+   "size": 4842,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/Text Files/To Do HyperLink Manager.f",
+   "size": 2021,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/To Do Stationery/ToDo DataDef.t",
+   "size": 6248,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/To Do Stationery/ToDoListPrintDef.t",
+   "size": 1689,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/To Do Stationery/ToDo Subtasks ViewDef.t",
+   "size": 3778,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/To Do Stationery/ToDo ViewDef.t",
+   "size": 23189,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/To Do Stationery/ToDoPrintDef.t",
+   "size": 6792,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/To Do Stationery/PT_TitleView",
+   "size": 3188,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/Layouts/about.t",
+   "size": 2530,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/Layouts/main.t",
+   "size": 82368,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/Layouts/ToDo Notes ViewDef.t",
+   "size": 1790,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/Layouts/overview.t",
+   "size": 30804,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/Layouts/entryView.t",
+   "size": 5278,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/Layouts/registrationNagger.t",
+   "size": 5028,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/Layouts/default.t",
+   "size": 970,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/Layouts/Preferences/PrefsDisplay.t",
+   "size": 7558,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/Layouts/Preferences/Preferences.t",
+   "size": 1488,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/Layouts/Preferences/PrefsGeneral.t",
+   "size": 4928,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/newtToDo Utilities/main.t",
+   "size": 6849,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/newtToDo Utilities/Resources",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/newtToDo Utilities/Project Data",
+   "size": 257,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/newtToDo Utilities/newtToDo Utilities.pkg",
+   "size": 6976,
+   "role": "package",
+   "download": "unpacked/46f650b677cf/newtToDo Utilities.pkg",
+   "added": true
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/newtToDo Utilities/newtToDo Utilities",
+   "size": 994,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/Localization Folder/Localization_California.f",
+   "size": 5970,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "newttodo-1.11-source.sit.hqx/newtToDo 1.11 Source/Localization Folder/Localization",
+   "size": 193,
+   "role": "document",
+   "kind": "text",
+   "added": true
   }
  ],
  "notPackages": []

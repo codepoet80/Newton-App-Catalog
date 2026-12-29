@@ -200,12 +200,6 @@
    "chars": 1489
   },
   {
-   "file": "NewtonDev.sit/NewtonDev/Sample Code/Text Input/Keys-4/README.Keys",
-   "kind": "text",
-   "text": "Keys\nCopyright © 1993-95 Apple Computer, Inc. All rights reserved.\nMaurice Sharp and Christopher Bell.\n\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation is 100% yours.  You are not\n**      permitted to modify and redistribute the source as \"DTS Sample Code.\"\n**      If you are going to re-distribute the source, we require that you\n**      make it clear in the source that the code was descended from\n**      Apple-provided sample code, but that you've made changes.\n\nThis sample shows how to do a keyboard.\n\nA keyboard really has 2 parts. One is a view to put the keys in, the other is\nthe keys themselves. The container view is usually a protoKeyboard. The keys\nare defined using a protoKeyPad.\n\n\nprotoKeyboard\n-------------\n\n1. protoKeyboard is invisible by default.\n\nThat is what the text button is for. It will send the protoKeyboard a Toggle\nmessage so that it will show up.\n\n2. protoKeyboard has a saveBounds slot that will default to the viewBounds\n   slot. This is done from the afterScript in the protoKeyboard.\n\n3. protoKeyboard includes behavior for dragging the keyboard around and for\n   moving itself off of the current key view (see Chap 16).\n\n4. protoKeyboard does not include a closeBox, you need to include one if\n   you want the Keyboard to go away.\n\n\nprotoKeyPad\n-----------\n\nThis is the proto you use to construct the actual keys. In general, you will\ndraw this proto out in a protoKeyboard, but this is not required.\n\nThe important part of this proto is the keyDefinitions slot. This defines\nwhat the keys look like (the keyLegend, i.e., what are the key caps), and what\ngets typed when a key is pressed (keyResult). The manual documents the possible\nvalues (5-8..11).\n\nThe keyArrayIndex slot permits particular keys to display and print different\nvalues depending on an integer slot in this proto. For instance, to permit\ntwo different values for a key, you can supply two-element arrays for both\nthe keyLegend and keyResult. The keyboard will use the first element in the\narray if keyArrayIndex is 1, or the second element if keyArrayIndex is 2. We\nuse a method defined as a slot in our keyPad view to actually do the toggling.\nThe SetValue call in :toggleCharacter() refreshes the view to reflect the\nchange, as well as change the value of the keyArrayIndex slot.\n\nWe call the :toggleCharacter method when the $b key is pressed.  This is done\nin the keyPressScript.  Earlier versions of the sample called :toggleCharacter\nin the keyResult function in the definition of the $b key.  This function is\ncalled when the keypad is refreshed in addition to when a key is pressed, so\nit is not suitable for using to call the toggle method.  In NewtonOS 2.0, a\nfeature has been added that allows both the keyPressScript to be called and\nthe normal keyboard handling to happen.  This feature is enabled by setting\na slot in the keypad called 'newt_feature to non-NIL.\n\nOther Bits to Look At\n---------------------\n\nThe button is used to toggle the keyboard state (open or closed). It also sets\nthe current key view to the paraView if the keyboard is about to be opened.",
-   "chars": 3226
-  },
-  {
    "file": "parts/Docs.sit/Docs/Q&As (html, 7:23:97)/qa/aboutext.htm",
    "kind": "html",
    "text": "Creating About Slips for Extensions\nOne of the Newton 2.x OS Q&As\nCopyright © 1997 Newton, Inc. All Rights Reserved. Newton, Newton Technology, Newton Works, the Newton, Inc. logo, the Newton Technology logo, the Light Bulb logo and MessagePad are trademarks of Newton, Inc. and may be registered in the U.S.A. and other countries. Windows is a registered trademark of Microsoft Corp. All other trademarks and company names are the intellectual property of their respective owners.\n\nFor the most recent version of the Q&As on the World Wide Web, check the URL: http://www.newton-inc.com/dev/techinfo/qa/qa.htm\nIf you've copied this file locally, click here to go to the main Newton Q&A page.\nThis document was exported on 7/23/97.\n\nNEW: Creating About Slips for Extensions (4/27/97)\nQ: The default behavior of tapping on an icon in the Extensions folder is to bring up a generic notification. How can I make it so that tapping on it brings up my own informational slip?\n\nA: Here are the steps to follow if you want an Extension to display a custom slip when it is tapped:\n\n1) Change your part to be a form/application part instead of an auto part. This is necessary so that a slip can be displayed when the icon is tapped.\n2) Add a layout to your project that is just a floater with the information you want to display. Mark this layout as the main layout. A view based on this floater will open when a user taps on your part's icon.\n3) Add the following code to a text file in your project. This will ensure that the icon will show up in the Extensions folder and not the Unfiled Icons folder:\nSetPartFrameSlot('labels, '_extensions);\n\nNote that form/application parts and auto parts have two important differences in the behavior of their InstallScript part method.\n* The InstallScript for a form/application part only takes one argument, whereas the InstallScript of an auto part takes two arguments.\n* The InstallScript of a form/application part is EnsureInternal'ed, an auto part's InstallScript is not.",
@@ -246,12 +240,6 @@
    "kind": "text",
    "text": "/*\n**      Newton Developer Technical Support Sample Code\n**\n**      Keyboardin, A Newton 2.1 OS keyboard input sample\n**\n**      by Ryan Robertson, Newton Developer Technical Support\n**\n**      Copyright © 1996-7 by Apple Computer, Inc.  All rights reserved.\n**\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation is 100% yours.  You are not\n**      permitted to modify and redistribute the source as \"DTS Sample Code.\"\n**      If you are going to re-distribute the source, we require that you\n**      make it clear in the source that the code was descended from\n**      Apple-provided sample code, but that you've made changes.\n*/\n\nKeyboardin shows the basics of the new keyboard API found in Newton 2.1 OS.  Keyboardin prints out information in the inspector each time the following methods are executed in either the applications base view, input view A or input view B:\n\nviewCaretActivateScript\nviewKeyDownScript\nviewKeyUpScript\nviewKeyStringScript\nviewKeyRepeatScript\n\nKeyboardin registers key commands with each view and shows how key commands work in pickers.  The key commands are registered in a views viewSetupFormScript and are unregistered in the viewQuitScript.\n\nKeyboardin shows the differences between the various confirm slips with\ndefault buttons.\n\nKeyboardin shows the difference in key handling with vSingleKeystrokes is on\nor off.",
    "chars": 1489
-  },
-  {
-   "file": "parts/SampleCode.sit/Sample Code/Text Input/Keys-4/README.Keys",
-   "kind": "text",
-   "text": "Keys\nCopyright © 1993-95 Apple Computer, Inc. All rights reserved.\nMaurice Sharp and Christopher Bell.\n\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation is 100% yours.  You are not\n**      permitted to modify and redistribute the source as \"DTS Sample Code.\"\n**      If you are going to re-distribute the source, we require that you\n**      make it clear in the source that the code was descended from\n**      Apple-provided sample code, but that you've made changes.\n\nThis sample shows how to do a keyboard.\n\nA keyboard really has 2 parts. One is a view to put the keys in, the other is\nthe keys themselves. The container view is usually a protoKeyboard. The keys\nare defined using a protoKeyPad.\n\n\nprotoKeyboard\n-------------\n\n1. protoKeyboard is invisible by default.\n\nThat is what the text button is for. It will send the protoKeyboard a Toggle\nmessage so that it will show up.\n\n2. protoKeyboard has a saveBounds slot that will default to the viewBounds\n   slot. This is done from the afterScript in the protoKeyboard.\n\n3. protoKeyboard includes behavior for dragging the keyboard around and for\n   moving itself off of the current key view (see Chap 16).\n\n4. protoKeyboard does not include a closeBox, you need to include one if\n   you want the Keyboard to go away.\n\n\nprotoKeyPad\n-----------\n\nThis is the proto you use to construct the actual keys. In general, you will\ndraw this proto out in a protoKeyboard, but this is not required.\n\nThe important part of this proto is the keyDefinitions slot. This defines\nwhat the keys look like (the keyLegend, i.e., what are the key caps), and what\ngets typed when a key is pressed (keyResult). The manual documents the possible\nvalues (5-8..11).\n\nThe keyArrayIndex slot permits particular keys to display and print different\nvalues depending on an integer slot in this proto. For instance, to permit\ntwo different values for a key, you can supply two-element arrays for both\nthe keyLegend and keyResult. The keyboard will use the first element in the\narray if keyArrayIndex is 1, or the second element if keyArrayIndex is 2. We\nuse a method defined as a slot in our keyPad view to actually do the toggling.\nThe SetValue call in :toggleCharacter() refreshes the view to reflect the\nchange, as well as change the value of the keyArrayIndex slot.\n\nWe call the :toggleCharacter method when the $b key is pressed.  This is done\nin the keyPressScript.  Earlier versions of the sample called :toggleCharacter\nin the keyResult function in the definition of the $b key.  This function is\ncalled when the keypad is refreshed in addition to when a key is pressed, so\nit is not suitable for using to call the toggle method.  In NewtonOS 2.0, a\nfeature has been added that allows both the keyPressScript to be called and\nthe normal keyboard handling to happen.  This feature is enabled by setting\na slot in the keypad called 'newt_feature to non-NIL.\n\nOther Bits to Look At\n---------------------\n\nThe button is used to toggle the keyboard state (open or closed). It also sets\nthe current key view to the paraView if the keyboard is about to be opened.",
-   "chars": 3226
   },
   {
    "file": "NewtonDev.sit/NewtonDev/C++/NCT_Projects/Demos_NCT/Demos/Demos.README",
@@ -397,11 +385,8 @@
   {
    "file": "NewtonDev.sit/NewtonDev/Book Tools/Newton Book Maker/Newton Book Maker Release Notes",
    "kind": "text",
-   "text": "",
-   "chars": 2746,
-   "textDownload": "unpacked/5739e7907f4b/Newton Book Maker Release Notes.txt",
-   "textSize": 2746,
-   "preview": ""
+   "text": "****** Release Notes for Newton Book Maker 1.1 ******\n\n\nTable of Contents:\n\t- Translators\n\t- Changes from 1.0, 1.0.1\n\t- Known problems and bugs in 1.1\n\n------------------------------------------------------------------\n\t\t*** Translators ***\n\n- Book Maker 1.1 includes three translators: Plain Text, MacWrite II and\nMacWrite 5.0.  Most word processors support saving files in MacWrite II\nformat.  Once a file has been thus saved, the included MacWrite II\ntranslator can be used.\n\n- Book Maker can take advantage of any XTND translators already installed\non your system.\n\n-Although Book Maker will open a plain text file without XTND, it's\nrecommended that the Plain Text driver be used for text.  However, for best\nBook Maker results, use a word processor.\n\n- A common problem that occurs when adding new translators is that they do\nnot  appear available.  To resolve this, locate and remove the file 'XTND\nTranslator List'.   Doing this tells XTND to rebuild it's list of available\ntranslators.\n\n- Claris applications often include additional XTND translators, and\nDataViz also provides translators that can be used with Book Maker.\nContact these companies directly as indicated below.\n\n\tDataViz Inc.\n\t55 Corporate Drive\n\tTrumbull, CT   06611\n\tAppleLink:  D0248\n\tPH:  203-268-0030\n\tFAX: 203-268-4345\n\n\tClaris Corporation, Dept. C-11\n\tBox 58168\n\tSanta Clara, CA  95052\n\tAppleLink: CLARIS.CR\n\tPH:  408-727-8227\n\tFAX: 408-987-3932\n\n------------------------------------------------------------------\n\t\t*** Changes from 1.0, 1.0.1 ***\n\n-More picky parsing to help avoid common mistakes.\n-Improved error reporting, showing the line of the error as well as the\nprevious line.\n-Faster page layout.\n-Smaller books (about 10%).\n-Height of books changed for best fit on 110/120 screen size.\n-Help Books now require title and isbn to be set.\n------------------------------------------------------------------\n\t\t*** Known problems and bugs in 1.1 ***\n\n- Using Help Book output in NTK projects\nIf you use the Help Book output of Book Maker in an NTK project, slight\nedits are required to the .f file that Book Maker outputs.\n\nIn previous versions of Book Maker book frames were output like this:\n\nbook := {\n\thelp: TRUE,\n\tcontents: Array(24, NIL),\n\tstyles: [],\n\tbrowsers: [], templates: [], rendering: []};\n\nIn 1.1, the book frame now is like this:\n\nbook := {\n\tversion: 2,\n\tisbn: \"beyondHelp:DTS\",\n\ttitle: \"Beyond Help\",\n\thelp: TRUE,\n\tcontents: Array(24, NIL),\n\tstyles: [],\n\tbrowsers: [], templates: [], rendering: []};\noutput.book := book;\noutput.help := TRUE;\n\nThese changes were made to allow the building of help books as stand-alone\npackages. To use the book source in your project, simply remove these two\nlines:\n\noutput.book := book;\noutput.help := TRUE;",
+   "chars": 2746
   },
   {
    "file": "NewtonDev.sit/NewtonDev/Docs/Hammer User Guide/Hammer",
@@ -445,20 +430,8 @@
   {
    "file": "NewtonDev.sit/NewtonDev/NTK 1.6.4/Platforms/Release Notes 2.1:1.2b2",
    "kind": "text",
-   "text": "",
-   "chars": 1704,
-   "textDownload": "unpacked/dd3cc1c7ba27/Release Notes 2.1_1.txt",
-   "textSize": 1704,
-   "preview": ""
-  },
-  {
-   "file": "NewtonDev.sit/NewtonDev/Sample Code/Data Storage/SoupTour-4",
-   "kind": "text",
-   "text": "",
-   "chars": 9563,
-   "textDownload": "unpacked/f5431da60ad6/SoupTour-4.txt",
-   "textSize": 9578,
-   "preview": ""
+   "text": "These are the changes between the 1.2b1 and 1.2b2 releases of the platform\nfiles \"Newton 2.0\" and \"Newton 2.1\".\n\n2.0 only:\n\tadded global function BatteryCount (was already in 2.1)\n\nboth 2.0 and 2.1:\n\tadded newtInfoBox prototype\n\tnewtLayout and newtEntryView templates now get a default viewJustify\n\tnewtApplication template title now defaults to kAppName\n\tnewtApplication template allSoups.mySoup now defaults to \"SoupName:SIG\"\n\tadded soup/union soup functions\n\t\tAddFlushedXmit, GetIndexesModTime, GetInfoModTime, GetSize and MakeKey\n\tadded store function AtomicAction\n\tadded global functions:\n\t\tAddAlarmInSeconds, AddAutoAdd, AddMemoryItemUnique, BinEqual,\n\t\tBuildRecConfig, CharPos, DateFromSeconds, GetAppDataDefs, GetCorrectInfo,\n\t\tGetCorrectionWordInfo, GetExchangeRate, GetGroupTransport, GetInkWordInfo,\n\t\tGetMatchedEntries, GetMemorySlot, GetRandomState, GetSoupDef, GetSysEntryData,\n\t\tGetUpdatedExchangeRates, GetViewID, IsPackage, IsPackageActive, IsPrimShape,\n\t\tIsValidDate, LatitudeToString, LoadExpandDictionary, LongitudeToString,\n\t\tMakeStrokeBundle, MapAmbiguousCharacters, MarkPackageBusy,\n\t\tMarkPackageNotBusy, PrepRecConfig, Recognize, RecognizePoly, RemoveAppFolders,\n\t\tRemoveAutoAdd, RethrowWithUserMessage, SafeFreezePackage, SafeMovePackage,\n\t\tSaveExpandDictionary, SectRect, SetCountryClass, SetExchangeRate, SetRandomState,\n\t\tSetSysEntryData, SetTimeInSeconds, StringToDateFrame, StripInk, ThawPackage,\n\t\tTimeInSecondsToTime, TimeToTimeInSeconds, TotalSeconds, TotalTextBounds,\n\t\tTrueSize, UnmapAmbiguousCharacters, UseCurrentEmporium, UseCurrentPersona and\n\t\tViewAutopsy\n\n2.1 only:\n\n\tadded constants:\n\n\t\tkKbdUsesKeyCodes, kKbdTracksCaret, kKbdforInput and kCMOIrDAConnectAttrName",
+   "chars": 1704
   },
   {
    "file": "parts/BookTools.sit/Book Tools/Newton Book Maker/Newton Book Maker Release Notes",
@@ -505,11 +478,8 @@
   {
    "file": "parts/NTK-1.6.4.sit/NTK 1.6.4/Platforms/Release Notes 2.0:1.2b2",
    "kind": "text",
-   "text": "",
-   "chars": 1704,
-   "textDownload": "unpacked/dd3cc1c7ba27/Release Notes 2.0_1.txt",
-   "textSize": 1704,
-   "preview": ""
+   "text": "These are the changes between the 1.2b1 and 1.2b2 releases of the platform\nfiles \"Newton 2.0\" and \"Newton 2.1\".\n\n2.0 only:\n\tadded global function BatteryCount (was already in 2.1)\n\nboth 2.0 and 2.1:\n\tadded newtInfoBox prototype\n\tnewtLayout and newtEntryView templates now get a default viewJustify\n\tnewtApplication template title now defaults to kAppName\n\tnewtApplication template allSoups.mySoup now defaults to \"SoupName:SIG\"\n\tadded soup/union soup functions\n\t\tAddFlushedXmit, GetIndexesModTime, GetInfoModTime, GetSize and MakeKey\n\tadded store function AtomicAction\n\tadded global functions:\n\t\tAddAlarmInSeconds, AddAutoAdd, AddMemoryItemUnique, BinEqual,\n\t\tBuildRecConfig, CharPos, DateFromSeconds, GetAppDataDefs, GetCorrectInfo,\n\t\tGetCorrectionWordInfo, GetExchangeRate, GetGroupTransport, GetInkWordInfo,\n\t\tGetMatchedEntries, GetMemorySlot, GetRandomState, GetSoupDef, GetSysEntryData,\n\t\tGetUpdatedExchangeRates, GetViewID, IsPackage, IsPackageActive, IsPrimShape,\n\t\tIsValidDate, LatitudeToString, LoadExpandDictionary, LongitudeToString,\n\t\tMakeStrokeBundle, MapAmbiguousCharacters, MarkPackageBusy,\n\t\tMarkPackageNotBusy, PrepRecConfig, Recognize, RecognizePoly, RemoveAppFolders,\n\t\tRemoveAutoAdd, RethrowWithUserMessage, SafeFreezePackage, SafeMovePackage,\n\t\tSaveExpandDictionary, SectRect, SetCountryClass, SetExchangeRate, SetRandomState,\n\t\tSetSysEntryData, SetTimeInSeconds, StringToDateFrame, StripInk, ThawPackage,\n\t\tTimeInSecondsToTime, TimeToTimeInSeconds, TotalSeconds, TotalTextBounds,\n\t\tTrueSize, UnmapAmbiguousCharacters, UseCurrentEmporium, UseCurrentPersona and\n\t\tViewAutopsy\n\n2.1 only:\n\n\tadded constants:\n\n\t\tkKbdUsesKeyCodes, kKbdTracksCaret, kKbdforInput and kCMOIrDAConnectAttrName",
+   "chars": 1704
   },
   {
    "file": "parts/NTK-1.6.4.sit/NTK 1.6.4/Platforms/Release Notes 2.1:1.2b2",
@@ -518,15 +488,6 @@
    "chars": 1704,
    "textDownload": "unpacked/dd3cc1c7ba27/Release Notes 2.1_1.txt",
    "textSize": 1704,
-   "preview": ""
-  },
-  {
-   "file": "parts/SampleCode.sit/Sample Code/Data Storage/SoupTour-4",
-   "kind": "text",
-   "text": "",
-   "chars": 9563,
-   "textDownload": "unpacked/f5431da60ad6/SoupTour-4.txt",
-   "textSize": 9578,
    "preview": ""
   },
   {
@@ -2789,15 +2750,6 @@
    "preview": ""
   },
   {
-   "file": "NewtonDev.sit/NewtonDev/Sample Code/Controls and Other Protos/Glancing-2/Glancing.text",
-   "kind": "text",
-   "text": "",
-   "chars": 2158,
-   "textDownload": "unpacked/dd9d165ce874/Glancing.txt",
-   "textSize": 2163,
-   "preview": ""
-  },
-  {
    "file": "NewtonDev.sit/NewtonDev/Sample Code/Controls and Other Protos/NouveauScroll-2/NouveauScroll.text",
    "kind": "text",
    "text": "",
@@ -2827,11 +2779,8 @@
   {
    "file": "NewtonDev.sit/NewtonDev/Sample Code/Desktop Connectivity/DILette-Windows-2/DILETT16.DEF",
    "kind": "text",
-   "text": "",
-   "chars": 145,
-   "textDownload": "unpacked/651c1e304263/DILETT16.txt",
-   "textSize": 145,
-   "preview": ""
+   "text": "NAME      DILETT16\nEXETYPE   WINDOWS\nCODE      PRELOAD MOVEABLE DISCARDABLE\nDATA      PRELOAD MOVEABLE MULTIPLE\nHEAPSIZE  1024\n\nEXPORTS\n;    none",
+   "chars": 145
   },
   {
    "file": "NewtonDev.sit/NewtonDev/Sample Code/Desktop Connectivity/DILette-Windows-2/DILETT16.MAK",
@@ -2975,15 +2924,6 @@
    "chars": 3300,
    "textDownload": "unpacked/0ac7634a57a6/CreatingALocale.txt",
    "textSize": 3301,
-   "preview": ""
-  },
-  {
-   "file": "NewtonDev.sit/NewtonDev/Sample Code/NewtApp/Checkbook-8/Adding a prefs view",
-   "kind": "text",
-   "text": "",
-   "chars": 1851,
-   "textDownload": "unpacked/b9bfa6a74468/Adding a prefs view.txt",
-   "textSize": 1851,
    "preview": ""
   },
   {
@@ -3257,15 +3197,6 @@
    "preview": ""
   },
   {
-   "file": "NewtonDev.sit/NewtonDev/Sample Code/System Services/PeriodicElements-1/PeriodicElements.text",
-   "kind": "text",
-   "text": "",
-   "chars": 4623,
-   "textDownload": "unpacked/47b83dc72eda/PeriodicElements.txt",
-   "textSize": 4624,
-   "preview": ""
-  },
-  {
    "file": "NewtonDev.sit/NewtonDev/Sample Code/Text Input/InkForm-1/InkForm.text",
    "kind": "text",
    "text": "",
@@ -3281,15 +3212,6 @@
    "chars": 13903,
    "textDownload": "unpacked/5e8a364cbd9e/Keyboardin.txt",
    "textSize": 13904,
-   "preview": ""
-  },
-  {
-   "file": "NewtonDev.sit/NewtonDev/Sample Code/Text Input/Keys-4/Keys.text",
-   "kind": "text",
-   "text": "",
-   "chars": 4019,
-   "textDownload": "unpacked/b50f91dc8047/Keys.txt",
-   "textSize": 4019,
    "preview": ""
   },
   {
@@ -3383,48 +3305,12 @@
    "preview": ""
   },
   {
-   "file": "NewtonDev.sit/NewtonDev/Sample Code/Views/DatePick-2/DatePick.text",
-   "kind": "text",
-   "text": "",
-   "chars": 6176,
-   "textDownload": "unpacked/22dddcf8d71f/DatePick.txt",
-   "textSize": 6176,
-   "preview": ""
-  },
-  {
-   "file": "NewtonDev.sit/NewtonDev/Sample Code/Views/DragonDrop-1/DragonDrop.text",
-   "kind": "text",
-   "text": "",
-   "chars": 13997,
-   "textDownload": "unpacked/465494ce98dd/DragonDrop.txt",
-   "textSize": 14001,
-   "preview": ""
-  },
-  {
-   "file": "NewtonDev.sit/NewtonDev/Sample Code/Views/DragonDrop-1/Project Data",
-   "kind": "text",
-   "text": "",
-   "chars": 1179,
-   "textDownload": "unpacked/c677be7a569f/Project Data.txt",
-   "textSize": 1180,
-   "preview": ""
-  },
-  {
    "file": "NewtonDev.sit/NewtonDev/Sample Code/Views/TabsNStyles-3/TabsNStyles.text",
    "kind": "text",
    "text": "",
    "chars": 2493,
    "textDownload": "unpacked/e4cd4579ff06/TabsNStyles.txt",
    "textSize": 2493,
-   "preview": ""
-  },
-  {
-   "file": "NewtonDev.sit/NewtonDev/Sample Code/Views/Thumbnail-1/Thumbnail.text",
-   "kind": "text",
-   "text": "",
-   "chars": 4767,
-   "textDownload": "unpacked/aafd4ac95572/Thumbnail.txt",
-   "textSize": 4768,
    "preview": ""
   },
   {
@@ -5660,15 +5546,6 @@
    "preview": ""
   },
   {
-   "file": "parts/SampleCode.sit/Sample Code/Controls and Other Protos/Glancing-2/Glancing.text",
-   "kind": "text",
-   "text": "",
-   "chars": 2158,
-   "textDownload": "unpacked/dd9d165ce874/Glancing.txt",
-   "textSize": 2163,
-   "preview": ""
-  },
-  {
    "file": "parts/SampleCode.sit/Sample Code/Controls and Other Protos/NouveauScroll-2/NouveauScroll.text",
    "kind": "text",
    "text": "",
@@ -5698,11 +5575,8 @@
   {
    "file": "parts/SampleCode.sit/Sample Code/Desktop Connectivity/DILette-Windows-2/DILETT16.DEF",
    "kind": "text",
-   "text": "",
-   "chars": 145,
-   "textDownload": "unpacked/651c1e304263/DILETT16.txt",
-   "textSize": 145,
-   "preview": ""
+   "text": "NAME      DILETT16\nEXETYPE   WINDOWS\nCODE      PRELOAD MOVEABLE DISCARDABLE\nDATA      PRELOAD MOVEABLE MULTIPLE\nHEAPSIZE  1024\n\nEXPORTS\n;    none",
+   "chars": 145
   },
   {
    "file": "parts/SampleCode.sit/Sample Code/Desktop Connectivity/DILette-Windows-2/DILETT16.MAK",
@@ -5846,15 +5720,6 @@
    "chars": 3300,
    "textDownload": "unpacked/0ac7634a57a6/CreatingALocale.txt",
    "textSize": 3301,
-   "preview": ""
-  },
-  {
-   "file": "parts/SampleCode.sit/Sample Code/NewtApp/Checkbook-8/Adding a prefs view",
-   "kind": "text",
-   "text": "",
-   "chars": 1851,
-   "textDownload": "unpacked/b9bfa6a74468/Adding a prefs view.txt",
-   "textSize": 1851,
    "preview": ""
   },
   {
@@ -6128,15 +5993,6 @@
    "preview": ""
   },
   {
-   "file": "parts/SampleCode.sit/Sample Code/System Services/PeriodicElements-1/PeriodicElements.text",
-   "kind": "text",
-   "text": "",
-   "chars": 4623,
-   "textDownload": "unpacked/47b83dc72eda/PeriodicElements.txt",
-   "textSize": 4624,
-   "preview": ""
-  },
-  {
    "file": "parts/SampleCode.sit/Sample Code/Text Input/InkForm-1/InkForm.text",
    "kind": "text",
    "text": "",
@@ -6152,15 +6008,6 @@
    "chars": 13903,
    "textDownload": "unpacked/5e8a364cbd9e/Keyboardin.txt",
    "textSize": 13904,
-   "preview": ""
-  },
-  {
-   "file": "parts/SampleCode.sit/Sample Code/Text Input/Keys-4/Keys.text",
-   "kind": "text",
-   "text": "",
-   "chars": 4019,
-   "textDownload": "unpacked/b50f91dc8047/Keys.txt",
-   "textSize": 4019,
    "preview": ""
   },
   {
@@ -6254,48 +6101,12 @@
    "preview": ""
   },
   {
-   "file": "parts/SampleCode.sit/Sample Code/Views/DatePick-2/DatePick.text",
-   "kind": "text",
-   "text": "",
-   "chars": 6176,
-   "textDownload": "unpacked/22dddcf8d71f/DatePick.txt",
-   "textSize": 6176,
-   "preview": ""
-  },
-  {
-   "file": "parts/SampleCode.sit/Sample Code/Views/DragonDrop-1/DragonDrop.text",
-   "kind": "text",
-   "text": "",
-   "chars": 13997,
-   "textDownload": "unpacked/465494ce98dd/DragonDrop.txt",
-   "textSize": 14001,
-   "preview": ""
-  },
-  {
-   "file": "parts/SampleCode.sit/Sample Code/Views/DragonDrop-1/Project Data",
-   "kind": "text",
-   "text": "",
-   "chars": 1179,
-   "textDownload": "unpacked/c677be7a569f/Project Data.txt",
-   "textSize": 1180,
-   "preview": ""
-  },
-  {
    "file": "parts/SampleCode.sit/Sample Code/Views/TabsNStyles-3/TabsNStyles.text",
    "kind": "text",
    "text": "",
    "chars": 2493,
    "textDownload": "unpacked/e4cd4579ff06/TabsNStyles.txt",
    "textSize": 2493,
-   "preview": ""
-  },
-  {
-   "file": "parts/SampleCode.sit/Sample Code/Views/Thumbnail-1/Thumbnail.text",
-   "kind": "text",
-   "text": "",
-   "chars": 4767,
-   "textDownload": "unpacked/aafd4ac95572/Thumbnail.txt",
-   "textSize": 4768,
    "preview": ""
   },
   {
@@ -15570,15 +15381,6 @@
    "preview": ""
   },
   {
-   "file": "NewtonDev.sit/NewtonDev/Sample Code/Desktop Connectivity/DILette-Mac-2/DILette.c",
-   "kind": "source",
-   "text": "",
-   "chars": 4673,
-   "textDownload": "unpacked/72d65759aea1/DILette.txt",
-   "textSize": 4674,
-   "preview": ""
-  },
-  {
    "file": "NewtonDev.sit/NewtonDev/Sample Code/Desktop Connectivity/DILette-Mac-2/DILette.MPW.make",
    "kind": "source",
    "text": "",
@@ -15594,15 +15396,6 @@
    "chars": 4867,
    "textDownload": "unpacked/544145440556/DILETTE.txt",
    "textSize": 4868,
-   "preview": ""
-  },
-  {
-   "file": "NewtonDev.sit/NewtonDev/Sample Code/Desktop Connectivity/SoupDrink-Mac-4/AppDialogs.c",
-   "kind": "source",
-   "text": "",
-   "chars": 3436,
-   "textDownload": "unpacked/1d00c7965846/AppDialogs.txt",
-   "textSize": 3437,
    "preview": ""
   },
   {
@@ -15639,15 +15432,6 @@
    "chars": 20789,
    "textDownload": "unpacked/0ced27eca577/SoupDrink.txt",
    "textSize": 20794,
-   "preview": ""
-  },
-  {
-   "file": "NewtonDev.sit/NewtonDev/Sample Code/Desktop Connectivity/SoupDrink-Mac-4/SoupDrink.h",
-   "kind": "source",
-   "text": "",
-   "chars": 1247,
-   "textDownload": "unpacked/5937a24df57e/SoupDrink.txt",
-   "textSize": 1248,
    "preview": ""
   },
   {
@@ -15822,15 +15606,6 @@
    "preview": ""
   },
   {
-   "file": "NewtonDev.sit/NewtonDev/Sample Code/Digital Books/BookSample-4/Bookmaker Manual.f",
-   "kind": "source",
-   "text": "",
-   "chars": 114072,
-   "textDownload": "unpacked/8a11478cfaeb/Bookmaker Manual.txt",
-   "textSize": 114177,
-   "preview": "// Created by Newton Book Maker 1.1\n// ¡¡ Note: This file may contain needed resources !!\n// Document\nbook := {\n\tversion: 2,\n\tisbn: \"BMaker:PIEDTS\",\n\ttitle: \"Newton Book Maker User’s Manual\",\n\tshortTitle: \"Bookmaker\",\n\tcopyright: \"(c) 1993-1995 Apple Computer, Inc.\",\n\tauthor: \"Bob Ebert, PIE DTS\",\n\tpublisher: \"Apple Computer, Inc.\",\n\tpublicationDate: 47252160,\n\tdata: {},   // Author’s own data\n\tcontents: Array(256, NIL),\n\tstyles: [], hints: Array(256, NIL),\n\tbrowsers: [], templates: [], rendering: []};\noutput.book := book;\n\n// Shared Map Functions\nfunc MakePage(aTemplate)\n\t{template: aTemplate"
-  },
-  {
    "file": "NewtonDev.sit/NewtonDev/Sample Code/Localization/CreatingALocale-2/CreatingALocale.f",
    "kind": "source",
    "text": "",
@@ -15855,15 +15630,6 @@
    "chars": 4151,
    "textDownload": "unpacked/9b0babbb31a7/StdAppSize.txt",
    "textSize": 4152,
-   "preview": ""
-  },
-  {
-   "file": "NewtonDev.sit/NewtonDev/Sample Code/Recognition/CharEdit-2/constants.f",
-   "kind": "source",
-   "text": "",
-   "chars": 928,
-   "textDownload": "unpacked/040fe6c5ba3d/constants.txt",
-   "textSize": 929,
    "preview": ""
   },
   {
@@ -15930,15 +15696,6 @@
    "preview": ""
   },
   {
-   "file": "parts/SampleCode.sit/Sample Code/Desktop Connectivity/DILette-Mac-2/DILette.c",
-   "kind": "source",
-   "text": "",
-   "chars": 4673,
-   "textDownload": "unpacked/72d65759aea1/DILette.txt",
-   "textSize": 4674,
-   "preview": ""
-  },
-  {
    "file": "parts/SampleCode.sit/Sample Code/Desktop Connectivity/DILette-Mac-2/DILette.MPW.make",
    "kind": "source",
    "text": "",
@@ -15954,15 +15711,6 @@
    "chars": 4867,
    "textDownload": "unpacked/544145440556/DILETTE.txt",
    "textSize": 4868,
-   "preview": ""
-  },
-  {
-   "file": "parts/SampleCode.sit/Sample Code/Desktop Connectivity/SoupDrink-Mac-4/AppDialogs.c",
-   "kind": "source",
-   "text": "",
-   "chars": 3436,
-   "textDownload": "unpacked/1d00c7965846/AppDialogs.txt",
-   "textSize": 3437,
    "preview": ""
   },
   {
@@ -15999,15 +15747,6 @@
    "chars": 20789,
    "textDownload": "unpacked/0ced27eca577/SoupDrink.txt",
    "textSize": 20794,
-   "preview": ""
-  },
-  {
-   "file": "parts/SampleCode.sit/Sample Code/Desktop Connectivity/SoupDrink-Mac-4/SoupDrink.h",
-   "kind": "source",
-   "text": "",
-   "chars": 1247,
-   "textDownload": "unpacked/5937a24df57e/SoupDrink.txt",
-   "textSize": 1248,
    "preview": ""
   },
   {
@@ -16182,15 +15921,6 @@
    "preview": ""
   },
   {
-   "file": "parts/SampleCode.sit/Sample Code/Digital Books/BookSample-4/Bookmaker Manual.f",
-   "kind": "source",
-   "text": "",
-   "chars": 114072,
-   "textDownload": "unpacked/8a11478cfaeb/Bookmaker Manual.txt",
-   "textSize": 114177,
-   "preview": "// Created by Newton Book Maker 1.1\n// ¡¡ Note: This file may contain needed resources !!\n// Document\nbook := {\n\tversion: 2,\n\tisbn: \"BMaker:PIEDTS\",\n\ttitle: \"Newton Book Maker User’s Manual\",\n\tshortTitle: \"Bookmaker\",\n\tcopyright: \"(c) 1993-1995 Apple Computer, Inc.\",\n\tauthor: \"Bob Ebert, PIE DTS\",\n\tpublisher: \"Apple Computer, Inc.\",\n\tpublicationDate: 47252160,\n\tdata: {},   // Author’s own data\n\tcontents: Array(256, NIL),\n\tstyles: [], hints: Array(256, NIL),\n\tbrowsers: [], templates: [], rendering: []};\noutput.book := book;\n\n// Shared Map Functions\nfunc MakePage(aTemplate)\n\t{template: aTemplate"
-  },
-  {
    "file": "parts/SampleCode.sit/Sample Code/Localization/CreatingALocale-2/CreatingALocale.f",
    "kind": "source",
    "text": "",
@@ -16215,15 +15945,6 @@
    "chars": 4151,
    "textDownload": "unpacked/9b0babbb31a7/StdAppSize.txt",
    "textSize": 4152,
-   "preview": ""
-  },
-  {
-   "file": "parts/SampleCode.sit/Sample Code/Recognition/CharEdit-2/constants.f",
-   "kind": "source",
-   "text": "",
-   "chars": 928,
-   "textDownload": "unpacked/040fe6c5ba3d/constants.txt",
-   "textSize": 929,
    "preview": ""
   },
   {
@@ -17532,78 +17253,6 @@
    "preview": ""
   },
   {
-   "file": "NewtonDev.sit/NewtonDev/Sample Code/Digital Books/Book Maker Examples-1/BigPicture/BigPictureStory.f",
-   "kind": "source",
-   "text": "",
-   "chars": 3486,
-   "textDownload": "unpacked/ed86a4cd19c1/BigPictureStory.txt",
-   "textSize": 3500,
-   "preview": ""
-  },
-  {
-   "file": "NewtonDev.sit/NewtonDev/Sample Code/Digital Books/Book Maker Examples-1/Browser/BrowserStory.f",
-   "kind": "source",
-   "text": "",
-   "chars": 5722,
-   "textDownload": "unpacked/99937a7e81f5/BrowserStory.txt",
-   "textSize": 5734,
-   "preview": ""
-  },
-  {
-   "file": "NewtonDev.sit/NewtonDev/Sample Code/Digital Books/Book Maker Examples-1/Flags/FlagStory.f",
-   "kind": "source",
-   "text": "",
-   "chars": 23158,
-   "textDownload": "unpacked/7582428cefde/FlagStory.txt",
-   "textSize": 23188,
-   "preview": ""
-  },
-  {
-   "file": "NewtonDev.sit/NewtonDev/Sample Code/Digital Books/Book Maker Examples-1/Kiosk/KioskStory.f",
-   "kind": "source",
-   "text": "",
-   "chars": 14140,
-   "textDownload": "unpacked/299c396c1d9b/KioskStory.txt",
-   "textSize": 14155,
-   "preview": ""
-  },
-  {
-   "file": "NewtonDev.sit/NewtonDev/Sample Code/Digital Books/Book Maker Examples-1/Layout/LayoutStory.f",
-   "kind": "source",
-   "text": "",
-   "chars": 5737,
-   "textDownload": "unpacked/0396e4c7e3c1/LayoutStory.txt",
-   "textSize": 5751,
-   "preview": ""
-  },
-  {
-   "file": "NewtonDev.sit/NewtonDev/Sample Code/Digital Books/Book Maker Examples-1/MoreBrowsing/MoreBrowsingStory.f",
-   "kind": "source",
-   "text": "",
-   "chars": 10677,
-   "textDownload": "unpacked/472cabb79eb3/MoreBrowsingStory.txt",
-   "textSize": 10692,
-   "preview": ""
-  },
-  {
-   "file": "NewtonDev.sit/NewtonDev/Sample Code/Digital Books/Book Maker Examples-1/Picture/PictureStory.f",
-   "kind": "source",
-   "text": "",
-   "chars": 2299,
-   "textDownload": "unpacked/12354318315b/PictureStory.txt",
-   "textSize": 2311,
-   "preview": ""
-  },
-  {
-   "file": "NewtonDev.sit/NewtonDev/Sample Code/Digital Books/Book Maker Examples-1/Simple/SimpleStory.f",
-   "kind": "source",
-   "text": "",
-   "chars": 1828,
-   "textDownload": "unpacked/385345ef1291/SimpleStory.txt",
-   "textSize": 1840,
-   "preview": ""
-  },
-  {
    "file": "NewtonDev.sit/NewtonDev/Sample Code/Endpoints/Tool Time-2/Stream File/Tool Time Stream File.f",
    "kind": "source",
    "text": "",
@@ -17640,15 +17289,6 @@
    "preview": ""
   },
   {
-   "file": "NewtonDev.sit/NewtonDev/Sample Code/Stationery/WhoOwesWhom-5/Card Flavor/cardDefinitions.f",
-   "kind": "source",
-   "text": "",
-   "chars": 100,
-   "textDownload": "unpacked/fb3fdefdb768/cardDefinitions.txt",
-   "textSize": 101,
-   "preview": ""
-  },
-  {
    "file": "NewtonDev.sit/NewtonDev/Sample Code/Stationery/WhoOwesWhom-5/Common Files/Definitions.f",
    "kind": "source",
    "text": "",
@@ -17658,120 +17298,12 @@
    "preview": ""
   },
   {
-   "file": "NewtonDev.sit/NewtonDev/Sample Code/Stationery/WhoOwesWhom-5/Common Files/Install&Remove.f",
-   "kind": "source",
-   "text": "",
-   "chars": 321,
-   "textDownload": "unpacked/f6234ab37f22/Install_Remove.txt",
-   "textSize": 322,
-   "preview": ""
-  },
-  {
-   "file": "NewtonDev.sit/NewtonDev/Sample Code/Stationery/WhoOwesWhom-5/Extend Notes App/Extend Notes Definitions.f",
-   "kind": "source",
-   "text": "",
-   "chars": 390,
-   "textDownload": "unpacked/96c9c85de4a6/Extend Notes Definitions.txt",
-   "textSize": 391,
-   "preview": ""
-  },
-  {
-   "file": "NewtonDev.sit/NewtonDev/Sample Code/Stationery/WhoOwesWhom-5/Page Flavor/PageDefinitions.f",
-   "kind": "source",
-   "text": "",
-   "chars": 131,
-   "textDownload": "unpacked/1c3b69b6a752/PageDefinitions.txt",
-   "textSize": 132,
-   "preview": ""
-  },
-  {
-   "file": "NewtonDev.sit/NewtonDev/Sample Code/Stationery/WhoOwesWhom-5/Roll Flavor/RollDefinitions.f",
-   "kind": "source",
-   "text": "",
-   "chars": 131,
-   "textDownload": "unpacked/216cf3815ab0/RollDefinitions.txt",
-   "textSize": 132,
-   "preview": ""
-  },
-  {
    "file": "parts/SampleCode.sit/Sample Code/Application Design/Altered States-6/Using Text Files/ExampleFSM.f",
    "kind": "source",
    "text": "",
    "chars": 1015,
    "textDownload": "unpacked/279f18dbd74d/ExampleFSM.txt",
    "textSize": 1015,
-   "preview": ""
-  },
-  {
-   "file": "parts/SampleCode.sit/Sample Code/Digital Books/Book Maker Examples-1/BigPicture/BigPictureStory.f",
-   "kind": "source",
-   "text": "",
-   "chars": 3486,
-   "textDownload": "unpacked/ed86a4cd19c1/BigPictureStory.txt",
-   "textSize": 3500,
-   "preview": ""
-  },
-  {
-   "file": "parts/SampleCode.sit/Sample Code/Digital Books/Book Maker Examples-1/Browser/BrowserStory.f",
-   "kind": "source",
-   "text": "",
-   "chars": 5722,
-   "textDownload": "unpacked/99937a7e81f5/BrowserStory.txt",
-   "textSize": 5734,
-   "preview": ""
-  },
-  {
-   "file": "parts/SampleCode.sit/Sample Code/Digital Books/Book Maker Examples-1/Flags/FlagStory.f",
-   "kind": "source",
-   "text": "",
-   "chars": 23158,
-   "textDownload": "unpacked/7582428cefde/FlagStory.txt",
-   "textSize": 23188,
-   "preview": ""
-  },
-  {
-   "file": "parts/SampleCode.sit/Sample Code/Digital Books/Book Maker Examples-1/Kiosk/KioskStory.f",
-   "kind": "source",
-   "text": "",
-   "chars": 14140,
-   "textDownload": "unpacked/299c396c1d9b/KioskStory.txt",
-   "textSize": 14155,
-   "preview": ""
-  },
-  {
-   "file": "parts/SampleCode.sit/Sample Code/Digital Books/Book Maker Examples-1/Layout/LayoutStory.f",
-   "kind": "source",
-   "text": "",
-   "chars": 5737,
-   "textDownload": "unpacked/0396e4c7e3c1/LayoutStory.txt",
-   "textSize": 5751,
-   "preview": ""
-  },
-  {
-   "file": "parts/SampleCode.sit/Sample Code/Digital Books/Book Maker Examples-1/MoreBrowsing/MoreBrowsingStory.f",
-   "kind": "source",
-   "text": "",
-   "chars": 10677,
-   "textDownload": "unpacked/472cabb79eb3/MoreBrowsingStory.txt",
-   "textSize": 10692,
-   "preview": ""
-  },
-  {
-   "file": "parts/SampleCode.sit/Sample Code/Digital Books/Book Maker Examples-1/Picture/PictureStory.f",
-   "kind": "source",
-   "text": "",
-   "chars": 2299,
-   "textDownload": "unpacked/12354318315b/PictureStory.txt",
-   "textSize": 2311,
-   "preview": ""
-  },
-  {
-   "file": "parts/SampleCode.sit/Sample Code/Digital Books/Book Maker Examples-1/Simple/SimpleStory.f",
-   "kind": "source",
-   "text": "",
-   "chars": 1828,
-   "textDownload": "unpacked/385345ef1291/SimpleStory.txt",
-   "textSize": 1840,
    "preview": ""
   },
   {
@@ -17811,15 +17343,6 @@
    "preview": ""
   },
   {
-   "file": "parts/SampleCode.sit/Sample Code/Stationery/WhoOwesWhom-5/Card Flavor/cardDefinitions.f",
-   "kind": "source",
-   "text": "",
-   "chars": 100,
-   "textDownload": "unpacked/fb3fdefdb768/cardDefinitions.txt",
-   "textSize": 101,
-   "preview": ""
-  },
-  {
    "file": "parts/SampleCode.sit/Sample Code/Stationery/WhoOwesWhom-5/Common Files/Definitions.f",
    "kind": "source",
    "text": "",
@@ -17829,48 +17352,22 @@
    "preview": ""
   },
   {
-   "file": "parts/SampleCode.sit/Sample Code/Stationery/WhoOwesWhom-5/Common Files/Install&Remove.f",
-   "kind": "source",
-   "text": "",
-   "chars": 321,
-   "textDownload": "unpacked/f6234ab37f22/Install_Remove.txt",
-   "textSize": 322,
-   "preview": ""
-  },
-  {
-   "file": "parts/SampleCode.sit/Sample Code/Stationery/WhoOwesWhom-5/Extend Notes App/Extend Notes Definitions.f",
-   "kind": "source",
-   "text": "",
-   "chars": 390,
-   "textDownload": "unpacked/96c9c85de4a6/Extend Notes Definitions.txt",
-   "textSize": 391,
-   "preview": ""
-  },
-  {
-   "file": "parts/SampleCode.sit/Sample Code/Stationery/WhoOwesWhom-5/Page Flavor/PageDefinitions.f",
-   "kind": "source",
-   "text": "",
-   "chars": 131,
-   "textDownload": "unpacked/1c3b69b6a752/PageDefinitions.txt",
-   "textSize": 132,
-   "preview": ""
-  },
-  {
-   "file": "parts/SampleCode.sit/Sample Code/Stationery/WhoOwesWhom-5/Roll Flavor/RollDefinitions.f",
-   "kind": "source",
-   "text": "",
-   "chars": 131,
-   "textDownload": "unpacked/216cf3815ab0/RollDefinitions.txt",
-   "textSize": 132,
-   "preview": ""
-  },
-  {
    "file": "NewtonDev.sit/NewtonDev/C++/For MPW/• Put into MPW folder •/NCT_Folder/Tools/NCTIcons.r",
    "kind": "source",
    "text": "",
    "chars": 6474,
    "textDownload": "unpacked/2221bc3222de/NCTIcons.txt",
    "textSize": 6474,
+   "preview": ""
+  },
+  {
+   "file": "NewtonDev.sit/NewtonDev/Sample Code/Text Input/Keys-4/README.Keys",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 3226,
+   "textDownload": "unpacked/222d88d3ff2a/README.txt",
+   "textSize": 3227,
    "preview": ""
   },
   {
@@ -17891,6 +17388,16 @@
    "chars": 5324,
    "textDownload": "unpacked/fb83454b6ff4/PreeferMadnessTNG.txt",
    "textSize": 5325,
+   "preview": ""
+  },
+  {
+   "file": "parts/SampleCode.sit/Sample Code/Text Input/Keys-4/README.Keys",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 3226,
+   "textDownload": "unpacked/222d88d3ff2a/README.txt",
+   "textSize": 3227,
    "preview": ""
   },
   {
@@ -17931,6 +17438,26 @@
    "chars": 1901,
    "textDownload": "unpacked/a6c2ed266d80/README.txt",
    "textSize": 1902,
+   "preview": ""
+  },
+  {
+   "file": "NewtonDev.sit/NewtonDev/Sample Code/Data Storage/SoupTour-4",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 9563,
+   "textDownload": "unpacked/f5431da60ad6/SoupTour-4.txt",
+   "textSize": 9578,
+   "preview": ""
+  },
+  {
+   "file": "parts/SampleCode.sit/Sample Code/Data Storage/SoupTour-4",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 9563,
+   "textDownload": "unpacked/f5431da60ad6/SoupTour-4.txt",
+   "textSize": 9578,
    "preview": ""
   },
   {
@@ -18021,6 +17548,16 @@
    "chars": 3391,
    "textDownload": "unpacked/9d5c278f572b/Souffle_.txt",
    "textSize": 3398,
+   "preview": ""
+  },
+  {
+   "file": "NewtonDev.sit/NewtonDev/Sample Code/Controls and Other Protos/Glancing-2/Glancing.text",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 2158,
+   "textDownload": "unpacked/dd9d165ce874/Glancing.txt",
+   "textSize": 2163,
    "preview": ""
   },
   {
@@ -18171,6 +17708,16 @@
    "chars": 10809,
    "textDownload": "unpacked/17a8f1f0e6aa/Project Data.txt",
    "textSize": 10812,
+   "preview": ""
+  },
+  {
+   "file": "NewtonDev.sit/NewtonDev/Sample Code/NewtApp/Checkbook-8/Adding a prefs view",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 1851,
+   "textDownload": "unpacked/b9bfa6a74468/Adding a prefs view.txt",
+   "textSize": 1851,
    "preview": ""
   },
   {
@@ -18334,6 +17881,16 @@
    "preview": ""
   },
   {
+   "file": "NewtonDev.sit/NewtonDev/Sample Code/System Services/PeriodicElements-1/PeriodicElements.text",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 4623,
+   "textDownload": "unpacked/47b83dc72eda/PeriodicElements.txt",
+   "textSize": 4624,
+   "preview": ""
+  },
+  {
    "file": "NewtonDev.sit/NewtonDev/Sample Code/Text Input/InkTranslate-1/InkTranslate.text",
    "kind": "text",
    "text": "",
@@ -18341,6 +17898,16 @@
    "chars": 4736,
    "textDownload": "unpacked/857cc92cf8c6/InkTranslate.txt",
    "textSize": 4741,
+   "preview": ""
+  },
+  {
+   "file": "NewtonDev.sit/NewtonDev/Sample Code/Text Input/Keys-4/Keys.text",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 4019,
+   "textDownload": "unpacked/b50f91dc8047/Keys.txt",
+   "textSize": 4019,
    "preview": ""
   },
   {
@@ -18384,6 +17951,36 @@
    "preview": ""
   },
   {
+   "file": "NewtonDev.sit/NewtonDev/Sample Code/Views/DatePick-2/DatePick.text",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 6176,
+   "textDownload": "unpacked/22dddcf8d71f/DatePick.txt",
+   "textSize": 6176,
+   "preview": ""
+  },
+  {
+   "file": "NewtonDev.sit/NewtonDev/Sample Code/Views/DragonDrop-1/DragonDrop.text",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 13997,
+   "textDownload": "unpacked/465494ce98dd/DragonDrop.txt",
+   "textSize": 14001,
+   "preview": ""
+  },
+  {
+   "file": "NewtonDev.sit/NewtonDev/Sample Code/Views/DragonDrop-1/Project Data",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 1179,
+   "textDownload": "unpacked/c677be7a569f/Project Data.txt",
+   "textSize": 1180,
+   "preview": ""
+  },
+  {
    "file": "NewtonDev.sit/NewtonDev/Sample Code/Views/Paragraph Scroll-4/ParagraphScroll.text",
    "kind": "text",
    "text": "",
@@ -18411,6 +18008,16 @@
    "chars": 4473,
    "textDownload": "unpacked/3aac75506c23/SyncScroll.txt",
    "textSize": 4474,
+   "preview": ""
+  },
+  {
+   "file": "NewtonDev.sit/NewtonDev/Sample Code/Views/Thumbnail-1/Thumbnail.text",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 4767,
+   "textDownload": "unpacked/aafd4ac95572/Thumbnail.txt",
+   "textSize": 4768,
    "preview": ""
   },
   {
@@ -18511,6 +18118,16 @@
    "chars": 3391,
    "textDownload": "unpacked/9d5c278f572b/Souffle_.txt",
    "textSize": 3398,
+   "preview": ""
+  },
+  {
+   "file": "parts/SampleCode.sit/Sample Code/Controls and Other Protos/Glancing-2/Glancing.text",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 2158,
+   "textDownload": "unpacked/dd9d165ce874/Glancing.txt",
+   "textSize": 2163,
    "preview": ""
   },
   {
@@ -18661,6 +18278,16 @@
    "chars": 10809,
    "textDownload": "unpacked/17a8f1f0e6aa/Project Data.txt",
    "textSize": 10812,
+   "preview": ""
+  },
+  {
+   "file": "parts/SampleCode.sit/Sample Code/NewtApp/Checkbook-8/Adding a prefs view",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 1851,
+   "textDownload": "unpacked/b9bfa6a74468/Adding a prefs view.txt",
+   "textSize": 1851,
    "preview": ""
   },
   {
@@ -18824,6 +18451,16 @@
    "preview": ""
   },
   {
+   "file": "parts/SampleCode.sit/Sample Code/System Services/PeriodicElements-1/PeriodicElements.text",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 4623,
+   "textDownload": "unpacked/47b83dc72eda/PeriodicElements.txt",
+   "textSize": 4624,
+   "preview": ""
+  },
+  {
    "file": "parts/SampleCode.sit/Sample Code/Text Input/InkTranslate-1/InkTranslate.text",
    "kind": "text",
    "text": "",
@@ -18831,6 +18468,16 @@
    "chars": 4736,
    "textDownload": "unpacked/857cc92cf8c6/InkTranslate.txt",
    "textSize": 4741,
+   "preview": ""
+  },
+  {
+   "file": "parts/SampleCode.sit/Sample Code/Text Input/Keys-4/Keys.text",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 4019,
+   "textDownload": "unpacked/b50f91dc8047/Keys.txt",
+   "textSize": 4019,
    "preview": ""
   },
   {
@@ -18874,6 +18521,36 @@
    "preview": ""
   },
   {
+   "file": "parts/SampleCode.sit/Sample Code/Views/DatePick-2/DatePick.text",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 6176,
+   "textDownload": "unpacked/22dddcf8d71f/DatePick.txt",
+   "textSize": 6176,
+   "preview": ""
+  },
+  {
+   "file": "parts/SampleCode.sit/Sample Code/Views/DragonDrop-1/DragonDrop.text",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 13997,
+   "textDownload": "unpacked/465494ce98dd/DragonDrop.txt",
+   "textSize": 14001,
+   "preview": ""
+  },
+  {
+   "file": "parts/SampleCode.sit/Sample Code/Views/DragonDrop-1/Project Data",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 1179,
+   "textDownload": "unpacked/c677be7a569f/Project Data.txt",
+   "textSize": 1180,
+   "preview": ""
+  },
+  {
    "file": "parts/SampleCode.sit/Sample Code/Views/Paragraph Scroll-4/ParagraphScroll.text",
    "kind": "text",
    "text": "",
@@ -18901,6 +18578,16 @@
    "chars": 4473,
    "textDownload": "unpacked/3aac75506c23/SyncScroll.txt",
    "textSize": 4474,
+   "preview": ""
+  },
+  {
+   "file": "parts/SampleCode.sit/Sample Code/Views/Thumbnail-1/Thumbnail.text",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 4767,
+   "textDownload": "unpacked/aafd4ac95572/Thumbnail.txt",
+   "textSize": 4768,
    "preview": ""
   },
   {
@@ -19234,6 +18921,16 @@
    "preview": ""
   },
   {
+   "file": "NewtonDev.sit/NewtonDev/Sample Code/Desktop Connectivity/DILette-Mac-2/DILette.c",
+   "kind": "source",
+   "text": "",
+   "shared": true,
+   "chars": 4673,
+   "textDownload": "unpacked/72d65759aea1/DILette.txt",
+   "textSize": 4674,
+   "preview": ""
+  },
+  {
    "file": "NewtonDev.sit/NewtonDev/Sample Code/Desktop Connectivity/DILette-Mac-2/HLFDIL.H",
    "kind": "source",
    "text": "",
@@ -19241,6 +18938,16 @@
    "chars": 7028,
    "textDownload": "unpacked/de0cbda963f3/HLFDIL.txt",
    "textSize": 7028,
+   "preview": ""
+  },
+  {
+   "file": "NewtonDev.sit/NewtonDev/Sample Code/Desktop Connectivity/SoupDrink-Mac-4/AppDialogs.c",
+   "kind": "source",
+   "text": "",
+   "shared": true,
+   "chars": 3436,
+   "textDownload": "unpacked/1d00c7965846/AppDialogs.txt",
+   "textSize": 3437,
    "preview": ""
   },
   {
@@ -19274,6 +18981,16 @@
    "preview": ""
   },
   {
+   "file": "NewtonDev.sit/NewtonDev/Sample Code/Desktop Connectivity/SoupDrink-Mac-4/SoupDrink.h",
+   "kind": "source",
+   "text": "",
+   "shared": true,
+   "chars": 1247,
+   "textDownload": "unpacked/5937a24df57e/SoupDrink.txt",
+   "textSize": 1248,
+   "preview": ""
+  },
+  {
    "file": "NewtonDev.sit/NewtonDev/Sample Code/Developer Tools/MooUnit-1/MooUser.f",
    "kind": "source",
    "text": "",
@@ -19292,6 +19009,16 @@
    "textDownload": "unpacked/296946503c2d/Help Book Source.txt",
    "textSize": 9765,
    "preview": ""
+  },
+  {
+   "file": "NewtonDev.sit/NewtonDev/Sample Code/Digital Books/BookSample-4/Bookmaker Manual.f",
+   "kind": "source",
+   "text": "",
+   "shared": true,
+   "chars": 114072,
+   "textDownload": "unpacked/8a11478cfaeb/Bookmaker Manual.txt",
+   "textSize": 114177,
+   "preview": "// Created by Newton Book Maker 1.1\n// ¡¡ Note: This file may contain needed resources !!\n// Document\nbook := {\n\tversion: 2,\n\tisbn: \"BMaker:PIEDTS\",\n\ttitle: \"Newton Book Maker User’s Manual\",\n\tshortTitle: \"Bookmaker\",\n\tcopyright: \"(c) 1993-1995 Apple Computer, Inc.\",\n\tauthor: \"Bob Ebert, PIE DTS\",\n\tpublisher: \"Apple Computer, Inc.\",\n\tpublicationDate: 47252160,\n\tdata: {},   // Author’s own data\n\tcontents: Array(256, NIL),\n\tstyles: [], hints: Array(256, NIL),\n\tbrowsers: [], templates: [], rendering: []};\noutput.book := book;\n\n// Shared Map Functions\nfunc MakePage(aTemplate)\n\t{template: aTemplate"
   },
   {
    "file": "NewtonDev.sit/NewtonDev/Sample Code/NewtApp/newtLabelPicker-1/Constants.f",
@@ -19321,6 +19048,16 @@
    "chars": 1978,
    "textDownload": "unpacked/e9385d5d81e2/Constants.txt",
    "textSize": 1979,
+   "preview": ""
+  },
+  {
+   "file": "NewtonDev.sit/NewtonDev/Sample Code/Recognition/CharEdit-2/constants.f",
+   "kind": "source",
+   "text": "",
+   "shared": true,
+   "chars": 928,
+   "textDownload": "unpacked/040fe6c5ba3d/constants.txt",
+   "textSize": 929,
    "preview": ""
   },
   {
@@ -19384,6 +19121,16 @@
    "preview": ""
   },
   {
+   "file": "parts/SampleCode.sit/Sample Code/Desktop Connectivity/DILette-Mac-2/DILette.c",
+   "kind": "source",
+   "text": "",
+   "shared": true,
+   "chars": 4673,
+   "textDownload": "unpacked/72d65759aea1/DILette.txt",
+   "textSize": 4674,
+   "preview": ""
+  },
+  {
    "file": "parts/SampleCode.sit/Sample Code/Desktop Connectivity/DILette-Mac-2/HLFDIL.H",
    "kind": "source",
    "text": "",
@@ -19391,6 +19138,16 @@
    "chars": 7028,
    "textDownload": "unpacked/de0cbda963f3/HLFDIL.txt",
    "textSize": 7028,
+   "preview": ""
+  },
+  {
+   "file": "parts/SampleCode.sit/Sample Code/Desktop Connectivity/SoupDrink-Mac-4/AppDialogs.c",
+   "kind": "source",
+   "text": "",
+   "shared": true,
+   "chars": 3436,
+   "textDownload": "unpacked/1d00c7965846/AppDialogs.txt",
+   "textSize": 3437,
    "preview": ""
   },
   {
@@ -19424,6 +19181,16 @@
    "preview": ""
   },
   {
+   "file": "parts/SampleCode.sit/Sample Code/Desktop Connectivity/SoupDrink-Mac-4/SoupDrink.h",
+   "kind": "source",
+   "text": "",
+   "shared": true,
+   "chars": 1247,
+   "textDownload": "unpacked/5937a24df57e/SoupDrink.txt",
+   "textSize": 1248,
+   "preview": ""
+  },
+  {
    "file": "parts/SampleCode.sit/Sample Code/Developer Tools/MooUnit-1/MooUser.f",
    "kind": "source",
    "text": "",
@@ -19442,6 +19209,16 @@
    "textDownload": "unpacked/296946503c2d/Help Book Source.txt",
    "textSize": 9765,
    "preview": ""
+  },
+  {
+   "file": "parts/SampleCode.sit/Sample Code/Digital Books/BookSample-4/Bookmaker Manual.f",
+   "kind": "source",
+   "text": "",
+   "shared": true,
+   "chars": 114072,
+   "textDownload": "unpacked/8a11478cfaeb/Bookmaker Manual.txt",
+   "textSize": 114177,
+   "preview": "// Created by Newton Book Maker 1.1\n// ¡¡ Note: This file may contain needed resources !!\n// Document\nbook := {\n\tversion: 2,\n\tisbn: \"BMaker:PIEDTS\",\n\ttitle: \"Newton Book Maker User’s Manual\",\n\tshortTitle: \"Bookmaker\",\n\tcopyright: \"(c) 1993-1995 Apple Computer, Inc.\",\n\tauthor: \"Bob Ebert, PIE DTS\",\n\tpublisher: \"Apple Computer, Inc.\",\n\tpublicationDate: 47252160,\n\tdata: {},   // Author’s own data\n\tcontents: Array(256, NIL),\n\tstyles: [], hints: Array(256, NIL),\n\tbrowsers: [], templates: [], rendering: []};\noutput.book := book;\n\n// Shared Map Functions\nfunc MakePage(aTemplate)\n\t{template: aTemplate"
   },
   {
    "file": "parts/SampleCode.sit/Sample Code/NewtApp/newtLabelPicker-1/Constants.f",
@@ -19471,6 +19248,16 @@
    "chars": 1978,
    "textDownload": "unpacked/e9385d5d81e2/Constants.txt",
    "textSize": 1979,
+   "preview": ""
+  },
+  {
+   "file": "parts/SampleCode.sit/Sample Code/Recognition/CharEdit-2/constants.f",
+   "kind": "source",
+   "text": "",
+   "shared": true,
+   "chars": 928,
+   "textDownload": "unpacked/040fe6c5ba3d/constants.txt",
+   "textSize": 929,
    "preview": ""
   },
   {
@@ -19604,6 +19391,86 @@
    "preview": ""
   },
   {
+   "file": "NewtonDev.sit/NewtonDev/Sample Code/Digital Books/Book Maker Examples-1/BigPicture/BigPictureStory.f",
+   "kind": "source",
+   "text": "",
+   "shared": true,
+   "chars": 3486,
+   "textDownload": "unpacked/ed86a4cd19c1/BigPictureStory.txt",
+   "textSize": 3500,
+   "preview": ""
+  },
+  {
+   "file": "NewtonDev.sit/NewtonDev/Sample Code/Digital Books/Book Maker Examples-1/Browser/BrowserStory.f",
+   "kind": "source",
+   "text": "",
+   "shared": true,
+   "chars": 5722,
+   "textDownload": "unpacked/99937a7e81f5/BrowserStory.txt",
+   "textSize": 5734,
+   "preview": ""
+  },
+  {
+   "file": "NewtonDev.sit/NewtonDev/Sample Code/Digital Books/Book Maker Examples-1/Flags/FlagStory.f",
+   "kind": "source",
+   "text": "",
+   "shared": true,
+   "chars": 23158,
+   "textDownload": "unpacked/7582428cefde/FlagStory.txt",
+   "textSize": 23188,
+   "preview": ""
+  },
+  {
+   "file": "NewtonDev.sit/NewtonDev/Sample Code/Digital Books/Book Maker Examples-1/Kiosk/KioskStory.f",
+   "kind": "source",
+   "text": "",
+   "shared": true,
+   "chars": 14140,
+   "textDownload": "unpacked/299c396c1d9b/KioskStory.txt",
+   "textSize": 14155,
+   "preview": ""
+  },
+  {
+   "file": "NewtonDev.sit/NewtonDev/Sample Code/Digital Books/Book Maker Examples-1/Layout/LayoutStory.f",
+   "kind": "source",
+   "text": "",
+   "shared": true,
+   "chars": 5737,
+   "textDownload": "unpacked/0396e4c7e3c1/LayoutStory.txt",
+   "textSize": 5751,
+   "preview": ""
+  },
+  {
+   "file": "NewtonDev.sit/NewtonDev/Sample Code/Digital Books/Book Maker Examples-1/MoreBrowsing/MoreBrowsingStory.f",
+   "kind": "source",
+   "text": "",
+   "shared": true,
+   "chars": 10677,
+   "textDownload": "unpacked/472cabb79eb3/MoreBrowsingStory.txt",
+   "textSize": 10692,
+   "preview": ""
+  },
+  {
+   "file": "NewtonDev.sit/NewtonDev/Sample Code/Digital Books/Book Maker Examples-1/Picture/PictureStory.f",
+   "kind": "source",
+   "text": "",
+   "shared": true,
+   "chars": 2299,
+   "textDownload": "unpacked/12354318315b/PictureStory.txt",
+   "textSize": 2311,
+   "preview": ""
+  },
+  {
+   "file": "NewtonDev.sit/NewtonDev/Sample Code/Digital Books/Book Maker Examples-1/Simple/SimpleStory.f",
+   "kind": "source",
+   "text": "",
+   "shared": true,
+   "chars": 1828,
+   "textDownload": "unpacked/385345ef1291/SimpleStory.txt",
+   "textSize": 1840,
+   "preview": ""
+  },
+  {
    "file": "NewtonDev.sit/NewtonDev/Sample Code/Endpoints/Basic LlamaTalk-1/LlamaTalk Mac 2.0a1/LlamaTalk.h",
    "kind": "source",
    "text": "",
@@ -19734,6 +19601,36 @@
    "preview": ""
   },
   {
+   "file": "NewtonDev.sit/NewtonDev/Sample Code/Stationery/WhoOwesWhom-5/Card Flavor/cardDefinitions.f",
+   "kind": "source",
+   "text": "",
+   "shared": true,
+   "chars": 100,
+   "textDownload": "unpacked/fb3fdefdb768/cardDefinitions.txt",
+   "textSize": 101,
+   "preview": ""
+  },
+  {
+   "file": "NewtonDev.sit/NewtonDev/Sample Code/Stationery/WhoOwesWhom-5/Common Files/Install&Remove.f",
+   "kind": "source",
+   "text": "",
+   "shared": true,
+   "chars": 321,
+   "textDownload": "unpacked/f6234ab37f22/Install_Remove.txt",
+   "textSize": 322,
+   "preview": ""
+  },
+  {
+   "file": "NewtonDev.sit/NewtonDev/Sample Code/Stationery/WhoOwesWhom-5/Extend Notes App/Extend Notes Definitions.f",
+   "kind": "source",
+   "text": "",
+   "shared": true,
+   "chars": 390,
+   "textDownload": "unpacked/96c9c85de4a6/Extend Notes Definitions.txt",
+   "textSize": 391,
+   "preview": ""
+  },
+  {
    "file": "NewtonDev.sit/NewtonDev/Sample Code/Stationery/WhoOwesWhom-5/Extend Notes App/Extend Notes Inst&Remove.f",
    "kind": "source",
    "text": "",
@@ -19741,6 +19638,26 @@
    "chars": 584,
    "textDownload": "unpacked/3778a9966c3a/Extend Notes Inst_Remove.txt",
    "textSize": 585,
+   "preview": ""
+  },
+  {
+   "file": "NewtonDev.sit/NewtonDev/Sample Code/Stationery/WhoOwesWhom-5/Page Flavor/PageDefinitions.f",
+   "kind": "source",
+   "text": "",
+   "shared": true,
+   "chars": 131,
+   "textDownload": "unpacked/1c3b69b6a752/PageDefinitions.txt",
+   "textSize": 132,
+   "preview": ""
+  },
+  {
+   "file": "NewtonDev.sit/NewtonDev/Sample Code/Stationery/WhoOwesWhom-5/Roll Flavor/RollDefinitions.f",
+   "kind": "source",
+   "text": "",
+   "shared": true,
+   "chars": 131,
+   "textDownload": "unpacked/216cf3815ab0/RollDefinitions.txt",
+   "textSize": 132,
    "preview": ""
   },
   {
@@ -19831,6 +19748,86 @@
    "chars": 2504,
    "textDownload": "unpacked/827416937d1e/monaco.txt",
    "textSize": 2505,
+   "preview": ""
+  },
+  {
+   "file": "parts/SampleCode.sit/Sample Code/Digital Books/Book Maker Examples-1/BigPicture/BigPictureStory.f",
+   "kind": "source",
+   "text": "",
+   "shared": true,
+   "chars": 3486,
+   "textDownload": "unpacked/ed86a4cd19c1/BigPictureStory.txt",
+   "textSize": 3500,
+   "preview": ""
+  },
+  {
+   "file": "parts/SampleCode.sit/Sample Code/Digital Books/Book Maker Examples-1/Browser/BrowserStory.f",
+   "kind": "source",
+   "text": "",
+   "shared": true,
+   "chars": 5722,
+   "textDownload": "unpacked/99937a7e81f5/BrowserStory.txt",
+   "textSize": 5734,
+   "preview": ""
+  },
+  {
+   "file": "parts/SampleCode.sit/Sample Code/Digital Books/Book Maker Examples-1/Flags/FlagStory.f",
+   "kind": "source",
+   "text": "",
+   "shared": true,
+   "chars": 23158,
+   "textDownload": "unpacked/7582428cefde/FlagStory.txt",
+   "textSize": 23188,
+   "preview": ""
+  },
+  {
+   "file": "parts/SampleCode.sit/Sample Code/Digital Books/Book Maker Examples-1/Kiosk/KioskStory.f",
+   "kind": "source",
+   "text": "",
+   "shared": true,
+   "chars": 14140,
+   "textDownload": "unpacked/299c396c1d9b/KioskStory.txt",
+   "textSize": 14155,
+   "preview": ""
+  },
+  {
+   "file": "parts/SampleCode.sit/Sample Code/Digital Books/Book Maker Examples-1/Layout/LayoutStory.f",
+   "kind": "source",
+   "text": "",
+   "shared": true,
+   "chars": 5737,
+   "textDownload": "unpacked/0396e4c7e3c1/LayoutStory.txt",
+   "textSize": 5751,
+   "preview": ""
+  },
+  {
+   "file": "parts/SampleCode.sit/Sample Code/Digital Books/Book Maker Examples-1/MoreBrowsing/MoreBrowsingStory.f",
+   "kind": "source",
+   "text": "",
+   "shared": true,
+   "chars": 10677,
+   "textDownload": "unpacked/472cabb79eb3/MoreBrowsingStory.txt",
+   "textSize": 10692,
+   "preview": ""
+  },
+  {
+   "file": "parts/SampleCode.sit/Sample Code/Digital Books/Book Maker Examples-1/Picture/PictureStory.f",
+   "kind": "source",
+   "text": "",
+   "shared": true,
+   "chars": 2299,
+   "textDownload": "unpacked/12354318315b/PictureStory.txt",
+   "textSize": 2311,
+   "preview": ""
+  },
+  {
+   "file": "parts/SampleCode.sit/Sample Code/Digital Books/Book Maker Examples-1/Simple/SimpleStory.f",
+   "kind": "source",
+   "text": "",
+   "shared": true,
+   "chars": 1828,
+   "textDownload": "unpacked/385345ef1291/SimpleStory.txt",
+   "textSize": 1840,
    "preview": ""
   },
   {
@@ -19964,6 +19961,36 @@
    "preview": ""
   },
   {
+   "file": "parts/SampleCode.sit/Sample Code/Stationery/WhoOwesWhom-5/Card Flavor/cardDefinitions.f",
+   "kind": "source",
+   "text": "",
+   "shared": true,
+   "chars": 100,
+   "textDownload": "unpacked/fb3fdefdb768/cardDefinitions.txt",
+   "textSize": 101,
+   "preview": ""
+  },
+  {
+   "file": "parts/SampleCode.sit/Sample Code/Stationery/WhoOwesWhom-5/Common Files/Install&Remove.f",
+   "kind": "source",
+   "text": "",
+   "shared": true,
+   "chars": 321,
+   "textDownload": "unpacked/f6234ab37f22/Install_Remove.txt",
+   "textSize": 322,
+   "preview": ""
+  },
+  {
+   "file": "parts/SampleCode.sit/Sample Code/Stationery/WhoOwesWhom-5/Extend Notes App/Extend Notes Definitions.f",
+   "kind": "source",
+   "text": "",
+   "shared": true,
+   "chars": 390,
+   "textDownload": "unpacked/96c9c85de4a6/Extend Notes Definitions.txt",
+   "textSize": 391,
+   "preview": ""
+  },
+  {
    "file": "parts/SampleCode.sit/Sample Code/Stationery/WhoOwesWhom-5/Extend Notes App/Extend Notes Inst&Remove.f",
    "kind": "source",
    "text": "",
@@ -19971,6 +19998,26 @@
    "chars": 584,
    "textDownload": "unpacked/3778a9966c3a/Extend Notes Inst_Remove.txt",
    "textSize": 585,
+   "preview": ""
+  },
+  {
+   "file": "parts/SampleCode.sit/Sample Code/Stationery/WhoOwesWhom-5/Page Flavor/PageDefinitions.f",
+   "kind": "source",
+   "text": "",
+   "shared": true,
+   "chars": 131,
+   "textDownload": "unpacked/1c3b69b6a752/PageDefinitions.txt",
+   "textSize": 132,
+   "preview": ""
+  },
+  {
+   "file": "parts/SampleCode.sit/Sample Code/Stationery/WhoOwesWhom-5/Roll Flavor/RollDefinitions.f",
+   "kind": "source",
+   "text": "",
+   "shared": true,
+   "chars": 131,
+   "textDownload": "unpacked/216cf3815ab0/RollDefinitions.txt",
+   "textSize": 132,
    "preview": ""
   }
  ],

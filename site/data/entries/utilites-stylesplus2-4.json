@@ -12,6 +12,18 @@
    "kind": "text",
    "text": "Styles+ Version History\n-----------------------\nLast Update: March 9, 1998\nCopyright 1997 Foundation Systems and Adam Tow\n\n\nStyles+ 2.4 (Released March 9, 1998)\n------------------------------------\n  o Styles+ is now free.\n\n\nStyles+ 2.3 (Released June 19, 1997)\n------------------------------------\n  o If a user does not have NewtonID installed,\n    Styles+ will still work ... it just won't\n    register until the user installs NewtonID.\n\n\nStyles+ 2.2 (Released June 11, 1997)\n------------------------------------\n  o Revised support for NewtonID. You need to have created\n    for yourself a NewtonID for this application to run.\n  o Changed the registration code scheme. Previous registration\n    codes for Styles+ 2.1 and below no longer work in Styles+ 2.2.\n  o Changed the about screen.\n\n\nStyles+ 2.1 (Released April 18, 1997)\n-------------------------------------\n  o Styles+ now completely replaces the built-in styles palette.\n  o Fixed the select paragraph command to correctly select\n    paragraphs, not paragraph views.\n\n\nStyles+ 2.0 (Released April 8, 1997)\n------------------------------------\n  o Styles support in any view, from the NewtWorks word processor\n    to the Notepad!\n  o Select paragraph and select all commands.\n  o Improved code efficiency for faster operation.\n  o Reduced storage requirements from 25K to 16K.\n\n\nStyles+ 1.2 (Released February 28, 1997)\n----------------------------------------\n\n  o Minimize view is smaller and more attractive.\n  o Minimize view defaults to upper left hand corner.\n  o Styles popup is now sticky.\n  o Version number now appears in the about screen.\n\n\nStyles+ 1.1\n-----------\n  o Styles+ now correctly displays the font of selected text.\n  o Added more pen sizes\n  o Made the style menu sticky, popping up again so you can\n    continue to change the styles of the current font or selected text.\n  o Added a minimize button to reduce Styles+ to a small draggable\n    window.\n\n\nStyles+ 1.0\n-----------\n  o Initial public release",
    "chars": 1990
+  },
+  {
+   "file": "styles-2.4-source.sit.hqx/Styles+ 2.4 Code/Install&Remove Scripts",
+   "kind": "text",
+   "text": "OpenResFile(HOME&\"Resources\");\n\tkAppIcon := GetPictAsBits(\"appIcon\", nil);\nCloseResFile();\n\nSetPartFrameSlot('text, kAppName);\nSetPartFrameSlot('icon, kAppIcon);\n\nSetPartFrameSlot('kInstallFunc, func() begin\n\tlocal s := GetRoot().stylePalette;\n\tlocal prefs := GetUserConfig(kAppSymbol);\n\n\tif prefs and prefs.button then\n\t\tRegAuxButton(EnsureInternal(kAppSymbol), EnsureInternal({ _proto: kMyAuxButton }));\n\n\tapp := { _proto: s, viewChildren: [GetLayout(\"main.t\")], |Styles+:ATOW|: s };\n\tGetRoot().stylePalette := BuildContext(app);\nend);\n\n\nInstallScript := func(partFrame, removeFrame)\nbegin\n\tAddDeferredCall(partframe.kInstallFunc, nil);\nend;\n\n\n// RemoveScript: Unregisters all auxillary buttons\n\nRemoveScript := func(removeFrame) begin\n\tlocal s := GetRoot().stylePalette;\n\n\tif Visible(s) then s:Close();\n\tif s.(kAppSymbol) then\n\t\tGetRoot().stylePalette := s.(kAppSymbol);\n\tUnRegAuxButton(EnsureInternal(kAppSymbol));\nend;",
+   "chars": 923
+  },
+  {
+   "file": "styles-2.4-source.sit.hqx/Styles+ 2.4 Code/Project Data",
+   "kind": "text",
+   "text": "constant kSharewareFee := 0;\nconstant kVersionStr := \"2.4\";\nconstant kAppTitle := kAppName && kVersionStr;\n\nconstant kStylesNoChange := \"The style cannot be changed here.\";\nDefConst('kFontSizeArray, [ 9, 10, 12, 14, 18, 24, 36, 48, 60, 72 ]);\nDefConst('kDefaultPrefs, { date: nil, button: nil });\n\nOpenResFile(HOME&\"Resources\");\n\tkButtonIcon := GetPictAsBits(\"buttonIcon\", nil);\nCloseResFile();\n\n\n/* kMyAuxButton\n * ------------\n * Auxillary button to be installed in the Notepad's and/or background\n * apps status bar.\n *\n */\n\nDefConst('kMyAuxButton, {_proto: protoPictureButton,\n\tdestApp: nil,\n\ticon: kButtonIcon,\n\tviewBounds: {left: 3, top: 0, right: 17, bottom: 0},\n\n\tbuttonClickScript: func() GetRoot().stylePalette:open();\n});",
+   "chars": 732
   }
  ],
  "images": [],
@@ -35,6 +47,76 @@
    "role": "document",
    "kind": "text",
    "download": "unna/utilites/StylesPlus2.4/version.txt"
+  },
+  {
+   "file": "styles-2.4-source.sit.hqx",
+   "size": 47314,
+   "role": "archive",
+   "download": "added/utilites/StylesPlus2.4/styles-2.4-source.sit.hqx",
+   "added": true
+  },
+  {
+   "file": "styles-2.4-source.sit.hqx/Styles+ 2.4 Code/Install&Remove Scripts",
+   "size": 928,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "styles-2.4-source.sit.hqx/Styles+ 2.4 Code/main.t",
+   "size": 33236,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "styles-2.4-source.sit.hqx/Styles+ 2.4 Code/aboutView.t",
+   "size": 1577,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "styles-2.4-source.sit.hqx/Styles+ 2.4 Code/Resources",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "styles-2.4-source.sit.hqx/Styles+ 2.4 Code/Styles+",
+   "size": 2082,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "styles-2.4-source.sit.hqx/Styles+ 2.4 Code/Project Data",
+   "size": 736,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "styles-2.4-source.sit.hqx/Styles+ 2.4 Code/logo.rsrc",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "styles-2.4-source.sit.hqx/Styles+ 2.4 Code/Styles+.pkg",
+   "size": 19576,
+   "role": "package",
+   "download": "unpacked/d3d03cbfc8a2/Styles_.pkg",
+   "added": true
+  },
+  {
+   "file": "styles-2.4-source.sit.hqx/Styles+ 2.4 Code/minimizeView.t",
+   "size": 1736,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "styles-2.4-source.sit.hqx/Styles+ 2.4 Code/prefsView.t",
+   "size": 1430,
+   "role": "other",
+   "added": true
   }
  ],
  "notPackages": []

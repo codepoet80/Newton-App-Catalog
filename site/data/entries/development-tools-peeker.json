@@ -1,0 +1,55 @@
+{
+ "id": "development-tools-peeker",
+ "docs": [
+  {
+   "file": "peeker.hqx/Peeker/Peeker.i",
+   "kind": "text",
+   "text": "/* peek function to be compiled by chARM\n\nGetRoot().|nsScribe:Prism|.decomp := TRUE;\nfunc arm (address)\nmain\tldr\tr1, [r1]\t; load top of stack\n\tldr\tr1, [r1, #address]\t; load ref of address\n\tmov\tr1, r1, lsr #2\t; unref integer address\n\tldr\tr0, [r1]\t; load what is at address into r0\n\tand\tr0, r0, 0xFF\t; get only first byte\n\tmov\tr0, r0, lsl #2\t; make answer into ref\n\tmov\tpc, lr\t\t; return r0\nendarm\n\n*/\n\n\nconstant kRefC628AD1 := '{};\nDefineGlobalConstant('peek,\n{\n\tclass: Ref(0x232),\n\tcode: MakeBinaryFromHex(\"E5111000E5911000E1A01121E5110000E20000FFE1A00100E1A0F00E\", 'code),\n\tnumArgs: 0x1,\n\tclosure:\n\t{\n\t\t_nextArgFrame: kRefC628AD1,\n\t\t_parent: kRefC628AD1,\n\t\t_implementor: kRefC628AD1,\n\t\t_literals: NIL\n\t},\n\toffset: 0\n});\n\nDefineGlobalConstant('peeker,\nfunc (startAddress, numWords)\n/* addresses accessable are\n\t0x00001000 - 0x00FFFFFF  ( static )\n\t0x04000000 - 0x1FFFFFFF\t( dynamic )\n*/\nbegin\n\tlocal st, fin, cd, word, i, x, pos;\n\tst := (startAddress>>2)<<2; // must be word aligned\n\tfin := st + numWords*4 - 1;\n\tcd := MakeBinary(numWords*4, 'code);\n\tfor word := st to fin by 4 do\n\tbegin\n\t\tfor i:=3 to 0 by -1 do // quirk of endian architecture\n\t\tbegin\n\t\t\tx := call peek with (word+i);\n\t\t\tpos := word-st + 3-i;\n\t\t\tStuffByte(cd, pos, x);\n\t\tend;\n\tend;\n\tStrHexDump(cd, 0)\nend);",
+   "chars": 1273
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "peeker.hqx",
+   "size": 12308,
+   "role": "archive",
+   "download": "added/development/tools/Peeker/peeker.hqx",
+   "added": true
+  },
+  {
+   "file": "peeker.hqx/Peeker/Peeker",
+   "size": 814,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "peeker.hqx/Peeker/Peeker.i",
+   "size": 1276,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "peeker.hqx/Peeker/Peeker.pkg",
+   "size": 8024,
+   "role": "package",
+   "download": "unpacked/5aec8a2d4445/Peeker.pkg",
+   "added": true
+  },
+  {
+   "file": "peeker.hqx/Peeker/Peeker.l",
+   "size": 7965,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "peeker.pkg",
+   "size": 8024,
+   "role": "package",
+   "download": "added/development/tools/Peeker/peeker.pkg",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

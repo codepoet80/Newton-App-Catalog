@@ -38,6 +38,12 @@ def slug(path):
     return s[:120]
 
 
+def work_name(path):
+    """slug(), but never the same for two long paths that begin alike."""
+    s = re.sub(r'[^A-Za-z0-9]+', '-', path).strip('-').lower()
+    return s if len(s) <= 120 else s[:107] + '-' + hashlib.sha1(path.encode()).hexdigest()[:12]
+
+
 def bitmap_rows(b):
     """FramBitmap: 16-byte header (baseAddr, rowBytes, bounds), then 1-bit rows."""
     d = b.data
@@ -423,8 +429,24 @@ def compat_of(pkgs):
 
 # ---------------------------------------------------------------- walking
 
+def unwrap_archive(archive, work):
+    """A StuffIt archive still in its MacBinary wrapper, though named .sit:
+    unar doesn't know it. Returns the archive alone (or the same path)."""
+    with open(archive, 'rb') as f:
+        b = f.read(132)
+        if len(b) < 132 or b[0] or not 0 < b[1] < 64 or b[74] or b[128:132] not in (b'SIT!', b'Stuf'):
+            return archive
+        data = f.read(struct.unpack_from('>I', b, 83)[0] - 4)
+    inner = os.path.join(work, work_name(archive) + '.inner.sit')
+    with open(inner, 'wb') as f:
+        f.write(b[128:] + data)
+    return inner
+
+
 def unpack(archive, work):
-    dest = os.path.join(work, slug(archive))
+    dest = os.path.join(work, work_name(archive))
+    if not os.path.isdir(dest) and archive.lower().endswith('.sit'):
+        archive = unwrap_archive(archive, work)
     if not os.path.isdir(dest):
         tmp = dest + '.tmp'
         shutil.rmtree(tmp, ignore_errors=True)
@@ -465,6 +487,11 @@ def scan_folder(root, rel, names, work, out, origin='unna'):
             if dest:
                 for g in files_under(dest):
                     candidates.append((g, n + '/' + os.path.relpath(g, dest), None))
+                    # additions: an archive in the archive is opened too
+                    inner = origin == 'added' and g.lower().endswith(ARCHIVES) and is_archive(g) and unpack(g, work)
+                    outer = candidates[-1][1]
+                    for i in files_under(inner) if inner else ():
+                        candidates.append((i, outer + '/' + os.path.relpath(i, inner), None))
         else:
             candidates.append((f, n, loose(origin, rel, n)))
     for f, source, orig in candidates:
@@ -605,6 +632,9 @@ def safe_name(source):
     return re.sub(r'[^A-Za-z0-9._ -]+', '_', os.path.basename(source)) or 'file'
 
 
+BIG_PICTURE = 1024 * 1024
+
+
 def scan_file(f, source, ext, rec, out, orig=None):
     """A file that is not a package: its role, and what we keep of it (a
     document's whole text, an image, a PDF for downloading)."""
@@ -613,6 +643,9 @@ def scan_file(f, source, ext, rec, out, orig=None):
     if ext == '.pkg':
         rec['notPackages'].append({'file': source, 'why': 'not a Newton package'})
         item['role'] = 'not a package'
+        return item
+    if (ext in IMAGES or ext in CONVERT_IMAGES) and size > BIG_PICTURE and (orig or '').startswith('added/'):
+        item['role'] = 'image'   # a scan: linked where it lies, not copied into the site
         return item
     if ext in IMAGES or ext in CONVERT_IMAGES:
         name = safe_name(source)
@@ -724,6 +757,23 @@ def prefixed(rec, sub):
     return r
 
 
+def together():
+    """curated.json's _together: book folders that are one work in several parts."""
+    cur = json.load(open(CURATED)) if os.path.exists(CURATED) else {}
+    return set(cur.get('_together', []))
+
+
+def addition(info, path, file):
+    """What additions.json says of a file: under its own path, or that of a
+    folder it is in."""
+    p = path + '/' + file
+    while p:
+        if p in info:
+            return info[p]
+        p = p.rpartition('/')[0]
+    return None
+
+
 def merge(path, folder, recs):
     g = {'path': path, 'folder': folder, 'packages': [], 'docs': [], 'images': [], 'archives': [], 'notPackages': [], 'files': []}
     for r in recs:
@@ -809,7 +859,7 @@ def main():
     # 1. what every folder holds
     cache = ScanCache(os.path.join(work, 'scan.pickle'), out, fresh)
     roots, loose = {}, []
-    added = set()
+    whole = together()
     for tree in [mirror] + ([also] if also else []):
         for root, dirs, names in os.walk(tree):
             dirs[:] = sorted(d for d in dirs if not d.startswith('.'))
@@ -818,12 +868,13 @@ def main():
                 continue
             rel = os.path.relpath(root, tree)
             rec = cache.scan(root, rel, names, work, 'added' if tree == also else 'unna')
+            for k in ('packages', 'files'):
+                for x in rec[k]:
+                    x['_from'] = 'added' if tree == also else 'unna'
             top = app_root(rel)
             if top is None:
                 loose.append(rec)
             else:
-                if tree == also:
-                    added.add(top)
                 roots.setdefault(top, []).append(prefixed(rec, os.path.relpath(rel, top) if rel != top else ''))
     cache.save()
     print('read %d of %d folders; the others have not changed' % (cache.read, len(cache.new)))
@@ -832,6 +883,9 @@ def main():
     for top, recs in roots.items():
         if top.startswith('books/'):
             # a book folder per folder that holds books; docs-only folders join their parent
+            if top in whole:
+                groups.append(merge(top, os.path.basename(top), recs))
+                continue
             by_folder = {}
             for r in recs:
                 sub = os.path.dirname(r['packages'][0]['file']) if r['packages'] else None
@@ -864,13 +918,23 @@ def main():
         entry = {'id': eid, 'path': path, 'category': cat, 'folder': g['folder'],
                  'packages': pkgs, 'docs': sorted(g['docs'], key=doc_order),
                  'images': g['images'], 'archives': g['archives'], 'notPackages': g['notPackages'], 'files': g['files']}
-        if path in added:
-            entry['origin'] = 'added'   # not from UNNA
-            info = added_info.get(path)
-            if info:
-                entry['addedOn'], entry['provenance'] = info.get('added'), info.get('source')
-            else:
+        # additions: a whole entry, or files added to one the 2006 copy has. A book
+        # or a loose file shares its folder with others, so only its packages count
+        shared = pkgs and (path.startswith('books/') or g.get('key'))
+        extra = [x for x in (pkgs if shared else g['files'] + pkgs) if x.get('_from') == 'added']
+        if extra:
+            info = next((i for i in (addition(added_info, path, x['file']) for x in extra) if i), None)
+            if not info:
                 print('added software not in additions.json: %s' % path, file=sys.stderr)
+                info = {}
+            if len(extra) == len(pkgs if shared else g['files'] + pkgs):
+                entry['origin'] = 'added'
+                entry['addedOn'] = info.get('added')
+            else:
+                entry['updatedOn'] = info.get('added')
+            entry['provenance'] = info.get('source')
+            if info.get('unna'):
+                entry['atUnna'] = True   # filed at UNNA after the 2006 copy
         entry['title'], title_pkg = choose_title(entry['folder'], pkgs)
         entry['appSymbols'] = sorted({p['app'] for pk in pkgs for p in pk['parts'] if p.get('app')})
         # the kind of the package the title came from, else of all the main ones
@@ -942,6 +1006,10 @@ def main():
     os.makedirs(os.path.join(out, 'entries'))
     for e in entries:
         budget = [ENTRY_TEXT]
+        for pk in e['packages']:
+            pk.pop('_from', None)
+        e['files'] = [dict({k: v for k, v in x.items() if k != '_from'},
+                           **({'added': True} if x.get('_from') == 'added' else {})) for x in e['files']]
         for d in e['docs']:   # readmes first (doc_order): they stay on the page
             to_storage(d, out, budget)
         detail = {'id': e['id'], 'docs': e['docs'], 'images': e['images'], 'files': e.pop('files'),

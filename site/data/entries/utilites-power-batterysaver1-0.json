@@ -1,0 +1,36 @@
+{
+ "id": "utilites-power-batterysaver1-0",
+ "docs": [
+  {
+   "file": "bsaver-1.0.sit/BSaver 1.0/Read me",
+   "kind": "text",
+   "text": "BSAVER 1.0\nThis package check the battery level each 60 seconds and adjust the sound volume to match your settings. Optionally it can control the \"Receive beam automatically\" feature.\n\nThis package works in background until you tap again on it's icon in the extra drawer (cross over it means \"off\" state)\n\nALL KNOW BUGS REMOVED !\nVersion 0.1 user's : please remove the old package and do a restart before installing.\n\n- Actual battery level is now a \"real time\" indicator\n- % added on each slider\n- no more error or reset when removing - reinstall\n- now enable and disable \"receive beam automatically\" if needed\n- show state in the extraDrawer\n- I don't store the settings in the system soup to avoid system \"chaos\". It's up to you to refresh your settings after a restart. Permanent settings could be done if someone ask for.\n\nUnfortunately I can't find how to force the extraDrawer to redraw it's sound slider so you have to close it and reopen to see the actual sound level.\n\nProgrammer's note : I do update the system's prefs and broadcast the change but extrasdrawer:dirty(), sync() or refresh does'nt redraw the extraDrawer sound slider when it's open. If you know the solution please mail me - Thank you.\nI include the source code because I appreciate code from other Newton pioneer's. It's sometimes the best help. Package only is BSave1.Sit and source code is BSavC1.Sit file.\n\n\nFreeware. If you use it please send me a postcard (Geee! someone is using my soft there, behind the corner, or on the other side of the world !!!)\n\nEnjoy !\n\nHarold G. Polet\nRue Saint Georges 33\n1050 Bruxelles\nBELGIUM\n\nFax +32 2 640 65 11\nAlink POLET.HAROLD\nCserve 72510,407\n\nPS : English bugs in this read me document are also free. Sorry, I do my best…",
+   "chars": 1741
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "bsaver-1.0.sit",
+   "size": 8641,
+   "role": "archive",
+   "download": "added/utilites/power/BatterySaver1.0/bsaver-1.0.sit",
+   "added": true
+  },
+  {
+   "file": "bsaver-1.0.sit/BSaver 1.0/Read me",
+   "size": 1741,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "bsaver-1.0.sit/BSaver 1.0/BSavProj.pkg",
+   "size": 19416,
+   "role": "package",
+   "download": "unpacked/731997893d36/BSavProj.pkg",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

@@ -1,0 +1,130 @@
+{
+ "id": "utilites-hwr-enhancements-spellworks1-0",
+ "docs": [
+  {
+   "file": "spellworks-1.0-source.sit.hqx/SpellWorks 1.0 Code/Install&Remove Scripts",
+   "kind": "text",
+   "text": "SetPartFrameSlot('labels, '_extensions);\n\nDefConst('kUserSoupName, kAppName);\nDefConst('kSoupPackageName, \"Soups:\" & kPackageName);\n\nDefConst('kExtraIconParamFrame, {\tsoupNames: [kSoupName],\n\t\t\t\t\t\t\t\t\ttext: kUserSoupName,\n\t\t\t\t\t\t\t\t\townerApp: kAppSymbol,\n\t\t\t\t\t\t\t\t\tapp: kAppSymbol,\n\t\t\t\t\t\t\t\t});\n\nInstallScript := func(partFrame)\nbegin\n\tlocal newtWorks := GetRoot().newtWorks;\n\tlocal ed := GetRoot().extrasDrawer;\n\tlocal theStore := GetStores()[0];\n\n\tif Length(ed:GetExtraIcons('SoupEntry, kSoupPackageName, theStore)) = 0 then\n\t\tcall kAddExtraIconFunc with ('SoupEntry, kExtraIconParamFrame, kSoupPackageName, theStore);\n\n\tif newtWorks then newtWorks:RegNewtWorksTool(kAppSymbol, kNewtWorksTool);\n\n\tAddDeferredCall(func() GetRoot().(kAppSymbol):Install(), nil);\nend;\n\n\nDefConst('kUnpatchPaperViewDefFunc, func() begin\n\tlocal default := GetViewDefs('paper).default;\n\n\tif not default then\n\t\treturn;\n\n\tif default.tag := kAppSymbol then\n\t\treturn GetViewDefs('paper).default := default._proto;\n\n\tlocal defaultProto := default._proto;\n\n\twhile defaultProto.tag do begin\n\t\tif defaultProto.tag = kAppSymbol then\n\t\t\treturn default._proto := default._proto._proto;\n\t\tdefault := defaultProto;\n\t\tdefaultProto := defaultProto._proto;\n\t\tdefaultProto;\n\tend;\nend);\n\n\nRemoveScript := func(removeFrame)\nbegin\n\tUnRegUnionSoup(kSoupName, kAppSymbol);\n\tGetRoot().newtWorks:?UnregNewtWorksTool(kAppSymbol);\n\tcall kUnpatchPaperViewDefFunc with ();\n\tGetRoot().newtWorks:?RedoChildren();\nend;\n\n\n\t// DeletionScript: Remove the soup icon\n\nSetPartFrameSlot('DeletionScript, func() begin\n\tlocal ed := GetRoot().extrasDrawer;\n\tlocal theStore := GetStores()[0];\n\n\tforeach icon in ed:GetExtraIcons('SoupEntry, kSoupPackageName, theStore) do\n\t\ted:RemoveExtraIcon(icon);\nend);",
+   "chars": 1736
+  },
+  {
+   "file": "spellworks-1.0-source.sit.hqx/SpellWorks 1.0 Code/Project Data",
+   "kind": "text",
+   "text": "constant kVersionStr := \"1.0\";\nconstant kAppTitle := kAppName && kVersionStr;\nconstant kSharewareFee := 0;\n\n\nOpenResFile(HOME&\"Resources\");\n\tDefConst('kTitlePict, GetPictAsBits(\"titlePict\", nil));\nCloseResFile();\n\n\n\t// Program constants\n\nDefConst('kExpansionsDelimitersArray, [$ , $\\0D, $\\09, $\\u000A]);\nDefConst('kMispellingDelimitersArray, [$ , $\\0D, $\\09, $., $;, $:, $-, $=, $?, $!, $,, $\\u000A]);\nDefConst('kWhiteSpaceArray, [$ , $\\0D, $\\09, $\\u000A]);\n\n\n\t// Default Preferences\n\nDefConst('kDefaultPrefs,\n\t{\n\t\tdate: nil,\n\t\tstoreInternal: nil,\n\n\t\treplaceText: true,\n\t\tsmartQuotes: true,\n\t\tmarkMisspelledWords: true,\n\t\tmarkCorrectableWords: nil,\n\n\t\tmarkWords: true,\n\t\tbeepMisspelledWords: nil,\n\t\tface: kFaceUnderline,\n\t}\n);\n\n\n\t// NewtWorks tool\n\nDefConst('kNewtWorksTool,\n\t{\titem: kAppName,\n\t\tdataTypeSymbol: 'paper,\n\t\tCmdFunc: func(viewDefView, newtAppBase) AddDeferredSend(GetRoot().(kAppSymbol), 'Open, nil),\n\t\tkeyCommand: {\n\t\t\t\t\t\tchar: $=,\n\t\t\t\t\t\tmodifiers: kCommandModifier+kOptionModifier,\n\t\t\t\t\t\tname: kAppName,\n\t\t\t\t\t\tKeyMessage: kAppSymbol,\n\t\t\t\t\t\tcategory: \"Editing\",\n\t\t\t\t\t\tkeyFn: func(recieverView) AddDeferredSend(GetRoot().(kAppSymbol), 'Open, nil);\n\t\t\t\t\t},\n\t}\n);\n\n\n\t// Soup Constants\n\nconstant kSoupName := kAppString;\n\nDefConst('kSoupDef,\n\t{\n\t\tname: kSoupName,\n\t\tuserName: kAppName,\n\t\townerApp: kAppSymbol,\n\t\townerAppName: kAppName,\n\t\tuserDescr: \"This soup is used by\" && kAppName,\n\t\tindexes: [{\tstructure: 'slot, path: 'text, type: 'string, }],\n\t}\n);\n\nDefConst('kDefaultReplacements,\n\t[\n\t\t{ text: \"adn\", replace: \"and\" },\n\t\t{ text: \"i\", replace: \"I\" },\n\t\t{ text: \"incl\", replace: \"include\" },\n\t\t{ text: \"occurence\", replace: \"occurrence\" },\n\t\t{ text: \"recieve\", replace: \"receive\" },\n\t\t{ text: \"seperate\", replace: \"separate\" },\n\t\t{ text: \"teh\", replace: \"the\" },\n\t]\n);",
+   "chars": 1784
+  },
+  {
+   "file": "spellworks-1.0-source.sit.hqx/SpellWorks 1.0 Code/Localization Folder/Localization",
+   "kind": "text",
+   "text": "DefConst('SetClassReturningFunc,func(object,classSymbol)\nbegin\n\tSetClass(object,classSymbol);\n\tobject;\nend);\n\ncLocFrame :=\n{\n\tCalifornia: cLocCalifornia,\n};\n\nSetLocalizationFrame(cLocFrame);",
+   "chars": 190
+  },
+  {
+   "file": "spellworks-1.0-source.sit.hqx/SpellWorks 1.0 Code/Key Commands.f",
+   "kind": "source",
+   "text": "DefConst('kMyInfoKeyCommand, {\n\tchar: $i,\n\tmodifiers: kCommandModifier,\n\tkeyMessage: '_Info,\n\tname: \"Info\",\n\tcategory: \"General\",\n});\n\nDefConst('kMyNewKeyCommand, {\n\tchar: $n,\n\tmodifiers: kCommandModifier,\n\tkeyMessage: '_New,\n\tname: \"New\",\n\tcategory: \"Creating\",\n});\n\nDefConst('kMyRoutingKeyCommand, {\n\tchar: $r,\n\tmodifiers: kCommandModifier,\n\tkeyMessage: '_Routing,\n\tname: \"Routing\",\n\tcategory: \"Routing\",\n});",
+   "chars": 410
+  },
+  {
+   "file": "spellworks-1.0-source.sit.hqx/SpellWorks 1.0 Code/Localization Folder/Localization_California.f",
+   "kind": "source",
+   "text": "/*\n * cLocCalifornia\n * --------------\n * Localization constants for English version of SpellWorks.\n *\n * Last Update: January 16, 1998\n * Foundation Systems and Adam Tow\n *\n */\n\nDefConst('cLocCalifornia,\n\t{\n\t\tprefs:\t{\n\t\t\t\t\tmarkMisspelledWords: \"Mark misspelled words\",\n\t\t\t\t\tmarkOnlyCorrectableWords: \"Only mark words with alternate spellings\",\n\t\t\t\t\treplaceText: \"Use expansions\",\n\t\t\t\t\tsmartQuotes: \"Use smart quotes\",\n\n\t\t\t\t\tfacePicker: \"Mark style\",\n\t\t\t\t\tmarkWords: \"Change style of misspellings\",\n\t\t\t\t\tbeepMisspelledWords: \"Beep on misspellings\",\n\t\t\t\t\tsoundPicker: \"Sound\",\n\t\t\t\t},\n\t\trouting:\t{\n\t\t\t\t\t\tdelete: \"Delete\",\n\t\t\t\t\t},\n\t\tmessages:\t{\n\t\t\t\t\t\tdelete: \"Delete all selected items? (Can't Undo)\",\n\t\t\t\t\t\tduplicateError: \"You cannot have two identical replacement strings.\",\n\t\t\t\t\t},\n\t\tbuttons:\t{\n\t\t\t\t\t\tnew: \"New\",\n\t\t\t\t\t},\n\t\treplacementView:\t{\n\t\t\t\t\t\t\t\tsearch: \"Search\",\n\t\t\t\t\t\t\t\treplace: \"Replace\",\n\t\t\t\t\t\t\t},\n\t}\n);",
+   "chars": 912
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "spellworks-1.0-source.sit.hqx",
+   "size": 92119,
+   "role": "archive",
+   "download": "added/utilites/hwr_enhancements/SpellWorks1.0/spellworks-1.0-source.sit.hqx",
+   "added": true
+  },
+  {
+   "file": "spellworks-1.0-source.sit.hqx/SpellWorks 1.0 Code/about.t",
+   "size": 1762,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "spellworks-1.0-source.sit.hqx/SpellWorks 1.0 Code/Install&Remove Scripts",
+   "size": 1745,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "spellworks-1.0-source.sit.hqx/SpellWorks 1.0 Code/main.t",
+   "size": 23986,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "spellworks-1.0-source.sit.hqx/SpellWorks 1.0 Code/SpellWorks",
+   "size": 3304,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "spellworks-1.0-source.sit.hqx/SpellWorks 1.0 Code/status.t",
+   "size": 1576,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "spellworks-1.0-source.sit.hqx/SpellWorks 1.0 Code/SpellWorks.pkg",
+   "size": 37872,
+   "role": "package",
+   "download": "unpacked/a8476a33cd65/SpellWorks.pkg",
+   "added": true
+  },
+  {
+   "file": "spellworks-1.0-source.sit.hqx/SpellWorks 1.0 Code/Resources",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "spellworks-1.0-source.sit.hqx/SpellWorks 1.0 Code/NewReplacement.t",
+   "size": 6053,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "spellworks-1.0-source.sit.hqx/SpellWorks 1.0 Code/Key Commands.f",
+   "size": 410,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "spellworks-1.0-source.sit.hqx/SpellWorks 1.0 Code/Project Data",
+   "size": 1791,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "spellworks-1.0-source.sit.hqx/SpellWorks 1.0 Code/prefsView.t",
+   "size": 7028,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "spellworks-1.0-source.sit.hqx/SpellWorks 1.0 Code/Localization Folder/Localization_California.f",
+   "size": 918,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "spellworks-1.0-source.sit.hqx/SpellWorks 1.0 Code/Localization Folder/Localization",
+   "size": 193,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

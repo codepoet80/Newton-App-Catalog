@@ -24,6 +24,12 @@
    "kind": "text",
    "text": "* FIGGLES' TYPOMATICA *\n\n\nRelease 1.0\nFrom the wacky mind which brought you \"KEYBOARD\" comes TYPOMATICA!Typomatica lets you type into your Newton directly from your Macintosh or PC.  Simply connect to any terminal emulator and type to your heart's content-- into any Newton text field or paragraph area. (Guess what? You can also use Typo from a NeXT or a Sun or just about anything that puts out serial data!) You can also send text from your Newton back to your computer!FEATURES: * You can type directly from your computer.  Tap on any Newton   field and type from your terminal emulator.  (Perfect for\ntimes when you are tethered up and want to enter some quick   data but don't want to spare the time to enter it all   by hand!)\n* Hilite text on your Newton and send it to your computer.   A tap on the Arrow (send) icon sends hilited text upline to   your Mac, PC, NeXT, Sun, Powerbook or other personal computer.   This works nicely in combination with KEYBOARD's\nselect-all function.\n* Send notes upline to your PC.  This is a great way to use  \"Capture Mode\" from your telecommunications program. Just  tap the Note icon, select a folder and wait a few seconds.  Tap a note and it will be sent upline to your PC.   * A tap on the check box turns on/turn off the connection.  * The smart blinking Caret appears only when connected--but   if you want direct control over the caret, just tap on the   small circle in the southwest corner to toggle.  * Auditory cues indicate when the connection has been fully   terminated.  Just wait for the beep and you know you're clear.   * The small app size takes up very little screen space as   it floats to ensure visability no matter what\napplication you are using.  You can make entries in\nyour Date Book, enter new Names or jot down notes.\nType into any application with text areas.   * The Typomatica window can be dragged around the screen--no\nobscuring of important information.  Just drag to\nan unused corner when you want it out of your way.\n* The last location your placed the Typomatica window is   remembered when you close the application.\"WHAT IF I DON'T OWN A CONNECTION KIT?\" Guess what?  You don't need a connection kit to use this program! Really! All you need is a null-modem cable that connects from your Newt to your PC or Mac or Sun or NeXT or Powerbook or IBM Compatible Laptop or Indy or whatever box you own...  SETUP Set your terminal for 2400 bps, 8bits, No parity, Xon/Xoff. WARNING 1. Do not attempt to run Typomatica when attached to the\nInspector or to the Newton Connection Kit. Only one\nserial connection at a time is supported by your Newton. 2. Make sure to listen for the beep when disconnecting before\nreconnecting or trying to make any other serial connection. 3. Xon/Xoff is very very very poorly supported.  Do not leave\ntext Hilited for long while Typomatica is connected because\nan occasional Xoff character may be transmitted and delete\nthe Hilite (if this happens, just hit \"Undo\")\n\"I THOUGHT I SET IT UP CORRECTLY BUT IT ISN'T WORKING\" I have run this program using a Mac (with MacTerminal), a PC  (with Procomm Plus) and a NeXT (using tip).  Occasionally when you make changes to the setup, they aren't recognized until the next time you enter the program. 1. Make sure you are connected via a null modem (pins two\nand three are crossed in null modems--data send and\ndata receive) at the right speed and parity. 2. Make sure your emulator is set up for Xon/Xoff handshaking. 3. Try leaving and reentering your terminal program. (I had\nto do this when I turned on xon/xoff in the Procomm\nmodem general settings area.  It didn't start working\nuntil I left and came back in.) 4. Try leaving and reentering Typomatica (make sure to listen\nfor the exit-beep before you start up again!) 5. Make sure you've tapped in a text field somewhere on your\nNewton.  The text insertion caret should be blinking and\nvisible. (The connection check box must be checked for\nthis to be working). 6. In the worst case, try rebooting your Newton. (Turn it over,\npull down the battery drawer and hit the reset button with\nthe stylus).\n\"I GET ERROR 48200\" You haven't tapped on a field yet but you are trying to send hilited information back to your computer.  Just tap on any convenient field and this error will go away. \"DELETE LEAVES A LITTLE BOX\" Use backspace rather than delete (rubout) when typing to the Newton.  This option is usually easy to set in most terminal emulators.  Backspace is equivalent to Control-H so you can access it directly using a control key combination if you can't set up your backspace correctly. \"MY NEWTON WON'T SLEEP / MY NEWTON WON'T TURN OFF\" This is normal.  You will not be able to turn off the Newton while Typomatica is open.  This prevents lots of nasty little surprises which crop up when you try to resume a live connection between the Newton and another machine when you turn the Newton back on...\"IT GARBLES THE STUFF I DOWNLOAD TO IT\" Typomatica will keep up with almost all the fastest typists but it isn't built for bulk \"downloads\" of data.  If you do want to automatically download lots of information, make  sure to set your ascii send to pause about 1/10th of a  second between characters.",
    "chars": 5213
+  },
+  {
+   "file": "24/24.sit/24 π/ReadMe",
+   "kind": "text",
+   "text": "24\n\nThis game consists of a very large number of puzzles.  You are\npresented with four digits.  Your job is to make the number 24\nout of the digits using only addition, multiplication, subtraction\nand division.\n\nFor example:\n\t5 9\n\t2 2\n\ncan be solved as ((9 + 5) - 2) * 2.\n\nOr:\n\t8 1\n\t9 3\ncan be solved as 1 * 8 * (9/3).\n\nThe puzzles are presented in flashcard form only: there is no\ndirect interaction with the game.  However, you >can< drag the\ncurrent flashcard around the screen.  If you give up, press the\n\"answer key\" and see one of the valid answers.  You can press\nthe \"new puzzle key\" until you find a puzzle to your liking.\n\nHope you enjoy it.  I find it to be a good travel game. Its also\ngood for drilling kids in arithmetic and can be played with a\ntimer and several people if you like...\n\nThis game is FiggleWare.  Do not change it. Do not sell it. Distribute\nit freely. If you liked it or just want to chat, send me mail at\nerica@cc.gatech.edu. (Yeah--I know the address is slightly chopped\nin \"info...\")\n\nErica Sadun (and Figgles Newton)",
+   "chars": 1051
   }
  ],
  "images": [],
@@ -127,6 +133,27 @@
    "role": "document",
    "kind": "text",
    "download": "unna/utilites/TheFIGGLESUtilities/Typomatica/readme.txt"
+  },
+  {
+   "file": "24/24.sit",
+   "size": 14062,
+   "role": "archive",
+   "download": "added/utilites/TheFIGGLESUtilities/24/24.sit",
+   "added": true
+  },
+  {
+   "file": "24/24.sit/24 π/FourNTwenty π.pkg",
+   "size": 36424,
+   "role": "package",
+   "download": "unpacked/e0302d45b418/FourNTwenty _.pkg",
+   "added": true
+  },
+  {
+   "file": "24/24.sit/24 π/ReadMe",
+   "size": 1053,
+   "role": "document",
+   "kind": "text",
+   "added": true
   }
  ],
  "notPackages": []

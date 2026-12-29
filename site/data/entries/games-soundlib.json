@@ -1,0 +1,635 @@
+{
+ "id": "games-soundlib",
+ "docs": [
+  {
+   "file": "soundlib-source.sit/Readme.txt",
+   "kind": "text",
+   "text": "Hi, I'm Troy McClure. You may have read me in such legal works as \"Sue your\nself and win\" or \"Installing this may melt your computer.\"  My client,\nThomas Cherry, has the following restrictions on this software:\n\n• Thomas own the name \"Sound Lib.\" and the program id string \"Sound Lib:Tom\".\n• Only Thomas can define what is and will be in the offical release of Sound Lib.\n• This app is freeware for every one but the folowing: Microsoft employes,\nSteve Jobs(for killing the Newton), any Dictator, G. W. Bush, and the Guy who\ngot pissed off at Thomas for asking a question about Laserwriter printers on\nthe NewtonTalk list. If you are on this restiction list and you want to use\nthe app, then send 50.00 USD to Thomas.\nThe code in this app my be used for your own uses. You can recompile, modify,\nremove, add, stare at, or what ever. However, if you make changes you must\nchange the name and the program id string as Thomas owns those.",
+   "chars": 934
+  },
+  {
+   "file": "soundlib.hqx/Readme.txt",
+   "kind": "text",
+   "text": "Hi, I'm Troy McClure. You may have read me in such legal works as \"Sue your\nself and win\" or \"Installing this may melt your computer.\"  My client,\nThomas Cherry, has the following restrictions on this software:\n\n• Thomas own the name \"Sound Lib.\" and the program id string \"Sound Lib:Tom\".\n• Only Thomas can define what is and will be in the offical release of Sound Lib.\n• This app is freeware for every one but the folowing: Microsoft employes,\nSteve Jobs(for killing the Newton), any Dictator, G. W. Bush, and the Guy who\ngot pissed off at Thomas for asking a question about Laserwriter printers on\nthe NewtonTalk list. If you are on this restiction list and you want to use\nthe app, then send 50.00 USD to Thomas.\nThe code in this app my be used for your own uses. You can recompile, modify,\nremove, add, stare at, or what ever. However, if you make changes you must\nchange the name and the program id string as Thomas owns those.",
+   "chars": 934
+  },
+  {
+   "file": "soundlib.sit/Readme.txt",
+   "kind": "text",
+   "text": "Hi, I'm Troy McClure. You may have read me in such legal works as \"Sue your\nself and win\" or \"Installing this may melt your computer.\"  My client,\nThomas Cherry, has the following restrictions on this software:\n\n• Thomas own the name \"Sound Lib.\" and the program id string \"Sound Lib:Tom\".\n• Only Thomas can define what is and will be in the offical release of Sound Lib.\n• This app is freeware for every one but the folowing: Microsoft employes,\nSteve Jobs(for killing the Newton), any Dictator, G. W. Bush, and the Guy who\ngot pissed off at Thomas for asking a question about Laserwriter printers on\nthe NewtonTalk list. If you are on this restiction list and you want to use\nthe app, then send 50.00 USD to Thomas.\nThe code in this app my be used for your own uses. You can recompile, modify,\nremove, add, stare at, or what ever. However, if you make changes you must\nchange the name and the program id string as Thomas owns those.",
+   "chars": 934
+  },
+  {
+   "file": "soundlib-source.sit/index.html",
+   "kind": "html",
+   "text": "Sound Lib.\n\n\nTable of contents\n\t•\tAbout\n\t•\tInstalling\n\t•\tUsing\n\t•\tProgramming usage\n\t•\tLaw stuff\n\t•\tEnd\n\nAbout\n\n\nSound Lib. is a newton application that plays sounds. It was my hope that many sounds could be stored in this app and be accessed by any number of applications. In this way, I was hoping that applications could have access to a 'library' of sounds without having to actualy store them. Sound Lib should run on any newton with 2.0 or better\n\nAt this time the library has five sound. If you would like to have a sound added, then send the sound to me and I may add it.\n\nInstalling\nDownload the application\nsoundlib.pkg\nsoundlib.sit\nsoundlib.hqx\nYou will need Stuffit Expander to uncompress the sit and the hqx files. Sorry, no zip file will be given. For you PC people out there, you will have to download Stuffit Expander. If you need to know what Stuffit is then checkout this article by www.pcworld.com.\nInstall the application as normal.\n\nUsing\n\n\nPick a sound in the list. after that, it will be played. When the menu goes away you will see some text has been written to the window.\n\nThe first line is the sound name. The second line is a short description of the sound. The last line will be explained in the next section.\n\nProgramming Usage\nThe last line in the app window after a sound has been played is a line of code. This is the line of code needed to play the sound befor mentioned sound. Inside the app, PlaySound() is called. If anyone needs or wants PlaySoundSync() or any of the other sound message calls you can tell me and I will be very happy to add them. Also, the first line in the app window should be the name of the sound resorce in the Resedit file. The number used to call the sound is the resource number. That is why they start at 128. Habit.\n\nLaw Stuff\n\nAnd now a note for the law talking guy:\n\nHi, I'm Troy McClure. You may have read me in such legal works as \"Sue your self and win\" or \"Installing this may melt your computer.\"\nMy client, Thomas Cherry, has the following restrictions on this software:\n\t•\tThomas own the name \"Sound Lib.\" and the program id string \"Sound Lib:Tom\".\n\t•\tOnly Thomas can define what is and will be in the offical release of Sound Lib.\n\t•\tThis app is freeware for every one but the folowing: Microsoft employes, Steve Jobs(for killing the Newton), any Dictator, G. W. Bush, and the Guy who got pissed off at Thomas for asking a question about Laserwriter printers on the NewtonTalk list. If you are on this restiction list and you want to use the app, then send 50.00 USD to Thomas.\nThe code in this app my be used for your own uses. You can recompile, modify, remove, add, stare at, or what ever. However, if you make changes you must change the name and the program id string as Thomas owns those.\nEnd of file",
+   "chars": 2782
+  },
+  {
+   "file": "soundlib.hqx/index.html",
+   "kind": "html",
+   "text": "Sound Lib.\n\n\nTable of contents\n\t•\tAbout\n\t•\tInstalling\n\t•\tUsing\n\t•\tProgramming usage\n\t•\tLaw stuff\n\t•\tEnd\n\nAbout\n\n\nSound Lib. is a newton application that plays sounds. It was my hope that many sounds could be stored in this app and be accessed by any number of applications. In this way, I was hoping that applications could have access to a 'library' of sounds without having to actualy store them. Sound Lib should run on any newton with 2.0 or better\n\nAt this time the library has five sound. If you would like to have a sound added, then send the sound to me and I may add it.\n\nInstalling\nDownload the application\nsoundlib.pkg\nsoundlib.sit\nsoundlib.hqx\nYou will need Stuffit Expander to uncompress the sit and the hqx files. Sorry, no zip file will be given. For you PC people out there, you will have to download Stuffit Expander. If you need to know what Stuffit is then checkout this article by www.pcworld.com.\nInstall the application as normal.\n\nUsing\n\n\nPick a sound in the list. after that, it will be played. When the menu goes away you will see some text has been written to the window.\n\nThe first line is the sound name. The second line is a short description of the sound. The last line will be explained in the next section.\n\nProgramming Usage\nThe last line in the app window after a sound has been played is a line of code. This is the line of code needed to play the sound befor mentioned sound. Inside the app, PlaySound() is called. If anyone needs or wants PlaySoundSync() or any of the other sound message calls you can tell me and I will be very happy to add them. Also, the first line in the app window should be the name of the sound resorce in the Resedit file. The number used to call the sound is the resource number. That is why they start at 128. Habit.\n\nLaw Stuff\n\nAnd now a note for the law talking guy:\n\nHi, I'm Troy McClure. You may have read me in such legal works as \"Sue your self and win\" or \"Installing this may melt your computer.\"\nMy client, Thomas Cherry, has the following restrictions on this software:\n\t•\tThomas own the name \"Sound Lib.\" and the program id string \"Sound Lib:Tom\".\n\t•\tOnly Thomas can define what is and will be in the offical release of Sound Lib.\n\t•\tThis app is freeware for every one but the folowing: Microsoft employes, Steve Jobs(for killing the Newton), any Dictator, G. W. Bush, and the Guy who got pissed off at Thomas for asking a question about Laserwriter printers on the NewtonTalk list. If you are on this restiction list and you want to use the app, then send 50.00 USD to Thomas.\nThe code in this app my be used for your own uses. You can recompile, modify, remove, add, stare at, or what ever. However, if you make changes you must change the name and the program id string as Thomas owns those.\nEnd of file",
+   "chars": 2782
+  },
+  {
+   "file": "soundlib.sit/index.html",
+   "kind": "html",
+   "text": "Sound Lib.\n\n\nTable of contents\n\t•\tAbout\n\t•\tInstalling\n\t•\tUsing\n\t•\tProgramming usage\n\t•\tLaw stuff\n\t•\tEnd\n\nAbout\n\n\nSound Lib. is a newton application that plays sounds. It was my hope that many sounds could be stored in this app and be accessed by any number of applications. In this way, I was hoping that applications could have access to a 'library' of sounds without having to actualy store them. Sound Lib should run on any newton with 2.0 or better\n\nAt this time the library has five sound. If you would like to have a sound added, then send the sound to me and I may add it.\n\nInstalling\nDownload the application\nsoundlib.pkg\nsoundlib.sit\nsoundlib.hqx\nYou will need Stuffit Expander to uncompress the sit and the hqx files. Sorry, no zip file will be given. For you PC people out there, you will have to download Stuffit Expander. If you need to know what Stuffit is then checkout this article by www.pcworld.com.\nInstall the application as normal.\n\nUsing\n\n\nPick a sound in the list. after that, it will be played. When the menu goes away you will see some text has been written to the window.\n\nThe first line is the sound name. The second line is a short description of the sound. The last line will be explained in the next section.\n\nProgramming Usage\nThe last line in the app window after a sound has been played is a line of code. This is the line of code needed to play the sound befor mentioned sound. Inside the app, PlaySound() is called. If anyone needs or wants PlaySoundSync() or any of the other sound message calls you can tell me and I will be very happy to add them. Also, the first line in the app window should be the name of the sound resorce in the Resedit file. The number used to call the sound is the resource number. That is why they start at 128. Habit.\n\nLaw Stuff\n\nAnd now a note for the law talking guy:\n\nHi, I'm Troy McClure. You may have read me in such legal works as \"Sue your self and win\" or \"Installing this may melt your computer.\"\nMy client, Thomas Cherry, has the following restrictions on this software:\n\t•\tThomas own the name \"Sound Lib.\" and the program id string \"Sound Lib:Tom\".\n\t•\tOnly Thomas can define what is and will be in the offical release of Sound Lib.\n\t•\tThis app is freeware for every one but the folowing: Microsoft employes, Steve Jobs(for killing the Newton), any Dictator, G. W. Bush, and the Guy who got pissed off at Thomas for asking a question about Laserwriter printers on the NewtonTalk list. If you are on this restiction list and you want to use the app, then send 50.00 USD to Thomas.\nThe code in this app my be used for your own uses. You can recompile, modify, remove, add, stare at, or what ever. However, if you make changes you must change the name and the program id string as Thomas owns those.\nEnd of file",
+   "chars": 2782
+  },
+  {
+   "file": "soundlib-source.sit/sound lib/constants.txt",
+   "kind": "text",
+   "text": "//add code to Main->play, Main->sounds, Main->Picker->popup\n\nconstant kSoundName1 := \"Thunder\";\nconstant kSoundInfo1 := \"Roling thunder\";\n\nconstant kSoundName2 := \"eathquake\";\nconstant kSoundInfo2 := \"Earthquack ruble\";\n\nconstant kSoundName3 := \"fire\";\nconstant kSoundInfo3 := \"A raging fire\";\n\nconstant kSoundName4 := \"firetruck\";\nconstant kSoundInfo4 := \"A firetruck with its horns\";\n\nconstant kSoundName5 := \"cashreg\";\nconstant kSoundInfo5 := \"Cashregister draw\";\n\nOpenResFile(home&\"Resources\");\t// open resource file\n\tDefConst('kSound1, GetSoundFrame(kSoundName1));\n\tDefConst('kSound2, GetSoundFrame(kSoundName2));\n\tDefConst('kSound3, GetSoundFrame(kSoundName3));\n\tDefConst('kSound4, GetSoundFrame(kSoundName4));\n\tDefConst('kSound5, GetSoundFrame(kSoundName5));\nCloseResFile(); //closes resource file\n\n/*\n// kCalcAction referenced by assistCalc.taskTemplate\nconstant kSoundAction := '{\n      name: \"sound action\",\n      isa: dyna_user_action,\n      lexicon: [\"play\",],\n   };\n\n// Install and Remove Scripts\n\nInstallScript := func(packageFrame)\nbegin\n  // for IA\n//  packageFrame.taskTemplateID := RegTaskTemplate(packageFrame.theForm.taskTemplate);\n\n\t// nil out InstallScript to free up memory\n//\tInstallScript := devInstallScript := nil;\n\n\t//AddDeferredCall(func() begin GetRoot().(kAppSymbol):play(128); end, nil);\n\tAddDeferredCall(func() begin GetRoot().(kAppSymbol):initGlobal(); end, nil);\n\t//GetGlobals().soundlib:PlaySndFromLib(128);\n\t//Main:play(128);\nend;\n*/\n/*\nRemoveScript := func(packageFrame)\nbegin\n   // for IA\n   if packageFrame.taskTemplateID then begin\n       UnRegTaskTemplate(packageFrame.taskTemplateID);\n       packageFrame.taskTemplateID := nil;\n   end;\nend;\n*/",
+   "chars": 1686
+  },
+  {
+   "file": "soundlib.hqx/sound lib/constants.txt",
+   "kind": "text",
+   "text": "//add code to Main->play, Main->sounds, Main->Picker->popup\n\nconstant kSoundName1 := \"Thunder\";\nconstant kSoundInfo1 := \"Roling thunder\";\n\nconstant kSoundName2 := \"eathquake\";\nconstant kSoundInfo2 := \"Earthquack ruble\";\n\nconstant kSoundName3 := \"fire\";\nconstant kSoundInfo3 := \"A raging fire\";\n\nconstant kSoundName4 := \"firetruck\";\nconstant kSoundInfo4 := \"A firetruck with its horns\";\n\nconstant kSoundName5 := \"cashreg\";\nconstant kSoundInfo5 := \"Cashregister draw\";\n\nOpenResFile(home&\"Resources\");\t// open resource file\n\tDefConst('kSound1, GetSoundFrame(kSoundName1));\n\tDefConst('kSound2, GetSoundFrame(kSoundName2));\n\tDefConst('kSound3, GetSoundFrame(kSoundName3));\n\tDefConst('kSound4, GetSoundFrame(kSoundName4));\n\tDefConst('kSound5, GetSoundFrame(kSoundName5));\nCloseResFile(); //closes resource file\n\n/*\n// kCalcAction referenced by assistCalc.taskTemplate\nconstant kSoundAction := '{\n      name: \"sound action\",\n      isa: dyna_user_action,\n      lexicon: [\"play\",],\n   };\n\n// Install and Remove Scripts\n\nInstallScript := func(packageFrame)\nbegin\n  // for IA\n//  packageFrame.taskTemplateID := RegTaskTemplate(packageFrame.theForm.taskTemplate);\n\n\t// nil out InstallScript to free up memory\n//\tInstallScript := devInstallScript := nil;\n\n\t//AddDeferredCall(func() begin GetRoot().(kAppSymbol):play(128); end, nil);\n\tAddDeferredCall(func() begin GetRoot().(kAppSymbol):initGlobal(); end, nil);\n\t//GetGlobals().soundlib:PlaySndFromLib(128);\n\t//Main:play(128);\nend;\n*/\n/*\nRemoveScript := func(packageFrame)\nbegin\n   // for IA\n   if packageFrame.taskTemplateID then begin\n       UnRegTaskTemplate(packageFrame.taskTemplateID);\n       packageFrame.taskTemplateID := nil;\n   end;\nend;\n*/",
+   "chars": 1686
+  },
+  {
+   "file": "soundlib.sit/sound lib/constants.txt",
+   "kind": "text",
+   "text": "//add code to Main->play, Main->sounds, Main->Picker->popup\n\nconstant kSoundName1 := \"Thunder\";\nconstant kSoundInfo1 := \"Roling thunder\";\n\nconstant kSoundName2 := \"eathquake\";\nconstant kSoundInfo2 := \"Earthquack ruble\";\n\nconstant kSoundName3 := \"fire\";\nconstant kSoundInfo3 := \"A raging fire\";\n\nconstant kSoundName4 := \"firetruck\";\nconstant kSoundInfo4 := \"A firetruck with its horns\";\n\nconstant kSoundName5 := \"cashreg\";\nconstant kSoundInfo5 := \"Cashregister draw\";\n\nOpenResFile(home&\"Resources\");\t// open resource file\n\tDefConst('kSound1, GetSoundFrame(kSoundName1));\n\tDefConst('kSound2, GetSoundFrame(kSoundName2));\n\tDefConst('kSound3, GetSoundFrame(kSoundName3));\n\tDefConst('kSound4, GetSoundFrame(kSoundName4));\n\tDefConst('kSound5, GetSoundFrame(kSoundName5));\nCloseResFile(); //closes resource file\n\n/*\n// kCalcAction referenced by assistCalc.taskTemplate\nconstant kSoundAction := '{\n      name: \"sound action\",\n      isa: dyna_user_action,\n      lexicon: [\"play\",],\n   };\n\n// Install and Remove Scripts\n\nInstallScript := func(packageFrame)\nbegin\n  // for IA\n//  packageFrame.taskTemplateID := RegTaskTemplate(packageFrame.theForm.taskTemplate);\n\n\t// nil out InstallScript to free up memory\n//\tInstallScript := devInstallScript := nil;\n\n\t//AddDeferredCall(func() begin GetRoot().(kAppSymbol):play(128); end, nil);\n\tAddDeferredCall(func() begin GetRoot().(kAppSymbol):initGlobal(); end, nil);\n\t//GetGlobals().soundlib:PlaySndFromLib(128);\n\t//Main:play(128);\nend;\n*/\n/*\nRemoveScript := func(packageFrame)\nbegin\n   // for IA\n   if packageFrame.taskTemplateID then begin\n       UnRegTaskTemplate(packageFrame.taskTemplateID);\n       packageFrame.taskTemplateID := nil;\n   end;\nend;\n*/",
+   "chars": 1686
+  }
+ ],
+ "images": [
+  {
+   "file": "soundlib-source.sit/soundlib.gif",
+   "src": "media/8383f7cd974b/soundlib.gif"
+  },
+  {
+   "file": "soundlib-source.sit/about.gif",
+   "src": "media/214e75983ed7/about.gif"
+  },
+  {
+   "file": "soundlib-source.sit/played.gif",
+   "src": "media/5b4374f5d031/played.gif"
+  },
+  {
+   "file": "soundlib-source.sit/list.gif",
+   "src": "media/757cf226b194/list.gif"
+  },
+  {
+   "file": "soundlib.hqx/soundlib.gif",
+   "src": "media/8383f7cd974b/soundlib.gif"
+  },
+  {
+   "file": "soundlib.hqx/about.gif",
+   "src": "media/214e75983ed7/about.gif"
+  },
+  {
+   "file": "soundlib.hqx/played.gif",
+   "src": "media/5b4374f5d031/played.gif"
+  },
+  {
+   "file": "soundlib.hqx/list.gif",
+   "src": "media/757cf226b194/list.gif"
+  },
+  {
+   "file": "soundlib.sit/soundlib.gif",
+   "src": "media/8383f7cd974b/soundlib.gif"
+  },
+  {
+   "file": "soundlib.sit/about.gif",
+   "src": "media/214e75983ed7/about.gif"
+  },
+  {
+   "file": "soundlib.sit/played.gif",
+   "src": "media/5b4374f5d031/played.gif"
+  },
+  {
+   "file": "soundlib.sit/list.gif",
+   "src": "media/757cf226b194/list.gif"
+  }
+ ],
+ "files": [
+  {
+   "file": "soundlib-source.sit",
+   "size": 978140,
+   "role": "archive",
+   "download": "added/games/SoundLib/soundlib-source.sit",
+   "added": true
+  },
+  {
+   "file": "soundlib.hqx",
+   "size": 1349138,
+   "role": "archive",
+   "download": "added/games/SoundLib/soundlib.hqx",
+   "added": true
+  },
+  {
+   "file": "soundlib.sit",
+   "size": 978140,
+   "role": "archive",
+   "download": "added/games/SoundLib/soundlib.sit",
+   "added": true
+  },
+  {
+   "file": "soundlib-source.sit/soundlib.gif",
+   "size": 12135,
+   "role": "image",
+   "src": "media/8383f7cd974b/soundlib.gif",
+   "added": true
+  },
+  {
+   "file": "soundlib-source.sit/index.html",
+   "size": 4123,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "soundlib-source.sit/about.gif",
+   "size": 1757,
+   "role": "image",
+   "src": "media/214e75983ed7/about.gif",
+   "added": true
+  },
+  {
+   "file": "soundlib-source.sit/played.gif",
+   "size": 1518,
+   "role": "image",
+   "src": "media/5b4374f5d031/played.gif",
+   "added": true
+  },
+  {
+   "file": "soundlib-source.sit/Readme.txt",
+   "size": 945,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "soundlib-source.sit/list.gif",
+   "size": 4905,
+   "role": "image",
+   "src": "media/757cf226b194/list.gif",
+   "added": true
+  },
+  {
+   "file": "soundlib-source.sit/sound lib/about.t",
+   "size": 1829,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "soundlib-source.sit/sound lib/test",
+   "size": 896,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "soundlib-source.sit/sound lib/Resources",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "soundlib-source.sit/sound lib/sound lib test.pkg",
+   "size": 2796,
+   "role": "package",
+   "download": "unpacked/0379160d3185/sound lib test.pkg",
+   "added": true
+  },
+  {
+   "file": "soundlib-source.sit/sound lib/sound lib.pkg",
+   "size": 213372,
+   "role": "package",
+   "download": "unpacked/242a38b348f8/sound lib.pkg",
+   "added": true
+  },
+  {
+   "file": "soundlib-source.sit/sound lib/sound lib test",
+   "size": 456,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "soundlib-source.sit/sound lib/Resources copy",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "soundlib-source.sit/sound lib/constants.txt",
+   "size": 1686,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "soundlib-source.sit/sound lib/main",
+   "size": 9134,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "soundlib-source.sit/sound lib/sound lib",
+   "size": 1808,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "soundlib-source.sit/sound lib/sounds/cashreg.wav",
+   "size": 38166,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "soundlib-source.sit/sound lib/sounds/earthquake.snd",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "soundlib-source.sit/sound lib/sounds/firetruk.wav",
+   "size": 250440,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "soundlib-source.sit/sound lib/sounds/lfire.wav",
+   "size": 128306,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "soundlib-source.sit/sound lib/sounds/all",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "soundlib-source.sit/sound lib/sounds/cashreg",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "soundlib-source.sit/sound lib/sounds/earthquake.wav",
+   "size": 341969,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "soundlib-source.sit/sound lib/sounds/lfire.snd",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "soundlib-source.sit/sound lib/sounds/Untitled",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "soundlib-source.sit/sound lib/sounds/firetruk.snd",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "soundlib.hqx/soundlib.gif",
+   "size": 12135,
+   "role": "image",
+   "src": "media/8383f7cd974b/soundlib.gif",
+   "added": true
+  },
+  {
+   "file": "soundlib.hqx/index.html",
+   "size": 4123,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "soundlib.hqx/about.gif",
+   "size": 1757,
+   "role": "image",
+   "src": "media/214e75983ed7/about.gif",
+   "added": true
+  },
+  {
+   "file": "soundlib.hqx/played.gif",
+   "size": 1518,
+   "role": "image",
+   "src": "media/5b4374f5d031/played.gif",
+   "added": true
+  },
+  {
+   "file": "soundlib.hqx/Readme.txt",
+   "size": 945,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "soundlib.hqx/list.gif",
+   "size": 4905,
+   "role": "image",
+   "src": "media/757cf226b194/list.gif",
+   "added": true
+  },
+  {
+   "file": "soundlib.hqx/sound lib/about.t",
+   "size": 1829,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "soundlib.hqx/sound lib/test",
+   "size": 896,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "soundlib.hqx/sound lib/Resources",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "soundlib.hqx/sound lib/sound lib test.pkg",
+   "size": 2796,
+   "role": "package",
+   "download": "unpacked/0379160d3185/sound lib test.pkg",
+   "added": true
+  },
+  {
+   "file": "soundlib.hqx/sound lib/sound lib.pkg",
+   "size": 213372,
+   "role": "package",
+   "download": "unpacked/242a38b348f8/sound lib.pkg",
+   "added": true
+  },
+  {
+   "file": "soundlib.hqx/sound lib/sound lib test",
+   "size": 456,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "soundlib.hqx/sound lib/Resources copy",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "soundlib.hqx/sound lib/constants.txt",
+   "size": 1686,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "soundlib.hqx/sound lib/main",
+   "size": 9134,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "soundlib.hqx/sound lib/sound lib",
+   "size": 1808,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "soundlib.hqx/sound lib/sounds/cashreg.wav",
+   "size": 38166,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "soundlib.hqx/sound lib/sounds/earthquake.snd",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "soundlib.hqx/sound lib/sounds/firetruk.wav",
+   "size": 250440,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "soundlib.hqx/sound lib/sounds/lfire.wav",
+   "size": 128306,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "soundlib.hqx/sound lib/sounds/all",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "soundlib.hqx/sound lib/sounds/cashreg",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "soundlib.hqx/sound lib/sounds/earthquake.wav",
+   "size": 341969,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "soundlib.hqx/sound lib/sounds/lfire.snd",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "soundlib.hqx/sound lib/sounds/Untitled",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "soundlib.hqx/sound lib/sounds/firetruk.snd",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "soundlib.pkg",
+   "size": 213372,
+   "role": "package",
+   "download": "added/games/SoundLib/soundlib.pkg",
+   "added": true
+  },
+  {
+   "file": "soundlib.sit/soundlib.gif",
+   "size": 12135,
+   "role": "image",
+   "src": "media/8383f7cd974b/soundlib.gif",
+   "added": true
+  },
+  {
+   "file": "soundlib.sit/index.html",
+   "size": 4123,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "soundlib.sit/about.gif",
+   "size": 1757,
+   "role": "image",
+   "src": "media/214e75983ed7/about.gif",
+   "added": true
+  },
+  {
+   "file": "soundlib.sit/played.gif",
+   "size": 1518,
+   "role": "image",
+   "src": "media/5b4374f5d031/played.gif",
+   "added": true
+  },
+  {
+   "file": "soundlib.sit/Readme.txt",
+   "size": 945,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "soundlib.sit/list.gif",
+   "size": 4905,
+   "role": "image",
+   "src": "media/757cf226b194/list.gif",
+   "added": true
+  },
+  {
+   "file": "soundlib.sit/sound lib/about.t",
+   "size": 1829,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "soundlib.sit/sound lib/test",
+   "size": 896,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "soundlib.sit/sound lib/Resources",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "soundlib.sit/sound lib/sound lib test.pkg",
+   "size": 2796,
+   "role": "package",
+   "download": "unpacked/0379160d3185/sound lib test.pkg",
+   "added": true
+  },
+  {
+   "file": "soundlib.sit/sound lib/sound lib.pkg",
+   "size": 213372,
+   "role": "package",
+   "download": "unpacked/242a38b348f8/sound lib.pkg",
+   "added": true
+  },
+  {
+   "file": "soundlib.sit/sound lib/sound lib test",
+   "size": 456,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "soundlib.sit/sound lib/Resources copy",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "soundlib.sit/sound lib/constants.txt",
+   "size": 1686,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "soundlib.sit/sound lib/main",
+   "size": 9134,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "soundlib.sit/sound lib/sound lib",
+   "size": 1808,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "soundlib.sit/sound lib/sounds/cashreg.wav",
+   "size": 38166,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "soundlib.sit/sound lib/sounds/earthquake.snd",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "soundlib.sit/sound lib/sounds/firetruk.wav",
+   "size": 250440,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "soundlib.sit/sound lib/sounds/lfire.wav",
+   "size": 128306,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "soundlib.sit/sound lib/sounds/all",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "soundlib.sit/sound lib/sounds/cashreg",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "soundlib.sit/sound lib/sounds/earthquake.wav",
+   "size": 341969,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "soundlib.sit/sound lib/sounds/lfire.snd",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "soundlib.sit/sound lib/sounds/Untitled",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "soundlib.sit/sound lib/sounds/firetruk.snd",
+   "size": 0,
+   "role": "other",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

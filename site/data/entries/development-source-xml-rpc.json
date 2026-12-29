@@ -1,0 +1,232 @@
+{
+ "id": "development-source-xml-rpc",
+ "docs": [
+  {
+   "file": "XML-RPC.zip/XML-RPC/Install and Remove Scripts",
+   "kind": "text",
+   "text": "InstallScript := func(partFrame, removeFrame) begin\n\tRegTransport(kTransportSymbol, partFrame.(kTransportSymbol));\n\tRegUnionSoup(kAppSymbol, kCustomDataSoupDef);\nend;\n\nRemoveScript := func(removeFrame) begin\n\tUnRegTransport(EnsureInternal(kTransportSymbol));\n\tUnRegUnionSoup(kCustomDataSoupName, kAppSymbol);\nend;",
+   "chars": 313
+  },
+  {
+   "file": "XML-RPC.zip/XML-RPC/Project Data",
+   "kind": "text",
+   "text": "// Project Data\n\nconstant kVersionStr := \"1.0a11\";\nconstant kAppTitle := kAppName && kVersionStr;\nconstant kTransportSymbol\t:= '|Transport:XML-RPC:ATOW|;\nconstant kUnitSymbol := kAppSymbol;\n\n\nDefConst('kDefaultPrefs,\t{\n\t\t\t\t\t\t\t\tport: \"80\",\n\t\t\t\t\t\t\t\tpath: \"/\",\n\t\t\t\t\t\t\t\thost: nil,\n\t\t\t\t\t\t\t\tinternalStore: nil,\n\t\t\t\t\t\t\t});\n\nDefConst('kLoadPrefsFunc,\n\tfunc()\n\tbegin\n\t\tlocal prefs := GetAppPrefs(kAppSymbol, Clone(kDefaultPrefs));\n\t\tlocal customDataSoup := RegUnionSoup(kAppSymbol, kCustomDataSoupDef);\n\n\t\tif not HasSlot(prefs, 'timestamp) then begin\n\t\t\tlocal entry;\n\n\t\t\tprefs.timestamp := Time();\n\n\t\t\tprint(\"Installing for the first time. Adding default soup\");\n\n\t\t\tforeach item in kCustomDataDefaultSoup do begin\n\t\t\t\tentry := Clone(item);\n\t\t\t\tentry.timestamp := Time();\n\n\t\t\t\tif prefs.internalStore then\n\t\t\t\t\tcustomDataSoup:AddToStoreXmit(entry, GetStores()[0], nil);\n\t\t\t\telse customDataSoup:AddToDefaultStoreXmit(entry, nil);\n\t\t\tend;\n\n\t\t\tEntryChangeXmit(prefs, kAppSymbol);\n\t\tend;\n\n\t\tprefs;\n\tend);",
+   "chars": 990
+  },
+  {
+   "file": "XML-RPC.zip/XML-RPC/sample file",
+   "kind": "text",
+   "text": "<params>\n\t<param>\n\t\t<value>\n\t\t\t<array>\n\t\t\t\t<data>\n\t\t\t\t\t<value><int>1</int></value>\n\t\t\t\t\t<value><int>2</int></value>\n\t\t\t\t\t<value><int>3</int></value>\n\t\t\t\t</data>\n\t\t\t</array>\n\t\t</value>\n\t</param>\n\t<param>\n\t\t<value>\n\t\t\t<struct>\n\t\t\t\t<member>\n\t\t\t\t\t<name>name</name>\n\t\t\t\t\t<value><string>Adam Tow</string></value>\n\t\t\t\t</member>\n\t\t\t\t<member>\n\t\t\t\t\t<name>age</name>\n\t\t\t\t\t<value><int>27</int></value>\n\t\t\t\t</member>\n\t\t\t\t<member>\n\t\t\t\t\t<name>phone</name>\n\t\t\t\t\t<value>\n\t\t\t\t\t\t<array>\n\t\t\t\t\t\t\t<data>\n\t\t\t\t\t\t\t\t<value><string>650-555-1234</string></value>\n\t\t\t\t\t\t\t\t<value><string>408-555-1234</string></value>\n\t\t\t\t\t\t\t</data>\n\t\t\t\t\t\t</array>\n\t\t\t\t\t</value>\n\t\t\t\t</member>\n\t\t\t</struct>\n\t\t</value>\n\t</param>\n</params>",
+   "chars": 689
+  },
+  {
+   "file": "XML-RPC.zip/XML-RPC/XML-RPC-Lib Declaration",
+   "kind": "text",
+   "text": "DeclareUnit (kUnitSymbol, 1, 0,\n\t{\n\t\tprotoXMLRPC: 0,\n\t}\n);",
+   "chars": 58
+  },
+  {
+   "file": "XML-RPC.zip/XML-RPC/XML-RPC-Lib Definition",
+   "kind": "text",
+   "text": "DefineUnit (kUnitSymbol,\n\t{\n\t\tprotoXMLRPC: GetLayout (\"protoXMLRPC\"),\n\t}\n)",
+   "chars": 74
+  },
+  {
+   "file": "XML-RPC.zip/XML-RPC/Localization/Localization",
+   "kind": "text",
+   "text": "DefConst('SetClassReturningFunc,func(object,classSymbol)\nbegin\n\tSetClass(object,classSymbol);\n\tobject;\nend);\n\ncLocFrame :=\n{\n\tCalifornia: cLocCalifornia,\n//\tGerman: cLocGerman,\n};\n\nSetLocalizationFrame(cLocFrame);",
+   "chars": 213
+  },
+  {
+   "file": "XML-RPC.zip/XML-RPC/Constants.f",
+   "kind": "source",
+   "text": "constant kMethodPost\t\t:= \"POST\";\nconstant kMethodGet\t\t\t:= \"GET\";\nconstant kNewline\t\t\t:= unicodeCR & unicodeLF;\nconstant kCRLF := kNewLine;\n\nconstant kHTTPVer\t\t\t:= \"HTTP/1.0\";\nconstant kUserAgent\t\t\t:= \"User-Agent: XML-RPC for Newton/1.0\";\nconstant kHost\t\t\t\t:= \"Host:\";\nconstant kXMLContentType\t:= \"Content-Type: text/xml\";\nconstant kFormBoundary\t\t:= \"AaB03x\";\nconstant kFormContentType\t:= \"Content-type: multipart/form-data, boundary=\" & kFormBoundary;\nconstant kContentLength\t\t:= \"Content-length:\";\n\n\nconstant kTab\t\t\t:= \"\\t\"; // \"\";\n\nconstant kValueStart\t:= \"<value>\";\nconstant kValueClose\t:= \"</value>\";\n\nconstant kBooleanStart\t:= \"<boolean>\";\nconstant kBooleanClose\t:= \"</boolean>\";\n\nconstant kStringStart\t:= \"<string>\";\nconstant kStringClose\t:= \"</string>\";\n\nconstant kBase64Start\t:= \"<base64>\";\nconstant kBase64Close\t:= \"</base64>\";\n\nconstant kTimeStart\t\t:= \"<dateTime.iso8601>\";\nconstant kTimeClose\t\t:= \"</dateTime.iso8601>\";\n\nconstant kIntStart\t\t:= \"<int>\";\nconstant kIntClose\t\t:= \"</int>\";\n\nconstant kDoubleStart\t:= \"<double>\";\nconstant kDoubleClose\t:= \"</double>\";\n\nconstant kStructStart\t:= \"<struct>\";\nconstant kStructClose\t:= \"</struct>\";\n\nconstant kMemberStart\t:= \"<member>\";\nconstant kMemberClose\t:= \"</member>\";\n\nconstant kNameStart\t\t:= \"<name>\";\nconstant kNameClose\t\t:= \"</name>\";\n\nconstant kArrayStart\t:= \"<array>\";\nconstant kArrayClose\t:= \"</array>\";\n\nconstant kDataStart\t\t:= \"<data>\";\nconstant kDataClose\t\t:= \"</data>\";\n\nconstant kParamsStart\t:= \"<params>\";\nconstant kParamsClose\t:= \"</params>\";\n\nconstant kParamStart\t:= \"<param>\";\nconstant kParamClose\t:= \"</param>\";\n\nconstant kMethodCallStart\t:= \"<methodCall>\";\nconstant kMethodCallClose\t:= \"</methodCall>\";\n\nconstant kMethodResponseStart\t:= \"<methodResponse>\";\nconstant kMethodResponseClose\t:= \"</methodResponse>\";\n\nconstant kMethodNameStart\t:= \"<methodName>\";\nconstant kMethodNameClose\t:= \"</methodName>\";\n\nconstant kFaultStart\t:= \"<fault>\";\nconstant kFaultClose\t:= \"</fault>\";\n\nconstant kFaultCode\t\t:= \"faultCode\";\nconstant kFaultString\t:= \"faultString\";\n\nconstant kPayloadStart\t:= \"<payload>\";\nconstant kPayloadClose\t:= \"</payload>\";\n\nconstant kXMLHeader\t\t:= \"<?xml version=\\\"1.0\\\"?>\";\n\n\nDefConst('kAddTabsFunc, func(level, message, tag) begin\n\tlocal i;\n\n\tmessage := message & kNewline;\n\n\tfor i := 0 to level - 1 by 1 do begin\n\t\tmessage := message & kTab;\n\tend;\n\n\tmessage := message & tag;\n\n\treturn message;\nend);",
+   "chars": 2386
+  },
+  {
+   "file": "XML-RPC.zip/XML-RPC/Soup Definitions.f",
+   "kind": "source",
+   "text": "// Custom Data Soup contains user-entered values for host, path, port, and methodNames\n\nconstant kCustomDataSoupName\t\t:=\t\"XML-RPC:ATOW\";\nconstant kCustomDataSoupUserName\t:=\t\"XML-RPC\";\n\n\nDefConst('kCustomDataSoupDef,\n\t{\n\t\tname: kCustomDataSoupName,\n\t\tuserName: kCustomDataSoupUserName,\n\t\townerApp: kAppSymbol,\n\t\townerAppName: kAppName,\n\t\tuserDescr: \"This soup is used by\" && kAppName,\n\t\tindexes:\t[\n\t\t\t\t\t\t{\tstructure: 'slot, path: 'class, type: 'symbol },\n\t\t\t\t\t\t{\tstructure: 'multiSlot, path: ['class, 'text], type: ['symbol, 'string] },\n\t\t\t\t\t],\n\t  }\n);\n\n\nDefConst('kCustomDataDefaultSoup,\n\t[\n\t\t{\tclass: 'port, text: \"80\",\t},\n\t\t{\tclass: 'port, text: \"8080\",\t},\n\t\t{\tclass: 'port, text: \"8888\",\t},\n\t\t{\tclass: 'path, text: \"/\", },\n\t]);",
+   "chars": 730
+  },
+  {
+   "file": "XML-RPC.zip/XML-RPC/Localization/Localization_California.f",
+   "kind": "source",
+   "text": "DefConst('cLocCalifornia,\n\t{\n\t\ttransport:\t{\n\t\t\t\t\t\ttitle:\t\t\t\"XML-RPC\",\n\t\t\t\t\t\tactionTitle:\t\"XML-RPC\",\n\n\n\t\t\t\t\t\troutingSlip:\t{\n\t\t\t\t\t\t\t\t\t\t\thost:\t\t\"Host\",\n\t\t\t\t\t\t\t\t\t\t\tpath:\t\t\"Path\",\n\t\t\t\t\t\t\t\t\t\t\tport:\t\t\"Port\",\n\t\t\t\t\t\t\t\t\t\t\tmethodName:\t\"Method\",\n\t\t\t\t\t\t\t\t\t\t\tcustom:\t\t\"Custom\",\n\t\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t},\n\n\n\t\terrors:\t\t{\n\t\t\t\t\t\tnoHost:\t\t\t\t\"Please enter a host.\",\n\t\t\t\t\t\thostNotResponding:\t\"Host not responding.\",\n\n\t\t\t\t\t},\n\n\t}\n);",
+   "chars": 405
+  },
+  {
+   "file": "XML-RPC.zip/XML-RPC/NIE Public API",
+   "kind": "text",
+   "text": "//\tNIE 2.0 public platform file API definitions\n//\tCopyright 1997 Apple Computer, Inc.\n//\tAll rights reserved.\n//\tby Jim Schram\n\nif not knownGlobalFunctions.InetGrabLinkVerbose\nor not globalFnHelpStrings.InetGrabLinkVerbose then\n\tbegin\n\t\tknownGlobalFunctions.DNSCancelRequests := 2;\n\t\tknownGlobalFunctions.DNSGetAddressFromName := 3;\n\t\tknownGlobalFunctions.DNSGetMailAddressFromName := 3;\n\t\tknownGlobalFunctions.DNSGetMailServerNameFromDomainName := 3;\n\t\tknownGlobalFunctions.DNSGetNameFromAddress := 3;\n\t\tknownGlobalFunctions.InetAddNewLinkEntry := 1;\n\t\tknownGlobalFunctions.InetAddNewLinkEntryInternal := 1;\n\t\tknownGlobalFunctions.InetCancelCurrentRequest := 1;\n\t\tknownGlobalFunctions.InetCancelLink := 3;\n\t\tknownGlobalFunctions.InetDisconnectLink := 3;\n\t\tknownGlobalFunctions.InetDisplayStatus := 3;\n\t\tknownGlobalFunctions.InetGetAllLinksStatus := 0;\n\t\tknownGlobalFunctions.InetGetDefaultLinkID := 0;\n\t\tknownGlobalFunctions.InetGetLinkEntry := 1;\n\t\tknownGlobalFunctions.InetGetLinkStatus := 1;\n\t\tknownGlobalFunctions.InetGrabLink := 3;\n\t\tknownGlobalFunctions.InetOpenConnectionSlip := 3;\n\t\tknownGlobalFunctions.InetReleaseLink := 3;\n\t\tknownGlobalFunctions.InetSetDefaultLinkID := 1;\n\t\tknownGlobalFunctions.InetGetExceptionError := 1;\n\t\tknownGlobalFunctions.InetGetErrorString := 1;\n\t\tknownGlobalFunctions.InetBuildStatusFrame := 6;\n\t\tknownGlobalFunctions.InetObjectToString := 1;\n\t\tknownGlobalFunctions.RegInetLinkStatusChange := 3;\n\t\tknownGlobalFunctions.UnRegInetLinkStatusChange := 1;\n\t\tknownGlobalFunctions.InetIPAddressToString := 1;\n\t\tknownGlobalFunctions.InetIPStringToAddress := 1;\n\t\tknownGlobalFunctions.InetIsSameIPAddress := 2;\n\t\tknownGlobalFunctions.InetIsSameIPAddressStr := 2;\n\t\tknownGlobalFunctions.InetIsValidIPAddress := 1;\n\t\tknownGlobalFunctions.InetIsValidIPAddressStr := 1;\n\t\tknownGlobalFunctions.InetIsZeroIPAddress := 1;\n\t\tknownGlobalFunctions.InetGetIPAddress := 1;\n\t\tknownGlobalFunctions.InetGrabLinkVerbose := 3;\n\t\tknownGlobalFunctions.InetReleaseLinkVerbose := 3;\n\n\t\tglobalFnHelpStrings.DNSCancelRequests := ['globalFn, \"(clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.DNSGetAddressFromName := ['globalFn, \"(name, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.DNSGetMailAddressFromName := ['globalFn, \"(name, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.DNSGetMailServerNameFromDomainName := ['globalFn, \"(name, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.DNSGetNameFromAddress := ['globalFn, \"(address, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetAddNewLinkEntry := ['globalFn, \"(newLinkInfo) linkID or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetAddNewLinkEntryInternal := ['globalFn, \"(newLinkInfo) linkID or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetCancelCurrentRequest := ['globalFn, \"(linkID)\", 'Run];\n\t\tglobalFnHelpStrings.InetCancelLink := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetDisconnectLink := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetDisplayStatus := ['globalFn, \"(linkID, statusView, statusFrame) statusView\", 'Run];\n\t\tglobalFnHelpStrings.InetGetAllLinksStatus := ['globalFn, \"() linksStatusFrame\", 'Run];\n\t\tglobalFnHelpStrings.InetGetDefaultLinkID := ['globalFn, \"() linkID\", 'Run];\n\t\tglobalFnHelpStrings.InetGetLinkEntry := ['globalFn, \"(linkID) linkEntry\", 'Run];\n\t\tglobalFnHelpStrings.InetGetLinkStatus := ['globalFn, \"(linkID) statusSymbol\", 'Run];\n\t\tglobalFnHelpStrings.InetGrabLink := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetOpenConnectionSlip := ['globalFn, \"(linkID, clientFrame, clientSymbol) view or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetReleaseLink := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetSetDefaultLinkID := ['globalFn, \"(linkID) linkID or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetGetExceptionError := ['globalFn, \"(exception) number\", 'Run];\n\t\tglobalFnHelpStrings.InetGetErrorString := ['globalFn, \"(error) string\", 'Run];\n\t\tglobalFnHelpStrings.InetBuildStatusFrame := ['globalFn, \"(linkID, infoStatus, infoError, infoText1, infoText2, infoText3) statusFrame\", 'Run];\n\t\tglobalFnHelpStrings.InetObjectToString := ['globalFn, \"(obj) string\", 'Run];\n\t\tglobalFnHelpStrings.RegInetLinkStatusChange := ['globalFn, \"(uniqueSymbol, clientFrame, clientSymbol) uniqueSymbol\", 'Run];\n\t\tglobalFnHelpStrings.UnRegInetLinkStatusChange := ['globalFn, \"(uniqueSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetIPAddressToString := ['globalFn, \"(address) string\", 'Run];\n\t\tglobalFnHelpStrings.InetIPStringToAddress := ['globalFn, \"(addressStr) address\", 'Run];\n\t\tglobalFnHelpStrings.InetIsSameIPAddress := ['globalFn, \"(address1, address2) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetIsSameIPAddressStr := ['globalFn, \"(addressStr1, addressStr2) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetIsValidIPAddress := ['globalFn, \"(address) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetIsValidIPAddressStr := ['globalFn, \"(addressStr) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetIsZeroIPAddress := ['globalFn, \"(address) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetGetIPAddress := ['globalFn, \"(whichAddress) address\", 'Run];\n\t\tglobalFnHelpStrings.InetGrabLinkVerbose := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetReleaseLinkVerbose := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\tend;",
+   "shared": true,
+   "chars": 5417
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "XML-RPC.zip",
+   "size": 56453,
+   "role": "archive",
+   "download": "added/development/source/XML-RPC/XML-RPC.zip",
+   "added": true
+  },
+  {
+   "file": "XML-RPC.zip/XML-RPC/XML-RPC",
+   "size": 10052,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "XML-RPC.zip/XML-RPC/.DS_Store",
+   "size": 8196,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "XML-RPC.zip/XML-RPC/protoXMLRPC",
+   "size": 40149,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "XML-RPC.zip/XML-RPC/XML-RPC-Lib Definition",
+   "size": 75,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "XML-RPC.zip/XML-RPC/XML-RPC-Lib Declaration",
+   "size": 58,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "XML-RPC.zip/XML-RPC/Install and Remove Scripts",
+   "size": 317,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "XML-RPC.zip/XML-RPC/Resources",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "XML-RPC.zip/XML-RPC/Soup Definitions.f",
+   "size": 734,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "XML-RPC.zip/XML-RPC/NIE Public API",
+   "size": 5420,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "XML-RPC.zip/XML-RPC/Constants.f",
+   "size": 2394,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "XML-RPC.zip/XML-RPC/Project Data",
+   "size": 1013,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "XML-RPC.zip/XML-RPC/Transport.t",
+   "size": 5059,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "XML-RPC.zip/XML-RPC/XML-RPC.pkg",
+   "size": 33312,
+   "role": "package",
+   "download": "unpacked/2ae979fe2476/XML-RPC.pkg",
+   "added": true
+  },
+  {
+   "file": "XML-RPC.zip/XML-RPC/sample file",
+   "size": 690,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "XML-RPC.zip/XML-RPC/RoutingSlip.t",
+   "size": 9730,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "XML-RPC.zip/XML-RPC/FSM/.DS_Store",
+   "size": 6148,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "XML-RPC.zip/XML-RPC/FSM/ThumbEndpointFSM",
+   "size": 4717,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "XML-RPC.zip/XML-RPC/FSM/unitState",
+   "size": 219,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "XML-RPC.zip/XML-RPC/FSM/ThumbFSM",
+   "size": 29926,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "XML-RPC.zip/XML-RPC/FSM/unitFSM",
+   "size": 12739,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "XML-RPC.zip/XML-RPC/FSM/unitEvent",
+   "size": 215,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "XML-RPC.zip/XML-RPC/Localization/.DS_Store",
+   "size": 6148,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "XML-RPC.zip/XML-RPC/Localization/Localization_California.f",
+   "size": 433,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "XML-RPC.zip/XML-RPC/Localization/Localization",
+   "size": 216,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

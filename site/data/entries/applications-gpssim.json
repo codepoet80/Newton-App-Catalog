@@ -1,0 +1,879 @@
+{
+ "id": "applications-gpssim",
+ "docs": [
+  {
+   "file": "mpswin.zip/ReadMe.txt",
+   "kind": "text",
+   "text": "New versions of calibration applications:\n-----------------------------------------\nAll applications use the 32 bit programming interface\nand must be started from within Windows.\nIf you are using Windows 3.x you must install the latest\nversion of the WIN32S libraries.\n\nThe calibration applications now also print their results\non the screen, so that you may copy and paste them into NTK.\n\nNew tool \"Distance\":\n--------------------\nThe tool calculates target positions with a known distance\nin east/west and north/south direction to an already\nknown position.\nIt may be useful if you have a map without useable geographic\nreferences. If you have at least one known position and\nif you have a distance ruler on the map you can define the\nideal locations for calibration on the map and then enter\ntheir distance (either kilometers, nautical miles or statute\nmiles) to the known position for getting their geographical\nposition.",
+   "chars": 925
+  },
+  {
+   "file": "mpswin.zip/NPLOADER/README.txt",
+   "kind": "text",
+   "text": "The project \"NP_Load\" is the original code as used for the\nEuropean NAV point installer.\n\nYou may use it as a sample for writing your own installer\nfor other regions or other important databases than those\nfor aviation.\n\nFor using this code you must translate your co-ordinate list\ninto a format similar to \"SampleWp.txt\". If you have only one\ntype of positions instead of three called 'AFLD for \"airfield\",\n'VOR and 'NDB for beacons within the sample you may remove\nthose fields. within  your positions file. In this case you\nmust also modify the methods \"MakeDataFrame\" and\n\"CloneWithCommonMap within \"Project.txt\", and the Install\nbutton's buttonClickScript within \"Main.t\".",
+   "chars": 677
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE1/README.txt",
+   "kind": "text",
+   "text": "This Map Container demonstrates how to include several different\nmaps into one package.\n\nYou may use such a Map Package on all actual Newton PDAs.\n\n--------------------------------------------------------------\n\nThe file \"Stuttgrt.bmp\" ontains an overview of the ICAO\naviation map sheet labeled \"NO 47/06\" for the region of\nStuttgart, Germany.\n\nBelow you will see both the nine calibration points I have\nentered into\"ConeMap\" and the output from \"ConeMap\", already\nformatted for direct pasting into the map template.\n\nLogitude Latitude    X       Y\n================================\n   6.0     47.0      27     273\n   8.0     47.0     190     277\n  11.0     47.0     434     275\n\n   6.0     48.0      32     154\n   8.5     48.0     191     158\n  11.0     48.0     430     156\n\n   6.0     49.0      37      35\n   8.5     49.0     193      23\n  11.0     49.0     427      37\n\n\"ConeMap\" output:\n=================\n                      C_X         : [-1.0211400000E+04,  3.9070000000E+02, -3.9000000000E+00,\n                                      2.3630333333E+03, -9.3183333333E+01,  9.5000000000E-01,\n                                     -1.1596666667E+02,  4.8166666667E+00, -5.0000000000E-02],\n                      C_Y         : [ 2.0435640000E+05, -5.1126533333E+04,  3.0074666667E+03,\n                                     -8.4790000000E+03,  2.1533333333E+03, -1.2666666667E+02,\n                                      8.8000000000E+01, -2.2666666667E+01,  1.3333333333E+00],\n                      C_Long      : [ 5.4967426758E+00,  6.7389709255E-04, -1.6653804184E-07,\n                                      1.2989896951E-02, -2.0051519304E-06, -2.1129786991E-09,\n                                     -1.7822777786E-07, -4.3763838044E-10,  3.9944592805E-12],\n                      C_Lat       : [ 4.9357854243E+01, -1.7789310979E-03,  3.9093375431E-06,\n                                     -9.1136272102E-03,  2.0514146551E-05, -4.3997019504E-08,\n                                      1.6111800197E-06, -4.5988648649E-08,  9.8582312216E-11],\n                      A           : 8.41,\n\n\n--------------------------------------------------------------\n\nThe file \"EDNY.bmp\" ontains the approaching map to the airport\nof Friedrichshafen, Germany.\n\nBelow you will see both the nine calibration points I have\nentered into \"RectMap-1\", the tile offsets (top left corner\nrelated to the original image) and the output from \"RectMap-1\",\nalready formatted for direct pasting into the map template.\n\nLogitude Latitude    X       Y\n================================\n   9 20    47 32      7     923\n   9 38    47 32    677     924\n   9 20    47 48      8      50\n\n\nTile offsets (top left corner):\n===============================\n\nTile      X     Y\n==================\nEDNY0     0     0\nEDNY1   350     0\nEDNY2     0   490\nEDNY3   350   490\n\n\n\"ConeMap\" output:\n=================\n                      C_X         : [-2.1015694444E+04,  2.2333333333E+03,  3.7500000000E+00],\n                      C_Y         : [ 1.5650413889E+05, -3.2737500000E+03,  3.3333333333E+00],\n                      C_Long      : [ 9.3297256050E+00,  4.4776042851E-04,  5.1289854354E-07],\n                      C_Lat       : [ 4.7815269332E+01, -3.0545957704E-04,  4.5590981648E-07],\n                      A           : -0.1,",
+   "chars": 3281
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE2/README.txt",
+   "kind": "text",
+   "text": "This Map Container demonstrates both how to include a map with\n16 shades of gray and how to include map images in as several\ntiles.\n\nYou may use such a Map Package on MP2000 and eMate only !!!\n\n--------------------------------------------------------------\n\nThe file \"NO47_06.bmp\" ontains a small part of the ICAO aviation\nmap sheet labeled \"NO 47/09\" for the region of Friedrichshafen,\nGermany prepared with 16 shades of gray. The map is small and\ntherefore prepared as a single tile.\n\nBelow you will see both the nine calibration points (I got it\nfrom the full size map sheet, therefore negative co-ordinates)\nI have entered into\"ConeMap\" and the output from \"ConeMap\",\nalready formatted for direct pasting into the map template.\n\nLogitude Latitude    X       Y\n================================\n   6.0     47.0   -2499     880\n   8.5     47.0    -549     912\n  11.0     47.0    1402     879\n\n   6.0     48.0   -2460    -259\n   8.5     48.0    -549    -227\n  11.0     48.0    1364    -259\n\n   6.0     49.0   -2422   -1396\n   8.5     49.0    -549   -1364\n  11.0     49.0    1325   -1396\n\n\n\"ConeMap\" output:\n=================\n                      C_X         : [-2.6638560000E+04,  6.8578000000E+02, -5.7800000000E+00,\n                                      4.6347200000E+03, -1.4596000000E+02,  1.3600000000E+00,\n                                     -1.8416000000E+02,  7.6800000000E+00, -8.0000000000E-02],\n                      C_Y         : [ 5.1533000000E+04,  1.4512000000E+03, -9.9200000000E+01,\n                                     -1.0361200000E+03, -5.6260000000E+01,  3.8800000000E+00,\n                                     -1.0400000000E+00,  5.8000000000E-01, -4.0000000000E-02],\n                      C_Long      : [ 9.2139704243E+00, -1.2629401686E-05,  2.1734841876E-10,\n                                      1.3015712293E-03, -2.2980466251E-08,  4.8323380850E-13,\n                                     -1.9479674128E-10,  8.1820720323E-14,  1.5856728745E-16],\n                      C_Lat       : [ 4.7798345312E+01, -8.4778901606E-06, -7.7282499185E-09,\n                                     -8.7832959832E-04,  3.4180843766E-10,  3.1158471983E-13,\n                                      6.2711401897E-10,  8.6974157165E-14,  7.9283643724E-17],\n                      A           : 7.9,\n\n\n--------------------------------------------------------------\n\nThe files \"EDNY_0.bmp\", \"EDNY_1.bmp\", \"EDNY_2.bmp\" and\n\"EDNY_3.bmp\" ontain the approaching map to the airport of\nFriedrichshafen, Germany both as one image and split into four\ntiles.\nAlthough the map is small enough for preparing as one tile\nI have splitted it for demonstration purposes.\n\nBelow you will see both the nine calibration points I have\nentered into \"RectMap-1\", the tile offsets (top left corner\nrelated to the original image) and the output from \"RectMap-1\",\nalready formatted for direct pasting into the map template.\n\nLogitude Latitude    X       Y\n================================\n   9 20    47 32      7     923\n   9 38    47 32    677     924\n   9 20    47 48      8      50\n\n\nTile offsets (top left corner):\n===============================\n\nTile      X     Y\n==================\nEDNY0     0     0\nEDNY1   350     0\nEDNY2     0   490\nEDNY3   350   490\n\n\n\"ConeMap\" output:\n=================\n                      C_X         : [-2.1015694444E+04,  2.2333333333E+03,",
+   "chars": 3346
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE3/README.txt",
+   "kind": "text",
+   "text": "This Map Container demonstrates both how to include a map with\n16 shades of gray and how to include map images in as several\ntiles.\n\nYou may use such a Map Package on MP2000 and eMate only !!!\n\n--------------------------------------------------------------\n\nThe file \"NO47_06.bmp\" ontains a small part of the ICAO aviation\nmap sheet labeled \"NO 47/09\" for the region of Friedrichshafen,\nGermany prepared with 16 shades of gray. The map is small and\ntherefore prepared as a single tile.\n\nBelow you will see both the nine calibration points (I got it\nfrom the full size map sheet, therefore negative co-ordinates)\nI have entered into\"ConeMap\" and the output from \"ConeMap\",\nalready formatted for direct pasting into the map template.\n\nLogitude Latitude    X       Y\n================================\n   6.0     47.0   -2499     880\n   8.5     47.0    -549     912\n  11.0     47.0    1402     879\n\n   6.0     48.0   -2460    -259\n   8.5     48.0    -549    -227\n  11.0     48.0    1364    -259\n\n   6.0     49.0   -2422   -1396\n   8.5     49.0    -549   -1364\n  11.0     49.0    1325   -1396\n\n\n\"ConeMap\" output:\n=================\n                      C_X         : [-2.6638560000E+04,  6.8578000000E+02, -5.7800000000E+00,\n                                      4.6347200000E+03, -1.4596000000E+02,  1.3600000000E+00,\n                                     -1.8416000000E+02,  7.6800000000E+00, -8.0000000000E-02],\n                      C_Y         : [ 5.1533000000E+04,  1.4512000000E+03, -9.9200000000E+01,\n                                     -1.0361200000E+03, -5.6260000000E+01,  3.8800000000E+00,\n                                     -1.0400000000E+00,  5.8000000000E-01, -4.0000000000E-02],\n                      C_Long      : [ 9.2139704243E+00, -1.2629401686E-05,  2.1734841876E-10,\n                                      1.3015712293E-03, -2.2980466251E-08,  4.8323380850E-13,\n                                     -1.9479674128E-10,  8.1820720323E-14,  1.5856728745E-16],\n                      C_Lat       : [ 4.7798345312E+01, -8.4778901606E-06, -7.7282499185E-09,\n                                     -8.7832959832E-04,  3.4180843766E-10,  3.1158471983E-13,\n                                      6.2711401897E-10,  8.6974157165E-14,  7.9283643724E-17],\n                      A           : 7.9,\n\n\n--------------------------------------------------------------\n\nThe files \"EDNY_0.bmp\", \"EDNY_1.bmp\", \"EDNY_2.bmp\" and\n\"EDNY_3.bmp\" ontain the approaching map to the airport of\nFriedrichshafen, Germany both as one image and split into four\ntiles.\nAlthough the map is small enough for preparing as one tile\nI have splitted it for demonstration purposes.\n\nBelow you will see both the nine calibration points I have\nentered into \"RectMap-1\", the tile offsets (top left corner\nrelated to the original image) and the output from \"RectMap-1\",\nalready formatted for direct pasting into the map template.\n\nLogitude Latitude    X       Y\n================================\n   9 20    47 32      7     923\n   9 38    47 32    677     924\n   9 20    47 48      8      50\n\n\nTile offsets (top left corner):\n===============================\n\nTile      X     Y\n==================\nEDNY0     0     0\nEDNY1   350     0\nEDNY2     0   490\nEDNY3   350   490\n\n\n\"ConeMap\" output:\n=================\n                      C_X         : [-2.1015694444E+04,  2.2333333333E+03,",
+   "chars": 3346
+  },
+  {
+   "file": "mpswin.zip/Lesen.txt",
+   "kind": "text",
+   "text": "Neue Versionen der Kalibrierprogramme:\n--------------------------------------\nDie neuen Versionen verwenden das 32 Bit Programmierinterface\nund müssen von Windows aus gestartet werden.\nFalls Sie Windows 3.x verwenden, müssen Sie zuerst die neueste\nVersion der WIN32S-Bibliotheken installieren.\n\nDie Kalibrierprogramme geben ihre Ergebnisse jetzt auch\nzusätzlich auf dem Bildschirm aus, so daß Sie die Daten auch\nmit Kopieren und Einsetzen in NTK übertragen können.\n\nNeues Tool \"Distance\":\n----------------------\nDas Programm errechnet Zielpositionen mit einer bekannten\nEntfernung in Ost/West- und Nord/Süd-Richtung zu einer bereits\nbekannten Position.\nEs kann recht nützlich für Karten ohne geografischen Aufdruck\nsein, falls Sie zumindest eine Position auf der Karte kennen,\nund die Karte ein Entfernungslineal hat.\nLegen Sie zunächst die idealen Punkte für die Kalibrierung fest,\nZur Ermittlung der geografischen Positionen geben Sie zuerst die\nBezugsposition und danach die Entfernungen in Ost/West- und\nNord/Süd-Richtung ein.",
+   "chars": 1030
+  },
+  {
+   "file": "mpswin.zip/TILER.TXT",
+   "kind": "text",
+   "text": "Tiler 1.0\n                        ===========\n\nTiler is a tool for automatically cutting a big map file\ninto smaller tiles as recommended for making maps for use\nwith MP2x00.\nUp to yet it has been necessary to do this manually and\nelaborately by using a tool such as Photoshop.\n\nTiler has been developed as a multi-platform application\nrunnung on both Power-Macintosh and PC. Because there are\nmuch more PC users than Mac users, and because it is simple\nto work wth, Tiler supports only map files in uncompressed\nWindows BMP format with either 4 or 8 bits per pixel.\nIf you are using the Macintosh version you must first\nsave your map file in BMP format by using Adobe Photoshop\nor Graphics Converter.\n\nAfter startup Tiler will ask you for the path expression\nwhere to find the original BMP file and where to store the\ntile files. On Macintosh you should enter a string similar\nto \"Harddisk:GPS Map:myMap:\", on PC you should use the\nusual form such as \"C:\\GpsMap\\myMap\\\".\nYou can avoid entering a path string by copying Tiler into\nthe directory containing the BMP file.\nNext enter the original BMP file name including its file\nextension.\n\nTiler will display the number of pixels in x- and y-\ndirection, calculate and display the optimal tile size,\ncalculate and display the tile offset co-ordinates, and\ngenerate the tiles as seperate BMP files named in the\nformat \"T_y_x.BMP\", where y is the vertical tile address\nand x is the horizontal tile address (Tile addresses start\nat zero). The resolution of the resulting files will be\nautomatically set to 72 dpi as requested by NTK.\n\nThat was it already for PC users.\n\nMacintosh users must finally convert all the BMP tile files\nback to PICT resource files as necessary for importing into\nNTK. The simlpest and fastest way is using the \"Multiple\nConversion\" command wthin Graphics Converter, where you can\nselect all BMP files at once and then automatically convert\nthem into PICT resource files. Please note that Graphics\nConverter uses the PICT resource file name also as the PICT\nresource name.\n\nFinally go into NTK and load the tiles as usually.\n\n-------------------------------------------------------------\nThe following example code snippet shows how to import the\nPICT tile files within Map_Main.afterScript by using Mac-NTK:\n-------------------------------------------------------------\n\ndX := [0,610,1220,1830,2440]; // tile offsets in x direction\ndY := [0,620,1240];           // tile offsets in y direction\nBMAP_1 := {Tiles: []};        // prepare an empty graphics structure\nFOR Y := 0 TO 2 DO            // step through tile rows\n  FOR X := 0 TO 4 DO BEGIN    // step through tile columns\n    LOCAL TileName := \"T_\" & NumberStr (Y) & $_ & NumberStr (X) & \".RSRC\";\n    TRY\n      print (\"Importing File \" & TileName);\n      rf := OpenResFileX (HOME & TileName);       // open resource file\n      Tile := MakePixFamily (NIL, NIL, TileName); // get PICT resource\n      CloseResFileX (rf);                         // close resource file\n      // shift tile to the right place within the map\n      CALL SetOffset WITH (Tile.bounds, dX[X], dY[Y]);\n      // add new tile to graphics structure\n      AddArraySlot (BMAP_1.Tiles, Tile);\n    ONEXCEPTION |evt.ex| DO print (\"Error with File \" & TileName);\n  END;\n// calculate total map size and store it within graphics structure\nBMAP_1.bounds := CALL calcBounds WITH (BMAP_1.Tiles);\n\nthisView.MapList := [\n                     {\n                      Name        : \"myMap\",\n                      Comment     : \"my first tiled map\",\n                      theBits     : BMAP_1,\n                      ........\n\n-----------------------------------------------------------\nThe following example code snippet shows how to import the\nBMP tile files within Map_Main.afterScript by using PC-NTK:\n-----------------------------------------------------------\n\ndX := [0,610,1220,1830,2440]; // tile offsets in x direction\ndY := [0,620,1240];           // tile offsets in y direction\nBMAP_1 := {Tiles: []};        // prepare an empty graphics structure\nFOR Y := 0 TO 2 DO            // step through tile rows\n  FOR X := 0 TO 4 DO BEGIN    // step through tile columns\n    LOCAL TileName := \"T_\" & NumberStr (Y) & $_ & NumberStr (X) & \".BMP\";\n    TRY\n      print (\"Importing File \" & TileName);\n      Tile := GetBmpAsBits (HOME & TileName, NIL);\n      // shift tile to the right place within the map\n      CALL SetOffset WITH (Tile.bounds, dX[X], dY[Y]);\n      // add new tile to graphics structure\n      AddArraySlot (BMAP_1.Tiles, Tile);\n    ONEXCEPTION |evt.ex| DO print (\"Error with File \" & TileName);\n  END;\n// calculate total map size and store it within graphics structure\nBMAP_1.bounds := CALL calcBounds WITH (BMAP_1.Tiles);\n\nthisView.MapList := [\n                     {\n                      Name        : \"myMap\",\n                      Comment     : \"my first tiled map\",\n                      theBits     : BMAP_1,\n                      ........\n\n-----------------------------------------------------------\n\nRelease notes:\n\nVersion 1.0b1: initial release\n\nVersion 1.0b2:\n* Now supports also BMP files with 8 bits per pixel.\n* Improved screen handling for Macintosh\n\n-----------------------------------------------------------\n\nTiler is an exclusive tool for use with GPS Map and\nGPS Map Lite only.\nIt is not allowed to use Tiler for other aplications.\n\nNew versions and other GPS Map additions will be distributed\nthrough: http://www.soaring.de/gps/GPS_Map.html.\n\n\nTiler is copyrighted 1998 by:\n\n    Gerd Staudenmaier\n    Software Development & Marketing\n    Germany\n    e-mail: gerd.staudenmaier@gmx.de",
+   "chars": 5599
+  },
+  {
+   "file": "mpswin.zip/GPSSIM17/NAMEMAP.txt",
+   "kind": "text",
+   "text": "GPS_Sim\tGPS_SIM.ntk\nMain.t\tMAIN.lyt",
+   "chars": 35
+  },
+  {
+   "file": "mpswin.zip/GPSSIM17/PROJECT.TXT",
+   "kind": "text",
+   "text": "CONSTANT C_Creator           := \":GESTAUD\";\nCONSTANT C_AppName           := \"GPS Sim\";\nCONSTANT C_AppSymbol         := '|GPS Sim:GESTAUD|;\nCONSTANT C_PackageName       := \"GPS Sim:GESTAUD\";\nCONSTANT C_PI                := 3.1415926535898;\n\nSetPartFrameSlot ('deletionScript, FUNC ()\n BEGIN\n  LOCAL SysSoup := GetStores ()[0]:GetSoup (ROM_SystemSoupName);\n  LOCAL Cursor := SysSoup:Query ({indexPath   : 'tag,\n                                  words       : kPackageName,\n                                  entireWords : TRUE\n                                 });\n  LOCAL Prefs := Cursor:Entry ();\n  EntryRemoveFromSoup (Prefs)\n END);",
+   "chars": 631
+  },
+  {
+   "file": "mpswin.zip/GPSSIM20/PROJECT.TXT",
+   "kind": "text",
+   "text": "SetPartFrameSlot ('labels, '_extensions);\n\nSetPartFrameSlot ('deletionScript, FUNC ()\n BEGIN\n  LOCAL SysSoup := GetStores ()[0]:GetSoup (ROM_SystemSoupName);\n  LOCAL Cursor := SysSoup:Query ({indexPath   : 'tag,\n                                  words       : kPackageName,\n                                  entireWords : TRUE\n                                 });\n  LOCAL Prefs := Cursor:Entry ();\n  IF (Prefs)\n     THEN EntryRemoveFromSoupXmit (Prefs, NIL)\n END);\n\n\nconstant kPI := 3.1415926535898;",
+   "chars": 499
+  },
+  {
+   "file": "mpswin.zip/NPLOADER/NAMEMAP.txt",
+   "kind": "text",
+   "text": "Main.t\tMAIN.lyt\nNP_Load\tNP_LOAD.ntk\nResources\tRESOURCS",
+   "chars": 54
+  },
+  {
+   "file": "mpswin.zip/NPLOADER/PROJECT.txt",
+   "kind": "text",
+   "text": "CONSTANT C_Creator           := \":GESTAUD\";\nCONSTANT C_AppName           := \"NP_Load\";\nCONSTANT C_AppSymbol         := '|NP_Load:GESTAUD|;\nCONSTANT C_PackageName       := \"NP_Load:GESTAUD\";\nCONSTANT C_NAV_PointSoup     := \"NAV Points:GPS Map:GESTAUD\";\nCONSTANT C_OwnerAppSymbol    := '|GPS Map:GESTAUD|; // for real application\n\nDEFCONST ('MakeDataFrame, FUNC (S1, S2, S3, S4, S5)\n  {Name   : S1,\n   Type   : S2,\n   Comment: S3,\n   Lat    : S4,\n   Long   : S5}\n);\n\n\n//Clone entire data set to use a common map\nDEFCONST ('CloneWithCommonMap, FUNC (data)\nBEGIN\n LOCAL newData := Clone (data);\n LOCAL i, elt;\n FOREACH i,elt IN newData DO\n   newData[i] := CALL MakeDataFrame WITH (elt.Name, elt.Type, elt.Comment, elt.Lat, elt.Long);\n RETURN newData;\nEND\n);\n\n\nLOAD (HOME & \"SampleWp.txt\");\nDEFCONST ('kNP_Array, CALL CloneWithCommonMap WITH (kNP_Data))",
+   "chars": 848
+  },
+  {
+   "file": "mpswin.zip/NPLOADER/SAMPLEWP.txt",
+   "kind": "text",
+   "text": "kNP_Data := [\n{Name: \"AAL\",\tType: 'VOR,\tComment: \"AALBORG VOR/DME,116.70\",\tLat: 57.1044,\tLong: 9.9967\t},\n{Name: \"AB\",\tType: 'NDB,\tComment: \"AKRABERG NDB,381kHz\",\tLat: 61.3931,\tLong: 6.6675\t},\n{Name: \"ABB\",\tType: 'VOR,\tComment: \"ABBEVILLE VOR,116.60\",\tLat: 50.135,\tLong: 1.8556\t},\n{Name: \"ABBEYS\",\tType: 'AFLD,\tComment: \"Abbeyshrule,122.60\",\tLat: 53.5917,\tLong: -7.645\t}\n];",
+   "chars": 372
+  },
+  {
+   "file": "mpswin.zip/TEMPLATE/NAMEMAP.txt",
+   "kind": "text",
+   "text": "Resources\tRESOURCS\nAbout.t\tABOUT.lyt\nMap\tMAP.ntk\nMap_Main.t\tMAP_MAIN.lyt",
+   "chars": 72
+  },
+  {
+   "file": "mpswin.zip/TEMPLATE/PROJECT.txt",
+   "kind": "text",
+   "text": "//////////////////////////////////////////////////////////////////////\n// Map Template for Map Preparation Package version 1.5             //\n//                                                                  //\n// Copyright  ©1995-97                                              //\n// Gerd Staudenmaier, Software Development & Marketing              //\n// Friedrichshafener Str. 24 b                                      //\n// D-88090 Immenstaad, Germany                                      //\n// e-mail: gerds@micronet.de                                        //\n// all rights reserved !                                            //\n//                                                                  //\n// IMPORTANT !!!                                                    //\n// You may freely use this map template for use with \"GPS Map\" and  //\n// \"GPS Map Lite\" only. All other applications need the written     //\n// permission of the author!                                        //\n//////////////////////////////////////////////////////////////////////\n\nCONSTANT C_SCREEN_RES := 85; // MP1xx screen resolution in dots per inch\n\n\nDEFCONST ('SetOffset, FUNC (BoundsFrame, dX, dY)\n BEGIN\n  BoundsFrame.left   := BoundsFrame.left + dX;\n  BoundsFrame.top    := BoundsFrame.top + dY;\n  BoundsFrame.right  := BoundsFrame.right + dX;\n  BoundsFrame.bottom := BoundsFrame.bottom + dY\n END);\n\n\nDEFCONST ('calcBounds, FUNC (TilesArray)\n BEGIN\n  LOCAL Bounds := {left: 0, top: 0, right: 0, bottom: 0};\n  FOR I := 0 TO Length (TilesArray) - 1 DO BEGIN\n   IF (TilesArray[I].bounds.left < Bounds.left)\n      THEN Bounds.left := TilesArray[I].bounds.left;\n   IF (TilesArray[I].bounds.top < Bounds.top)\n      THEN Bounds.top := TilesArray[I].bounds.top;\n   IF (TilesArray[I].bounds.right > Bounds.right)\n      THEN Bounds.right := TilesArray[I].bounds.right;\n   IF (TilesArray[I].bounds.bottom > Bounds.bottom)\n      THEN Bounds.bottom := TilesArray[I].bounds.bottom\n  END;\n  RETURN Bounds\n END);\n\n\n// end of project file",
+   "chars": 2015
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE1/NAMEMAP.txt",
+   "kind": "text",
+   "text": "Resources\tRESOURCS\nAbout.t\tABOUT.lyt\nMap\tMAP.ntk\nMap_Main.t\tMAP_MAIN.lyt",
+   "chars": 72
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE1/PROJECT.txt",
+   "kind": "text",
+   "text": "//////////////////////////////////////////////////////////////////////\n// Map Template for Map Preparation Package version 1.5             //\n//                                                                  //\n// Copyright  ©1995-97                                              //\n// Gerd Staudenmaier, Software Development & Marketing              //\n// Friedrichshafener Str. 24 b                                      //\n// D-88090 Immenstaad, Germany                                      //\n// e-mail: gerds@micronet.de                                        //\n// all rights reserved !                                            //\n//                                                                  //\n// IMPORTANT !!!                                                    //\n// You may freely use this map template for use with \"GPS Map\" and  //\n// \"GPS Map Lite\" only. All other applications need the written     //\n// permission of the author!                                        //\n//////////////////////////////////////////////////////////////////////\n\nCONSTANT C_SCREEN_RES := 85; // MP1xx screen resolution in dots per inch\n\n\nDEFCONST ('SetOffset, FUNC (BoundsFrame, dX, dY)\n BEGIN\n  BoundsFrame.left   := BoundsFrame.left + dX;\n  BoundsFrame.top    := BoundsFrame.top + dY;\n  BoundsFrame.right  := BoundsFrame.right + dX;\n  BoundsFrame.bottom := BoundsFrame.bottom + dY\n END);\n\n\nDEFCONST ('calcBounds, FUNC (TilesArray)\n BEGIN\n  LOCAL Bounds := {left: 0, top: 0, right: 0, bottom: 0};\n  FOR I := 0 TO Length (TilesArray) - 1 DO BEGIN\n   IF (TilesArray[I].bounds.left < Bounds.left)\n      THEN Bounds.left := TilesArray[I].bounds.left;\n   IF (TilesArray[I].bounds.top < Bounds.top)\n      THEN Bounds.top := TilesArray[I].bounds.top;\n   IF (TilesArray[I].bounds.right > Bounds.right)\n      THEN Bounds.right := TilesArray[I].bounds.right;\n   IF (TilesArray[I].bounds.bottom > Bounds.bottom)\n      THEN Bounds.bottom := TilesArray[I].bounds.bottom\n  END;\n  RETURN Bounds\n END);\n\n\n// end of project file",
+   "chars": 2015
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE2/NAMEMAP.txt",
+   "kind": "text",
+   "text": "Resources\tRESOURCS\nAbout.t\tABOUT.lyt\nMap\tMAP.ntk\nMap_Main.t\tMAP_MAIN.lyt\nREAD.ME\tREADME.txt",
+   "chars": 91
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE2/PROJECT.txt",
+   "kind": "text",
+   "text": "//////////////////////////////////////////////////////////////////////\n// Map Template for Map Preparation Package version 1.5             //\n//                                                                  //\n// Copyright  ©1995-97                                              //\n// Gerd Staudenmaier, Software Development & Marketing              //\n// Friedrichshafener Str. 24 b                                      //\n// D-88090 Immenstaad, Germany                                      //\n// e-mail: gerds@micronet.de                                        //\n// all rights reserved !                                            //\n//                                                                  //\n// IMPORTANT !!!                                                    //\n// You may freely use this map template for use with \"GPS Map\" and  //\n// \"GPS Map Lite\" only. All other applications need the written     //\n// permission of the author!                                        //\n//////////////////////////////////////////////////////////////////////\n\nCONSTANT C_SCREEN_RES := 85; // MP1xx screen resolution in dots per inch\n\n\nDEFCONST ('SetOffset, FUNC (BoundsFrame, dX, dY)\n BEGIN\n  BoundsFrame.left   := BoundsFrame.left + dX;\n  BoundsFrame.top    := BoundsFrame.top + dY;\n  BoundsFrame.right  := BoundsFrame.right + dX;\n  BoundsFrame.bottom := BoundsFrame.bottom + dY\n END);\n\n\nDEFCONST ('calcBounds, FUNC (TilesArray)\n BEGIN\n  LOCAL Bounds := {left: 0, top: 0, right: 0, bottom: 0};\n  FOR I := 0 TO Length (TilesArray) - 1 DO BEGIN\n   IF (TilesArray[I].bounds.left < Bounds.left)\n      THEN Bounds.left := TilesArray[I].bounds.left;\n   IF (TilesArray[I].bounds.top < Bounds.top)\n      THEN Bounds.top := TilesArray[I].bounds.top;\n   IF (TilesArray[I].bounds.right > Bounds.right)\n      THEN Bounds.right := TilesArray[I].bounds.right;\n   IF (TilesArray[I].bounds.bottom > Bounds.bottom)\n      THEN Bounds.bottom := TilesArray[I].bounds.bottom\n  END;\n  RETURN Bounds\n END);\n\n\n// end of project file",
+   "chars": 2015
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE3/NAMEMAP.txt",
+   "kind": "text",
+   "text": "Resources\tRESOURCS\nAbout.t\tABOUT.lyt\nMap\tMAP.ntk\nMap_Main.t\tMAP_MAIN.lyt\nREAD.ME\tREADME.txt",
+   "chars": 91
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE3/PROJECT.txt",
+   "kind": "text",
+   "text": "//////////////////////////////////////////////////////////////////////\n// Map Template for Map Preparation Package version 1.5             //\n//                                                                  //\n// Copyright  ©1995-97                                              //\n// Gerd Staudenmaier, Software Development & Marketing              //\n// Friedrichshafener Str. 24 b                                      //\n// D-88090 Immenstaad, Germany                                      //\n// e-mail: gerds@micronet.de                                        //\n// all rights reserved !                                            //\n//                                                                  //\n// IMPORTANT !!!                                                    //\n// You may freely use this map template for use with \"GPS Map\" and  //\n// \"GPS Map Lite\" only. All other applications need the written     //\n// permission of the author!                                        //\n//////////////////////////////////////////////////////////////////////\n\nCONSTANT C_SCREEN_RES := 85; // MP1xx screen resolution in dots per inch\n\n\nDEFCONST ('SetOffset, FUNC (BoundsFrame, dX, dY)\n BEGIN\n  BoundsFrame.left   := BoundsFrame.left + dX;\n  BoundsFrame.top    := BoundsFrame.top + dY;\n  BoundsFrame.right  := BoundsFrame.right + dX;\n  BoundsFrame.bottom := BoundsFrame.bottom + dY\n END);\n\n\nDEFCONST ('calcBounds, FUNC (TilesArray)\n BEGIN\n  LOCAL Bounds := {left: 0, top: 0, right: 0, bottom: 0};\n  FOR I := 0 TO Length (TilesArray) - 1 DO BEGIN\n   IF (TilesArray[I].bounds.left < Bounds.left)\n      THEN Bounds.left := TilesArray[I].bounds.left;\n   IF (TilesArray[I].bounds.top < Bounds.top)\n      THEN Bounds.top := TilesArray[I].bounds.top;\n   IF (TilesArray[I].bounds.right > Bounds.right)\n      THEN Bounds.right := TilesArray[I].bounds.right;\n   IF (TilesArray[I].bounds.bottom > Bounds.bottom)\n      THEN Bounds.bottom := TilesArray[I].bounds.bottom\n  END;\n  RETURN Bounds\n END);\n\n\n// end of project file",
+   "chars": 2015
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE3/READ.ME",
+   "kind": "text",
+   "text": "This Map Container demonstrates both how to build an empty map\ncovering whole US with a scale of 1:500 000.\n--------------------------------------------------------------\n\nHow did I get the parameters?\n\nFirst I have defined the geographic borders for the map, I have\nused a south border of 25 degrees north, a north border of\n55 degrees north, a west border of 125 degrees west and an\neast border of 65 degrees west.\n\nNext I have translated the degree deltas into pixels.\n\nLatitude degrees have a constant distance of 111 kilometers,\ntherefore the height of the map is 11 100 000 centimeters *\n(50 - 25) degrees = 277 500 000 centimeters. We have a scale of\n1:500 000, therefore the height is reduced to 555 centimeters.\nAs stated within the manual  one centimeter is 28.346 pixels,\ntherefore our map has a height of 15732 pixels.\n\nLongitude degrees have no constant distance. At the equator they\nalso have a distance of 111 kilometers, but longitude lines meet at\nthe poles. To get the approximate distance at a given latitude\nyou must multiply 111 000 kilometers by COS (latitude).\nBased on a latitude of 37.5 degrees, which is the middle between\n25 and 50 degrees, the width of the map is 11 100 000 centimeters *\n(125 - 65) degrees * COS ((25 + 50) / 2) = 528 373 325 centimeters.\nWe have a scale of 1:500 000, therefore the width is reduced to\n1057 centimeters.\nAs stated within the manual  one centimeter is 28.346 pixels,\ntherefore our map has a width of 29962 pixels.\n\nRemember: These Longitude values must be entered as negative\nbecause they are located at the west hemisphere!\n\nLogitude Latitude    X       Y\n================================\n -125.0     25.0      0   15732\n  -55.0     25.0  29962   15732\n -125.0     50.0      0       0\n\n\n\"RectMap\" output:\n=================\n                      C_X         : [ 5.3503571429E+04,  4.2802857143E+02, -0.0000000000E+00],\n                      C_Y         : [ 3.1464000000E+04, -6.2928000000E+02,  0.0000000000E+00],\n                      C_Long      : [-1.2500000000E+02,  2.3362926373E-03,  0.0000000000E+00],\n                      C_Lat       : [ 5.0000000000E+01, -1.5891177218E-03,  0.0000000000E+00],\n                      A           : -0.0,",
+   "chars": 2207
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/WORLDMAP/PROJECT.txt",
+   "kind": "text",
+   "text": "//////////////////////////////////////////////////////////////////////\n// Map Template for Map Preparation Package version 1.5             //\n//                                                                  //\n// Copyright  ©1995-97                                              //\n// Gerd Staudenmaier, Software Development & Marketing              //\n// Friedrichshafener Str. 24 b                                      //\n// D-88090 Immenstaad, Germany                                      //\n// e-mail: gerds@micronet.de                                        //\n// all rights reserved !                                            //\n//                                                                  //\n// IMPORTANT !!!                                                    //\n// You may freely use this map template for use with \"GPS Map\" and  //\n// \"GPS Map Lite\" only. All other applications need the written     //\n// permission of the author!                                        //\n//////////////////////////////////////////////////////////////////////\n\nCONSTANT C_SCREEN_RES := 85; // MP1xx screen resolution in dots per inch\n\n\nDEFCONST ('SetOffset, FUNC (BoundsFrame, dX, dY)\n BEGIN\n  BoundsFrame.left   := BoundsFrame.left + dX;\n  BoundsFrame.top    := BoundsFrame.top + dY;\n  BoundsFrame.right  := BoundsFrame.right + dX;\n  BoundsFrame.bottom := BoundsFrame.bottom + dY\n END);\n\n\nDEFCONST ('calcBounds, FUNC (TilesArray)\n BEGIN\n  LOCAL Bounds := {left: 0, top: 0, right: 0, bottom: 0};\n  FOR I := 0 TO Length (TilesArray) - 1 DO BEGIN\n   IF (TilesArray[I].bounds.left < Bounds.left)\n      THEN Bounds.left := TilesArray[I].bounds.left;\n   IF (TilesArray[I].bounds.top < Bounds.top)\n      THEN Bounds.top := TilesArray[I].bounds.top;\n   IF (TilesArray[I].bounds.right > Bounds.right)\n      THEN Bounds.right := TilesArray[I].bounds.right;\n   IF (TilesArray[I].bounds.bottom > Bounds.bottom)\n      THEN Bounds.bottom := TilesArray[I].bounds.bottom\n  END;\n  RETURN Bounds\n END);\n\n\n// end of project file",
+   "chars": 2015
+  },
+  {
+   "file": "mpswin.zip/MapPrep.pdf",
+   "kind": "pdf",
+   "text": "",
+   "download": "unpacked/f7edecde1669/MapPrep.pdf",
+   "chars": 50449,
+   "preview": "How to create\nMap Container Packages\nfor use with GPS Map\nVersion 1.5\n\n\nMap Preparation Package User’s Manual\n\nPage: 1\n\nCopyright ©1995-97 Gerd Staudenmaier\nFriedrichshafener Strasse 24 B\nD-88090 Immenstaad, Germany\nAll rights reserved.\n\nThis manual and the described software products GPS Map, GPS Map Lite, GPS Map\nTools, GPS Sim, RectMap, QuadrantMap and ConeMap contain copyrighted\nmaterial, trade secrets and other proprietary material.\nReproduction, adaptation, or translation of this document and the associated software\nas complete or extracts are prohibited without prior written permission "
+  }
+ ],
+ "images": [
+  {
+   "file": "mpswin.zip/TEMPLATE/MAPICON!.bmp",
+   "src": "media/bfeea600d7f1/MAPICON_.png"
+  },
+  {
+   "file": "mpswin.zip/TEMPLATE/ABOUT.bmp",
+   "src": "media/39a4242096bc/ABOUT.png"
+  },
+  {
+   "file": "mpswin.zip/TEMPLATE/MAPICON.bmp",
+   "src": "media/2767094f747f/MAPICON.png"
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE2/MAPICON!.bmp",
+   "src": "media/bfeea600d7f1/MAPICON_.png"
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE2/ABOUT.bmp",
+   "src": "media/39a4242096bc/ABOUT.png"
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE2/NO47_06.bmp",
+   "src": "media/4d00d51fae65/NO47_06.png"
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE2/MAPICON.bmp",
+   "src": "media/2767094f747f/MAPICON.png"
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE2/EDNY_0.bmp",
+   "src": "media/2a443213462c/EDNY_0.png"
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE2/EDNY_1.bmp",
+   "src": "media/2cbb75137ffa/EDNY_1.png"
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE2/EDNY_3.bmp",
+   "src": "media/ae8dec7cfc99/EDNY_3.png"
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE2/EDNY_2.bmp",
+   "src": "media/db0806f19670/EDNY_2.png"
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE3/MAPICON!.bmp",
+   "src": "media/bfeea600d7f1/MAPICON_.png"
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE3/ABOUT.bmp",
+   "src": "media/39a4242096bc/ABOUT.png"
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE3/MAPICON.bmp",
+   "src": "media/2767094f747f/MAPICON.png"
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE1/MAPICON!.bmp",
+   "src": "media/bfeea600d7f1/MAPICON_.png"
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE1/Stuttgrt.bmp",
+   "src": "media/d9434953ddf4/Stuttgrt.png"
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE1/ABOUT.bmp",
+   "src": "media/39a4242096bc/ABOUT.png"
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE1/MAPICON.bmp",
+   "src": "media/2767094f747f/MAPICON.png"
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE1/EDNY.bmp",
+   "src": "media/47264a358942/EDNY.png"
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/WORLDMAP/MAPICON!.BMP",
+   "src": "media/bfeea600d7f1/MAPICON_.png"
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/WORLDMAP/ABOUT.bmp",
+   "src": "media/39a4242096bc/ABOUT.png"
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/WORLDMAP/World.bmp",
+   "src": "media/378532e33dbb/World.png"
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/WORLDMAP/MAPICON.bmp",
+   "src": "media/2767094f747f/MAPICON.png"
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/WORLDMAP/Worldbw.bmp",
+   "src": "media/21b82e262345/Worldbw.png"
+  },
+  {
+   "file": "mpswin.zip/GPSSIM20/GRAYCNM.BMP",
+   "src": "media/e4b77ac80615/GRAYCNM.png"
+  },
+  {
+   "file": "mpswin.zip/GPSSIM20/BWICNH.BMP",
+   "src": "media/3f9ce8f38650/BWICNH.png"
+  },
+  {
+   "file": "mpswin.zip/GPSSIM20/GRAYCNH.BMP",
+   "src": "media/21aba8bf2b5c/GRAYCNH.png"
+  },
+  {
+   "file": "mpswin.zip/GPSSIM20/GRAYCHM.BMP",
+   "src": "media/69f83875b1b9/GRAYCHM.png"
+  },
+  {
+   "file": "mpswin.zip/GPSSIM20/BWICN.BMP",
+   "src": "media/e9a92e93f2e6/BWICN.png"
+  },
+  {
+   "file": "mpswin.zip/GPSSIM20/GRAYICN.BMP",
+   "src": "media/ac9dfb9f74f7/GRAYICN.png"
+  }
+ ],
+ "files": [
+  {
+   "file": "mpswin.zip",
+   "size": 791783,
+   "role": "archive",
+   "download": "added/applications/GPSSim/mpswin.zip",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/CONEMAP.exe",
+   "size": 62464,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/ED50.exe",
+   "size": 50688,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/TILER.EXE",
+   "size": 41984,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/QUADMAP.EXE",
+   "size": 62464,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/TILER.TXT",
+   "size": 5765,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/RECTMAP2.EXE",
+   "size": 56320,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/Lesen.txt",
+   "size": 1055,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/RECTMAP1.EXE",
+   "size": 57344,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/ReadMe.txt",
+   "size": 949,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/DISTANCE.EXE",
+   "size": 57344,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/MapPrep.pdf",
+   "size": 157857,
+   "download": "unpacked/f7edecde1669/MapPrep.pdf",
+   "role": "document",
+   "kind": "pdf",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/TEMPLATE/NAMEMAP.txt",
+   "size": 77,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/TEMPLATE/about.lyt",
+   "size": 1654,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/TEMPLATE/MAPICON!.bmp",
+   "size": 170,
+   "role": "image",
+   "src": "media/bfeea600d7f1/MAPICON_.png",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/TEMPLATE/ABOUT.bmp",
+   "size": 5662,
+   "role": "image",
+   "src": "media/39a4242096bc/ABOUT.png",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/TEMPLATE/map_main.lyt",
+   "size": 17437,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/TEMPLATE/MAPICON.bmp",
+   "size": 170,
+   "role": "image",
+   "src": "media/2767094f747f/MAPICON.png",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/TEMPLATE/map.ntk",
+   "size": 6493,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/TEMPLATE/PROJECT.txt",
+   "size": 2064,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE2/NAMEMAP.txt",
+   "size": 97,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE2/about.lyt",
+   "size": 1719,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE2/MAPICON!.bmp",
+   "size": 170,
+   "role": "image",
+   "src": "media/bfeea600d7f1/MAPICON_.png",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE2/ABOUT.bmp",
+   "size": 5662,
+   "role": "image",
+   "src": "media/39a4242096bc/ABOUT.png",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE2/NO47_06.bmp",
+   "size": 161080,
+   "role": "image",
+   "src": "media/4d00d51fae65/NO47_06.png",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE2/map_main.lyt",
+   "size": 23218,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE2/MAPICON.bmp",
+   "size": 170,
+   "role": "image",
+   "src": "media/2767094f747f/MAPICON.png",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE2/map.ntk",
+   "size": 3062,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE2/README.txt",
+   "size": 3435,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE2/PROJECT.txt",
+   "size": 2064,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE2/MAP.PKG",
+   "size": 185020,
+   "role": "package",
+   "download": "unpacked/1134e7e894a3/MAP.PKG",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE2/EDNY_0.bmp",
+   "size": 21624,
+   "role": "image",
+   "src": "media/2a443213462c/EDNY_0.png",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE2/EDNY_1.bmp",
+   "size": 21624,
+   "role": "image",
+   "src": "media/2cbb75137ffa/EDNY_1.png",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE2/EDNY_3.bmp",
+   "size": 21580,
+   "role": "image",
+   "src": "media/ae8dec7cfc99/EDNY_3.png",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE2/EDNY_2.bmp",
+   "size": 21580,
+   "role": "image",
+   "src": "media/db0806f19670/EDNY_2.png",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE3/READ.ME",
+   "size": 2260,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE3/NAMEMAP.txt",
+   "size": 97,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE3/about.lyt",
+   "size": 1719,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE3/MAPICON!.bmp",
+   "size": 170,
+   "role": "image",
+   "src": "media/bfeea600d7f1/MAPICON_.png",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE3/ABOUT.bmp",
+   "size": 5662,
+   "role": "image",
+   "src": "media/39a4242096bc/ABOUT.png",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE3/map_main.lyt",
+   "size": 16758,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE3/MAPICON.bmp",
+   "size": 170,
+   "role": "image",
+   "src": "media/2767094f747f/MAPICON.png",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE3/map.ntk",
+   "size": 4705,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE3/README.txt",
+   "size": 3435,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE3/PROJECT.txt",
+   "size": 2064,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE3/MAP.PKG",
+   "size": 16588,
+   "role": "package",
+   "download": "unpacked/4c12953af9c3/MAP.PKG",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE1/NAMEMAP.txt",
+   "size": 77,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE1/about.lyt",
+   "size": 1546,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE1/MAPICON!.bmp",
+   "size": 170,
+   "role": "image",
+   "src": "media/bfeea600d7f1/MAPICON_.png",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE1/Stuttgrt.bmp",
+   "size": 18064,
+   "role": "image",
+   "src": "media/d9434953ddf4/Stuttgrt.png",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE1/ABOUT.bmp",
+   "size": 5662,
+   "role": "image",
+   "src": "media/39a4242096bc/ABOUT.png",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE1/map_main.lyt",
+   "size": 22768,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE1/MAPICON.bmp",
+   "size": 170,
+   "role": "image",
+   "src": "media/2767094f747f/MAPICON.png",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE1/map.ntk",
+   "size": 4598,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE1/README.txt",
+   "size": 3367,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE1/PROJECT.txt",
+   "size": 2064,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE1/MAP.PKG",
+   "size": 122140,
+   "role": "package",
+   "download": "unpacked/990ef2143df4/MAP.PKG",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/SAMPLE1/EDNY.bmp",
+   "size": 86216,
+   "role": "image",
+   "src": "media/47264a358942/EDNY.png",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/WORLDMAP/ABOUT.lyt",
+   "size": 2748,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/WORLDMAP/MAPICON!.BMP",
+   "size": 170,
+   "role": "image",
+   "src": "media/bfeea600d7f1/MAPICON_.png",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/WORLDMAP/ABOUT.bmp",
+   "size": 5662,
+   "role": "image",
+   "src": "media/39a4242096bc/ABOUT.png",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/WORLDMAP/MAP_MAIN.lyt",
+   "size": 12932,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/WORLDMAP/World.bmp",
+   "size": 65160,
+   "role": "image",
+   "src": "media/378532e33dbb/World.png",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/WORLDMAP/MAPICON.bmp",
+   "size": 170,
+   "role": "image",
+   "src": "media/2767094f747f/MAPICON.png",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/WORLDMAP/MAP.ntk",
+   "size": 4839,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/WORLDMAP/PROJECT.txt",
+   "size": 2064,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/WORLDMAP/Worldbw.bmp",
+   "size": 8608,
+   "role": "image",
+   "src": "media/21b82e262345/Worldbw.png",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/SAMPLES/WORLDMAP/MAP.pkg",
+   "size": 55048,
+   "role": "package",
+   "download": "unpacked/c58f76466830/MAP.pkg",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/NPLOADER/NAMEMAP.txt",
+   "size": 58,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/NPLOADER/SAMPLEWP.txt",
+   "size": 379,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/NPLOADER/np_load.ntk",
+   "size": 1220,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/NPLOADER/MAIN.lyt",
+   "size": 13759,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/NPLOADER/README.txt",
+   "size": 693,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/NPLOADER/PROJECT.txt",
+   "size": 879,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/NPLOADER/NP_LOAD.pkg",
+   "size": 12232,
+   "role": "package",
+   "download": "unpacked/4b1e557b2297/NP_LOAD.pkg",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/GPSSIM20/GRAYCNM.BMP",
+   "size": 278,
+   "role": "image",
+   "src": "media/e4b77ac80615/GRAYCNM.png",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/GPSSIM20/BWICNH.BMP",
+   "size": 278,
+   "role": "image",
+   "src": "media/3f9ce8f38650/BWICNH.png",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/GPSSIM20/GRAYCNH.BMP",
+   "size": 278,
+   "role": "image",
+   "src": "media/21aba8bf2b5c/GRAYCNH.png",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/GPSSIM20/GRAYCHM.BMP",
+   "size": 278,
+   "role": "image",
+   "src": "media/69f83875b1b9/GRAYCHM.png",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/GPSSIM20/BWICN.BMP",
+   "size": 278,
+   "role": "image",
+   "src": "media/e9a92e93f2e6/BWICN.png",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/GPSSIM20/MAIN.LYT",
+   "size": 10984,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/GPSSIM20/GPS_SIM.NTK",
+   "size": 4314,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/GPSSIM20/PROJECT.TXT",
+   "size": 516,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/GPSSIM20/GPS_SIM.pkg",
+   "size": 14216,
+   "role": "package",
+   "download": "unpacked/4429c953967f/GPS_SIM.pkg",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/GPSSIM20/GRAYICN.BMP",
+   "size": 278,
+   "role": "image",
+   "src": "media/ac9dfb9f74f7/GRAYICN.png",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/GPSSIM17/NAMEMAP.txt",
+   "size": 38,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/GPSSIM17/MAIN.lyt",
+   "size": 11182,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/GPSSIM17/GPS_SIM.NTK",
+   "size": 13408,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/GPSSIM17/PROJECT.TXT",
+   "size": 648,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "mpswin.zip/GPSSIM17/GPS_SIM.PKG",
+   "size": 11272,
+   "role": "package",
+   "download": "unpacked/8975629f163d/GPS_SIM.PKG",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

@@ -1,0 +1,438 @@
+{
+ "id": "applications-bonsai1-2",
+ "docs": [
+  {
+   "file": "bonsai.sit/Bonsai1.2/readme.html",
+   "kind": "html",
+   "text": "Bonsai v1.2______Syu Tsuzuki\n\nÅ°ÇÕÇ∂ÇﬂÇ…\nBonsaiÇÕé˜ñÿã»ê¸Ç™ïœå`ÇµÇƒÇ¢Ç≠Ç≥Ç‹Çí≠ÇﬂÇƒäyÇµÇﬁÉAÉvÉåÉbÉgÇ≈Ç∑ÅB\nÅ@\nÅ°ëŒâûã@éÌ\nOS2.0à»ç~Ç≈ìÆçÏÇµÇ‹Ç∑ÅBïsãÔçáìôÇ™Ç†ÇËÇ‹ÇµÇΩÇÁÅAÉÅÅ[ÉãÇ≈ímÇÁÇπÇƒÇ≠ÇæÇ≥Ç¢ÅBÇ≈Ç´ÇÈîÕàÕÇ≈ëŒâûÇµÇ‹Ç∑ÅB\nìÆçÏämîFçœã@éÌ\nMP2000 upgrade / eMate\nÅ@\nÅ°1.2Ç≈ÇÃïœçXì_\nÅEÉEÉBÉìÉhÉEÇÉtÉãÉTÉCÉYÇ…ïœçXÅB\nÅEÉXÉgÉçÅ[ÉNÉ{É^ÉìÇÃí«â¡ÅB\nÅEBonsaiÇÃê¨í∑ÇÃÉãÅ[É`ÉìÇëÂïùÇ…ïœçXÅB\nÅEéıñΩÇÃê›íËÇîpé~ÅB\nÅEäeéÌÉoÉOÉtÉBÉbÉNÉXÅB\nÅ@\nÅ°ëÄçÏï˚ñ@\n\nBonsaiÇãNìÆÇ∑ÇÈÇ∆Ç‹Ç∏êVÇµÇ¢Bonsai NameÇê›íËÇµÇ‹Ç∑ÅBà§íÖÇÃÇÌÇ≠ñºëOÇÇ¬ÇØÇƒÇ‚Ç¡ÇƒÇ≠ÇæÇ≥Ç¢ÅBñºëOÇì¸óÕÇµÇƒÅuStartÅvÇ‹ÇΩÇÕÅuÇÕÇ∂ÇﬂÇÈÅvÇÉ^ÉbÉvÇµÇƒÇ≠ÇæÇ≥Ç¢ÅB\n\nÉ{É^ÉìÇÉ^ÉbÉvÇµÇƒÅuPreferenceÅvÇ‹ÇΩÇÕÅuä¬ã´ê›íËÅvÇëIëÇ∑ÇÈÇ∆ÅABonsaiÇÃäeê›íËÇçsÇ§Ç±Ç∆Ç™Ç≈Ç´Ç‹Ç∑ÅBåæåÍê›íËÇÕâpåÍÇ©ì˙ñ{åÍÅiÉfÉtÉHÉãÉgÇÕâpåÍÇ…Ç»Ç¡ÇƒÇ¢Ç‹Ç∑ÅjÇëIëÇ≈Ç´Ç‹Ç∑ÅBÇ‹Çüï\\é¶ÇÃè„Ç≈ÇÃÇ±Ç∆ÇæÇØÇ»ÇÃÇ≈Ç∑Ç™.....ÅBìñëRÇ≈Ç∑Ç™ì˙ñ{åÍï\\é¶Ç…Ç∑ÇÈèÍçáÇ…ÇÕì˙ñ{åÍÉtÉHÉìÉgÇ™ïKóvÇ≈Ç∑ÅBÇ†Ç∆ÅABonsaiÇÃê¸ÇÃëæÇ≥Ç∆ÅAêiçsë¨ìxÇÃê›íËÇçsÇ§Ç±Ç∆Ç™Ç≈Ç´Ç‹Ç∑ÅB\nBonsaiÇÕÇŸÇ¡Ç∆Ç≠Ç∆Ç«ÇÒÇ«ÇÒê¨í∑ÇµÇƒÇ¢Ç´Ç‹Ç∑Ç™ÅAÇªÇÃä‘Ç…ÉÜÅ[ÉUÅ[Ç™Ç≈Ç´ÇÈÇ±Ç∆ÇÕÅAÇ‹Çüå©ÇƒÇÈÇæÇØÇ≈Ç∑ÅBóBàÍÇÃÇ≈Ç´ÇÈÇ±Ç∆Ç≈ÇÕâÊñ ç∂â∫Ç…Ç†ÇÈÉXÉgÉçÅ[ÉNÉ{É^ÉìÇégÇ§Ç±Ç∆ÇÆÇÁÇ¢Ç≈Ç∑ÅB\nÇ±ÇÍÇÕà⁄ìÆÉÇÅ[ÉhÇ≈Ç∑ÅB\nÇ±ÇÃÉÇÅ[ÉhÇ≈âÊñ ÇÉXÉgÉçÅ[ÉNÅiÉhÉâÉbÉOÅjÇµÇƒê¸ÇÇ–Ç≠Ç∆ÅAÇªÇÃï˚å¸Åïãóó£Ç…BonsaiÇà⁄ìÆÇ≥ÇπÇÈÇ±Ç∆Ç™Ç≈Ç´Ç‹Ç∑ÅBBonsaiÇÃè„â∫ç∂âEÇ…ó]óTÇ™Ç†ÇÈÇŸÇ§Ç™ÅAÇÊÇ≠àÁÇøÇ‹Ç∑ÅB\nÇ±ÇÍÇÕïœå`ÉÇÅ[ÉhÇ≈Ç∑ÅB\nÇ±ÇÃÉÇÅ[ÉhÇ≈âÊñ ÇÉXÉgÉçÅ[ÉNÇ∑ÇÈÇ∆ÅABonsaiÇÃå`èÛÇÇÃÇŒÇµÇΩÇËÇøÇ¿ÇﬂÇΩÇËÇ∑ÇÈÇ±Ç∆Ç™Ç≈Ç´Ç‹Ç∑ÅBâEâ∫ï˚å¸Ç…ÉXÉgÉçÅ[ÉNÇ∑ÇÈÇ∆ÇÃÇ—ÅAç∂è„ï˚å¸Ç…ÉXÉgÉçÅ[ÉNÇ∑ÇÈÇ∆ÇøÇ¿Ç›Ç‹Ç∑ÅBÇΩÇæÇµÅAÇ±ÇÍÇÕÇªÇÃBonsaiÇÃê¨í∑ãÔçáÇ…ÇÊÇ¡ÇƒÇ©Ç»ÇËå¯â Ç™ïœÇÌÇ¡ÇƒÇ´Ç‹Ç∑ÅBècÇ…ÇµÇ©ÇÃÇ—Ç»Ç≠Ç»Ç¡ÇΩÇËÅAÇ†ÇÈàÍíËÇÃÇ∆Ç±ÇÎÇ©ÇÁëSëRÇøÇ¿Ç‹Ç»Ç≠Ç»Ç¡ÇΩÇËÅAÇ‡Ç§ÅAÇÃÇ—ÇøÇ¿Ç›Ç∆ÇÕÇ¢Ç¶Ç»Ç¢ÇÊÇ§Ç»ïœå`ÇÇµÇΩÇËÅAÇ∆Ç‹ÇüÇ∆Ç…Ç©Ç≠ïœå`Ç∑ÇÈÇÃÇ≈Ç∑ÅB\nÇ±ÇÍÇÕê¨í∑ÉÇÅ[ÉhÇ≈Ç∑ÅB\nÇ±ÇÃÉÇÅ[ÉhÇ≈âÊñ âEâ∫ï˚å¸Ç…ÉXÉgÉçÅ[ÉNÇ∑ÇÈÇ∆ÅABonsaiÇ™àÍíiäKê¨í∑ÇµÇ‹Ç∑ÅBç∂è„ï˚å¸Ç…ÉXÉgÉçÅ[ÉNÇ∑ÇÈÇ∆ÅAàÍíiäKÉ}ÉCÉiÉXê¨í∑ÇµÇ‹Ç∑ÅBBonsai1.2Ç≈ÇÕÅuÇ«ÇÍÇæÇØëÂÇ´Ç≠Ç»ÇÈÇ©ÅvÇ∆Ç¢Ç§Ç±Ç∆ÇÊÇËÇ‡ÅuÇ«ÇÍÇæÇØÇ®Ç‡ÇµÇÎÇ¢å`Ç…àÁÇ¬Ç©ÅvÇ∆Ç¢Ç§Ç±Ç∆ÇèdéãÇ∑ÇÈÇΩÇﬂÇ…ÅAê¨í∑íiäKÇÉÜÅ[ÉUÅ[ÇÃéËÇ…Ç‰ÇæÇÀÇÈÇ±Ç∆Ç…ÇµÇ‹ÇµÇΩÅBëÂÇ´Ç≠ê¨í∑Ç≥ÇπÇÈÇ∆ìñëRèàóùë¨ìxÇ™óéÇøÅAÇªÇÃé©ëRê¨í∑ÇÃë¨ìxÇ‡íxÇ≠Ç»ÇËÇ‹Ç∑ÅBí≤éqÇ…ÇÃÇ¡ÇƒÇ«ÇÒÇ«ÇÒëÂÇ´Ç≠Ç∑ÇÈÇ∆ÅANewtonÇ™ëºÇÃèàóùÇéÛÇØÇ¬ÇØÇÁÇÍÇ»Ç¢ÇÆÇÁÇ¢Ç…èdÇ≠Ç»Ç¡ÇƒÇµÇ‹Ç¢Ç‹Ç∑ÅBÇ‹ÇüÇŸÇ«ÇŸÇ«Ç…ÅB\nÅ@\nÅ°Ç‡ÇµÇ‡\nBonsaiÇê¨í∑Ç≥ÇπâﬂÇ¨ÇƒÅABonsaiÇãNìÆÇ∑ÇÈÇ∆NewtonÇ™å≈Ç‹Ç¡ÇƒÇµÇ‹Ç§ÇÆÇÁÇ¢Ç‹Ç≈Ç…Ç»Ç¡ÇƒÇµÇ‹Ç¡ÇΩèÍçáÅiÇ‹ÇüëÂíÔÇÕÇªÇ§Ç»ÇÈëOÇ…É}ÉCÉiÉXê¨í∑Ç≥ÇπÇÈÇ≈ÇµÇÂÇ§Ç™.....ÅjÇ…ÇÕÅABonsaiÇçƒÉCÉìÉXÉgÅ[ÉãÇµÇƒÇ≠ÇæÇ≥Ç¢ÅBÇªÇ§Ç∑ÇÈÇ∆àÁÇƒÇƒÇ¢ÇΩBonsaiÉfÅ[É^Ç‡ÉNÉäÉAÇ≥ÇÍÇ‹Ç∑ÅB\nÅ@\nÅ°Ç®ÇÌÇËÇ…\nÉzÉìÉgÇÕÇ‡Ç§ÇøÇÂÇ¡Ç∆Ç¢ÇÎÇ¢ÇÎçlÇ¶ÇƒÇ¢ÇΩÅiBonsaiÉfÅ[É^ÇNotesÇ…ï€ë∂Ç∑ÇÈÇ»Ç«Ç»Ç«ÅjÇÃÇ≈Ç∑Ç™ÅAÇ‹ÇüÇªÇÍÇÁÇÕéüâÒÇÃÉAÉbÉvÉfÅ[ÉgÇ≈Ç¡ÇƒÇ±Ç∆Ç≈.....ÅB\nÇ»Ç®ÅAÇ±ÇÃÉ\\ÉtÉgÇÕÉtÉäÅ[ÉEÉFÉAÇ≈Ç∑ÅBîzïtÅAì]ç⁄ÅAÉrÅ[ÉÄÇ‡é©óRÇ≈Ç∑ÅB\n\n\nÅ@Email:syut@air.linkclub.or.jp",
+   "chars": 2684
+  },
+  {
+   "file": "bonsai.zip/bonsai1.2/readme.htm",
+   "kind": "html",
+   "text": "Bonsai v1.2______Syu Tsuzuki\n\n¡‚Í‚¶‚ß‚É\nBonsai‚ÍŽ÷–Ø‹Èü‚ª•ÏŒ`‚µ‚Ä‚¢‚­‚³‚Ü‚ð’­‚ß‚ÄŠy‚µ‚ÞƒAƒvƒŒƒbƒg‚Å‚·B\n@\n¡‘Î‰ž‹@Ží\nOS2.0ˆÈ~‚Å“®ì‚µ‚Ü‚·B•s‹ï‡“™‚ª‚ ‚è‚Ü‚µ‚½‚çAƒ[ƒ‹‚Å’m‚ç‚¹‚Ä‚­‚¾‚³‚¢B‚Å‚«‚é”ÍˆÍ‚Å‘Î‰ž‚µ‚Ü‚·B\n“®ìŠm”FÏ‹@Ží\nMP2000 upgrade / eMate\n@\n¡1.2‚Å‚Ì•ÏX“_\nEƒEƒBƒ“ƒhƒE‚ðƒtƒ‹ƒTƒCƒY‚É•ÏXB\nEƒXƒgƒ[ƒNƒ{ƒ^ƒ“‚Ì’Ç‰ÁB\nEBonsai‚Ì¬’·‚Ìƒ‹[ƒ`ƒ“‚ð‘å•‚É•ÏXB\nEŽõ–½‚ÌÝ’è‚ð”pŽ~B\nEŠeŽíƒoƒOƒtƒBƒbƒNƒXB\n@\n¡‘€ì•û–@\n\nBonsai‚ð‹N“®‚·‚é‚Æ‚Ü‚¸V‚µ‚¢Bonsai Name‚ðÝ’è‚µ‚Ü‚·Bˆ¤’…‚Ì‚í‚­–¼‘O‚ð‚Â‚¯‚Ä‚â‚Á‚Ä‚­‚¾‚³‚¢B–¼‘O‚ð“ü—Í‚µ‚ÄuStartv‚Ü‚½‚Íu‚Í‚¶‚ß‚év‚ðƒ^ƒbƒv‚µ‚Ä‚­‚¾‚³‚¢B\n\nƒ{ƒ^ƒ“‚ðƒ^ƒbƒv‚µ‚ÄuPreferencev‚Ü‚½‚ÍuŠÂ‹«Ý’èv‚ð‘I‘ð‚·‚é‚ÆABonsai‚ÌŠeÝ’è‚ðs‚¤‚±‚Æ‚ª‚Å‚«‚Ü‚·BŒ¾ŒêÝ’è‚Í‰pŒê‚©“ú–{ŒêiƒfƒtƒHƒ‹ƒg‚Í‰pŒê‚É‚È‚Á‚Ä‚¢‚Ü‚·j‚ð‘I‘ð‚Å‚«‚Ü‚·B‚Ü‚Ÿ•\\Ž¦‚Ìã‚Å‚Ì‚±‚Æ‚¾‚¯‚È‚Ì‚Å‚·‚ª.....B“–‘R‚Å‚·‚ª“ú–{Œê•\\Ž¦‚É‚·‚éê‡‚É‚Í“ú–{ŒêƒtƒHƒ“ƒg‚ª•K—v‚Å‚·B‚ ‚ÆABonsai‚Ìü‚Ì‘¾‚³‚ÆAis‘¬“x‚ÌÝ’è‚ðs‚¤‚±‚Æ‚ª‚Å‚«‚Ü‚·B\nBonsai‚Í‚Ù‚Á‚Æ‚­‚Æ‚Ç‚ñ‚Ç‚ñ¬’·‚µ‚Ä‚¢‚«‚Ü‚·‚ªA‚»‚ÌŠÔ‚Éƒ†[ƒU[‚ª‚Å‚«‚é‚±‚Æ‚ÍA‚Ü‚ŸŒ©‚Ä‚é‚¾‚¯‚Å‚·B—Bˆê‚Ì‚Å‚«‚é‚±‚Æ‚Å‚Í‰æ–Ê¶‰º‚É‚ ‚éƒXƒgƒ[ƒNƒ{ƒ^ƒ“‚ðŽg‚¤‚±‚Æ‚®‚ç‚¢‚Å‚·B\n‚±‚ê‚ÍˆÚ“®ƒ‚[ƒh‚Å‚·B\n‚±‚Ìƒ‚[ƒh‚Å‰æ–Ê‚ðƒXƒgƒ[ƒNiƒhƒ‰ƒbƒOj‚µ‚Äü‚ð‚Ð‚­‚ÆA‚»‚Ì•ûŒü•‹——£‚ÉBonsai‚ðˆÚ“®‚³‚¹‚é‚±‚Æ‚ª‚Å‚«‚Ü‚·BBonsai‚Ìã‰º¶‰E‚É—]—T‚ª‚ ‚é‚Ù‚¤‚ªA‚æ‚­ˆç‚¿‚Ü‚·B\n‚±‚ê‚Í•ÏŒ`ƒ‚[ƒh‚Å‚·B\n‚±‚Ìƒ‚[ƒh‚Å‰æ–Ê‚ðƒXƒgƒ[ƒN‚·‚é‚ÆABonsai‚ÌŒ`ó‚ð‚Ì‚Î‚µ‚½‚è‚¿‚À‚ß‚½‚è‚·‚é‚±‚Æ‚ª‚Å‚«‚Ü‚·B‰E‰º•ûŒü‚ÉƒXƒgƒ[ƒN‚·‚é‚Æ‚Ì‚ÑA¶ã•ûŒü‚ÉƒXƒgƒ[ƒN‚·‚é‚Æ‚¿‚À‚Ý‚Ü‚·B‚½‚¾‚µA‚±‚ê‚Í‚»‚ÌBonsai‚Ì¬’·‹ï‡‚É‚æ‚Á‚Ä‚©‚È‚èŒø‰Ê‚ª•Ï‚í‚Á‚Ä‚«‚Ü‚·Bc‚É‚µ‚©‚Ì‚Ñ‚È‚­‚È‚Á‚½‚èA‚ ‚éˆê’è‚Ì‚Æ‚±‚ë‚©‚ç‘S‘R‚¿‚À‚Ü‚È‚­‚È‚Á‚½‚èA‚à‚¤A‚Ì‚Ñ‚¿‚À‚Ý‚Æ‚Í‚¢‚¦‚È‚¢‚æ‚¤‚È•ÏŒ`‚ð‚µ‚½‚èA‚Æ‚Ü‚Ÿ‚Æ‚É‚©‚­•ÏŒ`‚·‚é‚Ì‚Å‚·B\n‚±‚ê‚Í¬’·ƒ‚[ƒh‚Å‚·B\n‚±‚Ìƒ‚[ƒh‚Å‰æ–Ê‰E‰º•ûŒü‚ÉƒXƒgƒ[ƒN‚·‚é‚ÆABonsai‚ªˆê’iŠK¬’·‚µ‚Ü‚·B¶ã•ûŒü‚ÉƒXƒgƒ[ƒN‚·‚é‚ÆAˆê’iŠKƒ}ƒCƒiƒX¬’·‚µ‚Ü‚·BBonsai1.2‚Å‚Íu‚Ç‚ê‚¾‚¯‘å‚«‚­‚È‚é‚©v‚Æ‚¢‚¤‚±‚Æ‚æ‚è‚àu‚Ç‚ê‚¾‚¯‚¨‚à‚µ‚ë‚¢Œ`‚Éˆç‚Â‚©v‚Æ‚¢‚¤‚±‚Æ‚ðdŽ‹‚·‚é‚½‚ß‚ÉA¬’·’iŠK‚ðƒ†[ƒU[‚ÌŽè‚É‚ä‚¾‚Ë‚é‚±‚Æ‚É‚µ‚Ü‚µ‚½B‘å‚«‚­¬’·‚³‚¹‚é‚Æ“–‘Rˆ—‘¬“x‚ª—Ž‚¿A‚»‚ÌŽ©‘R¬’·‚Ì‘¬“x‚à’x‚­‚È‚è‚Ü‚·B’²Žq‚É‚Ì‚Á‚Ä‚Ç‚ñ‚Ç‚ñ‘å‚«‚­‚·‚é‚ÆANewton‚ª‘¼‚Ìˆ—‚ðŽó‚¯‚Â‚¯‚ç‚ê‚È‚¢‚®‚ç‚¢‚Éd‚­‚È‚Á‚Ä‚µ‚Ü‚¢‚Ü‚·B‚Ü‚Ÿ‚Ù‚Ç‚Ù‚Ç‚ÉB\n@\n¡‚à‚µ‚à\nBonsai‚ð¬’·‚³‚¹‰ß‚¬‚ÄABonsai‚ð‹N“®‚·‚é‚ÆNewton‚ªŒÅ‚Ü‚Á‚Ä‚µ‚Ü‚¤‚®‚ç‚¢‚Ü‚Å‚É‚È‚Á‚Ä‚µ‚Ü‚Á‚½ê‡i‚Ü‚Ÿ‘å’ï‚Í‚»‚¤‚È‚é‘O‚Éƒ}ƒCƒiƒX¬’·‚³‚¹‚é‚Å‚µ‚å‚¤‚ª.....j‚É‚ÍABonsai‚ðÄƒCƒ“ƒXƒg[ƒ‹‚µ‚Ä‚­‚¾‚³‚¢B‚»‚¤‚·‚é‚Æˆç‚Ä‚Ä‚¢‚½Bonsaiƒf[ƒ^‚àƒNƒŠƒA‚³‚ê‚Ü‚·B\n@\n¡‚¨‚í‚è‚É\nƒzƒ“ƒg‚Í‚à‚¤‚¿‚å‚Á‚Æ‚¢‚ë‚¢‚ël‚¦‚Ä‚¢‚½iBonsaiƒf[ƒ^‚ðNotes‚É•Û‘¶‚·‚é‚È‚Ç‚È‚Çj‚Ì‚Å‚·‚ªA‚Ü‚Ÿ‚»‚ê‚ç‚ÍŽŸ‰ñ‚ÌƒAƒbƒvƒf[ƒg‚Å‚Á‚Ä‚±‚Æ‚Å.....B\n‚È‚¨A‚±‚Ìƒ\\ƒtƒg‚ÍƒtƒŠ[ƒEƒFƒA‚Å‚·B”z•tA“]ÚAƒr[ƒ€‚àŽ©—R‚Å‚·B\n\n\n@Email:syut@air.linkclub.or.jp",
+   "chars": 2684
+  },
+  {
+   "file": "bonsaisource.sit/Bonsai1.2/Bonsai.def",
+   "kind": "text",
+   "text": "load(HOME & \"BonsaiTxtJ.u\");\n\nconstant kTime:=300;\nconstant kMT:=0;\nconstant kX:=73;\nconstant kY:=100;\nconstant kPP:=1;\nconstant kVersionTxt:=\"ver1.2\";\n\nRemoveScript := func(removeFrame)\nbegin\n\tlocal pref:=GetAppPrefs(kAppSymbol,{DNA:0,ENV:0,NAM:\"\"});\n\tpref.DNA:=nil;\n\tpref.ENV:=nil;\n\tpref.NAM:=nil;\n\n\tEntryChange(pref);\nend;\n\nrf := OpenResFileX(HOME & \"Bonsai.rsrc\");\nDefConst('kPic,\t[GetNamedResource(\"PICT\", \"icon01\",'picture)\n\t\t\t\t\t,GetNamedResource(\"PICT\", \"icon02\", 'picture)\n\t\t\t\t\t,GetNamedResource(\"PICT\", \"icon03\", 'picture)]);\nCloseResFileX(rf);",
+   "chars": 553
+  },
+  {
+   "file": "bonsaisource.sit/Bonsai1.2/BonsaiJ",
+   "kind": "text",
+   "text": "constant\tkTxt_Title:=[\"Bonsai\",\"Ç⁄ÇÒÇ≥Ç¢\"];\nconstant\tkTxt_Age:=[\"Age\",\"îNóÓ\"];\nconstant\tkTxt_About:=[\"About Bonsai\",\"Ç⁄ÇÒÇ≥Ç¢Ç…Ç¬Ç¢Çƒ\"];\nconstant\tkTxt_New:=[\"New Bonsai\",\"Ç‚ÇËÇ»Ç®Çµ\"];\nconstant\tkTxt_NewName:=[\"Bonsai name\",\"Ç†ÇΩÇÁÇµÇ¢ñºëO\"];\nconstant\tkTxt_Cancel:=[\"Cancel\",\"Ç‚ÇﬂÇÈ\"];\nconstant\tkTxt_Start:=[\"Start\",\"ÇÕÇ∂ÇﬂÇÈ\"];\nconstant\tkTxt_Rename:=[\"Rename\",\"â¸ñº\"];\nconstant\tkTxt_Pref:=[\"Preferences\",\"ä¬ã´ê›íË\"];",
+   "chars": 416
+  },
+  {
+   "file": "bonsaisource.sit/Bonsai1.2/BonsaiTxtJ",
+   "kind": "text",
+   "text": "DefineGlobalConstant('kTxt_Title,[\"Bonsai\",\"Ç⁄ÇÒÇ≥Ç¢\"]);\nDefineGlobalConstant('kTxt_Age,[\"Age:\",\"îNóÓ:\"]);\nDefineGlobalConstant('kTxt_About,[\"About Bonsai\",\"Ç⁄ÇÒÇ≥Ç¢Ç…Ç¬Ç¢Çƒ\"]);\nDefineGlobalConstant('kTxt_New,[\"New Bonsai\",\"Ç‚ÇËÇ»Ç®Çµ\"]);\nDefineGlobalConstant('kTxt_NewName,\t[\"Bonsai name\",\"Ç†ÇΩÇÁÇµÇ¢ñºëO\"]);\nDefineGlobalConstant('kTxt_Cancel,\t[\"Cancel\",\"Ç‚ÇﬂÇÈ\"]);\nDefineGlobalConstant('kTxt_Start,\t[\"Start\",\"ÇÕÇ∂ÇﬂÇÈ\"]);\nDefineGlobalConstant('kTxt_Rename,\t[\"Rename\",\"â¸ñº\"]);\nDefineGlobalConstant('kTxt_Pref,\t[\"Preference\",\"ä¬ã´ê›íË\"]);\nDefineGlobalConstant('kTxt_Lang,\t[\"Language\",\"åæåÍ\"]);\nDefineGlobalConstant('kTxt_Eng,\t[\"English\",\"âpåÍ\"]);\nDefineGlobalConstant('kTxt_Jap,\t[\"Japanese\",\"ì˙ñ{åÍ\"]);\nDefineGlobalConstant('kTxt_Ltyp,\t[\"Line Type\",\"ê¸ÇÃëæÇ≥\"]);\nDefineGlobalConstant('kTxt_Ltyp1,\t[\"Light\",\"ÇŸÇªÇ¢\"]);\nDefineGlobalConstant('kTxt_Ltyp2,\t[\"Normal\",\"Ç”Ç¬Ç§\"]);\nDefineGlobalConstant('kTxt_Ltyp3,\t[\"Bold\",\"Ç”Ç∆Ç¢\"]);\nDefineGlobalConstant('kTxt_Spd,\t[\"Speed\",\"ÉXÉsÅ[Éh\"]);\n\nConstant kEng:=\"English\";\nConstant kJap:=\"ì˙ñ{åÍ\";",
+   "chars": 1035
+  },
+  {
+   "file": "bonsaisource.sit/Bonsai1.2/BonsaiTxtJ.u",
+   "kind": "text",
+   "text": "DefineGlobalConstant('kTxt_Title,[\"Bonsai\",\"\\u307C309330553044\\u\"]);\nDefineGlobalConstant('kTxt_Age,[\"Age:\",\"\\u5E749F62\\u:\"]);\nDefineGlobalConstant('kTxt_About,[\"About Bonsai\",\"\\u307C309330553044306B306430443066\\u\"]);\nDefineGlobalConstant('kTxt_New,[\"New Bonsai\",\"\\u3084308A306A304A3057\\u\"]);\nDefineGlobalConstant('kTxt_NewName,\t[\"Bonsai name\",\"\\u3042305F308930573044540D524D\\u\"]);\nDefineGlobalConstant('kTxt_Cancel,\t[\"Cancel\",\"\\u30843081308B\\u\"]);\nDefineGlobalConstant('kTxt_Start,\t[\"Start\",\"\\u306F30583081308B\\u\"]);\nDefineGlobalConstant('kTxt_Rename,\t[\"Rename\",\"\\u6539540D\\u\"]);\nDefineGlobalConstant('kTxt_Pref,\t[\"Preference\",\"\\u74B058838A2D5B9A\\u\"]);\nDefineGlobalConstant('kTxt_Lang,\t[\"Language\",\"\\u8A008A9E\\u\"]);\nDefineGlobalConstant('kTxt_Eng,\t[\"English\",\"\\u82F18A9E\\u\"]);\nDefineGlobalConstant('kTxt_Jap,\t[\"Japanese\",\"\\u65E5672C8A9E\\u\"]);\nDefineGlobalConstant('kTxt_Ltyp,\t[\"Line Type\",\"\\u7DDA306E592A3055\\u\"]);\nDefineGlobalConstant('kTxt_Ltyp1,\t[\"Light\",\"\\u307B305D3044\\u\"]);\nDefineGlobalConstant('kTxt_Ltyp2,\t[\"Normal\",\"\\u307530643046\\u\"]);\nDefineGlobalConstant('kTxt_Ltyp3,\t[\"Bold\",\"\\u307530683044\\u\"]);\nDefineGlobalConstant('kTxt_Spd,\t[\"Speed\",\"\\u30B930D430FC30C9\\u\"]);\n\nConstant kEng:=\"English\";\nConstant kJap:=\"\\u65E5672C8A9E\\u\";",
+   "chars": 1239
+  }
+ ],
+ "images": [
+  {
+   "file": "bonsai.gif",
+   "src": "media/ffeb2f04dcca/bonsai.gif"
+  },
+  {
+   "file": "bonsai.sit/Bonsai1.2/image/title.jpg",
+   "src": "media/bc2cd7878331/title.jpg"
+  },
+  {
+   "file": "bonsai.sit/Bonsai1.2/image/ib.gif",
+   "src": "media/16953ac19fd6/ib.gif"
+  },
+  {
+   "file": "bonsai.sit/Bonsai1.2/image/sb2.gif",
+   "src": "media/e710656f02d4/sb2.gif"
+  },
+  {
+   "file": "bonsai.sit/Bonsai1.2/image/sb3.gif",
+   "src": "media/ff4e409f0f14/sb3.gif"
+  },
+  {
+   "file": "bonsai.sit/Bonsai1.2/image/sb1.gif",
+   "src": "media/644f1a5129e4/sb1.gif"
+  },
+  {
+   "file": "bonsai.sit/Bonsai1.2/image/aboute.gif",
+   "src": "media/1cca021858fe/aboute.gif"
+  },
+  {
+   "file": "bonsai.sit/Bonsai1.2/image/prefe.gif",
+   "src": "media/b2ded9dc16d3/prefe.gif"
+  },
+  {
+   "file": "bonsai.sit/Bonsai1.2/image/newj.gif",
+   "src": "media/51411ee45148/newj.gif"
+  },
+  {
+   "file": "bonsai.sit/Bonsai1.2/image/newe.gif",
+   "src": "media/916a0e253294/newe.gif"
+  },
+  {
+   "file": "bonsai.sit/Bonsai1.2/image/mail.gif",
+   "src": "media/1b0a736ae770/mail.gif"
+  },
+  {
+   "file": "bonsai.sit/Bonsai1.2/image/prefj.gif",
+   "src": "media/16c75294b9ec/prefj.gif"
+  },
+  {
+   "file": "bonsai.zip/bonsai1.2/image/title.jpg",
+   "src": "media/bc2cd7878331/title.jpg"
+  },
+  {
+   "file": "bonsai.zip/bonsai1.2/image/ib.gif",
+   "src": "media/16953ac19fd6/ib.gif"
+  },
+  {
+   "file": "bonsai.zip/bonsai1.2/image/sb2.gif",
+   "src": "media/e710656f02d4/sb2.gif"
+  },
+  {
+   "file": "bonsai.zip/bonsai1.2/image/sb3.gif",
+   "src": "media/ff4e409f0f14/sb3.gif"
+  },
+  {
+   "file": "bonsai.zip/bonsai1.2/image/sb1.gif",
+   "src": "media/644f1a5129e4/sb1.gif"
+  },
+  {
+   "file": "bonsai.zip/bonsai1.2/image/aboute.gif",
+   "src": "media/1cca021858fe/aboute.gif"
+  },
+  {
+   "file": "bonsai.zip/bonsai1.2/image/prefe.gif",
+   "src": "media/b2ded9dc16d3/prefe.gif"
+  },
+  {
+   "file": "bonsai.zip/bonsai1.2/image/newj.gif",
+   "src": "media/51411ee45148/newj.gif"
+  },
+  {
+   "file": "bonsai.zip/bonsai1.2/image/newe.gif",
+   "src": "media/916a0e253294/newe.gif"
+  },
+  {
+   "file": "bonsai.zip/bonsai1.2/image/mail.gif",
+   "src": "media/1b0a736ae770/mail.gif"
+  },
+  {
+   "file": "bonsai.zip/bonsai1.2/image/prefj.gif",
+   "src": "media/16c75294b9ec/prefj.gif"
+  }
+ ],
+ "files": [
+  {
+   "file": "bonsai.sit",
+   "size": 81043,
+   "role": "archive",
+   "download": "added/applications/Bonsai1.2/bonsai.sit",
+   "added": true
+  },
+  {
+   "file": "bonsai.zip",
+   "size": 30447,
+   "role": "archive",
+   "download": "added/applications/Bonsai1.2/bonsai.zip",
+   "added": true
+  },
+  {
+   "file": "bonsaisource.sit",
+   "size": 25603,
+   "role": "archive",
+   "download": "added/applications/Bonsai1.2/bonsaisource.sit",
+   "added": true
+  },
+  {
+   "file": "bonsai.gif",
+   "size": 194,
+   "role": "image",
+   "src": "media/ffeb2f04dcca/bonsai.gif",
+   "download": "added/applications/Bonsai1.2/bonsai.gif",
+   "added": true
+  },
+  {
+   "file": "bonsai.sit/Bonsai1.2/.DS_Store",
+   "size": 6148,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "bonsai.sit/Bonsai1.2/Icon\r",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "bonsai.sit/Bonsai1.2/readme.html",
+   "size": 7130,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "bonsai.sit/Bonsai1.2/Bonsai1.2.pkg",
+   "size": 28064,
+   "role": "package",
+   "download": "unpacked/4888c3814cac/Bonsai1.2.pkg",
+   "added": true
+  },
+  {
+   "file": "bonsai.sit/Bonsai1.2/image/title.jpg",
+   "size": 4083,
+   "role": "image",
+   "src": "media/bc2cd7878331/title.jpg",
+   "added": true
+  },
+  {
+   "file": "bonsai.sit/Bonsai1.2/image/ib.gif",
+   "size": 867,
+   "role": "image",
+   "src": "media/16953ac19fd6/ib.gif",
+   "added": true
+  },
+  {
+   "file": "bonsai.sit/Bonsai1.2/image/sb2.gif",
+   "size": 907,
+   "role": "image",
+   "src": "media/e710656f02d4/sb2.gif",
+   "added": true
+  },
+  {
+   "file": "bonsai.sit/Bonsai1.2/image/sb3.gif",
+   "size": 909,
+   "role": "image",
+   "src": "media/ff4e409f0f14/sb3.gif",
+   "added": true
+  },
+  {
+   "file": "bonsai.sit/Bonsai1.2/image/sb1.gif",
+   "size": 905,
+   "role": "image",
+   "src": "media/644f1a5129e4/sb1.gif",
+   "added": true
+  },
+  {
+   "file": "bonsai.sit/Bonsai1.2/image/aboute.gif",
+   "size": 1424,
+   "role": "image",
+   "src": "media/1cca021858fe/aboute.gif",
+   "added": true
+  },
+  {
+   "file": "bonsai.sit/Bonsai1.2/image/prefe.gif",
+   "size": 1894,
+   "role": "image",
+   "src": "media/b2ded9dc16d3/prefe.gif",
+   "added": true
+  },
+  {
+   "file": "bonsai.sit/Bonsai1.2/image/newj.gif",
+   "size": 1754,
+   "role": "image",
+   "src": "media/51411ee45148/newj.gif",
+   "added": true
+  },
+  {
+   "file": "bonsai.sit/Bonsai1.2/image/newe.gif",
+   "size": 1716,
+   "role": "image",
+   "src": "media/916a0e253294/newe.gif",
+   "added": true
+  },
+  {
+   "file": "bonsai.sit/Bonsai1.2/image/mail.gif",
+   "size": 987,
+   "role": "image",
+   "src": "media/1b0a736ae770/mail.gif",
+   "added": true
+  },
+  {
+   "file": "bonsai.sit/Bonsai1.2/image/prefj.gif",
+   "size": 1837,
+   "role": "image",
+   "src": "media/16c75294b9ec/prefj.gif",
+   "added": true
+  },
+  {
+   "file": "bonsai.zip/bonsai1.2/readme.htm",
+   "size": 7249,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "bonsai.zip/bonsai1.2/bonsai12.pkg",
+   "size": 28064,
+   "role": "package",
+   "download": "unpacked/4888c3814cac/bonsai12.pkg",
+   "added": true
+  },
+  {
+   "file": "bonsai.zip/bonsai1.2/icon",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "bonsai.zip/bonsai1.2/image/title.jpg",
+   "size": 4083,
+   "role": "image",
+   "src": "media/bc2cd7878331/title.jpg",
+   "added": true
+  },
+  {
+   "file": "bonsai.zip/bonsai1.2/image/ib.gif",
+   "size": 867,
+   "role": "image",
+   "src": "media/16953ac19fd6/ib.gif",
+   "added": true
+  },
+  {
+   "file": "bonsai.zip/bonsai1.2/image/sb2.gif",
+   "size": 907,
+   "role": "image",
+   "src": "media/e710656f02d4/sb2.gif",
+   "added": true
+  },
+  {
+   "file": "bonsai.zip/bonsai1.2/image/sb3.gif",
+   "size": 909,
+   "role": "image",
+   "src": "media/ff4e409f0f14/sb3.gif",
+   "added": true
+  },
+  {
+   "file": "bonsai.zip/bonsai1.2/image/sb1.gif",
+   "size": 905,
+   "role": "image",
+   "src": "media/644f1a5129e4/sb1.gif",
+   "added": true
+  },
+  {
+   "file": "bonsai.zip/bonsai1.2/image/aboute.gif",
+   "size": 1424,
+   "role": "image",
+   "src": "media/1cca021858fe/aboute.gif",
+   "added": true
+  },
+  {
+   "file": "bonsai.zip/bonsai1.2/image/prefe.gif",
+   "size": 1894,
+   "role": "image",
+   "src": "media/b2ded9dc16d3/prefe.gif",
+   "added": true
+  },
+  {
+   "file": "bonsai.zip/bonsai1.2/image/newj.gif",
+   "size": 1754,
+   "role": "image",
+   "src": "media/51411ee45148/newj.gif",
+   "added": true
+  },
+  {
+   "file": "bonsai.zip/bonsai1.2/image/newe.gif",
+   "size": 1716,
+   "role": "image",
+   "src": "media/916a0e253294/newe.gif",
+   "added": true
+  },
+  {
+   "file": "bonsai.zip/bonsai1.2/image/mail.gif",
+   "size": 987,
+   "role": "image",
+   "src": "media/1b0a736ae770/mail.gif",
+   "added": true
+  },
+  {
+   "file": "bonsai.zip/bonsai1.2/image/prefj.gif",
+   "size": 1837,
+   "role": "image",
+   "src": "media/16c75294b9ec/prefj.gif",
+   "added": true
+  },
+  {
+   "file": "bonsaisource.sit/Bonsai1.2/BonsaiJ",
+   "size": 416,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "bonsaisource.sit/Bonsai1.2/.DS_Store",
+   "size": 6148,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "bonsaisource.sit/Bonsai1.2/Bonsai.prj",
+   "size": 852,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "bonsaisource.sit/Bonsai1.2/Bonsai.t",
+   "size": 26138,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "bonsaisource.sit/Bonsai1.2/ProtoSlider",
+   "size": 1759,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "bonsaisource.sit/Bonsai1.2/BonsaiTxtJ",
+   "size": 1035,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "bonsaisource.sit/Bonsai1.2/slider.t",
+   "size": 3065,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "bonsaisource.sit/Bonsai1.2/Bonsai.def",
+   "size": 554,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "bonsaisource.sit/Bonsai1.2/Bonsai.rsrc",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "bonsaisource.sit/Bonsai1.2/Bonsai1.2.pkg",
+   "size": 28064,
+   "role": "package",
+   "download": "unpacked/4888c3814cac/Bonsai1.2.pkg",
+   "added": true
+  },
+  {
+   "file": "bonsaisource.sit/Bonsai1.2/BonsaiTxtJ.u",
+   "size": 1239,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

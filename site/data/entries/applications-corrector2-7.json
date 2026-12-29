@@ -14,6 +14,18 @@
    "chars": 2668
   },
   {
+   "file": "corrector-2.7-source.sit.hqx/Corrector+ 2.7 Code/Install&Remove Scripts",
+   "kind": "text",
+   "text": "SetPartFrameSlot('kInstallFunc, func() begin\n\tlocal prefs := GetAppPrefs(kAppSymbol, kDefaultPrefs);\n\tlocal ed := GetRoot().extrasDrawer;\n\tlocal theStore := GetStores()[0];\n\n\tif Length(ed:GetExtraIcons('SoupEntry, kSoupPackageName, theStore)) = 0 then\n\t\tcall kAddExtraIconFunc with ('SoupEntry, kExtraIconParamFrame, kSoupPackageName, theStore);\n\n\tif prefs.button then RegAuxButton(kAppSymbol, kMyAuxButton);\n\tif prefs.autoOpen then begin\n\t\tlocal myFunc := func() GetRoot().(kAppSymbol):open();\n\n\t\tAddDeferredCall(myFunc, nil);\n\tend;\nend);\n\n\nInstallScript := func(partFrame)\nbegin\n\tcall partFrame.kInstallFunc with ();\nend;\n\nRemoveScript := func(packageFrame)\nbegin\n\tUnRegAuxButton(EnsureInternal(kAppSymbol));\nend;\n\n\nSetPartFrameSlot('DeletionScript, func() begin\n\tlocal ed := GetRoot().extrasDrawer;\n\tlocal theStore := GetStores()[0];\n\n\tforeach icon in ed:GetExtraIcons('SoupEntry, kSoupPackageName, theStore) do\n\t\ted:RemoveExtraIcon(icon);\nend);",
+   "chars": 948
+  },
+  {
+   "file": "corrector-2.7-source.sit.hqx/Corrector+ 2.7 Code/Project Data",
+   "kind": "text",
+   "text": "constant kSharewareFee := 0;\nconstant kVersionStr := \"2.7\";\nconstant kAppTitle := \"Corrector+\" && kVersionStr;\nconstant kSoupName := \"Corrector+:ATOW\";\n\n\nconstant kIdleDelay := 3000;\n\nconstant kScorePositive := 1;\nconstant kScorePossible := 0;\nconstant kScoreNegative := -1;\n\nconstant kUpgradeWriteHereMessage := \"Please upgrade to the latest version of WriteHere. This version of Corrector+\" &&\n\t\t\t\t\t\t\t\t\t\"will work with WriteHere 2.0 and higher.\";\nconstant kNotify_ScreenTooSmall := \"The screen is too small\";\n\nDefConst('kTypePicker, [\t{ item: \"Head\", sym: 'head, },\n\t\t\t\t\t\t\t{ item: \"Middle\", sym: 'middle, },\n\t\t\t\t\t\t\t{ item: \"Tail\", sym: 'tail, },\n\t\t\t\t\t\t\t{ item: \"Whole\", sym: 'whole, },\n\t\t\t\t\t\t]);\n\n\nDefConst('kDefaultPrefs, {\tbutton: nil, autoCorrect: true, minimize: nil,\n\t\t\t\t\t\t\ton: true, autoOpen: nil, storeInternally: true,\n\t\t\t\t\t\t });\n\nDefConst('kSecretPrefsFrame, { date: nil, });\n\n\nDefConst('kBaseSoupDef, {\tname: kSoupName,\n\t\t\t\t\t\t\t\t\tuserName: kAppName,\n\t\t\t\t\t\t\t\t\townerApp: kAppSymbol,\n\t\t\t\t\t\t\t\t\townerAppName: kAppName,\n\t\t\t\t\t\t\t\t\tuserDescr: \"This soup is used by\" && kAppName,\n\n\t\t\t\t\t\t\t\t\tindexes: [\n\t\t\t\t\t\t\t \t\t\t\t{\tstructure: 'slot,\n\t\t\t\t\t\t\t \t\t\t\t\tpath: 'type,\n\t\t\t\t\t\t\t\t\t\t\t\ttype: 'symbol,\n\t\t\t\t\t\t\t \t\t\t\t},\t],\n\t\t\t\t\t\t  });\n\n\nDefConst('kDefaultEntry, { type: nil, search: nil, replace: nil, name: nil, selected: true, dontAutoCorrect: nil, });\n\n\n\t\t\t\t/******************** Correction Functions ********************/\n\n\n/* kLookupInDictionariesFunc\n * -------------------------\n * Looks up words in dictionaries.\n *\n */\n\nDefConst('kLookupInDictionariesFunc, func(word) begin\n\tif LookupWordInDictionary(kCommonDictionary, word) or\n\t\tLookupWordInDictionary(kFirstNamesDictionary, word) or\n\t\tLookupWordInDictionary(kLastNamesDictionary, word) or\n\t\tLookupWordInDictionary(kUserDictionary, word) then true else nil;\nend);\n\n\n/* kHeadFunc\n * ---------\n * Replaces substrings located at beginning of words\n *\n */\n\nDefConst('kHeadFunc, func(word, entry) begin\n\tlocal val := call kLookupInDictionariesFunc with (word);\n\n\tif BeginsWith(word, entry.search) then begin\n\n\t\tlocal change := true;\n\t\tlocal truncWord := SubStr(word, 0, StrLen(entry.search));\n\n\t\tif StrExactCompare(truncWord, entry.search) <> 0 then change := nil;\n\n\t\tStrReplace(word, entry.search, entry.replace, 1);\n\n\t\tif change and call kLookupInDictionariesFunc with (word) then\n\t\t\treturn { word: word, score: kScorePositive };\n\t\telse return { word:word, score: kScorePossible };\n\tend;\n\treturn { word: word, score: kScoreNegative };\nend);\n\n\n/* kMiddleFunc\n * -----------\n * Replaces substrings from middle of words\n *\n */\n\nDefConst('kMiddleFunc, func(word, entry) begin\n\tlocal val := call kLookupInDictionariesFunc with (word);\n\tlocal pos := StrPos(word, entry.search, 0);\n\n\tif pos and pos <> 0 and not StrExactCompare(entry.search, word) = 0 and\n\t\tnot EndsWith(word, entry.search) then begin\n\n\t\tlocal change := true;\n\t\tlocal len := StrLen(entry.search);\n\t\tlocal truncWord := SubStr(word, pos, len);\n\n\t\tif StrExactCompare(truncWord, entry.search) <> 0 then change := nil;\n\n\n\t\tStrReplace(word, entry.search, entry.replace, 1);\n\t\tif change and call kLookupInDictionariesFunc with (word) then\n\t\t\treturn { word: word, score: kScorePositive };\n\t\telse if EndsWith(word, \".\") or\n\t\t\tEndsWith(word, \"?\") or\n\t\t\tEndsWith(word, \"!\") or\n\t\t\tEndsWith(word, \",\") or\n\t\t\tEndsWith(word, \";\") then begin\n\t\t\t\tlocal len := StrLen(word);\n\t\t\t\tlocal tempWord := SubStr(Clone(word), 0, len - 1);\n\n\t\t\t\tif change and call kLookupInDictionariesFunc with (tempWord) then\n\t\t\t\t\treturn { word: word, score: kScorePositive };\n\t\tend;\n\t\treturn { word: word, score: kScorePossible };\n\tend;\n\treturn { word: word, score: kScoreNegative };\nend);\n\n\n/* kTailFunc\n * ---------\n * Replaces substrings at ends of words\n *\n */\n\nDefConst('kTailFunc, func(word, entry) begin\n\tlocal val := call kLookupInDictionariesFunc with (word);\n\n\tif StrExactCompare(word, entry.search) <> 0 and\n\t\t(EndsWith(word, entry.search) or\n\t\t EndsWith(word, entry.search & \".\") or\n\t\t EndsWith(word, entry.search & \"?\") or\n  \t\t EndsWith(word, entry.search & \"!\") or\n\t\t EndsWith(word, entry.search & \",\") or\n\t\t EndsWith(word, entry.search & \";\")) then begin\n\n\t\t\tlocal change := true;\n\t\t\tlocal len := StrLen(entry.search);\n\t\t\tlocal truncWord := SubStr(word, StrLen(word) - len, len);\n\n\t\t\tif not StrCompare(truncWord, entry.search) then\n\t\t\t\ttruncWord := SubStr(word, StrLen(word - len), len);\n\t\t\tif StrExactCompare(truncWord, entry.search) <> 0 then change := nil;\n\n\n\t\t\tStrReplace(word, entry.search, entry.replace, 1);\n\n\t\t\tif change and call kLookupInDictionariesFunc with (word) then\n\t\t\t\treturn { word: word, score: kScorePositive };\n\t\t\telse return { word:word, score: kScorePossible };\n\tend;\n\telse return { word: word, score: kScoreNegative };\nend);\n\n\n// kWholeFunc: Replaces whole words\n\nDefConst('kWholeFunc, func(word, entry) begin\n\tif StrExactCompare(word, entry.search) = 0 then begin\n\t\treturn { word: entry.replace, score: kScorePositive };\n\tend;\n\telse return { word: word, score: kScoreNegative };\nend);\n\n\nDefConst('kUserSoupName, \"Corrector+\");\nDefConst('kSoupPackageName, \"Soups:\" & kPackageName);\n\nDefConst('kExtraIconParamFrame, {\tsoupNames: [kSoupName],\n\t\t\t\t\t\t\t\t\t\t\t\ttext: kUserSoupName,\n\t\t\t\t\t\t\t\t\t\t\t\townerApp: kAppSymbol,\n\t\t\t\t\t\t\t\t\t\t\t\tapp: kAppSymbol,\n\t\t\t\t\t\t\t\t\t\t\t});\n\n\t\t\t\t/******************** Button Constants ********************/\n\nOpenResFile(HOME&\"Resources\");\n\tkButtonIcon := GetPictAsBits(\"buttonIcon\", nil);\nCloseResFile();\n\n\nDefConst('kMyAuxButton, {_proto: protoPictureButton,\n\tdestApp: nil,\n\ticon: kButtonIcon,\n\tviewBounds: {left: 3, top: 0, right: 16, bottom: 0},\n\n\tbuttonClickScript: func() GetRoot().(kAppSymbol):open();\n});",
+   "chars": 5618
+  },
+  {
    "file": "CManual.pdf",
    "kind": "pdf",
    "text": "",
@@ -76,6 +88,94 @@
    "role": "document",
    "kind": "text",
    "download": "unna/applications/Corrector2.7/readme.txt"
+  },
+  {
+   "file": "corrector-2.7-source.sit.hqx",
+   "size": 59335,
+   "role": "archive",
+   "download": "added/applications/Corrector2.7/corrector-2.7-source.sit.hqx",
+   "added": true
+  },
+  {
+   "file": "corrector-2.7-source.sit.hqx/Corrector+ 2.7 Code/Corrector+",
+   "size": 3058,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "corrector-2.7-source.sit.hqx/Corrector+ 2.7 Code/Install&Remove Scripts",
+   "size": 954,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "corrector-2.7-source.sit.hqx/Corrector+ 2.7 Code/overviewContainer.t",
+   "size": 8282,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "corrector-2.7-source.sit.hqx/Corrector+ 2.7 Code/status.t",
+   "size": 4522,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "corrector-2.7-source.sit.hqx/Corrector+ 2.7 Code/aboutView.t",
+   "size": 1715,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "corrector-2.7-source.sit.hqx/Corrector+ 2.7 Code/Resources",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "corrector-2.7-source.sit.hqx/Corrector+ 2.7 Code/activationView.t",
+   "size": 804,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "corrector-2.7-source.sit.hqx/Corrector+ 2.7 Code/Project Data",
+   "size": 5666,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "corrector-2.7-source.sit.hqx/Corrector+ 2.7 Code/editView.t",
+   "size": 7604,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "corrector-2.7-source.sit.hqx/Corrector+ 2.7 Code/minimizeView.t",
+   "size": 1682,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "corrector-2.7-source.sit.hqx/Corrector+ 2.7 Code/prefsView.t",
+   "size": 3571,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "corrector-2.7-source.sit.hqx/Corrector+ 2.7 Code/Corrector+.pkg",
+   "size": 37164,
+   "role": "package",
+   "download": "unpacked/4cbb59674f99/Corrector_.pkg",
+   "added": true
+  },
+  {
+   "file": "corrector-2.7-source.sit.hqx/Corrector+ 2.7 Code/Main Layout.t",
+   "size": 31466,
+   "role": "other",
+   "added": true
   }
  ],
  "notPackages": []

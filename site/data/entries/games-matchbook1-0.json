@@ -1,0 +1,42 @@
+{
+ "id": "games-matchbook1-0",
+ "docs": [
+  {
+   "file": "match-book-1.0.sit/Match Book 1.0/MATCHBK1.DOC",
+   "kind": "text",
+   "text": "Welcome to Match Book 1.0 for the Newton!\n3 December 1995\n\nMatch Book 1.0\n_1995 Matthew J. Washchuk, All Rights Reserved World Wide\nmwashchuk@gatecoms.gatecom.com\n\nMatch Book is freeware. It may be freely distributed via online services and\nbulletin boards if it is unmodified and includes the files described in\nthe Match Book 1.0 folder. It may not be commercially bundled or redistributed on CD-ROM,\nfloppy disk, PCMCIA, networks or other media without my permission. Please\ncontinue reading for help, examples, warnings and other information.\n\n\nTable of Contents\n1.1 What is Match Book?  What can it do?\n1.2 How do I use Match Book?\n1.3 Known Bugs.\n1.4 Registering and reaching the author.\n1.5 Future Ideas\n1.6 Final comments.\n\n1.1\nMatch Book is a full featured tennis match charting program.  Just what exactly does Match Book do?  It charts 25 different aspects of the game!\n\n1. Points Won\n2. Points Lost\n3. First Serve Percentage\n4. Percentage of First Serve Points Won\n5. Second Serve Percentage\n6. Percentage of Second Serve Points Won\n7. Percentage of Net Points Won\n8. Aces\n9. Double Faults\n10. Total Winners\n11. Total Unforced Errors\n12. Forehand Winners\n13. Forehand Unforced Errors\n14. Two-handed Backhand Winners\n15. Two-handed Backhand Unforced Errors\n16. One-handed Backhand Winners\n17. One-handed Backhand Unforced Errors\n18. Slice Backhand Winners\n19. Slice Backhand Unforced Errors\n20. Forehand Volley Winners\n21. Forehand Volley Unforced Errors\n22. Backhand Volley Winners\n23. Backhand Volley Unforced Errors\n24. Overhead Volley Winners\n25. Overhead Volley Unforced Errors\n\n1.2\nSo you have Match Book installed, but you're not sure how to use it?  No problem.  If you don't have this book installed on your Newt when you need help, you can still get help by clicking the overview button while Match Book is open.\n\t??I have Match Book open, but I'm not sure what all the buttons stand for??\nThere are six visible buttons in Match Book.  At the top of the floating view (where it says Match Book 1.0), there is a \"S\" and a \"R\" button.  These are the serving buttons.  Click the \"S\" button when the player you are charting starts a service game.  Click the \"R\" button when the player starts a receiving game.\n\t??Ok, then what about the \"S,\" \"G,\" \"V,\" and \"Done\" buttons at the bottom of the screen??\nThe \"S\" button stands for SERVING.  The \"G\" button stands for GROUND STROKES.  The \"V\" button stands for VOLLEYS.  And the \"Done\" button is not pressed until the match is over (notice that you cannot press the done button when you are presented with option checkboxes).\nThe \"S\" button contains the Ace, Fault, Pt. Won, and Pt. Lost checkboxes.  The Ace box is self explanatory.  Click this when the player you are charting hits an ace on his/her first serve.  If the player's first serve is a fault, click the Fault box.  You should click the box marked Pt. Won whenever the player you are charting wins a point, but does not hit a winner.  Similarly, you should click the Pt. Lost button when he/she loses a point, but does not hit an unforced error.  NOTICE THAT THESE ARE UNDER THE 1ST SERVE COLUMN.\nHere is where the charting can get tricky.  When you click the Fault box on the first serve side, new options appear on the second serve side.  These are Ace, Fault, Pt. Won, and Pt. Lost.  If the player you are charting hits an ace on his/her second serve, click this button.  If the player hits a fault on his/her second serve (meaning a double fault), click the fault button.  The same principles of Pt. Won and Pt. Lost from the 1st Serve side are included on the 2nd Serve side as well, except that the player would win/lose the point on his/her second serve.\n\t!!Now for the hard stuff!!\nHere are some scenarios that could happen, and the buttons you should press:\nServing:\n1. Your player hits the first serve in, and hits a forehand winner.  Buttons: \"G,\" click Forehand Winner.\n2. Your player misses the first serve, gets the second serve in, and hits a forehand winner.  Buttons: \"S,\" click Fault, \"G,\" click Forehand Winner.\n3. Your player hits the first serve in, and misses an easy overhead.  Buttons: \"V,\" click Overhead Unforced Error.\n4. Your player misses the first serve, gets the second serve in, and misses an easy overhead.  Buttons: \"S,\" click Fault, \"V,\" click Overhead Unforced Error.\n5. Your player double faults.  Buttons: \"S,\" click Fault, then Fault again.\n6. Your player barely gets the racquet on the ball on his/her second serve.  Buttons: \"S,\" click Fault, then Pt. Lost.\n----------\nReceiving:\n1.\"\n2.\"\n3.\"\n4.\"\n5.\"\n6.\"\nEverything is the same as serving, only you would not press any of the Ace or Fault buttons (you cannot, because they are not there!).  The Pt. Won and Pt. Lost rules still apply if your player is receiving and they don't hit a winner or unforced error.  Pt. Won is still your player wins the point, but no errors or winners of any kind.  Pt. Lost is still your player loses the point, but there are no winners or errors of any kind on that point.\n\n1.3\nI currently know of only one bug.  Discovered by Carlo Pascuzzi, this bug occurs when the user presses the Undo Button.  In some cases, the screen does not redraw correctly.  My goal is to have the Undo Button eliminated.  So as a warning: DO NOT USE THE UNDO BUTTON AT ALL IN MATCH BOOK.  I realize this is my fault, but it is a bug the user can work around, and I should have it corrected by the next version release.\n\n1.4\nTo register Match Book, please send an email to mwashchuk@gatecoms.gatecom.com.  In the subject, write Register: Match Book 1.0.  In the body you can write any comments or questions you have.  I will respond to the mail within 1-3 days (usually).  I just want to know how many people are using my program, and when I go to college I can say this many.  Match Book is free, so there is no guilt!  If you don't have an email address, you can write me at:\n\n1.5\nFuture versions will include: bug fixes, rotatable Floater (for Newton 2.0 users), and hopefully any suggestions by users.  I am considering making a Match Book Pro program that will include a running game score, match score, plus pop-up charts to click on areas of the court where a winner or error takes place.  The release date of this could vary drastically.  I currently use Steve Weyer's awesome Newt program, but its constraint is heap space.  I will probably have to purchase the NTK, so $299 will take some time.\n\n1.6\nPlease realize that you use this program at your own risk, and in no way am I responsible for problems that occur.  I try to make my programs as bug free as possible, but even Apple can't explain many problems.   I hope you enjoy Match Book, so please mail me and let me know how you feel.\n\nThanks for using Match Book 1.0!\n\n-Matthew J. Washchuk",
+   "chars": 6777
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "match-book-1.0.sit",
+   "size": 19840,
+   "role": "archive",
+   "download": "added/games/MatchBook1.0/match-book-1.0.sit",
+   "added": true
+  },
+  {
+   "file": "match-book-1.0.sit/Match Book 1.0/Match Book 1.0",
+   "size": 42264,
+   "role": "package",
+   "download": "unpacked/04c950423d76/Match Book 1.0.pkg",
+   "added": true
+  },
+  {
+   "file": "match-book-1.0.sit/Match Book 1.0/MATCHBK1.DOC",
+   "size": 6878,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "match-book-1.0.sit/Match Book 1.0/Match Book 1.0 Read Me!",
+   "size": 6782,
+   "role": "other",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

@@ -1,0 +1,35 @@
+{
+ "id": "macos-nespackager",
+ "docs": [
+  {
+   "file": "NESPackager.zip/NESPackager.txt",
+   "kind": "text",
+   "text": "NESPackager - compile a package for Newtendo from a ROM file (stdin).\n\nNES Packager [options] [--] [path]\n-h|-?\tdisplay this help.\n-n name\tname of ROM. (example: Mario.nes)\n-o - \tsend the result to stdout.\n-o path\tsend the result to a file. (example: Mario.pkg)\n\n\nTo use NES Packager type the command below into Terminal and replacing the <output.pkg> and <ROMfile.nes> with the appropriate values.\n\n./NESPackager -o <output.pkg> -n <ROMfile.nes>",
+   "chars": 446
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "NESPackager.zip",
+   "size": 89039,
+   "role": "archive",
+   "download": "added/macos/NESPackager/NESPackager.zip",
+   "added": true
+  },
+  {
+   "file": "NESPackager.zip/NESPackager.txt",
+   "size": 448,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "NESPackager.zip/NESPackager",
+   "size": 253424,
+   "role": "other",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

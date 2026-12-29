@@ -1,0 +1,84 @@
+{
+ "id": "applications-calculator-newtsio",
+ "docs": [
+  {
+   "file": "Newtsio.zip/Newtsio/Newtsio.htm",
+   "kind": "html",
+   "text": "Newtsio\nA Graphic calculator for the Newton computer.\nBy Thomas Cherry (Snyder).\n\n\t•\tAbout\n\t•\tDownloading and Installing\n\t•\tUsing\n\t◦\tInputting\n\t◦\tCalculations\n\t◦\tGraphing\n\t◦\tThe buttons\n\t◦\tThe statusbar\n\t•\tPrograming\n\t◦\tAbout the Language\n\t◦\tBuilt in functions/constants\n\t◦\tSample programs\n\t•\tContacting\n\t•\tCost\n\t•\tLicense\nAbout\nNewtsio is a graphics calculator loosely modeled after a Casio 9500 graphics calculator. The name of this program is actualy made up of part of the word 'Newt'on and Ca'sio'. Newtsio is one of the reasons that I first got a Newton, or at least it is the reason I told my soon to be wife why I needed to speed that much money. Before I got my Newton I was carring around a calculator, spellchecker, notepad (for notes), and an electronic address keeper. My betrothed has an E-mate and I have a friend with a Newton who let me use one for a short time. In this time I decided that this little devise was exactly what I needed. It had an Address book, calendar, clock and notpad. All it was missing was a good calculator and a spell checker and I would have it all in one box. So I got a 130 with the intention of writing both a spell checker and a graphics calculator. Why did I choose to model my program after the Casio 9500? Well There are two reasons for this. First I feal that the Casio is far better then anything TI has made. Casio has a cool way that they handle memory, the calculator is easier to use, cheaper then a HP calculator (which is better then Casio or TI) and it looks better. The second reason for modeling after the casio was that I had one. :)\nDownloading and Installing\n\nNewton pkg file 73,990 bytes\nStuffit file 25,174 bytes\nHQX file 34,430 bytes\nDownload the file and use the Newton Conection Utility to get the .pkg file onto the Newton. If the icon of the file does not look like the one above and NCU will not see the file, then your webbrowser did not download the file right. To fix it, use Resedit (get it from Apple) to change the Creater to pkgX and the Type to pkg . Thats it.\nUsing\nInputting\nNewtsio's interface and usage is very similar to Casio calculators. For example say that you want to enter and solve the math problem 2+2. On simple calculators (like the kind you can get for under $10) you would enter in '2' then '+' then '2' and then finally the '+' key. The answer would then show up on the screen. Newtsio works much the same way. To do the same math problem, you enter in '2+2'. One of the first things you notice, (expeatialy if you have never used a graphics calculator) is that the whole formula is on one line. Graphics calculators have more screen room so they lett you see the formula as it was ment to be seen. After you have entered in the formula you need to press the EXE button. This is the same as a '=' key on other caculators. EXE is short for execute. It is called this because what you are realy doing is executing a program that does '2+2'. The program returns 2 which is the answer. By using other operators like +,-,*,/,(, and ) you can create very complicated equations. To use the buttons that appear on the screen. The other way to input problems into Newtsio is to use the text input box in the bottom left corner of the screen.\n\nHere you cal use the Newton's pen (or your finger nail I quess) and enter in the mathmatical expretion that you want to calculate and then press the EXE button.\nCalculations\n\nGraphing\n\nThe buttons\n\nThe statusbar\n\nPrograming\nAbout the Language\nNewtsio uses Newton Script as it's programing langage. This means that you can write a program in Newton Script and use any of the Newton's global functions as well as some functions that I have writen to make interfacing with the user easier. You may not be able to write full Newton apps with this but I think that you will find that this implementation is very usefull for writing math related algorithms.\nBuilt in functions/constants\nAll functions that I have writen for use in the programing and caculations come from the sys object. By having all my functions in one object I can make sure that I delete all of them when the calulator is closed and also I can distinguish my functions from the Newton's with a glance of the eye. On top of that I also have variables and constants for you to use.\nMore to come...\nSample programs\nHere is a program that converts K, C, and F tempratures between each others. It prompts you to input the numbers it needs. Type this in to your newton's notepad then copy (highlight and then double tap and drag the text to the side of the newton) and paste it into the text input box it Newtsio.\n\n//temp 1->K 2->C 3->F\nsys:ask(\" 1->K 2->C 3->F \");\nA:= StringToNumber(sys.answer);//type u have\nsys:ask(\"what is the number you have\");\nN:= StringToNumber(sys.answer);//what number\nsys:ask(\"1->K 2->C 3->F\\nwhat type do you want\");\nT:= StringToNumber(sys.answer); //what do you what\nif A=1 then C:=N-273;\nif A=2 then C:=N;\nif A=3 then C:=5/9*(N-32);\nif T=1 then N:=C+273;\nif T=2 then N:=C;\nif T=3 then N:=9/5*c+32;\nsys:tell(\"the answer is \" & NumberStr(N))\n//end\nContacting\nContact me at: E-mail: jceaser@mac.com\nSnail mail:\nthomas cherry\n3 e. hamburg st.\nbaltimore, md 21230\n\nPlease tell me who you are, why you are writing me, and why I should talk to you. I am not being rude, its just that I get a lot of letters from all different groups of people and I need to know who is writing me about what. I would also like to know how you found my page. Don't be afraid to write me, I'm realy a nice person and at this time I have been acquitted of all those murders. :) (Ha Ha Haa Haaa)\nCost\nAt this time Newtsio is free for any one to use unless you are Steve Jobs or a Microsoft employee. For them it will cost $10 a person. I am poor so I am taking donations to help me get through school. If you want me to personnalize a copy of the program with your name in the about window then send me $10 and your email address or $15 and I will mail the program to you via snail mail.\nLicense\nDates:\nFile Created on 10/25/1999\nLicense Last Modified on 10/25/1999\nNewtsio was created on x/x/1999\n\n\t•\tI own the code to the program.\n\t•\tI allow every one other then Steve Jobs and Microsoft employees to use this product without a charge.\n\t•\tNewtsio, its code, and the program itself is my intelectual property.\n\t•\tI want to be notified if Newtsio is put on any distributions (such as CDs or web arcives), but if I do not respond after 90 days then Newtsio can be included. Newtsio must be included with this HTML file.\n\nSorry if this looks bad, I am not a lawyer.\nLast update: 09/14/2000\nBack\n\nMade with a Macintosh",
+   "chars": 6608
+  }
+ ],
+ "images": [
+  {
+   "file": "newtsio.gif",
+   "src": "media/a343154c1944/newtsio.gif"
+  }
+ ],
+ "files": [
+  {
+   "file": "Newtsio.zip",
+   "size": 28734,
+   "role": "archive",
+   "download": "added/applications/calculator/Newtsio/Newtsio.zip",
+   "added": true
+  },
+  {
+   "file": "calculator.hqx",
+   "size": 34429,
+   "role": "archive",
+   "download": "added/applications/calculator/Newtsio/calculator.hqx",
+   "added": true
+  },
+  {
+   "file": "calculator.sit",
+   "size": 24848,
+   "role": "archive",
+   "download": "added/applications/calculator/Newtsio/calculator.sit",
+   "added": true
+  },
+  {
+   "file": "Newtsio.zip/Newtsio/calculator.pkg",
+   "size": 73704,
+   "role": "package",
+   "download": "unpacked/ec5c9f5c392d/calculator.pkg",
+   "added": true
+  },
+  {
+   "file": "Newtsio.zip/Newtsio/Newtsio.htm",
+   "size": 12736,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "calculator.hqx/calculator.pkg",
+   "size": 73704,
+   "role": "package",
+   "download": "unpacked/ec5c9f5c392d/calculator.pkg",
+   "added": true
+  },
+  {
+   "file": "calculator.pkg",
+   "size": 73704,
+   "role": "package",
+   "download": "added/applications/calculator/Newtsio/calculator.pkg",
+   "added": true
+  },
+  {
+   "file": "calculator.sit/calculator.pkg",
+   "size": 73704,
+   "role": "package",
+   "download": "unpacked/ec5c9f5c392d/calculator.pkg",
+   "added": true
+  },
+  {
+   "file": "newtsio.gif",
+   "size": 10675,
+   "role": "image",
+   "src": "media/a343154c1944/newtsio.gif",
+   "download": "added/applications/calculator/Newtsio/newtsio.gif",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

@@ -1,0 +1,36 @@
+{
+ "id": "utilites-keyboards-typepalette",
+ "docs": [
+  {
+   "file": "typepalette.sit/TypePalette readme",
+   "kind": "text",
+   "text": "TYPEPALLETTE\nTypePalette  is an unobtrusive palette containing some characters that are hard to enter by hand.\n The window can be dragged by dragging the grey square near the right end.\n The close box is drawn oddly, but works fine.\n\nAll of the options require that there be a current \"insertion point.\"  Tap once in the text where you want changes to apply if you aren't sure where the insertion point is.\n\nIn order, the options are:\n<-    delete previous character\ncr    (carriage return) return key\n       (space)  space key\n&     types a space followed by the & symbol\n•     types a carriage return followed by the • symbol (for bullet lists)\n.       types  .\n,       types  ,\n(       types a space followed by the ( symbol\n)       types  )\n'        types '\n:        types :\n-       types -\n?       types \"\ntb      types a tab character\nall     selects all the text\n\nCopyright S. Milllman 1994 (StephenM35@aol.com)",
+   "chars": 918
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "typepalette.sit",
+   "size": 4306,
+   "role": "archive",
+   "download": "added/utilites/keyboards/TypePalette/typepalette.sit",
+   "added": true
+  },
+  {
+   "file": "typepalette.sit/Qtype.pkg",
+   "size": 9236,
+   "role": "package",
+   "download": "unpacked/5aabe8b0ca3f/Qtype.pkg",
+   "added": true
+  },
+  {
+   "file": "typepalette.sit/TypePalette readme",
+   "size": 922,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

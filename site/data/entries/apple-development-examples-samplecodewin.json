@@ -122,12 +122,6 @@
    "chars": 925
   },
   {
-   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Localization/CreatingALocale-1/CreatingALocale.README.txt",
-   "kind": "text",
-   "text": "Newton Developer Technical Support Sample Code\nLocale Samples  -  \"24 Hour\" & \"lower case\"\nby Henry Cate for Newton Developer Technical Support\nCopyright © 1996 by Apple Computer, Inc.  All rights reserved.\n\nYou may incorporate this sample code into your applications without\nrestriction.  This sample code has been provided \"AS IS\" and the\nresponsibility for its operation is 100% yours.  You are not permitted to\nmodify and redistribute the source as \"DTS Sample Code.\" If you are going\nto re-distribute the source, we require that you make it clear in the\nsource that the code was descended from Apple-provided sample code, but\nthat you've made changes.\n\n\nThe sample illustrates how to change the Newton ® OS Locale Bundle.\nThe new locale makes the Newton ® PDA use a 24 hour clock, and changes\nthe days of the week & months of the year to appear in lower case.\n\nThis sample was done as an auto part, so the InstallScript is not\nEnsuredInternal'd.  If you want an Application to create and add a\nlocale at install time, you can make two methods as part of the base,\nthen the InstallScript & RemoveScript will each call one of the\nmethods.  This will save some space in the internal heap.  Note the\nremove locale method you define as part of the base will have to be\nensured internal in the InstallScript.\n\nCheck the \"Localizing Newton Applications\" in the Newton Programmer's\nGuide for more information about locales.  For more information about\nhow to handle the card  being pulled problem read the article \"Newton\nstill needs the card you removed.\"\n\nBe aware that changing the day and time formats can affect how the\nsystem parses the string.  So if you change one of these formats, make\nsure you use the correct dictionary in the built in locales.\n\n\nHere are some points to be aware of:\n\n1) Currently NTK 1.6 has trouble down loading the \"lower case\" package\na second time, ie when it already exists on the Newton ® PDA.  We are\ninvestigating this problem.  For now delete the package on the\nNewton ® PDA before down loading the new version.\n\n2) These samples will not run on 1.x Newton OS.  Overriding any of the\nfollowing slots in a locale bundle can generate errors:\n\n  - days of week (long, abbr, terse or short);\n  - month names (long, abbr, terse or short);\n  - decimal point\n  - group separator (i.e. the thousand separator)\n  - negative number prefix\n  - nagative number suffix\n  - currency prefix\n  - currency suffix\n\nTypically the Newton will work for a little while, and then the user\nwill get a message about one of the above slots in the locale bundle,\nor the Newton will generate bus errors.  These bus errors will be\nusually  indicated in error dialogs by large positive error numbers.\nThe problem occurs because objects can move around in the NewtonScript\nheap, and the 1.x OS does not respond properly when this happens\nwith locale information.\n\nYou can work around this problem by making sure that the contents of\nall the slots in your locale frame reside in your package and not in\nthe NewtonScript heap.  Strings are normally created using the string\nliteral statement (\"somestring\") so they reside in your package.  With\nan array or frame, you must be careful to avoid using the normal array\nor frame constructor statement ([] or {}) which generates a new array\nor frame in the NewtonScript heap.  Instead, you can use the syntax\nfor an array or frame literal ('[] or '{}) to ensure that the frame\nresides in your package.  You could also create a build-time constant\nfor the frame or array and reference the constant in your locale frame.\n(See p 1-9 of the NewtonScript Reference manual for more information\non array and frame literals.)\n\nBelow is a locale sample which should work, but doesn't in the Newton\n1.x OS.  To illustrate the basic principle we'll just change the short\nversion of the day of the week to lower case and make the decimal point\nan asterisk.\n\nlocal usLocaleBundle := call kFindLocaleFunc with (\"U.S.\");\nlocal usLongProto := usLocaleBundle.longDateFormat;\nlocal myLocaleBundle := {\n\t_proto: usLocaleBundle,\n\ttitle: \"lower case US:PIEDTS\",\n\tdecimalPoint: \"*\",\n\tlongDateFormat: {\n\t\t_proto: usLongProto,\n\t\tshortDofWeek:  [\"s\",\"m\",\"t\",\"w\",\"t\",\"f\",\"s\"],\n\t\t},\n\t};\ncall kAddLocalefunc with (myLocaleBundle);\nSetLocale (myLocaleBundle.title);\n\nBecause the shortDofWeek array is constructed in the NewtonScript heap,\nafter awhile it will be moved to some new location in the heap, and\nthen a bus error would be generated.\n\nHere is a work around:\n\nlocal usLocaleBundle := call kFindLocaleFunc with (\"U.S.\");\nlocal usLongProto := usLocaleBundle.longDateFormat;\nlocal myLocaleBundle := {\n\t_proto: usLocaleBundle,\n\ttitle: \"lower case US:PIEDTS\",\n\t// no changes needed for string literals\n\tdecimalPoint: \"*\",\n\tlongDateFormat: {\n\t\t_proto: usLongProto,\n\t\t// added single quote to make array literal\n\t\tshortDofWeek:  '[\"s\",\"m\",\"t\",\"w\",\"t\",\"f\",\"s\"],\n\t\t},\n\t};\ncall kAddLocalefunc with (myLocaleBundle);\nSetLocale (myLocaleBundle.title);\n\nNote the only change in the new version is the single quote in front\nof the shortDofWeek array.  This single quote says make the array a\nliteral, as opposed to dynamically creating the array each time the\nfunction is executed.  The array will be created when the function\nis compiled, and the same array will be used each time the function\nis executed.\n\nNow when NTK compiles the above function, the array will be created\nand stored in the package.  (If the same code was typed into the\ninspector, the function, and hence the array, will reside the\nNewtonScript heap and so the bus errors will still happen.)  By\nhaving NTK create the array and store it in the package, the array\nwouldn't be moved around.  This avoids the problem which produces\nthe bus error.\n\nAlso note because strings are usually created as string literals, the\nnew decimalPoint string will be in the package.  So normally the\nstrings in the list above wouldn't be a problem, but the developer\nwill need to be aware of the potential for trouble with these slots.\n\nBecause the data for the locale bundle exists in a package, we have\nto be prepared for the Application being removed or deleted.  To do\nthis cleanly we'll need to save the locale bundle being used before\nthe new locale is installed, and restore it after the application is\nremoved.  Here is a sample of how to do it:\n\nInstallScript := func(partFrame)\nbegin\n        // get current the locale title, and save\n        local oldLocale := GetLocale ();\n        partFrame.oldLocaleTitle := oldLocale.title;\n        call partFrame.theForm.RegisterLocale with ();\nend;\n\nRemoveScript :=  func(partFrame)\nbegin\n   // restore old locale\n   SetLocale(partFrame.oldLocaleTitle);\n   call kRemoveLocaleFunc with (\"lower case US:PIEDTS\");\nend;\n\nNotice in the InstallScript we make a call to a RegisterLocale function\nin the base view of the application.  The RegisterLocale function would\ncontain the example locale-replacement code in the first example.  We do\nthis because for form parts (applications) the system does an\nEnsureInternal on the InstallScript before it is called.  This\nduplicates the entire function (including strings, frames, and arrays\nused in that function) into the NS heap.\n\nTo work around this, we move the function that adds the locale (and\ncontains the new locale bundle) to a slot in theForm, which is the\ntemplate for the application's base view and which does not get\nEnsureInternal'd, and then we call that function.  (Another workaround\nmight be to put the template for the locale bundle itself in the base\nview and have the installScript clone that template, set the _proto\nslots appropriately, and then register and set the locale bundle.",
-   "chars": 7659
-  },
-  {
    "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Modem Setup/Modem Setup-2/README.ModemSetup.txt",
    "kind": "text",
    "text": "Modem Setup Installer 2.0\n\nBy Jim Schram, Avi Weiss, Rob Ober, Scott Leahy\nCopyright (c) 1995 Apple Computer, Inc.  All rights reserved.\n\n\nThis project allows you to build modem setups for use with\nthe 2.0 or later Newton operating system ONLY.  Modem setups\ncreated with this project can NOT be used on Newtons running\nthe 1.x operating system.\n\n1)  Copy the entire project and rename the Project File appropriately.\n2)  Change the Package Name in Project Settings.\n3)  Edit the constants in Project Data for your modem & local language.\n4)  Recompile and download.\n\nThe project is built as an auto part which installs a modem setup\nconfiguration into the system and then removes itself.\n\nBe certain to use an INTEGER value for the kVersion version number.  This\nis necessary because the installation script will compare the version\nnumber of the modem setup being installed with the version already\ninstalled (if any) and confirm the installation with the user\naccordingly.",
@@ -174,12 +168,6 @@
    "kind": "text",
    "text": "/*\n**      Newton Developer Technical Support Sample Code\n**\n**      protoNumberPicker_TDS, a more versatile number picker proto\n**\n**      by Jeremy Wyld, Newton Toolbox Engineering\n**\t\t     Maurice Sharp, Newton Developer Technical Support\n**\n**      Copyright © 1996 by Apple Computer, Inc.  All rights reserved.\n**\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation is 100% yours.  You are not\n**      permitted to modify and redistribute the source as \"DTS Sample Code.\"\n**      If you are going to re-distribute the source, we require that you\n**      make it clear in the source that the code was descended from\n**      Apple-provided sample code, but that you've made changes.\n*/\n\nThis sample gives you a replacement for the Newton OS 2.0 ROM protoNumberPicker.\nIt has more functionality than the built-in ROM proto.\nWe recommend that you use this proto wherever you would normally use protoNumberPicker.\n\nNOTE: there are a number of constants defined for protoNumberPicker_TDS. Instead of\nincluding these in a text file they are defined in the beforeScript of the\nprotoNumberPicker. These constants are only used in the implementation of\nprotoNumberPicker_TDS, they are not required to use the API.\n\n\nDOCUMENTATION\n-------------\nWe kept the basic API the same as the builtin protoNumberPicker.\n\nSlots\n-----\n\nmaxValue\n\n\tAn integer that is the maximum value for the picker. Must be no greater\n\tthan 100000000. Once the picker is displayed, you may change the value of\n\tmaxValue using SetValue.\n\n\nminValue\n\n\tAn integer that is the minimum value for the picker. Must be no smaller\n\tthan -100000000. Once the picker is displayed, you may change the value of\n\tminValue using SetValue.\n\n\nvalue\n\n\tThe current value displayed by the picker. This is an integer number in the\n\trange 100000000 to -100000000.  Once the picker is displayed, you may\n\tchange the value using SetValue.\n\n\nshowLeadingZeros\n\n\tControls the display of leading zeros. Set to TRUE to show leading zeros,\n\tor NIL to hide them. Once the picker is displayed, you may change the value\n\tof showLeadingZeros using SetValue.\n\n\nshowSign\n\n\tControls the display of the +/- sign in front of the number. Set to TRUE to\n\tdisplay the sign, NIL to hide it. Once the picker is displayed, you may\n\tchange the value of showSign using SetValue.\n\n\nviewBounds\n\n\tMust be set to a value that is large enough to display all the digits and\n\tthe +/- sign if you set showSign to TRUE.\n\n\tThe height of the view must be 28 pixels. The width is 23 pixels per digit\n\tplus 16 pixels if you display the +/- sign.",
    "chars": 2688
-  },
-  {
-   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Pickers Popups and Overviews/protoOverview-1/protoOverview.README.txt",
-   "kind": "text",
-   "text": "/*\n**      Newton Developer Technical Support Sample Code\n**\n**      protoOverview, how to use protoOverview\n**\n**      by Maurice Sharp, Newton Developer Technical Support\n**\n**      Copyright © 1995 by Apple Computer, Inc.  All rights reserved.\n**\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation is 100% yours.  You are not\n**      permitted to modify and redistribute the source as \"DTS Sample Code.\"\n**      If you are going to re-distribute the source, we require that you\n**      make it clear in the source that the code was descended from\n**      Apple-provided sample code, but that you've made changes.\n*/\n\nThis sample shows a working protoOverview. It illustrates the minimal\namount of work you have to do to get one working. See the documentation\n(either Q&A or post beta Newton Programmers Guide - System) for more\ninformation on protoOverview.\n\nAll the useful information is in the protoOverview portion of the\nprotoOverview.t layout. Almost all the slots are important.",
-   "chars": 1126
   },
   {
    "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Pickers Popups and Overviews/protoSlimPicker-1/README.protoSlimPicker.txt",
@@ -270,12 +258,6 @@
    "kind": "text",
    "text": "Newton Developer Technical Support Sample Code\nInkTranslate, Ink/Stroke sample.\nby J. Christopher Bell\nCopyright © 1995 by Apple Computer, Inc.  All rights reserved.\n\nYou may incorporate this sample code into your applications without\nrestriction.  This sample code has been provided \"AS IS\" and the\nresponsibility for its operation is 100% yours.  You are not permitted to\nmodify and redistribute the source as \"DTS Sample Code.\" If you are going\nto re-distribute the source, we require that you make it clear in the\nsource that the code was descended from Apple-provided sample code, but\nthat you've made changes.\n\n\nThis example shows how to use Newton 2.0 ink and stroke bundle APIs to\ntranslate an \"ink\" structure in an edit view to points.\n\n  Edit View ink:                             --> a points (x,y) structure\n  (a undocced binary object in Newton 1.x)\n\n\nNote that in the edit view, ink is clustered into paragraph children\ncontaining stroke bundles, each of which could contain *several* strokes.\nAfter the translation, the data is just grouped into a list of\npoint-arrays to be passed to MakePolygon().",
    "chars": 1114
-  },
-  {
-   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Text Input/Keys-4/README.Keys.txt",
-   "kind": "text",
-   "text": "Keys\nCopyright © 1993-95 Apple Computer, Inc. All rights reserved.\nMaurice Sharp and Christopher Bell.\n\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation is 100% yours.  You are not\n**      permitted to modify and redistribute the source as \"DTS Sample Code.\"\n**      If you are going to re-distribute the source, we require that you\n**      make it clear in the source that the code was descended from\n**      Apple-provided sample code, but that you've made changes.\n\nThis sample shows how to do a keyboard.\n\nA keyboard really has 2 parts. One is a view to put the keys in, the other is\nthe keys themselves. The container view is usually a protoKeyboard. The keys\nare defined using a protoKeyPad.\n\n\nprotoKeyboard\n-------------\n\n1. protoKeyboard is invisible by default.\n\nThat is what the text button is for. It will send the protoKeyboard a Toggle\nmessage so that it will show up.\n\n2. protoKeyboard has a saveBounds slot that will default to the viewBounds\n   slot. This is done from the afterScript in the protoKeyboard.\n\n3. protoKeyboard includes behavior for dragging the keyboard around and for\n   moving itself off of the current key view (see Chap 16).\n\n4. protoKeyboard does not include a closeBox, you need to include one if\n   you want the Keyboard to go away.\n\n\nprotoKeyPad\n-----------\n\nThis is the proto you use to construct the actual keys. In general, you will\ndraw this proto out in a protoKeyboard, but this is not required.\n\nThe important part of this proto is the keyDefinitions slot. This defines\nwhat the keys look like (the keyLegend, i.e., what are the key caps), and what\ngets typed when a key is pressed (keyResult). The manual documents the possible\nvalues (5-8..11).\n\nThe keyArrayIndex slot permits particular keys to display and print different\nvalues depending on an integer slot in this proto. For instance, to permit\ntwo different values for a key, you can supply two-element arrays for both\nthe keyLegend and keyResult. The keyboard will use the first element in the\narray if keyArrayIndex is 1, or the second element if keyArrayIndex is 2. We\nuse a method defined as a slot in our keyPad view to actually do the toggling.\nThe SetValue call in :toggleCharacter() refreshes the view to reflect the\nchange, as well as change the value of the keyArrayIndex slot.\n\nWe call the :toggleCharacter method when the $b key is pressed.  This is done\nin the keyPressScript.  Earlier versions of the sample called :toggleCharacter\nin the keyResult function in the definition of the $b key.  This function is\ncalled when the keypad is refreshed in addition to when a key is pressed, so\nit is not suitable for using to call the toggle method.  In NewtonOS 2.0, a\nfeature has been added that allows both the keyPressScript to be called and\nthe normal keyboard handling to happen.  This feature is enabled by setting\na slot in the keypad called 'newt_feature to non-NIL.\n\nOther Bits to Look At\n---------------------\n\nThe button is used to toggle the keyboard state (open or closed). It also sets\nthe current key view to the paraView if the keyboard is about to be opened.",
-   "chars": 3226
   },
   {
    "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Text Input/QWERTY-3/README.Qwerty.txt",
@@ -554,12 +536,6 @@
    "chars": 42
   },
   {
-   "file": "DTSTRGSP.ZIP/SOUPTOR4.TXT",
-   "kind": "text",
-   "text": "/*\n**      Newton Developer Technical Support Sample Code\n**\n**      SoupTour v4 - a quick walk through the soup features, 2.0 Savvy\n**\n**      by Bob Ebert, David Levy and Kent Sandvik, Newton Developer Technical Support\n**\n**      Copyright © 1993-1995 by Apple Computer, Inc.  All rights reserved.\n**\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation is 100% yours.  You are not\n**      permitted to modify and redistribute the source as \"DTS Sample Code.\"\n**      If you are going to re-distribute the source, we require that you\n**      make it clear in the source that the code was descended from\n**      Apple-provided sample code, but that you've made changes.\n*/\n\n\n// To use:\n//\tCopy/Paste into NTK inspector.\n//\tSelect blocks of code.\n//\tHit ENTER to evaluate.\n\n\n// create a prototypical soup entry. This should really be a\n// constant. This is used so that all pizza soup entries will\n// share the same frame map, thus saving space.\n\nkSoupEntry := {name: nil, xtension: nil, crust: nil, size: nil,\n\t\t\t\t\ttoppings: nil, cost: nil};\n\n// create a simulated app symbol for the soup xmit functions.\nkAppSymbol := '|SoupTour:PIEDTS|;\n\n// now a function to return a new entry:\n\nNewPizza := func(name, xtension, crust, size, toppings, cost)\nbegin\n\tlocal newPizza := Clone(kSoupEntry) ;\n\tnewPizza.name := name;\n\tnewPizza.xtension := xtension ;\n\tnewPizza.crust := crust ;\n\tnewPizza.size := size ;\n\tnewPizza.toppings := toppings ;\n\tnewPizza.cost := cost ;\n\t// return the pizza\n\tnewPizza ;\nend;\n\n\n// get a reference to the RAM store\n// as a rule you would use unionSoup\n// to get at the combination of RAM and card\ntheStore:= getStores()[0];\n\n// create a soup with four indexes based on different slots\nthePizzas:= theStore:CreateSoupXMit(\"pizzaSoup\",\n[ {structure: 'slot, path: 'name, type: 'string},\n  {structure: 'slot, path: 'size, type: 'int},\n  {structure: 'slot, path: 'crust, type: 'symbol},\n  {structure: 'slot, path: 'cost, type: 'real}],\nkAppSymbol);\n\n// add some entries to my soup, I could omit or add slots at this stage\nthePizzas:AddXmit(call newPizza with (\"Keith\", 2242, 'deep, 12,\n\t\t\t\t\t[\"cheese\",\"pepperoni\",\"sausage\"], 12.75), kAppSymbol);\n\n// more of the same for a little while\nthePizzas:AddXmit(call newPizza with (\"Nige\", 2241, 'thin, 22,\n\t\t\t\t\t[\"cheese\",\"pepperoni\",\"sausage\",\"pineapple\"], 19.25), kAppSymbol);\n\nthePizzas:AddXmit(call newPizza with (\"Billy Boy\", 2542, 'deep, 16,\n\t\t\t\t\t[\"cheese\",\"pepperoni\"], 9.95), kAppSymbol);\n\nthePizzas:AddXmit(call newPizza with (\"Fiona\", 2530, 'thin, 10,\n\t\t\t\t\t[\"cheese\",\"pepperoni\",\"sausage\",\"anchovies\"], 11), kAppSymbol);\n\nthePizzas:AddXmit(call newPizza with (\"Entropy Dave\", 2242, 'thin, 12,\n\t\t\t\t\t[\"cheese\",\"dead animal\",\"heat\"], 15.35 ), kAppSymbol);\n\n// let’s see what indexes are installed\nthePizzas:GetIndexes();\n\n// an example query against a symbol slot\nmyCrustCursor := thePizzas:Query({indexPath: 'crust});\n\n// what have we gotten, check what the cursor points to\nmyCrustCursor:Entry();\n\n// advance to the next one\nmyCrustCursor:Next();\n\n// and the next one as well, notice that the symbols were\n//  kept indexed alphabetically\nmyCrustCursor:Next();\n\n// a reset puts us back to where we started\nmyCrustCursor:Reset();\n\n// lets see just how many pizzas have crusts\nmyCrustCursor:CountEntries()\n\n// we can go straight to the first item which matches our key\n// criterion\nmyCrustCursor:GotoKey('thin);\n\n\n// another useful query may be to find all people that\n// are into thin crust pizza.\n\nmyThinCursor := thePizzas:Query({indexpath: 'crust,\n\t beginKey: 'thin, endKey: 'thin});\n\n// count 'em\nmyThinCursor:CountEntries();\n\n// get the last one\nmyThinCursor:ResetToEnd();\n\n// back up one\nmyThinCursor:Prev()\n\n// and again\nmyThinCursor:Prev()\n\n// now there are no more\nmyThinCursor:Prev()\n\n// use beginKey/endKey to limit the range of a cursor in an index.\n\n\n// you can use a similar technique to get a range of\n// numbers, like those who like their pizza between 10 and 16 dollars...\nmyCheapCursor := thePizzas:Query({indexPath: 'cost,\n\t beginKey: 10.0, endKey: 16.0});\n\n// lets get a list of people who like cheap pizzas\nMapCursor(myCheapCursor, func(entry) entry.name);\n\n\n// in this case we set up another cursor against a different\n// indexed slot, and then supply numeric input to the the\n// GotoKey method\nmySizeCursor := thePizzas:Query({indexPath: 'size});\nmySizeCursor:GotoKey(16);\n\n\n// and naturally we can do much the same thing with string keys\nmyNameCursor := thePizzas:Query({indexpath: 'name});\nmyNameCursor:Entry();\n\nmyNameCursor:GotoKey(\"Fiona\");\n\n\n// here we make a query against a series of words which we\n// might want find in a frame.  Notice that we get a nil\n// cursor back, since the system requires every word to be\n// present in order for a match\nmyHotCursor := thePizzas:Query({words: [\"heat\", \"dust\", \"entropy\"]});\nmyHotCursor:Entry();\n\n// sure enough, there are no matches\nmyHotCursor:CountEntries();\n\n// here of course it works\nmyHotCursor:= thePizzas:Query({words: [\"heat\", \"entropy\"]});\nmyHotCursor:CountEntries();\n\nmyHotCursor:Entry();\n\n\n// More useful, a simple way to extract all the pepperoni entries\n// we also use the 'name index to get the pepperoni lovers in alphabetical order\nmyPepperoniCursor := thePizzas:Query({indexPath: 'name, words: [\"pepperoni\"]});\nmyPepperoniCursor:CountEntries();\n\n// also a simple example of moving through the cursor\nmyPepperoniCursor:Move(3);\n\n// NOTE: this move is an O(n) (order n) move. That is\n// you may think it goes to the item 3 places away\n// really quickly, but in reality, the above statement\n// is almost equivalent of doing 3 seperate moves!\n\n\n// here we set up a query which will pass every entry to the\n// function defined in validTest.  If the test returns non-nil\n// then the entry is counted as a match.  In this case it\n// checks for people whose extension starts with “22”\nmyXtnCursor := thePizzas:Query({validTest: func (entry)\n\tbegin\n\t\tif floor(entry.xtension/100.0)=22 then 1 else nil\n\tend});\n\n// look at the first few entries\nmyXtnCursor:Entry();\n\nmyXtnCursor:Next();\n\n// next we add an element to the toppings array\nAddArraySlot(myXtnCursor:Entry().toppings, \"chocolate\");\n\nmyXtnCursor:Entry();\n\n\n// this effectively does a “revert” to the last saved entry,\n// so the chocolate element is now gone\nEntryUndoChanges(myXtnCursor:Entry());\nmyXtnCursor:Entry();\n\n\n// however since Nige likes chocolate, we will add it\n// permanently by making the change and “saving” it by\n// calling EntryChangeXmit()\n// the curious may notice the system adding slots to the\n// entries as they are manipulated\nAddArraySlot(myXtnCursor:Entry().toppings, \"chocolate\");\nEntryChangeXmit(myXtnCursor:Entry(), kAppSymbol);\nmyXtnCursor:Entry();\n\n\n// lastly, here is a simple traversal of soup entries to\n// calculate the total tip on the pizzas\nCalcTip := func()\n\tbegin\n\t// here MapCursor applies each element returned by the query\n\t// call, in this call all entries, to a function which\n\t// returns a tip on each pizza\n\n\t// these returned tips are collected into an array which the\n\t// foreach loop runs through to accumulate the total tip into\n\t// theTip\n\t\tlocal theTip := 0 ;\n\t\tforeach tip in MapCursor(thePizzas:Query({}),\n\t\t\t\tfunc (entry) (entry.cost * 0.15)) do\n\t\t\ttheTip:= theTip + tip;\n\t\ttheTip ;\n\tend\n\n// this will print the tip rounded appropriately\nFormattedNumberStr(call calcTip with (), \"%.2f\");\n\n// NOTE: you really need to do more than this if you\n//       want to print out monitary units in a locale\n//\t\t   independant way, see the Newton Programmers Guide for more info\n\n// Finally, remove our dear soup that we have used for this experiment.\n\n// First check out if the soup is still there, should be\nGetStores()[0]:GetSoupNames();\n\n// Get access to the soup itself\nthePizza := GetStores()[0]:GetSoup(\"pizzaSoup\");\n\n// Remove Myself from the store, if nil returned things are fine\nthePizza:RemoveFromStoreXmit(kAppSymbol);\n\n// Check out if the soup is still there?\nGetStores()[0]:GetSoupNames();\n\n// now be really nice and nil out the cursor variables\n// and soup variables.\n// this is what you often MUST do when you quit an App, or else\n// you'll leave lots of large objects in the heap.\n\nthePizzas := nil ;\nmyCrustCursor := nil ;\nmyThinCursor := nil ;\nmyCheapCursor := nil ;\nmySizeCursor := nil ;\nmyHotCursor := nil ;\nmyPepperoniCursor := nil ;\nmyXtnCursor := nil ;\n\n// are we having fun yet?\n\n\n// example of how to dump soup contents\nDumpNameSoup := func()\nbegin\n\tlocal theSoup, c, val;\n\n\t// get soup\n\ttheSoup := GetUnionSoup(\"Names\");\n\n\t// create a cursor (no index spec means use default order, all entries)\n\tlocal c := theSoup:Query({});\n\n\t// while valid entries, dump the name information out\n\tval := c:Entry();\n\twhile val do\n\t\tbegin\n\t\t\tif(val.name.class = 'person) then\n\t\t\tbegin\n\t\t\t\t// modify this as you wish\n\t\t\t\tprint(val.name.last);\n\t\t\t\tprint(val.name.first);\n\t\t\t\tprint(val.city);\n\t\t\t\tprint(\"\\n\");\n\t\t\tend;\n\t\t\tval := c:Next();\n\t\tend\nend; // big end\n\ncall DumpNameSoup with ();\n\n\n// example of how to create an empty soup (delete all entries if it exists)\n\nCreateEmptySoup := func(store, soupName, indexes)\nbegin\n\tlocal s := store:GetSoup(soupName);\t\t// get access to the soup\n\n\tif s then\t\t// if not NIL\n\t\ts:RemoveAllEntries();\t\t\t\t\t// purge\n\telse\n\t\ts := store:CreateSoup(soupName, indexes);\n\n\treturn s;\t\t// return the soup again\nend;\n\ncall CreateEmptySoup with (GetStores()[0], \"Test:PIEDTS\",\n\t\t\t\t\t       '[{structure: slot, path: theSlotName, type: string}]);",
-   "chars": 9563
-  },
-  {
    "file": "ENDPONTS.ZIP/NAMEMAP.TXT",
    "kind": "text",
    "text": "Basic LlamaTalk-1\tBSCLLMTL\nBasic Modem-2\tBASCMDM2\nBasic Serial-1\tBASCSRL1\nComms FSM-2\tCMMSFSM2",
@@ -692,12 +668,6 @@
    "chars": 170
   },
   {
-   "file": "APPLCTND.ZIP/CHEZDTS1/CHEZDTS.TXT",
-   "kind": "text",
-   "text": "// Text of project ChezDTS written on 5/22/96 at 8:07 PM\n// Beginning of text file ChezDTS constants\n/*\n**      Newton Developer Technical Support Sample Code\n**\n**      Chez DTS - How to register application pieces and not waste heap\n**\n**      by David Fedor, Newton Developer Technical Support\n**\n**      Copyright © 1996 by Apple Computer, Inc.  All rights reserved.\n**\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation is 100% yours.  You are not\n**      permitted to modify and redistribute the source as \"DTS Sample Code.\"\n**      If you are going to re-distribute the source, we require that you\n**      make it clear in the source that the code was descended from\n**      Apple-provided sample code, but that you've made changes.\n*/\n\n// This is the symbol for the global registry\nconstant kChezDTSFrame := '|ChezDTSRegistry:DTS|;\n\n// This is the symbol for the main application's base view\nconstant kChezDTSAppSym := '|ChezDTS:DTS|;\n\n\n// The kChezDTSRegisterFunc and kChezDTSUnRegisterFunc functions are\n// just called by the auto parts... they're not used by the app at all.\n\nDefConst('kChezDTSRegisterFunc, func(sym, frame)\n\tbegin\n\t\t// create the registry if necessary\n\t\tif not IsFrame(GetGlobalVar(kChezDTSFrame)) then\n\t\t\tDefGlobalVar(EnsureInternal(kChezDTSFrame), TotalClone('{}));\n\n\t\t// register this object\n\t\tGetGlobalVar(kChezDTSFrame).(EnsureInternal(sym)) := frame;\n\n\t\t// let the app know things changed.\n\t\tAddProcrastinatedCall(kChezDTSAppSym,\n\t\t\tfunc() if GetRoot().(kChezDTSAppSym) then\n\t\t\t\tGetRoot().(kChezDTSAppSym):?ThingsChanged(), nil, 1);\n\tend);\n\nDefConst('kChezDTSUnRegisterFunc, func(sym)\n\tbegin\n\t\t// unregister this object\n\t\tRemoveSlot(GetGlobalVar(kChezDTSFrame), sym);\n\n\t\t// let the app know things changed.\n\t\tAddProcrastinatedCall(kChezDTSAppSym,\n\t\t\tfunc() if GetRoot().(kChezDTSAppSym) then\n\t\t\t\tGetRoot().(kChezDTSAppSym):?ThingsChanged(), nil, 1);\n\tend);\n// End of text file ChezDTS constants\n// Beginning of file ChezDTS form\n\n// Before Script for \"baseview\"\n/*\n**      Newton Developer Technical Support Sample Code\n**\n**      Chez DTS - How to register application pieces and not waste heap\n**\n**      by David Fedor, Newton Developer Technical Support\n**\n**      Copyright © 1996 by Apple Computer, Inc.  All rights reserved.\n**\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation is 100% yours.  You are not\n**      permitted to modify and redistribute the source as \"DTS Sample Code.\"\n**      If you are going to re-distribute the source, we require that you\n**      make it clear in the source that the code was descended from\n**      Apple-provided sample code, but that you've made changes.\n*/\n\nbaseview :=\n    {viewBounds: {left: 15, top: 15, right: 85, bottom: 60},\n     viewFlags: 1,\n     viewFormat: 50332241,\n     declareSelf: 'base,\n     ThingsChanged:\n       func()\n       \tbegin\n       \t\tif thelist then\t\t// We might not be open when this method is called...\n       \t\t\tthelist:RedoDisplay();\n       \tend,\n     reorienttoscreen:\n       // Allow the app to work when the screen is rotated.\n       // The viewBounds are proportional to the screen size,\n       // so we don't care at all what size screen we're on.\n\n       ROM_DefRotateFunc\t,\n     viewJustify: -67108864,\n     debug: \"baseview\",\n     viewClass: 74\n    };\n\n_view000 :=\n    {title: \"Chez DTS\",\n     viewBounds: {left: 0, top: 3, right: 112, bottom: 19},\n     viewJustify: 22,\n     _proto: @229\n    };\nAddStepForm(baseview, _view000);\n\n\n_view001 :=\n    {text: \"Tonight's specials are:\",\n     viewBounds: {left: 6, top: 24, right: 150, bottom: 40},\n     _proto: @218\n    };\nAddStepForm(baseview, _view001);\n\n\nthelist :=\n    {viewBounds: {left: 15, top: 40, right: -17, bottom: -20},\n     viewFlags: 35,\n     viewFont: simpleFont9,\n     viewFormat: 337,\n     viewLineSpacing: 11,\n     redoDisplay:\n       func()\n       begin\n       \tlocal thetext;\n\n       \t// just to make sure, check that the frame exists\n       \tif not IsFrame(GetGlobalVar(kChezDTSFrame)) then\n       \t\tthetext := \"\";\n       \telse\n       \t\t// Get the titles for each installed element, with a carriage return between each one.\n       \t\t// (I added a space at the front of each line to make it look a little better.)\n       \t\tthetext := Stringer(foreach v in GetGlobalVar(kChezDTSFrame) collect \" \" & v.title & $\\n);\n\n       \t// stick the list in our paragraph view\n       \tif strlen(thetext) >0 then\n       \t\tSetValue(self, 'text, thetext);\n       \telse\n       \t\t// No auto parts have been registered!  The cupboard is bare!\n       \t\tSetValue(self, 'text, \"\\n\\n    (Sorry, we're closed!)\");\n\n       end,\n     viewSetupFormScript:\n       func()\n       \tbegin\n       \t\tself:RedoDisplay();\n       \tend,\n     viewJustify: 240,\n     debug: \"thelist\",\n     viewClass: 81\n    };\nAddStepForm(baseview, thelist);\nStepDeclare(baseview, thelist, 'thelist);\n\n\n_view002 := {_proto: @166};\nAddStepForm(baseview, _view002);\n\n\nconstant |layout_ChezDTS form| := baseview;\n// End of file ChezDTS form",
-   "chars": 5241
-  },
-  {
    "file": "APPLCTND.ZIP/CHEZDTS1/NAMEMAP.TXT",
    "kind": "text",
    "text": "ChezDTS\tCHEZDTS.ntk\nChezDTS constants\tCHZDTSCN.txt\nChezDTS form\tCHZDTSFR.lyt\nChezDTS.text\tCHEZDTS.txt\nFrench Onion\tFRENCHNN.ntk\nFrench Onion autopart\tFRNCHNNT.txt\nFrench Onion.text\tFRENCHNN.txt\nGnocchi\tGNOCCHI.ntk\nGnocchi autopart\tGNCCHTPR.txt\nGnocchi.text\tGNOCCHI.txt\nREADME.ChezDTS\tRDMCHZDT.txt\nResources\tRESOURCS\nSalmon\tSALMON.ntk\nSalmon autopart\tSLMNTPRT.txt\nSalmon.text\tSALMON.txt\nSoufflé\tSOUFFLÉ.ntk\nSoufflé autopart\tSFFLÉTPR.txt\nSoufflé.text\tSOUFFLÉ.txt",
@@ -708,12 +678,6 @@
    "kind": "text",
    "text": "/*\n**      Newton Developer Technical Support Sample Code\n**\n**      Chez DTS - How to register application pieces and not waste heap\n**\n**      by David Fedor, Newton Developer Technical Support\n**\n**      Copyright © 1996 by Apple Computer, Inc.  All rights reserved.\n**\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation is 100% yours.  You are not\n**      permitted to modify and redistribute the source as \"DTS Sample Code.\"\n**      If you are going to re-distribute the source, we require that you\n**      make it clear in the source that the code was descended from\n**      Apple-provided sample code, but that you've made changes.\n*/\n\n\nThis sample illustrates the most memory-efficient way to create a\nregistry, which various packages can use to provide a pointer to some\npackage data.  The registered packages may be placed on a card and will\nsafely unregister themselves when the card is removed, without causing the\n\"Grip of Death\" message: \"The Newton still needs the card.\"\n\nThis is accomplished by creating a global frame, with one slot per\nregistered package.  When the frame is first created, it is TotalCloned to\nensure it is completely in the NewtonScript heap.  Then as each package\nregisters itself in that frame, only the symbol is passed to\nEnsureInternal - thus the entry can be removed from the frame after the\ncard has been pulled out.\n\nThe code to do this registering is all in \"ChezDTS constants\", which is\nincluded by all of the other projects.\n\nIf code tried to access the registered frame after the card was removed,\nit would cause the \"Put back the card\" dialog.  There's no way to remove\nthis restriction without cloning the entire contents of each package,\nwhich would use much too much heap.\n\nThe project \"Chez DTS\" is the main application package; it displays a menu\nof the installed packages.  The other projects are items which will be\nplaced on the \"Chez DTS\" menu.\n\nAny of the packages can be placed on a card; the only time the \"put back\nthe card\" dialog will appear is if the user has the \"Chez DTS\" application\non the card, and has it open when the card is pulled.",
    "chars": 2245
-  },
-  {
-   "file": "APPLCTND.ZIP/DLTNSCRP/DLTNSCRP.TXT",
-   "kind": "text",
-   "text": "// Text of project Deletion Script written on 11/29/95 at 11:48 AM\n// Beginning of file Main Slip.t\n\n// Before Script for \"_view000\"\n// Copyright © 1995 by Apple Computer, Inc. All rights reserved.\n\n\n_view000 :=\n    {viewBounds: {left: 4, top: 46, right: 176, bottom: 162}, _proto: @180};\n\n_view001 :=\n    {\n     text:\n       \"This app does absolutely nothing other than demonstrate DeletionScripts.\\n\\nHave a nice day.\"\n     ,\n     viewBounds: {left: 8, top: 16, right: 168, bottom: 96},\n     viewJustify: 0,\n     _proto: @218\n    };\nAddStepForm(_view000, _view001);\n\n\nconstant |layout_Main Slip.t| := _view000;\n// End of file Main Slip.t\n// Beginning of text file Special Scripts.f\n// Copyright © 1995 by Apple Computer, Inc. All rights reserved.\n\nInstallScript :=\tfunc(partFrame, removeFrame)\t// removeFrame parameter is not needed for form parts\n\t\t\t\t\tbegin\n\t\t\t\t\t\tprint(\"Executing InstallScript.\");\n\t\t\t\t\tend;\n\nRemoveScript :=\t\tfunc(partFrame)\n\t\t\t\t\tbegin\n\t\t\t\t\t\tprint(\"Executing RemoveScript.\");\n\t\t\t\t\tend;\n\nSetPartFrameSlot(\t'DeletionScript,\n\t\t\t\t\tfunc()\n\t\t\t\t\tbegin\n\t\t\t\t\t\tprint(\"Executing DeletionScript.\");\n\t\t\t\t\tend\t);\n// End of text file Special Scripts.f",
-   "chars": 1157
   },
   {
    "file": "APPLCTND.ZIP/DLTNSCRP/NAMEMAP.TXT",
@@ -746,37 +710,16 @@
    "chars": 345
   },
   {
-   "file": "APPLCTND.ZIP/TRUEGRD4/PROJCTDT.TXT",
-   "kind": "text",
-   "text": "// Copyright © 1994-1995 Apple Computer, Inc. All rights reserved.\n\nconstant kAppObject := '[\"Record\", \"Records\"];\nconstant kSoupName := kAppString; \t\t\t\t\t// \"TrueGrid:PIEDTS\";\nDefConst('kSoupIndexes, '[{structure: slot, path: aString, type: string}]);\n\nconstant kSoupPad := 256;\t// bytes of \"undisplayed\" data in the soup.\n\nconstant kNumbersList := '[\"1\", \"5\", \"10\", \"25\", \"50\", \"100\"];\nconstant kNumbersArray := '[1, 5, 10, 25, 50, 100];\n\n// for tracking hilite in drawn rows\nDefConst('kXORstyle, {penPattern: vfNone, transferMode: modeXor, fillPattern: vfBlack});\n\n// for drawn row.\nDefConst('kLeftTextStyle, {font: ROM_fontSystem9, penSize: 1, penPattern: vfBlack, justification: 'left});\nDefConst('kCenterTextStyle, {font: ROM_fontSystem9, penSize: 1, penPattern: vfBlack, justification: 'center});\nDefConst('kRightTextStyle, {font: ROM_fontSystem9, penSize: 1, penPattern: vfBlack, justification: 'right});\nDefConst('kBorderStyle, {penPattern: vfGray});",
-   "chars": 958
-  },
-  {
    "file": "APPLCTND.ZIP/TRUEGRD4/RDMTRGRD.TXT",
    "kind": "text",
-   "text": "",
-   "chars": 2918,
-   "textDownload": "unpacked/14d124734502/RDMTRGRD.txt",
-   "textSize": 2941,
-   "preview": ""
-  },
-  {
-   "file": "APPLCTND.ZIP/TRUEGRD4/TRUEGRID.TXT",
-   "kind": "text",
-   "text": "",
-   "chars": 32441,
-   "textDownload": "unpacked/bdc08fbcdb92/TRUEGRID.txt",
-   "textSize": 32451,
-   "preview": ""
+   "text": "True Grid\nCopyright © 1994-1995 by Apple Computer, Inc.  All rights reserved.\nwritten by Bob Ebert\n\nThis sample illustrates 3 different techniques for drawing a \"grid\" or\ntable using your own code.  (No table protos are used.)  For each technique,\na \"cached\" version is also implemented.  The cached version creates visible\nelements for each soup entry when the view is opened, so scrolling will\n(presumably) be faster.  The uncached version creates only enough elements\nto fill the screen, so opening will (presumably) be faster.\n\nThe parent view, True Grid, contains some scaffolding to call the\nappropriate methods on each flavor of child, choose the flavor being tested,\nand add and remove soup entries.  For each operation (opening, updating,\nscrolling up/down) performance in two parts is measured, part 1 being time\nto update, part 2 being time to draw on the screen.  Memory used is also\ntracked.\n\nThe techniques are:  Columns, Drawn Rows, and so-called Simple rows.\n\nSIMPLE ROWS:\nThis is the same technique as used in the checkbook.  A \"row\" consists of an\nenclosing clView with one child clParagraphView for each column in the grid.\n\nDRAWN ROWS:\nEach row consistes of a single clView with graphics objects (shapes) used to\ndisplay the columns.\n\nCOLUMNS:\nEach column is a single clParagraphView, the contents of which is a string\nwith carriage returns to place each element at the appropriate row.\n\nAssumptions and rules (for all grid views):\n     •\tGrid views will not modify the main soup cursor.\n     •\tGrid views will not cause soup entries to stay in memory.\n     •\tGrid views will call inherited method :EntrySelected() with\n     \tsoup entry that was tapped on.  Selection is implemented as in\n     \t:TrackHilite().  The entry will not be unhilited until after the\n     \t:EntrySelected() method has returned.\n     •\tKeys in the soup are unique.  (grid views can keep keys.)\n     •\tGrid views scroll in slightly less than 1 screenfull increments.\n     \t(The last entirely visible view will be at the top/bottom after\n     \tscrolling.)\n     •\tThere will be at least 1 fully visible empty row at the end of each\n     \tgrid view.  (If fewer than 1 screen of entries, entire screen must be\n     \tfull of empty views.)\n     •\tGrid views respond to :SoupChanged() method.\n     •\tGrid views clean up any slots in them when they close.  (This is not\n     \tstrictly necessary for this app, since the grid views are not\n     \tchildren, but it illustrates a clean programming style.)\n     •\tGrid views will look as similar as possible.  Dotted lines between\n     \tlines, and also between columns.\n     •\tStrings are left justified, integers are right justified, and dates\n     \tare cented justified.\n     •  Maximize performance, minimize memory used.\n\nNote, scrolling does not work correctly for all of the methods. The problem lies\nin detecting how many items are left to show. A future version will address\nthis.",
+   "chars": 2918
   },
   {
    "file": "CNTRLSTH.ZIP/GAUGES-2/GAUGES.TXT",
    "kind": "text",
-   "text": "",
-   "chars": 3589,
-   "textDownload": "unpacked/0cbae0a5a209/GAUGES.txt",
-   "textSize": 3595,
-   "preview": ""
+   "text": "// Text of project Gauges written on 11/20/95 at 6:21 PM\n// Beginning of file Gauge.t\n\n// Before Script for \"baseView\"\n// Copyright © 1993, 1994 by Apple Computer, Inc.  All rights reserved.\n\n\nbaseView :=\n    {title: \"Gauge test\",\n     viewBounds: {top: 0, left: 0, right: 240, bottom: 336},\n     viewSetupFormScript:\n       func()\n       begin\n       \t// resize to fit on all \"small\" newtons.\n       \tlocal b := GetAppParams();\n       \tconstant kMaxWidth := 240;\n       \tconstant kMaxHeight := 336;\n       \tself.viewBounds := RelBounds(b.appAreaLeft, b.appAreaTop,\n       \t\t\t\t\t\t\t\t\t\t  MIN(b.appAreaWidth, kMaxWidth),\n       \t\t\t\t\t\t\t\t\t\t  MIN(b.appAreaHeight, kMaxHeight));\n       end,\n     debug: \"baseView\",\n     _proto: @157\n    };\n\n\n// Before Script for \"theLabel\"\n// Copyright © 1993, 1994 by Apple Computer, Inc.  All rights reserved.\n\n\ntheLabel :=\n    {text: \"Value from Gauge:\",\n     viewBounds: {left: 18, top: 130, right: 114, bottom: 162},\n     debug: \"theLabel\",\n     _proto: @218\n    };\nAddStepForm(baseView, theLabel);\nStepDeclare(baseView, theLabel, 'theLabel);\n\n\n// Before Script for \"theDisplay\"\n// Copyright © 1993, 1994 by Apple Computer, Inc.  All rights reserved.\n\n\ntheDisplay :=\n    {text: \"50\",\n     viewBounds: {left: 122, top: 130, right: 184, bottom: 144},\n     viewFormat: 592\n     ,\n     debug: \"theDisplay\",\n     _proto: @218\n    };\nAddStepForm(baseView, theDisplay);\nStepDeclare(baseView, theDisplay, 'theDisplay);\n\n\n// Before Script for \"theSlider\"\n// Copyright © 1993, 1994 by Apple Computer, Inc.  All rights reserved.\n\n\ntheSlider :=\n    {viewBounds: {left: 18, top: 90, right: 194, bottom: 106},\n     minValue: 0,\n     maxValue: 100,\n     viewValue: 50,\n     changedSlider:\n       func()\n       begin\n       \t// Show the new gauge values\n           SetValue(theDisplay, 'text, NumberStr(viewValue));\n           Print(\"Maxvalue slot = \" & maxValue);\n       end,\n     viewSetupFormScript:\n       // required for protoGauge workaround.\n\n       func()\n       \tnil;,\n     debug: \"theSlider\",\n     _proto: @212\n    };\nAddStepForm(baseView, theSlider);\nStepDeclare(baseView, theSlider, 'theSlider);\n\n\n// Before Script for \"MaxPicker\"\n// Copyright © 1993, 1994 by Apple Computer, Inc.  All rights reserved.\n\n\nMaxPicker :=\n    {label: \"Max Value:\",\n     viewBounds: {left: 18, top: 186, right: 138, bottom: 210},\n     labelCommands: [\"100\", \"75\", \"50\", \"25\"],\n     textChanged:\n       func()\n       begin\n       \t// get the number information and reprogram the gauge again\n       \t// beware of the dreadful empty string you get when you erase\n       \t// the old string!\n\n       \tif NOT StrEqual(text, \"\") then\n           begin\n\n           // close the gauge because we want to change min/max slots\n           theSlider:Close();\n\n           SetValue(theSlider, 'maxValue, RintToL(StringToNumber(text)));\n\n           // open the slider again\n           theSlider:Open();\n           end\n       end,\n     entryFlags: 10753,\n     text: \"100\",\n     debug: \"MaxPicker\",\n     _proto: @189\n    };\nAddStepForm(baseView, MaxPicker);\nStepDeclare(baseView, MaxPicker, 'MaxPicker);\n\n\n// Before Script for \"infoLabel\"\n// Copyright © 1993, 1994 by Apple Computer, Inc.  All rights reserved.\n\n\ninfoLabel :=\n    {\n     text:\n       \"This sample shows how to make use of protoGauges, get values and also dynamically set the min and max boundaries.\"\n     ,\n     viewBounds: {left: 26, top: 26, right: 218, bottom: 66},\n     viewJustify: 0,\n     debug: \"infoLabel\",\n     _proto: @218\n    };\nAddStepForm(baseView, infoLabel);\n\n\nconstant |layout_Gauge.t| := baseView;\n// End of file Gauge.t",
+   "chars": 3589
   },
   {
    "file": "CNTRLSTH.ZIP/GAUGES-2/NAMEMAP.TXT",
@@ -791,58 +734,28 @@
    "chars": 334
   },
   {
-   "file": "CNTRLSTH.ZIP/GLANCNG2/GLANCING.TXT",
-   "kind": "text",
-   "text": "",
-   "chars": 2158,
-   "textDownload": "unpacked/dd9d165ce874/GLANCING.txt",
-   "textSize": 2163,
-   "preview": ""
-  },
-  {
    "file": "CNTRLSTH.ZIP/GLANCNG2/NAMEMAP.TXT",
    "kind": "text",
-   "text": "",
-   "chars": 120,
-   "textDownload": "unpacked/82fadcb87edd/NAMEMAP.txt",
-   "textSize": 120,
-   "preview": ""
+   "text": "Glancing\tGLANCING.ntk\nResources\tRESOURCS\nGlancing.t\tGLANCING.lyt\nGlancing.text\tGLANCING.txt\nREADME.Glancing\tRDMGLNCN.txt",
+   "chars": 120
   },
   {
    "file": "CNTRLSTH.ZIP/GLANCNG2/RDMGLNCN.TXT",
    "kind": "text",
-   "text": "",
-   "chars": 243,
-   "textDownload": "unpacked/1940873313bf/RDMGLNCN.txt",
-   "textSize": 250,
-   "preview": ""
+   "text": "Glancing:\nCopyright © 1993, 1994 by Apple Computer, Inc.  All rights reserved.\nby Kent Sandvik\n\nEnvironment:\nNTK 1.6\n\nPurpose:\n• Show how protoGlances work\n• Has a protoLabeledBatteryGauge inside the Glance\n• Shows how protoPictureButtons work",
+   "chars": 243
   },
   {
    "file": "CNTRLSTH.ZIP/NVSCRLL1/NAMEMAP.TXT",
    "kind": "text",
-   "text": "",
-   "chars": 121,
-   "textDownload": "unpacked/8ae5a10ff2dd/NAMEMAP.txt",
-   "textSize": 121,
-   "preview": ""
-  },
-  {
-   "file": "CNTRLSTH.ZIP/NVSCRLL1/NOVSCRLL.TXT",
-   "kind": "text",
-   "text": "",
-   "chars": 4733,
-   "textDownload": "unpacked/8f10fd20d521/NOVSCRLL.txt",
-   "textSize": 4734,
-   "preview": ""
+   "text": "NouveauScroll\tNOVSCRLL.ntk\nNouveauScroll.t\tNOVSCRLL.lyt\nNouveauScroll.text\tNOVSCRLL.txt\nREADME.NouveauScroll\tRDMNVSCR.txt",
+   "chars": 121
   },
   {
    "file": "CNTRLSTH.ZIP/NVSCRLL1/RDMNVSCR.TXT",
    "kind": "text",
-   "text": "",
-   "chars": 918,
-   "textDownload": "unpacked/48803eba1fd6/RDMNVSCR.txt",
-   "textSize": 919,
-   "preview": ""
+   "text": "/*\n**      Newton Developer Technical Support Sample Code\n**\n**      Nouveau Scroll, How to use the new scrollers.\n**\n**      by Maurice Sharp, Newton Developer Technical Support\n**\n**      Copyright ©1995 by Apple Computer, Inc.  All rights reserved.\n**\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation is 100% yours.  You are not\n**      permitted to modify and redistribute the source as \"DTS Sample Code.\"\n**      If you are going to re-distribute the source, we require that you\n**      make it clear in the source that the code was descended from\n**      Apple-provided sample code, but that you've made changes.\n*/\n\nThis sample shows how to use the new scrollers. It gives 2 examples,\none that uses a vanilla scroller. The other uses accellerated\nscrolling and feedback.",
+   "chars": 918
   },
   {
    "file": "CNTRLSTH.ZIP/RDCLSTR3/NAMEMAP.TXT",
@@ -853,11 +766,8 @@
   {
    "file": "CNTRLSTH.ZIP/RDCLSTR3/RDMRDCLS.TXT",
    "kind": "text",
-   "text": "",
-   "chars": 259,
-   "textDownload": "unpacked/339ce5a89324/RDMRDCLS.txt",
-   "textSize": 266,
-   "preview": ""
+   "text": "ClusterRadioButton\nCopyright © 1993-1995 by Apple Computer, Inc.  All rights reserved.\nby Kent Sandvik\n\nEnvironment:\nNTK 1.5\n\nPurpose:\n• Shows how radio clusters and radiobuttons work\n• Shows how to extract info from the radio cluster\n• Shows some fun with fx",
+   "chars": 259
   },
   {
    "file": "DIGTLBKS.ZIP/BOKSMPL4/BKMKRMNL.TXT",
@@ -871,209 +781,128 @@
   {
    "file": "DIGTLBKS.ZIP/BOKSMPL4/NAMEMAP.TXT",
    "kind": "text",
-   "text": "",
-   "chars": 107,
-   "textDownload": "unpacked/749d8399f5e8/NAMEMAP.txt",
-   "textSize": 107,
-   "preview": ""
+   "text": "Bookmaker Manual.f\tBKMKRMNL.txt\nResources\tRESOURCS\nBookSample.?\tBOOKSMPL.ntk\nREADME.BookSample\tRDMBKSMP.txt",
+   "chars": 107
   },
   {
    "file": "DIGTLBKS.ZIP/BOKSMPL4/RDMBKSMP.TXT",
    "kind": "text",
-   "text": "",
-   "chars": 3886,
-   "textDownload": "unpacked/cc168c56bdb1/RDMBKSMP.txt",
-   "textSize": 3886,
-   "preview": ""
+   "text": "BookSample, a Newton Bookmaker example source.  by Bob Ebert\nCopyright (c) 1993-1995 Apple Computer, Inc.  All rights reserved.\n\n\nThis sample illustrates how to make a book using the Newton Book Maker.\nIt's fairly straightforward and, even, self documenting.  (The chosen book\nis the Newton Bookmaker user's manual.)\n\nThe book source was originally written in Microsoft Word, because I like the\nstyles support they have.  Unfortunately, a MS Word converter for the Claris\nXTND system may not be available to everyone, so a MacWrite II version of\nthe book source has been included.  The MacWrite version was created by\nopening the MS Word version in MacWrite II, then saving it.  I never\nactually tested building a book from the MacWrite source... but it should\nwork just fine.\n\nSome caveats on building books with MS Word:\n\n   Turn off the \"Quick Save\" option in Word.  Having this option on seems to\n   allow Word to put little pieces of garbage in between paragraphs which\n   confuse the book maker.  If you start seeing odd style changes in your\n   resulting books, it's probably because of this.\n\n   If you do start getting odd style changes, one thing that worked for me\n   was to save the source document as RTF text, then re-import it into Word\n   as a new document and re-save it.\n\n   Also, beware that, when changing styles in Word, the final (invisible)\n   paragraph mark can sometimes be in a different font or point size from\n   the rest of the paragraph.  This also confuses the Newton Book Maker.\n\n   In general, best results are achieved when you start with unstyled text,\n   then add font, size, and style information only where needed.\n\nSome Newton Book Maker caveats:\n\n   Only the fonts New York and Geneva are supported.  Any other font you use\n   in your source book will show up in the Newton as the System Font (Which\n   is Espy Sans)  It's probably a good idea to avoid using this font (since\n   it doesn't print well), so it's worth the effort to weed out any font\n   besides New York and Geneva from your source book.\n\n   Comment dot commands (.#) appear to be limited to 256 characters.  Text\n   beyond the 256th character is treated as a .story.  You can put multiple\n   .# comments on multiple lines to work around this.\n\n   Watch out for backslashes, dot commands you want in content, etc.  Keep\n   in mind that the output from the Newton Book Maker is run thorugh NTK,\n   which also gets a stab at interpreting escape characters etc.\n\n   Don't try to put escaped unicode characters (i.e. /u2022/u) in your book\n   source.  It may appear to work, but style runs will get messed up as the\n   Book Maker treats the above as 8 characters, even though only 1 is\n   produced.  [A later version of Book Maker may fix this.]\n\nTo build the book, drop the source document on the Newton Book Maker icon,\nthen click the Do It button.  Save the result.  Add the .f file to a NTK\nproject.  (No layout needs to be present.)  Set the Package Name in the NTK\nProject Settings window.  Build the project.  Download it.\n\nNTK will close and re-open the .f file each time it builds, so once the file\nhas been added to an NTK project there is no need to re-add it.  Just\nreproduce the .f output with the Newton Book Maker, save the new result over\nthe old file (replacing it), and rebuild the project.\n\nFinally, the Newton Book Reader caches some information about\neach book it loads.  (The .isbn, .title, and .keywords among other things.)\nIf you change any of these you will need to reset the Newton to get the\nchanges to take effect.\n\nVersion 4 -- There two cases of .picture commands followed by a return\ncharacter and then a space *before* the picture. That was OK for Bookmaker\nversion 1.0.1 but it will not compile in Bookmaker 1.1. We just removed the\nspace characters preceding the pictures.\n\nAlso removed all references to \"Dickens\" (another name for Newton Bookmaker)",
+   "chars": 3886
   },
   {
    "file": "DIGTLBKS.ZIP/BYNDHLP5/NAMEMAP.TXT",
    "kind": "text",
-   "text": "",
-   "chars": 222,
-   "textDownload": "unpacked/8fa55cec6cb8/NAMEMAP.txt",
-   "textSize": 222,
-   "preview": ""
+   "text": "Beyond Help\tBEYNDHLP.ntk\nBeyond Help.t\tBEYNDHLP.lyt\nBeyond Help.text\tBEYNDHLP.txt\nHelp Book Source.f\tHLPBKSRC.txt\nResources\tRESOURCS\nProject Data\tPROJCTDT.txt\nprotoAdjustoButton\tPRTDJSTB.lyt\nREADME.Beyond Help\tRDMBYNDH.txt",
+   "chars": 222
   },
   {
    "file": "DIGTLBKS.ZIP/BYNDHLP5/RDMBYNDH.TXT",
    "kind": "text",
-   "text": "",
-   "chars": 621,
-   "textDownload": "unpacked/9764c93fe8fa/RDMBYNDH.txt",
-   "textSize": 621,
-   "preview": ""
-  },
-  {
-   "file": "DRWNGGRP.ZIP/BITMAP-1/BITMAP.TXT",
-   "kind": "text",
-   "text": "",
-   "chars": 7122,
-   "textDownload": "unpacked/921ab23ca0d6/BITMAP.txt",
-   "textSize": 7123,
-   "preview": ""
+   "text": "Beyond Help, by Bob Ebert, mods by David Fedor\nCopyright (c) 1993-1995, Apple Computer, Inc.  All rights reserved.\n\nThis sample illustrates using the Newton BookMaker to create a custom help\nfile (using the TinyTim reader in the Newton) and open it with an\napplication.\n\nThe help book source gives most of the information on using and creating\nhelp books.  Read it!\n\nNote: there are two common pitfalls people have trouble with when creating\nhelp books.  First, be sure to select the menu item \"Help Size\" in\nBookMaker.  Second, you must remove two lines from the BookMaker output\nfile; see the release notes for details.",
+   "chars": 621
   },
   {
    "file": "DRWNGGRP.ZIP/BITMAP-1/NAMEMAP.TXT",
    "kind": "text",
-   "text": "",
-   "chars": 94,
-   "textDownload": "unpacked/3b061a6c53eb/NAMEMAP.txt",
-   "textSize": 94,
-   "preview": ""
+   "text": "Bitmap\tBITMAP.ntk\nBitmap Layout\tBITMPLYT.lyt\nBitmap.text\tBITMAP.txt\nREADME.Bitmap\tREDMBTMP.txt",
+   "chars": 94
   },
   {
    "file": "DRWNGGRP.ZIP/BITMAP-1/REDMBTMP.TXT",
    "kind": "text",
-   "text": "",
-   "chars": 1806,
-   "textDownload": "unpacked/81e0c64a6d9b/REDMBTMP.txt",
-   "textSize": 1807,
-   "preview": ""
+   "text": "Newton Developer Technical Support Sample Code\nBitmap, bitmap transform sample\nby Bob Ebert & J. Christopher Bell, Newton Developer Technical Support\nCopyright ©1995 Apple Computer, Inc.  All rights reserved.\n\nYou may incorporate this sample code into your applications without\nrestriction.  This sample code has been provided \"AS IS\" and the\nresponsibility for its operation is 100% yours.  You are not\npermitted to modify and redistribute the source as \"DTS Sample Code.\"\nIf you are going to re-distribute the source, we require that you\nmake it clear in the source that the code was descended from\nApple-provided sample code, but that you've made changes.\n\n\nThis example shows the basics of manipulating bitmap objects on the Newton.\n\nThe New button simply creates new contents of the original bitmap.\n\nThe Transform Once view shows what happens when the selected transform\nis applied to the original.\n\nThe Transform Again view cumulatively applies the selected transform.\n\nThe meat of the sample is in the function DoTransform in the base view.\nThis is where all the bitmap manipulations are done.  Rotations are simply\ncalls to MungeBitmap.  Transforms are done by applying either the offset\nor scale transform to a bitmap, creating a new bitmap that is drawn.\n\nAn alternate method for doing repeated transforms (not demonstated in this\nsample) would be to have the transform applied when the shape is actually\ndrawn, inside the \"once\" and \"again\" views.  To accomplish the multiple\ntransform effect for the \"again\" you could nest the transform styles.\n\nFor example, the following call to drawshape will apply both the scaling\ntransform and the offset transform to the shape:\n\nDrawShape([ {transform: [5, 5]},\n\t\t   [ {transform: [RelBounds(0,0,10,10), RelBounds(0,0,20,20)]},\n\t\t    shape\n\t\t  ]], nil);",
+   "chars": 1806
   },
   {
    "file": "DRWNGGRP.ZIP/DOT2DOT3/NAMEMAP.TXT",
    "kind": "text",
-   "text": "",
-   "chars": 139,
-   "textDownload": "unpacked/272fafdf85d1/NAMEMAP.txt",
-   "textSize": 139,
-   "preview": ""
+   "text": "Dot2Dot\tDOT2DOT.ntk\nResources\tRESOURCS\nDot2Dot.t\tDOT2DOT.lyt\nDot2Dot.text\tDOT2DOT.txt\nProject Data\tPROJCTDT.txt\nREADME.Dot2Dot\tRDMDT2DT.txt",
+   "chars": 139
   },
   {
    "file": "DRWNGGRP.ZIP/DOT2DOT3/RDMDT2DT.TXT",
    "kind": "text",
-   "text": "",
-   "chars": 486,
-   "textDownload": "unpacked/7983b62ecd7d/RDMDT2DT.txt",
-   "textSize": 495,
-   "preview": ""
+   "text": "/*\n  Dot2Dot Project Data\n  Copyright: © Apple Computer, Inc. 1993-1995. All Rights Reserved.\n\n  by Kent Sandvik\n\n */\n\nVersion History\n\nv1 - initial release\n\nv2 - engber turned loose on it\n      - size base view based on screen size\n      - gave it a decent icon\n      - spiffed it up\n\n\nPurpose:\n• Shows how to map global coordinates to local ones\n• Shows how to track pen clicks and convert them to an array suitable for a polygon\n• view system handling\n• how arrays are created in RAM",
+   "chars": 486
   },
   {
    "file": "DRWNGGRP.ZIP/DRAWING4/NAMEMAP.TXT",
    "kind": "text",
-   "text": "",
-   "chars": 107,
-   "textDownload": "unpacked/46ae0473cec4/NAMEMAP.txt",
-   "textSize": 107,
-   "preview": ""
+   "text": "Draw.t\tDRAW.lyt\nDrawing\tDRAWING.ntk\nDrawing.text\tDRAWING.txt\nREADME.Drawing\tRDMDRWNG.txt\nResources\tRESOURCS",
+   "chars": 107
   },
   {
    "file": "DRWNGGRP.ZIP/DRAWING4/RDMDRWNG.TXT",
    "kind": "text",
-   "text": "",
-   "chars": 1195,
-   "textDownload": "unpacked/a8dd12c107da/RDMDRWNG.txt",
-   "textSize": 1196,
-   "preview": ""
+   "text": "/*\n**      Newton Developer Technical Support Sample Code\n**\n**      Drawing, illustrates Newton's drawing functions\n**\n**      by Bob Ebert, Newton Developer Technical Support\n**\n**      Copyright © 1993-1995 by Apple Computer, Inc.  All rights reserved.\n**\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation is 100% yours.  You are not\n**      permitted to modify and redistribute the source as \"DTS Sample Code.\"\n**      If you are going to re-distribute the source, we require that you\n**      make it clear in the source that the code was descended from\n**      Apple-provided sample code, but that you've made changes.\n*/\n\n\nDemonstrates functions in drawing chapter, shows how to make shapes\nand display them, as well as how to offset the shapes.\n\nv3 is updated for NTK 1.5, and adds a viewQuitScript that cleans up\nthe shape objects from the NS heap.\nv4 added comments and rearranged some of the shape stuff. Also\n   offset the shapes a bit lower. Made the 'clickable' area properly\n   redraw itself (:dirty()) after pressing it (using :StrokeDone).",
+   "chars": 1195
   },
   {
    "file": "DRWNGGRP.ZIP/UPNSMK33/NAMEMAP.TXT",
    "kind": "text",
-   "text": "",
-   "chars": 130,
-   "textDownload": "unpacked/d335864fadbc/NAMEMAP.txt",
-   "textSize": 130,
-   "preview": ""
+   "text": "README.Up In Smoke\tRDMPNSMK.txt\nResources\tRESOURCS\nUpInSmoke.t\tUPINSMOK.lyt\nUpInSmoke.?\tUPINSMOK.ntk\nUpInSmoke.?.text\tUPINSMOK.txt",
+   "chars": 130
   },
   {
    "file": "DRWNGGRP.ZIP/UPNSMK33/RDMPNSMK.TXT",
    "kind": "text",
-   "text": "",
-   "chars": 1798,
-   "textDownload": "unpacked/e65ed2a24bcc/RDMPNSMK.txt",
-   "textSize": 1799,
-   "preview": ""
+   "text": "/*\n   Copyright: © Apple Computer, Inc. 1993-5\n   author: Mike Engber\n\n   UpInSmoke v3\n\n   This function erases an area using a poof sound and dissipating\n   smoke and then forces that portion of the screen to be refreshed.\n   It takes one argument, a bounds frame in global coordinates.\n\n   You may incorporate this sample code into your applications without\n   restriction.  This sample code has been provided \"AS IS\" and the\n   responsibility for its operation is 100% yours.  You are not permitted to\n   modify and redistribute the source as \"DTS Sample Code.\" If you are going\n   to re-distribute the source, we require that you make it clear in the\n   source that the code was descended from Apple-provided sample code, but\n   that you've made changes.\n\n */\n\nfunc(smokeBounds)\nbegin\n\n  local top  := smokeBounds.top;\n  local left := smokeBounds.left;\n\n  local bm1 := Clone(ROM_cloud1);\n  local bm2 := Clone(ROM_cloud2);\n  local bm3 := Clone(ROM_cloud3);\n\n  //CopyBits draw bitmaps scaled to their bounds\n  bm1.bounds := bm2.bounds := bm3.bounds := smokeBounds;\n\n  //explained below\n  local danQuayle := BuildContext({viewClass:clView,viewFlags:vFloating,viewBounds:smokeBounds});\n\n  PlaySound(ROM_poof);\n\n  GetRoot():CopyBits(bm1,left,top,modeMask);\n  Sleep(2);\n  GetRoot():CopyBits(bm1,left,top,modeBic);\n\n  GetRoot():CopyBits(bm2,left,top,modeMask);\n  Sleep(2);\n  GetRoot():CopyBits(bm2,left,top,modeBic);\n\n  GetRoot():CopyBits(bm3,left,top,modeMask);\n  Sleep(1);\n  GetRoot():CopyBits(bm3,left,top,modeBic);\n\n  //force an update (ala InvalRect in the Mac ToolBox)\n  danQuayle:Open();\n  danQuayle:Close();\n\n  //If you knew what view(s) to dirty you could just use :Dirty()\n  // to force the update. This code is general purpose, so it\n  // doesn't know (and GetRoot():Dirty is way slow)\n\nend",
+   "chars": 1798
   },
   {
    "file": "DRWNGGRP.ZIP/UPNSMK33/UPINSMOK.TXT",
    "kind": "text",
-   "text": "",
-   "chars": 3511,
-   "textDownload": "unpacked/3ecbf71d4595/UPINSMOK.txt",
-   "textSize": 3511,
-   "preview": ""
+   "text": "// Text of project UpInSmoke.? written on 11/21/95 at 1:33 PM\n// Beginning of file UpInSmoke.t\n\n// Before Script for \"smokeItBase\"\n// Copyright 1993-1995 Apple Computer, Inc. All rights reserved.\n\n\nsmokeItBase :=\n    {title: \"gesture to see some smoke\",\n     viewBounds: {top: 0, left: 0, right: 180, bottom: 180},\n     viewFormat: 328016,\n     viewFlags: 1541,\n     SmokeIt:\n       /*\n\n          This function erases an area using a poof sound and dissipating\n          smoke and then forces that portion of the screen to be refreshed.\n          It takes one argument, a bounds frame in global coordinates.\n\n        */\n\n       func(smokeBounds)\n       begin\n\n         local top  := smokeBounds.top;\n         local left := smokeBounds.left;\n\n         local bm1 := Clone(ROM_cloud1);\n         local bm2 := Clone(ROM_cloud2);\n         local bm3 := Clone(ROM_cloud3);\n\n         //CopyBits draw bitmaps scaled to their bounds\n         bm1.bounds := bm2.bounds := bm3.bounds := smokeBounds;\n\n         //explained below\n         local danQuayle := BuildContext({viewClass:clView,viewFlags:vFloating,viewBounds:smokeBounds,reorienttoscreen:func()nil});\n\n         PlaySound(ROM_poof);\n\n         GetRoot():CopyBits(bm1,left,top,modeMask);\n         Sleep(2);\n         GetRoot():CopyBits(bm1,left,top,modeBic);\n\n         GetRoot():CopyBits(bm2,left,top,modeMask);\n         Sleep(2);\n         GetRoot():CopyBits(bm2,left,top,modeBic);\n\n         GetRoot():CopyBits(bm3,left,top,modeMask);\n         Sleep(1);\n         GetRoot():CopyBits(bm3,left,top,modeBic);\n\n         //force an update (ala InvalRect in the Mac ToolBox)\n         danQuayle:Open();\n         danQuayle:Close();\n\n         //If you knew what view(s) to dirty you could just use :Dirty()\n         // to force the update. This code is general purpose, so it\n         // doesn't know (and GetRoot():Dirty is way slow)\n\n         // In the 2.0 OS only, you could use a better technique,\n         // simple call GetRoot():DirtyBox(<box>)\n       end,\n     viewStrokeScript:\n       func(unit)\n       begin\n          // smoke an area slightly large than the stroke to ensure\n          // it completely obscures the stroke.\n\n          local strokeBox := StrokeBounds(unit);\n          local qWidth := Max(10,(strokeBox.right - strokeBox.left) DIV 4);\n          local qHeight := Max(10,(strokeBox.bottom - strokeBox.top) DIV 4);\n          strokeBox.top := strokeBox.top - qHeight;\n          strokeBox.left := strokeBox.left - qWidth;\n          strokeBox.bottom := strokeBox.bottom + qHeight;\n          strokeBox.right := strokeBox.right + qWidth;\n\n          InkOff(unit);\n         :SmokeIt(strokeBox);\n\n          true;\n       end,\n     viewSetupDoneScript:\n       func()\n       begin\n         :SmokeSelf()\n       end,\n     smokeSelf:\n       func()\n       begin\n         local lBox := self:LocalBox();\n         local gBox := self:GlobalBox();\n         local hCenter := (gBox.left + gBox.right) DIV 2;\n         local vCenter := (gBox.top + gBox.bottom) DIV 2;\n         local width := 3*lBox.right DIV 4;\n         local height := 3*lBox.bottom DIV 4;\n         local smokeBounds := SetBounds(hCenter - width,vCenter - height,hCenter + width, vCenter + height);\n         :SmokeIt(smokeBounds)\n       end,\n     viewQuitScript:\n       func()\n       begin\n         :SmokeSelf()\n       end,\n     viewJustify: 80,\n     ReorientToScreen: func() nil;,\n     debug: \"smokeItBase\"\n     ,\n     _proto: @157\n    };\n\n\nconstant |layout_UpInSmoke.t| := smokeItBase;\n// End of file UpInSmoke.t",
+   "chars": 3511
   },
   {
    "file": "DSKTPCNN.ZIP/MINMTDT1/NAMEMAP.TXT",
    "kind": "text",
-   "text": "",
-   "chars": 94,
-   "textDownload": "unpacked/6fac8b41705c/NAMEMAP.txt",
-   "textSize": 94,
-   "preview": ""
+   "text": "Mac Source\tMACSOURC\nNewton Source\tNEWTNSRC\nREADME.Changes\tRDMCHNGS.txt\nWindows Source\tWNDWSSRC",
+   "chars": 94
   },
   {
    "file": "DSKTPCNN.ZIP/MINMTDT1/RDMCHNGS.TXT",
    "kind": "text",
-   "text": "",
-   "chars": 1610,
-   "textDownload": "unpacked/e896f16182ca/RDMCHNGS.txt",
-   "textSize": 1611,
-   "preview": ""
+   "text": "/*\n**      Newton Developer Technical Support Sample Code\n**\n**      Mini-MetaData, changes from the Mini-MetaData NTJ article.\n**\n**      by Ryan Robertson, Newton Developer Technical Support\n**\n**      Copyright © 1996 by Apple Computer, Inc.  All rights reserved.\n**\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation is 100% yours.  You are not\n**      permitted to modify and redistribute the source as \"DTS Sample Code.\"\n**      If you are going to re-distribute the source, we require that you\n**      make it clear in the source that the code was descended from\n**      Apple-provided sample code, but that you've made changes.\n*/\n\nSince the publication of the Mini-MetaData NTJ article, the correct way to register a format has been changed.\n\nHere is the correct way to register a format:\n\nlocal registry;\nif GlobalVarExists( '|MiniMetaDataRegistry:DTS| ) then\n\tregistry = GetGlobalVar( '|MiniMetaDataRegistry:DTS| );\nelse\n\tregistry := DefGlobalVar( EnsureInternal('|MiniMetaDatRegistry:DTS|),\n\t\t\t\t     \t\t  EnsureInternal('{}) );\n\nregistry.( EnsureInternal( myFormatSymbol ) ) := myFormat;\n\n\nHere is how you would remove your format from the registry:\n\nif GlobalVarExists( '|MiniMetaDataRegistry:DTS| ) then begin\n\tlocal registry = GetGlobalVar( '|MiniMetaDataRegistry:DTS| );\n\tif HasSlot( registry, myFormatSymbol ) then\n\t\tRemoveSlot( registry, myFormatSymbol );\nend;\n\n\nThe symbol myFormatSymbol is the same symbol found in the symbol slot of your format frame.",
+   "chars": 1610
   },
   {
    "file": "DSKTPCNN.ZIP/SPDRNKDS/NAMEMAP.TXT",
    "kind": "text",
-   "text": "",
-   "chars": 53,
-   "textDownload": "unpacked/bc265ec98ea2/NAMEMAP.txt",
-   "textSize": 53,
-   "preview": ""
+   "text": "SoupDrink-Mac-3\tSPDRNKMC\nSoupDrink-Windows-3\tSPDRNKWN",
+   "chars": 53
   },
   {
    "file": "DSKTPCNN.ZIP/SPDRNKNW/NAMEMAP.TXT",
    "kind": "text",
-   "text": "",
-   "chars": 207,
-   "textDownload": "unpacked/661832411fe1/NAMEMAP.txt",
-   "textSize": 207,
-   "preview": ""
+   "text": "DrinkFSM\tDRINKFSM.lyt\nMain.t\tMAIN.lyt\nprotoEvent\tPROTOVNT.lyt\nprotoFSM\tPROTOFSM.lyt\nprotoState\tPROTOSTT.lyt\nREADME.SoupDrink\tRDMSPDRN.txt\nSoupDrink\tSOUPDRNK.ntk\nSoupDrink.text\tSOUPDRNK.txt\nResources\tRESOURCS",
+   "chars": 207
   },
   {
    "file": "DSKTPCNN.ZIP/SPDRNKNW/RDMSPDRN.TXT",
    "kind": "text",
-   "text": "",
-   "chars": 2560,
-   "textDownload": "unpacked/bf647120b6b8/RDMSPDRN.txt",
-   "textSize": 2561,
-   "preview": ""
-  },
-  {
-   "file": "DSKTPCNN.ZIP/SPDRNKNW/SOUPDRNK.TXT",
-   "kind": "text",
-   "text": "",
-   "chars": 64207,
-   "textDownload": "unpacked/315339115d5a/SOUPDRNK.txt",
-   "textSize": 64211,
-   "preview": "// Text of project SoupDrink written on 5/27/96 at 11:00\n// Beginning of file protoEvent\n\n// Before Script for \"_userproto000\"\n//\tNewton Developer Technical Support Sample Code\n//\tprotoEvent - An NTK Finite State Machine User Proto\n//\tby Jim Schram, Newton Developer Technical Support\n//\tCopyright ©1996 Apple Computer, Inc.  All rights reserved.\n//\n//\tYou may incorporate this sample code into your applications without\n//\trestriction.  This sample code has been provided \"AS IS\" and the\n//\tresponsibility for its operation is 100% yours.  You are not\n//\tpermitted to modify and redistribute the sou"
+   "text": "/*\n**      Newton Developer Technical Support Sample Code\n**\n**      SoupDrink, code to communicate with desktop DIL applications\n**\n**      by David Fedor, Rob Langhorne, J. Christopher Bell, & Jim Schram\n**\n**      Copyright © 1995-1996 by Apple Computer, Inc.  All rights reserved.\n**\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation is 100% yours.  You are not\n**      permitted to modify and redistribute the source as \"DTS Sample Code.\"\n**      If you are going to re-distribute the source, we require that you\n**      make it clear in the source that the code was descended from\n**      Apple-provided sample code, but that you've made changes.\n*/\n\n\nThis is a Newton package which communicates with the MacOS or Windows\nSoupDrink applications, as well as the DILette sample application, all\nof which you probably also got with this sample code.\n\n\nSoupDrink can connect over ADSP or the serial port.  It expects one of\nthree commands from the desktop machine:  \"DRNK\", \"NAME\", or \"HELO\".\n\n*  \"DRNK\" will initiate a \"soup drink\" - the contents of a soup will be\ntransmitted to the desktop computer through a sequence of commands sent\nback and forth.\n\n*  \"NAME\" means a frame is being sent from the desktop which should be\nadded to the Names soup.\n\n*  \"HELO\" causes SoupDrink to respond \"Hello\" to the desktop, then\nimmediately drop the connection.  This is primarily for use by DILette to\ndemonstrate that basic communications were successful.\n\nIn this case, we are trying to simulate the asychronous nature of communications\ncode (see the Communications chapter of the NPG 2.0 for more info).  The\ncommunications code is based on ProtoFSM (finite state machine) that was\ncreated by Jim Schram of Newton DTS.\n\nWARNING: The communications code finite state machine is NOT discussed in this\nsample. For information about how to write code based on the protoFSM proto,\nsee the April, 1996 (Volume II, Number 2) NTJ article titled \"Finite-State\nMachines: A Model for Newton Communications\". Also see the DTS sample code\n\"Comms FSM\" and \"protoFSM\" for the most recent version of this proto and more\ninformation about how it works.\n\n\n==version history\nVersion 2 no longer implements the \"spit\" (string-only) protocol.\nThis is because it is a Newton 2.0 OS specific application, and can\nuse the frame flattening/unflattening routines exclusively for all\ndesktop communications.\n\nversion 3: protoBasicEndpoint and protoFSM",
+   "chars": 2560
   },
   {
    "file": "DTSTRGSP.ZIP/RESOURCS/NAMEMAP.TXT",
    "kind": "text",
-   "text": "",
-   "chars": 19,
-   "textDownload": "unpacked/3d1bda857b7f/NAMEMAP.txt",
-   "textSize": 19,
-   "preview": ""
+   "text": "SoupTour-4\tSOUPTOR4",
+   "chars": 19
   },
   {
    "file": "ENDPONTS.ZIP/BASCMDM2/NAMEMAP.TXT",
    "kind": "text",
-   "text": "",
-   "chars": 172,
-   "textDownload": "unpacked/a259f6989ca3/NAMEMAP.txt",
-   "textSize": 172,
-   "preview": ""
+   "text": "Basic Modem\tBASICMDM.ntk\nBasic Modem.t\tBASICMDM.lyt\nBasic Modem.text\tBASICMDM.txt\nProject Data\tPROJCTDT.txt\nprotoDisconnectSlip\tPRTDSCNN.lyt\nREADME.Basic Modem\tRDMBSCMD.txt",
+   "chars": 172
   },
   {
    "file": "ENDPONTS.ZIP/BASCMDM2/RDMBSCMD.TXT",
    "kind": "text",
-   "text": "",
-   "chars": 1391,
-   "textDownload": "unpacked/37d13b1381a3/RDMBSCMD.txt",
-   "textSize": 1392,
-   "preview": ""
+   "text": "Newton Developer Technical Support Sample Code\nBasic Modem, Newton 2.0 Modem Sample\nby Jim Schram & Bruce Thompson, Newton Developer Technical Support\nCopyright ©1995 Apple Computer, Inc.  All rights reserved.\n\nYou may incorporate this sample code into your applications without\nrestriction.  This sample code has been provided \"AS IS\" and the\nresponsibility for its operation is 100% yours.  You are not\npermitted to modify and redistribute the source as \"DTS Sample Code.\"\nIf you are going to re-distribute the source, we require that you\nmake it clear in the source that the code was descended from\nApple-provided sample code, but that you've made changes.\n\n\nThis example shows the basics of modem communications using protoBasicEndpoint.\n\nFor those familiar with ACME Modem, this is a conversion of ACME modem to be 2.0 Savvy.\n\nFor those not familiar with ACME Modem, this shows the entire life cycle of a modem endpoint. The modem can be set to listen for incoming connections or to initiate the connection. There is a long discussion in the ACME Modem README file which discusses the purpose which is recommended for those unfamiliar with ACME Modem.\n\nMODIFICATION HISTORY\n====================\n\nBasic Modem-1\n------------------------------\nInitial Release\n\n\nBasic Modem-2\n------------------------------\nFixed incorrect power off handler logic.\nFixed incorrect :MResetConnection method.",
+   "chars": 1391
   },
   {
    "file": "ENDPONTS.ZIP/BASCSRL1/BASICSRL.TXT",
@@ -1087,11 +916,8 @@
   {
    "file": "ENDPONTS.ZIP/BASCSRL1/NAMEMAP.TXT",
    "kind": "text",
-   "text": "",
-   "chars": 176,
-   "textDownload": "unpacked/55022055e166/NAMEMAP.txt",
-   "textSize": 176,
-   "preview": ""
+   "text": "Basic Serial\tBASICSRL.ntk\nBasic Serial.t\tBASICSRL.lyt\nBasic Serial.text\tBASICSRL.txt\nProject Data\tPROJCTDT.txt\nprotoDisconnectSlip\tPRTDSCNN.lyt\nREADME.Basic Serial\tRDMBSCSR.txt",
+   "chars": 176
   },
   {
    "file": "ENDPONTS.ZIP/BASCSRL1/RDMBSCSR.TXT",
@@ -1105,56 +931,20 @@
   {
    "file": "ENDPONTS.ZIP/BSCLLMTL/NAMEMAP.TXT",
    "kind": "text",
-   "text": "",
-   "chars": 60,
-   "textDownload": "unpacked/3cd1fb29024b/NAMEMAP.txt",
-   "textSize": 60,
-   "preview": ""
+   "text": "LlamaTalk Mac 2.0a1\tLLMTLKMC\nLlamaTalk Newton 2.0a1\tLLMTLKNW",
+   "chars": 60
   },
   {
    "file": "ENDPONTS.ZIP/CMMSFSM2/NAMEMAP.TXT",
    "kind": "text",
-   "text": "",
-   "chars": 158,
-   "textDownload": "unpacked/d189e4d013ad/NAMEMAP.txt",
-   "textSize": 158,
-   "preview": ""
-  },
-  {
-   "file": "LOCALZTN.ZIP/CRTNGLCL/CRTNGLCL.TXT",
-   "kind": "text",
-   "text": "",
-   "chars": 7659,
-   "textDownload": "unpacked/09b760bdde6d/CRTNGLCL.txt",
-   "textSize": 7664,
-   "preview": ""
-  },
-  {
-   "file": "LOCALZTN.ZIP/CRTNGLCL/CRTNGL~1.TXT",
-   "kind": "text",
-   "text": "",
-   "chars": 3294,
-   "textDownload": "unpacked/1d2cf01f5fa0/CRTNGL_1.txt",
-   "textSize": 3295,
-   "preview": ""
-  },
-  {
-   "file": "LOCALZTN.ZIP/CRTNGLCL/INSTLLRM.TXT",
-   "kind": "text",
-   "text": "",
-   "chars": 3148,
-   "textDownload": "unpacked/89c7b1c2635b/INSTLLRM.txt",
-   "textSize": 3149,
-   "preview": ""
+   "text": "Comms FSM\tCOMMSFSM.ntk\nComms FSM.text\tCOMMSFSM.txt\nCommsFSM\tCOMMSFSM.lyt\nMain.t\tMAIN.lyt\nprotoEvent\tPROTOVNT.lyt\nprotoFSM\tPROTOFSM.lyt\nprotoState\tPROTOSTT.lyt",
+   "chars": 158
   },
   {
    "file": "LOCALZTN.ZIP/CRTNGLCL/NAMEMAP.TXT",
    "kind": "text",
-   "text": "",
-   "chars": 128,
-   "textDownload": "unpacked/ebcc999873a6/NAMEMAP.txt",
-   "textSize": 128,
-   "preview": ""
+   "text": "CreatingALocale\tCRTNGLCL.ntk\nCreatingALocale.README\tCRTNGLCL.txt\nCreatingALocale.text\tCRTNGL~1.txt\nInstall & Remove\tINSTLLRM.txt",
+   "chars": 128
   },
   {
    "file": "MODEMSTP.ZIP/MODMSTP2/NAMEMAP.TXT",
@@ -1175,15 +965,6 @@
    "preview": ""
   },
   {
-   "file": "NWTNDVLP.ZIP/MONCTST4/MONACTST.TXT",
-   "kind": "text",
-   "text": "",
-   "chars": 14187,
-   "textDownload": "unpacked/ad4fe2240993/MONACTST.txt",
-   "textSize": 14188,
-   "preview": ""
-  },
-  {
    "file": "NWTNDVLP.ZIP/MONCTST4/NAMEMAP.TXT",
    "kind": "text",
    "text": "",
@@ -1193,39 +974,12 @@
    "preview": ""
   },
   {
-   "file": "NWTNDVLP.ZIP/MONCTST4/PROJCTDT.TXT",
-   "kind": "text",
-   "text": "",
-   "chars": 1661,
-   "textDownload": "unpacked/d575d6459884/PROJCTDT.txt",
-   "textSize": 1662,
-   "preview": ""
-  },
-  {
    "file": "NWTNDVLP.ZIP/MONCTST4/RDMMNCTS.TXT",
    "kind": "text",
    "text": "",
    "chars": 3792,
    "textDownload": "unpacked/c693439ff078/RDMMNCTS.txt",
    "textSize": 3793,
-   "preview": ""
-  },
-  {
-   "file": "NWTNDVLP.ZIP/MOOUNIT1/MOOUNIT.TXT",
-   "kind": "text",
-   "text": "",
-   "chars": 559,
-   "textDownload": "unpacked/c56df2efb141/MOOUNIT.txt",
-   "textSize": 560,
-   "preview": ""
-  },
-  {
-   "file": "NWTNDVLP.ZIP/MOOUNIT1/MOOUNI~1.TXT",
-   "kind": "text",
-   "text": "",
-   "chars": 922,
-   "textDownload": "unpacked/c9b8ef8be526/MOOUNI_1.txt",
-   "textSize": 924,
    "preview": ""
   },
   {
@@ -1292,15 +1046,6 @@
    "preview": ""
   },
   {
-   "file": "PCKRSPPP.ZIP/PICTNDX1/PICTINDX.TXT",
-   "kind": "text",
-   "text": "",
-   "chars": 1612,
-   "textDownload": "unpacked/27d3ce0a2578/PICTINDX.txt",
-   "textSize": 1612,
-   "preview": ""
-  },
-  {
    "file": "PCKRSPPP.ZIP/PICTNDX1/RDMPCTND.TXT",
    "kind": "text",
    "text": "",
@@ -1355,24 +1100,6 @@
    "preview": ""
   },
   {
-   "file": "PCKRSPPP.ZIP/PRTVRVW1/PROTVRVW.TXT",
-   "kind": "text",
-   "text": "",
-   "chars": 6797,
-   "textDownload": "unpacked/12c1e93f0ad9/PROTVRVW.txt",
-   "textSize": 6799,
-   "preview": ""
-  },
-  {
-   "file": "PCKRSPPP.ZIP/PRTVRVW1/PRTVRVWR.TXT",
-   "kind": "text",
-   "text": "",
-   "chars": 1126,
-   "textDownload": "unpacked/38edb0c697a0/PRTVRVWR.txt",
-   "textSize": 1127,
-   "preview": ""
-  },
-  {
    "file": "PCKRSPPP.ZIP/WHRNTHWR/NAMEMAP.TXT",
    "kind": "text",
    "text": "",
@@ -1418,15 +1145,6 @@
    "preview": ""
   },
   {
-   "file": "RECOGNTN.ZIP/CHAREDT2/CONSTNTS.TXT",
-   "kind": "text",
-   "text": "",
-   "chars": 928,
-   "textDownload": "unpacked/040fe6c5ba3d/CONSTNTS.txt",
-   "textSize": 929,
-   "preview": ""
-  },
-  {
    "file": "RECOGNTN.ZIP/CHAREDT2/NAMEMAP.TXT",
    "kind": "text",
    "text": "",
@@ -1460,24 +1178,6 @@
    "chars": 1335,
    "textDownload": "unpacked/7bad4b6b62d0/RDMWRDRR.txt",
    "textSize": 1335,
-   "preview": ""
-  },
-  {
-   "file": "ROUTING.ZIP/AUTOROT3/AUTOROUT.TXT",
-   "kind": "text",
-   "text": "",
-   "chars": 25804,
-   "textDownload": "unpacked/b74830d27f1c/AUTOROUT.txt",
-   "textSize": 25810,
-   "preview": ""
-  },
-  {
-   "file": "ROUTING.ZIP/AUTOROT3/CONSTNTS.TXT",
-   "kind": "text",
-   "text": "",
-   "chars": 1257,
-   "textDownload": "unpacked/dfc4e08ce931/CONSTNTS.txt",
-   "textSize": 1258,
    "preview": ""
   },
   {
@@ -1571,15 +1271,6 @@
    "preview": ""
   },
   {
-   "file": "SOUND.ZIP/SONDDVC3/SOUNDDVC.TXT",
-   "kind": "text",
-   "text": "",
-   "chars": 1163,
-   "textDownload": "unpacked/cf2df92708c5/SOUNDDVC.txt",
-   "textSize": 1164,
-   "preview": ""
-  },
-  {
    "file": "STATINRY.ZIP/WHWSWHM3/NAMEMAP.TXT",
    "kind": "text",
    "text": "",
@@ -1652,30 +1343,12 @@
    "preview": ""
   },
   {
-   "file": "SYSTMSRV.ZIP/PRDCLMNT/PRDCLMNT.TXT",
-   "kind": "text",
-   "text": "",
-   "chars": 4623,
-   "textDownload": "unpacked/47b83dc72eda/PRDCLMNT.txt",
-   "textSize": 4624,
-   "preview": ""
-  },
-  {
    "file": "SYSTMSRV.ZIP/PRDCLMNT/RDMPRDCL.TXT",
    "kind": "text",
    "text": "",
    "chars": 1609,
    "textDownload": "unpacked/fb001488f940/RDMPRDCL.txt",
    "textSize": 1610,
-   "preview": ""
-  },
-  {
-   "file": "TEXTINPT.ZIP/INKFORM1/INKFORM.TXT",
-   "kind": "text",
-   "text": "",
-   "chars": 7157,
-   "textDownload": "unpacked/2d6e21cc5ca5/INKFORM.txt",
-   "textSize": 7158,
    "preview": ""
   },
   {
@@ -1715,30 +1388,12 @@
    "preview": ""
   },
   {
-   "file": "TEXTINPT.ZIP/KEYS-4/KEYS.TXT",
-   "kind": "text",
-   "text": "",
-   "chars": 4019,
-   "textDownload": "unpacked/b50f91dc8047/KEYS.txt",
-   "textSize": 4019,
-   "preview": ""
-  },
-  {
    "file": "TEXTINPT.ZIP/KEYS-4/NAMEMAP.TXT",
    "kind": "text",
    "text": "",
    "chars": 94,
    "textDownload": "unpacked/adc021a5fc3f/NAMEMAP.txt",
    "textSize": 94,
-   "preview": ""
-  },
-  {
-   "file": "TEXTINPT.ZIP/KEYS-4/READMKYS.TXT",
-   "kind": "text",
-   "text": "",
-   "chars": 3226,
-   "textDownload": "unpacked/222d88d3ff2a/READMKYS.txt",
-   "textSize": 3227,
    "preview": ""
   },
   {
@@ -1757,33 +1412,6 @@
    "chars": 1342,
    "textDownload": "unpacked/70b87430030a/RDMQWRTY.txt",
    "textSize": 1343,
-   "preview": ""
-  },
-  {
-   "file": "TRNSPRTS.ZIP/ARCHVTRN/ARCHVTRN.TXT",
-   "kind": "text",
-   "text": "",
-   "chars": 64198,
-   "textDownload": "unpacked/622bd305d2cc/ARCHVTRN.txt",
-   "textSize": 64227,
-   "preview": "// Text of project ArchiveTransport written on 5/22/96 at 7:32 PM\n// Beginning of file protoEvent\n\n// Before Script for \"_userproto000\"\n//\tNewton Developer Technical Support Sample Code\n//\tprotoEvent - An NTK Finite State Machine User Proto\n//\tby Jim Schram, Newton Developer Technical Support\n//\tCopyright ©1996 Apple Computer, Inc.  All rights reserved.\n//\n//\tYou may incorporate this sample code into your applications without\n//\trestriction.  This sample code has been provided \"AS IS\" and the\n//\tresponsibility for its operation is 100% yours.  You are not\n//\tpermitted to modify and redistribut"
-  },
-  {
-   "file": "TRNSPRTS.ZIP/ARCHVTRN/CONSTNTS.TXT",
-   "kind": "text",
-   "text": "",
-   "chars": 1622,
-   "textDownload": "unpacked/69657e7aff20/CONSTNTS.txt",
-   "textSize": 1623,
-   "preview": ""
-  },
-  {
-   "file": "TRNSPRTS.ZIP/ARCHVTRN/INSTLLRM.TXT",
-   "kind": "text",
-   "text": "",
-   "chars": 1609,
-   "textDownload": "unpacked/f3e26f90132a/INSTLLRM.txt",
-   "textSize": 1610,
    "preview": ""
   },
   {
@@ -1832,39 +1460,12 @@
    "preview": ""
   },
   {
-   "file": "USRNTRFC.ZIP/PRFRMDNS/APPCNSTN.TXT",
-   "kind": "text",
-   "text": "",
-   "chars": 812,
-   "textDownload": "unpacked/692e1111db48/APPCNSTN.txt",
-   "textSize": 813,
-   "preview": ""
-  },
-  {
    "file": "USRNTRFC.ZIP/PRFRMDNS/NAMEMAP.TXT",
    "kind": "text",
    "text": "",
    "chars": 458,
    "textDownload": "unpacked/5352358e216f/NAMEMAP.txt",
    "textSize": 458,
-   "preview": ""
-  },
-  {
-   "file": "USRNTRFC.ZIP/PRFRMDNS/PRFRMD~1.TXT",
-   "kind": "text",
-   "text": "",
-   "chars": 19956,
-   "textDownload": "unpacked/473376c12303/PRFRMD_1.txt",
-   "textSize": 19966,
-   "preview": ""
-  },
-  {
-   "file": "VIEWS.ZIP/CLOCK-2/CLOCK.TXT",
-   "kind": "text",
-   "text": "",
-   "chars": 1971,
-   "textDownload": "unpacked/21ba9016484f/CLOCK.txt",
-   "textSize": 1974,
    "preview": ""
   },
   {
@@ -1895,30 +1496,12 @@
    "preview": ""
   },
   {
-   "file": "VIEWS.ZIP/DRGNDRP1/DRAGNDRP.TXT",
-   "kind": "text",
-   "text": "",
-   "chars": 13997,
-   "textDownload": "unpacked/465494ce98dd/DRAGNDRP.txt",
-   "textSize": 14001,
-   "preview": ""
-  },
-  {
    "file": "VIEWS.ZIP/DRGNDRP1/NAMEMAP.TXT",
    "kind": "text",
    "text": "",
    "chars": 200,
    "textDownload": "unpacked/de9d81650e01/NAMEMAP.txt",
    "textSize": 200,
-   "preview": ""
-  },
-  {
-   "file": "VIEWS.ZIP/DRGNDRP1/PROJCTDT.TXT",
-   "kind": "text",
-   "text": "",
-   "chars": 1179,
-   "textDownload": "unpacked/c677be7a569f/PROJCTDT.txt",
-   "textSize": 1180,
    "preview": ""
   },
   {
@@ -2012,15 +1595,6 @@
    "preview": ""
   },
   {
-   "file": "VIEWS.ZIP/THUMBNL1/THUMBNAL.TXT",
-   "kind": "text",
-   "text": "",
-   "chars": 4767,
-   "textDownload": "unpacked/aafd4ac95572/THUMBNAL.txt",
-   "textSize": 4768,
-   "preview": ""
-  },
-  {
    "file": "VIEWS.ZIP/VWSCRPTS/NAMEMAP.TXT",
    "kind": "text",
    "text": "",
@@ -2045,15 +1619,6 @@
    "chars": 25,
    "textDownload": "unpacked/6497e1b116e9/NameMap.txt",
    "textSize": 25,
-   "preview": ""
-  },
-  {
-   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Data Storage (Soups)/SoupTour-4.txt",
-   "kind": "text",
-   "text": "",
-   "chars": 9563,
-   "textDownload": "unpacked/f5431da60ad6/SoupTour-4.txt",
-   "textSize": 9578,
    "preview": ""
   },
   {
@@ -2210,51 +1775,6 @@
    "preview": ""
   },
   {
-   "file": "ENDPONTS.ZIP/BSCLLMTL/LLMTLKMC/LLMTLKCH.TXT",
-   "kind": "text",
-   "text": "",
-   "chars": 30920,
-   "textDownload": "unpacked/bd0c73c501e1/LLMTLKCH.txt",
-   "textSize": 30920,
-   "preview": ""
-  },
-  {
-   "file": "ENDPONTS.ZIP/BSCLLMTL/LLMTLKMC/LLMTLK~5.TXT",
-   "kind": "text",
-   "text": "",
-   "chars": 30920,
-   "textDownload": "unpacked/bd0c73c501e1/LLMTLK_5.txt",
-   "textSize": 30920,
-   "preview": ""
-  },
-  {
-   "file": "ENDPONTS.ZIP/BSCLLMTL/LLMTLKMC/LLMTLK~6.TXT",
-   "kind": "text",
-   "text": "",
-   "chars": 29560,
-   "textDownload": "unpacked/ce2190aefc68/LLMTLK_6.txt",
-   "textSize": 29560,
-   "preview": ""
-  },
-  {
-   "file": "ENDPONTS.ZIP/BSCLLMTL/LLMTLKMC/LLMTLK~7.TXT",
-   "kind": "text",
-   "text": "",
-   "chars": 29560,
-   "textDownload": "unpacked/ce2190aefc68/LLMTLK_7.txt",
-   "textSize": 29560,
-   "preview": ""
-  },
-  {
-   "file": "ENDPONTS.ZIP/BSCLLMTL/LLMTLKMC/LLMTLK~8.TXT",
-   "kind": "text",
-   "text": "",
-   "chars": 6435,
-   "textDownload": "unpacked/c9b337c36c39/LLMTLK_8.txt",
-   "textSize": 6437,
-   "preview": ""
-  },
-  {
    "file": "ENDPONTS.ZIP/BSCLLMTL/LLMTLKMC/NAMEMAP.TXT",
    "kind": "text",
    "text": "",
@@ -2282,30 +1802,12 @@
    "preview": ""
   },
   {
-   "file": "ENDPONTS.ZIP/BSCLLMTL/LLMTLKNW/LLAMATLK.TXT",
-   "kind": "text",
-   "text": "",
-   "chars": 55000,
-   "textDownload": "unpacked/2ab4833e74d6/LLAMATLK.txt",
-   "textSize": 55003,
-   "preview": "// Text of project LlamaTalk written on 11/22/95 at 8:07 PM\n// Beginning of text file Project Data\n/*\n**      Newton Developer Technical Support Sample Code\n**\n**      LlamaTalk, The safest way to use ADSP on the 1.x Newton OS\n**      Now for use with Newton OS 2.x\n**\n**      by Jim Schram, Newton Developer Technical Support\n**\n**      Copyright © 1994-1995 by Apple Computer, Inc.  All rights reserved.\n**\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation i"
-  },
-  {
    "file": "ENDPONTS.ZIP/BSCLLMTL/LLMTLKNW/NAMEMAP.TXT",
    "kind": "text",
    "text": "",
    "chars": 221,
    "textDownload": "unpacked/44fe22093608/NAMEMAP.txt",
    "textSize": 221,
-   "preview": ""
-  },
-  {
-   "file": "ENDPONTS.ZIP/BSCLLMTL/LLMTLKNW/PROJCTDT.TXT",
-   "kind": "text",
-   "text": "",
-   "chars": 924,
-   "textDownload": "unpacked/de34574d7ef9/PROJCTDT.txt",
-   "textSize": 925,
    "preview": ""
   },
   {
@@ -2471,15 +1973,6 @@
    "preview": ""
   },
   {
-   "file": "PCKRSPPP.ZIP/PRTSLMPC/SLMFXPCK/SLMFXPCK.TXT",
-   "kind": "text",
-   "text": "",
-   "chars": 44882,
-   "textDownload": "unpacked/ab27cf3e12b0/SLMFXPCK.txt",
-   "textSize": 44886,
-   "preview": "// Text of project slimFaxPicker written on 5/23/96 at 9:16 AM\n// Beginning of text file Constants.f\n/*\n**      Newton Developer Technical Support Sample Code\n**\n**      slimPicker, A slimmer listPicker\n**\n**      by Jeremy Wyld, Newton Toolbox Engineering\n**\t\t   Maurice Sharp, Newton Developer Technical Support\n**\n**      Copyright © 1996 by Apple Computer, Inc.  All rights reserved.\n**\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation is 100% yours.  You"
-  },
-  {
    "file": "PCKRSPPP.ZIP/PRTSLMPC/SLMPPLPC/NAMEMAP.TXT",
    "kind": "text",
    "text": "",
@@ -2487,15 +1980,6 @@
    "textDownload": "unpacked/5fe35e869a19/NAMEMAP.txt",
    "textSize": 125,
    "preview": ""
-  },
-  {
-   "file": "PCKRSPPP.ZIP/PRTSLMPC/SLMPPLPC/SLMPPLPC.TXT",
-   "kind": "text",
-   "text": "",
-   "chars": 38508,
-   "textDownload": "unpacked/9e843715534e/SLMPPLPC.txt",
-   "textSize": 38512,
-   "preview": "// Text of project slimPeoplePicker written on 5/23/96 at 9:19 AM\n// Beginning of text file Constants.f\n/*\n**      Newton Developer Technical Support Sample Code\n**\n**      slimPicker, A slimmer listPicker\n**\n**      by Jeremy Wyld, Newton Toolbox Engineering\n**\t\t   Maurice Sharp, Newton Developer Technical Support\n**\n**      Copyright © 1996 by Apple Computer, Inc.  All rights reserved.\n**\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation is 100% yours.  "
   },
   {
    "file": "PCKRSPPP.ZIP/PRTVRVW1/RESOURCS/NAMEMAP.TXT",
@@ -2523,15 +2007,6 @@
    "textDownload": "unpacked/64cfe7dc1a6f/namemap.txt",
    "textSize": 116,
    "preview": ""
-  },
-  {
-   "file": "PRTSLMPC.ZIP/prtslmpc/slmfxpck/slmfxpck.txt",
-   "kind": "text",
-   "text": "",
-   "chars": 44882,
-   "textDownload": "unpacked/ab27cf3e12b0/slmfxpck.txt",
-   "textSize": 44886,
-   "preview": "// Text of project slimFaxPicker written on 5/23/96 at 9:16 AM\n// Beginning of text file Constants.f\n/*\n**      Newton Developer Technical Support Sample Code\n**\n**      slimPicker, A slimmer listPicker\n**\n**      by Jeremy Wyld, Newton Toolbox Engineering\n**\t\t   Maurice Sharp, Newton Developer Technical Support\n**\n**      Copyright © 1996 by Apple Computer, Inc.  All rights reserved.\n**\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation is 100% yours.  You"
   },
   {
    "file": "PRTSLMPC.ZIP/prtslmpc/slmpplpc/namemap.txt",
@@ -2597,15 +2072,6 @@
    "preview": ""
   },
   {
-   "file": "STATINRY.ZIP/WHWSWHM3/CARDFLVR/CRDPRJCT.TXT",
-   "kind": "text",
-   "text": "",
-   "chars": 23990,
-   "textDownload": "unpacked/6ce6d7b89207/CRDPRJCT.txt",
-   "textSize": 24014,
-   "preview": ""
-  },
-  {
    "file": "STATINRY.ZIP/WHWSWHM3/CARDFLVR/NAMEMAP.TXT",
    "kind": "text",
    "text": "",
@@ -2621,15 +2087,6 @@
    "chars": 47,
    "textDownload": "unpacked/fc8fed1fbafc/NAMEMAP.txt",
    "textSize": 47,
-   "preview": ""
-  },
-  {
-   "file": "STATINRY.ZIP/WHWSWHM3/EXTNDNTS/EXTNDN~1.TXT",
-   "kind": "text",
-   "text": "",
-   "chars": 11577,
-   "textDownload": "unpacked/b0fc1c5394a4/EXTNDN_1.txt",
-   "textSize": 11587,
    "preview": ""
   },
   {
@@ -2651,30 +2108,12 @@
    "preview": ""
   },
   {
-   "file": "STATINRY.ZIP/WHWSWHM3/PAGEFLVR/PAGPRJCT.TXT",
-   "kind": "text",
-   "text": "",
-   "chars": 23482,
-   "textDownload": "unpacked/5f9c9862537e/PAGPRJCT.txt",
-   "textSize": 23503,
-   "preview": ""
-  },
-  {
    "file": "STATINRY.ZIP/WHWSWHM3/ROLLFLVR/NAMEMAP.TXT",
    "kind": "text",
    "text": "",
    "chars": 84,
    "textDownload": "unpacked/808db3e38c28/NAMEMAP.txt",
    "textSize": 84,
-   "preview": ""
-  },
-  {
-   "file": "STATINRY.ZIP/WHWSWHM3/ROLLFLVR/RLLPRJCT.TXT",
-   "kind": "text",
-   "text": "",
-   "chars": 23397,
-   "textDownload": "unpacked/54a1fc44591b/RLLPRJCT.txt",
-   "textSize": 23418,
    "preview": ""
   },
   {
@@ -2750,30 +2189,12 @@
    "preview": ""
   },
   {
-   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Application Design/ChezDTS-1/ChezDTS.txt",
-   "kind": "text",
-   "text": "",
-   "chars": 5241,
-   "textDownload": "unpacked/c17d0b39ba17/ChezDTS.txt",
-   "textSize": 5243,
-   "preview": ""
-  },
-  {
    "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Application Design/ChezDTS-1/NameMap.txt",
    "kind": "text",
    "text": "",
    "chars": 504,
    "textDownload": "unpacked/18cff2cee74f/NameMap.txt",
    "textSize": 510,
-   "preview": ""
-  },
-  {
-   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Application Design/DeletionScript-2/Deletion Script.txt",
-   "kind": "text",
-   "text": "",
-   "chars": 1157,
-   "textDownload": "unpacked/abf267fb9605/Deletion Script.txt",
-   "textSize": 1159,
    "preview": ""
   },
   {
@@ -2804,24 +2225,6 @@
    "preview": ""
   },
   {
-   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Application Design/True Grid-4/Project Data.txt",
-   "kind": "text",
-   "text": "",
-   "chars": 958,
-   "textDownload": "unpacked/53bbfcbe9c72/Project Data.txt",
-   "textSize": 959,
-   "preview": ""
-  },
-  {
-   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Application Design/True Grid-4/True Grid.txt",
-   "kind": "text",
-   "text": "",
-   "chars": 32441,
-   "textDownload": "unpacked/bdc08fbcdb92/True Grid.txt",
-   "textSize": 32451,
-   "preview": ""
-  },
-  {
    "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Controls  Other Protos/Gauges-2/Gauges.txt",
    "kind": "text",
    "text": "",
@@ -2840,15 +2243,6 @@
    "preview": ""
   },
   {
-   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Controls  Other Protos/Glancing-2/Glancing.txt",
-   "kind": "text",
-   "text": "",
-   "chars": 2158,
-   "textDownload": "unpacked/dd9d165ce874/Glancing.txt",
-   "textSize": 2163,
-   "preview": ""
-  },
-  {
    "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Controls  Other Protos/Glancing-2/NameMap.txt",
    "kind": "text",
    "text": "",
@@ -2864,15 +2258,6 @@
    "chars": 148,
    "textDownload": "unpacked/a80f8beeb3d4/NameMap.txt",
    "textSize": 148,
-   "preview": ""
-  },
-  {
-   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Controls  Other Protos/NouveauScroll-1/NouveauScroll.txt",
-   "kind": "text",
-   "text": "",
-   "chars": 4733,
-   "textDownload": "unpacked/8f10fd20d521/NouveauScroll.txt",
-   "textSize": 4734,
    "preview": ""
   },
   {
@@ -2930,15 +2315,6 @@
    "preview": ""
   },
   {
-   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Desktop Connectivity/SoupDrink-Newton-3/SoupDrink.txt",
-   "kind": "text",
-   "text": "",
-   "chars": 64207,
-   "textDownload": "unpacked/315339115d5a/SoupDrink.txt",
-   "textSize": 64211,
-   "preview": "// Text of project SoupDrink written on 5/27/96 at 11:00\n// Beginning of file protoEvent\n\n// Before Script for \"_userproto000\"\n//\tNewton Developer Technical Support Sample Code\n//\tprotoEvent - An NTK Finite State Machine User Proto\n//\tby Jim Schram, Newton Developer Technical Support\n//\tCopyright ©1996 Apple Computer, Inc.  All rights reserved.\n//\n//\tYou may incorporate this sample code into your applications without\n//\trestriction.  This sample code has been provided \"AS IS\" and the\n//\tresponsibility for its operation is 100% yours.  You are not\n//\tpermitted to modify and redistribute the sou"
-  },
-  {
    "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Digital Books/Beyond Help-5/NameMap.txt",
    "kind": "text",
    "text": "",
@@ -2963,15 +2339,6 @@
    "chars": 107,
    "textDownload": "unpacked/103a325248a2/NameMap.txt",
    "textSize": 107,
-   "preview": ""
-  },
-  {
-   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Drawing  Graphics/Bitmap-1/Bitmap.txt",
-   "kind": "text",
-   "text": "",
-   "chars": 7122,
-   "textDownload": "unpacked/921ab23ca0d6/Bitmap.txt",
-   "textSize": 7123,
    "preview": ""
   },
   {
@@ -3056,24 +2423,6 @@
    "preview": ""
   },
   {
-   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Localization/CreatingALocale-1/CreatingALocale.txt",
-   "kind": "text",
-   "text": "",
-   "chars": 3294,
-   "textDownload": "unpacked/1d2cf01f5fa0/CreatingALocale.txt",
-   "textSize": 3295,
-   "preview": ""
-  },
-  {
-   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Localization/CreatingALocale-1/Install  Remove.txt",
-   "kind": "text",
-   "text": "",
-   "chars": 3148,
-   "textDownload": "unpacked/89c7b1c2635b/Install  Remove.txt",
-   "textSize": 3149,
-   "preview": ""
-  },
-  {
    "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Localization/CreatingALocale-1/NameMap.txt",
    "kind": "text",
    "text": "",
@@ -3101,48 +2450,12 @@
    "preview": ""
   },
   {
-   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Newton Developer Tools/MonacoTest-4/MonacoTest.txt",
-   "kind": "text",
-   "text": "",
-   "chars": 14187,
-   "textDownload": "unpacked/ad4fe2240993/MonacoTest.txt",
-   "textSize": 14188,
-   "preview": ""
-  },
-  {
    "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Newton Developer Tools/MonacoTest-4/NameMap.txt",
    "kind": "text",
    "text": "",
    "chars": 210,
    "textDownload": "unpacked/933c5fbbb392/NameMap.txt",
    "textSize": 210,
-   "preview": ""
-  },
-  {
-   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Newton Developer Tools/MonacoTest-4/Project Data.txt",
-   "kind": "text",
-   "text": "",
-   "chars": 1661,
-   "textDownload": "unpacked/d575d6459884/Project Data.txt",
-   "textSize": 1662,
-   "preview": ""
-  },
-  {
-   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Newton Developer Tools/MooUnit-1/MooUnit.txt",
-   "kind": "text",
-   "text": "",
-   "chars": 559,
-   "textDownload": "unpacked/c56df2efb141/MooUnit.txt",
-   "textSize": 560,
-   "preview": ""
-  },
-  {
-   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Newton Developer Tools/MooUnit-1/MooUnit~1.txt",
-   "kind": "text",
-   "text": "",
-   "chars": 922,
-   "textDownload": "unpacked/c9b8ef8be526/MooUnit_1.txt",
-   "textSize": 924,
    "preview": ""
   },
   {
@@ -3182,15 +2495,6 @@
    "preview": ""
   },
   {
-   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Pickers Popups and Overviews/PictIndex-1/pictIndex.txt",
-   "kind": "text",
-   "text": "",
-   "chars": 1612,
-   "textDownload": "unpacked/27d3ce0a2578/pictIndex.txt",
-   "textSize": 1612,
-   "preview": ""
-  },
-  {
    "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Pickers Popups and Overviews/protoNumberPicker_TDS-1/NameMap.txt",
    "kind": "text",
    "text": "",
@@ -3206,15 +2510,6 @@
    "chars": 174,
    "textDownload": "unpacked/d242b380bfe1/NameMap.txt",
    "textSize": 174,
-   "preview": ""
-  },
-  {
-   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Pickers Popups and Overviews/protoOverview-1/protoOverview.txt",
-   "kind": "text",
-   "text": "",
-   "chars": 6797,
-   "textDownload": "unpacked/12c1e93f0ad9/protoOverview.txt",
-   "textSize": 6799,
    "preview": ""
   },
   {
@@ -3245,15 +2540,6 @@
    "preview": ""
   },
   {
-   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Recognition/CharEdit-2/constants.txt",
-   "kind": "text",
-   "text": "",
-   "chars": 928,
-   "textDownload": "unpacked/040fe6c5ba3d/constants.txt",
-   "textSize": 929,
-   "preview": ""
-  },
-  {
    "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Recognition/CharEdit-2/NameMap.txt",
    "kind": "text",
    "text": "",
@@ -3269,24 +2555,6 @@
    "chars": 128,
    "textDownload": "unpacked/5a9c5e69e45c/NameMap.txt",
    "textSize": 128,
-   "preview": ""
-  },
-  {
-   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Routing/AutoRoute-3/AutoRoute.txt",
-   "kind": "text",
-   "text": "",
-   "chars": 25804,
-   "textDownload": "unpacked/b74830d27f1c/AutoRoute.txt",
-   "textSize": 25810,
-   "preview": ""
-  },
-  {
-   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Routing/AutoRoute-3/Constants.txt",
-   "kind": "text",
-   "text": "",
-   "chars": 1257,
-   "textDownload": "unpacked/dfc4e08ce931/Constants.txt",
-   "textSize": 1258,
    "preview": ""
   },
   {
@@ -3323,15 +2591,6 @@
    "chars": 164,
    "textDownload": "unpacked/eeb7f449cc2a/NameMap.txt",
    "textSize": 164,
-   "preview": ""
-  },
-  {
-   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Sound/Sound Advice-3/soundAdvice.txt",
-   "kind": "text",
-   "text": "",
-   "chars": 1163,
-   "textDownload": "unpacked/cf2df92708c5/soundAdvice.txt",
-   "textSize": 1164,
    "preview": ""
   },
   {
@@ -3380,24 +2639,6 @@
    "preview": ""
   },
   {
-   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/System Services/PeriodicElements-1/PeriodicElements.txt",
-   "kind": "text",
-   "text": "",
-   "chars": 4623,
-   "textDownload": "unpacked/47b83dc72eda/PeriodicElements.txt",
-   "textSize": 4624,
-   "preview": ""
-  },
-  {
-   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Text Input/InkForm-1/InkForm.txt",
-   "kind": "text",
-   "text": "",
-   "chars": 7157,
-   "textDownload": "unpacked/2d6e21cc5ca5/InkForm.txt",
-   "textSize": 7158,
-   "preview": ""
-  },
-  {
    "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Text Input/InkForm-1/NameMap.txt",
    "kind": "text",
    "text": "",
@@ -3416,15 +2657,6 @@
    "preview": ""
   },
   {
-   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Text Input/Keys-4/Keys.txt",
-   "kind": "text",
-   "text": "",
-   "chars": 4019,
-   "textDownload": "unpacked/b50f91dc8047/Keys.txt",
-   "textSize": 4019,
-   "preview": ""
-  },
-  {
    "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Text Input/Keys-4/NameMap.txt",
    "kind": "text",
    "text": "",
@@ -3440,33 +2672,6 @@
    "chars": 142,
    "textDownload": "unpacked/13bffd10bd72/NameMap.txt",
    "textSize": 142,
-   "preview": ""
-  },
-  {
-   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Transports/ArchiveTransport - 2/ArchiveTransport.txt",
-   "kind": "text",
-   "text": "",
-   "chars": 64198,
-   "textDownload": "unpacked/622bd305d2cc/ArchiveTransport.txt",
-   "textSize": 64227,
-   "preview": "// Text of project ArchiveTransport written on 5/22/96 at 7:32 PM\n// Beginning of file protoEvent\n\n// Before Script for \"_userproto000\"\n//\tNewton Developer Technical Support Sample Code\n//\tprotoEvent - An NTK Finite State Machine User Proto\n//\tby Jim Schram, Newton Developer Technical Support\n//\tCopyright ©1996 Apple Computer, Inc.  All rights reserved.\n//\n//\tYou may incorporate this sample code into your applications without\n//\trestriction.  This sample code has been provided \"AS IS\" and the\n//\tresponsibility for its operation is 100% yours.  You are not\n//\tpermitted to modify and redistribut"
-  },
-  {
-   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Transports/ArchiveTransport - 2/Constants.txt",
-   "kind": "text",
-   "text": "",
-   "chars": 1622,
-   "textDownload": "unpacked/69657e7aff20/Constants.txt",
-   "textSize": 1623,
-   "preview": ""
-  },
-  {
-   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Transports/ArchiveTransport - 2/InstallRemove Scripts.txt",
-   "kind": "text",
-   "text": "",
-   "chars": 1609,
-   "textDownload": "unpacked/f3e26f90132a/InstallRemove Scripts.txt",
-   "textSize": 1610,
    "preview": ""
   },
   {
@@ -3497,39 +2702,12 @@
    "preview": ""
   },
   {
-   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/User Interface/PreeferMadnessTNG-1/AppConstants.txt",
-   "kind": "text",
-   "text": "",
-   "chars": 812,
-   "textDownload": "unpacked/692e1111db48/AppConstants.txt",
-   "textSize": 813,
-   "preview": ""
-  },
-  {
    "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/User Interface/PreeferMadnessTNG-1/NameMap.txt",
    "kind": "text",
    "text": "",
    "chars": 577,
    "textDownload": "unpacked/b30d23f2c370/NameMap.txt",
    "textSize": 577,
-   "preview": ""
-  },
-  {
-   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/User Interface/PreeferMadnessTNG-1/PreeferMadnessTNG.txt",
-   "kind": "text",
-   "text": "",
-   "chars": 19956,
-   "textDownload": "unpacked/473376c12303/PreeferMadnessTNG.txt",
-   "textSize": 19966,
-   "preview": ""
-  },
-  {
-   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Views/Clock-2/Clock.txt",
-   "kind": "text",
-   "text": "",
-   "chars": 1971,
-   "textDownload": "unpacked/21ba9016484f/Clock.txt",
-   "textSize": 1974,
    "preview": ""
   },
   {
@@ -3551,30 +2729,12 @@
    "preview": ""
   },
   {
-   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Views/DragonDrop-1/DragonDrop.txt",
-   "kind": "text",
-   "text": "",
-   "chars": 13997,
-   "textDownload": "unpacked/465494ce98dd/DragonDrop.txt",
-   "textSize": 14001,
-   "preview": ""
-  },
-  {
    "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Views/DragonDrop-1/NameMap.txt",
    "kind": "text",
    "text": "",
    "chars": 206,
    "textDownload": "unpacked/01cc5515d59a/NameMap.txt",
    "textSize": 206,
-   "preview": ""
-  },
-  {
-   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Views/DragonDrop-1/Project Data.txt",
-   "kind": "text",
-   "text": "",
-   "chars": 1179,
-   "textDownload": "unpacked/c677be7a569f/Project Data.txt",
-   "textSize": 1180,
    "preview": ""
   },
   {
@@ -3620,15 +2780,6 @@
    "chars": 134,
    "textDownload": "unpacked/2cbfc7ae6db6/NameMap.txt",
    "textSize": 134,
-   "preview": ""
-  },
-  {
-   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Views/Thumbnail-1/Thumbnail.txt",
-   "kind": "text",
-   "text": "",
-   "chars": 4767,
-   "textDownload": "unpacked/aafd4ac95572/Thumbnail.txt",
-   "textSize": 4768,
    "preview": ""
   },
   {
@@ -4316,15 +3467,6 @@
    "preview": ""
   },
   {
-   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Desktop Connectivity/SoupDrink-Desktop-3/SoupDrink-Mac-3/AppDialogs.c.txt",
-   "kind": "text",
-   "text": "",
-   "chars": 3436,
-   "textDownload": "unpacked/1d00c7965846/AppDialogs.c.txt",
-   "textSize": 3437,
-   "preview": ""
-  },
-  {
    "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Desktop Connectivity/SoupDrink-Desktop-3/SoupDrink-Mac-3/Engine.c.txt",
    "kind": "text",
    "text": "",
@@ -4358,15 +3500,6 @@
    "chars": 20826,
    "textDownload": "unpacked/99918ac30f95/SoupDrink.c.txt",
    "textSize": 20831,
-   "preview": ""
-  },
-  {
-   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Desktop Connectivity/SoupDrink-Desktop-3/SoupDrink-Mac-3/SoupDrink.h.txt",
-   "kind": "text",
-   "text": "",
-   "chars": 1247,
-   "textDownload": "unpacked/5937a24df57e/SoupDrink.h.txt",
-   "textSize": 1248,
    "preview": ""
   },
   {
@@ -4433,51 +3566,6 @@
    "preview": ""
   },
   {
-   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Endpoints/Basic LlamaTalk-1/LlamaTalk Mac 2.0a1/LlamaTalkEchoApp 68k ADSP.M.txt",
-   "kind": "text",
-   "text": "",
-   "chars": 30920,
-   "textDownload": "unpacked/bd0c73c501e1/LlamaTalkEchoApp 68k ADSP.M.txt",
-   "textSize": 30920,
-   "preview": ""
-  },
-  {
-   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Endpoints/Basic LlamaTalk-1/LlamaTalk Mac 2.0a1/LlamaTalkEchoApp 68k MNP.MA.txt",
-   "kind": "text",
-   "text": "",
-   "chars": 30920,
-   "textDownload": "unpacked/bd0c73c501e1/LlamaTalkEchoApp 68k MNP.MA.txt",
-   "textSize": 30920,
-   "preview": ""
-  },
-  {
-   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Endpoints/Basic LlamaTalk-1/LlamaTalk Mac 2.0a1/LlamaTalkEchoApp PPC ADSP.x.txt",
-   "kind": "text",
-   "text": "",
-   "chars": 29560,
-   "textDownload": "unpacked/ce2190aefc68/LlamaTalkEchoApp PPC ADSP.x.txt",
-   "textSize": 29560,
-   "preview": ""
-  },
-  {
-   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Endpoints/Basic LlamaTalk-1/LlamaTalk Mac 2.0a1/LlamaTalkEchoApp PPC MNP.xM.txt",
-   "kind": "text",
-   "text": "",
-   "chars": 29560,
-   "textDownload": "unpacked/ce2190aefc68/LlamaTalkEchoApp PPC MNP.xM.txt",
-   "textSize": 29560,
-   "preview": ""
-  },
-  {
-   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Endpoints/Basic LlamaTalk-1/LlamaTalk Mac 2.0a1/LlamaTalkEchoApp.p.txt",
-   "kind": "text",
-   "text": "",
-   "chars": 6435,
-   "textDownload": "unpacked/c9b337c36c39/LlamaTalkEchoApp.p.txt",
-   "textSize": 6437,
-   "preview": ""
-  },
-  {
    "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Endpoints/Basic LlamaTalk-1/LlamaTalk Mac 2.0a1/NameMap.txt",
    "kind": "text",
    "text": "",
@@ -4487,30 +3575,12 @@
    "preview": ""
   },
   {
-   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Endpoints/Basic LlamaTalk-1/LlamaTalk Newton 2.0a1/LlamaTalk.txt",
-   "kind": "text",
-   "text": "",
-   "chars": 55000,
-   "textDownload": "unpacked/2ab4833e74d6/LlamaTalk.txt",
-   "textSize": 55003,
-   "preview": "// Text of project LlamaTalk written on 11/22/95 at 8:07 PM\n// Beginning of text file Project Data\n/*\n**      Newton Developer Technical Support Sample Code\n**\n**      LlamaTalk, The safest way to use ADSP on the 1.x Newton OS\n**      Now for use with Newton OS 2.x\n**\n**      by Jim Schram, Newton Developer Technical Support\n**\n**      Copyright © 1994-1995 by Apple Computer, Inc.  All rights reserved.\n**\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation i"
-  },
-  {
    "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Endpoints/Basic LlamaTalk-1/LlamaTalk Newton 2.0a1/NameMap.txt",
    "kind": "text",
    "text": "",
    "chars": 244,
    "textDownload": "unpacked/dd7e5aaa759c/NameMap.txt",
    "textSize": 244,
-   "preview": ""
-  },
-  {
-   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Endpoints/Basic LlamaTalk-1/LlamaTalk Newton 2.0a1/Project Data.txt",
-   "kind": "text",
-   "text": "",
-   "chars": 924,
-   "textDownload": "unpacked/de34574d7ef9/Project Data.txt",
-   "textSize": 925,
    "preview": ""
   },
   {
@@ -4613,39 +3683,12 @@
    "preview": ""
   },
   {
-   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Pickers Popups and Overviews/protoSlimPicker-1/slimFaxPicker/slimFaxPicker.txt",
-   "kind": "text",
-   "text": "",
-   "chars": 44882,
-   "textDownload": "unpacked/ab27cf3e12b0/slimFaxPicker.txt",
-   "textSize": 44886,
-   "preview": "// Text of project slimFaxPicker written on 5/23/96 at 9:16 AM\n// Beginning of text file Constants.f\n/*\n**      Newton Developer Technical Support Sample Code\n**\n**      slimPicker, A slimmer listPicker\n**\n**      by Jeremy Wyld, Newton Toolbox Engineering\n**\t\t   Maurice Sharp, Newton Developer Technical Support\n**\n**      Copyright © 1996 by Apple Computer, Inc.  All rights reserved.\n**\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation is 100% yours.  You"
-  },
-  {
    "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Pickers Popups and Overviews/protoSlimPicker-1/slimPeoplePicker/NameMap.txt",
    "kind": "text",
    "text": "",
    "chars": 154,
    "textDownload": "unpacked/c385a442b4d2/NameMap.txt",
    "textSize": 154,
-   "preview": ""
-  },
-  {
-   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Pickers Popups and Overviews/protoSlimPicker-1/slimPeoplePicker/slimPeoplePicker.txt",
-   "kind": "text",
-   "text": "",
-   "chars": 38508,
-   "textDownload": "unpacked/9e843715534e/slimPeoplePicker.txt",
-   "textSize": 38512,
-   "preview": "// Text of project slimPeoplePicker written on 5/23/96 at 9:19 AM\n// Beginning of text file Constants.f\n/*\n**      Newton Developer Technical Support Sample Code\n**\n**      slimPicker, A slimmer listPicker\n**\n**      by Jeremy Wyld, Newton Toolbox Engineering\n**\t\t   Maurice Sharp, Newton Developer Technical Support\n**\n**      Copyright © 1996 by Apple Computer, Inc.  All rights reserved.\n**\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation is 100% yours.  "
-  },
-  {
-   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Stationery/WhoOwesWhom-3/Card Flavor/Card Project.txt",
-   "kind": "text",
-   "text": "",
-   "chars": 23990,
-   "textDownload": "unpacked/6ce6d7b89207/Card Project.txt",
-   "textSize": 24014,
    "preview": ""
   },
   {
@@ -4667,15 +3710,6 @@
    "preview": ""
   },
   {
-   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Stationery/WhoOwesWhom-3/Extend Notes App/Extend Notes Project.txt",
-   "kind": "text",
-   "text": "",
-   "chars": 11577,
-   "textDownload": "unpacked/b0fc1c5394a4/Extend Notes Project.txt",
-   "textSize": 11587,
-   "preview": ""
-  },
-  {
    "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Stationery/WhoOwesWhom-3/Extend Notes App/NameMap.txt",
    "kind": "text",
    "text": "",
@@ -4694,30 +3728,12 @@
    "preview": ""
   },
   {
-   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Stationery/WhoOwesWhom-3/Page Flavor/Page Project.txt",
-   "kind": "text",
-   "text": "",
-   "chars": 23482,
-   "textDownload": "unpacked/5f9c9862537e/Page Project.txt",
-   "textSize": 23503,
-   "preview": ""
-  },
-  {
    "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Stationery/WhoOwesWhom-3/Roll Flavor/NameMap.txt",
    "kind": "text",
    "text": "",
    "chars": 98,
    "textDownload": "unpacked/ace62ddff576/NameMap.txt",
    "textSize": 98,
-   "preview": ""
-  },
-  {
-   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Stationery/WhoOwesWhom-3/Roll Flavor/Roll Project.txt",
-   "kind": "text",
-   "text": "",
-   "chars": 23397,
-   "textDownload": "unpacked/54a1fc44591b/Roll Project.txt",
-   "textSize": 23418,
    "preview": ""
   },
   {
@@ -5451,6 +4467,36 @@
    "preview": ""
   },
   {
+   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Localization/CreatingALocale-1/CreatingALocale.README.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 7659,
+   "textDownload": "unpacked/09b760bdde6d/CreatingALocale.README.txt",
+   "textSize": 7664,
+   "preview": ""
+  },
+  {
+   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Pickers Popups and Overviews/protoOverview-1/protoOverview.README.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 1126,
+   "textDownload": "unpacked/38edb0c697a0/protoOverview.README.txt",
+   "textSize": 1127,
+   "preview": ""
+  },
+  {
+   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Text Input/Keys-4/README.Keys.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 3226,
+   "textDownload": "unpacked/222d88d3ff2a/README.Keys.txt",
+   "textSize": 3227,
+   "preview": ""
+  },
+  {
    "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/User Interface/AdjustoButton-1/AdjustoButton.README.txt",
    "kind": "text",
    "text": "",
@@ -5481,6 +4527,16 @@
    "preview": ""
   },
   {
+   "file": "DTSTRGSP.ZIP/SOUPTOR4.TXT",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 9563,
+   "textDownload": "unpacked/f5431da60ad6/SOUPTOR4.txt",
+   "textSize": 9578,
+   "preview": ""
+  },
+  {
    "file": "NEWTAPP.ZIP/CONSTNTS.TXT",
    "kind": "text",
    "text": "",
@@ -5508,6 +4564,16 @@
    "chars": 30787,
    "textDownload": "unpacked/8acd6b6cd8af/ALTRDSTT.txt",
    "textSize": 30792,
+   "preview": ""
+  },
+  {
+   "file": "APPLCTND.ZIP/CHEZDTS1/CHEZDTS.TXT",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 5241,
+   "textDownload": "unpacked/c17d0b39ba17/CHEZDTS.txt",
+   "textSize": 5243,
    "preview": ""
   },
   {
@@ -5601,6 +4667,16 @@
    "preview": ""
   },
   {
+   "file": "APPLCTND.ZIP/DLTNSCRP/DLTNSCRP.TXT",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 1157,
+   "textDownload": "unpacked/abf267fb9605/DLTNSCRP.txt",
+   "textSize": 1159,
+   "preview": ""
+  },
+  {
    "file": "APPLCTND.ZIP/DLTNSCRP/SPCLSCRP.TXT",
    "kind": "text",
    "text": "",
@@ -5608,6 +4684,46 @@
    "chars": 435,
    "textDownload": "unpacked/3780c74fa858/SPCLSCRP.txt",
    "textSize": 436,
+   "preview": ""
+  },
+  {
+   "file": "APPLCTND.ZIP/TRUEGRD4/PROJCTDT.TXT",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 958,
+   "textDownload": "unpacked/53bbfcbe9c72/PROJCTDT.txt",
+   "textSize": 959,
+   "preview": ""
+  },
+  {
+   "file": "APPLCTND.ZIP/TRUEGRD4/TRUEGRID.TXT",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 32441,
+   "textDownload": "unpacked/bdc08fbcdb92/TRUEGRID.txt",
+   "textSize": 32451,
+   "preview": ""
+  },
+  {
+   "file": "CNTRLSTH.ZIP/GLANCNG2/GLANCING.TXT",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 2158,
+   "textDownload": "unpacked/dd9d165ce874/GLANCING.txt",
+   "textSize": 2163,
+   "preview": ""
+  },
+  {
+   "file": "CNTRLSTH.ZIP/NVSCRLL1/NOVSCRLL.TXT",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 4733,
+   "textDownload": "unpacked/8f10fd20d521/NOVSCRLL.txt",
+   "textSize": 4734,
    "preview": ""
   },
   {
@@ -5651,6 +4767,16 @@
    "preview": ""
   },
   {
+   "file": "DRWNGGRP.ZIP/BITMAP-1/BITMAP.TXT",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 7122,
+   "textDownload": "unpacked/921ab23ca0d6/BITMAP.txt",
+   "textSize": 7123,
+   "preview": ""
+  },
+  {
    "file": "DRWNGGRP.ZIP/DOT2DOT3/DOT2DOT.TXT",
    "kind": "text",
    "text": "",
@@ -5679,6 +4805,16 @@
    "textDownload": "unpacked/e168a381cd32/DRAWING.txt",
    "textSize": 5261,
    "preview": ""
+  },
+  {
+   "file": "DSKTPCNN.ZIP/SPDRNKNW/SOUPDRNK.TXT",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 64207,
+   "textDownload": "unpacked/315339115d5a/SOUPDRNK.txt",
+   "textSize": 64211,
+   "preview": "// Text of project SoupDrink written on 5/27/96 at 11:00\n// Beginning of file protoEvent\n\n// Before Script for \"_userproto000\"\n//\tNewton Developer Technical Support Sample Code\n//\tprotoEvent - An NTK Finite State Machine User Proto\n//\tby Jim Schram, Newton Developer Technical Support\n//\tCopyright ©1996 Apple Computer, Inc.  All rights reserved.\n//\n//\tYou may incorporate this sample code into your applications without\n//\trestriction.  This sample code has been provided \"AS IS\" and the\n//\tresponsibility for its operation is 100% yours.  You are not\n//\tpermitted to modify and redistribute the sou"
   },
   {
    "file": "ENDPONTS.ZIP/BASCMDM2/BASICMDM.TXT",
@@ -5721,6 +4857,36 @@
    "preview": "// Text of project Comms FSM written on 5/8/96 at 3:57 PM\n// Beginning of file protoEvent\n\n// Before Script for \"_userproto000\"\n//\tNewton Developer Technical Support Sample Code\n//\tprotoEvent - An NTK Finite State Machine User Proto\n//\tby Jim Schram, Newton Developer Technical Support\n//\tCopyright ©1996 Apple Computer, Inc.  All rights reserved.\n//\n//\tYou may incorporate this sample code into your applications without\n//\trestriction.  This sample code has been provided \"AS IS\" and the\n//\tresponsibility for its operation is 100% yours.  You are not\n//\tpermitted to modify and redistribute the so"
   },
   {
+   "file": "LOCALZTN.ZIP/CRTNGLCL/CRTNGLCL.TXT",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 7659,
+   "textDownload": "unpacked/09b760bdde6d/CRTNGLCL.txt",
+   "textSize": 7664,
+   "preview": ""
+  },
+  {
+   "file": "LOCALZTN.ZIP/CRTNGLCL/CRTNGL~1.TXT",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 3294,
+   "textDownload": "unpacked/1d2cf01f5fa0/CRTNGL_1.txt",
+   "textSize": 3295,
+   "preview": ""
+  },
+  {
+   "file": "LOCALZTN.ZIP/CRTNGLCL/INSTLLRM.TXT",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 3148,
+   "textDownload": "unpacked/89c7b1c2635b/INSTLLRM.txt",
+   "textSize": 3149,
+   "preview": ""
+  },
+  {
    "file": "MODEMSTP.ZIP/MODMSTP2/BRNDXMDM.TXT",
    "kind": "text",
    "text": "",
@@ -5748,6 +4914,46 @@
    "chars": 10809,
    "textDownload": "unpacked/17a8f1f0e6aa/PROJCTDT.txt",
    "textSize": 10812,
+   "preview": ""
+  },
+  {
+   "file": "NWTNDVLP.ZIP/MONCTST4/MONACTST.TXT",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 14187,
+   "textDownload": "unpacked/ad4fe2240993/MONACTST.txt",
+   "textSize": 14188,
+   "preview": ""
+  },
+  {
+   "file": "NWTNDVLP.ZIP/MONCTST4/PROJCTDT.TXT",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 1661,
+   "textDownload": "unpacked/d575d6459884/PROJCTDT.txt",
+   "textSize": 1662,
+   "preview": ""
+  },
+  {
+   "file": "NWTNDVLP.ZIP/MOOUNIT1/MOOUNIT.TXT",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 559,
+   "textDownload": "unpacked/c56df2efb141/MOOUNIT.txt",
+   "textSize": 560,
+   "preview": ""
+  },
+  {
+   "file": "NWTNDVLP.ZIP/MOOUNIT1/MOOUNI~1.TXT",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 922,
+   "textDownload": "unpacked/c9b8ef8be526/MOOUNI_1.txt",
+   "textSize": 924,
    "preview": ""
   },
   {
@@ -5801,6 +5007,16 @@
    "preview": ""
   },
   {
+   "file": "PCKRSPPP.ZIP/PICTNDX1/PICTINDX.TXT",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 1612,
+   "textDownload": "unpacked/27d3ce0a2578/PICTINDX.txt",
+   "textSize": 1612,
+   "preview": ""
+  },
+  {
    "file": "PCKRSPPP.ZIP/PRTNMBRP/NMBRPCKR.TXT",
    "kind": "text",
    "text": "",
@@ -5831,6 +5047,26 @@
    "preview": ""
   },
   {
+   "file": "PCKRSPPP.ZIP/PRTVRVW1/PROTVRVW.TXT",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 6797,
+   "textDownload": "unpacked/12c1e93f0ad9/PROTVRVW.txt",
+   "textSize": 6799,
+   "preview": ""
+  },
+  {
+   "file": "PCKRSPPP.ZIP/PRTVRVW1/PRTVRVWR.TXT",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 1126,
+   "textDownload": "unpacked/38edb0c697a0/PRTVRVWR.txt",
+   "textSize": 1127,
+   "preview": ""
+  },
+  {
    "file": "PCKRSPPP.ZIP/WHRNTHWR/WHRNTHWR.TXT",
    "kind": "text",
    "text": "",
@@ -5851,6 +5087,16 @@
    "preview": ""
   },
   {
+   "file": "RECOGNTN.ZIP/CHAREDT2/CONSTNTS.TXT",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 928,
+   "textDownload": "unpacked/040fe6c5ba3d/CONSTNTS.txt",
+   "textSize": 929,
+   "preview": ""
+  },
+  {
    "file": "RECOGNTN.ZIP/WORDRRY2/WORDARRY.TXT",
    "kind": "text",
    "text": "",
@@ -5858,6 +5104,26 @@
    "chars": 2223,
    "textDownload": "unpacked/ed9bc0ea2182/WORDARRY.txt",
    "textSize": 2223,
+   "preview": ""
+  },
+  {
+   "file": "ROUTING.ZIP/AUTOROT3/AUTOROUT.TXT",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 25804,
+   "textDownload": "unpacked/b74830d27f1c/AUTOROUT.txt",
+   "textSize": 25810,
+   "preview": ""
+  },
+  {
+   "file": "ROUTING.ZIP/AUTOROT3/CONSTNTS.TXT",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 1257,
+   "textDownload": "unpacked/dfc4e08ce931/CONSTNTS.txt",
+   "textSize": 1258,
    "preview": ""
   },
   {
@@ -5951,6 +5217,16 @@
    "preview": ""
   },
   {
+   "file": "SOUND.ZIP/SONDDVC3/SOUNDDVC.TXT",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 1163,
+   "textDownload": "unpacked/cf2df92708c5/SOUNDDVC.txt",
+   "textSize": 1164,
+   "preview": ""
+  },
+  {
    "file": "SYSTMDTB.ZIP/CRDFLXTN/CRDFLXTN.TXT",
    "kind": "text",
    "text": "",
@@ -6001,6 +5277,26 @@
    "preview": ""
   },
   {
+   "file": "SYSTMSRV.ZIP/PRDCLMNT/PRDCLMNT.TXT",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 4623,
+   "textDownload": "unpacked/47b83dc72eda/PRDCLMNT.txt",
+   "textSize": 4624,
+   "preview": ""
+  },
+  {
+   "file": "TEXTINPT.ZIP/INKFORM1/INKFORM.TXT",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 7157,
+   "textDownload": "unpacked/2d6e21cc5ca5/INKFORM.txt",
+   "textSize": 7158,
+   "preview": ""
+  },
+  {
    "file": "TEXTINPT.ZIP/INKTRNSL/INKTRNSL.TXT",
    "kind": "text",
    "text": "",
@@ -6008,6 +5304,26 @@
    "chars": 4736,
    "textDownload": "unpacked/857cc92cf8c6/INKTRNSL.txt",
    "textSize": 4741,
+   "preview": ""
+  },
+  {
+   "file": "TEXTINPT.ZIP/KEYS-4/KEYS.TXT",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 4019,
+   "textDownload": "unpacked/b50f91dc8047/KEYS.txt",
+   "textSize": 4019,
+   "preview": ""
+  },
+  {
+   "file": "TEXTINPT.ZIP/KEYS-4/READMKYS.TXT",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 3226,
+   "textDownload": "unpacked/222d88d3ff2a/READMKYS.txt",
+   "textSize": 3227,
    "preview": ""
   },
   {
@@ -6028,6 +5344,36 @@
    "chars": 12067,
    "textDownload": "unpacked/fc944f91837e/QWERTY.txt",
    "textSize": 12068,
+   "preview": ""
+  },
+  {
+   "file": "TRNSPRTS.ZIP/ARCHVTRN/ARCHVTRN.TXT",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 64198,
+   "textDownload": "unpacked/622bd305d2cc/ARCHVTRN.txt",
+   "textSize": 64227,
+   "preview": "// Text of project ArchiveTransport written on 5/22/96 at 7:32 PM\n// Beginning of file protoEvent\n\n// Before Script for \"_userproto000\"\n//\tNewton Developer Technical Support Sample Code\n//\tprotoEvent - An NTK Finite State Machine User Proto\n//\tby Jim Schram, Newton Developer Technical Support\n//\tCopyright ©1996 Apple Computer, Inc.  All rights reserved.\n//\n//\tYou may incorporate this sample code into your applications without\n//\trestriction.  This sample code has been provided \"AS IS\" and the\n//\tresponsibility for its operation is 100% yours.  You are not\n//\tpermitted to modify and redistribut"
+  },
+  {
+   "file": "TRNSPRTS.ZIP/ARCHVTRN/CONSTNTS.TXT",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 1622,
+   "textDownload": "unpacked/69657e7aff20/CONSTNTS.txt",
+   "textSize": 1623,
+   "preview": ""
+  },
+  {
+   "file": "TRNSPRTS.ZIP/ARCHVTRN/INSTLLRM.TXT",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 1609,
+   "textDownload": "unpacked/f3e26f90132a/INSTLLRM.txt",
+   "textSize": 1610,
    "preview": ""
   },
   {
@@ -6071,6 +5417,16 @@
    "preview": ""
   },
   {
+   "file": "USRNTRFC.ZIP/PRFRMDNS/APPCNSTN.TXT",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 812,
+   "textDownload": "unpacked/692e1111db48/APPCNSTN.txt",
+   "textSize": 813,
+   "preview": ""
+  },
+  {
    "file": "USRNTRFC.ZIP/PRFRMDNS/PCKGSTFF.TXT",
    "kind": "text",
    "text": "",
@@ -6088,6 +5444,46 @@
    "chars": 5324,
    "textDownload": "unpacked/fb83454b6ff4/PRFRMDNS.txt",
    "textSize": 5325,
+   "preview": ""
+  },
+  {
+   "file": "USRNTRFC.ZIP/PRFRMDNS/PRFRMD~1.TXT",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 19956,
+   "textDownload": "unpacked/473376c12303/PRFRMD_1.txt",
+   "textSize": 19966,
+   "preview": ""
+  },
+  {
+   "file": "VIEWS.ZIP/CLOCK-2/CLOCK.TXT",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 1971,
+   "textDownload": "unpacked/21ba9016484f/CLOCK.txt",
+   "textSize": 1974,
+   "preview": ""
+  },
+  {
+   "file": "VIEWS.ZIP/DRGNDRP1/DRAGNDRP.TXT",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 13997,
+   "textDownload": "unpacked/465494ce98dd/DRAGNDRP.txt",
+   "textSize": 14001,
+   "preview": ""
+  },
+  {
+   "file": "VIEWS.ZIP/DRGNDRP1/PROJCTDT.TXT",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 1179,
+   "textDownload": "unpacked/c677be7a569f/PROJCTDT.txt",
+   "textSize": 1180,
    "preview": ""
   },
   {
@@ -6121,6 +5517,16 @@
    "preview": ""
   },
   {
+   "file": "VIEWS.ZIP/THUMBNL1/THUMBNAL.TXT",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 4767,
+   "textDownload": "unpacked/aafd4ac95572/THUMBNAL.txt",
+   "textSize": 4768,
+   "preview": ""
+  },
+  {
    "file": "VIEWS.ZIP/VWSCRPTS/VWSCRPTS.TXT",
    "kind": "text",
    "text": "",
@@ -6128,6 +5534,16 @@
    "chars": 6225,
    "textDownload": "unpacked/0b900ec1d13d/VWSCRPTS.txt",
    "textSize": 6225,
+   "preview": ""
+  },
+  {
+   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Data Storage (Soups)/SoupTour-4.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 9563,
+   "textDownload": "unpacked/f5431da60ad6/SoupTour-4.txt",
+   "textSize": 9578,
    "preview": ""
   },
   {
@@ -6241,6 +5657,16 @@
    "preview": ""
   },
   {
+   "file": "ENDPONTS.ZIP/BSCLLMTL/LLMTLKMC/LLMTLKCH.TXT",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 30920,
+   "textDownload": "unpacked/bd0c73c501e1/LLMTLKCH.txt",
+   "textSize": 30920,
+   "preview": ""
+  },
+  {
    "file": "ENDPONTS.ZIP/BSCLLMTL/LLMTLKMC/LLMTLKCP.TXT",
    "kind": "text",
    "text": "",
@@ -6298,6 +5724,66 @@
    "chars": 1244,
    "textDownload": "unpacked/e1710d2db0d6/LLMTLK_4.txt",
    "textSize": 1245,
+   "preview": ""
+  },
+  {
+   "file": "ENDPONTS.ZIP/BSCLLMTL/LLMTLKMC/LLMTLK~5.TXT",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 30920,
+   "textDownload": "unpacked/bd0c73c501e1/LLMTLK_5.txt",
+   "textSize": 30920,
+   "preview": ""
+  },
+  {
+   "file": "ENDPONTS.ZIP/BSCLLMTL/LLMTLKMC/LLMTLK~6.TXT",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 29560,
+   "textDownload": "unpacked/ce2190aefc68/LLMTLK_6.txt",
+   "textSize": 29560,
+   "preview": ""
+  },
+  {
+   "file": "ENDPONTS.ZIP/BSCLLMTL/LLMTLKMC/LLMTLK~7.TXT",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 29560,
+   "textDownload": "unpacked/ce2190aefc68/LLMTLK_7.txt",
+   "textSize": 29560,
+   "preview": ""
+  },
+  {
+   "file": "ENDPONTS.ZIP/BSCLLMTL/LLMTLKMC/LLMTLK~8.TXT",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 6435,
+   "textDownload": "unpacked/c9b337c36c39/LLMTLK_8.txt",
+   "textSize": 6437,
+   "preview": ""
+  },
+  {
+   "file": "ENDPONTS.ZIP/BSCLLMTL/LLMTLKNW/LLAMATLK.TXT",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 55000,
+   "textDownload": "unpacked/2ab4833e74d6/LLAMATLK.txt",
+   "textSize": 55003,
+   "preview": "// Text of project LlamaTalk written on 11/22/95 at 8:07 PM\n// Beginning of text file Project Data\n/*\n**      Newton Developer Technical Support Sample Code\n**\n**      LlamaTalk, The safest way to use ADSP on the 1.x Newton OS\n**      Now for use with Newton OS 2.x\n**\n**      by Jim Schram, Newton Developer Technical Support\n**\n**      Copyright © 1994-1995 by Apple Computer, Inc.  All rights reserved.\n**\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation i"
+  },
+  {
+   "file": "ENDPONTS.ZIP/BSCLLMTL/LLMTLKNW/PROJCTDT.TXT",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 924,
+   "textDownload": "unpacked/de34574d7ef9/PROJCTDT.txt",
+   "textSize": 925,
    "preview": ""
   },
   {
@@ -6481,6 +5967,46 @@
    "preview": ""
   },
   {
+   "file": "PCKRSPPP.ZIP/PRTSLMPC/SLMFXPCK/SLMFXPCK.TXT",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 44882,
+   "textDownload": "unpacked/ab27cf3e12b0/SLMFXPCK.txt",
+   "textSize": 44886,
+   "preview": "// Text of project slimFaxPicker written on 5/23/96 at 9:16 AM\n// Beginning of text file Constants.f\n/*\n**      Newton Developer Technical Support Sample Code\n**\n**      slimPicker, A slimmer listPicker\n**\n**      by Jeremy Wyld, Newton Toolbox Engineering\n**\t\t   Maurice Sharp, Newton Developer Technical Support\n**\n**      Copyright © 1996 by Apple Computer, Inc.  All rights reserved.\n**\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation is 100% yours.  You"
+  },
+  {
+   "file": "PCKRSPPP.ZIP/PRTSLMPC/SLMPPLPC/SLMPPLPC.TXT",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 38508,
+   "textDownload": "unpacked/9e843715534e/SLMPPLPC.txt",
+   "textSize": 38512,
+   "preview": "// Text of project slimPeoplePicker written on 5/23/96 at 9:19 AM\n// Beginning of text file Constants.f\n/*\n**      Newton Developer Technical Support Sample Code\n**\n**      slimPicker, A slimmer listPicker\n**\n**      by Jeremy Wyld, Newton Toolbox Engineering\n**\t\t   Maurice Sharp, Newton Developer Technical Support\n**\n**      Copyright © 1996 by Apple Computer, Inc.  All rights reserved.\n**\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation is 100% yours.  "
+  },
+  {
+   "file": "PRTSLMPC.ZIP/prtslmpc/slmfxpck/slmfxpck.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 44882,
+   "textDownload": "unpacked/ab27cf3e12b0/slmfxpck.txt",
+   "textSize": 44886,
+   "preview": "// Text of project slimFaxPicker written on 5/23/96 at 9:16 AM\n// Beginning of text file Constants.f\n/*\n**      Newton Developer Technical Support Sample Code\n**\n**      slimPicker, A slimmer listPicker\n**\n**      by Jeremy Wyld, Newton Toolbox Engineering\n**\t\t   Maurice Sharp, Newton Developer Technical Support\n**\n**      Copyright © 1996 by Apple Computer, Inc.  All rights reserved.\n**\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation is 100% yours.  You"
+  },
+  {
+   "file": "STATINRY.ZIP/WHWSWHM3/CARDFLVR/CRDPRJCT.TXT",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 23990,
+   "textDownload": "unpacked/6ce6d7b89207/CRDPRJCT.txt",
+   "textSize": 24014,
+   "preview": ""
+  },
+  {
    "file": "STATINRY.ZIP/WHWSWHM3/EXTNDNTS/EXTNDNTS.TXT",
    "kind": "text",
    "text": "",
@@ -6488,6 +6014,36 @@
    "chars": 584,
    "textDownload": "unpacked/3778a9966c3a/EXTNDNTS.txt",
    "textSize": 585,
+   "preview": ""
+  },
+  {
+   "file": "STATINRY.ZIP/WHWSWHM3/EXTNDNTS/EXTNDN~1.TXT",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 11577,
+   "textDownload": "unpacked/b0fc1c5394a4/EXTNDN_1.txt",
+   "textSize": 11587,
+   "preview": ""
+  },
+  {
+   "file": "STATINRY.ZIP/WHWSWHM3/PAGEFLVR/PAGPRJCT.TXT",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 23482,
+   "textDownload": "unpacked/5f9c9862537e/PAGPRJCT.txt",
+   "textSize": 23503,
+   "preview": ""
+  },
+  {
+   "file": "STATINRY.ZIP/WHWSWHM3/ROLLFLVR/RLLPRJCT.TXT",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 23397,
+   "textDownload": "unpacked/54a1fc44591b/RLLPRJCT.txt",
+   "textSize": 23418,
    "preview": ""
   },
   {
@@ -6508,6 +6064,16 @@
    "chars": 1929,
    "textDownload": "unpacked/f90c4092e524/ChezDTS constants.txt",
    "textSize": 1930,
+   "preview": ""
+  },
+  {
+   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Application Design/ChezDTS-1/ChezDTS.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 5241,
+   "textDownload": "unpacked/c17d0b39ba17/ChezDTS.txt",
+   "textSize": 5243,
    "preview": ""
   },
   {
@@ -6591,6 +6157,16 @@
    "preview": ""
   },
   {
+   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Application Design/DeletionScript-2/Deletion Script.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 1157,
+   "textDownload": "unpacked/abf267fb9605/Deletion Script.txt",
+   "textSize": 1159,
+   "preview": ""
+  },
+  {
    "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Application Design/DeletionScript-2/Special Scripts.txt",
    "kind": "text",
    "text": "",
@@ -6598,6 +6174,46 @@
    "chars": 435,
    "textDownload": "unpacked/3780c74fa858/Special Scripts.txt",
    "textSize": 436,
+   "preview": ""
+  },
+  {
+   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Application Design/True Grid-4/Project Data.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 958,
+   "textDownload": "unpacked/53bbfcbe9c72/Project Data.txt",
+   "textSize": 959,
+   "preview": ""
+  },
+  {
+   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Application Design/True Grid-4/True Grid.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 32441,
+   "textDownload": "unpacked/bdc08fbcdb92/True Grid.txt",
+   "textSize": 32451,
+   "preview": ""
+  },
+  {
+   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Controls  Other Protos/Glancing-2/Glancing.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 2158,
+   "textDownload": "unpacked/dd9d165ce874/Glancing.txt",
+   "textSize": 2163,
+   "preview": ""
+  },
+  {
+   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Controls  Other Protos/NouveauScroll-1/NouveauScroll.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 4733,
+   "textDownload": "unpacked/8f10fd20d521/NouveauScroll.txt",
+   "textSize": 4734,
    "preview": ""
   },
   {
@@ -6609,6 +6225,16 @@
    "textDownload": "unpacked/3d2f28cca48e/Cluster.txt",
    "textSize": 2868,
    "preview": ""
+  },
+  {
+   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Desktop Connectivity/SoupDrink-Newton-3/SoupDrink.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 64207,
+   "textDownload": "unpacked/315339115d5a/SoupDrink.txt",
+   "textSize": 64211,
+   "preview": "// Text of project SoupDrink written on 5/27/96 at 11:00\n// Beginning of file protoEvent\n\n// Before Script for \"_userproto000\"\n//\tNewton Developer Technical Support Sample Code\n//\tprotoEvent - An NTK Finite State Machine User Proto\n//\tby Jim Schram, Newton Developer Technical Support\n//\tCopyright ©1996 Apple Computer, Inc.  All rights reserved.\n//\n//\tYou may incorporate this sample code into your applications without\n//\trestriction.  This sample code has been provided \"AS IS\" and the\n//\tresponsibility for its operation is 100% yours.  You are not\n//\tpermitted to modify and redistribute the sou"
   },
   {
    "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Digital Books/Beyond Help-5/Beyond Help.txt",
@@ -6638,6 +6264,16 @@
    "chars": 741,
    "textDownload": "unpacked/88403287a0dc/Project Data.txt",
    "textSize": 742,
+   "preview": ""
+  },
+  {
+   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Drawing  Graphics/Bitmap-1/Bitmap.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 7122,
+   "textDownload": "unpacked/921ab23ca0d6/Bitmap.txt",
+   "textSize": 7123,
    "preview": ""
   },
   {
@@ -6711,6 +6347,26 @@
    "preview": "// Text of project Comms FSM written on 5/8/96 at 3:57 PM\n// Beginning of file protoEvent\n\n// Before Script for \"_userproto000\"\n//\tNewton Developer Technical Support Sample Code\n//\tprotoEvent - An NTK Finite State Machine User Proto\n//\tby Jim Schram, Newton Developer Technical Support\n//\tCopyright ©1996 Apple Computer, Inc.  All rights reserved.\n//\n//\tYou may incorporate this sample code into your applications without\n//\trestriction.  This sample code has been provided \"AS IS\" and the\n//\tresponsibility for its operation is 100% yours.  You are not\n//\tpermitted to modify and redistribute the so"
   },
   {
+   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Localization/CreatingALocale-1/CreatingALocale.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 3294,
+   "textDownload": "unpacked/1d2cf01f5fa0/CreatingALocale.txt",
+   "textSize": 3295,
+   "preview": ""
+  },
+  {
+   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Localization/CreatingALocale-1/Install  Remove.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 3148,
+   "textDownload": "unpacked/89c7b1c2635b/Install  Remove.txt",
+   "textSize": 3149,
+   "preview": ""
+  },
+  {
    "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Modem Setup/Modem Setup-2/Brand X Modem.txt",
    "kind": "text",
    "text": "",
@@ -6761,6 +6417,36 @@
    "preview": ""
   },
   {
+   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Newton Developer Tools/MonacoTest-4/MonacoTest.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 14187,
+   "textDownload": "unpacked/ad4fe2240993/MonacoTest.txt",
+   "textSize": 14188,
+   "preview": ""
+  },
+  {
+   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Newton Developer Tools/MonacoTest-4/Project Data.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 1661,
+   "textDownload": "unpacked/d575d6459884/Project Data.txt",
+   "textSize": 1662,
+   "preview": ""
+  },
+  {
+   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Newton Developer Tools/MooUnit-1/MooUnit.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 559,
+   "textDownload": "unpacked/c56df2efb141/MooUnit.txt",
+   "textSize": 560,
+   "preview": ""
+  },
+  {
    "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Newton Developer Tools/MooUnit-1/MooUnit.unit.txt",
    "kind": "text",
    "text": "",
@@ -6768,6 +6454,16 @@
    "chars": 146,
    "textDownload": "unpacked/37d5aade63d8/MooUnit.unit.txt",
    "textSize": 147,
+   "preview": ""
+  },
+  {
+   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Newton Developer Tools/MooUnit-1/MooUnit~1.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 922,
+   "textDownload": "unpacked/c9b8ef8be526/MooUnit_1.txt",
+   "textSize": 924,
    "preview": ""
   },
   {
@@ -6811,6 +6507,16 @@
    "preview": ""
   },
   {
+   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Pickers Popups and Overviews/PictIndex-1/pictIndex.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 1612,
+   "textDownload": "unpacked/27d3ce0a2578/pictIndex.txt",
+   "textSize": 1612,
+   "preview": ""
+  },
+  {
    "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Pickers Popups and Overviews/protoNumberPicker_TDS-1/NumberPicker.txt",
    "kind": "text",
    "text": "",
@@ -6828,6 +6534,16 @@
    "chars": 214,
    "textDownload": "unpacked/551bbaf6eecc/constants.txt",
    "textSize": 215,
+   "preview": ""
+  },
+  {
+   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Pickers Popups and Overviews/protoOverview-1/protoOverview.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 6797,
+   "textDownload": "unpacked/12c1e93f0ad9/protoOverview.txt",
+   "textSize": 6799,
    "preview": ""
   },
   {
@@ -6851,6 +6567,16 @@
    "preview": ""
   },
   {
+   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Recognition/CharEdit-2/constants.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 928,
+   "textDownload": "unpacked/040fe6c5ba3d/constants.txt",
+   "textSize": 929,
+   "preview": ""
+  },
+  {
    "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Recognition/WordArray-2/WordArray.txt",
    "kind": "text",
    "text": "",
@@ -6858,6 +6584,26 @@
    "chars": 2223,
    "textDownload": "unpacked/ed9bc0ea2182/WordArray.txt",
    "textSize": 2223,
+   "preview": ""
+  },
+  {
+   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Routing/AutoRoute-3/AutoRoute.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 25804,
+   "textDownload": "unpacked/b74830d27f1c/AutoRoute.txt",
+   "textSize": 25810,
+   "preview": ""
+  },
+  {
+   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Routing/AutoRoute-3/Constants.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 1257,
+   "textDownload": "unpacked/dfc4e08ce931/Constants.txt",
+   "textSize": 1258,
    "preview": ""
   },
   {
@@ -6931,6 +6677,16 @@
    "preview": ""
   },
   {
+   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Sound/Sound Advice-3/soundAdvice.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 1163,
+   "textDownload": "unpacked/cf2df92708c5/soundAdvice.txt",
+   "textSize": 1164,
+   "preview": ""
+  },
+  {
    "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Sound/Sound Tricks-4/Constants.txt",
    "kind": "text",
    "text": "",
@@ -7001,6 +6757,26 @@
    "preview": ""
   },
   {
+   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/System Services/PeriodicElements-1/PeriodicElements.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 4623,
+   "textDownload": "unpacked/47b83dc72eda/PeriodicElements.txt",
+   "textSize": 4624,
+   "preview": ""
+  },
+  {
+   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Text Input/InkForm-1/InkForm.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 7157,
+   "textDownload": "unpacked/2d6e21cc5ca5/InkForm.txt",
+   "textSize": 7158,
+   "preview": ""
+  },
+  {
    "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Text Input/InkTranslate-1/InkTranslate.txt",
    "kind": "text",
    "text": "",
@@ -7008,6 +6784,16 @@
    "chars": 4736,
    "textDownload": "unpacked/857cc92cf8c6/InkTranslate.txt",
    "textSize": 4741,
+   "preview": ""
+  },
+  {
+   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Text Input/Keys-4/Keys.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 4019,
+   "textDownload": "unpacked/b50f91dc8047/Keys.txt",
+   "textSize": 4019,
    "preview": ""
   },
   {
@@ -7028,6 +6814,36 @@
    "chars": 12067,
    "textDownload": "unpacked/fc944f91837e/QWERTY.txt",
    "textSize": 12068,
+   "preview": ""
+  },
+  {
+   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Transports/ArchiveTransport - 2/ArchiveTransport.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 64198,
+   "textDownload": "unpacked/622bd305d2cc/ArchiveTransport.txt",
+   "textSize": 64227,
+   "preview": "// Text of project ArchiveTransport written on 5/22/96 at 7:32 PM\n// Beginning of file protoEvent\n\n// Before Script for \"_userproto000\"\n//\tNewton Developer Technical Support Sample Code\n//\tprotoEvent - An NTK Finite State Machine User Proto\n//\tby Jim Schram, Newton Developer Technical Support\n//\tCopyright ©1996 Apple Computer, Inc.  All rights reserved.\n//\n//\tYou may incorporate this sample code into your applications without\n//\trestriction.  This sample code has been provided \"AS IS\" and the\n//\tresponsibility for its operation is 100% yours.  You are not\n//\tpermitted to modify and redistribut"
+  },
+  {
+   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Transports/ArchiveTransport - 2/Constants.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 1622,
+   "textDownload": "unpacked/69657e7aff20/Constants.txt",
+   "textSize": 1623,
+   "preview": ""
+  },
+  {
+   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Transports/ArchiveTransport - 2/InstallRemove Scripts.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 1609,
+   "textDownload": "unpacked/f3e26f90132a/InstallRemove Scripts.txt",
+   "textSize": 1610,
    "preview": ""
   },
   {
@@ -7061,6 +6877,16 @@
    "preview": ""
   },
   {
+   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/User Interface/PreeferMadnessTNG-1/AppConstants.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 812,
+   "textDownload": "unpacked/692e1111db48/AppConstants.txt",
+   "textSize": 813,
+   "preview": ""
+  },
+  {
    "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/User Interface/PreeferMadnessTNG-1/PackageStuff.txt",
    "kind": "text",
    "text": "",
@@ -7068,6 +6894,46 @@
    "chars": 1249,
    "textDownload": "unpacked/47d3a20a05c3/PackageStuff.txt",
    "textSize": 1250,
+   "preview": ""
+  },
+  {
+   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/User Interface/PreeferMadnessTNG-1/PreeferMadnessTNG.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 19956,
+   "textDownload": "unpacked/473376c12303/PreeferMadnessTNG.txt",
+   "textSize": 19966,
+   "preview": ""
+  },
+  {
+   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Views/Clock-2/Clock.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 1971,
+   "textDownload": "unpacked/21ba9016484f/Clock.txt",
+   "textSize": 1974,
+   "preview": ""
+  },
+  {
+   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Views/DragonDrop-1/DragonDrop.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 13997,
+   "textDownload": "unpacked/465494ce98dd/DragonDrop.txt",
+   "textSize": 14001,
+   "preview": ""
+  },
+  {
+   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Views/DragonDrop-1/Project Data.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 1179,
+   "textDownload": "unpacked/c677be7a569f/Project Data.txt",
+   "textSize": 1180,
    "preview": ""
   },
   {
@@ -7098,6 +6964,16 @@
    "chars": 4473,
    "textDownload": "unpacked/3aac75506c23/SyncScroll.txt",
    "textSize": 4474,
+   "preview": ""
+  },
+  {
+   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Views/Thumbnail-1/Thumbnail.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 4767,
+   "textDownload": "unpacked/aafd4ac95572/Thumbnail.txt",
+   "textSize": 4768,
    "preview": ""
   },
   {
@@ -7181,6 +7057,16 @@
    "preview": ""
   },
   {
+   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Desktop Connectivity/SoupDrink-Desktop-3/SoupDrink-Mac-3/AppDialogs.c.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 3436,
+   "textDownload": "unpacked/1d00c7965846/AppDialogs.c.txt",
+   "textSize": 3437,
+   "preview": ""
+  },
+  {
    "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Desktop Connectivity/SoupDrink-Desktop-3/SoupDrink-Mac-3/AppDialogs.h.txt",
    "kind": "text",
    "text": "",
@@ -7188,6 +7074,16 @@
    "chars": 699,
    "textDownload": "unpacked/0031d7a99256/AppDialogs.h.txt",
    "textSize": 700,
+   "preview": ""
+  },
+  {
+   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Desktop Connectivity/SoupDrink-Desktop-3/SoupDrink-Mac-3/SoupDrink.h.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 1247,
+   "textDownload": "unpacked/5937a24df57e/SoupDrink.h.txt",
+   "textSize": 1248,
    "preview": ""
   },
   {
@@ -7281,6 +7177,56 @@
    "preview": ""
   },
   {
+   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Endpoints/Basic LlamaTalk-1/LlamaTalk Mac 2.0a1/LlamaTalkEchoApp 68k ADSP.M.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 30920,
+   "textDownload": "unpacked/bd0c73c501e1/LlamaTalkEchoApp 68k ADSP.M.txt",
+   "textSize": 30920,
+   "preview": ""
+  },
+  {
+   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Endpoints/Basic LlamaTalk-1/LlamaTalk Mac 2.0a1/LlamaTalkEchoApp 68k MNP.MA.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 30920,
+   "textDownload": "unpacked/bd0c73c501e1/LlamaTalkEchoApp 68k MNP.MA.txt",
+   "textSize": 30920,
+   "preview": ""
+  },
+  {
+   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Endpoints/Basic LlamaTalk-1/LlamaTalk Mac 2.0a1/LlamaTalkEchoApp PPC ADSP.x.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 29560,
+   "textDownload": "unpacked/ce2190aefc68/LlamaTalkEchoApp PPC ADSP.x.txt",
+   "textSize": 29560,
+   "preview": ""
+  },
+  {
+   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Endpoints/Basic LlamaTalk-1/LlamaTalk Mac 2.0a1/LlamaTalkEchoApp PPC MNP.xM.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 29560,
+   "textDownload": "unpacked/ce2190aefc68/LlamaTalkEchoApp PPC MNP.xM.txt",
+   "textSize": 29560,
+   "preview": ""
+  },
+  {
+   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Endpoints/Basic LlamaTalk-1/LlamaTalk Mac 2.0a1/LlamaTalkEchoApp.p.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 6435,
+   "textDownload": "unpacked/c9b337c36c39/LlamaTalkEchoApp.p.txt",
+   "textSize": 6437,
+   "preview": ""
+  },
+  {
    "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Endpoints/Basic LlamaTalk-1/LlamaTalk Mac 2.0a1/LlamaTalkPPC.p.txt",
    "kind": "text",
    "text": "",
@@ -7288,6 +7234,26 @@
    "chars": 66,
    "textDownload": "unpacked/1000f505eea6/LlamaTalkPPC.p.txt",
    "textSize": 66,
+   "preview": ""
+  },
+  {
+   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Endpoints/Basic LlamaTalk-1/LlamaTalk Newton 2.0a1/LlamaTalk.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 55000,
+   "textDownload": "unpacked/2ab4833e74d6/LlamaTalk.txt",
+   "textSize": 55003,
+   "preview": "// Text of project LlamaTalk written on 11/22/95 at 8:07 PM\n// Beginning of text file Project Data\n/*\n**      Newton Developer Technical Support Sample Code\n**\n**      LlamaTalk, The safest way to use ADSP on the 1.x Newton OS\n**      Now for use with Newton OS 2.x\n**\n**      by Jim Schram, Newton Developer Technical Support\n**\n**      Copyright © 1994-1995 by Apple Computer, Inc.  All rights reserved.\n**\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation i"
+  },
+  {
+   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Endpoints/Basic LlamaTalk-1/LlamaTalk Newton 2.0a1/Project Data.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 924,
+   "textDownload": "unpacked/de34574d7ef9/Project Data.txt",
+   "textSize": 925,
    "preview": ""
   },
   {
@@ -7471,6 +7437,36 @@
    "preview": ""
   },
   {
+   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Pickers Popups and Overviews/protoSlimPicker-1/slimFaxPicker/slimFaxPicker.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 44882,
+   "textDownload": "unpacked/ab27cf3e12b0/slimFaxPicker.txt",
+   "textSize": 44886,
+   "preview": "// Text of project slimFaxPicker written on 5/23/96 at 9:16 AM\n// Beginning of text file Constants.f\n/*\n**      Newton Developer Technical Support Sample Code\n**\n**      slimPicker, A slimmer listPicker\n**\n**      by Jeremy Wyld, Newton Toolbox Engineering\n**\t\t   Maurice Sharp, Newton Developer Technical Support\n**\n**      Copyright © 1996 by Apple Computer, Inc.  All rights reserved.\n**\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation is 100% yours.  You"
+  },
+  {
+   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Pickers Popups and Overviews/protoSlimPicker-1/slimPeoplePicker/slimPeoplePicker.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 38508,
+   "textDownload": "unpacked/9e843715534e/slimPeoplePicker.txt",
+   "textSize": 38512,
+   "preview": "// Text of project slimPeoplePicker written on 5/23/96 at 9:19 AM\n// Beginning of text file Constants.f\n/*\n**      Newton Developer Technical Support Sample Code\n**\n**      slimPicker, A slimmer listPicker\n**\n**      by Jeremy Wyld, Newton Toolbox Engineering\n**\t\t   Maurice Sharp, Newton Developer Technical Support\n**\n**      Copyright © 1996 by Apple Computer, Inc.  All rights reserved.\n**\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation is 100% yours.  "
+  },
+  {
+   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Stationery/WhoOwesWhom-3/Card Flavor/Card Project.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 23990,
+   "textDownload": "unpacked/6ce6d7b89207/Card Project.txt",
+   "textSize": 24014,
+   "preview": ""
+  },
+  {
    "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Stationery/WhoOwesWhom-3/Extend Notes App/Extend Notes InstRemove.txt",
    "kind": "text",
    "text": "",
@@ -7478,6 +7474,36 @@
    "chars": 584,
    "textDownload": "unpacked/3778a9966c3a/Extend Notes InstRemove.txt",
    "textSize": 585,
+   "preview": ""
+  },
+  {
+   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Stationery/WhoOwesWhom-3/Extend Notes App/Extend Notes Project.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 11577,
+   "textDownload": "unpacked/b0fc1c5394a4/Extend Notes Project.txt",
+   "textSize": 11587,
+   "preview": ""
+  },
+  {
+   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Stationery/WhoOwesWhom-3/Page Flavor/Page Project.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 23482,
+   "textDownload": "unpacked/5f9c9862537e/Page Project.txt",
+   "textSize": 23503,
+   "preview": ""
+  },
+  {
+   "file": "20LONGSC.ZIP/Newton 2.0 Sample Code/Stationery/WhoOwesWhom-3/Roll Flavor/Roll Project.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 23397,
+   "textDownload": "unpacked/54a1fc44591b/Roll Project.txt",
+   "textSize": 23418,
    "preview": ""
   },
   {

@@ -5,6 +5,7 @@
    "file": "DeletionScript-2.sea.hqx/DeletionScript-2/Deletion Script.text",
    "kind": "text",
    "text": "// Text of project Deletion Script written on 11/29/95 at 11:48 AM\n// Beginning of file Main Slip.t\n\n// Before Script for \"_view000\"\n// Copyright © 1995 by Apple Computer, Inc. All rights reserved.\n\n\n_view000 :=\n    {viewBounds: {left: 4, top: 46, right: 176, bottom: 162}, _proto: @180};\n\n_view001 :=\n    {\n     text:\n       \"This app does absolutely nothing other than demonstrate DeletionScripts.\\n\\nHave a nice day.\"\n     ,\n     viewBounds: {left: 8, top: 16, right: 168, bottom: 96},\n     viewJustify: 0,\n     _proto: @218\n    };\nAddStepForm(_view000, _view001);\n\n\nconstant |layout_Main Slip.t| := _view000;\n// End of file Main Slip.t\n// Beginning of text file Special Scripts.f\n// Copyright © 1995 by Apple Computer, Inc. All rights reserved.\n\nInstallScript :=\tfunc(partFrame, removeFrame)\t// removeFrame parameter is not needed for form parts\n\t\t\t\t\tbegin\n\t\t\t\t\t\tprint(\"Executing InstallScript.\");\n\t\t\t\t\tend;\n\nRemoveScript :=\t\tfunc(partFrame)\n\t\t\t\t\tbegin\n\t\t\t\t\t\tprint(\"Executing RemoveScript.\");\n\t\t\t\t\tend;\n\nSetPartFrameSlot(\t'DeletionScript,\n\t\t\t\t\tfunc()\n\t\t\t\t\tbegin\n\t\t\t\t\t\tprint(\"Executing DeletionScript.\");\n\t\t\t\t\tend\t);\n// End of text file Special Scripts.f",
+   "shared": true,
    "chars": 1157
   },
   {

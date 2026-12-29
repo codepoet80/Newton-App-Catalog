@@ -1,0 +1,732 @@
+{
+ "id": "development-source-minimizer",
+ "docs": [
+  {
+   "file": "MinimizerSource.zip/Minimizer/README.txt",
+   "kind": "text",
+   "text": "This is the source release for my Minimizer app\n(http://www.drissman.com/avi/newton/Minimizer/).\n\nIf you want the keygen, look in the MinLock_NCT/MinLockGen directory for\nMinLockGen.pkg. Install and run that. Put your name in there and tap \"Go\". That\nwill generate your key.\n\nThe rest of the contents of this archive is the Minimizer source. I'm going to\nsay that it's \"self explanatory\" as a euphemism for \"I don't remember anything\nelse about how to build it\".\n\nI hereby permit anyone to generate themselves a key and use it. As for the code,\nI hereby license it under the MIT License.\n\nAvi Drissman\nDecember 28, 2021\n\n---\n\nMIT License\n\nCopyright 2021 Avi Drissman\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
+   "chars": 1690
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer ƒ/readme.html",
+   "kind": "html",
+   "text": "Minimizer v1.05\nby Avi Drissman, drissman@acm.org\nhttp://www.drissman.com/avi/newton/\nRequirements\nA Newton device with Newton OS 2.0 or greater.\nAbout 20K free on your internal store.\nPurpose\nMinimizer allows you to move old 1.x applications around the screen, and it allows you to minimize applications to the notification star.\nInstallation\nEnsure that packages are installed on the internal store. Use the Newton Connection Utilities program that came with your Newton device to download the included package.\nUse\nThere are two things that Minimizer does. First, it allows the dragging of applications from OS 1.x days. With Minimizer installed, you can drag all applications by their titles.\n\nAnd, if you have a NewtApp-based application that cannot be dragged, now it can by the big black area at the top.\n\nThe other feature of Minimizer (the feature after which it is named) is the ability to minimize applications. To minimize an application, simply double-tap the draggable area of the window. In a normal window, double-tap on the \"picture hanger\" at the top of the slip (the red shaded area in the illustration below).\n\nIn an old OS 1.x app, double-tap on the title.\n\nIn a NewtApp-based app, double-tap on the black area at the top of the screen.\n\nThe application will then be hidden, and will show up in the blinking notification star (). If you then pick the application from the star, it will be shown again.\nConfiguration\nIn the Prefs app, there is an entry for Minimizer. Tap it to bring up Minimizer's prefs slip.\n\nThere are three or four items in the slip. The first item is how fast a double-tap needs to be in order to minimize the app. The \"Slow\" end is two seconds, and the \"Fast\" end is a third of a second. The default is two-thirds of a second.\nThe second item is a checkbox named \"Sounds\". If this checkbox is checked, there will be whooshing sounds made during minimization and maximization of apps.\nThe third item is a checkbox named \"Prefix with dot (·)\". If this checkbox is checked, apps that are minimized appear in the star menu with a dot (·) prefix. If it is not checked, no dot prefixes entries.\nIf you have not registered Minimizer, there will be a \"Register\" button at the bottom of the slip. When you register, you receive a registration code. Tap the Register button to enter the registration code.\nRegistration\nMinimizer has the following pricing:\n\t•\tA Single user license is $5 per user.\n\t•\tA Site License costs $200 (equal to 40 users) and covers all locations for your organization within a 160 kilometer radius of your site (100 miles). One big advantage of a Site License is that you do not need to keep track of how many people at your site are using the software.\n\t•\tA World-Wide License costs $800 and it covers all locations for your organization on the planet Earth.\nIf you plan on buying a license for Minimizer that covers its use on other planets in the solar system or other star systems, please contact Avi Drissman for pricing information.\nPaying for Minimizer is fairly simple. Open the Register program that accompanies Minimizer. Enter your name, your email address, and the number of single user licenses you desire for each program you wish to purchase (or Site or Word-Wide licenses). Save or Copy or Print the data from the Register program and send the data and payment to Kagi. More specifics on the Register program to follow. Kagi handles my payment processing.\nIf you want to pay online, go to http://order.kagi.com/?QCW and fill out the form.\nIf paying with Credit Card or First Virtual, you can email or fax the data to Kagi. Their email address is sales@kagi.com and their fax number is +1 510 652-6589. You can either Copy the data from Register and paste into the body of an email message or you can Save the data to a file and you can attach that file to an email message. There is no need to compress the data file, it's already pretty small. If you have a fax modem, just Print the data to the Kagi fax number.\nPayments sent via email are processed within 3 to 4 days. You will receive an email acknowledgement when it is processed. Payments sent via fax take up to 10 days and if you provide a correct internet email address you will receive an email acknowledgement.\nIf you are paying with Cash or USD Check you should print the data using the Register application and send it to the address shown on the form, which is:\nKagi\n1442-A Walnut Street #392-QCW\nBerkeley, California 94709-1405\nUSA\nYou can pay with a wide variety of cash from different countries but at present if you pay via check, it must be a check drawn in US Dollars. Kagi cannot accept checks in other currencies, the conversion rate for non-USD checks is around USD 15 per check and that is just not practical.\nIf you have a purchasing department, you can enter all the data into the Register program and then select Invoice as your payment method. Print three copies of the form and send it to your accounts payable people. You might want to highlight the line that mentions that they must include a copy of the form with their payment.\nKagi can not invoice your company, you need to act on my behalf and generate the invoice and handle all the paperwork on your end.\nPlease do not fax or email payment forms that indicate Cash, Check or Invoice as the payment method. As far as we know, there is still no technology to transfer physical objects via fax or email and without the payment, the form cannot be processed.\nPayments send via postal mail take time to reach Kagi and then up to 10 days for processing. Again, if you include a correct email address, you will hear from Kagi when the form is processed.\nProtection\nMinimizer has a protection scheme and when you pay, we give you a registration number that will make Minimizer stop annoying you. If you do not have an email address, please enter your complete postal address and please remember, we do not know what country you live in so please enter that into the postal address also.\nNewton ID is required to enter the registration number. If you do not have Newton ID, go to the Foundation Systems website and download it. It is free.\nVersion History\nVersion 1.05 (18 August 1999)\nAllow disabling of prefix dot in minimized items\nVersion 1.04 (4 December 1998)\nFixed bug which interrupted proper closing of programs\nVersion 1.03 (23 November 1998)\nFixed bug which would cause the Newton to hang, under certain circumstances, when opening an app\nFixed bug which caused errors on minimization attempts on MP1x0 models\nVersion 1.02 (20 September 1998)\nFixed bug causing subtle conflict with Newt's Cape\nVersion 1.01 (6 September 1998)\nFixed bug so that it will actually run (creates nameCache:AviD if not present)\nVersion 1.0 (4 September 1998)\nInitial release\nLegal stuff\nAvi Drissman grants you the right to use the package \"Minimizer\" for a thirty (30) day evaluation period to determine whether it is suitable for you. After the evaluation period has expired, you must either remove the Minimizer package from your Newton device or purchase a license to use it.\nThe package and this documentation are copyright © 1998 Avi Drissman. All rights reserved.\nYou may use Minimizer for thirty (30) days to determine its suitability for your use. If at the end of the thirty (30) days you find it unsuitable for further use you must remove it from your Newton device. If you find it suitable for continued use, you must purchase a license for its continuing use.\nDisassembly and/or reverse-engineering of the Minimizer package is strictly prohibited without purchase of a license.\nAvi Drissman disclaims all responsibility for any damage caused by the Minimizer package. The maximum liability is the license price paid.\nThe purchase of an \"single license\" for the use of Minimizer past thirty (30) days allows you to install and use the Minimizer package on all Newton devices you own if you are an individual, or on a single Newton device if you are a company. A \"site license\" allows you to install and use the Minimizer package on all Newton devices owned by you that are used within a 100-mile radius. A \"world-wide license\" allows you to install and use the Minimizer package on all Newton devices you own throughout the world. A \"site license\" or \"world-wide license\" may only be purchased by a company.\nThe purchase of a license allows you to disassemble and/or reverse-engineer the Minimizer package provided that the knowledge gained by doing so is not used to create a program that is similar in functionality to Minimizer.",
+   "chars": 8533
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer105.sit/Minimizer ƒ/readme.html",
+   "kind": "html",
+   "text": "Minimizer v1.05\nby Avi Drissman, drissman@acm.org\nhttp://www.drissman.com/avi/newton/\nRequirements\nA Newton device with Newton OS 2.0 or greater.\nAbout 20K free on your internal store.\nPurpose\nMinimizer allows you to move old 1.x applications around the screen, and it allows you to minimize applications to the notification star.\nInstallation\nEnsure that packages are installed on the internal store. Use the Newton Connection Utilities program that came with your Newton device to download the included package.\nUse\nThere are two things that Minimizer does. First, it allows the dragging of applications from OS 1.x days. With Minimizer installed, you can drag all applications by their titles.\n\nAnd, if you have a NewtApp-based application that cannot be dragged, now it can by the big black area at the top.\n\nThe other feature of Minimizer (the feature after which it is named) is the ability to minimize applications. To minimize an application, simply double-tap the draggable area of the window. In a normal window, double-tap on the \"picture hanger\" at the top of the slip (the red shaded area in the illustration below).\n\nIn an old OS 1.x app, double-tap on the title.\n\nIn a NewtApp-based app, double-tap on the black area at the top of the screen.\n\nThe application will then be hidden, and will show up in the blinking notification star (). If you then pick the application from the star, it will be shown again.\nConfiguration\nIn the Prefs app, there is an entry for Minimizer. Tap it to bring up Minimizer's prefs slip.\n\nThere are three or four items in the slip. The first item is how fast a double-tap needs to be in order to minimize the app. The \"Slow\" end is two seconds, and the \"Fast\" end is a third of a second. The default is two-thirds of a second.\nThe second item is a checkbox named \"Sounds\". If this checkbox is checked, there will be whooshing sounds made during minimization and maximization of apps.\nThe third item is a checkbox named \"Prefix with dot (·)\". If this checkbox is checked, apps that are minimized appear in the star menu with a dot (·) prefix. If it is not checked, no dot prefixes entries.\nIf you have not registered Minimizer, there will be a \"Register\" button at the bottom of the slip. When you register, you receive a registration code. Tap the Register button to enter the registration code.\nRegistration\nMinimizer has the following pricing:\n\t•\tA Single user license is $5 per user.\n\t•\tA Site License costs $200 (equal to 40 users) and covers all locations for your organization within a 160 kilometer radius of your site (100 miles). One big advantage of a Site License is that you do not need to keep track of how many people at your site are using the software.\n\t•\tA World-Wide License costs $800 and it covers all locations for your organization on the planet Earth.\nIf you plan on buying a license for Minimizer that covers its use on other planets in the solar system or other star systems, please contact Avi Drissman for pricing information.\nPaying for Minimizer is fairly simple. Open the Register program that accompanies Minimizer. Enter your name, your email address, and the number of single user licenses you desire for each program you wish to purchase (or Site or Word-Wide licenses). Save or Copy or Print the data from the Register program and send the data and payment to Kagi. More specifics on the Register program to follow. Kagi handles my payment processing.\nIf you want to pay online, go to http://order.kagi.com/?QCW and fill out the form.\nIf paying with Credit Card or First Virtual, you can email or fax the data to Kagi. Their email address is sales@kagi.com and their fax number is +1 510 652-6589. You can either Copy the data from Register and paste into the body of an email message or you can Save the data to a file and you can attach that file to an email message. There is no need to compress the data file, it's already pretty small. If you have a fax modem, just Print the data to the Kagi fax number.\nPayments sent via email are processed within 3 to 4 days. You will receive an email acknowledgement when it is processed. Payments sent via fax take up to 10 days and if you provide a correct internet email address you will receive an email acknowledgement.\nIf you are paying with Cash or USD Check you should print the data using the Register application and send it to the address shown on the form, which is:\nKagi\n1442-A Walnut Street #392-QCW\nBerkeley, California 94709-1405\nUSA\nYou can pay with a wide variety of cash from different countries but at present if you pay via check, it must be a check drawn in US Dollars. Kagi cannot accept checks in other currencies, the conversion rate for non-USD checks is around USD 15 per check and that is just not practical.\nIf you have a purchasing department, you can enter all the data into the Register program and then select Invoice as your payment method. Print three copies of the form and send it to your accounts payable people. You might want to highlight the line that mentions that they must include a copy of the form with their payment.\nKagi can not invoice your company, you need to act on my behalf and generate the invoice and handle all the paperwork on your end.\nPlease do not fax or email payment forms that indicate Cash, Check or Invoice as the payment method. As far as we know, there is still no technology to transfer physical objects via fax or email and without the payment, the form cannot be processed.\nPayments send via postal mail take time to reach Kagi and then up to 10 days for processing. Again, if you include a correct email address, you will hear from Kagi when the form is processed.\nProtection\nMinimizer has a protection scheme and when you pay, we give you a registration number that will make Minimizer stop annoying you. If you do not have an email address, please enter your complete postal address and please remember, we do not know what country you live in so please enter that into the postal address also.\nNewton ID is required to enter the registration number. If you do not have Newton ID, go to the Foundation Systems website and download it. It is free.\nVersion History\nVersion 1.05 (18 August 1999)\nAllow disabling of prefix dot in minimized items\nVersion 1.04 (4 December 1998)\nFixed bug which interrupted proper closing of programs\nVersion 1.03 (23 November 1998)\nFixed bug which would cause the Newton to hang, under certain circumstances, when opening an app\nFixed bug which caused errors on minimization attempts on MP1x0 models\nVersion 1.02 (20 September 1998)\nFixed bug causing subtle conflict with Newt's Cape\nVersion 1.01 (6 September 1998)\nFixed bug so that it will actually run (creates nameCache:AviD if not present)\nVersion 1.0 (4 September 1998)\nInitial release\nLegal stuff\nAvi Drissman grants you the right to use the package \"Minimizer\" for a thirty (30) day evaluation period to determine whether it is suitable for you. After the evaluation period has expired, you must either remove the Minimizer package from your Newton device or purchase a license to use it.\nThe package and this documentation are copyright © 1998 Avi Drissman. All rights reserved.\nYou may use Minimizer for thirty (30) days to determine its suitability for your use. If at the end of the thirty (30) days you find it unsuitable for further use you must remove it from your Newton device. If you find it suitable for continued use, you must purchase a license for its continuing use.\nDisassembly and/or reverse-engineering of the Minimizer package is strictly prohibited without purchase of a license.\nAvi Drissman disclaims all responsibility for any damage caused by the Minimizer package. The maximum liability is the license price paid.\nThe purchase of an \"single license\" for the use of Minimizer past thirty (30) days allows you to install and use the Minimizer package on all Newton devices you own if you are an individual, or on a single Newton device if you are a company. A \"site license\" allows you to install and use the Minimizer package on all Newton devices owned by you that are used within a 100-mile radius. A \"world-wide license\" allows you to install and use the Minimizer package on all Newton devices you own throughout the world. A \"site license\" or \"world-wide license\" may only be purchased by a company.\nThe purchase of a license allows you to disassemble and/or reverse-engineer the Minimizer package provided that the knowledge gained by doing so is not used to create a program that is similar in functionality to Minimizer.",
+   "chars": 8533
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer105.zip/Minimizer/readme.html",
+   "kind": "html",
+   "text": "Minimizer v1.05\nby Avi Drissman, drissman@acm.org\nhttp://www.drissman.com/avi/newton/\nRequirements\nA Newton device with Newton OS 2.0 or greater.\nAbout 20K free on your internal store.\nPurpose\nMinimizer allows you to move old 1.x applications around the screen, and it allows you to minimize applications to the notification star.\nInstallation\nEnsure that packages are installed on the internal store. Use the Newton Connection Utilities program that came with your Newton device to download the included package.\nUse\nThere are two things that Minimizer does. First, it allows the dragging of applications from OS 1.x days. With Minimizer installed, you can drag all applications by their titles.\n\nAnd, if you have a NewtApp-based application that cannot be dragged, now it can by the big black area at the top.\n\nThe other feature of Minimizer (the feature after which it is named) is the ability to minimize applications. To minimize an application, simply double-tap the draggable area of the window. In a normal window, double-tap on the \"picture hanger\" at the top of the slip (the red shaded area in the illustration below).\n\nIn an old OS 1.x app, double-tap on the title.\n\nIn a NewtApp-based app, double-tap on the black area at the top of the screen.\n\nThe application will then be hidden, and will show up in the blinking notification star (). If you then pick the application from the star, it will be shown again.\nConfiguration\nIn the Prefs app, there is an entry for Minimizer. Tap it to bring up Minimizer's prefs slip.\n\nThere are three or four items in the slip. The first item is how fast a double-tap needs to be in order to minimize the app. The \"Slow\" end is two seconds, and the \"Fast\" end is a third of a second. The default is two-thirds of a second.\nThe second item is a checkbox named \"Sounds\". If this checkbox is checked, there will be whooshing sounds made during minimization and maximization of apps.\nThe third item is a checkbox named \"Prefix with dot (·)\". If this checkbox is checked, apps that are minimized appear in the star menu with a dot (·) prefix. If it is not checked, no dot prefixes entries.\nIf you have not registered Minimizer, there will be a \"Register\" button at the bottom of the slip. When you register, you receive a registration code. Tap the Register button to enter the registration code.\nRegistration\nMinimizer has the following pricing:\n\t•\tA Single user license is $5 per user.\n\t•\tA Site License costs $200 (equal to 40 users) and covers all locations for your organization within a 160 kilometer radius of your site (100 miles). One big advantage of a Site License is that you do not need to keep track of how many people at your site are using the software.\n\t•\tA World-Wide License costs $800 and it covers all locations for your organization on the planet Earth.\nIf you plan on buying a license for Minimizer that covers its use on other planets in the solar system or other star systems, please contact Avi Drissman for pricing information.\nPaying for Minimizer is fairly simple. Open the Register program that accompanies Minimizer. Enter your name, your email address, and the number of single user licenses you desire for each program you wish to purchase (or Site or Word-Wide licenses). Save or Copy or Print the data from the Register program and send the data and payment to Kagi. More specifics on the Register program to follow. Kagi handles my payment processing.\nIf you want to pay online, go to http://order.kagi.com/?QCW and fill out the form.\nIf paying with Credit Card or First Virtual, you can email or fax the data to Kagi. Their email address is sales@kagi.com and their fax number is +1 510 652-6589. You can either Copy the data from Register and paste into the body of an email message or you can Save the data to a file and you can attach that file to an email message. There is no need to compress the data file, it's already pretty small. If you have a fax modem, just Print the data to the Kagi fax number.\nPayments sent via email are processed within 3 to 4 days. You will receive an email acknowledgement when it is processed. Payments sent via fax take up to 10 days and if you provide a correct internet email address you will receive an email acknowledgement.\nIf you are paying with Cash or USD Check you should print the data using the Register application and send it to the address shown on the form, which is:\nKagi\n1442-A Walnut Street #392-QCW\nBerkeley, California 94709-1405\nUSA\nYou can pay with a wide variety of cash from different countries but at present if you pay via check, it must be a check drawn in US Dollars. Kagi cannot accept checks in other currencies, the conversion rate for non-USD checks is around USD 15 per check and that is just not practical.\nIf you have a purchasing department, you can enter all the data into the Register program and then select Invoice as your payment method. Print three copies of the form and send it to your accounts payable people. You might want to highlight the line that mentions that they must include a copy of the form with their payment.\nKagi can not invoice your company, you need to act on my behalf and generate the invoice and handle all the paperwork on your end.\nPlease do not fax or email payment forms that indicate Cash, Check or Invoice as the payment method. As far as we know, there is still no technology to transfer physical objects via fax or email and without the payment, the form cannot be processed.\nPayments send via postal mail take time to reach Kagi and then up to 10 days for processing. Again, if you include a correct email address, you will hear from Kagi when the form is processed.\nProtection\nMinimizer has a protection scheme and when you pay, we give you a registration number that will make Minimizer stop annoying you. If you do not have an email address, please enter your complete postal address and please remember, we do not know what country you live in so please enter that into the postal address also.\nNewton ID is required to enter the registration number. If you do not have Newton ID, go to the Foundation Systems website and download it. It is free.\nVersion History\nVersion 1.05 (18 August 1999)\nAllow disabling of prefix dot in minimized items\nVersion 1.04 (4 December 1998)\nFixed bug which interrupted proper closing of programs\nVersion 1.03 (23 November 1998)\nFixed bug which would cause the Newton to hang, under certain circumstances, when opening an app\nFixed bug which caused errors on minimization attempts on MP1x0 models\nVersion 1.02 (20 September 1998)\nFixed bug causing subtle conflict with Newt's Cape\nVersion 1.01 (6 September 1998)\nFixed bug so that it will actually run (creates nameCache:AviD if not present)\nVersion 1.0 (4 September 1998)\nInitial release\nLegal stuff\nAvi Drissman grants you the right to use the package \"Minimizer\" for a thirty (30) day evaluation period to determine whether it is suitable for you. After the evaluation period has expired, you must either remove the Minimizer package from your Newton device or purchase a license to use it.\nThe package and this documentation are copyright © 1998 Avi Drissman. All rights reserved.\nYou may use Minimizer for thirty (30) days to determine its suitability for your use. If at the end of the thirty (30) days you find it unsuitable for further use you must remove it from your Newton device. If you find it suitable for continued use, you must purchase a license for its continuing use.\nDisassembly and/or reverse-engineering of the Minimizer package is strictly prohibited without purchase of a license.\nAvi Drissman disclaims all responsibility for any damage caused by the Minimizer package. The maximum liability is the license price paid.\nThe purchase of an \"single license\" for the use of Minimizer past thirty (30) days allows you to install and use the Minimizer package on all Newton devices you own if you are an individual, or on a single Newton device if you are a company. A \"site license\" allows you to install and use the Minimizer package on all Newton devices owned by you that are used within a 100-mile radius. A \"world-wide license\" allows you to install and use the Minimizer package on all Newton devices you own throughout the world. A \"site license\" or \"world-wide license\" may only be purchased by a company.\nThe purchase of a license allows you to disassemble and/or reverse-engineer the Minimizer package provided that the knowledge gained by doing so is not used to create a program that is similar in functionality to Minimizer.",
+   "chars": 8533
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/constants",
+   "kind": "text",
+   "text": "constant kNameCache := '|nameCache:AviD|;\n\nconstant kAboutString := '\"by Avi Drissman\\ndrissman@acm.org\\n\\nhttp://www.drissman.com/\\navi/newton/\\n\\nCopyright ©1998–9 Avi Drissman.\";\n\nconstant kDefaultPrefs :=\n\t'{\n\tversion: 2,\n\tspeed: 40,\n\tsounds: true,\n\tmark: $·,\n\t};\n\nconstant kRegisterMe := '\"If you like and use Minimizer, please register it and support the shareware concept.\";\n\nconstant kVersionString := '\"1.05\";\n\nconstant kNoMinBackdrop := '\"This application cannot be minimized because it is the backdrop application.\";\n\nconstant kInternalOnly := '\"Minimizer must be installed on the internal store.\";",
+   "chars": 609
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/DoNotInstall",
+   "kind": "text",
+   "text": "SetPartFrameSlot('DoNotInstall, func()\n\tbegin\n\t\tif GetPkgRefInfo(ObjectPkgRef(kAppSymbol)).store <> GetStores()[0] then\n\t\tbegin\n\t\t\tGetRoot():Notify(kNotifyAlert, kAppName, kInternalOnly);\n\t\t\ttrue;    // return non-nil to prevent install\n\t\tend\n\tend\n\t);",
+   "chars": 251
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Install:remove",
+   "kind": "text",
+   "text": "DefConst('upgradePrefs,\n\tfunc(prefs)\n\tbegin\n\t\tif prefs.version = 1 then\n\t\tbegin\n\t\t\tprefs.mark := $·;\n\t\t\tprefs.version := 2;\n\t\tend;\n\n\t\tEntryChange(prefs);\n\tend);\n\nInstallScript := func (partFrame, removeFrame)\nbegin\n\tlocal tTemplate :=\n\t\tEnsureInternal({_proto: nil, Drag: nil, buttonToggle: nil, tag: kAppSymbol});\n\ttTemplate._proto := GetRoot()._proto;\n\ttTemplate.(kAppSymbol) := tTemplate;\n\ttTemplate.Drag := newDrag;\n\ttTemplate.buttonToggle := newButtonToggle;\n\tGetRoot()._proto := tTemplate;\n\n\tRegPrefs(kAppSymbol, GetLayout(\"prefs.t\"));\n\tSetValue(GetRoot(), EnsureInternal(kAppSymbol), {});\n\tlocal ourPrefs := GetAppPrefs(kAppSymbol, kDefaultPrefs);\n\tif ourPrefs.version < kDefaultPrefs.version then\n\t\tcall upgradePrefs with (ourPrefs);\n\tGetRoot().(kAppSymbol).prefs := ourPrefs;\n\tGetRoot().(kAppSymbol).SharewareFee := 5;\n\tGetRoot().(kAppSymbol).version := kVersionString;\n\n\tif not (GlobalVarExists(kNameCache)) then\n\t\tDefGlobalVar(kNameCache, {});\nend;\n\nRemoveScript := func (removeFrame)\nbegin\n\tif (GetRoot()._proto.(kAppSymbol)) then\n\t\tReplaceObject(GetRoot()._proto.(kAppSymbol), GetRoot()._proto.(kAppSymbol)._proto);\n\n\tUnRegPrefs(kAppSymbol);\n\tRemoveSlot(GetRoot(), kAppSymbol);\nend;",
+   "chars": 1195
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/minimizer code",
+   "kind": "text",
+   "text": "OpenResFile(home&\"stuff.rsrc\");\nDefConst('kOpenSound, GetSound11Deprecated(\"open\"));\nDefConst('kCloseSound, GetSound11Deprecated(\"close\"));\nCloseResFile();\n\nDefConst('findSymbol,\n\tfunc(targetFrame)\n\tbegin\n\t\tforeach symbol, frame in GetRoot() do\n\t\t\tif frame = targetFrame and symbol <> 'currentKeyboard then\n\t\t\t\treturn symbol;\n\t\tnil;\n\tend);\n\nDefConst('showFunc,\n\tfunc(a)\n\tbegin\n\t\tif GetRoot().(kAppSymbol).prefs.sounds then\n\t\t\tPlaySoundIrregardless(kOpenSound);\n\t\tAddDeferredSend(a, 'show, nil);\n\t\tAddDeferredSend(a, 'moveBehind, [nil]);\n\t\tlocal result := call kMyVerificationFunc with (nil, nil);\n\t\tif not result or result = 'unregistered then\n\t\t\tif (Random(1, 4) = 2) then\n\t\t\t\tGetRoot():Notify(kNotifyAlert, kAppName, kRegisterMe);\n\n\tend);\n\nshowFunc.tag := kAppSymbol;\n\nDefConst('newDrag,\n\tfunc(a1, a2)\n\tbegin\n\t\tlocal start := ticks();\n\t\tinherited:Drag(a1, a2);\n\t\tif (Ticks() - start < 10 and self.declareSelf = 'base) then\n\t\tbegin\n\t\t\tlocal myFrame := GetRoot().(kAppSymbol);\n\t\t\tif not myFrame.time then\n\t\t\tbegin\n\t\t\t\tmyFrame.time := Ticks();\n\t\t\t\tmyFrame.target := self;\n\t\t\t\treturn;\n\t\t\tend;\n\t\t\tif Ticks() - myFrame.time < GetRoot().(kAppSymbol).prefs.speed and myFrame.target = self and (call findSymbol with (self)) then\n\t\t\tbegin\n\t\t\t\tif GetRoot().(GetUserConfig('blessedApp)) = self then\n\t\t\t\tbegin\n\t\t\t\t\tGetRoot():Notify(kNotifyAlert, kAppName, kNoMinBackdrop);\n\t\t\t\t\treturn;\n\t\t\t\tend;\n\t\t\t\tif GetRoot().(kAppSymbol).prefs.sounds then\n\t\t\t\t\tPlaySoundIrregardless(kCloseSound);\n\t\t\t\tlocal prefix := if GetRoot().(kAppSymbol).prefs.mark then GetRoot().(kAppSymbol).prefs.mark & \" \" else \"\";\n\t\t\t\tGetRoot().notifyIcon:AddAction(prefix & call myGetAppName with (call findSymbol with (self)), showFunc, [self]);\n\t\t\t\tcall patchApp with (self);\n\t\t\t\t:Hide();\n\t\t\t\tmyFrame.time := nil;\n\t\t\t\tlocal result := call kMyVerificationFunc with (nil, nil);\n\t\t\t\tif not result or result = 'unregistered then\n\t\t\t\t\tif (Random(1, 4) = 2) then\n\t\t\t\t\t\tGetRoot():Notify(kNotifyAlert, kAppName, kRegisterMe);\n\t\t\tend\n\t\t\telse\n\t\t\tbegin\n\t\t\t\tmyFrame.time := Ticks();\n\t\t\t\tmyFrame.target := self\n\t\t\tend;\n\t\tend\n\tend);\n\nDefConst('newButtonToggle,\n\tfunc()\n\tbegin\n\t\tlocal list := GetRoot().notifyIcon.messageList;\n\t\tif list and Length(list) > 0 then\n\t\t\tforeach task in list do\n\t\t\t\tif task.fn.tag = kAppSymbol and self = task.args[0] then\n\t\t\t\tbegin\n\t\t\t\t\tif GetRoot().(kAppSymbol).prefs.sounds then\n\t\t\t\t\t\tPlaySoundIrregardless(kOpenSound);\n\t\t\t\t\tGetRoot().notifyIcon:KillAction(task);\n\t\t\t\tend;\n\t\tinherited:buttonToggle();\n\t\tcall patchApp with (self);\n\tend);",
+   "chars": 2508
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/myGetAppName",
+   "kind": "text",
+   "text": "constant kExceptionList :=\n'{\n\talphaKeyboard:\t\t\t\t\t\"Typewriter Keyboard\",\n\tAutoAdd:\t\t\t\t\t\t\"Recently Written Words\",\n\tbusyDialog:\t\t\t\t\t\t\"Trying by Letter\",\n\tcallOptionsSlip:\t\t\t\t\"Will Dial\",\n\t|Config:GestureLaunch3:ICS|:\t\"GestureLaunch Config\",\n\tcorrect:\t\t\t\t\t\t\"Corrector\",\n\tdateKeyboard:\t\t\t\t\t\"Time/Date Keyboard\",\n\t|EnRouteXTN:POPList:LRT|: \t\t\"POP List Manager\",\n\t|ExtrasLayout:SBM|:\t\t\t\t\"Extras Layout\",\n\tfindOverview:\t\t\t\t\t\"Find Results\",\n\tmanualDialingForm:\t\t\t\t\"Manually Connect\",\n\tnetChooser:\t\t\t\t\t\t\"Chooser\",\n\tnumericKeyboard:\t\t\t\t\"Numeric Keyboard\",\n\tphoneKeyboard:\t\t\t\t\t\"Phone Keyboard\",\n\tpleaseWaitForm:\t\t\t\t\t\"Please Wait...\",\n\tprinterSerialPicker:\t\t\t\"Select a Printer\",\n\tprintProblem:\t\t\t\t\t\"Printing Problem\",\n\tremindSlip:\t\t\t\t\t\t\"To Do Task\",\n\treviewDict:\t\t\t\t\t\t\"Personal Word List\",\n\tSoundRecorder:\t\t\t\t\t\"Sound Recorder\",\n\tzoneChooser:\t\t\t\t\t\"Chooser\",\n};\n\nDefConst('myGetAppName,\n\tfunc(symbol)\n\tbegin\n\t\tif symbol = 'copperfield then // a book\n\t\t\treturn GetRoot().copperfield.title;\n\t\tif symbol = 'cardfile then // this is to handle Owner Info\n\t\t\treturn GetRoot().cardfile.title;\n\t\tif kExceptionList.(symbol) then\n\t\t\treturn kExceptionList.(symbol);\n\n\t\tlocal cache := GetGlobalVar(kNameCache);\n\t\tif cache.(symbol) then\n\t\t\treturn cache.(symbol);\n\t\tlocal infoFrame := call kSetExtrasInfoFunc with ({appSymbol: symbol}, '{});\n\t\tcache.(symbol) :=\n\t\t\tif infoFrame and infoFrame.text then\n\t\t\t\tinfoFrame.text\n\t\t\telse\n\t\t\t\tSymbolName(symbol);\n\t\tcache.(symbol);\n\tend);",
+   "chars": 1450
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/other stuff",
+   "kind": "text",
+   "text": "SetPartFrameSlot('TapAction,\n     func()\n     begin\n\t     GetRoot():Notify(kNotifyAlert, kAppName && \"v\" & kVersionString, kAboutString);\n\t     nil // without that extras will close!;\n     end);\n\nSetPartFrameSlot('text, \"Minimizer\");",
+   "chars": 233
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/patchApp",
+   "kind": "text",
+   "text": "DefConst('isNewDragArea,\n\tfunc(theView)\n\tbegin\n\t\tlocal frame := theView;\n\t\twhile frame do\n\t\tbegin\n\t\t\tif (frame = protoTitle or frame = protoNewFolderTab) then\n\t\t\t\treturn true;\n\t\t\tframe := frame._proto;\n\t\tend;\n\n\t\treturn nil;\n\tend);\n\nDefConst('patchApp,\n\tfunc(theApp)\n\tbegin\n\t\t//Don't patch a closed app\n\n\t\tif not theApp.viewCObject then\n\t\t\treturn;\n\n\t\t//Make sure we're not already patched\n\n\t\tif theApp.(kAppSymbol) then\n\t\t\treturn;\n\n\t\t//Make draggable\n\n\t\tlocal kids := theApp:ChildViewFrames();\n\t\tforeach kid in kids do\n\t\tbegin\n\t\t\tif call isNewDragArea with (kid) then\n\t\t\tbegin\n\t\t\t\tlocal template := EnsureInternal({_proto: nil, viewClickScript: nil, viewFlags: 515});\n\t\t\t\ttemplate._proto := kid._proto;\n\t\t\t\ttemplate.viewClickScript :=\n\t\t\t\t\tfunc(unit)\n\t\t\t\t\tbegin\n\t\t\t\t\t\tif base.DragWindow then\n\t\t\t\t\t\t\tbase:DragWindow(unit);\n\t\t\t\t\t\telse\n\t\t\t\t\t\tbegin\n\t\t\t\t\t\t\tClicker();\n\t\t\t\t\t\t\tbase:Drag(unit, RelBounds(if not displayParams.appAreaGlobalLeft then 0 else displayParams.appAreaGlobalLeft,\n\t\t\t\t\t\t\t\tif not displayParams.appAreaGlobalTop then 0 else displayParams.appAreaGlobalTop,\n\t\t\t\t\t\t\t\tdisplayParams.appAreaWidth, displayParams.appAreaHeight));\n\t\t\t\t\t\tend;\n\t\t\t\t\t\ttrue;\n\t\t\t\t\tend;\n\t\t\t\tkid._proto := template;\n\t\t\t\tSetValue(kid, 'viewFlags, 515); // Let the view system drag it\n\t\t\tend;\n\t\tend;\n\n\t\tlocal tTemplate :=\n\t\t\tEnsureInternal({_proto: nil, viewQuitScript: nil, tag: kAppSymbol});\n\t\ttTemplate._proto := theApp._proto;\n\t\ttTemplate.(kAppSymbol) := tTemplate;\n\t\ttTemplate.viewQuitScript :=\n\t\t\tfunc()\n\t\t\tbegin\n\t\t\t\tlocal result := inherited:?viewQuitScript();\n\n\t\t\t\t// Remove me from the star, if I'm there\n\n\t\t\t\tlocal list := GetRoot().notifyIcon.messageList;\n\t\t\t\tif list and Length(list) > 0 then\n\t\t\t\t\tforeach task in list do\n\t\t\t\t\t\tif task.fn.tag = kAppSymbol and self = task.args[0] then\n\t\t\t\t\t\t\tGetRoot().notifyIcon:KillAction(task);\n\n\t\t\t\t// Then unpatch me\n\n\t\t\t\tif self.(kAppSymbol) then\n\t\t\t\t\tReplaceObject(self.(kAppSymbol), self.(kAppSymbol)._proto);\n\n\t\t\t\treturn result;\n\t\t\tend;\n\t\ttheApp._proto := tTemplate;\n\tend);",
+   "chars": 2006
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/pr",
+   "kind": "text",
+   "text": "What is Minimizer?\n\nMinimizer is an extension for your Newton 2.0 device which allows you to shrink (minimize) an application to the blinking notification star at the top of the screen. Just two taps, and whoosh, it disappears into the star. (The whoosh is optional.) Tap the star, pick the app, and it's back. Minimizer is better than app switchers because it doesn't leave the clutter of so many windows.\n\nMinimizer is a sanity saver. Do you use apps designed for 1.x Newtons that you can't drag around the screen? Isn't that frustrating? Well, no more. With Minimizer, you can drag 1.x apps by their title.\n\nMinimizer is love.\n\nMinimizer is happiness.\n\nMinimizer is $5 shareware.\n\nMinimizer is at http://www.drissman.com/avi/newton/Minimizer/",
+   "chars": 745
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/MinLock_NCT/MinLockCheck/FilesInBuild",
+   "kind": "text",
+   "text": "# NCT project created on Sunday, August 2, 1998 2:11:04 AM\n#     by Newton C++ Tools\n#NTKCodeModule\n\nLocalFunctionSetFile=\"MinLockCheck.exp\"\n\nLocalLinkOptions=\"-debug\"\n\nLocalARMCppOptions=\"-W -gf \"\n\n# add more lines like those below for other include directories needed by your project source files.\n-i  \"{NCT_Includes}\"\n-ic \"{NCT_Includes}CLibrary\"\n-ic \"{NCT_Includes}Frames\"\n-ic \"{NCT_Includes}Utilities\"\n\n-srcdirs ':'\n\n# add lines here with the names of your source files\n# ARMCpp  \t\twill compile files named with the suffix .cp\n# ARMCpp -ansic   will compile files named with the suffix .c\n# ARMAsm \t\t\twill compile files named with the suffix .a\nCode.cp\n\n\"{Objects-dir}MinLockCheck.exp.o\"\n\"{NCT_Libraries}NewtonInterfaceLib.o\"\n\nMakefile",
+   "chars": 740
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/MinLock_NCT/MinLockCheck/Makefile",
+   "kind": "text",
+   "text": "# This makefile was produced at 2:15:08 AM on Sun, Aug 2, 1998\n# by (PPC) MakeMake 2.0d48 (3/12/1996) by Rick Holzgrafe, scott douglass, Jeff Holcomb.\n\n\nMAKEFILE     = Makefile\nObjects-dir  = :{NCT-ObjectOut}:\nLIB          = {NCT-lib} {NCT-lib-options} {LocalLibOptions}\nLINK         = {NCT-link}\nLINKOPTS     = {NCT-link-options} -rel {LocalLinkOptions}\nAsm          = {NCT-asm} {NCT-asm-options} {LocalAsmOptions}\nCFront       = {NCT-cfront} {NCT-cfront-options} {LocalCFrontOptions}\nCFrontC      = {NCT-cfront-c} {NCT-cfront-c-options} {LocalCfrontCOptions}\nC            = {NCT-ARMc} {NCT-ARMc-options}\nARMCPlus     = {NCT-ARMCpp} {NCT-ARMCpp-options} {LocalARMCppOptions}\nPram         = {NCT-pram} {NCT-pram-options} {LocalPRAMOptions}\nSETFILE      = {NCT-setfile-cmd}\nSETFILEOPTS  =  -a C\nLocalFunctionSetFile = MinLockCheck.exp\nLocalLinkOptions = -debug\nLocalARMCppOptions = -W -gf\nCOUNT        = Count\nCOUNTOPTS    =\nCTAGS        = CTags\nCTAGSOPTS    = -local -update\nDELETE       = Delete\nDELETEOPTS   = -i\nFILES        = Files\nFILESOPTS    = -l\nLIBOPTS      =\nPRINT        = Print\nPRINTOPTS    =\nREZ          = Rez\n\n\n\"{Objects-dir}\"\tƒ :\n\nTARGETS = \"{Objects-dir}MinLockCheck.ntkc\"\n\nOBJS = \"{Objects-dir}Code.cp.o\"\n\nLIBS = \"{Objects-dir}MinLockCheck.exp.o\" \"{NCT_Libraries}NewtonInterfaceLib.o\"\n\nEXDEPS = Makefile\n\nAOptions = -i \"{NCT_Includes}\"\n\nCOptions = -i \"{NCT_Includes}\" -i \"{NCT_Includes}CLibrary\" ∂\n\t-i \"{NCT_Includes}Frames\" -i \"{NCT_Includes}Utilities\" ∂\n\t{NCT_DebugSwitch} {LocalCOptions}\n\nPOptions = -i \"{NCT_Includes}\"\n\nROptions = -i \"{NCT_Includes}\" -a\n\n\"{Objects-dir}MinLockCheck.ntkc\"\tƒƒ {OBJS} {LIBS} {EXDEPS}\n\t{LINK} {LINKOPTS} -o {Targ} {OBJS} {LIBS}\n\tRename -y {Targ} \"{Objects-dir}MinLockCheck.sym\"\n\t{NCT-AIFtoNTK} {LocalAIFtoNTKOptions} -via \"{LocalFunctionSetFile}\" -o  {Targ} \"{Objects-dir}MinLockCheck.sym\"\n\tRez \"{NCTTools}NCTIcons.r\" -i \"{RIncludes}\" -append -o {Targ}\n\n\"{Objects-dir}MinLockCheck.ntkc\"\tƒƒ {OBJS} {LIBS} {EXDEPS}\n\t{SETFILE} {SETFILEOPTS} {Targ}\n\n\nclean\tƒ\n\t{DELETE} {DELETEOPTS} {OBJS}\n\nclobber\tƒ clean\n\t{DELETE} {DELETEOPTS} {TARGETS}\n\nfiles\tƒ\n\t{FILES} {FILESOPTS} {TARGETS} {MAKEFILE} \"{NCTTools}NCTBuildMakefile.Post\" ∂\n\t\t{OBJS}\n\nprint\tƒ\n\t{PRINT} {PRINTOPTS} {MAKEFILE} \"{NCTTools}NCTBuildMakefile.Post\"\n\ntags\tƒ\n\t{CTAGS} {CTAGSOPTS} {NewerDeps} -i \"{NCT_Includes}\" ∂\n\t\t-i \"{NCT_Includes}CLibrary\" -i \"{NCT_Includes}Frames\" ∂\n\t\t-i \"{NCT_Includes}Utilities\"\n\n\n\"{Objects-dir}Code.cp.o\" ƒ ∂\n\t\tCode.cp \"{NCT_Includes}Frames:NewtonScript.h\" ∂\n\t\t\"{NCT_Includes}Frames:objects.h\" \"{NCT_Includes}Newton.h\" ∂\n\t\t\"{NCT_Includes}CLibrary:stdlib.h\" \"{NCT_Includes}CLibrary:string.h\" ∂\n\t\t\"{NCT_Includes}CLibrary:stddef.h\" \"{NCT_Includes}NewtonTypes.h\" ∂\n\t\t\"{NCT_Includes}NewtonWidgets.h\" \"{NCT_Includes}NewtonMemory.h\" ∂\n\t\t\"{NCT_Includes}NewtonExceptions.h\" \"{NCT_Includes}NewtonDebug.h\" ∂\n\t\t\"{NCT_Includes}CLibrary:stdio.h\" \"{NCT_Includes}NewtonErrors.h\"\n\n\nMakefile \tƒ\tFilesInBuild\n\tAlert \"Sorry, you need to re-build your Makefile because the “FilesInBuild” has been changed.∂nPlease select the “Build Project Makefile” menu item.\" ; Exit 2\n\n\n.cp.o\t\tƒ\t\t.cp\n\t{ARMCPlus}\t{depDir}{Default}.cp {COptions} -o {targDir}{Default}.cp.o\n\n.c.o\t    ƒ\t\t.c\n\t{C} {depDir}{Default}.c -o {targDir}{Default}.c.o {COptions}\n\n.exp.o\t\tƒ\t\t.exp\n\t\"{NCTTools}\"NCTBuildMain  {depDir}{Default}.exp \"{{CPlusScratch}}\"{Default}.exp.a\n\t{Asm}\t\"{{CplusScratch}}\"{Default}.exp.a -o {targDir}{Default}.exp.o ; Delete -i \"{{CPlusScratch}}\"{Default}.exp.a\n\n.a.o\t\tƒ\t\t.a\n\t{Asm}\t{depDir}{Default}.a  -o {targDir}{Default}.a.o {AOptions}\n\n.pf.part \tƒ\t\t.pf\n\t{Pram}\t{depDir}{Default}.pf -o {targDir}{Default}.pf.part",
+   "chars": 3615
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/MinLock_NCT/MinLockCheck/Makeout",
+   "kind": "text",
+   "text": "{NCT-ARMCpp} {NCT-ARMCpp-options} -W -gf\t:Code.cp -i \"{NCT_Includes}\" -i \"{NCT_Includes}CLibrary\" -i \"{NCT_Includes}Frames\" -i \"{NCT_Includes}Utilities\" {NCT_DebugSwitch} {LocalCOptions} -o :ObjectsNoDebug:Code.cp.o\n\"{NCTTools}\"NCTBuildMain  :MinLockCheck.exp \"{{CPlusScratch}}\"MinLockCheck.exp.a\n{NCT-asm} {NCT-asm-options} {LocalAsmOptions}\t\"{{CplusScratch}}\"MinLockCheck.exp.a -o :ObjectsNoDebug:MinLockCheck.exp.o ; Delete -i \"{{CPlusScratch}}\"MinLockCheck.exp.a\n{NCT-link} {NCT-link-options} -rel -debug -o :ObjectsNoDebug:MinLockCheck.ntkc \":{NCT-ObjectOut}:Code.cp.o\" \":{NCT-ObjectOut}:MinLockCheck.exp.o\" \"{NCT_Libraries}NewtonInterfaceLib.o\"\nRename -y :ObjectsNoDebug:MinLockCheck.ntkc \":{NCT-ObjectOut}:MinLockCheck.sym\"\n{NCT-AIFtoNTK} {LocalAIFtoNTKOptions} -via \"MinLockCheck.exp\" -o  :ObjectsNoDebug:MinLockCheck.ntkc \":{NCT-ObjectOut}:MinLockCheck.sym\"\nRez \"{NCTTools}NCTIcons.r\" -i \"{RIncludes}\" -append -o :ObjectsNoDebug:MinLockCheck.ntkc\n{NCT-setfile-cmd} -a C :ObjectsNoDebug:MinLockCheck.ntkc",
+   "chars": 1012
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/MinLock_NCT/MinLockCheck/MinLockCheck.exp",
+   "kind": "text",
+   "text": "MinLockCheck\n; replace the name above with the name of your code module\n; This name will be used in NewtonScript to call your C functions.\n;    e.g. “ Call myModuleName.aFunction(...) ”\n; Below, add one line per function naming each of your NewtonScript interface functions.\nCheckCode",
+   "chars": 284
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/MinLock_NCT/MinLockGen/FilesInBuild",
+   "kind": "text",
+   "text": "# NCT project created on Sunday, August 2, 1998 12:50:15 AM\n#     by Newton C++ Tools\n#NTKCodeModule\n\nLocalFunctionSetFile=\"MinLockGen.exp\"\n\nLocalLinkOptions=\"-debug\"\n\nLocalARMCppOptions=\"-W -gf \"\n\n# add more lines like those below for other include directories needed by your project source files.\n-i  \"{NCT_Includes}\"\n-ic \"{NCT_Includes}CLibrary\"\n-ic \"{NCT_Includes}Frames\"\n-ic \"{NCT_Includes}Utilities\"\n\n-srcdirs ':'\n\n# add lines here with the names of your source files\n# ARMCpp  \t\twill compile files named with the suffix .cp\n# ARMCpp -ansic   will compile files named with the suffix .c\n# ARMAsm \t\t\twill compile files named with the suffix .a\nCode.cp\n\n\"{Objects-dir}MinLockGen.exp.o\"\n\"{NCT_Libraries}NewtonInterfaceLib.o\"\n\nMakefile",
+   "chars": 737
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/MinLock_NCT/MinLockGen/Makefile",
+   "kind": "text",
+   "text": "# This makefile was produced at 12:54:38 AM on Sun, Aug 2, 1998\n# by (PPC) MakeMake 2.0d48 (3/12/1996) by Rick Holzgrafe, scott douglass, Jeff Holcomb.\n\n\nMAKEFILE     = Makefile\nObjects-dir  = :{NCT-ObjectOut}:\nLIB          = {NCT-lib} {NCT-lib-options} {LocalLibOptions}\nLINK         = {NCT-link}\nLINKOPTS     = {NCT-link-options} -rel {LocalLinkOptions}\nAsm          = {NCT-asm} {NCT-asm-options} {LocalAsmOptions}\nCFront       = {NCT-cfront} {NCT-cfront-options} {LocalCFrontOptions}\nCFrontC      = {NCT-cfront-c} {NCT-cfront-c-options} {LocalCfrontCOptions}\nC            = {NCT-ARMc} {NCT-ARMc-options}\nARMCPlus     = {NCT-ARMCpp} {NCT-ARMCpp-options} {LocalARMCppOptions}\nPram         = {NCT-pram} {NCT-pram-options} {LocalPRAMOptions}\nSETFILE      = {NCT-setfile-cmd}\nSETFILEOPTS  =  -a C\nLocalFunctionSetFile = MinLockGen.exp\nLocalLinkOptions = -debug\nLocalARMCppOptions = -W -gf\nCOUNT        = Count\nCOUNTOPTS    =\nCTAGS        = CTags\nCTAGSOPTS    = -local -update\nDELETE       = Delete\nDELETEOPTS   = -i\nFILES        = Files\nFILESOPTS    = -l\nLIBOPTS      =\nPRINT        = Print\nPRINTOPTS    =\nREZ          = Rez\n\n\n\"{Objects-dir}\"\tƒ :\n\nTARGETS = \"{Objects-dir}MinLockGen.ntkc\"\n\nOBJS = \"{Objects-dir}Code.cp.o\"\n\nLIBS = \"{Objects-dir}MinLockGen.exp.o\" \"{NCT_Libraries}NewtonInterfaceLib.o\"\n\nEXDEPS = Makefile\n\nAOptions = -i \"{NCT_Includes}\"\n\nCOptions = -i \"{NCT_Includes}\" -i \"{NCT_Includes}CLibrary\" ∂\n\t-i \"{NCT_Includes}Frames\" -i \"{NCT_Includes}Utilities\" ∂\n\t{NCT_DebugSwitch} {LocalCOptions}\n\nPOptions = -i \"{NCT_Includes}\"\n\nROptions = -i \"{NCT_Includes}\" -a\n\n\"{Objects-dir}MinLockGen.ntkc\"\tƒƒ {OBJS} {LIBS} {EXDEPS}\n\t{LINK} {LINKOPTS} -o {Targ} {OBJS} {LIBS}\n\tRename -y {Targ} \"{Objects-dir}MinLockGen.sym\"\n\t{NCT-AIFtoNTK} {LocalAIFtoNTKOptions} -via \"{LocalFunctionSetFile}\" -o  {Targ} \"{Objects-dir}MinLockGen.sym\"\n\tRez \"{NCTTools}NCTIcons.r\" -i \"{RIncludes}\" -append -o {Targ}\n\n\"{Objects-dir}MinLockGen.ntkc\"\tƒƒ {OBJS} {LIBS} {EXDEPS}\n\t{SETFILE} {SETFILEOPTS} {Targ}\n\n\nclean\tƒ\n\t{DELETE} {DELETEOPTS} {OBJS}\n\nclobber\tƒ clean\n\t{DELETE} {DELETEOPTS} {TARGETS}\n\nfiles\tƒ\n\t{FILES} {FILESOPTS} {TARGETS} {MAKEFILE} \"{NCTTools}NCTBuildMakefile.Post\" ∂\n\t\t{OBJS}\n\nprint\tƒ\n\t{PRINT} {PRINTOPTS} {MAKEFILE} \"{NCTTools}NCTBuildMakefile.Post\"\n\ntags\tƒ\n\t{CTAGS} {CTAGSOPTS} {NewerDeps} -i \"{NCT_Includes}\" ∂\n\t\t-i \"{NCT_Includes}CLibrary\" -i \"{NCT_Includes}Frames\" ∂\n\t\t-i \"{NCT_Includes}Utilities\"\n\n\n\"{Objects-dir}Code.cp.o\" ƒ ∂\n\t\tCode.cp \"{NCT_Includes}Frames:NewtonScript.h\" ∂\n\t\t\"{NCT_Includes}Frames:objects.h\" \"{NCT_Includes}Newton.h\" ∂\n\t\t\"{NCT_Includes}CLibrary:stdlib.h\" \"{NCT_Includes}CLibrary:string.h\" ∂\n\t\t\"{NCT_Includes}CLibrary:stddef.h\" \"{NCT_Includes}NewtonTypes.h\" ∂\n\t\t\"{NCT_Includes}NewtonWidgets.h\" \"{NCT_Includes}NewtonMemory.h\" ∂\n\t\t\"{NCT_Includes}NewtonExceptions.h\" \"{NCT_Includes}NewtonDebug.h\" ∂\n\t\t\"{NCT_Includes}CLibrary:stdio.h\" \"{NCT_Includes}NewtonErrors.h\"\n\n\nMakefile \tƒ\tFilesInBuild\n\tAlert \"Sorry, you need to re-build your Makefile because the “FilesInBuild” has been changed.∂nPlease select the “Build Project Makefile” menu item.\" ; Exit 2\n\n\n.cp.o\t\tƒ\t\t.cp\n\t{ARMCPlus}\t{depDir}{Default}.cp {COptions} -o {targDir}{Default}.cp.o\n\n.c.o\t    ƒ\t\t.c\n\t{C} {depDir}{Default}.c -o {targDir}{Default}.c.o {COptions}\n\n.exp.o\t\tƒ\t\t.exp\n\t\"{NCTTools}\"NCTBuildMain  {depDir}{Default}.exp \"{{CPlusScratch}}\"{Default}.exp.a\n\t{Asm}\t\"{{CplusScratch}}\"{Default}.exp.a -o {targDir}{Default}.exp.o ; Delete -i \"{{CPlusScratch}}\"{Default}.exp.a\n\n.a.o\t\tƒ\t\t.a\n\t{Asm}\t{depDir}{Default}.a  -o {targDir}{Default}.a.o {AOptions}\n\n.pf.part \tƒ\t\t.pf\n\t{Pram}\t{depDir}{Default}.pf -o {targDir}{Default}.pf.part",
+   "chars": 3602
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/MinLock_NCT/MinLockGen/Makeout",
+   "kind": "text",
+   "text": "{NCT-ARMCpp} {NCT-ARMCpp-options} -W -gf\t:Code.cp -i \"{NCT_Includes}\" -i \"{NCT_Includes}CLibrary\" -i \"{NCT_Includes}Frames\" -i \"{NCT_Includes}Utilities\" {NCT_DebugSwitch} {LocalCOptions} -o :ObjectsNoDebug:Code.cp.o\n{NCT-link} {NCT-link-options} -rel -debug -o :ObjectsNoDebug:MinLockGen.ntkc \":{NCT-ObjectOut}:Code.cp.o\" \":{NCT-ObjectOut}:MinLockGen.exp.o\" \"{NCT_Libraries}NewtonInterfaceLib.o\"\nRename -y :ObjectsNoDebug:MinLockGen.ntkc \":{NCT-ObjectOut}:MinLockGen.sym\"\n{NCT-AIFtoNTK} {LocalAIFtoNTKOptions} -via \"MinLockGen.exp\" -o  :ObjectsNoDebug:MinLockGen.ntkc \":{NCT-ObjectOut}:MinLockGen.sym\"\nRez \"{NCTTools}NCTIcons.r\" -i \"{RIncludes}\" -append -o :ObjectsNoDebug:MinLockGen.ntkc\n{NCT-setfile-cmd} -a C :ObjectsNoDebug:MinLockGen.ntkc",
+   "chars": 743
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/MinLock_NCT/MinLockGen/MinLockGen.exp",
+   "kind": "text",
+   "text": "MinLockGen\n; replace the name above with the name of your code module\n; This name will be used in NewtonScript to call your C functions.\n;    e.g. “ Call myModuleName.aFunction(...) ”\n; Below, add one line per function naming each of your NewtonScript interface functions.\nGenCode",
+   "chars": 280
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/NewtonID Constants.t",
+   "kind": "source",
+   "text": "/* Foundation Systems Developer Technical Support Sample Code\n * ----------------------------------------------------------\n * NewtonID Constants - NewtonID Developer Kit\n * by Adam Tow, Foundation Systems\n * Last Update: January 1, 1998\n * Copyright © 1997-1998 Foundation Systems. All rights reserved.\n *\n * You may incorporate this sample code into your applications without\n * restriction. This sample code has been provided \"AS IS\" and the\n * responsibility for its operation is 100% yours. If you modify and\n * redistribute this source, we require that you make it clear in the source\n * that is was derived from Foundation Systems provided sample code, but\n * that you have made changes.\n *\n * Avi Drissman made changes.\n */\n\n\nconstant kNewtonIDAppSymbol := '|NewtonID:NewtonID|;\nconstant kRegistrationType := 1;\nconstant kAcceptMsg := \"Registration code accepted! Thank you for registering.\";\nconstant kRejectMsg := \"This registration code is invalid. Please try entering it again.\\n\\nIf you cannot get it to work, please email drissman@acm.org for help.\";\nconstant kRequireNewtonIDMessage := \"To register, you have to install NewtonID. For example:\\n\\n\" &\n\t\t\t\t\t\t\t\t    \t\t\t\"NewtonID Owner Name: John Doe\\nSN: 0000 0000 A9F5 C564\\n\\nhttp://www.tow.com/\";\n\nDefConst('kGetNewtonIDFunc, func() begin\n   local newtonID := GetAppPrefs(kNewtonIDAppSymbol, {});\n\n   if newtonID.name then begin\n      local serialnumber;\n\n      try serialnumber := call ROM_GetSerialNumber with ()\n      onexception |evt.ex| do serialnumber := nil;\n\n      if serialnumber then serialnumber := StrHexDump(serialnumber, 2);\n\n      return { name: newtonID.name, serialnumber: serialnumber };\n   end;\n   else return nil;\nend);\n\n\nDefConst('kMyPasswordFunc, func(name, serialnumber, regcode, regtype) begin\n\tlocal result;\n\n\tif regtype = 1 and ClassOf(regcode) = 'int then begin\n\n\t\t// Level 1—NewtonID Owner Name.\n\t\t// Continue with your verification code, returning\n\t\t// true if the regcode is valid.\n\n\t\tresult := call MinLockCheck.CheckCode with (name, regcode);\n\t\tif result then return true;\n\n\t\tlocal cleanName := Upcase(clone(name));\n\t\tcleanName := StringFilter(cleanName, \"ABCDEFGHIJKLMNOPQRSTUVWXYZ\", 'passAll);\n\t\treturn call MinLockCheck.CheckCode with (cleanName, regcode);\n\n\tend;\n\telse if regtype = 2 then begin\n\n\t\t// Level 2—Hardware Serial Number.\n\t\t// Continue with your verification code, returning\n\t\t// true if the regcode is valid.\n\n\tend;\n\telse if regtype = 3 then begin\n\n\t\t// Level 3—NewtonID Owner Name and HW Serial Number.\n\t\t// Continue with your verification code, returning\n\t\t// true if the regcode is valid.\n\n\tend;\n\treturn nil;\nend);\n\n\nDefConst('kMyVerificationFunc , func(code, registering) begin\n\tlocal NewtonID := call kGetNewtonIDFunc with ();\n\tlocal NewtonIDSoupEntry := GetAppPrefs(kNewtonIDAppSymbol, {});\n\tlocal regCode, serialnumber;\n\n\tif NewtonID then begin\n\t\tif registering then regCode := code;\n\t\telse regCode := NewtonIDSoupEntry.(kAppSymbol);\n\n\t\tif not regCode then\n\t\t\treturn 'unregistered;\n\n\t\tif call kMyPasswordFunc with (NewtonID.name,\n\t\t\tNewtonID.serialnumber, regcode,\n\t\t\tkRegistrationType) then begin\n\t\t\t\tif registering then begin\n\t\t\t\t\tNewtonIDSoupEntry.(kAppSymbol) := regcode;\n\t\t\t\t\tEntryFlushXmit(NewtonIDSoupEntry, nil);\n\t\t\t\t\tGetRoot():Notify(kNotifyAlert, kAppName,\n\t\t\t\t\t\tkAcceptMsg);\n\t\t\t\tend;\n\t\t\t\treturn 'registered;\n\t\tend;\n\t\telse begin\n\t\t\tif registering then\n\t\t\t\tGetRoot():Notify(kNotifyAlert, kAppName, kRejectMsg);\n\t\t\treturn nil;\n\t\tend;\n\tend;\n\telse return 'noNewtonID;\nend);",
+   "chars": 3498
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/MinLock_NCT/MinLockCheck/Code.cp",
+   "kind": "source",
+   "text": "//#include \"Newton.h\"\n#include \"NewtonScript.h\"\n//#include \"Unicode.h\"\n//#include \"UStringUtils.h\"\n\nextern \"C\" Ref CheckCode(RefArg receiver, RefArg theString, RefArg theCode);\n\nextern \"C\" Ref CheckCode(RefArg receiver, RefArg theString, RefArg theCode)\n{\n\tif (!IsString(theString))\n\t\treturn NILREF;\n\n\tTrimString(theString);\n\n\tlong code = RefToInt(theCode);\n\n\tlong result = 12345;\n\n\tWITH_LOCKED_BINARY(theString, thePtr)\n\tchar *ptr = (char*)thePtr;\n\n\tfor (int i = 0; i < Length(theString); ++i)\n\t{\n\t\tif (ptr[i] != 0)\n\t\t\tresult *= ptr[i];\n\t\tresult = (result << 1) ^ (result >> 1);\n\t}\n\tEND_WITH_LOCKED_BINARY(theString)\n\n\tresult &= 0x1FFFFFFF;\n\n\tif (result == code)\n\t\treturn TRUEREF;\n\telse\n\t\treturn NILREF;\n}",
+   "chars": 706
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/MinLock_NCT/MinLockGen/Code.cp",
+   "kind": "source",
+   "text": "#include \"NewtonScript.h\"\n//#include \"Unicode.h\"\n//#include \"UStringUtils.h\"\n\nextern \"C\" Ref GenCode(RefArg receiver, RefArg theString);\n\nextern \"C\" Ref GenCode(RefArg receiver, RefArg theString)\n{\n\tif (!IsString(theString))\n\t\treturn NILREF;\n\n\tTrimString(theString);\n\n\tlong result = 12345;\n\n\tWITH_LOCKED_BINARY(theString, thePtr)\n\tchar *ptr = (char*)thePtr;\n\n\tfor (int i = 0; i < Length(theString); ++i)\n\t{\n\t\tif (ptr[i] != 0)\n\t\t\tresult *= ptr[i];\n\t\tresult = (result << 1) ^ (result >> 1);\n\t}\n\tEND_WITH_LOCKED_BINARY(theString)\n\n\tresult &= 0x1FFFFFFF;\n\n\treturn MakeInt(result);\n}",
+   "chars": 578
+  }
+ ],
+ "images": [
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer105.zip/Minimizer/pictures/olddrag.gif",
+   "src": "media/e731ea5a48c0/olddrag.gif"
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer105.zip/Minimizer/pictures/star.gif",
+   "src": "media/52c1a35af971/star.gif"
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer105.zip/Minimizer/pictures/prefs.gif",
+   "src": "media/05a6de783ff1/prefs.gif"
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer105.zip/Minimizer/pictures/title.gif",
+   "src": "media/8ad3d6a1faa7/title.gif"
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer105.zip/Minimizer/pictures/bldrag.gif",
+   "src": "media/3bb312bab1ab/bldrag.gif"
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer105.zip/Minimizer/pictures/drag.gif",
+   "src": "media/55424ee61965/drag.gif"
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer105.zip/Minimizer/pictures/black.gif",
+   "src": "media/de401dba4b2b/black.gif"
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer105.sit/Minimizer ƒ/pictures/olddrag.gif",
+   "src": "media/e731ea5a48c0/olddrag.gif"
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer105.sit/Minimizer ƒ/pictures/star.gif",
+   "src": "media/52c1a35af971/star.gif"
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer105.sit/Minimizer ƒ/pictures/prefs.gif",
+   "src": "media/05a6de783ff1/prefs.gif"
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer105.sit/Minimizer ƒ/pictures/title.gif",
+   "src": "media/8ad3d6a1faa7/title.gif"
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer105.sit/Minimizer ƒ/pictures/bldrag.gif",
+   "src": "media/3bb312bab1ab/bldrag.gif"
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer105.sit/Minimizer ƒ/pictures/drag.gif",
+   "src": "media/55424ee61965/drag.gif"
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer105.sit/Minimizer ƒ/pictures/black.gif",
+   "src": "media/de401dba4b2b/black.gif"
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer ƒ/pictures/olddrag.gif",
+   "src": "media/e731ea5a48c0/olddrag.gif"
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer ƒ/pictures/star.gif",
+   "src": "media/52c1a35af971/star.gif"
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer ƒ/pictures/prefs.gif",
+   "src": "media/05a6de783ff1/prefs.gif"
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer ƒ/pictures/title.gif",
+   "src": "media/8ad3d6a1faa7/title.gif"
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer ƒ/pictures/bldrag.gif",
+   "src": "media/3bb312bab1ab/bldrag.gif"
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer ƒ/pictures/drag.gif",
+   "src": "media/55424ee61965/drag.gif"
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer ƒ/pictures/black.gif",
+   "src": "media/de401dba4b2b/black.gif"
+  }
+ ],
+ "files": [
+  {
+   "file": "MinimizerSource.zip",
+   "size": 331301,
+   "role": "archive",
+   "download": "added/development/source/Minimizer/MinimizerSource.zip",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/.DS_Store",
+   "size": 6148,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/README.txt",
+   "size": 1691,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/myGetAppName",
+   "size": 1455,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Database",
+   "size": 19895,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/PT_RegistrationWindow",
+   "size": 8212,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/DoNotInstall",
+   "size": 251,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Install:remove",
+   "size": 1200,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/patchApp",
+   "size": 2040,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/constants",
+   "size": 610,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Resources",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer105.zip",
+   "size": 93597,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer105.zip/Minimizer/readme.html",
+   "size": 10002,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer105.zip/Minimizer/minimizer.pkg",
+   "size": 24736,
+   "role": "package",
+   "download": "unpacked/69c73b4509a4/minimizer.pkg",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer105.zip/Minimizer/register.exe",
+   "size": 127107,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer105.zip/Minimizer/pictures/olddrag.gif",
+   "size": 1703,
+   "role": "image",
+   "src": "media/e731ea5a48c0/olddrag.gif",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer105.zip/Minimizer/pictures/star.gif",
+   "size": 853,
+   "role": "image",
+   "src": "media/52c1a35af971/star.gif",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer105.zip/Minimizer/pictures/prefs.gif",
+   "size": 1390,
+   "role": "image",
+   "src": "media/05a6de783ff1/prefs.gif",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer105.zip/Minimizer/pictures/title.gif",
+   "size": 1099,
+   "role": "image",
+   "src": "media/8ad3d6a1faa7/title.gif",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer105.zip/Minimizer/pictures/bldrag.gif",
+   "size": 1693,
+   "role": "image",
+   "src": "media/3bb312bab1ab/bldrag.gif",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer105.zip/Minimizer/pictures/drag.gif",
+   "size": 963,
+   "role": "image",
+   "src": "media/55424ee61965/drag.gif",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer105.zip/Minimizer/pictures/black.gif",
+   "size": 1177,
+   "role": "image",
+   "src": "media/de401dba4b2b/black.gif",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/stuff.rsrc",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/minimizer.pkg",
+   "size": 24736,
+   "role": "package",
+   "download": "unpacked/69c73b4509a4/minimizer.pkg",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/pr",
+   "size": 745,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/prefs.t",
+   "size": 5844,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/minimizer",
+   "size": 3042,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/MinLockCheck.ntkc",
+   "size": 533,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer105.sit",
+   "size": 99122,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer105.sit/Minimizer ƒ/readme.html",
+   "size": 9869,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer105.sit/Minimizer ƒ/minimizer.pkg",
+   "size": 24736,
+   "role": "package",
+   "download": "unpacked/69c73b4509a4/minimizer.pkg",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer105.sit/Minimizer ƒ/Register",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer105.sit/Minimizer ƒ/pictures/olddrag.gif",
+   "size": 1703,
+   "role": "image",
+   "src": "media/e731ea5a48c0/olddrag.gif",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer105.sit/Minimizer ƒ/pictures/star.gif",
+   "size": 853,
+   "role": "image",
+   "src": "media/52c1a35af971/star.gif",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer105.sit/Minimizer ƒ/pictures/prefs.gif",
+   "size": 1390,
+   "role": "image",
+   "src": "media/05a6de783ff1/prefs.gif",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer105.sit/Minimizer ƒ/pictures/title.gif",
+   "size": 1099,
+   "role": "image",
+   "src": "media/8ad3d6a1faa7/title.gif",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer105.sit/Minimizer ƒ/pictures/bldrag.gif",
+   "size": 1693,
+   "role": "image",
+   "src": "media/3bb312bab1ab/bldrag.gif",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer105.sit/Minimizer ƒ/pictures/drag.gif",
+   "size": 963,
+   "role": "image",
+   "src": "media/55424ee61965/drag.gif",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer105.sit/Minimizer ƒ/pictures/black.gif",
+   "size": 1177,
+   "role": "image",
+   "src": "media/de401dba4b2b/black.gif",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/NewtonID Constants.t",
+   "size": 3543,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/other stuff",
+   "size": 234,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/minimizer code",
+   "size": 2509,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer ƒ/readme.html",
+   "size": 9869,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer ƒ/pictures/olddrag.gif",
+   "size": 1703,
+   "role": "image",
+   "src": "media/e731ea5a48c0/olddrag.gif",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer ƒ/pictures/star.gif",
+   "size": 853,
+   "role": "image",
+   "src": "media/52c1a35af971/star.gif",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer ƒ/pictures/prefs.gif",
+   "size": 1390,
+   "role": "image",
+   "src": "media/05a6de783ff1/prefs.gif",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer ƒ/pictures/title.gif",
+   "size": 1099,
+   "role": "image",
+   "src": "media/8ad3d6a1faa7/title.gif",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer ƒ/pictures/bldrag.gif",
+   "size": 1693,
+   "role": "image",
+   "src": "media/3bb312bab1ab/bldrag.gif",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer ƒ/pictures/drag.gif",
+   "size": 963,
+   "role": "image",
+   "src": "media/55424ee61965/drag.gif",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/Minimizer/Minimizer ƒ/pictures/black.gif",
+   "size": 1177,
+   "role": "image",
+   "src": "media/de401dba4b2b/black.gif",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/MinLock_NCT/.DS_Store",
+   "size": 6148,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/MinLock_NCT/MinLockCheck/main.t",
+   "size": 1554,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/MinLock_NCT/MinLockCheck/Makefile",
+   "size": 3631,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/MinLock_NCT/MinLockCheck/MinLockCheck.exp",
+   "size": 287,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/MinLock_NCT/MinLockCheck/MinLockCheck",
+   "size": 552,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/MinLock_NCT/MinLockCheck/Code.cp",
+   "size": 714,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/MinLock_NCT/MinLockCheck/MinLockCheck.pkg",
+   "size": 3384,
+   "role": "package",
+   "download": "unpacked/8bb45c660901/MinLockCheck.pkg",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/MinLock_NCT/MinLockCheck/Makeout",
+   "size": 1014,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/MinLock_NCT/MinLockCheck/FilesInBuild",
+   "size": 743,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/MinLock_NCT/MinLockCheck/ObjectsNoDebug/MinLockCheck.exp.o",
+   "size": 300,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/MinLock_NCT/MinLockCheck/ObjectsNoDebug/Code.cp.o",
+   "size": 8112,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/MinLock_NCT/MinLockCheck/ObjectsNoDebug/MinLockCheck.sym",
+   "size": 5680,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/MinLock_NCT/MinLockCheck/ObjectsNoDebug/MinLockCheck.ntkc",
+   "size": 533,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/MinLock_NCT/MinLockGen/main.t",
+   "size": 1254,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/MinLock_NCT/MinLockGen/Makefile",
+   "size": 3618,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/MinLock_NCT/MinLockGen/MinLockGen.pkg",
+   "size": 3112,
+   "role": "package",
+   "download": "unpacked/c913385a64dc/MinLockGen.pkg",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/MinLock_NCT/MinLockGen/MinLockGen.exp",
+   "size": 283,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/MinLock_NCT/MinLockGen/Code.cp",
+   "size": 585,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/MinLock_NCT/MinLockGen/MinLockGen",
+   "size": 544,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/MinLock_NCT/MinLockGen/Makeout",
+   "size": 745,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/MinLock_NCT/MinLockGen/FilesInBuild",
+   "size": 740,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/MinLock_NCT/MinLockGen/ObjectsNoDebug/MinLockGen.ntkc",
+   "size": 499,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/MinLock_NCT/MinLockGen/ObjectsNoDebug/Code.cp.o",
+   "size": 8068,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/MinLock_NCT/MinLockGen/ObjectsNoDebug/MinLockGen.sym",
+   "size": 5640,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "MinimizerSource.zip/Minimizer/MinLock_NCT/MinLockGen/ObjectsNoDebug/MinLockGen.exp.o",
+   "size": 300,
+   "role": "other",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

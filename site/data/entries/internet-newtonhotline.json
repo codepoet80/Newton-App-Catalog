@@ -1,0 +1,62 @@
+{
+ "id": "internet-newtonhotline",
+ "docs": [
+  {
+   "file": "ReadMe-Credits.txt",
+   "kind": "text",
+   "text": "NewtonHotline 1.0.2\nA chat-only Hotline client.\nFor the MessagePad 2000 and 2100 (Newton OS 2.1).\n\nBy Marisa Giancarla.\n\nORIGINAL SOURCE\nThis is a copy. The original, and any newer version, is at Newton City:\n  https://newtoncity.org/index.php/downloads/2208-our-apps/2216-newtonhotline\nSource code:\n  https://github.com/fstltna/NewtonHotline\n\nFILES\n  NewtonHotline_1.0.2.pkg\n  README.md    the author's own readme: how to use it, and how to build it\n  LICENSE.txt  the license\n\nLICENSE\nFree software under the GNU General Public License, version 3. You may use,\nshare and change it under the terms in LICENSE.txt. The package here is\nexactly as the author published it.\n\nCopied from the author's GitHub repository in December 2026 for the Newton\nApp Catalog, https://www.newtonarchive.org/",
+   "chars": 790
+  },
+  {
+   "file": "README.md",
+   "kind": "text",
+   "text": "# NewtonHotline\n\nVersion 1.0.2. See [CHANGELOG.md](CHANGELOG.md) for what changed in each version.\n\nA chat-only Hotline client for the MessagePad 2000/2100 (Newton OS 2.1). It's built the same way as NewtonGo and NewtonGammon and connects through Newton Internet Enabler (1.1 or 2.0).\n\n- Public chat, with `/me` and `/nick`\n- The user list, and private messages\n- The server's agreement, with Agree and Disconnect\n- Remembers up to 80 servers you've connected to\n- Guest or account login\n- Works upright and sideways\n\n![Two screens from the test simulator](screenshots.png)\n\n## Files\n\n| File | What it is |\n|---|---|\n| `NewtonHotline.pkg` | The ready-to-install package |\n| `NewtonHotline.f` | The whole program as one NTK text file, with Mac (CR) line endings |\n| `NewtonHotline.ns` | The same source with Unix line endings, for reading or for git |\n| `icon/` | Extras icon: Mac resource file for NTK, plus PICT and PNG |\n| `pkg/` | Script and compiler patch for building the package without NTK |\n| `tests/` | A simulated Newton and Hotline sessions to test against (Python 3 with Pillow) |\n\nAfter changing `NewtonHotline.ns`, make the NTK copy again:\n\n    tr '\\n' '\\r' < NewtonHotline.ns > NewtonHotline.f\n\n## Using it\n\nInstall `NewtonHotline.pkg` like any other package. It appears in Extras as **Hotline**.\n\n1. Tap **Connect**. Enter the server (`host` or `host:port`; the usual port is 5500) and a nickname. Leave Login and Password empty to join as a guest. Then tap **Connect**.\n2. If the server has an agreement, read it (**Next page** for more) and tap **Agree**. Closing the slip any other way disconnects.\n3. Write on the **Say** line and tap **Send**, or press Return on a keyboard.\n4. Tap **Users** to see who's there. Pick someone to send them a private message.\n\nMore:\n\n- The scroll arrows look back through the last 200 messages. While you're looking back, the title says **New messages below** when something arrives.\n- `/me waves` sends an action, and `/nick NewName` changes your nickname. Some servers don't let guests do that, and a line tells you if nothing changed.\n- **Servers** in the Connect slip lists the servers you've joined, by the name each one gives itself. **Forget** removes the one filled in.\n- Turning the screen keeps the chat, the connection and the line you were writing.\n- **i > Prefs** has switches for the private message sound and the joining and leaving lines, and the connection log.\n\n## Good to know\n\n- The password shows as you type and is never saved. Hotline sends it only lightly disguised, so anyone on the way could read it.\n- Servers that accept only encrypted (TLS) connections won't work.\n- Text from other people can be MacRoman or UTF-8. Emoji and other characters the Newton's fonts lack show as `?`. What you send goes out as MacRoman, as from classic clients, so accented letters may look wrong in some modern ones.\n- Private chat rooms aren't supported. Invitations are declined, and a line tells you who asked.\n- Only the first 8 KB of a very long message or user list is kept.\n- If the Newton goes to sleep, the connection drops. Tap **Connect** again.\n\n## Building with NTK 1.6.4\n\n1. In NTK, choose **File > New Project**, then open **Project > Settings**:\n   - Application Name: `Hotline`\n   - Application Symbol: `NewtonHotline:fstltna`\n   - Platform: `Newton 2.1`\n2. Add `NewtonHotline.f` to the project.\n3. Choose **File > New Layout**, draw one plain **clView** of any size, save it as `NewtonHotline.lyt`, add it to the project and mark it as the main layout.\n4. Make sure `NewtonHotline.f` is **above** `NewtonHotline.lyt` in the project window (**Project > Process Earlier**).\n5. Give the clView an **afterScript** slot with this one line:\n\n   ```\n   foreach slot, val in kHlBase do thisView.(slot) := val;\n   ```\n\n6. For the icon, copy `icon/NewtonHotline Icons` into your BasiliskII shared folder together with its `.rsrc` and `.finf` entries. Add it to the project and pick \"NewtonHotline icon\" in Project Settings (and \"NewtonHotline icon!\" for the mask).\n7. Choose **Project > Build Package** and download it.\n\nIf NTK reports an undefined constant, the fixes in NewtonGo's README apply here too.\n\n## Building without NTK\n\nThe included package was made with [tntk](https://github.com/ekoeppen/tntk) on Linux. You need CMake, a C++ compiler, flex, bison and Python 3 with Pillow.\n\n    git clone https://github.com/ekoeppen/tntk && cd tntk\n    cmake -S . -B build -DUSE_DCL=OFF\n    patch -p1 -d build/_deps/newt0-src < ../NewtonHotline/pkg/newt0-fixes.patch\n    cmake --build build\n    cd ../NewtonHotline\n    python3 pkg/build.py ../tntk/build/tntk ../tntk/examples/native\n\nThe patch matters; NewtonGammon's README explains why.\n\n## What's been tested\n\n    python3 tests/test_hotline.py                            the source\n    python3 tests/test_hotline.py -p                         the compiled package\n    python3 tests/test_hotline.py -p --live HOST:PORT        also against a real server\n\nThe tests run the program in a simulated Newton. They cover login and refused login, chat in both text encodings, private messages, the user list, agreements, long, split and damaged messages, dropped connections and line wrapping.\n\nThe live test logs two simulated Newtons in to a real server and has them talk to each other. It expects an otherwise empty server with an agreement and guest login. It passes against [Mobius](https://github.com/jhalter/mobius) (source of 27 December 2026).\n\nIn Einstein, on a live Mobius server: connecting as a guest, sending chat, private messages, a refused `/nick`, scrolling back, turning the screen both ways while connected, disconnecting, and staying connected for over 10 minutes without typing.\n\n**Not tested yet:** a real Newton, building in NTK, and servers other than Mobius.\n\n## For anyone reading the source\n\nHotline is a binary protocol, and two Newton OS traps shape the reading code (Apple's Q&A \"InputSpec Input Form 'Frame or 'Binary Buffer Bug\" and Newton Technology Journal 3.2):\n\n- Changing between `'binary` and the other input forms loses data that has already arrived, so everything is read as `'binary`, starting with the handshake.\n- Creating the target binary inside the input spec can reset the Newton, so it's always made first.\n\nLogin leaves out the version number. Servers then use the simple login of client 1.2.3, and let you in before the agreement is answered.",
+   "chars": 6404
+  },
+  {
+   "file": "LICENSE.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 35128,
+   "textDownload": "unpacked/0ab3587a6a9d/LICENSE.txt",
+   "textSize": 35128,
+   "preview": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU General Public License is a free, copyleft license for\nsoftware and other kinds of works.\n\n  The licenses for most software and other practical works are designed\nto take away your freedom to share and change the works.  By contrast,\nthe GNU General Public License is intended to guara"
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "LICENSE.txt",
+   "size": 35149,
+   "role": "document",
+   "kind": "text",
+   "download": "added/internet/NewtonHotline/LICENSE.txt",
+   "added": true
+  },
+  {
+   "file": "NewtonHotline_1.0.2.pkg",
+   "size": 70264,
+   "role": "package",
+   "download": "added/internet/NewtonHotline/NewtonHotline_1.0.2.pkg",
+   "added": true
+  },
+  {
+   "file": "README.md",
+   "size": 6405,
+   "role": "document",
+   "kind": "text",
+   "download": "added/internet/NewtonHotline/README.md",
+   "added": true
+  },
+  {
+   "file": "ReadMe-Credits.txt",
+   "size": 791,
+   "role": "document",
+   "kind": "text",
+   "download": "added/internet/NewtonHotline/ReadMe-Credits.txt",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

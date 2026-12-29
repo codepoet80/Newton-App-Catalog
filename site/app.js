@@ -66,7 +66,7 @@
   function tileHTML(e) {
     var m = matchedPackage(e);
     return '<a class="tile" href="#/app/' + encodeURIComponent(e.id) + '">' + iconHTML(e) +
-      '<div class="title">' + esc(e.title) + (e.origin === 'added' ? ' <span class="added" title="Not in UNNA: added to this catalog">new</span>' : '') + '</div>' +
+      '<div class="title">' + esc(e.title) + (e.origin === 'added' ? ' <span class="added" title="Added since the 2006 copy of UNNA">new</span>' : '') + '</div>' +
       (m ? '<div class="matched">includes ' + esc(m.name) + (m.role && m.role !== 'part' ? ' (' + esc(ROLES[m.role] || m.role) + ')' : '') + '</div>' : '') +
       '<div class="sub">' + esc(KINDS[e.kind] || e.kind) + (e.compat ? ' · ' + esc(e.compat.minOS) + '+' : '') +
       (e.compat && e.compat.tested ? ' · <span title="Opened in the emulator">&#10003;</span>' : '') + '</div></a>';
@@ -163,8 +163,12 @@
   }
 
   // a file at UNNA: the file itself, the archive it came out of, or the folder it is in
-  function unnaLink(e, file) {
-    if (e.origin === 'added') return 'not from UNNA';
+  function unnaLink(e, f) {
+    var file = f.file;
+    if (e.origin === 'added' || f.added) {
+      if (!e.atUnna) return 'not in UNNA\'s archive';
+      return '<a href="' + esc('http://www.unna.org/view.php?/' + e.path.split('/').map(encodeURIComponent).join('/')) + '">at unna.org</a>';
+    }
     var parts = file.split('/'), isArchive = /\.(sit|hqx|sea|zip|bin|cpt|gz|tar|lha|lzh)$/i;
     var keep = 1;
     while (keep < parts.length && !isArchive.test(parts[keep - 1])) keep++;
@@ -234,8 +238,9 @@
       h += '<p class="needs">Needed by ' + linkList(e.requiredBy.map(function (id) { return byId[id]; }).filter(Boolean)) + '.</p>';
     }
     if (e.note) h += '<p class="note">' + esc(e.note) + '</p>';
-    if (e.origin === 'added') {
-      h += '<p class="provenance">Not in UNNA: added to this catalog' + (e.addedOn ? ' on ' + esc(e.addedOn) : '') + '.' +
+    if (e.origin === 'added' || e.updatedOn) {
+      h += '<p class="provenance">' + (e.origin === 'added' ? 'Added to this catalog' : 'Files added to this entry') +
+        (e.addedOn || e.updatedOn ? ' on ' + esc(e.addedOn || e.updatedOn) : '') + '.' +
         (e.provenance ? ' ' + esc(e.provenance) : '') + '</p>';
     }
     if (c) {
@@ -324,7 +329,7 @@
           var what = f.role === 'document' ? DOC_KINDS[f.kind] || 'document' : f.role;
           var link = f.download ? '<a href="' + esc(fileURL(f.download)) + '">' + esc(f.file) + '</a>' :
             f.src ? '<a href="data/' + esc(f.src) + '">' + esc(f.file) + '</a>' : esc(f.file);
-          more += '<tr><td>' + link + '</td><td>' + esc(what) + '</td><td>' + size(f.size) + '</td><td>' + unnaLink(e, f.file) + '</td></tr>';
+          more += '<tr><td>' + link + '</td><td>' + esc(what) + '</td><td>' + size(f.size) + '</td><td>' + unnaLink(e, f) + '</td></tr>';
         });
         more += '</table>';
       }
@@ -606,7 +611,7 @@
     fillSelect($('includes'), roleKeys, roleLabels);
     var nAdded = entries.filter(function (e) { return e.origin === 'added'; }).length;
     fillSelect($('origin'), ['unna', 'added'], {
-      unna: 'From UNNA (' + (entries.length - nAdded) + ')', added: 'Added since UNNA (' + nAdded + ')' });
+      unna: 'From UNNA in 2006 (' + (entries.length - nAdded) + ')', added: 'Added since (' + nAdded + ')' });
     FILTERS.forEach(function (id) {
       var timer = null;
       $(id).addEventListener(id === 'q' ? 'input' : 'change', function () {

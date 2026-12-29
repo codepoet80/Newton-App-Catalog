@@ -1,0 +1,36 @@
+{
+ "id": "development-tools-nsscribe1-16",
+ "docs": [
+  {
+   "file": "nsScribe.sit.hqx/nsScribe.txt",
+   "kind": "text",
+   "text": "Instructions for nsScribe v1.16\nDocument date: 8/3/99\nCopyright 1997-1999 Jonathan Kipling Knight, Prism Research.\nhttp://members.aol.com/NewtsPrism\n\nNew with version 1.16:\n1.  Completely reworked to include gathering constants in an object.\n2.  Fixed decompile of 0x20000000.\n3.  Fixed symbol truncation at 33 characters.\n4.  Fixed problem with Ref and RefOf.  ROM functions don't work properly.\n3.  Added global function Decompile.\n4.  Fixed various things with the compiler hook.\n\nNew with version 1.15:\n1.  Released as freeware (unless you really want to pay).\n2.  Printing of ink to NewtonWorks screwed with the document so nsScribe now returns MakeBinaryFromHex instead of ink.\n3.  Fixed bug in not-a-number (NaN) numbers.\n4.  Ability for future compilers to be added as extensions.  A bytecode interpreter and an ARM interpreter is in the works.  I have in mind a C interpreter as well.\n\nNew with version 1.14:\n1.  The ability to not print out a repeated object has been added.  It will only print the first occurence of an object, after that it will print its reference.\n2.  Various NewtonScript compatibilities were fixed.\n3.  Compatibility with locales that use comma (e.g. 0,1) instead of period (e.g. 0.1) for a radix point was fixed.  NewtonScript requires a period for input but the output was being screwed up.  Not any more.\n\nnsScribe is a fully functional application written by Jonathan Kipling Knight of Prism Research.  nsScribe runs on a Newton OS 2.x machine.  It's main purpose is to insert answers to NewtonScript code directly into the note that is being written just by the tap of a button.  Code can be written anywhere in the Newton device in any program with a paragraph view as well as Newton Works paper and the answer can be inserted right there next to the question.  It was written to provide ease of use to Prism Research's library of math routines in \"MathLib\" and with the chARM compiler available on the Internet. nsScribe can be used with any NewtonScript code though.\n\nnsScribe will interpret any NewtonScript code by calling the Compile(str) function.  When used with Newton Works tool button, no keyword is needed to \"Inspect\" the code and there are no limitations to the length of code (except for memory limitations.)  When the Assistant is used, it has a limitation to code such that it must contain less than fourteen spaces anywhere.  This is due to the Intelligent Assistant only being able to handle fifteen words.  One space is required after the keyword.\n\nThe ability is performed by the following steps.\n\n1.  In any paragraph view of your choice, write a keyword followed by a space.\n\tThe keywords are \"compile\", \"NewtonScript\", \"inspect\", \"calculate\".  Any choice\n\twill do the same thing.\n\texample:\n\tinspect\n\n2.  Write the code that you wish evaluated.\n\texample:\n\tinspect printDepth:=10;\n\tlocal m:=GetLibrary('math);\n\tm:RiemannZeta(m.i)\n\n3.  Hilite the keyword and the code.\n\n4.  Tap Assist button.\n\tThe answer will be inserted into the note after the code.\n\texample:\n\tinspect printDepth:=10;\n\tlocal m:=GetLibrary('math);\n\tm:RiemannZeta(m.i)  = {\n\tclass: 'Complex,\n\tr: 0.00330086201884089,\n\ti: -0.418156134204328\n}\nOther Examples:\n\ncalculate sin(32*3.14159/180) = 0.529918864167053\n\nNewtonScript Reboot()\n     <at this point, the Newton reboots>\n\ncompile InitiatePlan9() = /* inspect printDepth:=5;printLength:=7 */\n{_proto: Ref(0x445609)}\n     <at this point, you may decide to see the full frame by hiliting\n      the print comments and tapping the Assistant>\n\nThe procedure for using nsScribe with Newton Works paper is essentially the same except that no keywords are required.  Once the code has been hilited, just select the \"Inspect\" tool from the Tools menu or press Command-i on the keyboard.\n\nIf an error occurs during the operation, nsScribe will display a meaningful sentence to help debug the code.  Also, if you do not like the form of the answer that was returned, tap the Undo button and the answer will disappear.\n\nNote:\nIt is possible that a returned object will become too large for either the program that receives the string or the heap will run out.  At that point, the computer may bomb.  To help avoid this situation, nsScribe will limit the output according to the two global variables printDepth and printLength.  They are defined the same as how the NTK Inspector uses them.\n\nprintDepth limits how deep into nested arrays and frames the decompiler will go.  When the decompiler reaches the maximum depth (printDepth), it will return the reference and not go any deeper. A value of 10 is adequate for the average system setup.\n\nprintLength limits how long of arrays, frames, strings and binaries will be printed.  If the object is longer than printLength, the decompiler returns the  truncated object followed by an ellipsis (...) and the length.  A value of 60 is adequate for the average system setup.\n\nThis package may be copied freely to anyone or any URL as long as this document follows.\n\nJonathan Kipling Knight\nPrism Research\n6940 N. Academy Blvd. #332\nColorado Springs, CO 80918\n\nNewtsPrism@aol.com\nhttp://members.aol.com/NewtsPrism",
+   "chars": 5120
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "nsScribe.sit.hqx",
+   "size": 34523,
+   "role": "archive",
+   "download": "added/development/tools/nsScribe1.16/nsScribe.sit.hqx",
+   "added": true
+  },
+  {
+   "file": "nsScribe.sit.hqx/nsScribe.txt",
+   "size": 5126,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "nsScribe.sit.hqx/nsScribe.pkg",
+   "size": 79460,
+   "role": "package",
+   "download": "unpacked/51a4b9a81832/nsScribe.pkg",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

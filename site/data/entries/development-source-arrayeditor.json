@@ -6,6 +6,12 @@
    "kind": "text",
    "text": "These user prototypes (protoArrayEditorVtHick, protoLabelEditPickerVtHick and\nprotoLabelEditInputLine) are Shareware. Any programmer using these protos in\ntheir programs must send 2 times the cost of their program or $795 which ever\nis lower to Hardy Macia, 1413 Surrey Lane, Wynnewood PA 19096. This means\nthat authors of Freeware can use these protos for free and authors of\ncommercial programs might possibly pay as much as $795 for the use of these\nprotos. Shareware authors need not pay until they have received more 10\nshareware fees. Postcardware authors need only send me one postcard. This\nlicense is on a per package basis so if you create 1 commercial package and\none freeware package and one shareware package using my prototypes These\nprices can be negotiated with the Hardy Macia.\n\nI can also be reached at:\n\n HardyMacia@eWorld.com          <-not work-> (610) 649-2487\n macia@sinbad.navsses.navy.mil   <-work->    (215) 897-8545\n\nprotoArrayEditorVtHick, protoLabelEditPickerVtHick and\nprotoLabelEditInputLine are copyrighted ©1994 by\nand all rights are reserved by Hardy Macia.\n\nprotoArrayEditorVtHick - interface between program and user for modifying of\n\t\t\t\t\t\t arrays.\n\n    confirmChange\tOptional. Default True. Will ask for confirmation after\n\t\t\t\t\tuser press Change button because Changing items is most\n\t\t\t\t\tlikely undoable.\n    Setup\t\t\tRequired. Must be called after the :Open message is\n    \t\t\t\tsent to protoArrayEditVtHick. The parameters are\n    \t\t\t\t\ttargetView - specifies the view to which arrayEditor\n\t\t\t\t\t\t\t\t\t messages are sent\n\t\t\t\t\t \tarrayLabel - label for the kind of array - this\n\t\t\t\t\t \t\t\t\t is prepended to title.\n\t\t\t\t\t \ttheArray   - the array to be modified. (This array\n\t\t\t\t\t \t\t\t\t is not mangled)\n\ttitle\t\t\tOptional. The title of the array editor window.\n\n\tArrayEditorChanged  Required Script of targetView as specified in the\n\t\t\t\t\t\tSetup() method.\n\n\t\t\t\t\t\tSee description in protoLabelEditInputLine.\n\n\tArrayEditorCounter\tRequired Script of targetView as specified in the\n\t\t\t\t\t\tSetup() method.\n\n\t\t\t\t\t\tSee description in protoLabelEditInputLine.\n\n\nprotoLabelEditInputLine - a protoInputLabelLine with the added feature of\n\t\t\t\t\t\tthe user being able to edit the labelCommands. This\n\t\t\t\t\t\tproto requires protoArrayEditorVtHick to work.\n\t\t\t\t\t\tprotoArrayEditorVtHick must be declared as\n\t\t\t\t\t\tarrayEditorVtHick in the a parent view.\n\n\tlabelCommands -\t\tOptional. You might want to give the user a few\n\t\t\t\t\t\tstarting items.\n\n\tArrayEditorChanged  This script must handle the changing of the data from\n\t\t\t\t\t\toldItem to newItem for actions of type 'Change. For\n\t\t\t\t\t\tactions of type 'Remove and 'Add nothing should be\n\t\t\t\t\t\trequired, but you never know.\n\t\t\t\t\t\tParameters:\n\t\t\t\t\t\t\taction - symbol ('Change, 'Remove, or 'Add) the\n\t\t\t\t\t\t\t\t\t action the user performed to the array.\n\t\t\t\t\t\t\tnewArray - the new array\n\t\t\t\t\t\t\toldItem - item changed, item removed, or item\n\t\t\t\t\t\t\t\t\t  added\n\t\t\t\t\t\t\tnewItem - item changed to or nil\n\t\t\t\t\t\t\tstatus - static text view to display status of\n\t\t\t\t\t\t\t\t\t change\n\n\tArrayEditorCounter\tRequired Script. passed array item that needs to be\n\t\t\t\t\t\tcounted. This function should return the number of\n\t\t\t\t\t\tentries equal to item. Zero should be returned if no\n\t\t\t\t\t\tentries where found. The symbol 'itemsExist can be\n\t\t\t\t\t\treturned if items are found but you do not want to\n\t\t\t\t\t\twaste time counting every item.\n\nprotoLabelEditPickerVtHick - a protoLabelPicker with the added feature of\n\t\t\t\t\t\tthe user being able to edit the labelCommands. This\n\t\t\t\t\t\tproto requires protoArrayEditorVtHick to work.\n\t\t\t\t\t\tprotoArrayEditorVtHick must be declared as\n\t\t\t\t\t\tarrayEditorVtHick in the a parent view.\n\n\tlabel - \t\t\tTo make my protos a little more consistent. I added\n\t\t\t\t\t\tlabel. Label is what needs to be set for the label,\n\t\t\t\t\t\tNOT the text as with Apple's protoLabelPicker.\n\n\tlabelCommands -\t\tOptional. You might want to give the user a few\n\t\t\t\t\t\tstarting items.\n\n\tArrayEditorChanged  This script must handle the changing of the data from\n\t\t\t\t\t\toldItem to newItem for actions of type 'Change. For\n\t\t\t\t\t\tactions of type 'Remove and 'Add nothing should be\n\t\t\t\t\t\trequired, but you never know.\n\t\t\t\t\t\tParameters:\n\t\t\t\t\t\t\taction - symbol ('Change, 'Remove, or 'Add) the\n\t\t\t\t\t\t\t\t\t action the user performed to the array.\n\t\t\t\t\t\t\tnewArray - the new array\n\t\t\t\t\t\t\toldItem - item changed, item removed, or item\n\t\t\t\t\t\t\t\t\t  added\n\t\t\t\t\t\t\tnewItem - item changed to or nil\n\t\t\t\t\t\t\tstatus - static text view to display status of\n\t\t\t\t\t\t\t\t\t change\n\n\tArrayEditorCounter\tRequired Script. passed array item that needs to be\n\t\t\t\t\t\tcounted. This function should return the number of\n\t\t\t\t\t\tentries equal to item. Zero should be returned if no\n\t\t\t\t\t\tentries where found. The symbol 'itemsExist can be\n\t\t\t\t\t\treturned if items are found but you do not want to\n\t\t\t\t\t\twaste time counting every item.",
    "chars": 4798
+  },
+  {
+   "file": "ArrayEditor _/Project Data",
+   "kind": "text",
+   "text": "constant doDebug := nil;",
+   "chars": 24
   }
  ],
  "images": [],
@@ -34,6 +40,35 @@
    "size": 5258,
    "role": "other",
    "download": "unna/development/source/ArrayEditor/protos/protoLabelEditPickerVtHick"
+  },
+  {
+   "file": "ArrayEditor _/Project Data",
+   "size": 24,
+   "role": "document",
+   "kind": "text",
+   "download": "added/development/source/ArrayEditor/ArrayEditor _/Project Data",
+   "added": true
+  },
+  {
+   "file": "ArrayEditor _/array editor._",
+   "size": 1044,
+   "role": "other",
+   "download": "added/development/source/ArrayEditor/ArrayEditor _/array editor._",
+   "added": true
+  },
+  {
+   "file": "ArrayEditor _/array editor._.pkg",
+   "size": 16060,
+   "role": "package",
+   "download": "added/development/source/ArrayEditor/ArrayEditor _/array editor._.pkg",
+   "added": true
+  },
+  {
+   "file": "ArrayEditor _/main",
+   "size": 3978,
+   "role": "other",
+   "download": "added/development/source/ArrayEditor/ArrayEditor _/main",
+   "added": true
   }
  ],
  "notPackages": []

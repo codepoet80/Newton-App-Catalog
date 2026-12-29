@@ -67,6 +67,8 @@ Hand corrections by entry id, laid over the generated catalog on every run of
 
 And settings, whose keys start with `_`:
 
+- `_together`: book folders that are one work in several parts, kept as one
+  entry instead of one per title.
 - `_collections`: folders of unrelated software side by side (Apple's sample
   code): each item in them becomes an entry of its own.
 - `_developers`: names for package signatures, where the copyright notices do
@@ -115,6 +117,10 @@ Each addition is recorded in `additions.json`, in this repo: when it was
 added and where the copy came from, which the entry page shows in place of
 UNNA's links. The site's Source filter and a "new" mark on the tile set them
 apart.
+
+A record in `additions.json` can also cover files added to a folder the 2006
+snapshot has: the entry then says when files were added to it. `"unna": true`
+marks what UNNA itself filed after 2006, so the page links to it there.
 
 ```sh
 tools/add.py ~/Downloads/SomeApp games --source "Read from the author's original disk, 1996"

@@ -1,6 +1,13 @@
 {
  "id": "internet-nettime",
- "docs": [],
+ "docs": [
+  {
+   "file": "NetTime_for_ 711000.zip/NetTime_for_ 711000/README.txt",
+   "kind": "text",
+   "text": "A quick recompile of Apple's original \"NetTime\" time synchromization client for 711000\n\nA few notes:\n\n\t- The 711000 system patch changes the base time from January 1st 1993 to 2006.\n\t  In similarly, an offset in this code needed to be updated to calculate the\n\t  correct time.\n\n\t- This app uses a TIME server (Port 37). This is an old and largely discontinued\n\t  service in favor of the NTP protocol (Port 123).  You need a time server that\n\t  supports the older protocol.  the NIST time servers apparently still do:\n\n\t  \t\t\t\t\thttp://tf.nist.gov/tf-cgi/servers.cgi\n\n\t- There's apparently a \"newer\" or \"modified\" version of NetTime.pkg that has a\n\t  checkmark for enabling/disabling auto synchronization and a button to \"Sync Now\"\n\t  My version of the source did not have these features, but I added back a\n\t  \"Sync Now\" button.\n\n\t- A added some print statements for debugging, so fire up Inspector or Minspector\n\t  if you're having trouble and maybe you'll see something useful.",
+   "chars": 977
+  }
+ ],
  "images": [],
  "files": [
   {
@@ -8,6 +15,27 @@
    "size": 36168,
    "role": "package",
    "download": "unna/internet/NetTime/nettime.pkg"
+  },
+  {
+   "file": "NetTime_for_ 711000.zip",
+   "size": 23251,
+   "role": "archive",
+   "download": "added/internet/NetTime/NetTime_for_ 711000.zip",
+   "added": true
+  },
+  {
+   "file": "NetTime_for_ 711000.zip/NetTime_for_ 711000/NetTime.pkg",
+   "size": 35960,
+   "role": "package",
+   "download": "unpacked/db148b1b91e2/NetTime.pkg",
+   "added": true
+  },
+  {
+   "file": "NetTime_for_ 711000.zip/NetTime_for_ 711000/README.txt",
+   "size": 981,
+   "role": "document",
+   "kind": "text",
+   "added": true
   }
  ],
  "notPackages": []

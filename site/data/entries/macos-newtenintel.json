@@ -1,0 +1,85 @@
+{
+ "id": "macos-newtenintel",
+ "docs": [
+  {
+   "file": "NewTen_ForIntel.zip/NewTen.app/Contents/PkgInfo",
+   "kind": "text",
+   "text": "APPLNTen",
+   "chars": 8
+  },
+  {
+   "file": "NewTen_ForIntel.zip/NewTen.app/Contents/Resources/Credits.rtf",
+   "kind": "rtf",
+   "text": "by Steven Frank\n\nBased on UnixNPI 1.1.3 by Richard C.I. Li, Chayim I. Kirshen, and Victor Rehorst\n\nIcon by John Schilling",
+   "chars": 121
+  },
+  {
+   "file": "NewTen_ForIntel.zip/NewTen.app/Contents/Resources/Instructions.rtf",
+   "kind": "rtf",
+   "text": "NewTen 1.5.1 by Steven Frank\nNewton Connectivity for Mac OS X\n\nNewTen is a package installer for the Apple Newton MessagePad PDA.\n\nFeatures:\n\nAt the moment, NewTen provides only the ability to install packages on a Newton.  Hopefully over the time, other capabilities can be added.\n\nNewTen currently only supports serial connections.  This means you cannot use NewTen to install packages over ethernet or infrared.\n\nRequirements:\n\nMac OS X 10.3 (Panther) or later\nApple Newton MessagePad with serial cable\nNewton Serial Dongle (for 2000-series MessagePads)\nSerial adapter (such as KeySpan's Serial Adapters) with a Mac OS X /dev driver\n\nNotes on compatibility:\n\nI have a KeySpan USB Twin Serial adapter (USA-28X), and that is what I use for testing.  That is why these instructions are specific to the KeySpan adapter.\n\nOther serial adapters are known to work -- the main requirement is they must communicate via a driver in the Mac OS X /dev directory.\n\nI've heard from users that the GeeThree serial adapter works, if you use the Built-In Serial port.\n\nIf you have success with a particular serial adapter, you should drop me a note with details about your configuration.  My email address is in the \"Credits\" section below.\n\nSetting up:\n\nThe first thing you must do is install the necessary Mac OS X drivers for your KeySpan serial adapter.\n\nThe drivers can be found at their web site: http://www.keyspan.com/ in the \"Downloads\" section.  Be sure to get the Mac OS X version, and be absolutely sure you are downloading the correct version of the driver for the version of Mac OS X that you are using.\n\nCarefully follow KeySpan's instructions to install the driver.  A restart will probably be necessary, as the KeySpan driver is a low-level kernel extension.\n\nInstalling packages:\n\nTo install a Newton software package once you have the KeySpan driver installed, first launch NewTen by double-clicking its icon.\n\nYou must now tell NewTen which serial port to use.  For example, if you have a KeySpan Twin Serial adapter (which has two serial ports), and it is plugged into USB port 2 of your computer, you should see two entries in the Serial Driver popup menu:\n\nKeySpan Port 1\nKeySpan Port 2\n\nThe number refers to the port number on the KeySpan adapter that the Newton is connected to.\n\nIf your serial adapter is not known by NewTen, it will show up as \"cu.something\" in the list of ports.  Try it, it might still work.\n\nYou will know if you have selected the wrong driver because when you try to install a package, NewTen will likely hang with the status \"Setting up serial port...\"  Clicking \"Stop\" should recover from this.\n\nOnce you have selected a serial port, click the \"Install Package...\" button to choose which package you want to install, and begin installation.  NewTen accepts any file that ends with .pkg, but please make sure you are selecting a Newton package, and not a Mac OS X software package.  They use the same .pkg file name extension, but are very different!\n\nWhen a sheet appears, reading \"Waiting for Newton Dock connection...\", pick up to your Newton device, open the Extras drawer, tap \"Dock\",  \"Connect via Serial\", then \"Connect\".\n\nIf everything is set up correctly, the package should now transfer to the Newton.  A progress indicator shows you how far along the transfer is.  When the transfer is complete, the status will change to \"Finished installing package\", and the sheet will disappear.\n\nTroubleshooting:\n\nNo serial drivers are available!  My only choice is \"None\"!\n\nYou probably have not installed (or installed incorrectly) the KeySpan drivers, or the serial adapter is not plugged into one of your computer's USB ports.  See above for more info.\n\nNote that the KeySpan drivers appear when the serial adapter is attached and disappear when the driver is detached.  Selecting \"Re-scan for serial ports\" from the NewTen menu will update the serial port list with the ports that are currently available.  For example, if you start NewTen before plugging in the adapter, you will need to re-scan before NewTen can \"see\" the adapter.\n\nNewTen hangs \"Setting up serial port...\"! or\nThe Newton reports that it was not able to connect!\n\nYou probably have the wrong serial driver selected.  Try a different selection.\n\nNewTen hangs \"Waiting for connection from Newton\"!\n\nYou need to initiate the connection from the Newton side too.  See above for more info.\n\nYou may also be trying to initiate an infrared (IrDA) connection to the Newton, which is not currently possible.\n\nReporting bugs or problems:\n\nI have a limited amount of time available to provide support for free software, and must place most of my effort into the work that pays the bills (see http://www.panic.com/ for those products!)\n\nIf all else fails, I can be reached at <stevenf@panic.com>\n\nI do read all email that I receive, but I may not be able to reply personally to everyone who writes.  Please don't feel like you've been snubbed.  If you get really stuck, I recommend the wonderful community at http://www.newtontalk.net/ for support.\n\nThe home page for NewTen is:\n\nhttp://stevenf.com/software/newten/\n\nThe home page for UnixNPI is:\n\nhttp://unixnpi.sourceforge.net/\n\nCredits:\n\nNewTen was written by Steven Frank (stevenf@panic.com)\n\nNewTen would not have been possible without the hard work of the developers of UnixNPI:\n\nRichard C.I. Li, Chayim I. Kirshen, Victor Rehorst\n\nNewTen's icon was created by John Schilling\n\nNewTen is a derived work of UnixNPI, which is released under the GPL license.  This means full source code to NewTen is supplied with this distribution, and any derived work you create based on this source code must also in turn be released with full source code.  For full details, please read the COPYING file.\n\nHistory:\n\n1.5.1 (January 20, 2005)\n\n- A very minor change to recognize Adriano Angelillis' NewtUSB adapter as \"NewtUSB\" instead of \"USB-Serial Adapter\"\n\n\n1.5 (November 5, 2005)\n\n- Updated for the latest Xcode\n\n- Minimum OS requirement is now 10.3 (Panther)\n\n- It is now possible to cancel package installation in most cases\n\n- It is now possible to install multiple packages in a single batch\n\n- You can now install packages by dragging them from the Finder to NewTen\n\n- Hid unusable Bluetooth ports\n\n- Recognizes new style KeySpan driver device names\n\n- All original UnixNPI code refactored into pure Objective-C\n\n\n1.2 (Mar 9, 2003)\n\n- Streamlined the user interface a bit\n\n- Updated for the latest ProjectBuilder\n\n- Removed tty device support as I don't believe it's necessary, and was just confusing people\n\n- NewTen now maps certain serial ports to human-readable names, for example: \"Built-In Serial\" instead of \"cu.modem\".  Currently the KeySpan TwinSerial adapter is supported in this manner.  Unknown serial ports will show up as their /dev driver name.  If you have an adapter that shows up as \"cu.something\", tell me about it, and I'll add a human-readable equivalent name.\n\n- Moved the \"Re-scan for serial ports\" functionality from the window to the menu bar\n\n- Install Package is now a one-button operation.  You no longer have to click to select a package, then click install.\n\n- Help menu item now does something (it should open this document)\n\n- Your serial port preference is now remembered between sessions\n\n- Window position is now remembered between sessions\n\n- NewTen now will allow you to install a package with an all-caps (.PKG) extension\n\n- New home page\n\n\n1.1 (Feb 27, 2002)\n\n- NewTen will now list ANY tty.* or cu.* serial device, not just KeySpan devices.  NewTen reportedly works with the GeeThree stealth serial adapter, when used with tty.modem or cu.modem.\n\n- Added a \"re-scan\" button because I keep forgetting to plug-in the adapter BEFORE launching NewTen.\n\n\n1.0 (Feb 23, 2002)\n\n- Initial version!  Lots of room for improvement, especially in ease-of-use, but I thought it important to get a version out quickly for comments and feedback.",
+   "chars": 7914
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "NewTen_ForIntel.zip",
+   "size": 54296,
+   "role": "archive",
+   "download": "added/macos/NewTenIntel/NewTen_ForIntel.zip",
+   "added": true
+  },
+  {
+   "file": "NewTen_ForIntel.zip/NewTen.app/Contents/Info.plist",
+   "size": 1227,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewTen_ForIntel.zip/NewTen.app/Contents/PkgInfo",
+   "size": 8,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "NewTen_ForIntel.zip/NewTen.app/Contents/MacOS/NewTen",
+   "size": 40540,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewTen_ForIntel.zip/NewTen.app/Contents/Resources/NewTen.icns",
+   "size": 54813,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewTen_ForIntel.zip/NewTen.app/Contents/Resources/Instructions.rtf",
+   "size": 8590,
+   "role": "document",
+   "kind": "rtf",
+   "added": true
+  },
+  {
+   "file": "NewTen_ForIntel.zip/NewTen.app/Contents/Resources/Credits.rtf",
+   "size": 318,
+   "role": "document",
+   "kind": "rtf",
+   "added": true
+  },
+  {
+   "file": "NewTen_ForIntel.zip/NewTen.app/Contents/Resources/English.lproj/MainMenu.nib",
+   "size": 12092,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewTen_ForIntel.zip/NewTen.app/Contents/Resources/English.lproj/InfoPlist.strings",
+   "size": 142,
+   "role": "other",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

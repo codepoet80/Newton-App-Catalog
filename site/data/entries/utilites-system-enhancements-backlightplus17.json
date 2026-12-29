@@ -12,6 +12,18 @@
    "kind": "text",
    "text": "===================================================\nBacklight Plus Version History\n\nLast Update: March 9, 1998\nCopyright 1997-1998 Foundation Systems and Adam Tow\n===================================================\n\n=================================\nWhat's new in Backlight Plus 1.7?\n=================================\n\n  o Backlight Plus is now free.\n\n\n=================================\nWhat's new in Backlight Plus 1.6?\n=================================\n\n  o Updated Foundation Systems' address information\n  o Updated registration alerts.\n\n\n=================================\nWhat's new in Backlight Plus 1.5?\n=================================\n\n  o If a user does not have NewtonID installed,\n    Backlight Plus will still work ... it just won't\n    register until the user creates his/her NewtonID.\n\n\n=================================\nWhat's new in Backlight Plus 1.4?\n=================================\n\n  o Revised support for NewtonID. You need to have created\n    for yourself a NewtonID for this application to run.\n  o Changed the registration code scheme. Previous registration\n    codes for Backlight Plus 1.3 and below no longer work in\n    Backlight Plus 1.4.\n  o Fixed a bug that sometimes caused an error when user tapped\n    on the \"Backlight off\" button.\n\n\n=================================\nWhat's new in Backlight Plus 1.3?\n=================================\n\n  o Problem with version 1.2 fixed that didn't allow\n    the backlight to turn on properly.\n\n\n=================================\nWhat's new in Backlight Plus 1.2?\n=================================\n\n  o Pref to adjust the size of Backlight Plus' button.\n  o Reduced heap usage.\n\n\n=================================\nWhat's new in Backlight Plus 1.1?\n=================================\n\n  o Fixed a bug causing Backlight Plus to not work in the morning\n    when Time Interval is selected.\n  o Fixed a spelling mistake in the program.",
    "chars": 1902
+  },
+  {
+   "file": "backlight-1.7-source.sit.hqx/Backlight Plus 1.7 Code/Project Data",
+   "kind": "text",
+   "text": "constant kVersionStr := \"1.7\";\nconstant kAppTitle := kAppName && kVersionStr;\nconstant kSharewareFee := 0;\n\nconstant kAboutMsg := \"FREE\\nFoundation Systems\\n\" &\n\t\t\t\t\t  \"PO Box 2330\\nStanford, CA 94309-2330\\n\\nhttp://www.tow.com/\\n\" &\n\t\t\t\t\t  \"email:info@tow.com\";\nconstant kWelcomeMsg := \"Thank you for using Backlight Plus! Backlight Plus is\" &&\n\t\t\t\t\t\t\"free for use by the entire Newton community from Foundation Systems.\";\n\n\nconstant kTopLeft := 0;\nconstant kTopRight := 1;\nconstant kBottomLeft := 2;\nconstant kBottomRight := 3;\nconstant kBacklightAlwaysOn := 0;\nconstant kBacklightNeverOn := 1;\nconstant kUseTime := 2;\n\nOpenResFile(HOME&\"Resources\");\n\tDefConst('kBacklightIcon, GetPictAsBits(\"backlightIcon\", true));\n\tDefConst('kAppIcon, GetPictAsBits(\"appIcon\", true));\nCloseResFile();\n\nDefConst('kDefaultPrefs, {\tlocation: kTopLeft, when: kBacklightNeverOn,\n\t\t\t\t\t\t\tstartTime: nil, endTime: nil, buttonSize: 3 });\nDefConst('kSecretPrefs, { date: nil });",
+   "chars": 956
+  },
+  {
+   "file": "backlight-1.7-source.sit.hqx/Backlight Plus 1.7 Code/Install&Remove Scripts.t",
+   "kind": "source",
+   "text": "partData := GetLayout(\"prefsPanel.t\");\n\nSetPartFrameSlot('theView, GetLayout(\"backlightButton.t\"));\nSetPartFrameSlot('text, kAppName);\nSetPartFrameSlot('icon, kAppIcon);\n\nSetPartFrameSlot('kInstallFunc, func(partFrame) begin\n\tlocal root := GetRoot();\n\tlocal ed := root.extrasDrawer;\n\tlocal button := { _proto: partframe.theView };\n\tlocal prefs := GetAppPrefs(kAppSymbol, Clone(kDefaultPrefs));\n\n\tRegPrefs(EnsureInternal(kAppSymbol), partFrame.partData);\n\n\tif not prefs.date then begin\n\t\tprefs.date := Time();\n\t\tEntryChangeXmit(prefs, nil);\n\tend;\n\n\troot.(EnsureInternal(kAppSymbol)) := BuildContext(button);\n\troot.(kAppSymbol):Open();\nend);\n\n\nInstallScript := func(partFrame, removeFrame) call partFrame.kInstallFunc with (partFrame);\n\n\nRemoveScript := func(removeFrame)\nbegin\n\tlocal root := GetRoot();\n\n\tUnRegPrefs(kAppSymbol);\n\n\tif root.(kAppSymbol) and Visible(root.(kAppSymbol)) then\n\t\troot.(kAppSymbol):Close();\n\troot.(kAppSymbol) := nil;\nend;",
+   "chars": 947
   }
  ],
  "images": [],
@@ -35,6 +47,58 @@
    "role": "document",
    "kind": "text",
    "download": "unna/utilites/system_enhancements/BacklightPlus17/version.txt"
+  },
+  {
+   "file": "backlight-1.7-source.sit.hqx",
+   "size": 23399,
+   "role": "archive",
+   "download": "added/utilites/system_enhancements/BacklightPlus17/backlight-1.7-source.sit.hqx",
+   "added": true
+  },
+  {
+   "file": "backlight-1.7-source.sit.hqx/Backlight Plus 1.7 Code/Resources",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "backlight-1.7-source.sit.hqx/Backlight Plus 1.7 Code/Backlight Plus 1.7",
+   "size": 1614,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "backlight-1.7-source.sit.hqx/Backlight Plus 1.7 Code/Project Data",
+   "size": 959,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "backlight-1.7-source.sit.hqx/Backlight Plus 1.7 Code/Install&Remove Scripts.t",
+   "size": 953,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "backlight-1.7-source.sit.hqx/Backlight Plus 1.7 Code/Backlight Plus 1.7.pkg",
+   "size": 10548,
+   "role": "package",
+   "download": "unpacked/7b818e2f308e/Backlight Plus 1.7.pkg",
+   "added": true
+  },
+  {
+   "file": "backlight-1.7-source.sit.hqx/Backlight Plus 1.7 Code/prefsPanel.t",
+   "size": 6917,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "backlight-1.7-source.sit.hqx/Backlight Plus 1.7 Code/backlightButton.t",
+   "size": 8672,
+   "role": "other",
+   "added": true
   }
  ],
  "notPackages": []

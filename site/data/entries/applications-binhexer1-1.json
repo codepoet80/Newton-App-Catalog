@@ -1,0 +1,2411 @@
+{
+ "id": "applications-binhexer1-1",
+ "docs": [
+  {
+   "file": "BinHexer.hqx/BinHexer.txt",
+   "kind": "text",
+   "text": "BinHexer Documentation\n\n\t\tVersion 1.1\n\t\tReleased 5 September 2000\n\n\nWelcome to BinHex for the Newton 2.x.  This is the first application for the Newton platform to provide BinHex services.  BinHexer goes far beyond converting to and from BinHex files.  It provides a means of getting nearly any binary safely off the Newton and onto any desktop platform.  Once the BinHex'd file is on the desktop, any standard BinHex program can decode them including the free utility StuffIt Expander from Aladdin Systems (http://www.aladdinsys.com).\n\nRequirements:\nNewton 2.x device (MessagePad 2x00 recommended for speed)\nNewton Works (available for free at www.planetnewton.com or other archives)\nTranslator 1.1 (available for free at hometown.aol.com/NewtsPrism)\nAt least twice the size of the converted object in free space on your default store.\n   This may be as much as 500k or more if converting a Tibet photo.\n   A 470k file has been successfully created and downloaded to the desktop.\n   A 2 MB song has been successfully transfered to the Newton and is playing beutifully.\n\nExtras:\nNewtWorks Drawing (free)\nViewFrame (free)\nTibet\n\nBinHexer works along side existing applications by providing a transport that is accessible to any transport-aware application.  In particular, BinHexer works directly with the Notepad, the Extras Drawer, and Newton Works.  BinHexer requires Newton Works (available for free) to be the \"middle man\" for BinHex'd documents.  When an object is BinHex'd, a new file is created in the \"Unfiled Documents\" folder.  BinHexer can decode a BinHex'd document with the tool \"HexToBin\" that is in the Tools menu in NewtWorks paper or by the BinHex transport if the filename ends with \".hqx\".\n\nBinHexer works with NewtWorks Drawings to create a PICT file on the desktop.  Create your drawing, as complex as you want.  Tap the Action Button and pick BinHex.  You'll get a WYSIWYG picture on the desktop.\n\nBinHexer works with the builtin Notepad application to BinHex text and sounds.  Create the note or sound and then pick BinHex from the Action Button.\n\nBinHexer will also BinHex loaded packages through the Extras Drawer.  Just select the package(s) and pick BinHex from the Action Button.\n\nBinHexer works alongside Tibet to BinHex pictures that are loaded.  Just select the picture and pick BinHex Photo from the Action Button.\n\nBinHexer works with ViewFrame to allow browsing the system to create stream files and PICT and sound files.  Simply browse around until the object you want shows up, then pick from the Action Button the appropriate encoder: BinHex Stream File, BinHex Picture File, BinHex Sound File.\n\nOnce the new .hqx document is created, then you can transfer it to the desktop with Newton Connection Utilities (NCU).  Windows users must transfer it as a Rich Text Format (RTF) document which must subsequently convert it to text with a program like Microsoft Word.  Once on the desktop as text, then any BinHex utility can decode it. The resulting desktop file depends on the object encoded.\n\nObject encoded\t      \t\tFile Type\tExtension\t\tDesktop program\nNewtWorks Drawing   \t\tPICT\t     \t.pict\t\t\t       QuickTime\nNotepad Sound GSM\t    GSM \t     \t.au.gsm\t\t\t  convert with \"MacGSM\"\nNotepad Sound IMA\t\t    AIFC\t\t      .aif\t\t        \tQuickTime\nobject stream\t\t          \tSTR!\t      \t.stream\t\t  \tNewton Toolkit\nraw sound\t\t\t               \tAIFC\t\t      .aif\t\t         \tQuickTime\nmu-Law sound\t\t\t         ULAW\t     \t.au\t\t         \tQuickTime\nTibet picture\t\t\t           JPEG\t\t      .jpg\t         \t\tQuickTime\npict resource\t\t\t          rsrc\t       \t.rsrc\t\t       \tResEdit (on Mac)\npackage\t\t\t       \t\t         pkg \t       \t.pkg\t\t        \tNCU\ntext         \t\t\t\t\t            TEXT\t       \t.txt\t\t\t        any text reader\n\nExample for getting your sound off the Newton.\n1) Create a new sound page in the Notepad application.\n2) Record the lecture or voice or whatever.\n3) Tap the Action Button and pick BinHex\n4) Choose BinHex now.\n5) Progress will be displayed as the file is encoded.\n6) Once finished, a new entry occurs in Newton Works Unfiled folder\n7) Connect to the desktop with NCU\n8) download the .hqx file from Newton Works.\n9) if using Windows then download as RTF; if using Macintosh then download as TEXT\n10) if using Windows then convert RTF document to TEXT\n11) decode .hqx file with StuffIt Expander (or another).\n\nExample for getting your picture onto the Newton.\n1) Create a pretty picture and save it as a PICT file.\n2) BinHex the PICT file with a tool like \"BinHex 4.0\" on Mac\n3) Transfer the .hqx file to Newton Works with NCU\n4) Open .hqx file in Newton Works unfiled folder.\n5) Select the Tool \"HexToBin\".\n6) the original picture is now a new NewtWorks Draw paper.\n\nLimitations:\nBinHexer does not currently handle stuffed or zipped files.  This means that .sit.hqx cannot be converted. If you know of a program on the desktop that only BinHex's files without compressing first then you can transfer sounds and pictures and streams to the Newton.  Otherwise, you can send the .hqx files to another Newton or the desktop.\n\n\nBinHexer is released as a fully working demo and will expire after two weeks from installing.  The password can be purchased for US$20 from Prism Research.  See the Web site http://hometown.aol.com/NewtsPrism for details of ordering products.\n\n\nJonathan Kipling Knight\nOwner/Programmer\nPrism Research\nNewtsPrism@aol.com\n\n6940 N. Academy Blvd. PMB#332\nColorado Springs, CO 80918\n\nFix history:\nVersion 1.1 Sept 5, 2000\n Fix operating system limitation of handling strings.  Can now handle any sized .hqx file (2MB has been successful).\n\tSpeed increase for BinHex conversions.\n\tBetter error handling.\n\tBetter transport capabilities.\nVersion 1.0\t16 July 2000\n\tInitial release",
+   "chars": 5727
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/BinHexer.txt",
+   "kind": "text",
+   "text": "BinHexer Documentation\n\n\t\tVersion 1.1\n\t\tReleased 5 September 2000\n\n\nWelcome to BinHex for the Newton 2.x.  This is the first application for the Newton platform to provide BinHex services.  BinHexer goes far beyond converting to and from BinHex files.  It provides a means of getting nearly any binary safely off the Newton and onto any desktop platform.  Once the BinHex'd file is on the desktop, any standard BinHex program can decode them including the free utility StuffIt Expander from Aladdin Systems (http://www.aladdinsys.com).\n\nRequirements:\nNewton 2.x device (MessagePad 2x00 recommended for speed)\nNewton Works (available for free at www.planetnewton.com or other archives)\nTranslator 1.1 (available for free at hometown.aol.com/NewtsPrism)\nAt least twice the size of the converted object in free space on your default store.\n   This may be as much as 500k or more if converting a Tibet photo.\n   A 470k file has been successfully created and downloaded to the desktop.\n   A 2 MB song has been successfully transfered to the Newton and is playing beutifully.\n\nExtras:\nNewtWorks Drawing (free)\nViewFrame (free)\nTibet\n\nBinHexer works along side existing applications by providing a transport that is accessible to any transport-aware application.  In particular, BinHexer works directly with the Notepad, the Extras Drawer, and Newton Works.  BinHexer requires Newton Works (available for free) to be the \"middle man\" for BinHex'd documents.  When an object is BinHex'd, a new file is created in the \"Unfiled Documents\" folder.  BinHexer can decode a BinHex'd document with the tool \"HexToBin\" that is in the Tools menu in NewtWorks paper or by the BinHex transport if the filename ends with \".hqx\".\n\nBinHexer works with NewtWorks Drawings to create a PICT file on the desktop.  Create your drawing, as complex as you want.  Tap the Action Button and pick BinHex.  You'll get a WYSIWYG picture on the desktop.\n\nBinHexer works with the builtin Notepad application to BinHex text and sounds.  Create the note or sound and then pick BinHex from the Action Button.\n\nBinHexer will also BinHex loaded packages through the Extras Drawer.  Just select the package(s) and pick BinHex from the Action Button.\n\nBinHexer works alongside Tibet to BinHex pictures that are loaded.  Just select the picture and pick BinHex Photo from the Action Button.\n\nBinHexer works with ViewFrame to allow browsing the system to create stream files and PICT and sound files.  Simply browse around until the object you want shows up, then pick from the Action Button the appropriate encoder: BinHex Stream File, BinHex Picture File, BinHex Sound File.\n\nOnce the new .hqx document is created, then you can transfer it to the desktop with Newton Connection Utilities (NCU).  Windows users must transfer it as a Rich Text Format (RTF) document which must subsequently convert it to text with a program like Microsoft Word.  Once on the desktop as text, then any BinHex utility can decode it. The resulting desktop file depends on the object encoded.\n\nObject encoded\t      \t\tFile Type\tExtension\t\tDesktop program\nNewtWorks Drawing   \t\tPICT\t     \t.pict\t\t\t       QuickTime\nNotepad Sound GSM\t    GSM \t     \t.au.gsm\t\t\t  convert with \"MacGSM\"\nNotepad Sound IMA\t\t    AIFC\t\t      .aif\t\t        \tQuickTime\nobject stream\t\t          \tSTR!\t      \t.stream\t\t  \tNewton Toolkit\nraw sound\t\t\t               \tAIFC\t\t      .aif\t\t         \tQuickTime\nmu-Law sound\t\t\t         ULAW\t     \t.au\t\t         \tQuickTime\nTibet picture\t\t\t           JPEG\t\t      .jpg\t         \t\tQuickTime\npict resource\t\t\t          rsrc\t       \t.rsrc\t\t       \tResEdit (on Mac)\npackage\t\t\t       \t\t         pkg \t       \t.pkg\t\t        \tNCU\ntext         \t\t\t\t\t            TEXT\t       \t.txt\t\t\t        any text reader\n\nExample for getting your sound off the Newton.\n1) Create a new sound page in the Notepad application.\n2) Record the lecture or voice or whatever.\n3) Tap the Action Button and pick BinHex\n4) Choose BinHex now.\n5) Progress will be displayed as the file is encoded.\n6) Once finished, a new entry occurs in Newton Works Unfiled folder\n7) Connect to the desktop with NCU\n8) download the .hqx file from Newton Works.\n9) if using Windows then download as RTF; if using Macintosh then download as TEXT\n10) if using Windows then convert RTF document to TEXT\n11) decode .hqx file with StuffIt Expander (or another).\n\nExample for getting your picture onto the Newton.\n1) Create a pretty picture and save it as a PICT file.\n2) BinHex the PICT file with a tool like \"BinHex 4.0\" on Mac\n3) Transfer the .hqx file to Newton Works with NCU\n4) Open .hqx file in Newton Works unfiled folder.\n5) Select the Tool \"HexToBin\".\n6) the original picture is now a new NewtWorks Draw paper.\n\nLimitations:\nBinHexer does not currently handle stuffed or zipped files.  This means that .sit.hqx cannot be converted. If you know of a program on the desktop that only BinHex's files without compressing first then you can transfer sounds and pictures and streams to the Newton.  Otherwise, you can send the .hqx files to another Newton or the desktop.\n\n\nBinHexer is released as a fully working demo and will expire after two weeks from installing.  The password can be purchased for US$20 from Prism Research.  See the Web site http://hometown.aol.com/NewtsPrism for details of ordering products.\n\n\nJonathan Kipling Knight\nOwner/Programmer\nPrism Research\nNewtsPrism@aol.com\n\n6940 N. Academy Blvd. PMB#332\nColorado Springs, CO 80918\n\nFix history:\nVersion 1.1 Sept 5, 2000\n Fix operating system limitation of handling strings.  Can now handle any sized .hqx file (2MB has been successful).\n\tSpeed increase for BinHex conversions.\n\tBetter error handling.\n\tBetter transport capabilities.\nVersion 1.0\t16 July 2000\n\tInitial release",
+   "chars": 5727
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/pix.txt",
+   "kind": "text",
+   "text": "7/31/2000\n\nThese pictures and icons are the exact pictures as stored on the Newton 2.1 ROM of a MessagePad 2100.  They were extracted by the tool BinHexer with Translator from Prism Research.  The URL for those programs and these pictures is at http://hometown.aol.com/NewtsPrism.",
+   "chars": 280
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Sounds/snd.txt",
+   "kind": "text",
+   "text": "7/31/2000\n\nThese sounds are the exact sounds as stored on the Newton 2.1 ROM of a MessagePad 2100.  They were extracted by the tool BinHexer with Translator from Prism Research.  The URL for those programs and these pictures is at http://hometown.aol.com/NewtsPrism.",
+   "chars": 266
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Translator/Transtator.txt",
+   "kind": "text",
+   "text": "Documentation for Translator.pkg\nVersion 1.1\nDate: 9/5/00\nAuthor: Jonathan Kipling Knight, Prism Research\n\n\nThis Newton package designed for Newton 2.x devices, extends the global\nfunction Translator(obj,xltr,store,progressFn).  This function is used\nfor the most part for transporting NewtonScript objects between Newtons.\nThe original function provided by the Newton 2.x Operating System has\ntwo translators: xltr := 'flattener; and xltr := 'unflattener.  Use of\nthese will convert a frame object to and from a Newton Streamed Object\nFormat (NSOF) binary.  The new ability provides the translation of any\nNewtonScript object, not just frames.  In addition, it makes a more\ncompact binary when sub-objects are duplicates.\n\nTranslator() now has even more translators than NSOF conversion.\nThe new translators are:\n\nClassOf(obj)\txltr\t\tdescription\n'bits\t\t'picture\tNewton Bitmap to Newton Picture\n'mask\t\t'picture\tNewton Bitmap mask to Newton Picture\n'bits\t\t'PICT\tNewton Bitmap to PICT file\n'mask\t\t'PICT\tNewton Bitmap mask to PICT file\n'bits\t\t'picture\tNewton Bitmap to Mac icon resource\n'mask\t\t'picture\tNewton Bitmap mask to icon resource\n'picture\t\t'bitmap\tNewton Picture to Newton Bitmap\n'picture\t\t'mask\tNewton Picture to Newton Bitmap mask\n'picture\t\t'PICT\tNewton Picture to PICT file\n'PICT\t\t'picture\tPICT file to Newton Picture\n'string\t\t'ASCII\tUnicode string to ASCII string\n'ASCII\t\t'string\tASCII string to Unicode string\nsound\t\t'AIFF\tNewton sound to AIFF file\nsound\t\t'AIFC\tNewton sound to AIFF-C file\nsound\t\t'GSM\t\tNewton sound (gsm) to .AU.GSM file\nsound\t\t'AU\t\tNewton sound (u-law) to AU file\nsound\t\t'WAV\t\tNewton sound (uncomp) to WAVE file\n'AIFF\t\t'sound\tAIFF file to Newton sound\n'AIFC\t\t'sound\tAIFF-C file to Newton sound\n'GSM\t\t\t'sound\t.AU.GSM file to Newton sound\n'AU\t\t\t'sound\tAU file to Newton sound\n'WAV\t\t\t'sound\tWAVE file to Newton sound\n\nThis extension is made available to anybody for programming purposes.\nIt will not interfere with existing use of the global function \"Translator\".\nThere is a way to add more translators that can be accessed with a call to\nTranslator().  The new functions RegTranslator(class,xltr,fn) and\nUnRegTranslator(class,xltr) were added to insert new translators into the\nsystem.  The variable class is the class symbol of the object to be\ntranslated as returned by ClassOf(obj).  The variable xltr is the symbol\nthat uniquely identifies the translator.  The variable fn is the function\ntaking the same arguments as the original Translator global function.  For\nexample, a program would register the translator with a call\n\n\tmyTranslator := func( object, store, progressFunction )\n\tbegin\n\t\t// do my work on object here\n\tend;\n\tRegTranslator( myClassSymbol, myTransSymbol, myTranslator );\n\nThen to unregister the translator call\n\n\tUnRegTranslator( myClassSymbol, myTransSymbol )\n\nA user of the translator would call\n\n\tSetClass(myObject, myClassSymbol);\n\tmyStore := GetDefaultStore(); // or whereever (could be nil)\n\tmyProgressFn := func( bytesSoFar, bytesMax )\n\tbegin\n\t\t// Display progress\n\tend;\n\tTranslator( myObject, myTransSymbol, myStore, myProgressFn )\n\nFor questions regarding the use or programming new translators please don't\nhesitate to contact Kip Knight at Prism Research.\nhttp://hometown.aol.com/NewtsPrism\nNewtsPrism@aol.com\n\n\nFix history:\nVersion 1.1 5 September 2000\n\tFixed sampling rate error in converting AU mu-Law sounds.\n\tAdded more capabilities for larger files.\nVersion 1.0\t19 July 2000\n\tInitial release",
+   "chars": 3457
+  }
+ ],
+ "images": [
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@233[9].IconPro.hilited.pict",
+   "src": "media/574e99603b35/_233_9_.IconPro.hilited.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@834.pict",
+   "src": "media/5fd3d5936f96/_834.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@320.pict",
+   "src": "media/99a8e9d9023e/_320.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@770.pict",
+   "src": "media/37663259298a/_770.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@727.pict",
+   "src": "media/dcfff381a5e0/_727.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@55.pict",
+   "src": "media/3b97833e15fb/_55.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@731.pict",
+   "src": "media/6451f05f5cc3/_731.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@766.pict",
+   "src": "media/cf74ab9c7103/_766.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@336.pict",
+   "src": "media/c2b815cf99a6/_336.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@14.pict",
+   "src": "media/2ef516d925fc/_14.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@233[1].IconPro.hilited.pict",
+   "src": "media/c2199477cff2/_233_1_.IconPro.hilited.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@711.pict",
+   "src": "media/afc35c209969/_711.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@603.pict",
+   "src": "media/b46792a44fc2/_603.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@746.pict",
+   "src": "media/029156b1a3de/_746.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@750.pict",
+   "src": "media/c3a900d1fe6a/_750.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@707.pict",
+   "src": "media/d3675b561da8/_707.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/s.drawPaper.icon.pict",
+   "src": "media/14b5a9aa55da/s.drawPaper.icon.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/s.checkList.icon.pict",
+   "src": "media/428e3dc9f570/s.checkList.icon.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@802.pict",
+   "src": "media/2e67118ee90f/_802.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/aper._proto.icon.pict",
+   "src": "media/428e3dc9f570/aper._proto.icon.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@697.pict",
+   "src": "media/51ea8ff219fd/_697.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@291.pict",
+   "src": "media/3069f4e14842/_291.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@696.pict",
+   "src": "media/c81f75dc8d4c/_696.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@803.pict",
+   "src": "media/14aa57237f9d/_803.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@74.pict",
+   "src": "media/0dbcbf5d40ef/_74.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@751.pict",
+   "src": "media/a40f57fae2a1/_751.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/ndPaper-NSG.icon.pict",
+   "src": "media/428e3dc9f570/ndPaper-NSG.icon.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@747.pict",
+   "src": "media/79cc169f5998/_747.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@339icon.pict",
+   "src": "media/47d0219d01f6/_339icon.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/wImages[0][1][1].pict",
+   "src": "media/522505fd0739/wImages_0_1_1_.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@340.pict",
+   "src": "media/6a9991fdf158/_340.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@710.pict",
+   "src": "media/7c31b64466a1/_710.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@593.pict",
+   "src": "media/b3b07d180e60/_593.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@15.pict",
+   "src": "media/2ef516d925fc/_15.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@337.pict",
+   "src": "media/c2b815cf99a6/_337.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@205icon.pict",
+   "src": "media/299bb1b5a5f4/_205icon.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@204icon.pict",
+   "src": "media/299bb1b5a5f4/_204icon.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@622.pict",
+   "src": "media/8ff947f1ae1b/_622.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@730.pict",
+   "src": "media/6451f05f5cc3/_730.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@54.pict",
+   "src": "media/3b97833e15fb/_54.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@726.pict",
+   "src": "media/dcfff381a5e0/_726.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@122icon.pict",
+   "src": "media/d432a9d7847e/_122icon.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@321.pict",
+   "src": "media/fe8a56a00f01/_321.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@771.pict",
+   "src": "media/53336f80bd59/_771.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/-NIE._proto.icon.pict",
+   "src": "media/6451f05f5cc3/-NIE._proto.icon.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@233[3].IconPro.hilited.pict",
+   "src": "media/3e7fc6312839/_233_3_.IconPro.hilited.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@233[0].IconPro.unhilited.pict",
+   "src": "media/a8bf8de7c90c/_233_0_.IconPro.unhilited.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@594.pict",
+   "src": "media/c28e4677eab6/_594.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@717.pict",
+   "src": "media/428e3dc9f570/_717.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@233[5].IconPro.hilited.pict",
+   "src": "media/4922d40e7095/_233_5_.IconPro.hilited.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@740.pict",
+   "src": "media/5163b6db26fa/_740.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@756.pict",
+   "src": "media/6451f05f5cc3/_756.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@701.pict",
+   "src": "media/a418b5e6b9bb/_701.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@351.pict",
+   "src": "media/4e19957fda70/_351.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@687.pict",
+   "src": "media/e55abc2f9fd8/_687.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@691.pict",
+   "src": "media/4272628315fe/_691.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@598.pict",
+   "src": "media/86617e9e1f9c/_598.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@124icon.pict",
+   "src": "media/d66567d76508/_124icon.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@561.pict",
+   "src": "media/3e80932cf32e/_561.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@326.pict",
+   "src": "media/f5c623ef655a/_326.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@776.pict",
+   "src": "media/71c89254bbca/_776.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@799.pict",
+   "src": "media/86617e9e1f9c/_799.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@721.pict",
+   "src": "media/5da382c9aa73/_721.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@53.pict",
+   "src": "media/3b97833e15fb/_53.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@737.pict",
+   "src": "media/213b990c9b6d/_737.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@760.pict",
+   "src": "media/3e80932cf32e/_760.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@13.pict",
+   "src": "media/0dbcbf5d40ef/_13.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@761.pict",
+   "src": "media/96921d4796cb/_761.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@331.pict",
+   "src": "media/404598e04e4b/_331.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@736.pict",
+   "src": "media/ab314c9c7d05/_736.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@720.pict",
+   "src": "media/b22d0b938700/_720.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@777.pict",
+   "src": "media/1f889974c1ca/_777.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@798.pict",
+   "src": "media/61278f7fa774/_798.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@560.pict",
+   "src": "media/729ccb7ab3ab/_560.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@233[7].IconPro.hilited.pict",
+   "src": "media/aad4219607b7/_233_7_.IconPro.hilited.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@599.pict",
+   "src": "media/c726b1544a8f/_599.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@297.pict",
+   "src": "media/8cd539d90a02/_297.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@690.pict",
+   "src": "media/f4991df41c01/_690.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@686.pict",
+   "src": "media/9b3748e8d6b2/_686.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@700.pict",
+   "src": "media/a418b5e6b9bb/_700.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@350.pict",
+   "src": "media/70ec84c5403a/_350.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@757.pict",
+   "src": "media/6451f05f5cc3/_757.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/wImages[0][1][0].pict",
+   "src": "media/6e242f68438e/wImages_0_1_0_.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/wImages[0][0][0].pict",
+   "src": "media/99ff5dcf3a47/wImages_0_0_0_.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@604.pict",
+   "src": "media/339bbec42077/_604.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@741.pict",
+   "src": "media/ab314c9c7d05/_741.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@311.pict",
+   "src": "media/029156b1a3de/_311.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@28icon.pict",
+   "src": "media/bcfd2836c606/_28icon.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@716.pict",
+   "src": "media/5f8449369317/_716.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@595.pict",
+   "src": "media/2e67118ee90f/_595.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@739.pict",
+   "src": "media/1df640c2ff04/_739.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@693.pict",
+   "src": "media/029156b1a3de/_693.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@169icon.pict",
+   "src": "media/299bb1b5a5f4/_169icon.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@233[1].IconPro.unhilited.pict",
+   "src": "media/c2199477cff2/_233_1_.IconPro.unhilited.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@685.pict",
+   "src": "media/58eb250f2c38/_685.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@233[0].IconPro.hilited.pict",
+   "src": "media/a8bf8de7c90c/_233_0_.IconPro.hilited.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@797.pict",
+   "src": "media/5f55b8e0f77b/_797.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@778.pict",
+   "src": "media/8335804b43ab/_778.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@703.pict",
+   "src": "media/a418b5e6b9bb/_703.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@754.pict",
+   "src": "media/cbd7a23759f1/_754.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@742.pict",
+   "src": "media/213b990c9b6d/_742.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@312.pict",
+   "src": "media/5da382c9aa73/_312.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@257.pict",
+   "src": "media/8cd539d90a02/_257.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@715.pict",
+   "src": "media/ce41bb6c9963/_715.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@378icon.pict",
+   "src": "media/51a303df9692/_378icon.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@596.pict",
+   "src": "media/5f55b8e0f77b/_596.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@762.pict",
+   "src": "media/9eeb2d1da183/_762.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@332.pict",
+   "src": "media/c58b0df26ade/_332.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@618icon.pict",
+   "src": "media/299bb1b5a5f4/_618icon.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@233[8].IconPro.hilited.pict",
+   "src": "media/cb91340c679a/_233_8_.IconPro.hilited.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@735.pict",
+   "src": "media/ec7d56fbdd5c/_735.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@723.pict",
+   "src": "media/4f7f5852031c/_723.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@689.pict",
+   "src": "media/f4991df41c01/_689.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@324.pict",
+   "src": "media/2bbd314e98bf/_324.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/tions-Apple.icon.pict",
+   "src": "media/428e3dc9f570/tions-Apple.icon.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@774.pict",
+   "src": "media/ce41bb6c9963/_774.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@758.pict",
+   "src": "media/883f77a7ef22/_758.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/wImages[0][2][1].pict",
+   "src": "media/df5a88d28396/wImages_0_2_1_.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@349.pict",
+   "src": "media/1f45962af4a7/_349.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@718.pict",
+   "src": "media/428e3dc9f570/_718.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/wImages[2][0][2].pict",
+   "src": "media/c6d3f18d97da/wImages_2_0_2_.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@759.pict",
+   "src": "media/6d2555ea2489/_759.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@210icon.pict",
+   "src": "media/94587fbca64b/_210icon.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@562.pict",
+   "src": "media/3e80932cf32e/_562.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@325.pict",
+   "src": "media/f5c623ef655a/_325.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@722.pict",
+   "src": "media/c33cce49efb0/_722.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@688.pict",
+   "src": "media/4e8826fe6d47/_688.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@233[2].IconPro.hilited.pict",
+   "src": "media/b3045ca08d5c/_233_2_.IconPro.hilited.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@734.pict",
+   "src": "media/9ea8d95f9c66/_734.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/efs.company.icon.pict",
+   "src": "media/d432a9d7847e/efs.company.icon.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@763.pict",
+   "src": "media/dcfff381a5e0/_763.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/taDefs.list.icon.pict",
+   "src": "media/428e3dc9f570/taDefs.list.icon.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@597.pict",
+   "src": "media/61278f7fa774/_597.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@344.pict",
+   "src": "media/b29884253ad1/_344.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@714.pict",
+   "src": "media/bdd0817594d5/_714.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@651.pict",
+   "src": "media/8a47d83201b2/_651.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@743.pict",
+   "src": "media/c33cce49efb0/_743.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@755.pict",
+   "src": "media/900017c633fc/_755.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@702.pict",
+   "src": "media/c734784bbfb3/_702.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@515.pict",
+   "src": "media/6451f05f5cc3/_515.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@779.pict",
+   "src": "media/8c904d0ba2c1/_779.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/fs.worksite.icon.pict",
+   "src": "media/d432a9d7847e/fs.worksite.icon.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/wImages[2][0][0].pict",
+   "src": "media/c6d3f18d97da/wImages_2_0_0_.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@738.pict",
+   "src": "media/4191215dbcc2/_738.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@334.pict",
+   "src": "media/299bb1b5a5f4/_334.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@699.pict",
+   "src": "media/c734784bbfb3/_699.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@725.pict",
+   "src": "media/d28e48d18c59/_725.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@322.pict",
+   "src": "media/cc26d8dba6ea/_322.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@772.pict",
+   "src": "media/89d4d54e9b46/_772.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@709.pict",
+   "src": "media/c28e4677eab6/_709.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/wImages[0][2][0].pict",
+   "src": "media/8d8ede094b94/wImages_0_2_0_.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/akeshape(%),nil).pict",
+   "src": "media/b0e6b09fbab7/akeshape_nil_.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@748.pict",
+   "src": "media/393a79212f1b/_748.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@338.pict",
+   "src": "media/24caf282161e/_338.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@292.pict",
+   "src": "media/c7514ae5f11b/_292.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@768.pict",
+   "src": "media/6451f05f5cc3/_768.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@695.pict",
+   "src": "media/a418b5e6b9bb/_695.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@800.pict",
+   "src": "media/d2c9cde4bc28/_800.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@396.pict",
+   "src": "media/73a312ca28b0/_396.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@729.pict",
+   "src": "media/4ea1b7408db8/_729.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@233[4].IconPro.hilited.pict",
+   "src": "media/084a2b8941c6/_233_4_.IconPro.hilited.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/wImages[0][2][2].pict",
+   "src": "media/c6d3f18d97da/wImages_0_2_2_.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/aDefs.audio.icon.pict",
+   "src": "media/14b5a9aa55da/aDefs.audio.icon.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@752.pict",
+   "src": "media/e2183762af04/_752.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@744.pict",
+   "src": "media/1df640c2ff04/_744.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@601.pict",
+   "src": "media/3956a3ef52c4/_601.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@343.pict",
+   "src": "media/4d860ce790da/_343.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@713.pict",
+   "src": "media/883f77a7ef22/_713.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@591.pict",
+   "src": "media/ecff62b522cd/_591.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@342.pict",
+   "src": "media/4d860ce790da/_342.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@712.pict",
+   "src": "media/afc35c209969/_712.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@745.pict",
+   "src": "media/fee84a21d7da/_745.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@600.pict",
+   "src": "media/3956a3ef52c4/_600.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@753.pict",
+   "src": "media/e6c322dcb12c/_753.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/:makepict(%,nil).pict",
+   "src": "media/a69b502a1055/_makepict_nil_.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@704.pict",
+   "src": "media/8b1bdc0890d2/_704.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/aDefs.group.icon.pict",
+   "src": "media/d432a9d7847e/aDefs.group.icon.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/wImages[2][0][1].pict",
+   "src": "media/cec8a41e6ce0/wImages_2_0_1_.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@397.pict",
+   "src": "media/a40f57fae2a1/_397.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@728.pict",
+   "src": "media/4ea1b7408db8/_728.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@801.pict",
+   "src": "media/8609409e470c/_801.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@381.pict",
+   "src": "media/0fd4eb0be20a/_381.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@694.pict",
+   "src": "media/a418b5e6b9bb/_694.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@769.pict",
+   "src": "media/37663259298a/_769.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@233[2].IconPro.unhilited.pict",
+   "src": "media/b3045ca08d5c/_233_2_.IconPro.unhilited.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@749.pict",
+   "src": "media/c3a900d1fe6a/_749.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@478icon.pict",
+   "src": "media/d66567d76508/_478icon.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@708.pict",
+   "src": "media/3f02066f4595/_708.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@165icon.pict",
+   "src": "media/299bb1b5a5f4/_165icon.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@164icon.pict",
+   "src": "media/299bb1b5a5f4/_164icon.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@323.pict",
+   "src": "media/2bbd314e98bf/_323.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@773.pict",
+   "src": "media/ccd425f33229/_773.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@724.pict",
+   "src": "media/11166da203ec/_724.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@698.pict",
+   "src": "media/a418b5e6b9bb/_698.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@732.pict",
+   "src": "media/96921d4796cb/_732.png"
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@233[6].IconPro.hilited.pict",
+   "src": "media/3e7fc6312839/_233_6_.IconPro.hilited.png"
+  }
+ ],
+ "files": [
+  {
+   "file": "BinHexer.hqx",
+   "size": 51706,
+   "role": "archive",
+   "download": "added/applications/BinHexer1.1/BinHexer.hqx",
+   "added": true
+  },
+  {
+   "file": "Translator.hqx",
+   "size": 20595,
+   "role": "archive",
+   "download": "added/applications/BinHexer1.1/Translator.hqx",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip",
+   "size": 152777,
+   "role": "archive",
+   "download": "added/applications/BinHexer1.1/binhexer11.zip",
+   "added": true
+  },
+  {
+   "file": "BinHexer.hqx/BinHexer.pkg",
+   "size": 90532,
+   "role": "package",
+   "download": "unpacked/1d27b5e9b678/BinHexer.pkg",
+   "added": true
+  },
+  {
+   "file": "BinHexer.hqx/BinHexer.txt",
+   "size": 5734,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "Translator.hqx/Translator.sit.1",
+   "size": 15146,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/.DS_Store",
+   "size": 6148,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/BinHexer.pkg",
+   "size": 90532,
+   "role": "package",
+   "download": "unpacked/1d27b5e9b678/BinHexer.pkg",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/BinHexer.txt",
+   "size": 5734,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@233[9].IconPro.hilited.pict",
+   "size": 1090,
+   "role": "image",
+   "src": "media/574e99603b35/_233_9_.IconPro.hilited.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@834.pict",
+   "size": 636,
+   "role": "image",
+   "src": "media/5fd3d5936f96/_834.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@320.pict",
+   "size": 1944,
+   "role": "image",
+   "src": "media/99a8e9d9023e/_320.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@770.pict",
+   "size": 640,
+   "role": "image",
+   "src": "media/37663259298a/_770.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@727.pict",
+   "size": 636,
+   "role": "image",
+   "src": "media/dcfff381a5e0/_727.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@55.pict",
+   "size": 2294,
+   "role": "image",
+   "src": "media/3b97833e15fb/_55.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@731.pict",
+   "size": 652,
+   "role": "image",
+   "src": "media/6451f05f5cc3/_731.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@766.pict",
+   "size": 676,
+   "role": "image",
+   "src": "media/cf74ab9c7103/_766.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@336.pict",
+   "size": 708,
+   "role": "image",
+   "src": "media/c2b815cf99a6/_336.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@14.pict",
+   "size": 648,
+   "role": "image",
+   "src": "media/2ef516d925fc/_14.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@233[1].IconPro.hilited.pict",
+   "size": 1186,
+   "role": "image",
+   "src": "media/c2199477cff2/_233_1_.IconPro.hilited.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@711.pict",
+   "size": 636,
+   "role": "image",
+   "src": "media/afc35c209969/_711.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@603.pict",
+   "size": 652,
+   "role": "image",
+   "src": "media/b46792a44fc2/_603.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@746.pict",
+   "size": 628,
+   "role": "image",
+   "src": "media/029156b1a3de/_746.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@750.pict",
+   "size": 616,
+   "role": "image",
+   "src": "media/c3a900d1fe6a/_750.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@707.pict",
+   "size": 596,
+   "role": "image",
+   "src": "media/d3675b561da8/_707.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/s.drawPaper.icon.pict",
+   "size": 652,
+   "role": "image",
+   "src": "media/14b5a9aa55da/s.drawPaper.icon.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/s.checkList.icon.pict",
+   "size": 652,
+   "role": "image",
+   "src": "media/428e3dc9f570/s.checkList.icon.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@802.pict",
+   "size": 2150,
+   "role": "image",
+   "src": "media/2e67118ee90f/_802.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/aper._proto.icon.pict",
+   "size": 652,
+   "role": "image",
+   "src": "media/428e3dc9f570/aper._proto.icon.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@697.pict",
+   "size": 664,
+   "role": "image",
+   "src": "media/51ea8ff219fd/_697.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@291.pict",
+   "size": 652,
+   "role": "image",
+   "src": "media/3069f4e14842/_291.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@696.pict",
+   "size": 664,
+   "role": "image",
+   "src": "media/c81f75dc8d4c/_696.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@803.pict",
+   "size": 737,
+   "role": "image",
+   "src": "media/14aa57237f9d/_803.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@74.pict",
+   "size": 1854,
+   "role": "image",
+   "src": "media/0dbcbf5d40ef/_74.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@751.pict",
+   "size": 652,
+   "role": "image",
+   "src": "media/a40f57fae2a1/_751.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/ndPaper-NSG.icon.pict",
+   "size": 652,
+   "role": "image",
+   "src": "media/428e3dc9f570/ndPaper-NSG.icon.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@747.pict",
+   "size": 628,
+   "role": "image",
+   "src": "media/79cc169f5998/_747.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@339icon.pict",
+   "size": 1140,
+   "role": "image",
+   "src": "media/47d0219d01f6/_339icon.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/wImages[0][1][1].pict",
+   "size": 688,
+   "role": "image",
+   "src": "media/522505fd0739/wImages_0_1_1_.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@340.pict",
+   "size": 652,
+   "role": "image",
+   "src": "media/6a9991fdf158/_340.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@710.pict",
+   "size": 620,
+   "role": "image",
+   "src": "media/7c31b64466a1/_710.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@593.pict",
+   "size": 676,
+   "role": "image",
+   "src": "media/b3b07d180e60/_593.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@15.pict",
+   "size": 648,
+   "role": "image",
+   "src": "media/2ef516d925fc/_15.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@337.pict",
+   "size": 708,
+   "role": "image",
+   "src": "media/c2b815cf99a6/_337.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@205icon.pict",
+   "size": 644,
+   "role": "image",
+   "src": "media/299bb1b5a5f4/_205icon.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@204icon.pict",
+   "size": 644,
+   "role": "image",
+   "src": "media/299bb1b5a5f4/_204icon.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@622.pict",
+   "size": 1206,
+   "role": "image",
+   "src": "media/8ff947f1ae1b/_622.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@730.pict",
+   "size": 652,
+   "role": "image",
+   "src": "media/6451f05f5cc3/_730.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@54.pict",
+   "size": 2760,
+   "role": "image",
+   "src": "media/3b97833e15fb/_54.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@726.pict",
+   "size": 636,
+   "role": "image",
+   "src": "media/dcfff381a5e0/_726.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/-NIE._proto.icon.pict.1",
+   "size": 652,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@122icon.pict",
+   "size": 656,
+   "role": "image",
+   "src": "media/d432a9d7847e/_122icon.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@321.pict",
+   "size": 4732,
+   "role": "image",
+   "src": "media/fe8a56a00f01/_321.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@771.pict",
+   "size": 652,
+   "role": "image",
+   "src": "media/53336f80bd59/_771.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/-NIE._proto.icon.pict",
+   "size": 652,
+   "role": "image",
+   "src": "media/6451f05f5cc3/-NIE._proto.icon.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@233[3].IconPro.hilited.pict",
+   "size": 1256,
+   "role": "image",
+   "src": "media/3e7fc6312839/_233_3_.IconPro.hilited.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@233[0].IconPro.unhilited.pict",
+   "size": 1170,
+   "role": "image",
+   "src": "media/a8bf8de7c90c/_233_0_.IconPro.unhilited.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@594.pict",
+   "size": 612,
+   "role": "image",
+   "src": "media/c28e4677eab6/_594.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@717.pict",
+   "size": 652,
+   "role": "image",
+   "src": "media/428e3dc9f570/_717.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@233[5].IconPro.hilited.pict",
+   "size": 1074,
+   "role": "image",
+   "src": "media/4922d40e7095/_233_5_.IconPro.hilited.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@740.pict",
+   "size": 600,
+   "role": "image",
+   "src": "media/5163b6db26fa/_740.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@756.pict",
+   "size": 652,
+   "role": "image",
+   "src": "media/6451f05f5cc3/_756.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@701.pict",
+   "size": 672,
+   "role": "image",
+   "src": "media/a418b5e6b9bb/_701.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@351.pict",
+   "size": 680,
+   "role": "image",
+   "src": "media/4e19957fda70/_351.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@687.pict",
+   "size": 838,
+   "role": "image",
+   "src": "media/e55abc2f9fd8/_687.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@691.pict",
+   "size": 612,
+   "role": "image",
+   "src": "media/4272628315fe/_691.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@598.pict",
+   "size": 1199,
+   "role": "image",
+   "src": "media/86617e9e1f9c/_598.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@124icon.pict",
+   "size": 628,
+   "role": "image",
+   "src": "media/d66567d76508/_124icon.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@561.pict",
+   "size": 652,
+   "role": "image",
+   "src": "media/3e80932cf32e/_561.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@326.pict",
+   "size": 640,
+   "role": "image",
+   "src": "media/f5c623ef655a/_326.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@776.pict",
+   "size": 808,
+   "role": "image",
+   "src": "media/71c89254bbca/_776.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@799.pict",
+   "size": 1199,
+   "role": "image",
+   "src": "media/86617e9e1f9c/_799.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@721.pict",
+   "size": 636,
+   "role": "image",
+   "src": "media/5da382c9aa73/_721.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@53.pict",
+   "size": 2827,
+   "role": "image",
+   "src": "media/3b97833e15fb/_53.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@737.pict",
+   "size": 632,
+   "role": "image",
+   "src": "media/213b990c9b6d/_737.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@760.pict",
+   "size": 652,
+   "role": "image",
+   "src": "media/3e80932cf32e/_760.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/:makepict(%,nil).pict.5",
+   "size": 1242,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@13.pict",
+   "size": 2144,
+   "role": "image",
+   "src": "media/0dbcbf5d40ef/_13.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@761.pict",
+   "size": 648,
+   "role": "image",
+   "src": "media/96921d4796cb/_761.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@331.pict",
+   "size": 652,
+   "role": "image",
+   "src": "media/404598e04e4b/_331.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/:makepict(%,nil).pict.2",
+   "size": 700,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@736.pict",
+   "size": 660,
+   "role": "image",
+   "src": "media/ab314c9c7d05/_736.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/pix.txt",
+   "size": 281,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@720.pict",
+   "size": 632,
+   "role": "image",
+   "src": "media/b22d0b938700/_720.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@777.pict",
+   "size": 802,
+   "role": "image",
+   "src": "media/1f889974c1ca/_777.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@798.pict",
+   "size": 1037,
+   "role": "image",
+   "src": "media/61278f7fa774/_798.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@560.pict",
+   "size": 1131,
+   "role": "image",
+   "src": "media/729ccb7ab3ab/_560.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@233[7].IconPro.hilited.pict",
+   "size": 1182,
+   "role": "image",
+   "src": "media/aad4219607b7/_233_7_.IconPro.hilited.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@599.pict",
+   "size": 658,
+   "role": "image",
+   "src": "media/c726b1544a8f/_599.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@297.pict",
+   "size": 632,
+   "role": "image",
+   "src": "media/8cd539d90a02/_297.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@690.pict",
+   "size": 664,
+   "role": "image",
+   "src": "media/f4991df41c01/_690.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@686.pict",
+   "size": 704,
+   "role": "image",
+   "src": "media/9b3748e8d6b2/_686.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/:makepict(%,nil).pict.3",
+   "size": 684,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/:makepict(%,nil).pict.4",
+   "size": 720,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@700.pict",
+   "size": 672,
+   "role": "image",
+   "src": "media/a418b5e6b9bb/_700.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@350.pict",
+   "size": 816,
+   "role": "image",
+   "src": "media/70ec84c5403a/_350.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@757.pict",
+   "size": 652,
+   "role": "image",
+   "src": "media/6451f05f5cc3/_757.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/wImages[0][1][0].pict",
+   "size": 688,
+   "role": "image",
+   "src": "media/6e242f68438e/wImages_0_1_0_.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/wImages[0][0][0].pict",
+   "size": 750,
+   "role": "image",
+   "src": "media/99ff5dcf3a47/wImages_0_0_0_.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@604.pict",
+   "size": 840,
+   "role": "image",
+   "src": "media/339bbec42077/_604.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@741.pict",
+   "size": 660,
+   "role": "image",
+   "src": "media/ab314c9c7d05/_741.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@311.pict",
+   "size": 628,
+   "role": "image",
+   "src": "media/029156b1a3de/_311.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@28icon.pict",
+   "size": 712,
+   "role": "image",
+   "src": "media/bcfd2836c606/_28icon.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@716.pict",
+   "size": 636,
+   "role": "image",
+   "src": "media/5f8449369317/_716.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@595.pict",
+   "size": 2150,
+   "role": "image",
+   "src": "media/2e67118ee90f/_595.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@739.pict",
+   "size": 652,
+   "role": "image",
+   "src": "media/1df640c2ff04/_739.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@693.pict",
+   "size": 628,
+   "role": "image",
+   "src": "media/029156b1a3de/_693.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@169icon.pict",
+   "size": 644,
+   "role": "image",
+   "src": "media/299bb1b5a5f4/_169icon.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@233[1].IconPro.unhilited.pict",
+   "size": 1186,
+   "role": "image",
+   "src": "media/c2199477cff2/_233_1_.IconPro.unhilited.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@685.pict",
+   "size": 704,
+   "role": "image",
+   "src": "media/58eb250f2c38/_685.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@233[0].IconPro.hilited.pict",
+   "size": 1176,
+   "role": "image",
+   "src": "media/a8bf8de7c90c/_233_0_.IconPro.hilited.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@797.pict",
+   "size": 800,
+   "role": "image",
+   "src": "media/5f55b8e0f77b/_797.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@778.pict",
+   "size": 1019,
+   "role": "image",
+   "src": "media/8335804b43ab/_778.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@703.pict",
+   "size": 672,
+   "role": "image",
+   "src": "media/a418b5e6b9bb/_703.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@754.pict",
+   "size": 616,
+   "role": "image",
+   "src": "media/cbd7a23759f1/_754.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@742.pict",
+   "size": 632,
+   "role": "image",
+   "src": "media/213b990c9b6d/_742.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@312.pict",
+   "size": 636,
+   "role": "image",
+   "src": "media/5da382c9aa73/_312.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@257.pict",
+   "size": 632,
+   "role": "image",
+   "src": "media/8cd539d90a02/_257.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@715.pict",
+   "size": 628,
+   "role": "image",
+   "src": "media/ce41bb6c9963/_715.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@378icon.pict",
+   "size": 1989,
+   "role": "image",
+   "src": "media/51a303df9692/_378icon.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@596.pict",
+   "size": 800,
+   "role": "image",
+   "src": "media/5f55b8e0f77b/_596.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@762.pict",
+   "size": 644,
+   "role": "image",
+   "src": "media/9eeb2d1da183/_762.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@332.pict",
+   "size": 660,
+   "role": "image",
+   "src": "media/c58b0df26ade/_332.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@618icon.pict",
+   "size": 644,
+   "role": "image",
+   "src": "media/299bb1b5a5f4/_618icon.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@233[8].IconPro.hilited.pict",
+   "size": 1310,
+   "role": "image",
+   "src": "media/cb91340c679a/_233_8_.IconPro.hilited.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@735.pict",
+   "size": 632,
+   "role": "image",
+   "src": "media/ec7d56fbdd5c/_735.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@723.pict",
+   "size": 624,
+   "role": "image",
+   "src": "media/4f7f5852031c/_723.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@689.pict",
+   "size": 664,
+   "role": "image",
+   "src": "media/f4991df41c01/_689.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@324.pict",
+   "size": 640,
+   "role": "image",
+   "src": "media/2bbd314e98bf/_324.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/tions-Apple.icon.pict",
+   "size": 652,
+   "role": "image",
+   "src": "media/428e3dc9f570/tions-Apple.icon.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@774.pict",
+   "size": 628,
+   "role": "image",
+   "src": "media/ce41bb6c9963/_774.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@758.pict",
+   "size": 656,
+   "role": "image",
+   "src": "media/883f77a7ef22/_758.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/wImages[0][2][1].pict",
+   "size": 688,
+   "role": "image",
+   "src": "media/df5a88d28396/wImages_0_2_1_.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@349.pict",
+   "size": 808,
+   "role": "image",
+   "src": "media/1f45962af4a7/_349.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@718.pict",
+   "size": 652,
+   "role": "image",
+   "src": "media/428e3dc9f570/_718.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/wImages[2][0][2].pict",
+   "size": 688,
+   "role": "image",
+   "src": "media/c6d3f18d97da/wImages_2_0_2_.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@759.pict",
+   "size": 656,
+   "role": "image",
+   "src": "media/6d2555ea2489/_759.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@210icon.pict",
+   "size": 1148,
+   "role": "image",
+   "src": "media/94587fbca64b/_210icon.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@562.pict",
+   "size": 652,
+   "role": "image",
+   "src": "media/3e80932cf32e/_562.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@325.pict",
+   "size": 640,
+   "role": "image",
+   "src": "media/f5c623ef655a/_325.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/-NIE._proto.icon.pict.3",
+   "size": 652,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@722.pict",
+   "size": 628,
+   "role": "image",
+   "src": "media/c33cce49efb0/_722.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@688.pict",
+   "size": 840,
+   "role": "image",
+   "src": "media/4e8826fe6d47/_688.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@233[2].IconPro.hilited.pict",
+   "size": 1052,
+   "role": "image",
+   "src": "media/b3045ca08d5c/_233_2_.IconPro.hilited.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@734.pict",
+   "size": 632,
+   "role": "image",
+   "src": "media/9ea8d95f9c66/_734.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/efs.company.icon.pict",
+   "size": 656,
+   "role": "image",
+   "src": "media/d432a9d7847e/efs.company.icon.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@763.pict",
+   "size": 636,
+   "role": "image",
+   "src": "media/dcfff381a5e0/_763.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/taDefs.list.icon.pict",
+   "size": 652,
+   "role": "image",
+   "src": "media/428e3dc9f570/taDefs.list.icon.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@597.pict",
+   "size": 1037,
+   "role": "image",
+   "src": "media/61278f7fa774/_597.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@344.pict",
+   "size": 660,
+   "role": "image",
+   "src": "media/b29884253ad1/_344.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@714.pict",
+   "size": 628,
+   "role": "image",
+   "src": "media/bdd0817594d5/_714.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@651.pict",
+   "size": 1132,
+   "role": "image",
+   "src": "media/8a47d83201b2/_651.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@743.pict",
+   "size": 628,
+   "role": "image",
+   "src": "media/c33cce49efb0/_743.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@755.pict",
+   "size": 640,
+   "role": "image",
+   "src": "media/900017c633fc/_755.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@702.pict",
+   "size": 672,
+   "role": "image",
+   "src": "media/c734784bbfb3/_702.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@515.pict",
+   "size": 652,
+   "role": "image",
+   "src": "media/6451f05f5cc3/_515.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@779.pict",
+   "size": 855,
+   "role": "image",
+   "src": "media/8c904d0ba2c1/_779.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/fs.worksite.icon.pict",
+   "size": 656,
+   "role": "image",
+   "src": "media/d432a9d7847e/fs.worksite.icon.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/wImages[2][0][0].pict",
+   "size": 688,
+   "role": "image",
+   "src": "media/c6d3f18d97da/wImages_2_0_0_.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@738.pict",
+   "size": 620,
+   "role": "image",
+   "src": "media/4191215dbcc2/_738.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/-NIE._proto.icon.pict.2",
+   "size": 652,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@334.pict",
+   "size": 644,
+   "role": "image",
+   "src": "media/299bb1b5a5f4/_334.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/akeshape(%),nil).pict.1",
+   "size": 2114,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@699.pict",
+   "size": 672,
+   "role": "image",
+   "src": "media/c734784bbfb3/_699.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@725.pict",
+   "size": 700,
+   "role": "image",
+   "src": "media/d28e48d18c59/_725.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@322.pict",
+   "size": 628,
+   "role": "image",
+   "src": "media/cc26d8dba6ea/_322.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@772.pict",
+   "size": 636,
+   "role": "image",
+   "src": "media/89d4d54e9b46/_772.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@709.pict",
+   "size": 612,
+   "role": "image",
+   "src": "media/c28e4677eab6/_709.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/wImages[0][2][0].pict",
+   "size": 688,
+   "role": "image",
+   "src": "media/8d8ede094b94/wImages_0_2_0_.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/akeshape(%),nil).pict",
+   "size": 2112,
+   "role": "image",
+   "src": "media/b0e6b09fbab7/akeshape_nil_.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@748.pict",
+   "size": 624,
+   "role": "image",
+   "src": "media/393a79212f1b/_748.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@338.pict",
+   "size": 708,
+   "role": "image",
+   "src": "media/24caf282161e/_338.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@292.pict",
+   "size": 648,
+   "role": "image",
+   "src": "media/c7514ae5f11b/_292.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@768.pict",
+   "size": 652,
+   "role": "image",
+   "src": "media/6451f05f5cc3/_768.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@695.pict",
+   "size": 672,
+   "role": "image",
+   "src": "media/a418b5e6b9bb/_695.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@800.pict",
+   "size": 760,
+   "role": "image",
+   "src": "media/d2c9cde4bc28/_800.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@396.pict",
+   "size": 1149,
+   "role": "image",
+   "src": "media/73a312ca28b0/_396.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@729.pict",
+   "size": 640,
+   "role": "image",
+   "src": "media/4ea1b7408db8/_729.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@233[4].IconPro.hilited.pict",
+   "size": 1120,
+   "role": "image",
+   "src": "media/084a2b8941c6/_233_4_.IconPro.hilited.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/wImages[0][2][2].pict",
+   "size": 688,
+   "role": "image",
+   "src": "media/c6d3f18d97da/wImages_0_2_2_.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/aDefs.audio.icon.pict",
+   "size": 652,
+   "role": "image",
+   "src": "media/14b5a9aa55da/aDefs.audio.icon.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@752.pict",
+   "size": 616,
+   "role": "image",
+   "src": "media/e2183762af04/_752.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@744.pict",
+   "size": 652,
+   "role": "image",
+   "src": "media/1df640c2ff04/_744.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@601.pict",
+   "size": 636,
+   "role": "image",
+   "src": "media/3956a3ef52c4/_601.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@343.pict",
+   "size": 660,
+   "role": "image",
+   "src": "media/4d860ce790da/_343.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@713.pict",
+   "size": 656,
+   "role": "image",
+   "src": "media/883f77a7ef22/_713.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@591.pict",
+   "size": 632,
+   "role": "image",
+   "src": "media/ecff62b522cd/_591.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@342.pict",
+   "size": 660,
+   "role": "image",
+   "src": "media/4d860ce790da/_342.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@712.pict",
+   "size": 636,
+   "role": "image",
+   "src": "media/afc35c209969/_712.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@745.pict",
+   "size": 644,
+   "role": "image",
+   "src": "media/fee84a21d7da/_745.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@600.pict",
+   "size": 636,
+   "role": "image",
+   "src": "media/3956a3ef52c4/_600.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@753.pict",
+   "size": 648,
+   "role": "image",
+   "src": "media/e6c322dcb12c/_753.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/:makepict(%,nil).pict",
+   "size": 992,
+   "role": "image",
+   "src": "media/a69b502a1055/_makepict_nil_.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@704.pict",
+   "size": 664,
+   "role": "image",
+   "src": "media/8b1bdc0890d2/_704.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/:makepict(%,nil).pict.1",
+   "size": 700,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/aDefs.group.icon.pict",
+   "size": 656,
+   "role": "image",
+   "src": "media/d432a9d7847e/aDefs.group.icon.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/:makepict(%,nil).pict.6",
+   "size": 696,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/wImages[2][0][1].pict",
+   "size": 688,
+   "role": "image",
+   "src": "media/cec8a41e6ce0/wImages_2_0_1_.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@397.pict",
+   "size": 652,
+   "role": "image",
+   "src": "media/a40f57fae2a1/_397.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@728.pict",
+   "size": 640,
+   "role": "image",
+   "src": "media/4ea1b7408db8/_728.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@801.pict",
+   "size": 774,
+   "role": "image",
+   "src": "media/8609409e470c/_801.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@381.pict",
+   "size": 640,
+   "role": "image",
+   "src": "media/0fd4eb0be20a/_381.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@694.pict",
+   "size": 672,
+   "role": "image",
+   "src": "media/a418b5e6b9bb/_694.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@769.pict",
+   "size": 640,
+   "role": "image",
+   "src": "media/37663259298a/_769.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@233[2].IconPro.unhilited.pict",
+   "size": 1106,
+   "role": "image",
+   "src": "media/b3045ca08d5c/_233_2_.IconPro.unhilited.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@749.pict",
+   "size": 616,
+   "role": "image",
+   "src": "media/c3a900d1fe6a/_749.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@478icon.pict",
+   "size": 628,
+   "role": "image",
+   "src": "media/d66567d76508/_478icon.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@708.pict",
+   "size": 604,
+   "role": "image",
+   "src": "media/3f02066f4595/_708.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@165icon.pict",
+   "size": 644,
+   "role": "image",
+   "src": "media/299bb1b5a5f4/_165icon.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@164icon.pict",
+   "size": 644,
+   "role": "image",
+   "src": "media/299bb1b5a5f4/_164icon.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@323.pict",
+   "size": 640,
+   "role": "image",
+   "src": "media/2bbd314e98bf/_323.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@773.pict",
+   "size": 648,
+   "role": "image",
+   "src": "media/ccd425f33229/_773.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@724.pict",
+   "size": 644,
+   "role": "image",
+   "src": "media/11166da203ec/_724.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@698.pict",
+   "size": 672,
+   "role": "image",
+   "src": "media/a418b5e6b9bb/_698.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@732.pict",
+   "size": 648,
+   "role": "image",
+   "src": "media/96921d4796cb/_732.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Pictures/@233[6].IconPro.hilited.pict",
+   "size": 1256,
+   "role": "image",
+   "src": "media/3e7fc6312839/_233_6_.IconPro.hilited.png",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Translator/Transtator.txt",
+   "size": 3460,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Translator/Translator.pkg",
+   "size": 33552,
+   "role": "package",
+   "download": "unpacked/8fdc0a83a864/Translator.pkg",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Sounds/@85.aif",
+   "size": 1956,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Sounds/@372.aif",
+   "size": 2602,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Sounds/@313.aif",
+   "size": 2840,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Sounds/@299.aif",
+   "size": 766,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Sounds/@314.aif",
+   "size": 3214,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Sounds/@300.aif",
+   "size": 800,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Sounds/snd.txt",
+   "size": 267,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Sounds/@380.aif",
+   "size": 5662,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Sounds/@77.aif",
+   "size": 2908,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Sounds/@62.aif",
+   "size": 4778,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Sounds/@76.aif",
+   "size": 2976,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "binhexer11.zip/BinHexer 1.1/Sounds/@432.aif",
+   "size": 1072,
+   "role": "other",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

@@ -1,0 +1,36 @@
+{
+ "id": "games-morpion",
+ "docs": [
+  {
+   "file": "morpion.sit/Morpion",
+   "kind": "text",
+   "text": "Enclosure: MorpionFile.PKG\n\nMorpion is a simple solitaire game I used to play on paper when I was a kid.\nOver the years I have been programming it on various platforms I have been in\ncontact with. This is usually the first application I write to familiarize\nmyself with a new system or language.\n\nThe goal of Morpion is to draw as many line segments as possible. A segment can\nbe drawn by using five existing dots or by adding a fifth dot to four existing\ndots. In the latest case, the position of the missing dot doesn’t matter. It\ncan be at the beginning, at the end, or in the middle of the segment .\n\nTo add a new segment, simply draw a line between the first and the last dot\ncomposing the segment. The missing dot (if there is one) will be automatically\nadded. Segments can be horizontal, vertical, or diagonal.\n\nThe two arrow buttons allow you to go back and forth (like an unlimited undo).\n\nWith some practice you should be able to go above 100. I used to be able, after\nmany years of practice, to go around 200.\n\nThis application is a freeware and can be distributed freely but should not be\nsold.\n\nHave fun.\n\nHenri Lamiraux\n\nAppleLink: LAMIRAUX.H\nAuthor: LAMIRAUX.H",
+   "chars": 1175
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "morpion.sit",
+   "size": 12101,
+   "role": "archive",
+   "download": "added/games/Morpion/morpion.sit",
+   "added": true
+  },
+  {
+   "file": "morpion.sit/Morpion",
+   "size": 1185,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "morpion.sit/Morpion.pkg",
+   "size": 19964,
+   "role": "package",
+   "download": "unpacked/a4c2340df689/Morpion.pkg",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

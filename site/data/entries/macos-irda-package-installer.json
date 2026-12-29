@@ -1,0 +1,372 @@
+{
+ "id": "macos-irda-package-installer",
+ "docs": [
+  {
+   "file": "IrDAPack.sit/IrDA Package Installer 0.1.4/Readme.txt",
+   "kind": "text",
+   "text": "IrDA Package Installer 0.1.2\n(c) J. VERNET 04/2005\n\nThis app tries to send Newton Package to a Newton 2X00 MessagePad, using the IrDA protocol.\n\nIt works on my PowerBook Wallstreet under Mac OS 9.2.2 and may work on any Macintosh with an IrDA port (PowerBook G3, early iMacs).\n\nIt's based on Thomas Tempelmann's works, the Newton DIL Tester. As I never got DIL Tester working on my PowerBook,  I spent a sunday afternoon to write this (buggy, yes) app.\n\nFeel free to use it, it's a nothingware.\nSources are included, so feel free to add features, correct bugs and misfunction.\nBut, please, send me your changes !\n\nUsage:\n\nLaunch the App, choose Install from the File menu. Then open the Newton Extra Drawer, tap Dock, choose IrDA and Connect.\nOnce the connection is established, IrDA Package Installer will ask for a package file to install. Choose one, wait for installation.\n\nBugs:\n- Some...\n\nWhat's New in\n0.1.4\n- you can now install more than one package without exiting the app.\n0.1.3\n- correct the size of the package\n\n\nFeedback to: jeromevernet@hotmail.com",
+   "chars": 1063
+  },
+  {
+   "file": "IrDAPack.sit/IrDA Package Installer 0.1.4/IrDA Package Installer Sources/Docking Protocol/Newton Docking Protocol Read Me",
+   "kind": "text",
+   "text": "Newton Docking Protocol Read Me\nNewton Bowels Project\n\nOriginal URL:\nftp://ftp.kallisys.com/newton/Bowels/docking_protocol.sit.hqx\nftp://ftp.kallisys.com/newton/Bowels/docking_protocol.zip\n\nThe file \"Newton Docking Protocol.txt\" has been sent to me by Sascha\nBendinger. It describes the docking protocol as used by Apple's DILs.\nThis could be used to re-write the DILs in order to get a compatible,\nopen source version of these libraries. The advantage is that software\nwhich uses them may be ported to other platforms and that the docking\nprotocol does not require any specific software on the Newton.\n\nOf course, it remains untested.\n\nComments, remarks and so on can be sent to me\n(pguyot@kallisys.net)\n\nPaul Guyot\n\n[Newton Docking Protocol Read Me, 26/10/00]",
+   "chars": 761
+  },
+  {
+   "file": "IrDAPack.sit/IrDA Package Installer 0.1.4/IrDA Package Installer Sources/Docking Protocol/Newton Docking Protocol.txt",
+   "kind": "text",
+   "text": "",
+   "chars": 64707,
+   "textDownload": "unpacked/d3553c0f5062/Newton Docking Protocol.txt",
+   "textSize": 64709,
+   "preview": "Dante Connection Protocol ERS\n\nOverview\n\nThe Connection protocol is used to communicate between the desktop and the Newton.\n\n\nProtocol Description\n\nProtocol Overview\n\nNewton communicates with the desktop by exchanging newton event commands. The general command structure looks like this:\n\n'newt'\n'dock'\n'aaaa'\t\t// The specific command\nlength\t\t// the length of the following command\ndata\t\t// data, if any\n\nIn the commands below, all data is padded with nulls to 4 byte boundaries. The length associated with each command is the length (in bytes) of the data following the length field. All strings are"
+  },
+  {
+   "file": "IrDAPack.sit/IrDA Package Installer 0.1.4/Plugin Source/Supporting Code/DCon SDK 1.0/DCon SDK ReadMe",
+   "kind": "text",
+   "text": "DCon - “The Ultimate Debugging Console”\n©1998 Phasic Interware, © 1998 Cache Computing\nhttp://www.cache-computing.com/products/dcon\nmailto:dcon@cache-computing.com\n\n\nFunction - dopen\n\n     void dopen(const char *log);\n\nDescription\n\nThe dopen function redirects the output from the dprintf, vdprintf and dprintmem functions to the log file named the its c-style string argument.  A value of NULL may be specified to redirect output back to the console window.  Note, a non-obvious side affect of redirecting output to a log file is that it will no longer be displayed in the console window unless the 'Echo log files to console' preference is checked.\n\nExamples\n\nTo redirect all dprintf, vdprintf and dprintmem output to the file \"MyApp.log\":\n     dopen(\"MyApp.log\");\n\nTo redirect all dprintf, vdprintf and dprintmem output back to the console window:\n     dopen(NULL);\n\n\nFunction - dprintf, dfprintf, vdprintf, vdfprintf\n\n     void dprintf(const char *format, ...);\n     void dfprintf(const char *log, const char *format, ...);\n     void vdprintf(const char *format, va_list arg);\n     void vdfprintf(const char *log, const char *format, va_list arg);\n\nDescription\n\nThe dprintf family of functions produces output according to a c-style format string.  The format string specifies how subsequent arguments (or arguments accessed via the variable-length argument facilities of stdarg for vdprintf and vdfprintf) are converted into output.  The functions dprintf and vdprintf write output to the console window. The functions dfprintf and vdfprintf write output to the log file named by the first c-style string argument.\n\nExamples\n\nTo output a pascal string and print its length to the log file named \"debug.log\":\n     StringPtr pstr = \"\\pHello World!\";\n     dfprintf(\"debug.log\",\"%#s contains %d chars\\n\", pstr, pstr[0]);\n\nTo output a date and time in the form \"Sunday, July 3, 10:02\", where weekday and month are pointers to c-style strings and day, hour and min are integers:\n     dprintf(\"%s, %s %d, %.2d:%.2d\\n\", weekday, month, day, hour, min);\n\n\nFunction - dprintmem, dfprintmem\n\n     void dprintmem(const void *data,size_t len);\n     void dfprintmem(const char *log,const void *data,size_t len);\n\nDescription\n\nThe dprintmem family of function outputs a formatted hexadecimal and ASCII dump of a block of memory.\n\nExamples\n\nTo dump the first 16 bytes of the System Heap as raw data:\n     dprintmem((Ptr)0x2800,16);\n\n     Displaying 16 bytes from 00002800\n     00002800  00AF 9B60 009B B7E0  0069 6730 0012 79B0  '...`.....ig0..y.'\n\n\nMacro - DCON\n\n     #define DCON 0\n     #define DCON 1\n\nDescription\n\nThe DCON macro allows the C preprocessor to strip all DCon function calls out of compiled code.  The default behavior is to include DCon function calls, by adding a #define DCON 0 before inclusion of the DCon.h header file all DCon function calls will be converted into statements that produce no runtime code.  The default behavior of the DCON macro can be altered by change its value in the DCon.h header file.\n\nExamples\n\nTo disable DCon function calls in a single file:\n     #define DCON 0\n     #include \"DCon.h\"\n\n\nMacro - dAssert\n\n     dAssert(conditional_expression)\n\nDescription\n\nThe dAssert macro prints an error message to the console window if the conditional_expression is false  (i.e., compares equal to zero).  The dAssert macro uses the dprintf function to output and is subject to the redirection effects of the dopen function.  The dAssert macro only generates runtime code when the DCON macro is defined to be 1.\n\nExamples\n\nTo generate an error message when a pointer argument is unexpectedly NULL:\n     void Foo(const char *bar) {\n        dAssert(bar != NULL);",
+   "shared": true,
+   "chars": 3684
+  },
+  {
+   "file": "IrDAPack.sit/IrDA Package Installer 0.1.4/Plugin Source/Plugin Source.cpp",
+   "kind": "source",
+   "text": "/*\n * CTB (Communication Toolbox) plugin for RB 3.0 and later\n *\n * By Thomas Tempelmann, http://www.tempel.org/rb/\n */\n\n#if TARGET_OS_WIN32\n\t#include <MacTypes.h>\n\tstatic void inline DebugStr(unsigned char* p) {}\n\t#define log(x) OutputDebugString(x)\n#else\n\t#include <MacMemory.h>\n\t#include \"dcon.h\"\n\t#define log(x) dprintf(x)\n#endif\n\n// Std C\n#include <string.h>\n\n// Mac OS\n#if TARGET_API_MAC_OS8\n\t#include <CommResources.h>\n\t#include <CTBUtilities.h>\n\t#include <Connections.h>\n#else\n\ttypedef long ConnHandle;\n\ttypedef long CMBufferSizes[8];\n\ttypedef long CMStatFlags;\n\tenum {\n\t\tcmQuiet,\n\t\tcmDataIn,\n\t\tcmDataOut,\n\t};\n#endif\n\n// RB\n#include \"TT's Plugin Support.h\"\n#include \"rb_plugin.h\"\n\n\ntypedef long\tRBinteger;\ntypedef Boolean\tRBboolVar;\t// use this for Boolean variables stored in this plugin\ntypedef Boolean\tRBboolPar;\t// use this to receive Boolean parameters (both by value and by reference)\ntypedef long\tRBboolRet;\t// use this when returning a Boolean as a function result\n\n\n// -- CTB handling code --\n\nstatic Boolean ctb_inited = false;\n\nstatic long toTicks (long timeout)\n{\n\tif (timeout <= 0) return timeout;\n\treturn timeout * 60;\n}\n\nstatic OSErr ctb_Init ()\n{\n\t#if TARGET_API_MAC_OS8\n\t\tif (not ctb_inited) {\n\t\t\tOSErr err = InitCTBUtilities();\t// this must come first due to a Q&A from Apple\n\t\t\tif (!err) err = InitCRM();\n\t\t\tif (!err) err = InitCM();\n\t\t\tif (!err) ctb_inited = true;\n\t\t\treturn err;\n\t\t}\n\t#endif\n\treturn 0;\n}\n\nstatic OSErr ctb_selectTool (short *id, ConstStringPtr toolName)\n{\n\tOSErr err = -1;\n\t#if TARGET_API_MAC_OS8\n\t\t*id = -1;\t// -1 is invalid ProcID\n\t\terr = ctb_Init ();\n\t\tif (!err) {\n\t\t\t*id = CMGetProcID (toolName);\n\t\t\tif (*id == -1) err = -1;\n\t\t}\n\t#endif\n\treturn err;\n}\n\nstatic OSErr ctb_newConn (ConnHandle *connHdl, short id, long options = cmQuiet)\n{\n\t#if TARGET_API_MAC_OS8\n\t\tif (id != -1) {\n\t\t\tCMBufferSizes bufSizes = {0, 0};\n\t\t\t*connHdl = CMNew (id, cmData | cmNoMenus | options, bufSizes, 0, 0);\n\t\t\tif (!*connHdl) return -1;\n\t\t\treturn 0;\n\t\t}\n\t#endif\n\treturn -1;\n}\n\nstatic OSErr ctb_setConfigStr (ConnHandle connHdl, const char* configStr)\n{\n\t#if TARGET_API_MAC_OS8\n\t\tif (connHdl) {\n\t\t\tCMIdle (connHdl);\n\t\t\treturn CMSetConfig (connHdl, configStr);\n\t\t}\n\t#endif\n\treturn paramErr;\n}\n\nstatic void ctb_idle (ConnHandle connHdl)\n{\n\t#if TARGET_API_MAC_OS8\n\t\tif (connHdl) CMIdle (connHdl);\n\t#endif\n}\n\nstatic OSErr ctb_listen (ConnHandle connHdl)\n{\n\t#if TARGET_API_MAC_OS8\n\t\tif (connHdl) {\n\t\t\treturn CMListen (connHdl, true, nil, -1);\n\t\t}\n\t#endif\n\treturn paramErr;\n}\n\nstatic OSErr ctb_accept (ConnHandle connHdl, Boolean accepted)\n{\n\t#if TARGET_API_MAC_OS8\n\t\tif (connHdl) {\n\t\t\treturn CMAccept (connHdl, accepted);\n\t\t}\n\t#endif\n\treturn paramErr;\n}\n\nstatic void ctb_connClose (ConnHandle *connHdl)\n{\n\t#if TARGET_API_MAC_OS8\n\t\tif (*connHdl and **connHdl) {\n\t\t\tCMAbort (*connHdl);\n\t\t\tCMClose (*connHdl, false, nil, 0, true);\n\t\t\tCMDispose (*connHdl);\n\t\t\t*connHdl = nil;\n\t\t}\n\t#endif\n}\n\ntypedef struct {\n\tRBboolVar\tdataAvail;\n\tRBboolVar\tlistening;\n\tRBboolVar\tincomingCall;\n\tRBinteger\tstatus;\t\t// 0: closed, 1: opening, 2: open, 3: closing\n\tRBinteger\tdataInAmt;\n\tRBinteger\tdataOutAmt;\n} statusRec;\n\nstatic OSErr ctb_status (ConnHandle connHdl, statusRec *sr)\n{\n\t#if TARGET_API_MAC_OS8\n\t\tif (connHdl) {\n\t\t\tCMBufferSizes sizes;\n\t\t\tCMStatFlags stat;\n\t\t\tOSErr err = CMStatus (connHdl, sizes, &stat);\n\t\t\tif (not err) {\n\t\t\t\tsr->dataInAmt = sizes[cmDataIn];\n\t\t\t\tsr->dataOutAmt = sizes[cmDataOut];\n\t\t\t\tsr->dataAvail = (stat & cmStatusDataAvail) != 0;\n\t\t\t\tsr->listening = (stat & cmStatusListenPend) != 0;\n\t\t\t\tsr->incomingCall = (stat & cmStatusIncomingCallPresent) != 0;\n\t\t\t\tshort n = stat & 7;\n\t\t\t\tif (n & 4) {\n\t\t\t\t\tsr->status = 3;\t// closing\n\t\t\t\t} else if (n & 2) {\n\t\t\t\t\tsr->status = 2;\t// open\n\t\t\t\t} else {\n\t\t\t\t\tsr->status = n & 1;\n\t\t\t\t}\n\t\t\t}\n\t\t\treturn err;\n\t\t}\n\t#endif\n\treturn paramErr;\n}\n\nstatic OSErr ctb_readSync (ConnHandle connHdl, Ptr dest, long reqCnt, long *actCnt, Boolean *isEOM, long timeout)\n{\n\t#if TARGET_API_MAC_OS8\n\t\tif (connHdl) {\n\t\t\tCMFlags flags = 0;\n\t\t\t*actCnt = 0;\n\t\t\tlong n = reqCnt;\n\t\t\tOSErr err = CMRead (connHdl, dest, &n, cmData, false, nil, toTicks(timeout), &flags);\n\t\t\t*actCnt = n;\n\t\t\tif (not err) {\n\t\t\t\t*isEOM = (flags & cmFlagsEOM) != 0;\n\t\t\t}\n\t\t\treturn err;\n\t\t}\n\t#endif\n\treturn paramErr;\n}\n\nstatic OSErr ctb_write (ConnHandle connHdl, Boolean async, const char* src, long reqCnt, long *actCnt, Boolean isEOM, long timeout)\n{\n\t#if TARGET_API_MAC_OS8\n\t\tif (connHdl) {\n\t\t\tCMFlags flags = isEOM ? cmFlagsEOM : 0;\n\t\t\tOSErr err = CMWrite (connHdl, src, &reqCnt, cmData, async, nil, async?-1:toTicks(timeout), flags);\n\t\t\t*actCnt = reqCnt;\n\t\t\treturn err;\n\t\t}\n\t#endif\n\treturn paramErr;\n}\n\n\n// -- RB plugin specific code --\n\n\ntypedef struct ListCarrier {\n\tListCarrier\t*prev, *next;\n\tREALobject\tobj;\n} ListCarrier;\n\nListCarrier\tgRoot;\n\nstatic void listAttach (ListCarrier &l, REALobject instance)\n{\n\tListCarrier &r = gRoot;\n\tl.next = r.prev->next;\n\tl.prev = r.prev;\n\tr.prev->next = &l;\n\tr.prev = &l;\n\tl.obj = instance;\n}\n\nstatic void listDetach (ListCarrier &l)\n{\n\tl.prev->next = l.next;\n\tl.next->prev = l.prev;\n}\n\n\nextern REALclassDefinition ctbClass;\t// forward declaration\n\nstruct ctbClassData\n{\n\tListCarrier\tlink;\n\tConnHandle\tconnHdl;\n\tRBinteger\tlastError;\n\tRBinteger\ttoolID;\n\tRBinteger\ttimeout;\n\tREALstring\ttoolName;\n\tREALstring\ttoolConfig;\n\tRBboolVar\tisEOM;\n\tstatusRec\tstat;\n};\n\nstatic void ctbClassConstructor (REALobject instance)\n{\n\tClassData (ctbClass, instance, ctbClassData, me);\n\tlistAttach (me->link, instance);\n\tme->toolID = -1;\n\tme->stat.dataInAmt = -1;//++testing\n}\n\nstatic void ctbClassDestructor (REALobject instance)\n{\n\tClassData (ctbClass, instance, ctbClassData, me);\n\tlistDetach (me->link);\n\tctb_connClose (&me->connHdl);\n\tREALUnlockString (me->toolName);\n\tREALUnlockString (me->toolConfig);\n}\n\nstatic void selTool (REALobject instance, REALstring str)\n{\n\tClassData (ctbClass, instance, ctbClassData, me);\n\n\tREALUnlockString (me->toolName);\n\tme->toolName = str;\n\tREALLockString (me->toolName);\n\tshort id;\n\tOSErr err = ctb_selectTool (&id, me->toolName->PString());\n\tif (!err) {\n\t\tme->toolID = id;\n\t}\n\tme->lastError = err;\n}\n\nstatic void openConn (REALobject instance, RBboolPar showAlrts)\n{\n\tClassData (ctbClass, instance, ctbClassData, me);\n\tme->lastError = ctb_newConn (&me->connHdl, me->toolID, showAlrts ? 0 : cmQuiet);\n}\n\nstatic void configTool (REALobject instance, REALstring str)\n{\n\tClassData (ctbClass, instance, ctbClassData, me);\n\tREALUnlockString (me->toolConfig);\n\tme->toolConfig = str;\n\tREALLockString (me->toolConfig);\n\tme->lastError = ctb_setConfigStr (me->connHdl, me->toolConfig->CString());\n}\n\nstatic void idle (REALobject instance)\n{\n\tClassData (ctbClass, instance, ctbClassData, me);\n\tctb_idle (me->connHdl);\n}\n\nstatic void ctblisten (REALobject instance)\n{\n\tClassData (ctbClass, instance, ctbClassData, me);\n\tme->lastError = ctb_listen (me->connHdl);\n}\n\nstatic void ctbaccept (REALobject instance, RBboolPar ok)\n{\n\tClassData (ctbClass, instance, ctbClassData, me);\n\tme->lastError = ctb_accept (me->connHdl, ok);\n}\n\nstatic void close (REALobject instance)\n{\n\tClassData (ctbClass, instance, ctbClassData, me);\n\tctb_connClose (&me->connHdl);\n\tme->lastError = 0;\n}\n\nstatic void status (REALobject instance)\n{\n\tClassData (ctbClass, instance, ctbClassData, me);\n\tif (not me->connHdl) {\n\t\tmemset (&me->stat, 0, sizeof (me->stat));\n\t} else {\n\t\tctb_status (me->connHdl, &me->stat);\n\t}\n}\n\nstatic REALstring readStr (REALobject instance, RBinteger amount)\n{\n\tClassData (ctbClass, instance, ctbClassData, me);\n\tBoolean isEOM = false;\n\tREALstring s = nil;\n\tif (amount > 0) {\n\t\tlong actCnt;\n\t\ts = REALBuildString (nil, amount);\n\t\tme->lastError = ctb_readSync (me->connHdl, (Ptr)s->CString(), amount, &actCnt, &isEOM, me->timeout);\n\t\tif (amount != actCnt) {\n\t\t\t// make a new string with the correct size\n\t\t\tREALstring s2 = REALBuildString (nil, actCnt);\n\t\t\tmemcpy ((Ptr)s2->CString(), s->CString(), actCnt);\n\t\t\tREALUnlockString (s);\n\t\t\ts = s2;\n\t\t}\n\t} else {\n\t\tme->lastError = 0;\n\t}\n\tme->isEOM = isEOM;\n\treturn s;\n}\n\nstatic RBinteger readMem (REALobject instance, REALmemoryBlock mb, RBinteger amount)\n{\n\tClassData (ctbClass, instance, ctbClassData, me);\n\tBoolean isEOM = false;\n\tlong actCnt = 0;\n\tlong size = REALMemoryBlockGetSize (mb);\n\tif (size != 0 and (amount < 0 or amount > size)) amount = size;\n\tif (amount != 0) {\n\t\tme->lastError = ctb_readSync (me->connHdl, (Ptr)REALMemoryBlockGetPtr(mb), amount, &actCnt, &isEOM, me->timeout);\n\t} else {\n\t\tme->lastError = 0;\n\t}\n\tme->isEOM = isEOM;\n\treturn actCnt;\n}\n\nstatic RBinteger writeStr2 (REALobject instance, REALstring str, RBboolPar isEOM)\n{\n\tClassData (ctbClass, instance, ctbClassData, me);\n\tlong amount = str->Length();\n\tlong actCnt = 0;\n\tif (amount > 0) {\n\t\tme->lastError = ctb_write (me->connHdl, false, str->CString(), amount, &actCnt, isEOM, me->timeout);\n\t} else {\n\t\tme->lastError = 0;\n\t}\n\treturn actCnt;\n}\n\nstatic RBinteger writeStr1 (REALobject instance, REALstring str)\n{\n\treturn writeStr2 (instance, str, false);\n}\n\nstatic RBinteger writeMem2 (REALobject instance, REALmemoryBlock mb, RBinteger amount, RBboolPar isEOM)\n{\n\tClassData (ctbClass, instance, ctbClassData, me);\n\tlong size = REALMemoryBlockGetSize (mb);\n\tif (size != 0 and (amount < 0 or amount > size)) amount = size;\n\tlong actCnt = 0;\n\tif (amount != 0) {\n\t\tme->lastError = ctb_write (me->connHdl, false, (Ptr)REALMemoryBlockGetPtr(mb), amount, &actCnt, isEOM, me->timeout);\n\t} else {\n\t\tme->lastError = 0;\n\t}\n\treturn actCnt;\n}\n\nstatic RBinteger writeMem1 (REALobject instance, REALmemoryBlock mb, RBinteger amount)\n{\n\treturn writeMem2 (instance, mb, amount, false);\n}\n\nstatic void setTimeout (REALobject instance, RBinteger to)\n{\n\tClassData (ctbClass, instance, ctbClassData, me);\n\tme->timeout = to;\n}\n\nstatic void clrErr (REALobject instance)\n{\n\tClassData (ctbClass, instance, ctbClassData, me);\n\tme->lastError = 0;\n}\n\nstatic REALmethodDefinition ctbClassMethods[] = {\n\t{ (REALproc) clrErr, REALnoImplementation, \"ClearError()\"},\n\t{ (REALproc) selTool, REALnoImplementation, \"SelectTool(toolName as String)\"},\n\t{ (REALproc) openConn, REALnoImplementation, \"OpenConnection(showAlerts as Boolean)\"},\n\t{ (REALproc) configTool, REALnoImplementation, \"ConfigureTool(configStr as String)\"},\n\t{ (REALproc) setTimeout, REALnoImplementation, \"SetTimeOut(seconds as Integer)\"},\n\t{ (REALproc) idle, REALnoImplementation, \"Idle()\"},\n\t{ (REALproc) ctblisten, REALnoImplementation, \"Listen()\"},\n\t{ (REALproc) ctbaccept, REALnoImplementation, \"Accept(accepted as Boolean)\"},\n\t{ (REALproc) close, REALnoImplementation, \"Close()\"},\n\t{ (REALproc) status, REALnoImplementation, \"GetStatus()\"},\n\t{ (REALproc) readStr, REALnoImplementation, \"Read(byteCnt as Integer) as String\"},\n\t{ (REALproc) readMem, REALnoImplementation, \"Read(buffer as MemoryBlock, byteCnt as Integer) as Integer\"},\n\t{ (REALproc) writeStr1, REALnoImplementation, \"Write(data as String) as Integer\"},\n\t{ (REALproc) writeStr2, REALnoImplementation, \"Write(data as String, endOfMsg as Boolean) as Integer\"},\n\t{ (REALproc) writeMem1, REALnoImplementation, \"Write(data as MemoryBlock, byteCnt as Integer) as Integer\"},\n\t{ (REALproc) writeMem2, REALnoImplementation, \"Write(data as MemoryBlock, byteCnt as Integer, endOfMsg as Boolean) as Integer\"},\n};\n\nstatic REALproperty ctbClassProperties[] = {\n\t{ nil, \"Error\", \"Integer\", 0, REALstandardGetter, REALnoImplementation, FieldOffset(ctbClassData, lastError) },\n\t{ nil, \"ToolID\", \"Integer\", 0, REALstandardGetter, REALnoImplementation, FieldOffset(ctbClassData, toolID) },\n\t{ nil, \"ConnectionID\", \"Integer\", 0, REALstandardGetter, REALnoImplementation, FieldOffset(ctbClassData, connHdl) },\n\t{ nil, \"TimeOut\", \"Integer\", 0, REALstandardGetter, REALnoImplementation, FieldOffset(ctbClassData, timeout) },\n\t{ nil, \"EndOfMsg\", \"Boolean\", 0, REALstandardGetter, REALnoImplementation, FieldOffset(ctbClassData, isEOM) },\n\t{ nil, \"DataAvailable\", \"Boolean\", 0, REALstandardGetter, REALnoImplementation, FieldOffset(ctbClassData, stat.dataAvail) },\n\t{ nil, \"Listening\", \"Boolean\", 0, REALstandardGetter, REALnoImplementation, FieldOffset(ctbClassData, stat.listening) },\n\t{ nil, \"IncomingCall\", \"Boolean\", 0, REALstandardGetter, REALnoImplementation, FieldOffset(ctbClassData, stat.incomingCall) },\n\t{ nil, \"Status\", \"Integer\", 0, REALstandardGetter, REALnoImplementation, FieldOffset(ctbClassData, stat.status) },\n\t{ nil, \"DataInAmount\", \"Integer\", 0, REALstandardGetter, REALnoImplementation, FieldOffset(ctbClassData, stat.dataInAmt) },\n\t{ nil, \"DataOutAmount\", \"Integer\", 0, REALstandardGetter, REALnoImplementation, FieldOffset(ctbClassData, stat.dataOutAmt) },\n};\n\nstatic REALclassDefinition ctbClass = {\n\tkCurrentREALControlVersion,\n\t\"TTsCTBConnection\", nil,\n\tsizeof(ctbClassData), 0,\n\t(REALproc) ctbClassConstructor, (REALproc) ctbClassDestructor,\n\tctbClassProperties,\n\tsizeof(ctbClassProperties) / sizeof(REALproperty),\n\tctbClassMethods,\n\tsizeof(ctbClassMethods) / sizeof(REALmethodDefinition),\n\t/*\n\tctbClassEvents,\n\tsizeof(ctbClassEvents) / sizeof(REALevent),\n\t*/\n\tnil, 0\n};\n\n\n// -- automatic idle task handling --\n\n#if TARGET_API_MAC_OS8\n\tstatic void theEventFilterHandler (EventRecord *event, long)\n\t{\n\t\t// call active connections' Idle handlers:\n\t\tListCarrier *r = &gRoot;\n\t\tListCarrier *l = r->next;\n\t\twhile (l != r) {\n\t\t\tClassData (ctbClass, l->obj, ctbClassData, me);\n\t\t\tif (me->connHdl) {\n\t\t\t\tctb_idle (me->connHdl);\n\t\t\t}\n\t\t\tl = l->next;\n\t\t}\n\t}\n#endif\n\n// -- plugin init/exit --\n\nvoid PluginExit (void)\n{\n\t// call left over constructors (if RB's IDE kills a running app, it may leave objects behind)\n\tListCarrier *r = &gRoot;\n\tListCarrier *l = r->next;\n\twhile (l != r) {\n\t\tctbClassDestructor (l->obj);\n\t\tl = l->next;\n\t}\n}\n\nvoid PluginEntry (void)\n{\n\tInitTTsPluginSupport ();\n\n\tgRoot.prev = &gRoot;\n\tgRoot.next = &gRoot;\n\n\tREALRegisterClass (&ctbClass);\n\n\t#if TARGET_API_MAC_OS8\n\t\tREALRegisterEventFilter (theEventFilterHandler, 0);\n\t#endif\n}",
+   "shared": true,
+   "chars": 13840
+  },
+  {
+   "file": "IrDAPack.sit/IrDA Package Installer 0.1.4/Plugin Source/Supporting Code/QuitHandler.cp",
+   "kind": "source",
+   "text": "/*\n * QuitHandler.cp\n *\n * Shows how to cleanup when your app unexpectedly quits\n *\n * By Thomas Tempelmann (macdev@tempel.org), 4 Jan 2001\n */\n\n#if not TARGET_OS_MAC\n\t#error This file (QuitHandler.cp) can currently only be used for MacOS targets!\n#endif\n\n#if not TARGET_CARBON\n\n#include <SetupA4.h>\n#include <Traps.h>\n#include <OSUtils.h>\n#include <Processes.h>\n#include \"QuitHandler.h\"\n\n#if not TARGET_CPU_68K\n#define far\n#endif\n\nfar static UniversalProcPtr gOldExitToShell = nil, gNewExitToShell;\nfar static QuitProcPtr gHandleQuit;\n\nstatic void deInstallQuitHandler ()\n// uninstalls the ExitToShell patch\n{\n\tif (gOldExitToShell) SetToolTrapAddress (gOldExitToShell, _ExitToShell);\n\tgOldExitToShell = nil;\n}\n\nstatic pascal void quitHandler (void)\n// gets called when ExitToShell() is executed\n{\n\tEnterCallback();\n\tdeInstallQuitHandler ();\n\tgHandleQuit ();\n\tExitCallback();\n\tExitToShell ();\n}\n\nvoid InstallQuitHandler (QuitProcPtr callAtQuit)\n// installs the ExitToShell patch\n{\n\tPrepareCallback ();\n\tgHandleQuit = callAtQuit;\n\tgNewExitToShell = NewRoutineDescriptor ((ProcPtr)quitHandler, kPascalStackBased, GetCurrentISA());\n\tgOldExitToShell = NGetTrapAddress (_ExitToShell, 1);\n\tSetToolTrapAddress (gNewExitToShell, _ExitToShell);\n}\n\n#endif\n\n// EOF",
+   "shared": true,
+   "chars": 1253
+  },
+  {
+   "file": "IrDAPack.sit/IrDA Package Installer 0.1.4/Plugin Source/Supporting Code/QuitHandler.h",
+   "kind": "source",
+   "text": "/*\n * QuitHandler.h\n *\n * Shows how to cleanup when your app unexpectedly quits\n *\n * By Thomas Tempelmann (macdev@tempel.org), 4 Jan 2001\n */\n\n#include <MacTypes.h>\n\ntypedef void (*QuitProcPtr) (void);\n\n#if TARGET_OS_MAC and not TARGET_CARBON\n\nvoid InstallQuitHandler (QuitProcPtr callAtQuit);\n\n#endif\n\n// EOF",
+   "shared": true,
+   "chars": 310
+  },
+  {
+   "file": "IrDAPack.sit/IrDA Package Installer 0.1.4/Plugin Source/Supporting Code/TT's Plugin Support.cp",
+   "kind": "source",
+   "text": "/*\n * TT's Plugin Support.cp\n *\n * Support code for TT's Plugin Starter and other plugins:\n *\n *   Provides Startup and Termination handling for both Mac OS and Windows\n *\n * Brought to you for free by Thomas Tempelmann, http://www.tempel.org/rb/\n */\n\n#if TARGET_OS_WIN32\n\t#define log(x) OutputDebugString(x)\n#else\n\t#include <MacMemory.h>\n\t#include \"dcon.h\"\n\t#define log(x) dprintf(x)\n#endif\n\n#if TARGET_OS_MAC and not TARGET_CARBON\n\t#include \"QuitHandler.h\"\n#endif\n\n#include \"TT's Plugin Support.h\"\n\n\n\t// forward declarations\n\nvoid InitTTsPluginSupport ();\n\n\n#if TARGET_OS_WIN32\n\t// this is a Windows-only feature: We can get notified when our runtime environment starts and stops\n\textern \"C\" BOOL WINAPI DllMain(HINSTANCE hinstDLL, DWORD fdwReason, LPVOID fImpLoad);\n\textern \"C\" BOOL WINAPI DllMain(HINSTANCE hinstDLL, DWORD fdwReason, LPVOID fImpLoad)\n\t{\n\t    switch(fdwReason) {\n\t        case DLL_PROCESS_ATTACH: {\n\t            // A process has connected to the DLL.\n\t            // For this plugin, this means that the app has just started\n\n\t\t\t\t//log (\"[TT's Plugin Starter] DLL_PROCESS_ATTACH\\n\");\n\t            break;\n\t        }\n\n\t        case DLL_PROCESS_DETACH: {\n\t            // A process has released our DLL\n\t            // For this plugin, this means that the app is terminating\n\n\t\t\t\t//log (\"[TT's Plugin Starter] DLL_PROCESS_DETACH\\n\");\n\t            break;\n\t        }\n\t    }\n\n\t    return TRUE;\n\t}\n#endif\n\n\n// To initialize the static C++ objects, we may need to call a special routine\n// that the linker will generate. Here's the preparation for this:\n#if TARGET_OS_WIN32\n\textern \"C\" far void _RunInit(void);\n\t#define __InitCode__ _RunInit\n#elif TARGET_CPU_PPC\n\textern \"C\" void __sinit(void);\n\t#define __InitCode__ __sinit\n#elif TARGET_CPU_68K\n\textern \"C\" far void __InitCode__ (void);\n#endif\nextern \"C\" void __destroy_global_chain (void);\n\n\nstatic long gGlobalsInitedSig = 0;\n\nstatic void quitHandler (void)\n{\n\t//log (\"[TT's Plugin Starter] quitHandler called\\n\");\n\n\t// dispose of all global C++ objects (calls their destructors)\n\tif (gGlobalsInitedSig == '<ok>') {\n\t\tgGlobalsInitedSig = 0;\n\t\t__destroy_global_chain ();\n\t}\n}\n\n\n\t/*\n\t * The following code shows how static con- and destructors get invoked.\n\t *\n\t * The result is this:\n\t *   Under Windows, static constructors get called first, even before\n\t * \"PluginEntry\" gets called. Static destructors are called at time\n\t * the app terminates.\n\t *   Under Mac OS, static constructors get called first, just as in\n\t * Windows, but the destructors are _not_ called at program termination.\n\t * However, this plugin support code installs a quit handler that takes\n\t * care of the proper destruction of objects by manually calling the\n\t * appropriate function.\n\t */\n\nstatic class globalsInitTracer\n{\npublic:\n\tglobalsInitTracer();\n\t~globalsInitTracer();\n} globalsInitTracerObj;\n\nglobalsInitTracer::globalsInitTracer()\n{\n\t//log (\"[TT's Plugin Starter] constructing globalsInitTracerObj\\n\");\n\tgGlobalsInitedSig = '<ok>';\n\tInitTTsPluginSupport ();\n}\n\nglobalsInitTracer::~globalsInitTracer()\n{\n\t//log (\"[TT's Plugin Starter] destructing globalsInitTracerObj\\n\");\n\tPluginExit ();\n}\n\nstatic Boolean gPluginInited = false;\n\nvoid InitTTsPluginSupport ()\n{\n\tif (not gPluginInited) {\n\n\t\t//log (\"[TT's Plugin Starter] InitTTsPluginSupport called\\n\");\n\n\t\tgPluginInited = true;\n\n\t\tif (gGlobalsInitedSig != '<ok>') {\n\t\t\t// oops - RB's runtime forgot to init us - let's catch up now ourselves:\n\t\t\tlog (\"[TT's Plugin Starter] Error: Globals did not get instantiated as expected.\\n\");\n\t\t\t__InitCode__ ();\t// calls constructors for static and global C++ objects\n\t\t}\n\n\t\t#if TARGET_OS_MAC and not TARGET_CARBON\n\n\t\t\t// We want to get notified if the process ends that was running when\n\t\t\t// this plugin got initialized. Then, we can de-init the plugin again.\n\t\t\t// (We don't need this for Carbon and: the class destructor there\n\t\t\t// gets called already by other ways):\n\t\t\tInstallQuitHandler (quitHandler);\n\n\t\t#endif\n\t}\n}\n\n// EOF",
+   "shared": true,
+   "chars": 3969
+  },
+  {
+   "file": "IrDAPack.sit/IrDA Package Installer 0.1.4/Plugin Source/Supporting Code/TT's Plugin Support.h",
+   "kind": "source",
+   "text": "/*\n * TT's Plugin Support.h\n *\n * Support code for TT's Plugin Starter and other plugins.\n *\n * Brought to you for free by Thomas Tempelmann, http://www.tempel.org/rb/\n */\n\n#pragma once\n\n\n\t// functions exported by this module:\n\nvoid InitTTsPluginSupport ();\n\n\n\t// functions imported by this module (meaning\n\t// you have to implement them somewhere else,\n\t// probably in \"Plugin Source.cpp\"):\n\nvoid PluginExit (void);\n\n// EOF",
+   "shared": true,
+   "chars": 424
+  },
+  {
+   "file": "IrDAPack.sit/IrDA Package Installer 0.1.4/Plugin Source/Supporting Code/TTs_PluginMain.cpp",
+   "kind": "source",
+   "text": "",
+   "shared": true,
+   "chars": 47144,
+   "textDownload": "unpacked/32e5efe3c65a/TTs_PluginMain.txt",
+   "textSize": 47145,
+   "preview": "// TTs_PluginMain.cpp\n//\n// This file is part of the REALbasic plugin API.\n//\n// © 1997-2001 REAL Software Inc. -- All Rights Reserved\n\n// Note from Thomas Tempelmann:\n//   This is a copy of the \"WinHeader.cpp\" file from the Plugin\n//   SDK v3.0.1a2. My changes are marked with !TT\n\n#include \"REALplugin.h\"\n#ifndef WIN32\n #if !CARBON\n \t#include <A4Stuff.h>\n \t#include <SetupA4.h>\n #endif\n#endif\n#include \"rb_plugin.h\"\n\n#ifndef WIN32\n#ifndef powerc\n#define USECALLSHELL\n#endif\n#endif\n\nvoid *(*gResolver)(const char *entryName);\n\n#ifdef powerc\nstatic void *(*gResolverPPC)(const char *entryName);\n#endi"
+  },
+  {
+   "file": "IrDAPack.sit/IrDA Package Installer 0.1.4/Plugin Source/Supporting Code/TTs_WinHeader.cpp",
+   "kind": "source",
+   "text": "// TTs_WinHeader.cpp\n//\n// This file defines functions needed for Win32 REALbasic plugins.\n// This file should be included in your Windows (x86) target.\n// Remember to set your prefix file to winheader.h.\n//\n// © 1997-2000 REAL Software Inc. -- All Rights Reserved\n//\n// Document Scope: Win32 Plugins\n// Document Author: ?\n// Document Contributor(s): G. Cortis Clark (GCC)\n//\n// Revision History:\n//\tOct 20 2000 -- GCC (1) Fixed a problem which was caused by removing RB versions\n//\t\t\t\t\t\t   of some common Mac functions.  We can't rely on QuickTime\n//\t\t\t\t\t\t   versions, since they aren't compatible and insufficient.\n\n// Note from Thomas Tempelmann:\n//   This is a copy of the \"WinHeader.cpp\" file from the Plugin\n//   SDK v3.0.1a2. My changes are marked with !TT\n\n#ifndef WINHEADER_H\n#warning Set your prefix file to \"TTs_WinHeader.h\" // !TT renamed the file name\n#endif\n\n// The following stuff is definitely needed despite the fact that its defined\n// in QTML, The Quicktime versions aren't compatible with RB code, and even\n// if they were we can't count on QuickTime being available.\n\n// Oct 20 2000 -- GCC (1) -- Start\nBoolean PtInRect(const Point &pt, Rect *rBounds)\n{\n\tif (pt.h >= rBounds->left && pt.h < rBounds->right && pt.v >= rBounds->top\n\t\t\t&& pt.v < rBounds->bottom)\n\t\treturn true;\n\treturn false;\n}\n\ninline static short _min(short a, short b)\n{\n\treturn a < b ? a : b;\n}\n\ninline static short _max(short a, short b)\n{\n\treturn a > b ? a : b;\n}\n\nBoolean SectRect(Rect *rect1, Rect *rect2, Rect *resultRect)\n{\n\tif (not rect1 or not rect2) return false;\n\tif (rect1->right < rect2->left\n\t or rect2->right < rect1->left\n\t or rect1->bottom < rect2->top\n\t or rect2->bottom < rect1->top) {\n\t\tif (resultRect) {\n\t\t\tresultRect->left = resultRect->top = resultRect->right = resultRect->bottom = 0;\n\t\t\treturn false;\n\t\t}\n\t}\n\n\tif (resultRect) {\n\t\tRect r;\n\t\tr.left = _max(rect1->left, rect2->left);\n\t\tr.top = _max(rect1->top, rect2->top);\n\t\tr.right = _min(rect1->right, rect2->right);\n\t\tr.bottom = _min(rect1->bottom, rect2->bottom);\n\t\t*resultRect = r;\n\t}\n\treturn true;\n}\n\n//!TT added \"unsigned\"\nunsigned long TickCount(void)\n{\n\treturn GetTickCount() / 16;\n}\n\nPtr NewPtr(int len)\n{\n\treturn (Ptr) malloc(len);\n}\n\nvoid DisposePtr(Ptr p)\n{\n\tfree(p);\n}\n// Oct 20 2000 -- GCC (1) -- End\n\n/*void Debugger(void)\n{\n\t_asm int 3\n}\n\nPtr NewPtrClear(long size)\n{\n\tPtr p = (Ptr) malloc(size);\n\tif (!p)\n\t\treturn nil;\n\tmemset(p, 0, size);\n\treturn p;\n}*/",
+   "shared": true,
+   "chars": 2433
+  },
+  {
+   "file": "IrDAPack.sit/IrDA Package Installer 0.1.4/Plugin Source/Supporting Code/TTs_WinHeader.h",
+   "kind": "source",
+   "text": "// TTs_WinHeader.h\n//\n// This file declares macros and functions needed for Win32 compilation\n// of plugins using the REALbasic Plugin SDK.  This file should be\n// set as the prefix file for your Windows (x86) target.  In addition,\n// you'll need to add the \"Win32-x86 Support\" folder to the system\n// access paths.\n//\n// © 1997-2001 REAL Software Inc. -- All Rights Reserved\n\n// Note from Thomas Tempelmann:\n//   This is a copy of the \"WinHeader.h\" file from the Plugin\n//   SDK v3.0.1a2. My changes are marked with !TT\n\n#ifndef WINHEADER_H\n#define WINHEADER_H\n\n#include <Win32Headers.mch>\n\n// !TT this #define had to be added in order to be able to\n// use \"OSErr\" and other Mac-types in the plugin:\n#define QT\n\n// !TT removed the namespace directive\n//namespace QT {\n\t#include <QTML.h>\n\t#include <Movies.h>\n//}\n\ntypedef unsigned char Boolean;\ntypedef char *Ptr;\n\n/*!TT not needed, only causing compiler errors because of duplicate declaration:\nstruct Rect\n{\n\tshort top, left, bottom, right;\n};\nstruct Point\n{\n\tshort v, h;\n};\n*/\n\n#ifdef nil\n  #undef nil\n#endif\n#define nil 0\n\n#ifndef true\n\t#define true 1\n\t#define false 0\n#endif\n\n//!TT added \"unsigned\":\nunsigned long TickCount(void);\n\nBoolean PtInRect(const Point &pt, Rect *rBounds);\nBoolean SectRect(Rect *rect1, Rect *rect2, Rect *resultRect);\nPtr NewPtr(int len);\nvoid DisposePtr(Ptr p);\n\n#endif",
+   "shared": true,
+   "chars": 1351
+  },
+  {
+   "file": "IrDAPack.sit/IrDA Package Installer 0.1.4/Plugin Source/Supporting Code/DCon SDK 1.0/Headers/DCon.h",
+   "kind": "source",
+   "text": "#ifndef _DCON_\n#define _DCON_\n\n#include <MacTypes.h>\n#include <stdarg.h>\n#include <stdlib.h>\n\n#ifdef __cplusplus\nextern \"C\" {\n#endif\n\n\nvoid dopen(const char *log);\nvoid dprintf(const char *format,...);\nvoid vdprintf(const char *format,va_list arg);\nvoid dprintmem(const void *data,size_t len);\n\nvoid dfprintf(const char *log,const char *format,...);\nvoid vdfprintf(const char *log,const char *format,va_list arg);\nvoid dfprintmem(const char *log,const void *data,size_t len);\n\n\n#ifndef DCON\n\t#define DCON\t\t1\n#endif\n\n#if DCON\n\t#define dAssertPrint(condition)\t\t\t\tdprintf(NULL,\"Assert failed: \" condition \"  %s:%d\\n\",__FILE__,__LINE__)\n\t#define dAssertIfTrue(condition)\t\t\t((condition) ? dAssertPrint(#condition) : ((void)0))\n\t#define dAssertIfFalse(condition)\t\t\t((condition) ? ((void)0) : dAssertPrint(#condition))\n\t#define dAssert(condition)\t\t\t\t\tdAssertIfFalse(condition)\n#else\n\t#define dAssertPrint(condition)\t\t\t\t((void)0)\n\t#define dAssertIfTrue(condition)\t\t\t((condition) ? ((void)0) : ((void)0))\n\t#define dAssertIfFalse(condition)\t\t\t((condition) ? ((void)0) : ((void)0))\n\t#define dAssert(condition)\t\t\t\t\tdAssertIfFalse(condition)\n\t#define dopen\t\t\t\t\t\t\t\twhile(0)\n\t#define dprintf\t\t\t\t\t\t\t\twhile(0)\n\t#define vdprintf\t\t\t\t\t\t\twhile(0)\n\t#define dprintmem\t\t\t\t\t\t\twhile(0)\n\t#define dfprintf\t\t\t\t\t\t\twhile(0)\n\t#define vfdprintf\t\t\t\t\t\t\twhile(0)\n\t#define dfprintmem\t\t\t\t\t\t\twhile(0)\n#endif\n\n\n#ifdef __cplusplus\n}\n#endif\n\n#endif /* _DCON_ */",
+   "shared": true,
+   "chars": 1419
+  },
+  {
+   "file": "IrDAPack.sit/IrDA Package Installer 0.1.4/Plugin Source/Supporting Code/SDK 3.0.1a2/Glue Code/PluginMain.cpp",
+   "kind": "source",
+   "text": "",
+   "shared": true,
+   "chars": 46926,
+   "textDownload": "unpacked/6fd3def9c823/PluginMain.txt",
+   "textSize": 46927,
+   "preview": "// PluginMain.cpp\n//\n// This file is part of the REALbasic plugin API.\n//\n// © 1997-2001 REAL Software Inc. -- All Rights Reserved\n\n#include \"REALplugin.h\"\n#ifndef WIN32\n #if !CARBON\n \t#include <A4Stuff.h>\n \t#include <SetupA4.h>\n #endif\n#endif\n#include \"rb_plugin.h\"\n\n#ifndef WIN32\n#ifndef powerc\n#define USECALLSHELL\n#endif\n#endif\n\nvoid *(*gResolver)(const char *entryName);\n\n#ifdef powerc\nstatic void *(*gResolverPPC)(const char *entryName);\n#endif\n\n// static Ptr *gA4Stack;\nstatic unsigned long a4stack;\n\n#ifdef powerc\nint __procinfo = kThinkCStackBased | STACK_ROUTINE_PARAMETER(1, SIZE_CODE(4));"
+  },
+  {
+   "file": "IrDAPack.sit/IrDA Package Installer 0.1.4/Plugin Source/Supporting Code/SDK 3.0.1a2/Glue Code/winheader.cpp",
+   "kind": "source",
+   "text": "// winheader.cpp\n//\n// This file defines functions needed for Win32 REALbasic plugins.\n// This file should be included in your Windows (x86) target.\n// Remember to set your prefix file to winheader.h.\n//\n// © 1997-2000 REAL Software Inc. -- All Rights Reserved\n//\n// Document Scope: Win32 Plugins\n// Document Author: ?\n// Document Contributor(s): G. Cortis Clark (GCC)\n//\n// Revision History:\n//\tOct 20 2000 -- GCC (1) Fixed a problem which was caused by removing RB versions\n//\t\t\t\t\t\t   of some common Mac functions.  We can't rely on QuickTime\n//\t\t\t\t\t\t   versions, since they aren't compatible and insufficient.\n\n#ifndef WINHEADER_H\n#warning Set your prefix file to \"winheader.h\"\n#endif\n\n// The following stuff is definitely needed despite the fact that its defined\n// in QTML, The Quicktime versions aren't compatible with RB code, and even\n// if they were we can't count on QuickTime being available.\n\n// Oct 20 2000 -- GCC (1) -- Start\nBoolean PtInRect(const Point &pt, Rect *rBounds)\n{\n\tif (pt.h >= rBounds->left && pt.h < rBounds->right && pt.v >= rBounds->top\n\t\t\t&& pt.v < rBounds->bottom)\n\t\treturn true;\n\treturn false;\n}\n\ninline static short _min(short a, short b)\n{\n\treturn a < b ? a : b;\n}\n\ninline static short _max(short a, short b)\n{\n\treturn a > b ? a : b;\n}\n\nBoolean SectRect(Rect *rect1, Rect *rect2, Rect *resultRect)\n{\n\tif (not rect1 or not rect2) return false;\n\tif (rect1->right < rect2->left\n\t or rect2->right < rect1->left\n\t or rect1->bottom < rect2->top\n\t or rect2->bottom < rect1->top) {\n\t\tif (resultRect) {\n\t\t\tresultRect->left = resultRect->top = resultRect->right = resultRect->bottom = 0;\n\t\t\treturn false;\n\t\t}\n\t}\n\n\tif (resultRect) {\n\t\tRect r;\n\t\tr.left = _max(rect1->left, rect2->left);\n\t\tr.top = _max(rect1->top, rect2->top);\n\t\tr.right = _min(rect1->right, rect2->right);\n\t\tr.bottom = _min(rect1->bottom, rect2->bottom);\n\t\t*resultRect = r;\n\t}\n\treturn true;\n}\n\nlong TickCount(void)\n{\n\treturn GetTickCount() / 16;\n}\n\nPtr NewPtr(int len)\n{\n\treturn (Ptr) malloc(len);\n}\n\nvoid DisposePtr(Ptr p)\n{\n\tfree(p);\n}\n// Oct 20 2000 -- GCC (1) -- End\n\n/*void Debugger(void)\n{\n\t_asm int 3\n}\n\nPtr NewPtrClear(long size)\n{\n\tPtr p = (Ptr) malloc(size);\n\tif (!p)\n\t\treturn nil;\n\tmemset(p, 0, size);\n\treturn p;\n}*/",
+   "shared": true,
+   "chars": 2217
+  },
+  {
+   "file": "IrDAPack.sit/IrDA Package Installer 0.1.4/Plugin Source/Supporting Code/SDK 3.0.1a2/Includes/CarbonHeaders.h",
+   "kind": "source",
+   "text": "#define TARGET_API_MAC_CARBON 1\n#define CARBON 1\n#include <fenv.h>\t// (sometimes needed to avoid a bug in Metrowerks header-finding)\n#include <Carbon.h>",
+   "shared": true,
+   "chars": 152
+  },
+  {
+   "file": "IrDAPack.sit/IrDA Package Installer 0.1.4/Plugin Source/Supporting Code/SDK 3.0.1a2/Includes/rb_plugin.h",
+   "kind": "source",
+   "text": "// rb_plugin.h\n//\n// This file is part of the REALbasic plugin API.  Include this file\n// at the top of your plugin source files.\n//\n// © 1997-2000 REAL Software Inc. -- All Rights Reserved\n//\n// Document Scope: Win32 Plugins\n// Document Author: ?\n// Document Contributor(s): G. Cortis Clark (GCC)\n//\n// Revision History:\n//\tOct 20 2000 -- GCC (1)  Prefix all calls to QuickTime code with QT.  The namespace was\n//\t\t\t\t\t\t    introduced in WinHeader.h to prevent problems with conflicts in RB\n//\t\t\t\t\t\t    code. The QT namespace on Mac Targets is ignored.\n\n#ifndef RB_PLUGIN_H\n#define RB_PLUGIN_H\n\n#if !WIN32\t// Oct 20 2000 -- GCC (1) -- Start\n#define QT\n#endif \t\t// Oct 20 2000 -- GCC (1) -- End\n\n#include \"REALplugin.h\"\n\n// picture types and description\nenum {\n\tpictureUnknown,\n\tpictureMacintoshPICT,\n\tpictureMacintoshCICN,\n\tpictureMacintoshIconSuite,\n\tpictureMacintoshGWorld\n};\n\nstruct REALpictureDescription\n{\n\tlong pictureType;\n\tvoid *pictureData;\n\tlong width, height;\n};\n\n// Sound types and description\nenum {\n\tsoundUnknown,\n\tsoundMacintoshSnd\n};\n\nstruct REALsoundDescription\n{\n\tlong soundType;\n\tvoid *soundData;\n};\n\n// handy macros\n#define ControlData(defn, instance, typeName, data) typeName *data = (typeName *) REALGetControlData(instance, &defn)\n#define ClassData(defn, instance, typeName, data) typeName *data = (typeName *) REALGetClassData(instance, &defn)\n\n// socket constants\n#define socketEventConnect 1\n#define socketEventError 2\n#define socketEventDataReceived 4\n#define socketEventSendComplete 8\n\n// **** Autogenerated code from Plugin API Manager follows ****\n// *************** Do not edit below this line ****************\n\n#if TARGET_68K || TARGET_PPC\nQDGlobals *REALQDGlobals(void);\n#endif\n\n#if TARGET_68K || TARGET_PPC || TARGET_CARBON\nint REALallocateMenuID(void);\n#endif\n\nBoolean REALinRuntime(void);\n\n#if TARGET_68K || TARGET_PPC || TARGET_CARBON\nvoid REALreleaseMenuID(int id);\n#endif\n\nvoid GraphicsDrawLine(REALgraphics graphicsObject, int x1, int y1, int x2, int y2);\n\nvoid REALRegisterMethod(REALmethodDefinition *defn);\n\nvoid REALRegisterControl(REALcontrol *defn);\n\nvoid REALRegisterClassExtension(REALclassDefinition *defn);\n\nvoid REALRegisterDBEngine(REALdbEngineDefinition *defn);\n\nvoid REALRegisterDBTable(REALdbTableDefinition *defn);\n\nvoid REALRegisterDBCursor(REALdbCursorDefinition *defn);\n\nvoid REALRegisterClass(REALclassDefinition *defn);\n\nconst char *REALCString(REALstring str);\n\nconst unsigned char *REALPString(REALstring str);\n\nREALstring REALInterpretConstantValue(REALstring value);\n\nREALstring REALDefaultControlFont(void);\n\nREALstring REALDefaultControlCaption(void);\n\nunsigned long REALDefaultControlFontSize(void);\n\nREALstring REALBuildString(const char *contents, int length);\n\nvoid REALLockObject(REALobject obj);\n\nvoid REALUnlockObject(REALobject obj);\n\nvoid REALLockString(REALstring str);\n\nvoid REALUnlockString(REALstring str);\n\nREALproc REALInterfaceRoutine(REALobject obj, const char *interfaceName, const char *methodName);\n\n#if TARGET_68K || TARGET_PPC || TARGET_CARBON\nREALpicture REALBuildPictureFromPicHandle(PicHandle pic, Boolean bPassOwnership);\n#endif\n\n#if TARGET_68K || TARGET_PPC || TARGET_CARBON\nREALpicture REALBuildPictureFromGWorld(GWorldPtr world, Boolean bPassOwnership);\n#endif\n\nREALpicture REALBuildPictureFromPictureDescription(REALpictureDescription *description, Boolean bPassOwnership);\n\nvoid REALLockPictureDescription(REALpicture pic, REALpictureDescription *description);\n\nvoid REALUnlockPictureDescription(REALpicture pic);\n\nvoid REALLockSoundDescription(REALsound sound, REALsoundDescription *description);\n\nvoid REALUnlockSoundDescription(REALsound sound);\n\nvoid REALPictureClearCache(REALpicture pic);\n\n#if TARGET_WIN32\nvoid REALDrawPicturePrimitive(HDC hDC, REALpicture pic, const Rect *rBounds, int bTransparent);\n#endif\n\n#if TARGET_68K || TARGET_PPC || TARGET_CARBON\nvoid REALDrawPicturePrimitive(REALpicture pic, const Rect *rBounds, int bTransparent);\n#endif\n\nREALdbCursor REALdbCursorFromDBCursor(dbCursor *cursor, REALdbCursorDefinition *defn);\n\nREALdbDatabase REALdbDatabaseFromDBDatabase(dbDatabase *database, REALdbEngineDefinition *defn);\n\nvoid *REALGetEventInstance(REALcontrolInstance instance, REALevent *event);\n\n#if TARGET_68K || TARGET_PPC || TARGET_CARBON\nvoid REALRegisterEventFilter(REALEventCallback callback, long param);\n#endif\n\nvoid *REALGetControlData(REALcontrolInstance instance, REALcontrol *defn);\n\nvoid *REALGetClassData(REALobject instance, REALclassDefinition *defn);\n\nvoid REALGetControlBounds(REALcontrolInstance instance, Rect *rBounds);\n\nlong REALGetControlVisible(REALcontrolInstance instance);\n\nBoolean REALGetControlEnabled(REALcontrolInstance instance);\n\nvoid REALSetControlVisible(REALcontrolInstance instance, unsigned long visible);\n\nREALgraphics REALGetControlGraphics(REALcontrolInstance instance);\n\n#if TARGET_WIN32\nint REALGetWin32Charset(void);\n#endif\n\n#if TARGET_WIN32\nREALfolderItem REALFolderItemFromPath(const char *path);\n#endif\n\n#if TARGET_68K || TARGET_PPC || TARGET_CARBON\nREALfolderItem REALFolderItemFromFSSpec(const FSSpec *spec);\n#endif\n\n#if TARGET_68K || TARGET_PPC || TARGET_CARBON\nBoolean REALFSSpecFromFolderItem(FSSpec *spec, REALfolderItem item);\n#endif\n\nREALstring REALpathFromFolderItem(REALfolderItem item);\n\n#if TARGET_WIN32\nHDC REALGraphicsDC(REALgraphics context);\n#endif\n\n#if TARGET_WIN32\nHWND REALGetControlHWND(REALcontrolInstance control);\n#endif\n\n#if TARGET_68K || TARGET_PPC || TARGET_CARBON\nvoid REALSelectGraphics(REALgraphics context);\n#endif\n\n#if TARGET_68K || TARGET_PPC || TARGET_CARBON\nvoid REALGraphicsDrawOffscreenMacControl(REALgraphics context, ControlHandle mh);\n#endif\n\nvoid REALInvalidateControl(REALcontrolInstance instance);\n\nvoid REALInvalidateControlRect(REALcontrolInstance instance, int left, int top, int right, int bottom);\n\n#if TARGET_WIN32\nvoid REALSetSpecialBackground(REALcontrolInstance instance, COLORREF *pcolor);\n#endif\n\n#if TARGET_68K || TARGET_PPC || TARGET_CARBON\nvoid REALSetSpecialBackground(REALcontrolInstance instance);\n#endif\n\nREALwindow REALGetControlWindow(REALcontrolInstance instance);\n\n#if TARGET_68K || TARGET_PPC || TARGET_CARBON\nREALsound REALBuildSoundFromHandle(Handle sound, Boolean bPassOwnership);\n#endif\n\n#if TARGET_68K || TARGET_PPC || TARGET_CARBON\nREALappleEvent REALBuildAppleEvent(const AppleEvent *event, Boolean bPassOwnership);\n#endif\n\n#if TARGET_68K || TARGET_PPC || TARGET_CARBON\nREALappleEvent REALBuildAEDescList(const AppleEvent *event, Boolean bPassOwnership);\n#endif\n\n#if TARGET_68K || TARGET_PPC || TARGET_CARBON\nREALappleEvent REALBuildAEObjSpecifier(const AppleEvent *event, Boolean bPassOwnership);\n#endif\n\n#if TARGET_68K || TARGET_PPC || TARGET_CARBON\nAppleEvent *REALAccessAppleEvent(REALappleEvent event);\n#endif\n\n#if TARGET_68K || TARGET_PPC || TARGET_CARBON\nAppleEvent *REALAccessAppleEventReply(REALappleEvent event);\n#endif\n\n#if TARGET_68K || TARGET_PPC || TARGET_CARBON\nWindowPtr REALGetWindowHandle(REALwindow window);\n#endif\n\n#if TARGET_68K || TARGET_PPC || TARGET_CARBON\nControlHandle REALGetControlHandle(REALcontrolInstance control);\n#endif\n\n#if TARGET_68K || TARGET_PPC || TARGET_CARBON\nMenuHandle REALGetPopupMenuHandle(REALpopupMenu popup);\n#endif\n\nQT::MovieController REALgetMoviePlayerController(REALmoviePlayer instance);\n\nQT::Movie REALgetMovieMovie(REALmovie instance);\n\n#if TARGET_68K || TARGET_PPC || TARGET_CARBON\nREALmovie REALbuildMovie(QT::Movie movie, int resRefNum, int bNew);\n#endif\n\n#if TARGET_68K || TARGET_PPC || TARGET_CARBON\nvoid REALmarkMovieDirty(REALmovie movie);\n#endif\n\nint REALenterMovies(void);\n\nREALobject REALnewInstance(const char *className);\n\nvoid REALMarkSocketUsage(void);\n\nvoid REALSocketConnect(REALsocket socket, REALstring address, int port);\n\nvoid REALSocketClose(REALsocket socket);\n\nREALstring REALSocketReadAll(REALsocket socket);\n\nREALstring REALSocketRead(REALsocket socket, int count);\n\nvoid REALSocketWrite(REALsocket socket, REALstring data);\n\nint REALSocketLastErrorCode(REALsocket socket, int unused);\n\nREALstring REALSocketLookahead(REALsocket socket, int unused);\n\nREALstring REALSocketLocalAddressGetter(REALsocket socket, int unused);\n\nvoid REALSocketPoll(REALsocket socket);\n\nint REALSocketGetEvents(REALsocket socket, int unused);\n\nvoid REALRegisterDataSourceInterface(const char *szMenuName, REALDataSourceInterfaceProc proc);\n\nvoid REALRegisterDataSource(const char *szDatasourceName, REALDataSourceProc proc);\n\nvoid REALDesignAddDataSource(const char *baseName, const char *szDataSourceName, Ptr data, int dataLen);\n\nvoid REALMessageBox(REALstring text);\n\n#if TARGET_WIN32\nREALpicture REALBuildPictureFromDIB(HANDLE hDIB, Boolean bPassOwnership);\n#endif\n\nvoid REALSetControlEnabled(REALcontrolInstance instance, long unused, Boolean enable);\n\nlong REALGetControlPosition(REALcontrolInstance instance, long which);\n\nvoid REALSetControlPosition(REALcontrolInstance instance, long which, long value);\n\n#if TARGET_68K || TARGET_PPC || TARGET_CARBON\nvoid REALRefreshWindow(unsigned long macWindowPtr);\n#endif\n\nREALgraphics REALGetPictureGraphics(REALpicture picture);\n\nREALpicture REALNewPicture(long width, long height, long depth);\n\nREALmemoryBlock REALNewMemoryBlock(int bytes);\n\nvoid*REALMemoryBlockGetPtr(REALmemoryBlock memBlock);\n\nint REALMemoryBlockGetSize(REALmemoryBlock memBlock);\n\nREALmemoryBlock REALPtrToMemoryBlock(void*data);\n\n#if TARGET_WIN32\nvoid REALSetAccelerator(REALcontrolInstance instance, REALstring key);\n#endif\n\n// **** Autogenerated code from Plugin API Manager ends here ****\n// **************** Do not edit above this line *****************\n\nlong REALstringToOSType(REALstring id);\n\n#endif",
+   "shared": true,
+   "chars": 9628
+  },
+  {
+   "file": "IrDAPack.sit/IrDA Package Installer 0.1.4/Plugin Source/Supporting Code/SDK 3.0.1a2/Includes/REALplugin.h",
+   "kind": "source",
+   "text": "// REALplugin.h\n//\n//\tThis file is part of the REALbasic plugin API.  It's included automatically\n//\tby \"rb_plugin.h\", so normally you'll just include the latter.\n//\n// © 1997-2000 REAL Software Inc. -- All Rights Reserved\n\n#ifndef REALPLUGIN_H\n#define REALPLUGIN_H\n\n#if TARGET_CPU_68K\n\t// Compile with Metrowerks-ish/Think C calling conventions:\n\t// Turn \"MPW C\" option off, and return pointers in D0 rather than A0.\n\t#pragma d0_pointers on\n\t#pragma mpwc off\n#endif\n\n// define some shorter macros for the four kinds of targets we support\n#if WIN32\n\t#define TARGET_WIN32 1\n#endif\n#if TARGET_CPU_68K\n\t#define TARGET_68K 1\n#endif\n#if TARGET_CPU_PPC\n\t#if TARGET_API_MAC_CARBON\n\t\t#define TARGET_CARBON 1\n\t#else\n\t\t#define TARGET_PPC 1\n\t#endif\n#endif\n\n// define some constants for use with REALGetControlPosition etc.\n#define kREALLeft 0\n#define kREALTop 1\n#define kREALWidth 2\n#define kREALHeight 3\n\nstruct REALstringStruct\n{\n// This structure is for examination purposes only!\n// Do not construct them yourself - use REALBuildString!\nprivate:\n\tlong mPrivateUsageCount;\n\tunsigned char *mPrivateStringData;\n\tlong mPrivateAllocLength;\n\tlong mPrivateLength;\npublic:\n\tlong Length(void);\n\tconst char *CString();\n\tconst unsigned char *PString();\n};\n\ntypedef REALstringStruct *REALstring;\n\ntypedef void (*REALproc)(void);\n\nstruct REALdbDatabaseStruct;\ntypedef REALdbDatabaseStruct *REALdbDatabase;\n\nstruct REALdbCursorStruct;\ntypedef REALdbCursorStruct *REALdbCursor;\n\nstruct REALcontrolInstanceStruct;\ntypedef REALcontrolInstanceStruct *REALcontrolInstance;\n\nstruct REALgraphicsStruct;\ntypedef REALgraphicsStruct *REALgraphics;\n\nstruct REALobjectStruct;\ntypedef REALobjectStruct *REALobject;\n\nstruct REALfolderItemStruct;\ntypedef REALfolderItemStruct *REALfolderItem;\n\nstruct REALpictureStruct;\ntypedef REALpictureStruct *REALpicture;\n\nstruct REALsoundStruct;\ntypedef REALsoundStruct *REALsound;\n\nstruct REALappleEventStruct;\ntypedef REALappleEventStruct *REALappleEvent;\n\nstruct REALwindowStruct;\ntypedef REALwindowStruct *REALwindow;\n\nstruct REALpopupMenuStruct;\ntypedef REALpopupMenuStruct *REALpopupMenu;\n\nstruct REALmemoryBlockStruct;\ntypedef REALmemoryBlockStruct *REALmemoryBlock;\n\nstruct REALmovieStruct;\ntypedef REALmovieStruct *REALmovie;\n\nstruct REALmoviePlayerStruct;\ntypedef REALmoviePlayerStruct *REALmoviePlayer;\n\nstruct REALsocketStruct;\ntypedef REALsocketStruct *REALsocket;\n\n#define REALnoImplementation ((REALproc) nil)\n\nstruct REALmethodDefinition\n{\n\tREALproc function;\n\tREALproc setterFunction;\n\tconst char *declaration;\n};\n\n#define REALpropInvalidate 1\n#define REALpropRuntimeOnly 2\n\n#define REALstandardGetter ((REALproc) -1)\n#define REALstandardSetter ((REALproc) -1)\n\nstruct REALproperty\n{\n\tconst char *group;\n\tconst char *name;\n\tconst char *type;\n\tint flags;\n\tREALproc getter;\n\tREALproc setter;\n\tint param;\n\tREALproc editor;\n\tint enumCount;\n\tconst char **enumEntries;\n};\n\nstruct REALevent\n{\n\tconst char *declaration;\n\tint forSystemUse;\n};\n\nstruct REALeventInstance\n{\n\tconst char *name;\n\tREALproc implementation;\n};\n\nstruct REALbindingDescription\n{\n\tconst char *szInterface;\n\tconst char *szDescription;\n\tconst char *szPart;\n};\n\nstruct REALcontrolBehaviour\n{\n\tvoid (*constructorFunction)(REALcontrolInstance);\n\tvoid (*destructorFunction)(REALcontrolInstance);\n#ifdef WIN32\n\tvoid (*redrawFunction)(REALcontrolInstance, REALgraphics context);\n#else\n\tvoid (*redrawFunction)(REALcontrolInstance);\n#endif\n\tBoolean (*clickFunction)(REALcontrolInstance, int, int, int);\n\tvoid (*mouseDragFunction)(REALcontrolInstance, int, int);\n\tvoid (*mouseUpFunction)(REALcontrolInstance, int, int);\n\tvoid (*gainedFocusFunction)(REALcontrolInstance);\n\tvoid (*lostFocusFunction)(REALcontrolInstance);\n\tREALproc keyDownFunction;\n\tvoid (*openFunction)(REALcontrolInstance);\n\tvoid (*closeFunction)(REALcontrolInstance);\n\tvoid (*backgroundIdleFunction)(REALcontrolInstance);\n\tvoid (*drawOffscreenFunction)(REALcontrolInstance, REALgraphics context);\n\tvoid (*setSpecialBackground)(REALcontrolInstance);\n\tvoid (*constantChanging)(REALcontrolInstance, REALstring);\n\tvoid (*droppedNewInstance)(REALcontrolInstance);\n\n\tREALproc unusedFunction1;\n\tREALproc unusedFunction2;\n\tREALproc unusedFunction3;\n\tREALproc unusedFunction4;\n\tREALproc unusedFunction5;\n\tREALproc unusedFunction6;\n\tREALproc unusedFunction7;\n\tREALproc unusedFunction8;\n\tREALproc unusedFunction9;\n};\n\n#define kCurrentREALControlVersion 5\n\n#define REALcontrolAcceptFocus 1\n#define REALcontrolFocusRing 2\n#define REALinvisibleControl 4\n#define REALopaqueControl 8\n#define REALenabledControl 16\n\nstruct REALcontrol\n{\n\tint version;\n\tconst char *name;\n\tint dataSize;\n\tint flags;\n\tint toolbarPICT, toolbarDownPICT;\n\tint defaultWidth, defaultHeight;\n\tREALproperty *properties;\n\tint propertyCount;\n\tREALmethodDefinition *methods;\n\tint methodCount;\n\tREALevent *events;\n\tint eventCount;\n\tREALcontrolBehaviour *behaviour;\n\tint forSystemUse;\n\tREALeventInstance *eventInstances;\n\tint eventInstanceCount;\n\tconst char *interfaces;\n\tREALbindingDescription *bindDescriptions;\n\tint bindDescriptionCount;\n};\n\nstruct REALclassDefinition\n{\n\tint version;\n\tconst char *name;\n\tconst char *superName;\n\tint dataSize;\n\tint forSystemUse;\n\tREALproc constructor;\n\tREALproc destructor;\n\tREALproperty *properties;\n\tint propertyCount;\n\tREALmethodDefinition *methods;\n\tint methodCount;\n\tREALevent *events;\n\tint eventCount;\n\tREALeventInstance *eventInstances;\n\tint eventInstanceCount;\n\tconst char *interfaces;\n\tREALbindingDescription *bindDescriptions;\n\tint bindDescriptionCount;\n};\n\n#if !TARGET_WIN32\ntypedef void (*REALEventCallback)(EventRecord *event, long param);\n#endif\n\n#define kCurrentREALDatabaseVersion 1\n\ntypedef void (*REALDataSourceInterfaceProc)(void);\ntypedef REALdbDatabase (*REALDataSourceProc)(Ptr data, int dataLen);\n\nstruct dbDatabase;\nstruct dbTable;\nstruct dbCursor;\n\nstruct dbDate\n{\n\tshort year;\n\tshort month;\n\tshort day;\n};\n\nstruct dbTime\n{\n\tshort hour;\n\tshort minute;\n\tshort second;\n};\n\nstruct dbTimeStamp\n{\n\tshort year;\n\tshort month;\n\tshort day;\n\tshort hour;\n\tshort minute;\n\tshort second;\n};\n\nenum dbFieldType\n{\n\tdbTypeNull,\n\tdbTypeByte,\n\tdbTypeShort,\n\tdbTypeLong,\n\tdbTypeChar,\n\tdbTypeText,\n\tdbTypeFloat,\n\tdbTypeDouble,\n\tdbTypeDate,\n\tdbTypeTime,\n\tdbTypeTimeStamp,\n\tdbTypeCurrency,\n\tdbTypeBoolean,\n\tdbTypeDecimal,\n\tdbTypeBinary,\n\tdbTypeLongText,\t\t\t// deprecated; use dbTypeText\n\tdbTypeLongBinary,\t\t// deprecated; use dbTypeBinary\n\tdbTypeMacPICT,\n\tdbTypeUnknown = 255\n};\n\nstruct REALnewColumn\n{\n\tREALnewColumn *nextColumn;\n\tREALstring columnName;\n\tlong columnType;\n\tlong bAllowNULL;\n};\n\nstruct REALcolumnValue\n{\n\tREALcolumnValue *nextColumn;\n\tREALstring columnName;\n\tREALstring columnValue;\n};\n\nenum REALcolumnOperation\n{\n\trcOpEquals,\n\trcOpLessThan,\n\trcOpGreaterThan,\n\trcOpLessThanEqual,\n\trcOpGreaterThanEqual,\n\trcOpNotEqual,\n\trcOpLike,\n\trcOpNotLike,\n\trcOpIsNull,\n\trcOpIsNotNull,\n\n\trcOpAnd = 64,\n\trcOpOr\n};\n\nstruct REALcolumnConstraints\n{\n\tREALcolumnConstraints *left, *right;\n\tREALcolumnOperation columnOperation;\n\tREALstring column;\n\tREALstring value;\n};\n\nstruct REALgetColumn\n{\n\tREALgetColumn *next;\n\tREALstring column;\n};\n\nenum {\n\tdbEnginePrimaryKeySupported = 1,\n\tdbEngineAlterTableAddParens = 2,\n\tdbEngineDontUseBrackets = 4\n};\n\nstruct REALfieldUpdate\n{\n\tREALfieldUpdate *next;\n\tPtr tableField;\n\tint tableFieldLen;\n\tPtr recordKey;\n\tint recordKeyLen;\n\tREALstring value;\n};\n\nstruct REALdbEngineDefinition\n{\n\tint version;\n\tunsigned char forSystemUse;\n\tunsigned char flags1;\n\tunsigned char flags2;\n\tunsigned char flags3;\n\n\tvoid (*closeDatabase)(dbDatabase *); // void (*closeDatabase)(dbDatabase *);\n\n\tREALdbCursor (*getTableSchemaCursor)(dbDatabase *); // dbCursor *(*tableCursor)(dbDatabase *)) /* optional */\n\tREALdbCursor (*getFieldSchemaCursor)(dbDatabase *, REALstring); // dbCursor *(*fieldCursor)(dbDatabase *, REALstring)) /* optional */\n\n\tREALdbCursor (*directSQLSelect)(dbDatabase *, REALstring); // DatabaseCursorObject (*directSQLSelect)(dbDatabase *, REALstring selectString);\n\tvoid (*directSQLExecute)(dbDatabase *, REALstring); // void (*directSQLExecute)(dbDatabase *, REALstring executeString);\n\n\tvoid (*createTable)(dbDatabase *, REALstring, REALnewColumn *, unsigned char *, int); // void (*createTable)(dbDatabase *, REALstring name, REALnewColumn *columns, unsigned char *primaryKey, int primaryKeyCount);\n\tvoid (*addTableRecord)(dbDatabase *, REALstring, REALcolumnValue *); // void (*addTableRecord)(dbDatabase *, REALstring tableName, REALcolumnValue *values);\n\tREALdbCursor (*getTableCursor)(dbDatabase *, REALstring, REALgetColumn *, REALcolumnConstraints *); // DatabaseCursorObject *(*getTableCursor)(dbDatabase *, REALstring tableName, REALgetColumn *columns, REALcolumnConstraints *constraints);\n\n\tvoid (*updateFields)(dbDatabase *, REALfieldUpdate *fields);\n\tvoid (*addTableColumn)(dbDatabase *, REALstring, REALnewColumn *);\n\tREALdbCursor (*getDatabaseIndexes)(dbDatabase *, REALstring table);\n\n\tlong (*getLastErrorCode)(dbDatabase *);\n\tREALstring (*getLastErrorString)(dbDatabase *);\n\n\tvoid (*commit)(dbDatabase *);\n\tvoid (*rollback)(dbDatabase *);\n\n\tREALstring (*getProperty)(dbDatabase *, REALstring propertyName);\n\n\tREALproc unused1;\n\tREALproc unused2;\n\tREALproc unused3;\n\tREALproc unused4;\n\tREALproc unused5;\n\tREALproc unused6;\n\tREALproc unused7;\n\tREALproc unused8;\n\tREALproc unused9;\n\tREALproc unused10;\n};\n\nstruct REALdbTableDefinition\n{\n\tint version;\n\tint forSystemUse;\n\n\tREALproc closeTable; // void (*closeTable)(dbTable *);\n\tREALproc tableCursor; // dbCursor *(*tableCursor)(dbTable *);\n};\n\nstruct REALcursorUpdate\n{\n\tREALcursorUpdate *next;\n\tint fieldIndex;\n\tREALstring columnValue;\n};\n\nstruct REALdbCursorDefinition\n{\n\tint version;\n\tint forSystemUse;\n\n\tvoid (*closeCursor)(dbCursor *);\n\tint (*cursorColumnCount)(dbCursor *); // int (*cursorColumnCount)(dbCursor *);\n\tREALstring (*cursorColumnName)(dbCursor *, int column); // REALstring (*cursorColumnName)(dbCursor *, int column); /* optional */\n\tint (*cursorRowCount)(dbCursor *); // int (*cursorRowCount)(dbCursor *); /* optional */\n\tvoid (*cursorColumnValue)(dbCursor *, int, Ptr *, dbFieldType *, int *); // void (*cursorColumnValue)(dbCursor *, int column, Ptr *value, dbFieldType *type, int *length);\n\tvoid (*cursorReleaseValue)(dbCursor *); // void (*cursorReleaseValue)(dbCursor *); /* optional */\n\tBoolean (*cursorNextRow)(dbCursor *); // Boolean (*cursorNextRow)(dbCursor *);\n\tvoid (*cursorDelete)(dbCursor *); // void (*cursorDelete)(dbCursor *);\n\tvoid (*cursorDeleteAll)(dbCursor *); // void (*cursorDeleteAll)(dbCursor *);\n\tBoolean (*cursorFieldKey)(dbCursor *, int, Ptr *, int *, Ptr *, int *);\n\tvoid (*cursorUpdate)(dbCursor *, REALcursorUpdate *fields);\n\tvoid (*cursorEdit)(dbCursor *);\t\t\t// called by dbCursor.Edit in RB\n\tvoid *dummy4;\n\tvoid *dummy5;\n\tvoid *dummy6;\n\tvoid *dummy7;\n\tvoid *dummy8;\n\tvoid *dummy9;\n\tvoid *dummy10;\n};\n\n#define FieldOffset(type, field) (long)(&((type *) 0)->field)\n\nextern \"C\" {\nvoid PluginEntry(void);\n}\n\n#endif",
+   "shared": true,
+   "chars": 10891
+  },
+  {
+   "file": "IrDAPack.sit/IrDA Package Installer 0.1.4/Plugin Source/Supporting Code/SDK 3.0.1a2/Includes/winheader.h",
+   "kind": "source",
+   "text": "// WinHeader.h\n//\n// This file declares macros and functions needed for Win32 compilation\n// of plugins using the REALbasic Plugin SDK.  This file should be\n// set as the prefix file for your Windows (x86) target.  In addition,\n// you'll need to add the \"Win32-x86 Support\" folder to the system\n// access paths.\n//\n// © 1997-2001 REAL Software Inc. -- All Rights Reserved\n\n#ifndef WINHEADER_H\n#define WINHEADER_H\n\n#include <Win32Headers.mch>\n\nnamespace QT {\n\t#include <QTML.h>\n\t#include <Movies.h>\n}\n\ntypedef unsigned char Boolean;\ntypedef char *Ptr;\nstruct Rect\n{\n\tshort top, left, bottom, right;\n};\n\nstruct Point\n{\n\tshort v, h;\n};\n\n#ifdef nil\n  #undef nil\n#endif\n#define nil 0\n\n#ifndef true\n\t#define true 1\n\t#define false 0\n#endif\n\nlong TickCount(void);\nBoolean PtInRect(const Point &pt, Rect *rBounds);\nBoolean SectRect(Rect *rect1, Rect *rect2, Rect *resultRect);\nPtr NewPtr(int len);\nvoid DisposePtr(Ptr p);\n\n#endif",
+   "shared": true,
+   "chars": 920
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "IrDAPack.sit",
+   "size": 583386,
+   "role": "archive",
+   "download": "added/macos/IrDA Package Installer/IrDAPack.sit",
+   "added": true
+  },
+  {
+   "file": "IrDAPack.sit/IrDA Package Installer 0.1.4/.DS_Store",
+   "size": 6148,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "IrDAPack.sit/IrDA Package Installer 0.1.4/Newton IrDA Installer",
+   "size": 1357816,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "IrDAPack.sit/IrDA Package Installer 0.1.4/Readme.txt",
+   "size": 1065,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "IrDAPack.sit/IrDA Package Installer 0.1.4/Plugins/Icon\r",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "IrDAPack.sit/IrDA Package Installer 0.1.4/Plugins/TT's CTB Plugin",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "IrDAPack.sit/IrDA Package Installer 0.1.4/IrDA Package Installer Sources/NewtIrDA.rb",
+   "size": 134168,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "IrDAPack.sit/IrDA Package Installer 0.1.4/IrDA Package Installer Sources/.DS_Store",
+   "size": 6148,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "IrDAPack.sit/IrDA Package Installer 0.1.4/IrDA Package Installer Sources/Docking Protocol/Icon\r",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "IrDAPack.sit/IrDA Package Installer 0.1.4/IrDA Package Installer Sources/Docking Protocol/Newton Docking Protocol Read Me",
+   "size": 762,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "IrDAPack.sit/IrDA Package Installer 0.1.4/IrDA Package Installer Sources/Docking Protocol/Newton Docking Protocol.txt",
+   "size": 64840,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "IrDAPack.sit/IrDA Package Installer 0.1.4/Plugin Source/Plugin Source.cpp",
+   "size": 13841,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "IrDAPack.sit/IrDA Package Installer 0.1.4/Plugin Source/Plugin Prj.pro4",
+   "size": 232684,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "IrDAPack.sit/IrDA Package Installer 0.1.4/Plugin Source/Version Info.rsrc",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "IrDAPack.sit/IrDA Package Installer 0.1.4/Plugin Source/Supporting Code/TT's Plugin Support.cp",
+   "size": 3997,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "IrDAPack.sit/IrDA Package Installer 0.1.4/Plugin Source/Supporting Code/TTs_WinHeader.h",
+   "size": 1353,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "IrDAPack.sit/IrDA Package Installer 0.1.4/Plugin Source/Supporting Code/QuitHandler.h",
+   "size": 311,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "IrDAPack.sit/IrDA Package Installer 0.1.4/Plugin Source/Supporting Code/TTs_PluginMain.cpp",
+   "size": 47149,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "IrDAPack.sit/IrDA Package Installer 0.1.4/Plugin Source/Supporting Code/QuitHandler.cp",
+   "size": 1254,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "IrDAPack.sit/IrDA Package Installer 0.1.4/Plugin Source/Supporting Code/TTs_WinHeader.cpp",
+   "size": 2438,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "IrDAPack.sit/IrDA Package Installer 0.1.4/Plugin Source/Supporting Code/TT's Plugin Support.h",
+   "size": 425,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "IrDAPack.sit/IrDA Package Installer 0.1.4/Plugin Source/Supporting Code/SDK 3.0.1a2/Includes/winheader.h",
+   "size": 922,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "IrDAPack.sit/IrDA Package Installer 0.1.4/Plugin Source/Supporting Code/SDK 3.0.1a2/Includes/rb_plugin.h",
+   "size": 9631,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "IrDAPack.sit/IrDA Package Installer 0.1.4/Plugin Source/Supporting Code/SDK 3.0.1a2/Includes/REALplugin.h",
+   "size": 10892,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "IrDAPack.sit/IrDA Package Installer 0.1.4/Plugin Source/Supporting Code/SDK 3.0.1a2/Includes/CarbonHeaders.h",
+   "size": 153,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "IrDAPack.sit/IrDA Package Installer 0.1.4/Plugin Source/Supporting Code/SDK 3.0.1a2/Glue Code/Icon\r",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "IrDAPack.sit/IrDA Package Installer 0.1.4/Plugin Source/Supporting Code/SDK 3.0.1a2/Glue Code/winheader.cpp",
+   "size": 2222,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "IrDAPack.sit/IrDA Package Installer 0.1.4/Plugin Source/Supporting Code/SDK 3.0.1a2/Glue Code/PluginMain.cpp",
+   "size": 46931,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "IrDAPack.sit/IrDA Package Installer 0.1.4/Plugin Source/Supporting Code/DCon SDK 1.0/DCon SDK ReadMe",
+   "size": 3701,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "IrDAPack.sit/IrDA Package Installer 0.1.4/Plugin Source/Supporting Code/DCon SDK 1.0/Libraries/DConPPC.xcoff",
+   "size": 4900,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "IrDAPack.sit/IrDA Package Installer 0.1.4/Plugin Source/Supporting Code/DCon SDK 1.0/Libraries/DConCWPPC.lib",
+   "size": 4668,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "IrDAPack.sit/IrDA Package Installer 0.1.4/Plugin Source/Supporting Code/DCon SDK 1.0/Libraries/DCon68K.o",
+   "size": 1194,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "IrDAPack.sit/IrDA Package Installer 0.1.4/Plugin Source/Supporting Code/DCon SDK 1.0/Libraries/DConCW68K (4i_8d).lib",
+   "size": 3242,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "IrDAPack.sit/IrDA Package Installer 0.1.4/Plugin Source/Supporting Code/DCon SDK 1.0/Headers/DCon.h",
+   "size": 1420,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

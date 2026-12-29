@@ -1,0 +1,49 @@
+{
+ "id": "games-reptile1-0",
+ "docs": [
+  {
+   "file": "reptile-1.0.sit/RepTile v1.0/readme.txt",
+   "kind": "text",
+   "text": "readme.txt for RepTile v1.0  2/12/96\n\n     ====================================\n             RepTile version 1.0\n     Copyright (c)1996, Namba One Systems\n          by Kimiko & Tetuso Namba\n            All rights reserved.\n     ====================================\n\n\n1. Introduction\n\n  This is a puzzle program for the Newton. It's another jump-over-the-\n  peg-till-you-are-left-with-only-one-peg type of game with a few little\n  twists. This game provides 10 skill levels to play at.\n\n  If you like this game, please try our \"Little Peking v1.2,\" another\n  puzzle game for the Newton, and it's free.\n\n\n2. Distribution of This Program\n\n  This program is freeware. You are free to give it away to your friends and\n  family members. Be sure to pass this readme file along with the program.\n\n  If you upload this program to a BBS or FTP site, please notify us by\n  sending email afterwards.\n\n\n3. Requirements\n\n  This program was tested on the MP-120 with Newton OS 1.3. It should\n  work on other models with the same OS.  We have not tested on the OS 2.0.\n  The program takes up about 30KB of memory and consumes about 9KB of heap.\n\n\n4. How to Play\n\n  A. Start A New Game\n\n    When you start the game for the first time, a game board appears after\n    a little pause. In the upper left corner of the screen, you find the\n    picker labeled [level]. Select the skill level by tapping this picker;\n    the game starts immediately. The default level is \"trivial\" and that's\n    what it says.\n\n    After you finish your game succesfully, start another game by tapping\n    the [New Game] button located at the bottom of the screen.\n\n  B. Object\n\n    The object of this game is to eliminate all tiles but the last one by\n    jumping over one tile after another.\n\n  C. Eliminating Tiles\n\n    You can eliminate a tile by moving a tile over another tile and landing\n    on an empty space or on a tile of same kind. You can move a tile in all\n    directions: up, down, right, left and diagonally, provided you have\n    the tile to jump over and the empty space or the tile of same kind to\n    land on.\n\n    In actualyty, you tap on a tile that you want to move and then you\n    tap the location you want to move to. Simple, no?\n\n  D. Displaying Legal Moves\n\n    The program can examine all possible moves for you. Tap the\n    \"Mmagnifying glass\" button next to the \"U-turn\" button. Each time you\n    tap the button, matching tiles will flash a few times.\n\n  E. Undoing Moves\n\n     You can undo your moves all the way up to the initial tile layout.\n     Tap the white \"U-turn\" button next to the [X] button. Each time you\n     tap the button, you undo one move.\n\n     Note:\n       Do not use the regular \"Undo\" button. It won't do you any good.\n\n  F. Starting It Over\n\n    If you are stuck, you can tap the \"Start It Over\" button next to the\n    \"New Game\" button. All moves you have made will be undone right before\n    your eyes.\n\n  G. Score Records\n\n    Top ten scores are kept. To view the records tap the [Hi Score] in the\n    [i] button. Scores are calculated based on the number of moves and the\n    number of tiles elimnated by each move, and of course, the skill level.\n\n\n5. Please Donate\n\n  Writing a program and maintaining it takes a lot of efforts. If you find this\n  program interesting, please donate some money to us.  We are going to port\n  this program to OS 2.0 as soon as we obtain the new MP-120. Comments, bug\n  reports and suggestions are welcome.\n\n  Ms. Kimiko Namba\n  46-11-203 Minami-cho, Itabashi,\n  Tokyo 173, Japan\n\n  phone: +81-3-3530-8058\n  fax:   +81-3-5966-9243\n  email: gcg00536@niftyserve.or.jp\n\n\n6. Update History\n\n   V1.0  02/12/96   Newly created.\n\n-- Thank you. --",
+   "chars": 3689
+  },
+  {
+   "file": "reptile-1.0.sit/RepTile v1.0/能書き.txt",
+   "kind": "text",
+   "text": "readme.txt for RepTile v1.0  2/12/96\n\n     ====================================\n        ÉåÉvÉ^ÉCÉã(RepTile) version 1.0\n     Copyright (c)1996, Namba One Systems\n          by Kimiko & Tetuso Namba\n            All rights reserved.\n     ====================================\n\nÇPÅDÇÕÇ∂ÇﬂÇ…\n\nÅ@Newtonå¸ÇØÇÃÉpÉYÉãÉQÅ[ÉÄÇ≈Ç∑ÅBâÊñ Ç…åªÇÍÇÈÉ{Å[ÉhÇÃè„Ç≈ÅAÉ^ÉCÉã\nÅ@Çà⁄ìÆÇµÇƒÅAëºÇÃÉ^ÉCÉãÇè¡ÇµÇƒÇ‰Ç≠Ç∆Ç¢Ç§ÅAÇÊÇ≠Ç†ÇÈÉQÅ[ÉÄÇ≈Ç∑ÅB\nÅ@Ç≈Ç‡ÅAÇøÇÂÇ¡Ç∆êVÇµÇ¢ñ Ç‡Ç†Ç¡ÇƒÅAäyÇµÇ≠óVÇ◊ÇÈÇÊÇ§Ç…Ç≈Ç´ÇΩÇ∆évÇ¡\nÅ@ÇƒÇ¢Ç‹Ç∑ÅB\n\nÅ@ÉåÉxÉãÇÕ10íiäKÇ†ÇËÇ‹Ç∑ÇÃÇ≈ÅAåãç\\í∑Ç≠óVÇ◊Ç‹Ç∑ÅBéÑÇΩÇøÇ™çÏÇ¡ÇΩ\nÅ@ÉtÉäÅ[ÉEÉFÉAÅuè¨ñkãû v1.2ÅvÇ‡Ç†ÇËÇ‹Ç∑ÇÃÇ≈ÅAÇÊÇÎÇµÇ≠ÅB\n\n\nÇQÅDÉvÉçÉOÉâÉÄÇÃîzïzÇ…Ç¬Ç¢Çƒ\n\nÅ@Ç±ÇÃÉ\\ÉtÉgÇÕÉtÉäÅ[ÉEÉFÉAÇ≈Ç∑ÅBé©óRÇ…óFíBÇ‚ímêlÇ…îzïzÇµÇƒâ∫Ç≥Ç¢ÅB\nÅ@ÇµÇ©ÇµÅAÇ±ÇÃÉ\\ÉtÉgÉEÉFÉAÇîzïzÇ∑ÇÈÇ±Ç∆Ç…ÇÊÇ¡ÇƒÅAã‡ëKìIóòâvÇéÛ\nÅ@ÇØÇÈÇ±Ç∆ÇÕãñÇ≥ÇÍÇ‹ÇπÇÒÅB\n\nÅ@Ç‹ÇΩÅAëºÇÃBBSÇ‚ÉlÉbÉgÉèÅ[ÉNÉTÅ[ÉrÉXìôÇ…ì]ç⁄Ç∑ÇÈèÍçáÇÕÅAéñå„ïÒçê\nÅ@Ç≈åãç\\Ç≈Ç∑Ç©ÇÁÅAçÏé“Ç…Ç≤àÍïÒâ∫Ç≥Ç¢ÅB\n\n\nÇRÅDìÆçÏä¬ã´\n\nÅ@åªç›MP-120 (Newton OS v1.3)Ç≈ÇµÇ©ìÆçÏÇämîFÇµÇƒÇ¢Ç‹ÇπÇÒÇ™ÅAëºÇÃ\nÅ@ã@éÌÇ≈Ç‡ìÆÇ≠ÇÕÇ∏Ç≈Ç∑ÅBOS2.0Ç…ä÷ÇµÇƒÇÕïsñæÇ≈Ç∑ÅB\n\nÅ@ÉÅÉÇÉäÇÕñÒ30KBïKóvÇ≈Ç∑ÅBÇ‹ÇΩÅAÉqÅ[ÉvÇñÒ9KBè¡îÔÇµÇ‹Ç∑ÅB\n\n\nÇSÅDóVÇ—ï˚\n\nÅ@Ç`ÅDÉQÅ[ÉÄÇÃäJén\n\nÅ@Å@ÉvÉçÉOÉâÉÄÇç≈èâÇ…óßÇøÇ†Ç∞ÇÈÇ∆ÅAè≠Çµéûä‘ÇÇ®Ç¢ÇƒÇ©ÇÁÅAÉ{Å[Éh\nÅ@Å@Ç™âÊñ Ç…åªÇÍÇ‹Ç∑ÅBâÊñ ç∂è„ÇÃÅuLevelÅvÇâüÇ∑Ç∆ÅA10íiäKÇÃÉåÉxÉã\nÅ@Å@Ç™ï\\é¶Ç≥ÇÍÇ‹Ç∑ÅBÇ®çDÇ´Ç»ÉåÉxÉãÇëIëÇµÇƒâ∫Ç≥Ç¢ÅBàÍî‘ä»íPÇ»ÇÃ\nÅ@Å@ÇÕÅuTrivialÅvÉåÉxÉãÇ≈ÅAÇ±ÇÍÇÕí¥èâêSé“å¸ÇØÇÃÇ‡ÇÃÇ≈Ç∑ÅB\n\nÅ@Å@âÊñ â∫ÇÃÅuNew GameÅvÇÃÉ{É^ÉìÇÉNÉäÉbÉNÇ∑ÇÈìxÇ…êVÇµÇ¢ëgÇ›çáÇÌ\nÅ@Å@ÇπÇ™åªÇÍÇ‹Ç∑ÅBÇΩÇæÇµÅAÇ±ÇÃÉ{É^ÉìÇÉQÅ[ÉÄÇÃìríÜÇ≈âüÇ∑Ç∆ÅAÇªÇÍ\nÅ@Å@Ç‹Ç≈ÇÃÉXÉRÉAÇ»Ç«ÇÕÇ∑Ç◊ÇƒÉNÉäÉAÇ≥ÇÍÇƒÇµÇ‹Ç¢Ç‹Ç∑ÅB\n\nÅ@ÇaÅDÉãÅ[Éã\n\nÅ@Å@ÉãÅ[ÉãÇÕä»íPÇ≈Ç∑ÅBÉ{Å[Éhè„ÇÃÉ^ÉCÉãÇëIëÇµÅAè„â∫ç∂âEÅAéŒÇﬂÇ…\nÅ@Å@Ç†ÇÈÉ^ÉCÉãÇÃè„ÇÇ–Ç∆Ç¬îÚÇ—âzÇµÇ‹Ç∑ÅBîÚÇ—âzÇµÇΩêÊÇ™ÅAãÛîíÇ©ìØ\nÅ@Å@Ç∂éÌóﬁÇÃÉ^ÉCÉãÇ»ÇÁÅAä‘Ç…Ç†ÇÈÉ^ÉCÉãÇ™è¡Ç¶Ç‹Ç∑ÅB\n\nÅ@Å@ç≈å„Ç…ÇPñáÇæÇØÉ^ÉCÉãÇ™écÇ¡ÇΩÇÁÅAÉQÅ[ÉÄèIóπÇ≈Ç∑ÅB\n\nÅ@ÇbÅDÉ^ÉCÉãÇÃè¡Çµï˚\n\nÅ@Å@É^ÉCÉãÇÕÇRéÌóﬁÇ†ÇËÅAïKÇ∏ÇªÇÍÇºÇÍìØÇ∂êîÇÃÉ^ÉCÉãÇ™É{Å[ÉhÇ…åªÇÍ\nÅ@Å@Ç‹Ç∑ÅBÇ‹Ç∏ÅAìÆÇ©ÇµÇΩÇ¢É^ÉCÉãÇÉNÉäÉbÉN(tap)ÇµÇƒÅAà⁄ìÆêÊÇÃà \nÅ@Å@íuÇÉNÉäÉbÉNÇµÇ‹Ç∑ÅBà⁄ìÆêÊÇÕÅAãÛîíÇ†ÇÈÇ¢ÇÕìÆÇ©Ç∑É^ÉCÉãÇ∆ìØÇ∂\nÅ@Å@éÌóﬁÇÃÉ^ÉCÉãÇ≈Ç»ÇØÇÍÇŒÇ»ÇËÇ‹ÇπÇÒÅB\n\nÅ@Å@à⁄ìÆêÊÇ™ãÛîíÇÃèÍçáÇÕÅAä‘ÇÃÉ^ÉCÉãÇ™ÇPñáè¡Ç¶ÅAìØÇ∂éÌóﬁÇÃÉ^ÉCÉã\nÅ@Å@Ç…à⁄ìÆÇ∑ÇÈèÍçáÇÕÅAçáåvÇQñáÇ™è¡Ç¶Ç‹Ç∑ÅBìñëRÇQñáè¡ÇµÇΩï˚Ç™çÇìæ\nÅ@Å@ì_ÇìæÇÁÇÍÇ‹Ç∑ÅB\n\nÅ@ÇcÅDéËÇíTÇ∑\n\nÅ@Å@âÊñ â∫ÇÃÅuíéä·ãæÅvÉ{É^ÉìÇâüÇ∑ìxÇ…É{Å[Éhè„Ç≈ìÆÇ©ÇπÇÈéËÇ™ÅAñà\nÅ@Å@âÒï\\é¶Ç≥ÇÍÇ‹Ç∑ÅBÇ¬Ç‹ÇËÅAÉ^ÉCÉãÇ™ì_ñ≈ÇµÇ‹Ç∑ÅB\n\nÅ@ÇdÅDàÍéËñﬂÇÈ\n\nÅ@Å@âÊñ â∫ÇÃÅuÇtÉ^Å[ÉìÅvÉ{É^ÉìÇâüÇ∑Ç∆ÅAàÍéËëOÇ…ñﬂÇÈÇ±Ç∆Ç™Ç≈Ç´Ç‹\nÅ@Å@Ç∑ÅBÇ±ÇÍÇâüÇµë±ÇØÇÈÇ∆ÅAç≈èâÇÃâÊñ Ç‹Ç≈ñﬂÇÈÇ±Ç∆Ç™Ç≈Ç´Ç‹Ç∑ÅB\n\nÅ@Å@íçà”ÅF\nÅ@Å@Å@Å@í èÌÇÃÅuUndoÅvÉ{É^ÉìÇÕì≠Ç´Ç‹ÇπÇÒÅB\n\nÅ@ÇeÅDÉQÅ[ÉÄÇÇ‚ÇËíºÇ∑\n\nÅ@Å@éËãlÇ‹ÇËÇ…Ç»Ç¡ÇΩÇÁÅAÇ±ÇÃÅuÇ‚ÇËíºÇµÅvÉ{É^ÉìÇâüÇµÇƒâ∫Ç≥Ç¢ÅBâÊ\nÅ@Å@ñ â∫ÇÃÅuNew GameÅvÇÃâEÇ…Ç†ÇÈÉ{É^ÉìÇ≈Ç∑ÅBç°Ç‹Ç≈ÇÃéËÇ™ëSÇƒå≥í \nÅ@Å@ÇËÇ…Ç»Ç¡Çƒï\\é¶Ç≥ÇÍÇ‹Ç∑ÅB\n\nÅ@ÇfÅDìæì_ãLò^\n\nÅ@Å@É{Å[Éhè„ÇÃÉ^ÉCÉãÇ™ëSÇƒñ≥Ç≠Ç»Ç¡ÇΩéûì_Ç≈ÅAÉQÅ[ÉÄÇÃìæì_Ç™ãLò^Ç≥\nÅ@Å@ÇÍÇ‹Ç∑ÅBç≈çÇìæì_ÇÃãLò^Çï\\é¶Ç∑ÇÈÇ…ÇÕÅuiÅvÉ{É^ÉìÇâüÇµÇƒÅA\nÅ@Å@ÅuHi ScoreÅvÇëIëÇµÇƒâ∫Ç≥Ç¢ÅBçÇìæì_Ç™ÇPÇOà Ç‹Ç≈ï\\é¶Ç≥ÇÍÇ‹Ç∑ÅB\n\nÅ@Å@ìæì_ÇÕÉ^ÉCÉãÇìÆÇ©ÇµÇΩêîÅAàÍìxÇ…è¡ÇµÇΩÉ^ÉCÉãêîÅAÇªÇµÇƒÉåÉxÉã\nÅ@Å@ÇÇ‡Ç∆Ç…åvéZÇ≥ÇÍÇ‹Ç∑ÅB\nÅ@Å@\n\nÇTÅDéxâáÅEäÒïtÇÃÇ®äËÇ¢\n\nÅ@ÉtÉäÅ[ÉEÉFÉAÇ∆åæÇ¡ÇƒÇ‡ÅAäJî≠Ç…ÇÕÇªÇÍÇ»ÇËÇÃéûä‘Ç∆òJóÕÇ™ïKóvÇ≈Ç∑ÅB\nÅ@Ç≥ÇÁÇ…ó«Ç¢ÉvÉçÉOÉâÉÄÇ…ÇµÇƒÇ¢Ç≠ÇΩÇﬂÇ…Ç‡ÅAäFÇ≥ÇÒÇÃéxâáÅEäÒïtÇ»Ç«\nÅ@ÇÇ®äËÇ¢ÇµÇ‹Ç∑ÅBÇ≤à”å©ÅAÉoÉOÇÃïÒçêÇ‚äÒïtã‡Åiê}èëåîÅAÇ®Ç‡ÇøÇ·åîÅA\nÅ@ÉrÅ[ÉãåîìôÅjÇâ∫ãLÇÃèZèäÇ‹Ç≈Ç®äÒÇπÇ≠ÇæÇ≥Ç¢ÅB\n\nÅ@ìÔîgÅ@ìNïvÅEãMî¸éq\n\nÅ@Åß173 ìåãûìsî¬ã¥ãÊìÏí¨46-11-203\n  email: GCG00536@niftyserve.or.jp\n\n\nÇUÅDÉAÉbÉvÉfÅ[ÉgÇÃãLò^\n\n 02/12/96 Version 1.0\têVãKçÏê¨\n\n -- end of file --",
+   "chars": 3496
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "reptile-1.0.sit",
+   "size": 15820,
+   "role": "archive",
+   "download": "added/games/RepTile1.0/reptile-1.0.sit",
+   "added": true
+  },
+  {
+   "file": "reptile-1.0.sit/RepTile v1.0/RepTile10.pkg",
+   "size": 29212,
+   "role": "package",
+   "download": "unpacked/f71c3eeab6ea/RepTile10.pkg",
+   "added": true
+  },
+  {
+   "file": "reptile-1.0.sit/RepTile v1.0/能書き.txt",
+   "size": 3502,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "reptile-1.0.sit/RepTile v1.0/readme.txt",
+   "size": 3723,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

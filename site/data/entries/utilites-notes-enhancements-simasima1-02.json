@@ -1,0 +1,120 @@
+{
+ "id": "utilites-notes-enhancements-simasima1-02",
+ "docs": [
+  {
+   "file": "simasimasource.sit/simasima/Installation.def",
+   "kind": "text",
+   "text": "partData := {\n\tviewDef:\tGetLayout(\"viewDef\"),\n\tdataDef:\tGetLayout(\"dataDef\"),\n\tPrintFormat: GetLayout(\"PrintFormat\"),\n};\n\n\nInstallScript := func(partFrame, removeFrame)\nbegin\n\tRegDataDef(kDataSym, partFrame.partData.dataDef);\n\tRegisterViewDef(partFrame.partData.viewDef, kDataSym);\n\tRegisterViewDef(partFrame.partData.PrintFormat, kDataSym);\n\tRegisterViewDef({_proto: @490}, kDataSym);\nend;\n\n\nRemoveScript := func(removeFrame)\nbegin\n\tUnRegisterViewDef('default, kDataSym);\n\tUnRegisterViewDef('simFormat, kDataSym);\n\tUnRegisterViewDef('targetFrameFormat, kDataSym);\n\n\tUnRegDataDef(kDataSym);\nend;",
+   "chars": 595
+  },
+  {
+   "file": "simasimasource.sit/simasima/simasima.def",
+   "kind": "text",
+   "text": "constant kNameT\t:=\"\\u3057307e3057307e\\u\";\nconstant kDataSym\t:= kAppSymbol;\nconstant kDataName\t:=kNameT;\n\nconstant kSuperSym\t:= 'notes;\n\nconstant kEmptyT\t:=\"\\u7A7A306E30C730FC30BF\\u\";\n\n\nconstant kDefaultHeight := 200;\n\n\nDefConst('kTapActionFunc,\n\tfunc()\n\tbegin\n\t\tGetRoot():Notify(kNotifyQAlert,kNameT&&\"1.02\",\"©2000 Syu Tsuzuki\\n\\nsyut@air.linkclub.or.jp\\nhttp://www.linkclub.or.jp/~syut/\");\n\tend);\nSetPartFrameSlot( 'text, kNameT);\nSetPartFrameSlot('tapAction,kTapActionFunc);",
+   "chars": 476
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "simasima.sit",
+   "size": 4220,
+   "role": "archive",
+   "download": "added/utilites/notes_enhancements/SimaSima1.02/simasima.sit",
+   "added": true
+  },
+  {
+   "file": "simasima.zip",
+   "size": 3017,
+   "role": "archive",
+   "download": "added/utilites/notes_enhancements/SimaSima1.02/simasima.zip",
+   "added": true
+  },
+  {
+   "file": "simasimasource.sit",
+   "size": 12128,
+   "role": "archive",
+   "download": "added/utilites/notes_enhancements/SimaSima1.02/simasimasource.sit",
+   "added": true
+  },
+  {
+   "file": "simasima.sit/simasima1.02.pkg",
+   "size": 6116,
+   "role": "package",
+   "download": "unpacked/8e98054ef26a/simasima1.02.pkg",
+   "added": true
+  },
+  {
+   "file": "simasima.zip/simasima.pkg",
+   "size": 6116,
+   "role": "package",
+   "download": "unpacked/8e98054ef26a/simasima.pkg",
+   "added": true
+  },
+  {
+   "file": "simasima1.02.pkg",
+   "size": 6116,
+   "role": "package",
+   "download": "added/utilites/notes_enhancements/SimaSima1.02/simasima1.02.pkg",
+   "added": true
+  },
+  {
+   "file": "simasimasource.sit/simasima/simasima.rsrc",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "simasimasource.sit/simasima/.DS_Store",
+   "size": 6148,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "simasimasource.sit/simasima/simasima.def",
+   "size": 477,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "simasimasource.sit/simasima/simasima1.02.pkg",
+   "size": 6116,
+   "role": "package",
+   "download": "unpacked/8e98054ef26a/simasima1.02.pkg",
+   "added": true
+  },
+  {
+   "file": "simasimasource.sit/simasima/dataDef",
+   "size": 1799,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "simasimasource.sit/simasima/viewDef",
+   "size": 4224,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "simasimasource.sit/simasima/simasima.prj",
+   "size": 1390,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "simasimasource.sit/simasima/PrintFormat",
+   "size": 844,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "simasimasource.sit/simasima/Installation.def",
+   "size": 597,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

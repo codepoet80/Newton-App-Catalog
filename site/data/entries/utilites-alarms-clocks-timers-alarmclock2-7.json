@@ -12,6 +12,12 @@
    "kind": "text",
    "text": "AlarmClock Version HistoryLast Update: March 9, 1998Copyright 1995-1998 Foundation Systems and Adam Tow\n\nWhat's New in AlarmClock 2.7\n\n o AlarmClock is now free. o Stop button is now smaller than the Snooze button. o Added more delay options. o Minor UI fixes. o Reduced the size of the application from 36K to 27K. o Updated the help view. o Updated the about box.  What's New in AlarmClock 2.6\n\n  o If a user does not have NewtonID installed,\nAlarmClock will still work ... it just won't\nregister until the user installs NewtonID.  o Fixed a bug that caused AlarmClock to crash on\nstartup if the user hadn't installed NewtonID.  o Removed the \"Use System Alarm Settings\" preference.  o Added a \"Backlight off on ring\" so the backlight\ndoesn't turn on everytime AlarmClock activates.\nWhat's New in AlarmClock 2.5?\n\n  o Fixed a bug that caused alarms to not go off after\nthe user has set one.  o System sound volume is restored when an alarm is stopped\nor snoozed.\nWhat's New in AlarmClock 2.4?\n\n  o Revised support for NewtonID. You need to have created\nfor yourself a NewtonID for this application to run.  o Changed the registration code scheme. Previous registration\ncodes for AlarmClock 2.3 and below no longer work in\nAlarmClock 2.4.  o Added a pref for controlling the delay between alarm rings.\nChoose from 400 milliseconds to 3 seconds.  o Changed the about screen.What's New in AlarmClock 2.3?\n\n  o Fixed a conflict with BarKeep that prevented AlarmClock\nfrom operating properly.  o Setting the clock from the digital clock face now automatically\nsets the alarm.What's New in AlarmClock 2.2?\n\n   o QuickAlarms now automatically set the alarm when chosen.  o Backlight turns on when alarms go off.  o Update the about screen.  o Increased number of alarms before disabling to 100.  o Added registration directly to AlarmClock.",
    "chars": 1835
+  },
+  {
+   "file": "alarmclock-2.7-source.sit.hqx/AlarmClock 2.7 Source Code/Project Data",
+   "kind": "text",
+   "text": "constant kVersionStr := \"2.7\";\nconstant kSharewareFee := 0;\nconstant kAppTitle := \"AlarmClock\" && kVersionStr;\nconstant kHelpTitle := \"AlarmClock Help\";\n\n\nconstant kRegistrationType := 1;\n\n\nconstant kSoundKey := '|Sound:Clock:ATOW|;\nconstant kSound2Key := '|Sound2:Clock:ATOW|;\n\nconstant kDayMinutes := 1440;\nconstant kPowerStop := 0;\nconstant kPowerSnooze := 1;\nconstant kIdleTime := 400;\nconstant kRegLimit := 50;\nconstant kAlarmOnText := \"ON\";\nconstant kAlarmOffText := \"OFF\";\n\nconstant kGestalt_BackLight := '[0x02000007, [struct, boolean], 1];\n\nconstant kMessage_AlarmPresent := \"That quick alarm has already been entered.\";\n\nconstant kMessage_AlarmNotFound := \"The quick alarm could not be found.\\nRemember, to remove\" &&\n\t\t\t\t\t\t\t\t   \"a quick alarm, first select it from the QA list. Then\" &&\n\t\t\t\t\t\t\t\t   \"choose 'Remove QAlarm' from the 'QuickAlarm' button\";\n\nconstant kHelp_About := \"AlarmClock is the ultimate alarm clock for the Newton™.\" &&\n\t\t\t\t\t\t\"This application is for all those who forget to bring their\" &&\n\t\t\t\t\t\t\"travel clocks on business trips and during vacation, have bad\" &&\n\t\t\t\t\t\t\"experiences with absent-minded hotels, or just do not like\" &&\n\t\t\t\t\t\t\"the current alarm clock implementation.\\n\\n\" &\n\t\t\t\t\t\t\"AlarmClock is loud, annoying, and configurable, exactly what\" &&\n\t\t\t\t\t\t\"you are looking for in an travel clock!\";\n\nconstant kHelp_Setting := \"There are three ways to set alarms:\\n\" &\n\t\t\t\t\t\t  \"• Digital — Tap on the view labelled 'Alarm: xx:xx am/pm' and a\" &&\n\t\t\t\t\t\t  \"digital set clock view will appear. Change the time and close the\" &&\n\t\t\t\t\t\t  \"clock view to save the new alarm time\\n\" &\n\t\t\t\t\t\t  \"• Analog — Manipulate the minute and hour hands on the analog clock to change\" &&\n\t\t\t\t\t\t  \"the alarm time.\\n\" &\n\t\t\t\t\t\t  \"• QuickAlarms — Save frequently used times as quick alarms. Choose\" &&\n\t\t\t\t\t\t  \"'Add QAlarm' from the 'QuickAlarm' button to add the current\" &&\n\t\t\t\t\t\t  \"alarm time. Use quick alarms to instantly set the clock!\\n\" &\n\t\t\t\t\t\t  \"• Tap on the alarm toggle button to turn on or off the alarm\";\n\nconstant kHelp_Usage := \"AlarmClock will work even when your Newton is asleep. So, after setting an\" &&\n\t\t\t\t\t\t\"alarm, you may put the Newton to sleep or continue using it.\\n\\n\" &&\n\t\t\t\t\t\t\"At the set time, AlarmClock will open and begin ringing.\" &&\n\t\t\t\t\t\t\"Tap on the stop or snooze buttons to stop/snooze AlarmClock.\" &&\n\t\t\t\t\t\t\"AlarmClock's auto-shutoff feature ensures that your Newton will stop\" &&\n\t\t\t\t\t\t\"itself to preserve battery power.\";\n\nconstant kHelp_Prefs := \"Configure AlarmClock by selecting 'Prefs' from the Info button.\\n\" &\n\t\t\t\t\t\t\"• Alarm Sound. Choose the annoying 2200Hz, the loud 1100Hz,\" &&\n\t\t\t\t\t\t\"or any of the built-in sounds.\\n\" &\n\t\t\t\t\t\t\"• Alarm Volume. Adjust AlarmClock's volume.\\n\" &\n\t\t\t\t\t\t\"• Snooze. Choose your own snooze delay!\\n\" &\n\t\t\t\t\t\t\"• Auto-Shutoff. AlarmClock stops after this delay.\\n\" &\n\t\t\t\t\t\t\"• Power Switch. Use the Newton's power switch to stop or snooze AlarmClock!\\n\" &\n\t\t\t\t\t\t\"• Daily Alarm. Your alarm repeats every 24 hours.\\n\" &\n\t\t\t\t\t\t\"• Use the Prefs->Alarm settings to control AlarmClock.\";\n\nconstant kHelp_AboutFS := \"Foundation Systems is committed to creating synergy within the Newton\" &&\n\t\t\t\t\t\t  \"community. They have created a number of popular applications for the Newton\" &&\n\t\t\t\t\t\t  \"platform, including HyperNewt, newtToDo, WriteHere, nHTML, and nBattleship.\" &&\n\t\t\t\t\t\t  \"Foundation Systems can be reached at:\\n\\nhttp://www.tow.com/\\nmailto:info@tow.com\";\n\n\nOpenResFile(HOME&\"Resources\");\n\tk2200HzSound := GetSound(\"alarmSound\");\n\n\tk1100HzSound := Clone(k2200HzSound);\n\tk1100HzSound.samplingRate := 11013.2;\n\tDefConst('kAboutPict, GetNamedResource(\"PICT\", \"aboutPict\", 'picture));\n\tkAlarmOnIcon := GetPictAsBits(\"AlarmOnIcon\", true);\n\tkAlarmOffIcon := GetPictAsBits(\"AlarmClockIcon\", true);\nCloseResFile();\n\nDefConst('kPrefsFrame, {tag: kAppString,\n  alarmRepeat: nil,\n  alarmSound: kSoundKey,\n  alarmTime: nil,\n  alarmVolume: 4,\n  power: 0,\n  shutoff: 5,\n  snooze: 10,\n  quickAlarms: nil,\n});\n\nDefConst('kSecretPrefs, {tag: kAppString,\n\tused: 0,\n\tdate: nil,\n\tregCode: 0,\n\townerName: nil,\n});\n\n\nInstallScript := func(partFrame)\nbegin\n\tlocal sounds := GetGlobalVar('soundRegistry);\n\n\tsounds.(kSoundKey) := Clone(partFrame.theForm.mySounds[0]);\n\tsounds.(kSoundKey).userName := \"2200Hz\";\n\tsounds.(kSound2Key) := Clone(partFrame.theForm.mySounds[1]);\n\tsounds.(kSound2Key).userName := \"1100Hz\";\nend;\n\nRemoveScript := func(packageFrame)\nbegin\n\tif GetUserConfig('alarmSound) = kSoundKey or\n\t\tGetUserConfig('alarmSound) = kSound2Key then\n\t\tSetUserConfig('alarmSound, 'simpleBeep);\n\tUnRegSound(kSoundKey);\n\tUnRegSound(kSound2Key);\nend;",
+   "chars": 4616
   }
  ],
  "images": [],
@@ -35,6 +41,81 @@
    "role": "document",
    "kind": "text",
    "download": "unna/utilites/alarms-clocks-timers/AlarmClock2.7/version.txt"
+  },
+  {
+   "file": "alarmclock-2.7-source.sit.hqx",
+   "size": 52791,
+   "role": "archive",
+   "download": "added/utilites/alarms-clocks-timers/AlarmClock2.7/alarmclock-2.7-source.sit.hqx",
+   "added": true
+  },
+  {
+   "file": "alarmclock-2.7-source.sit.hqx/AlarmClock 2.7 Source Code/help.t",
+   "size": 2490,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "alarmclock-2.7-source.sit.hqx/AlarmClock 2.7 Source Code/AlarmClock",
+   "size": 2442,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "alarmclock-2.7-source.sit.hqx/AlarmClock 2.7 Source Code/status.t",
+   "size": 4186,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "alarmclock-2.7-source.sit.hqx/AlarmClock 2.7 Source Code/aboutView.t",
+   "size": 1457,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "alarmclock-2.7-source.sit.hqx/AlarmClock 2.7 Source Code/AlarmClock.pkg",
+   "size": 38480,
+   "role": "package",
+   "download": "unpacked/f8093c05cf80/AlarmClock.pkg",
+   "added": true
+  },
+  {
+   "file": "alarmclock-2.7-source.sit.hqx/AlarmClock 2.7 Source Code/Resources",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "alarmclock-2.7-source.sit.hqx/AlarmClock 2.7 Source Code/PT_alarmView",
+   "size": 7094,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "alarmclock-2.7-source.sit.hqx/AlarmClock 2.7 Source Code/Project Data",
+   "size": 4641,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "alarmclock-2.7-source.sit.hqx/AlarmClock 2.7 Source Code/MainLayout.t",
+   "size": 17717,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "alarmclock-2.7-source.sit.hqx/AlarmClock 2.7 Source Code/alarmView.t",
+   "size": 6950,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "alarmclock-2.7-source.sit.hqx/AlarmClock 2.7 Source Code/prefsView.t",
+   "size": 8299,
+   "role": "other",
+   "added": true
   }
  ],
  "notPackages": []

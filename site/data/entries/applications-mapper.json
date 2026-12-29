@@ -8,6 +8,24 @@
    "chars": 2075
   },
   {
+   "file": "mapper-12-source.sit.hqx/Mapper 1.2 Source/Localization Folder/Localization",
+   "kind": "text",
+   "text": "DefConst('SetClassReturningFunc,func(object,classSymbol)\nbegin\n\tSetClass(object,classSymbol);\n\tobject;\nend);\n\ncLocFrame :=\n{\n\tCalifornia: cLocCalifornia,\n\tDeutschland: cLocGermany\n};\n\nSetLocalizationFrame(cLocFrame);",
+   "chars": 216
+  },
+  {
+   "file": "mapper-12-source.sit.hqx/Mapper 1.2 Source/Starter Mapper Module/ProjectData",
+   "kind": "text",
+   "text": "/*\n * Starter Mapper Module\n * ---------------------\n * Created by Foundation Systems and Adam Tow\n * Changes in v1.1.1 by Michael J. Hußmann\n * Last Modified: August 22, 1999\n *\n * Description: This ProjectData file contains all you need to create a Mapper Map Module.\n * Comments begin with the \"//\" string.\n *\n * Modify those lines whose comments begin with \"MODIFY\". Do not modify the lines whose comments\n * read \"DO NOT MODIFY\"\n *\n *\n * When you are ready to build your Mapper Map Module, following these steps:\n *\n * \t\t1)  Click on the Project menu.\n * \t\t2)  In the list that appears, select \"Project Settings...\"\n * \t\t3)  Click on \"Output Settings\" in the left pane.\n * \t\t4)  Enter the name of your Mapper Module.\n * \t\t5)  Enter the Symbol of your Mapper Module. Suggest: \"My Map:Mapper:SIG\" where \"My Map\" is the\n * \t   \t\tname of your map and \"SIG\" is your Newton Developer Signature.\n * \t\t6)  Copy the result from (5) to your clipboard.\n * \t\t7)  Click on Package Settings in the left pane.\n * \t\t8)  Paste (6) in the Name field.\n * \t\t9)  Click OK.\n * \t\t10) Click on the Project menu.\n * \t\t11) In the list that appears, select \"Build Package\" and download the package to your Newton.\n *\n */\n\n\nconstant kVersionStr := \"1.0\";\t\t\t\t\t\t\t\t\t\t// MODIFY: The Version String of your Mapper Module\nconstant kAppTitle := kAppName && kVersionStr;\t\t\t\t\t\t// DO NOT MODIFY\nconstant kMapperAppSymbol := '|Mapper:ATOW|;\t\t\t\t\t\t// DO NOT MODIFY\n\n\n\t// Define your graphics\n\nOpenResFile(HOME&\"Resources\");\n\n\tDefConst('kUSAGraphic, MakePixFamily(nil, nil, {rsrcSpec: \"USA\", bitDepth: 1}));\t\t\t\t// MODIFY: Define each graphic from your Resources file\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t// bitDepth can be 1, 2, or 4, corresponding\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t// to b&w, 4, and 16 shades of gray\n\tDefConst('kMyGraphic, MakePixFamily(nil, nil, {rsrcSpec: \"My Graphic\", bitDepth: 4}));\t// MODIFY: kMyGraphic is the name assigned to a PICT resource named\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t// \"My Graphic\" in the ResEdit file \"Resources\"\n\nCloseResFile();\n\n\n\t// Your Mapper Module\n\npartdata :=\t{\tappSymbol: EnsureInternal(kAppSymbol),\t\t// DO NOT MODIFY\n\t\t\t\tversion: kVersionStr,\t\t\t\t\t\t\t\t\t\t\t\t\t\t// DO NOT MODIFY\n\t\t\t\tname: \"My First Map\",\t\t\t\t\t\t\t\t\t\t\t\t\t\t// MODIFY: The name of your Mapper Module\n\n\t\t\t\tmaps:\t{\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t// The main map is called \"main\". Each subsequent map can be called something\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t// else (i.e. \"second\", \"another\", etc.)\n\n\t\t\t\t\t\t\tmain:\t\t{\tname: \"USA\",\t\t\t// MODIFY: The name of this particular map\n\t\t\t\t\t\t\t\t\t\t\ticon: kUSAGraphic,\t\t// MODIFY: The graphic for this map (i.e.: kUSAGraphic)\n\t\t\t\t\t\t\t\t\t\t\tbuildings: nil,\n\t\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\tsecond:\t\t{\tname: \"Second Map\",\t\t// MODIFY: The name of this particular map\n\t\t\t\t\t\t\t\t\t\t\ticon: kMyGraphic,\t\t// MODIFY: The graphic for this map (i.e. kMyGraphic)\n\t\t\t\t\t\t\t\t\t\t\tbuildings: nil,\n\t\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t\tanother: \t{\tname: \"Another submap\",\t// MODIFY: The name of this particular map\n\t\t\t\t\t\t\t\t\t\t\ticon: nil,\t\t\t\t// No map will appear since the value for \"icon\" is \"nil\"\n\t\t\t\t\t\t\t\t\t\t\tbuildings: nil,\n\t\t\t\t\t\t\t\t\t\t},\n\t\t\t\t\t\t},\n\t\t\t};\n\n\n/****************************************************************************************\n ************************************* DO NOT MODIFY ************************************\n ****************************************************************************************/\n\nDefConst('kInstallFunc, func(partFrame) begin\n\tlocal MapperMaps := GetGlobalVar(kMapperAppSymbol);\n\n\t\t// Load this map into the Mapper Maps Global Frame\n\n\tif not MapperMaps then\n\t\tMapperMaps := DefGlobalVar(EnsureInternal(kMapperAppSymbol), EnsureInternal({}));\n\tMapperMaps.(EnsureInternal(kAppSymbol)) := true;\n\n\t\t// Add this map\n\n\tGetRoot().(EnsureInternal(kAppSymbol)) := partFrame.partData;\nend);\n\nInstallScript := func(partFrame, removeFrame) begin\n\tAddDeferredCall(kInstallFunc, [partFrame]);\nend;\n\nRemoveScript := func(removeFrame)\nbegin\n\tlocal root := GetRoot();\n\tlocal MapperMaps := GetGlobalVar(kMapperAppSymbol);\n\tlocal Mapper := root.(kMapperAppSymbol);\n\n\tRemoveSlot(root, kAppSymbol);\n\n\t\t// Remove this map from the Mapper Maps Global Frame\n\n\tif MapperMaps then\n\t\tRemoveSlot(MapperMaps, kAppSymbol);\n\n\t\t// Update Mapper's display\n\n\tif Mapper and Visible(Mapper) then Mapper:BuildMaps();\nend;",
+   "chars": 4249
+  },
+  {
+   "file": "mapper-12-source.sit.hqx/Mapper 1.2 Source/Text Files/Project Data",
+   "kind": "text",
+   "text": "constant kVersion := 1.2;\nconstant kVersionStr := \"1.2\";\nconstant kAppTitle := \"Mapper\" && kVersionStr;\nconstant kAboutMsg := \"Mapping software for your Newton!\";\n\nconstant kSoupName := kAppString;\n\nDefConst('kDefaultPrefs, {});",
+   "chars": 228
+  },
+  {
    "file": "Paris-FR/Bus_Module.sit/Bus_Module/ParisMapperModules.txt",
    "kind": "text",
    "text": "Date: Thu, 9 Aug 2001 12:46:13 -0500\nTo: newtontalk@newtontalk.net\nFrom: \"C.W. Otto Sohn\" <oky@avalon.net>\nSubject: Paris Mapper Modules\nCc:\nBcc:\nX-Attachments:\n\nFor some unknown reasons - maybe out of sentimentality because I lived there a while ago - I made a couple of modules for Mapper 1.2 (by Mr Tow and Herr Hussmann). They are three maps of Paris (France, that is). These maps are greyscale and work on all machines that run OS 2.1 .\n\nThey are the RER map\n         the Metro map\nand      the Bus map\n\nall three are based on the maps by the RATP which are available here:\n\n<http://www.ratp.fr/Images/Plans/Pdf/Reseaux/rer.pdf>\n<http://www.ratp.fr/Images/Plans/Pdf/Reseaux/metro.pdf>\n<http://www.ratp.fr/Images/Plans/Pdf/Reseaux/bus_paris.pdf>\n\nand which are the latest maps as of February 2001 (when I downloaded them).\n\nThe PDFs are rather small (vector graphics) but the Mapper modules (bitmap) are huge.\n\nHere are the details:\n\nNAME                        SIT Archive   PKG      installed\n\nRER Mapper Module 1.0.pkg     100K        856K    407,507 bytes\n\nMetro Mapper Module 1.0.pkg   180K      1.1 MB    515,570 bytes\n\nBus Mapper Module 1.0.pkg     232K      1.6 MB    711,869 bytes\n\nor all three in one PKG with three Subviews:\n\nParis Mapper Module 1.0.pkg   504K      3.6 MB  1,521,946 bytes\n\nIn other words: you need a lot of storage space for any of these maps.\n\nIf you're interested, eMail me off-list\n\n<mailto:oky@avalon.net?subject=ParisMaps>\n\nand specify which one(s) you'd like to check out. I only send the SIT archives, not the PKGs uncompressed.\n\nI take no responsibility for any damages (freezes and such) that may result from the use of these modules. I do not provide \"technical support\" but I'd be happy if you care to give me some feedback.\n\nOtto\n\n*******\nC.W. Otto Sohn\n445 Clark St.\nIowa City IA 52240-5614\n(319) 354 4708\n*******\n\nPS:\n\nMapper 1.2 can be downloaded free from Adam Tow's site:\n\n<http://www.tow.com/software/newton.shtml>\n\nAdam Tow has tons of useful and free software for the Newton here.\n\n\n*****\n\nDocument created: 09 August 2001",
@@ -30,6 +48,18 @@
    "kind": "text",
    "text": "Date: Thu, 9 Aug 2001 12:46:13 -0500\nTo: newtontalk@newtontalk.net\nFrom: \"C.W. Otto Sohn\" <oky@avalon.net>\nSubject: Paris Mapper Modules\nCc:\nBcc:\nX-Attachments:\n\nFor some unknown reasons - maybe out of sentimentality because I lived there a while ago - I made a couple of modules for Mapper 1.2 (by Mr Tow and Herr Hussmann). They are three maps of Paris (France, that is). These maps are greyscale and work on all machines that run OS 2.1 .\n\nThey are the RER map\n         the Metro map\nand      the Bus map\n\nall three are based on the maps by the RATP which are available here:\n\n<http://www.ratp.fr/Images/Plans/Pdf/Reseaux/rer.pdf>\n<http://www.ratp.fr/Images/Plans/Pdf/Reseaux/metro.pdf>\n<http://www.ratp.fr/Images/Plans/Pdf/Reseaux/bus_paris.pdf>\n\nand which are the latest maps as of February 2001 (when I downloaded them).\n\nThe PDFs are rather small (vector graphics) but the Mapper modules (bitmap) are huge.\n\nHere are the details:\n\nNAME                        SIT Archive   PKG      installed\n\nRER Mapper Module 1.0.pkg     100K        856K    407,507 bytes\n\nMetro Mapper Module 1.0.pkg   180K      1.1 MB    515,570 bytes\n\nBus Mapper Module 1.0.pkg     232K      1.6 MB    711,869 bytes\n\nor all three in one PKG with three Subviews:\n\nParis Mapper Module 1.0.pkg   504K      3.6 MB  1,521,946 bytes\n\nIn other words: you need a lot of storage space for any of these maps.\n\nIf you're interested, eMail me off-list\n\n<mailto:oky@avalon.net?subject=ParisMaps>\n\nand specify which one(s) you'd like to check out. I only send the SIT archives, not the PKGs uncompressed.\n\nI take no responsibility for any damages (freezes and such) that may result from the use of these modules. I do not provide \"technical support\" but I'd be happy if you care to give me some feedback.\n\nOtto\n\n*******\nC.W. Otto Sohn\n445 Clark St.\nIowa City IA 52240-5614\n(319) 354 4708\n*******\n\nPS:\n\nMapper 1.2 can be downloaded free from Adam Tow's site:\n\n<http://www.tow.com/software/newton.shtml>\n\nAdam Tow has tons of useful and free software for the Newton here.\n\n\n*****\n\nDocument created: 09 August 2001",
    "chars": 2075
+  },
+  {
+   "file": "mapper-12-source.sit.hqx/Mapper 1.2 Source/Localization Folder/Localization_California.f",
+   "kind": "source",
+   "text": "/*\n * cLocCalifornia\n * --------------\n * Localization constants for English version of Mapper.\n *\n * Last Update: November 14, 1998\n * Foundation Systems and Adam Tow\n *\n */\n\nDefConst('cLocCalifornia,\n\t{\n\t\tbuttons:\t{\n\t\t\t\t\t\tloadMap: \"  Load\",\n\t\t\t\t\t\tsubviews: \"  Subviews\",\n\t\t\t\t\t\tnoMaps: \"No subviews\",\n\n\t\t\t\t\t\thideScroller: \"Hide scroller\",\n\t\t\t\t\t\tshowScroller: \"Show scroller\",\n\t\t\t\t\t},\n\t}\n);",
+   "chars": 390
+  },
+  {
+   "file": "mapper-12-source.sit.hqx/Mapper 1.2 Source/Localization Folder/Localization_Germany.f",
+   "kind": "source",
+   "text": "/*\n * cLocGermany\n * --------------\n * Localization constants for German version of Mapper.\n *\n * Last Update: March 22, 1999\n * Michael J. Hußmann\n *\n */\n\nDefConst('cLocGermany,\n\t{\n\t\tbuttons:\t{\n\t\t\t\t\t\tloadMap: \"  Karten\",\n\t\t\t\t\t\tsubviews: \"  Ansichten\",\n\t\t\t\t\t\tnoMaps: \"Keine Ansichten\",\n\n\t\t\t\t\t\thideScroller: \"Scroller ausblenden\",\n\t\t\t\t\t\tshowScroller: \"Scroller einblenden\",\n\t\t\t\t\t},\n\t}\n);",
+   "chars": 386
   }
  ],
  "images": [
@@ -272,6 +302,105 @@
    "role": "image",
    "src": "media/807204c6fb22/St.Lazare.RER.gif",
    "download": "unna/applications/Mapper/Paris-FR/St.Lazare.RER.gif"
+  },
+  {
+   "file": "mapper-12-source.sit.hqx",
+   "size": 83039,
+   "role": "archive",
+   "download": "added/applications/Mapper/mapper-12-source.sit.hqx",
+   "added": true
+  },
+  {
+   "file": "mapper-12-source.sit.hqx/Mapper 1.2 Source/Mapper  1.2 (English).pkg",
+   "size": 22360,
+   "role": "package",
+   "download": "unpacked/b262a05026a2/Mapper  1.2 _English_.pkg",
+   "added": true
+  },
+  {
+   "file": "mapper-12-source.sit.hqx/Mapper 1.2 Source/Resources",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "mapper-12-source.sit.hqx/Mapper 1.2 Source/Mapper 1.2",
+   "size": 2178,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "mapper-12-source.sit.hqx/Mapper 1.2 Source/Mapper 1.2 (German).pkg",
+   "size": 22396,
+   "role": "package",
+   "download": "unpacked/3bfa90e38500/Mapper 1.2 _German_.pkg",
+   "added": true
+  },
+  {
+   "file": "mapper-12-source.sit.hqx/Mapper 1.2 Source/Text Files/Project Data",
+   "size": 228,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "mapper-12-source.sit.hqx/Mapper 1.2 Source/Layouts/about.t",
+   "size": 2836,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "mapper-12-source.sit.hqx/Mapper 1.2 Source/Layouts/main.t",
+   "size": 19205,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "mapper-12-source.sit.hqx/Mapper 1.2 Source/Starter Mapper Module/ProjectData",
+   "size": 4274,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "mapper-12-source.sit.hqx/Mapper 1.2 Source/Starter Mapper Module/Resources",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "mapper-12-source.sit.hqx/Mapper 1.2 Source/Starter Mapper Module/Starter Mapper Module 1.0",
+   "size": 666,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "mapper-12-source.sit.hqx/Mapper 1.2 Source/Starter Mapper Module/Starter Mapper Module 1.0.pkg",
+   "size": 56224,
+   "role": "package",
+   "download": "unpacked/afafc48a07ec/Starter Mapper Module 1.0.pkg",
+   "added": true
+  },
+  {
+   "file": "mapper-12-source.sit.hqx/Mapper 1.2 Source/Localization Folder/Localization_Germany.f",
+   "size": 393,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "mapper-12-source.sit.hqx/Mapper 1.2 Source/Localization Folder/Localization_California.f",
+   "size": 397,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "mapper-12-source.sit.hqx/Mapper 1.2 Source/Localization Folder/Localization",
+   "size": 219,
+   "role": "document",
+   "kind": "text",
+   "added": true
   }
  ],
  "notPackages": []

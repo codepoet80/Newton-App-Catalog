@@ -1,0 +1,107 @@
+{
+ "id": "utilites-simplemailbutton1-01",
+ "docs": [
+  {
+   "file": "SimpleMailButtonsource.sit/SimpleMailButton1.01/SimpleMailButton.def",
+   "kind": "text",
+   "text": "SetPartFrameSlot('text, \"SimpleMail Button\");\n\nDefineGlobalConstant('kButtonScript,\n\n\tfunc()\n\tbegin\n\n\t\tif GetRoot().|mail:simple| then\n\t\tbegin\n\t\t\tlocal transport := GetRoot().('|mail:Simple|);\n\t\t\tGetRoot().(transport.owner):StartSend(transport, 'periodic, nil, nil);\n\t\tend;\n\n\tend\n);\n\nDefineGlobalConstant('kHoldScript,\n\n\tfunc()\n\tbegin\n\n\t\tif GetRoot().|mail:simple| then GetRoot().ioBox:TransportCall(GetRoot().|mail:simple|,'ReceiveRequest,[{cause:'user}]);\n\n\tend\n);\n\n\n///////////////////////////////////////////////////////////////////////\n//   D O N ' T   T O U C H   B E L L O W   T H I S   L I N E ! ! !   //\n//     These are required for every button. No need to modify'em.    //\n///////////////////////////////////////////////////////////////////////\n\npartData := { button: nil };\n\nInstallScript := func(partFrame,removeFrame)\n\tcall kRegTapBarButtonFunc with (kAppSymbol, partFrame.partData.button);\n\nRemoveScript := func(removeFrame)\n\tcall kUnRegTapBarButtonFunc with (kAppSymbol);",
+   "chars": 988
+  },
+  {
+   "file": "SimpleMailButtonsource.sit/SimpleMailButton1.01/TapBarModule.def",
+   "kind": "text",
+   "text": "/*====================================================================\n\tTapBarModule.def\t\tTapBar Module Interface file.\n\n\t©1995-1996 Yosuke \"Basuke\" Suzuki.\n\n\tDate\t\tWho\t\t\tComment\n\t--------------------------------------------------------------\n\t5/9/96\t\tBasuke\t\tAPI 1.0 release\n\n\t8/8/96\t\tBasuke\t\tAdd kOpenTapBarModulePrefFunc\n\t9/3/96\t\tBasuke\t\t[BUGFIX] Clean up buttons\n\t9/7/96\t\tBasuke\t\tChange \"TB\" Button behavior\n\t9/8/96\t\tBasuke\t\tAdd \"indivisual Position\" option to\n\t\t\t\t\t\t\tFloating Palette\n\t10/16/96\tBasuke\t\tRemove kOpenTapBarModulePrefFunc\n\n\t11/7/96\t\tBasuke\t\tAPI 1.1 release\n\n  ====================================================================*/\n\n// ---------------------------------------------\n//\tkTapBarAppSym\n// ---------------------------------------------\n//\t\tsymbol of TapBar application\n\n\tconstant kTapBarAppSym := '|TapBar:BASUKE|;\n\n\n// ---------------------------------------------\n//\tkTapBarModuleRegistrySym\n// ---------------------------------------------\n//\t\tsymbol of module registry\n\n\tDefineGlobalConstant('kTapBarModuleRegistrySym,\n\t\t\t\tIntern(\"Module:\"&kTapBarAppSym));\n\n\n// ---------------------------------------------\n//\tkReallyEnsureInternalFunc : internal use\n// ---------------------------------------------\n//\t\tEnsureInternal only if it installed on external memory\n\n\tDefineGlobalConstant('kReallyEnsureInternalFunc,\n\tfunc(object)\n\tbegin\n\t\tlocal onInternal :=\n\t\t\t\t\t(GetVBOStore(ObjectPkgRef(object)) = GetStores()[0]);\n\n\t\tif onInternal then\n\t\t\tobject;\n\t\telse\n\t\t\tEnsureInternal(object);\n\tend);\n\n\n// ---------------------------------------------\n//\tkGetTapBarCoreFunc\n// ---------------------------------------------\n//\t\tfunction to get TapBar core object\n\n\tDefineGlobalConstant('kGetTapBarCoreFunc,\n\t\t\tfunc() GetGlobalVar(kTapBarAppSym));\n\n\n// ---------------------------------------------\n//\tkGetTapBarModuleRegistryFunc : internal use\n// ---------------------------------------------\n//\t\tfunction to get module registry frame\n\n\tconstant kDefaultModuleRegistry := '{\n\t\tbuttons:\t{},\t\t// actual button templates\n\t\tprefs:\t\t{},\t\t// pref panel templates\n\t\tpalettes:\t{},\t\t// palette definitions\n\t\ticons:\t\t{},\t\t// icon for bar\n\t};\n\n\n\tDefineGlobalConstant('kGetTapBarModuleRegistryFunc,\n\tfunc()\n\tbegin\n\t\tif NOT GlobalVarExists(kTapBarModuleRegistrySym) then\n\t\tbegin\n\t\t\tlocal value := TotalClone(kDefaultModuleRegistry);\n\t\t\tDefGlobalVar(kTapBarModuleRegistrySym, value);\n\t\tend;\n\t\telse\n\t\t\tGetGlobalVar(kTapBarModuleRegistrySym);\n\tend);\n\n\n// ---------------------------------------------\n//\tkNotifyTapBarButtonRegistryFunc : internal use\n// ---------------------------------------------\n//\t\tfunction to notify change of button registry\n\n\tDefineGlobalConstant('kNotifyTapBarButtonRegistryFunc,\n\tfunc(what, who)\n\tbegin\n\t\tif what then\n\t\tbegin\n\t\t\tlocal core := call kGetTapBarCoreFunc with ();\n\t\t\tif core then\n\t\t\t\tcore:PrefChanged(what, who);\n\t\tend\n\tend);\n\n\n// ---------------------------------------------\n//\tkRegTapBarSymbolFunc : internal use\n// ---------------------------------------------\n//\t\tfunction to register frmae into slot\n\n\tDefineGlobalConstant('kRegTapBarSymbolFunc,\n\tfunc(frameBase, sym, frame, event)\n\tbegin\n\t\tif sym AND frame then\n\t\tbegin\n\t\t\tlocal registry;\n\n\t\t\tregistry := (call kGetTapBarModuleRegistryFunc with ());\n\n\t\t\tif NOT HasSlot(registry, frameBase) then\n\t\t\tbegin\n\t\t\t\tframeBase := EnsureInternal(frameBase);\n\t\t\t\tregistry.(frameBase) := {};\n\t\t\tend;\n\n\t\t\tsym := EnsureInternal(sym);\n\t\t\tregistry.(frameBase).(sym) := frame;\n\n\t\t\tcall kNotifyTapBarButtonRegistryFunc with (event, sym);\n\n\t\t\tsym;\n\t\tend\n\tend);\n\n\n// ---------------------------------------------\n//\tkUnRegTapBarSymbolFunc : internal use\n// ---------------------------------------------\n//\t\tfunction to register frmae from slot\n\n\tDefineGlobalConstant('kUnRegTapBarSymbolFunc,\n\tfunc(frameBase, sym, event)\n\tbegin\n\t\tif sym then\n\t\tbegin\n\t\t\tlocal registry := (call kGetTapBarModuleRegistryFunc with ());\n\n\t\t\tRemoveSlot(registry.(frameBase), sym);\n\n\t\t\tcall kNotifyTapBarButtonRegistryFunc with (event, sym);\n\t\tend\n\tend);\n\n\n// ---------------------------------------------\n//\tkRegTapBarButtonFunc\n// ---------------------------------------------\n//\t\tfunction to register button\n\n\tDefineGlobalConstant('kRegTapBarButtonFunc,\n\tfunc(sym, button)\n\t\tcall kRegTapBarSymbolFunc with ('buttons, sym, button, 'buttonAdded));\n\n\n// ---------------------------------------------\n//\tkUnRegTapBarButtonFunc\n// ---------------------------------------------\n//\t\tfunction to unregister button\n\n\tDefineGlobalConstant('kUnRegTapBarButtonFunc,\n\tfunc(sym)\n\t\tcall kUnRegTapBarSymbolFunc with ('buttons, sym, 'buttonRemoved));\n\n\n// ---------------------------------------------\n//\tkRegTapBarPrefFunc\n// ---------------------------------------------\n//\t\tfunction to register pref panel\n\n\tDefineGlobalConstant('kRegTapBarPrefFunc,\n\tfunc(sym, pref)\n\t\tcall kRegTapBarSymbolFunc with ('prefs, sym, pref, 'prefAdded));\n\n\n// ---------------------------------------------\n//\tkUnRegTapBarPrefFunc\n// ---------------------------------------------\n//\t\tfunction to unregister pref panel\n\n\tDefineGlobalConstant('kUnRegTapBarPrefFunc,\n\tfunc(sym)\n\t\tcall kUnRegTapBarSymbolFunc with ('prefs, sym, 'prefRemoved));\n\n\n// ---------------------------------------------\n//\tkGetTapBarModulePrefsFunc\n// ---------------------------------------------\n//\t\tfunction to get pref frame of each module\n\n\tDefineGlobalConstant('kGetTapBarModulePrefsFunc,\n\tfunc(symbol)\n\tbegin\n\t\tlocal core := call kGetTapBarCoreFunc with ();\n\t\tif core then\n\t\t\tcore:GetTapBarModulePref(symbol);\n\t\telse\n\t\t\t{};\n\tend);\n\n\tDefineGlobalConstant('kGetTapBarModulePrefFunc, kGetTapBarModulePrefsFunc);\n\n\n// ---------------------------------------------\n//\tkSetTapBarModulePrefsFunc\n// ---------------------------------------------\n//\t\tfunction to set pref frame of each module\n\n\tDefineGlobalConstant('kSetTapBarModulePrefsFunc,\n\tfunc(symbol, value)\n\tbegin\n\t\tlocal core := call kGetTapBarCoreFunc with ();\n\t\tif core then\n\t\t\tcore:SetTapBarModulePref(symbol, value);\n\tend);\n\n\tDefineGlobalConstant('kSetTapBarModulePrefFunc, kSetTapBarModulePrefsFunc);\n\n\n// ---------------------------------------------\n//\tkTapBarCreateNewBarFunc\t\t: 1.1 or later\n// ---------------------------------------------\n//\t\tfunction to create new bar\n\n\tDefineGlobalConstant('kTapBarCreateNewBarFunc,\n\tfunc(groupSym, barPrefFrame)\n\tbegin\n\t\tif groupSym then\n\t\tbegin\n\t\t\tif NOT HasSlot(barPrefFrame, 'version)\n\t\t\t OR ClassOf(barPrefFrame.version) <> 'int then\n\t\t\tbegin\n\t\t\t\tbarPrefFrame := Clone(barPrefFrame);\n\t\t\t\tbarPrefFrame.version := 0;\n\t\t\tend;\n\n\t\t\tlocal core := call kGetTapBarCoreFunc with ();\n\t\t\tif core then\n\t\t\tbegin\n\t\t\t\tcore:CreateNewBar(groupSym, barPrefFrame);\n\t\t\tend\n\t\t\telse\n\t\t\tbegin\n\t\t\t\tcall kRegTapBarSymbolFunc\n\t\t\t\t\t\t with ('bars, groupSym, barPrefFrame, nil);\n\t\t\tend\n\t\tend\n\tend);\n\n\n// ---------------------------------------------\n//\tkTapBarAddOntoStatusBarFunc\t\t: not yet\n// ---------------------------------------------\n//\t\tfunction to add button onto status bar\n\n\tDefineGlobalConstant('kTapBarAddOntoStatusBarFunc,\n\tfunc(sym)\n\tbegin\n\tend);",
+   "chars": 7034
+  }
+ ],
+ "images": [
+  {
+   "file": "smb.gif",
+   "src": "media/e7e5e666947c/smb.gif"
+  }
+ ],
+ "files": [
+  {
+   "file": "SimpleMailButtonsource.sit",
+   "size": 9469,
+   "role": "archive",
+   "download": "added/utilites/SimpleMailButton1.01/SimpleMailButtonsource.sit",
+   "added": true
+  },
+  {
+   "file": "simplemailbutton.sit",
+   "size": 3454,
+   "role": "archive",
+   "download": "added/utilites/SimpleMailButton1.01/simplemailbutton.sit",
+   "added": true
+  },
+  {
+   "file": "simplemailbutton.zip",
+   "size": 3606,
+   "role": "archive",
+   "download": "added/utilites/SimpleMailButton1.01/simplemailbutton.zip",
+   "added": true
+  },
+  {
+   "file": "SimpleMailButtonsource.sit/SimpleMailButton1.01/SimpleMailButton.def",
+   "size": 1001,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "SimpleMailButtonsource.sit/SimpleMailButton1.01/tbPopupButton",
+   "size": 8471,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "SimpleMailButtonsource.sit/SimpleMailButton1.01/SimpleMailButton.t",
+   "size": 1924,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "SimpleMailButtonsource.sit/SimpleMailButton1.01/SimpleMailButton.prj",
+   "size": 1482,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "SimpleMailButtonsource.sit/SimpleMailButton1.01/TapBarModule.def",
+   "size": 7076,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "SimpleMailButtonsource.sit/SimpleMailButton1.01/SimpleMailButton.rsrc",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "simplemailbutton.sit/SimpleMailButton101.pkg",
+   "size": 7224,
+   "role": "package",
+   "download": "unpacked/453ee007ea30/SimpleMailButton101.pkg",
+   "added": true
+  },
+  {
+   "file": "simplemailbutton.zip/smbutton.pkg",
+   "size": 7224,
+   "role": "package",
+   "download": "unpacked/453ee007ea30/smbutton.pkg",
+   "added": true
+  },
+  {
+   "file": "smb.gif",
+   "size": 152,
+   "role": "image",
+   "src": "media/e7e5e666947c/smb.gif",
+   "download": "added/utilites/SimpleMailButton1.01/smb.gif",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

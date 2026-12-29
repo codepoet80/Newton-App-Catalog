@@ -1,13 +1,909 @@
 {
  "id": "games-remotetown2",
- "docs": [],
- "images": [],
+ "docs": [
+  {
+   "file": "remotetown2-source.sit/readme.html",
+   "kind": "html",
+   "text": "REMOTE TOWN for Newton Ver 1.0\nMSX FAN 1991îN9åéçÜåfç⁄ YOSHIXéÅçÏÇÃREMOTE TOWNÇNewtonÇ…à⁄êAÇµÇΩÇ‡ÇÃÇ≈Ç∑ÅB\nésí∑Ç∆ÇµÇƒ20îNÇÃîCä˙ÇÃä‘Ç…Ç«ÇÍÇæÇØí¨Çî≠ìWÇ≥ÇπÇÁÇÍÇÈÇ©Ç∆Ç¢Ç§ÉQÅ[ÉÄÇ≈Ç∑ÅB\nÇ»Ç®ÅAå¥çÏé“ÇÃãñâ¬ìôÇÕàÍêÿéÊÇ¡ÇƒÇ¢Ç‹ÇπÇÒÅB\n\nìÆçÏämîFã@éÌ\n\t•\tMP2100\n\t•\tMP130\nì˙ñ{åÍÇégópÇµÇƒÇ¢ÇÈÇÃÇ≈ÅAì˙ñ{åÍÉtÉHÉìÉgãyÇ—ÇªÇÍÇï\\é¶Ç≈Ç´ÇÈä¬ã´Ç™ïKóvÇ≈Ç∑ÅB\nóVÇ—ï˚\näTóv\nÉvÉåÉCÉÑÅ[ÇÕésí∑Ç∆ÇµÇƒ20îNÇÃîCä˙ÇÃä‘Ç…Ç«ÇÍÇ≠ÇÁÇ¢í¨Çî≠ìWÇ≥ÇπÇÁÇÍÇÈÇ©Ç…íßêÌÇµÇ‹Ç∑ÅBéûä‘ÇÃó¨ÇÍÇÕÇ¢ÇÌÇ‰ÇÈÉ^Å[ÉìêßÇ≈ÅAÉRÉ}ÉìÉhé¿çsÇèIóπÇ∑ÇÈÇ∆1Éñåééûä‘Ç™êiÇ›í¨Ç™î≠ìWÇµÇ‹Ç∑ÅB\né˚ì¸ÇÕ3ÉñåéÇ≤Ç∆Ç…ÅAêlå˚Ç…âûÇ∂ÇΩã‡äzÇ™ì¸ÇËÇ‹Ç∑ÅB\n20îNåoÇ¬Ç∆(Ç¬Ç‹ÇË21îN1åé)Ç≈ÉQÅ[ÉÄÇ™èIóπÇµ,ê¨í∑ÉOÉâÉtÇ™ï\\é¶Ç≥ÇÍÇ‹Ç∑ÅB\nêVÇµÇ≠ÉQÅ[ÉÄÇénÇﬂÇÈèÍçáÇÕÉXÉeÅ[É^ÉXÉoÅ[Ç…Ç†ÇÈÇâüÇµÇƒÇ≠ÇæÇ≥Ç¢ÅBämîFÇ»Ç«ÇÕì¸ÇÁÇ»Ç¢ÇÃÇ≈ÅAÉQÅ[ÉÄíÜÇ…Ç§Ç¡Ç©ÇËâüÇµÇƒÇµÇ‹Ç§Ç∆écîOÇ»åãâ Ç…Ç»Ç¡ÇƒÇµÇ‹Ç§Ç©Ç‡ÇµÇÍÇ»Ç¢ÇÃÇ≈íçà”ÇµÇƒÇ≠ÇæÇ≥Ç¢ÅB\nÉRÉ}ÉìÉhé¿çs\nÇ‹Ç∏ÅAë¢ê¨ÉÅÉjÉÖÅ[Ç©ÇÁÉRÉ}ÉìÉhÇëIÇ—Ç‹Ç∑ÅBéüÇ…É}ÉbÉvè„ÇÉ^ÉbÉvÇµÇƒé¿çsèÍèäÇéwé¶ÇµÇƒÇ≠ÇæÇ≥Ç¢ÅBé¿çsÇ…Ç©Ç©ÇÈîÔópÇ™ë¢ê¨ÉÅÉjÉÖÅ[ÇÃç∂ë§Ç…ï\\é¶Ç≥ÇÍÇ‹Ç∑ÅBîÔópÇ™Åu----ÅvÇÃèÍçáÇ‚ÅAÉ^ÉbÉvÇµÇΩèäÇ…ëIëÉJÅ[É\\ÉãÇ™ï\\é¶Ç≥ÇÍÇ»Ç¢èÍçáÅAÇªÇÃÉRÉ}ÉìÉhÇÕé¿çsïsâ¬î\\Ç≈Ç∑ÅBÉ}ÉbÉvè„ÇÃëIëÉJÅ[É\\ÉãÇÇ‡Ç§àÍìxÉ^ÉbÉvÇ∑ÇÈÇ∆ÉRÉ}ÉìÉhÇ™é¿çsÇ≥ÇÍÇ‹Ç∑ÅB\nÉXÉeÅ[É^ÉXÉoÅ[Ç…Ç†ÇÈÇâüÇ∑Ç∆1Éñåééûä‘Ç™êiÇ›Ç‹Ç∑ÅB\né©ìÆê¨í∑ÉÇÅ[Éh\nÇ‚Ç¡ÇœÇËí¨Ç™ê¨í∑ÇµÇƒÇ¢Ç≠ÇÃÇÇŸÇØÅ[Ç¡Ç∆í≠ÇﬂÇÁÇÍÇ»Ç¢Ç∆Ç¬Ç‹ÇÒÇ»Ç¢Ç»ÇüÇ∆Ç¢Ç§Ç†Ç»ÇΩ(Ç∆Ç¢Ç§Ç©éÑ)ÇÃà◊Ç…ÅANewtonî≈Ç≈ÇÕé©ìÆê¨í∑ÉÇÅ[ÉhÇÇ¬ÇØÇ‹ÇµÇΩÅBÉXÉeÅ[É^ÉXÉoÅ[Ç…Ç†ÇÈÇâüÇ∑Ç∆é©ìÆê¨í∑ÉÇÅ[ÉhÇ…Ç»ÇËÅAñÒ1ï™Ç≈ÉQÅ[ÉÄíÜÇÃ1ÉñåéÇ™åoâﬂÇµÇ‹Ç∑ÅBÇ‡Ç§àÍìxâüÇ∑Ç∆éËìÆê¨í∑ÉÇÅ[ÉhÇ…ñﬂÇËÇ‹Ç∑ÅB\né©ìÆê¨í∑ÉÇÅ[ÉhíÜÇ‡ÉRÉ}ÉìÉhÇÃé¿çsÇ‚ÅAÇ…ÇÊÇÈéûä‘ÇÃêiçsÇ‡çsÇ»Ç§Ç±Ç∆Ç™èoóàÇ‹Ç∑ÅB\në¢ê¨ÉÅÉjÉÖÅ[àÍóó\nëÓín\nëÓínÇÇ¬Ç≠ÇËÇ‹Ç∑ÅBÇ±ÇÍà»äOÇÃèÍèäÇ…ÇÕâ∆ÇÕåöÇøÇ‹ÇπÇÒÅB\nîÔópÇÕëêínÇ≈200ÅAêXó—Ç≈250ÅAëºÅB\nìπòH\nìπòHÇÇ¬Ç≠ÇËÇ‹Ç∑ÅBìπòHÇ™Ç†ÇÈÇ∆é¸àÕÇÃìyínÇÃï]âøÇ™è≠Çµè„Ç™ÇËÇ‹Ç∑ÅB\nîÔópÇÕëêínÇ≈250ÅAêXó—Ç≈300ÅAëºÅB\nåˆâÄ\nåˆâÄÇÇ¬Ç≠ÇËÇ‹Ç∑ÅBé¸àÕÇÃìyínÇÃï]âøÇ™è„Ç™ÇËÇ‹Ç∑ÅB\nîÔópÇÕ350Ç©ÇÁÅB\näwçZ\näwçZÇåöÇƒÇ‹Ç∑ÅBí¨ÇÃî≠ìWë¨ìxÇ™å¸è„ÇµÅAé¸àÕÇÃìyínÇÃï]âøÇ™è„Ç™ÇËÇ‹Ç∑ÅB\nîÔópÇÕ2900Ç©ÇÁÅB\nícín\nícínÇåöê›ÇµÇ‹Ç∑ÅBêlå˚Ç™2000êlëùâ¡ÇµÇ‹Ç∑ÅB\nîÔópÇÕ1900Ç©ÇÁÅB\nÉ}ÉbÉvÉLÉÉÉâÉNÉ^àÍóó\n êXó—\nç≈èâÇ©ÇÁë∂ç›ÇµÇ‹Ç∑ÅBÇ†Ç¡ÇƒÇ‡Ç±ÇÍÇ∆Ç¢Ç¡ÇΩóòâvÇÕÇ†ÇËÇ‹ÇπÇÒÅB\n ëêín\nç≈èâÇ©ÇÁë∂ç›ÇµÇ‹Ç∑ÅBêXó—ÇÊÇËÇ‡ë¢ê¨Ç∑ÇÈÇ∆Ç´ÇÃîÔópÇ™à¿Ç≠çœÇ›Ç‹Ç∑ÅB\n ëÓín\nÇ±Ç±Ç…â∆Ç™åöÇøÇ‹Ç∑ÅB\n ìπòH\nåí èaëÿÇÃñ≥Ç¢ÅAó«Ç¢ìπòHÇ≈Ç∑ÅB\n åˆâÄ\nÇ±ÇÃí¨ÇÃèZñØÇÕêXó—ÇÊÇËÇ‡åˆâÄÇçDÇ›Ç‹Ç∑ÅB\n ê¸òH\nâÛÇπÇ‹ÇπÇÒÅBÇΩÇ‹Ç…êVÇµÇ≠âwÇ™èoóàÇΩÇËÇµÇ‹Ç∑ÅB\n âw\nç≈èâÇ…àÍÇ¬ÇæÇØë∂ç›ÇµÇ‹Ç∑ÅBâwé¸ï”ÇÃÇÃìyínÇÕç≈Ç‡ï]âøÇ™çÇÇ¢Ç≈Ç∑ÅB\n äwçZ\nçÇÇ¢ÇæÇØÇ†Ç¡ÇƒñÇ…óßÇ¬åöï®Ç≈Ç∑ÅB\n    â∆\nëÓínÇ…åöê›Ç≥ÇÍÇ‹Ç∑ÅB1å¨Ç…Ç¬Ç´êlå˚300êlÅBâÛÇ∑Ç∆êlå˚Ç™å∏ÇËÇ‹Ç∑ÅB\n ícín\nåöÇ¬Ç∆Ç†Ç¡Ç∆Ç¢Ç§ä‘Ç…ñûàıÇ…Ç»ÇÈïsévãcÇ»ícínÇ≈Ç∑ÅB\n ÉrÉã1\nâ∆Ç™î≠ìWÇ∑ÇÈÇ∆ÉrÉã1Ç…Ç»ÇËÇ‹Ç∑ÅBêlå˚1200êlÅB\n ÉrÉã2\nÉrÉã1Ç™Ç≥ÇÁÇ…î≠ìWÇ∑ÇÈÇ∆ÉrÉã2Ç…Ç»ÇËÇ‹Ç∑ÅBêlå˚3200êlÅB\n çHèÍ\nêXó—Ç‚ëêínÇ…Ç¢Ç¬ÇÃä‘Ç…Ç©Ç…èoóàÇƒÇ¢Ç‹Ç∑ÅBí¨ÇÃî≠ìWë¨ìxÇ™è„è∏ÇµÇ‹Ç∑ÅB\nÇ±ÇÃÉvÉçÉOÉâÉÄÇ…Ç¬Ç¢Çƒ\nÇ±ÇÃÉvÉçÉOÉâÉÄÇÕñ≥ï€èÿÇ≈Ç∑ÅBÇ±ÇÃÉvÉçÉOÉâÉÄÇégópÇµÇƒî≠ê∂Ç∑ÇÈÇ¢Ç©Ç»ÇÈëπäQÇ…ëŒÇµÇƒÇ‡çÏé“ÇÕê”îCÇéùÇøÇ‹ÇπÇÒÅB\nÉoÉOìôÇèCê≥Ç∑ÇÈà”éuÇÕÇ†ÇËÇ‹Ç∑Ç™ÅAà”éuÇ∆ä÷åWÇ»Ç≠çÏé“ÇÃãLâØÇ‚ãCóÕÇ™é∏ÇÌÇÍÇÈâ¬î\\ê´Ç™Ç†ÇËÇ‹Ç∑ÅB\nÇøÇ»Ç›Ç…àÍâûÇ±ÇÃÉ\\ÉtÉgÇÕÉJÉìÉpÉEÉFÉAÇ≈Ç∑ÅB\néÑÇ…Ç±ÇÍÇ©ÇÁÇ‡äÊí£Ç¡Çƒó~ÇµÇ¢Ç»Å[Ç∆évÇ§êlÇÕÉjÉtÉeÉBÉTÅ[ÉuÇÃÉAÉNÉZÉXÉMÉtÉgÇCQN01610Ç‹Ç≈ëóÇ¡ÇƒÇ≠ÇæÇ≥Ç¢ÅBëóÇ¡ÇƒÇ¢ÇΩÇæÇØÇÈÇ∆çÏé“ÇÕäÏÇ—Ç‹Ç∑ÅB\nèoóàÇÍÇŒå¥çÏé“ÇÃYOSHIXéÅÇ…ãñâ¬(Ç∆Ç¢Ç§Ç©ïÒçê)ÇéÊÇËÇΩÇ¢ÇÃÇ≈ÅAÉÅÅ[ÉãÉAÉhÉåÉXìôÇímÇ¡ÇƒÇÈï˚ÇÕå‰àÍïÒÇ≠ÇæÇ≥Ç¢ÅBçÏé“ÇÕWWWÇ≈åüçıÇµÇƒíTÇµÇΩÇÃÇ≈Ç∑Ç™ÅAÉäÉìÉNÇ™êÿÇÍÇƒÇ¢Çƒå©Ç¬ÇØÇÁÇÍÇ‹ÇπÇÒÇ≈ÇµÇΩÅB\nçƒîzïtÅAì]ç⁄Ç…Ç¬Ç¢Çƒ\nçƒîzïzÅAì]ç⁄Çãñâ¬ÇµÇ‹Ç∑ÅB\nReadmeÇ‚ÉQÅ[ÉÄíÜÇÃåæótÇñÛÇπÇÈÇÃÇ»ÇÁÇŒÅAÇªÇÍÇÁÇÉçÅ[ÉJÉâÉCÉYÇµÇƒîzïtÇµÇƒÇ‡ç\\Ç¢Ç‹ÇπÇÒÅB\nâ¸î≈óöó\n1999/10/15 Ver1.0\tÉäÉäÅ[ÉX1\n\n ÇËÇ„Ç§/rryu@t3.rim.or.jp",
+   "chars": 3502
+  },
+  {
+   "file": "remotetown2-source.sit/readme/readme.css",
+   "kind": "text",
+   "text": "@charset \"Shift_JIS\";\n\nBODY {color: black; background: #bae6a3}\nA:link { color: #0000ff }\nA:hover { color: #5050ff }\nA:active { color: #006600 }\nA:visited { color: #000099 }\n\nH1 {\n\tfont-weight: 800;\n\tfont-size: 300%;\n\ttext-align: center;\n}\n\nH2 {\n\tfont-weight: bold;\n\tfont-size: 180%;\n\tborder-style: solid;\n\tborder-color: #000055;\n\tborder-width: 0px 0px 2px 25px;\n\tmargin: 0.5em 0em;\n\tpadding: 0.1em 0.5em\n}\n\nH3 {\n\tfont-weight: bold;\n\tfont-size: 130%;\n\tborder-style: solid;\n\tborder-color: #000055;\n\tborder-width: 0px 0px 2px 0px;\n\tmargin: 0.5em 0em;\n\tpadding: 0.1em 0.4em\n}\n\nH3 {\n\tfont-weight: bold;\n\tfont-size: 100%;\n\tmargin: 0.5em 0em;\n}\n\nP {\n\ttext-indent: 1em;\n\tline-height: 1.4em;\n}\n\nP.outline {\n\tfont-size: x-small;\n\ttext-align: center;\n}\n\nDIV.NewtonSpecific {\n\tfont-size: small;\n\tborder: dotted black 2px;\n\tmargin: 0.5em 3em;\n\tpadding: 0.5em;\n}\n\nDL {\n\tborder: double 4px #666666;\n\tbackground: #d6f0c7;\n\tmargin: 0.2em 0.5em;\n\tpadding: 0.5em;\n}\n\nDT {\n\tfont-weight: bold;\n\tfont-size:120%;\n\tborder-style: solid;\n\tborder-color: black;\n\tborder-width: 0px 0px 1px 0px;\n\tmargin: 0.2em 0em;\n}\n\nDD {\n\tfont-size: small;\n\tmargin: 0.5em;\n\tpadding: 0em 3em;\n}",
+   "chars": 1150
+  },
+  {
+   "file": "remotetown2-source.sit/readme/unreadme.css",
+   "kind": "text",
+   "text": "@charset \"Shift_JIS\";\n\nBODY {color: black; background: #bae6a3}\nA:link { color: #0000ff }\nA:hover { color: #5050ff }\nA:active { color: #006600 }\nA:visited { color: #000099 }\n\nH1 {\n\tfont-weight: 800;\n\tfont-size: 300%;\n\ttext-align: center;\n}\n\nDL {\n\tmargin: 0.2em 0.5em;\n\tpadding: 0.5em;\n}\n\nDT {\n\tfont-weight: bold;\n\tfloat: left;\n}\n\nDD {\n\tmargin: 0em 0em 0.5em 0em;\n\tpadding: 0em;\n}",
+   "chars": 379
+  },
+  {
+   "file": "remotetown2-source.sit/readme/unreadme.html",
+   "kind": "html",
+   "text": "ì«ÇÒÇ∂Ç·ë ñ⁄\nÇËÇ®ÅF\nÇªÇÍÇ…ÇµÇƒÇ‡Ç†Ç»ÇΩÅAÇ±ÇÒÇ»ÇÃÇ∑ÇÆÇ…à⁄êAÇ≈Ç´ÇÈÇ∆Ç©Ç¢Ç¡ÇƒÇ»Ç©Ç¡ÇΩÇ¡ÇØÅH\nÇËÇ„Ç§ÅF\nÇﬁÇ§ÅB\nÇËÇ®ÅF\nämÇ©çÏÇËénÇﬂÇΩÇÃÇÕêÊåéÇÃññà ÇæÇ¡ÇΩÇ©Ç»ÅH\nÇËÇ„Ç§ÅF\n2èTä‘íˆìxÇ≈äÆê¨ÇµÇΩÇÒÇæÇ©ÇÁè„èoóàÇ≈ÇÕÇ»Ç¢Ç©ÅBÇ§ÇÒÇ§ÇÒÅB\nÇËÇ®ÅF\nÇÒÅ`ÅHénÇﬂÇÕ1èTä‘à Çó\\íËÇµÇƒÇ»Ç©Ç¡ÇΩÇ¡ÇØÅH\nÇËÇ„Ç§ÅF\nÇ±ÇÍÇ™Ç»Ç©Ç»Ç©Ç§Ç‹Ç≠Ç¢Ç©Ç»Ç≠ÇƒÇ»Ç†ÅB\nÇËÇ®ÅF\nÇ”Ç¡ÅBÇΩÇ∆Ç¶ÇŒÅH\nÇËÇ„Ç§ÅF\nÉ}ÉbÉvÇÃï`âÊÇ∆Ç©ÅBénÇﬂÇÕëSÉ}ÉbÉvï`âÊÉãÅ[É`ÉìÇÃÇ›Ç≈çœÇ‹ÇªÇ§Ç∆évÇ¡ÇΩÇÃÇæÇ™ÅAÇ±ÇÍÇ™Ç∑Ç≤Ç‘ÇÈíxÇ¢ÅBZ80ÇÃ3.57MHzÇ≤Ç∆Ç´ÇÊÇËÇÕêîî{ëÅÇ¢ÇÕÇ∏Ç»ÇÃÇ…âΩÇ≈Ç±ÇÒÇ»Ç…íxÇ¢ÇÒÇæÇ¡ÅBÇ∂Ç¬ÇÕARMÇ≈Ç»Ç≠ÇƒZ80Ç≈Ç‡ÇÕÇ¢Ç¡ÇƒÇÈÇÒÇ∂Ç·Ç»Ç¢Ç©ÅHÇæÇ¢ÇΩÇ¢100ÉÅÉKÉVÉáÉbÉNÅIÇ∆Ç©Ç¢Ç¡ÇƒÇ‡é¿ç€ÇÕ12.5MBÅ\\Å\\\nÇËÇ®ÅF\nÇ«Ç§Ç«Ç§ÅBóéÇøíÖÇ¢ÇƒÅB\nÇËÇ„Ç§ÅF\nédï˚Ç™Ç»Ç¢ÇÃÇ≈å¥çÏÇ…Ç‡Ç†ÇÈïîï™ï`âÊÉãÅ[É`ÉìÇçÏÇ¡ÇΩÇÌÇØÇæÅBé©óRÇ…ÉNÉäÉbÉsÉìÉOóÃàÊÇéwíËÇ∑ÇÈÇ»ÇÒÇƒéñÇ™èoóàÇ»Ç¢ÇÃÇ≈ÅAÉIÉtÉXÉNÉäÅ[ÉìópÇÃÉrÉbÉgÉ}ÉbÉvÇ…ï`Ç¢ÇƒÇ©ÇÁÉrÉÖÅ[Ç…ï`âÊÇ∑ÇÈÇ±Ç∆Ç…Ç»ÇÈÇÌÇØÇæÅBÉrÉbÉgÉ}ÉbÉvÇÃíÜÇ…ÉrÉbÉgÉ}ÉbÉvÇï`Ç≠Ç±Ç∆ÇÕèoóàÇ»Ç¢ÇÃÇ≈shapeÇ…ÇµÇƒÇ©ÇÁï`Ç≠Ç±Ç∆Ç…Ç»ÇÈÅBÇªÇ±Ç‹Ç≈ÇÕÇ§Ç‹Ç≠Ç¢Ç¡ÇΩÅB\nÇËÇ„Ç§ÅF\nÇ™ÅAshapeÇï`âÊÇ∑ÇÈÇ∆Ç´ÇÃtransferModeÇ…modeMaskÇéwíËÇ∑ÇÈÇ∆MP130Ç≈ÇÕÇ»Ç∫Ç©ê^Ç¡îíÇØÇ…Ç»ÇÈÅB\nÇËÇ®ÅF\nÇ§ÇÌÇ®ÅB\nÇËÇ„Ç§ÅF\nÇ±ÇÍÇ™éÑÇÃÇ‚ÇËï˚Ç™à´Ç¢ÇÃÇ©ÅAMP130ÇÃÉoÉOÇ»ÇÃÇ©ÇÕïsñæÇæÅB\nâåàï˚ñ@ÇímÇ¡ÇƒÇ¢ÇÈêlÇ™Ç¢ÇΩÇÁíNÇ©ã≥Ç¶ÇƒÇ≠ÇæÇ≥Ç¢ÅB\nÇËÇ®ÅF\níNÇ…åæÇ¡ÇƒÇÈÇÃÇÊÅAÇ¢Ç¡ÇΩÇ¢ÅB\nÇËÇ®ÅF\nÇ∆Ç±ÇÎÇ≈ÅAÉ}ÉbÉvëIëÇ≈Ç‡Ç¬Ç‹Ç¡ÇΩÇ∆Ç¢Ç§èÓïÒÇ‡Ç†ÇÈÇÒÇæÇØÇ«ÅB\nÇËÇ„Ç§ÅF\nÇ¨Ç≠ÅB\nÇËÇ®ÅF\nÇ§Ç”Ç”ÅBÇ≥Ç¡Ç≥Ç∆îíèÛÇµÇƒäyÇ…Ç»ÇËÇ»Ç≥Ç¢ÅB\nÇËÇ„Ç§ÅF\nÇ≠Ç¡ÅBNewtonÇ…ÇÕÉJÅ[É\\ÉãÉLÅ[Ç»ÇÒÇƒñ≥Ç¢Ç©ÇÁÉ}ÉbÉvè„ÇÉ^ÉbÉvÇµÇƒíºê⁄ëIëÇ∑ÇÈÇÃÇ™Ç∑Ç∂Ç∆Ç¢Ç§Ç‡ÇÃÇæÇÎÇ§ÅB\nÇËÇ®ÅF\nÇ‹Ç†ÅAÇ∂ÇÂÅ[ÇµÇ´ÇÊÇÀÅB\nÇËÇ„Ç§ÅF\nÇæÇ©ÇÁÅAÉ^ÉbÉvà íuÇ©ÇÁÉ}ÉbÉvè„ÇÃç¿ïWÇäÑÇËèoÇ≥Ç»ÇØÇÍÇŒÇ¢ÇØÇ»Ç¢ÇÌÇØÇæÅBÇ‹Ç†Ç±ÇÍÇÕÉ}ÉbÉvï`âÊÇÃéÆÇïœå`Ç∑ÇÍÇŒÇ¢Ç¢ÇÃÇ≈ä»íPÇæÇ¡ÇΩÇÃÇæÇ™ÅAà”äOÇ»Ç∆Ç±ÇÎÇ…óéÇ∆ÇµåäÇ™ÅB\nÇËÇ®ÅF\nÇÕÇÕÅ[ÇÒÅAÉ}ÉbÉvï–Ç™ïHå`ÇæÇ¡ÇƒÇ±Ç∆çlÇ¶ÇƒÇ»Ç©Ç¡ÇΩÇ≈ÇµÇÂÅB\nÇËÇ„Ç§ÅF\nÇ§Ç§Ç¡ÅAÇ«Ç§ÇµÇƒÇªÇÍÇÅB\nÇËÇ®ÅF\nîªíËóÃàÊÇ™ãÈå`ÇæÇ©ÇÁÅAé¿ç€Ç…ëIëÇ≥ÇÍÇÈÇ∆Ç±ÇÎÇ™évÇ¡ÇΩÇ∆Ç±ÇÎÇ∆êHÇ¢à·Ç¡ÇƒÇµÇ‹Ç§ÇÌÇØÇÊÇÀÅB\nÇËÇ„Ç§ÅF\nÇªÇ§ÅAÇµÇ©Ç‡ÇªÇÃãÈå`Ç™ïHå`Ç∆î˜ñ≠Ç…Ç†Ç¡ÇƒÇ»Ç¢ÇÃÇ≈Ç‹Ç∑Ç‹Ç∑ïœÇæÇ∆Ç¢Ç§ÅB\nÇ«Ç§Ç‚Ç¡ÇƒíºÇ∑Ç©3ì˙ä‘Ç≠ÇÁÇ¢îYÇÒÇæÇºÅB\nÇËÇ®ÅF\nï Ç…Ç†Ç»ÇΩÇ™Ç¢Ç≠ÇÁîYÇ‡Ç§Ç∆Ç«Ç§Ç≈Ç‡Ç¢Ç¢ÇØÇ«ÅAåãã«Ç«Ç§ÇµÇΩÇÃÅH\nÇËÇ„Ç§ÅF\nãÈå`Ç∆ïHå`ÇÃà íuÇ™ÇøÇ·ÇÒÇ∆çáÇ§ÇÊÇ§Ç…êîílÇèCê≥ÇµÇƒÇ®ÇµÇ‹Ç¢ÅB\nÇæÇ©ÇÁÇøÇ·ÇÒÇ∆ïHå`ÇÃê^ÇÒíÜï”ÇËÇÉ^ÉbÉvÇµÇ»Ç¢Ç∆évÇ¢í ÇËÇ…ëIëÇ≥ÇÍÇ‹ÇπÇÒÅBÇ®ãCÇÇ¬ÇØÇ≠ÇæÇ≥Ç¢ÅB\nÇËÇ®ÅF\nÇæÇ©ÇÁÅAÇ¢Ç¡ÇΩÇ¢íNÇ…åæÇ¡ÇƒÇÈÇÃÇÊÅBÇµÇ©ÇµéËî≤Ç´ÇÀÇ¶ÅB\nÇËÇ„Ç§ÅF\nÇ∂Ç·Ç†Ç®Ç‹Ç¶Ç™íºÇµÇƒÇ≠ÇÍÅB\nÇËÇ®ÅF\nÇ‚ÇæÅB\nÇËÇ„Ç§ÅF\nÅcÅc\nÇËÇ®ÅF\nÇ∆Ç¢Ç§Ç©Ç‹ÇæÇ†ÇÈÇ≈ÇµÇÂÅBÇÌÇΩÇµÇÕâΩÇ≈Ç‡Ç®å©í Ç»ÇÃÇÊÅB\nÇËÇ„Ç§ÅF\nÅcÅcÇ»ÇÒÇ©Ç¢Ç∂ÇﬂÇÁÇÍÇƒÇÈÇÊÇ§Ç»ãCÇ™Ç∑ÇÈÅB\nÇËÇ®ÅF\nÇŸÇÁÇŸÇÁÇ´ÇËÇ´ÇËîíèÛÇ∑ÇÈÇÃÇÊÇ¡ÅB\nÇËÇ„Ç§ÅF\nâΩÇ≈Ç‡Ç®å©í Ç»ÇÁÇ®Ç‹Ç¶Ç™ê‡ñæÇ∑ÇÍÇŒÇ¢Ç¢Ç≈ÇÕÇ»Ç¢Ç©ÅB\nÇËÇ®ÅF\nÇ≈ÇÕâìó∂Ç»Ç≠♥\nÇËÇ®ÅF\nÇ†ÇÃÉQÅ[ÉÄÇ¡Çƒé¿ÇÕéÿã‡Ç≈Ç´ÇÈÇ≈ÇµÇÂÅB\nÇËÇ„Ç§ÅF\nÇøÇ¡ÅAÇ«Ç§ÇµÇƒÇªÇ§ìsçáÇÃà´Ç¢Ç±Ç∆ÇŒÇ©ÇËímÇ¡ÇƒÇ¢ÇÈÅH\nÇËÇ®ÅF\nÇ§Ç”Ç”Ç”ÅBÇæÇ¡ÇƒÇªÇ§Ç¢Ç§Ç∆Ç±ÇÎÇŒÇ©ÇËÇëIÇÒÇ≈ÇÈÇÒÇ≈Ç∑Ç‡ÇÃÅÙ\nÇËÇ„Ç§ÅF\nÇ»ÇÒÇƒê´äiÇÃà´Ç¢ÅB\nÇËÇ®ÅF\nï∑Ç©Ç»Ç©Ç¡ÇΩÇ±Ç∆Ç…ÇµÇƒÇ†Ç∞ÇÈÇ©ÇÁÅAÇ≥Ç¡Ç≥Ç∆ê‡ñæÇµÇƒÇøÇÂÇ§ÇæÇ¢ÇÀÅB\nÇËÇ„Ç§ÅF\nÇ‹Ç†Ç»ÇÒÇæÅAÉ}ÉbÉvÇ™ëIëÇ≥ÇÍÇ¢ÇÍÇŒÉRÉ}ÉìÉhÇé¿çsÇ≈Ç´ÇÈÇ∆Ç¢Ç§Ç”Ç§Ç…çÏÇ¡ÇΩÇÌÇØÇæÅBëIëÉãÅ[É`ÉìÇÕÇªÇÃÉRÉ}ÉìÉhÇ™é¿çsâ¬î\\Ç≈Ç†ÇÍÇŒëIëÇ∑ÇÈÇÊÇ§Ç…Ç»Ç¡ÇƒÇ¢ÇÈÇÃÇ≈ÇªÇÍÇ≈ñ‚ëËÇÕÇ»Ç¢ÇÕÇ∏ÇæÇ¡ÇΩÅB\nÇËÇ®ÅF\nÇ§Ç”Ç”ÅBÇªÇÍÇ≈ÅH\nÇËÇ„Ç§ÅF\nÇªÇÃèŒÇ¢ÇÕÇ‚ÇﬂÇÎÇ¡ÇƒÅBÇ≈ÇŸÇÍÅAëIëíÜÇ…ë¢ê¨ÉÅÉjÉÖÅ[ÇÇ≥ÇÌÇÈÇ∆àÍâûîÔópÇ∆Ç©ÇÃï\\é¶ÇÕçXêVÇ∑ÇÈÇÊÇ§Ç…ÇµÇƒÇ¢ÇΩÇÃÇæÇ™ÅAó\\éZÉIÅ[ÉoÅ[ÇÃéûÇ≈Ç‡ëIëÇÕâèúÇ≥ÇÍÇ»Ç¢ÇÒÇæÇ»ÅBÇ∑ÇÈÇ∆Ç«Ç§Ç≈Ç†ÇÎÇ§ÅB\nÇËÇ®ÅF\nÇ»Ç…Ç™Ç«Ç§Ç≈Ç†ÇÎÇ§ÅAÇÊÅBÇªÇÍÇ¡ÇƒÇ¬Ç‹ÇËÅ\\Å\\\nÇËÇ„Ç§ÅF\nÉoÉOÇæÇ»ÅBÇ∆Ç¢Ç§Ç©Ç©Ç¡Ç±ÇÊÇ≠ó†ãZÇ∆Ç¡ÇƒÇÕÇ§Ç¡ÅI\nÇËÇ®ÅF\nÇªÇÒÇ»Ç±Ç∆Ç≈Ç¢Ç¢Ç∆évÇ¡ÇƒÇÈÇÃÇ¡ÅH\nÇËÇ„Ç§ÅF\nÇ¢Ç‚ÅAÇ¢Ç´Ç»ÇËê^åïÇ≈éaÇËÇ©Ç©Ç¡ÇƒÇ≠ÇÈÇŸÇ§Ç™ÇÊÇ≠Ç»Ç¢Ç∆évÇ§Ç™ÅB\nÇ±ÇÒÇ»Ç∆Ç´ÇÃÇΩÇﬂÇ…ê^åïîíâHéÊÇËÇó˚èKÇµÇƒÇ®Ç©ÇÒÇ©Ç¡ÇΩÇÁëÂïœÇ»Ç±Ç∆Ç…Ç»Ç¡ÇƒÇ¢ÇΩÇºÅB\nÇËÇ®ÅF\nëÂè‰ïvÇÊÅBÇøÇ·ÇÒÇ∆ê^åïîíâHéÊÇËó˚èKã@Ç≈ó˚èKÇµÇΩÇµÅB\nÇËÇ„Ç§ÅF\nÅcÅcÇªÇÍÇÕÇ»ÇÒÇ©ã@äBÇÃï˚Ç™íbÇ¶ÇÁÇÍÇƒÇ»Ç¢Ç©ÅH\nÇËÇ®ÅF\nÇ§Å[ÇÒÅAÇªÇ§Ç¢Ç§ìÔÇµÇ¢Ç±Ç∆ÇÕÇÊÇ≠ï™Ç©ÇÁÇ»Ç¢ÇÌÅB\nÇËÇ„Ç§ÅF\nÇªÇ±Ç≈îYÇ‹ÇÍÇÈÇ∆éaÇÁÇÍÇ©ÇØÇΩéÑÇÃóßèÍÇ™Ç»Ç¢ÇÃÇæÇ™ÅB\nÇËÇ®ÅF\nÇªÇÒÇ»Ç‡ÇÃç≈èâÇ©ÇÁñ≥Ç¢Ç∆évÇ§ÇØÇ«ÅAÇŸÇ¡Ç∆Ç¢ÇƒÇ¢Ç¢ÇÃÅHÇªÇÍÅB\nÇËÇ„Ç§ÅF\nó\\éZÇ™É}ÉCÉiÉXÇ…Ç»Ç¡ÇƒÇ¢ÇÈä‘ÇÕâΩÇ‡èoóàÇ»Ç¢ÇµÅAó†ãZÇ∆Ç¢Ç§Ç±Ç∆Ç…Ç∑ÇÍÇŒé¿äQÇÕÇ»Ç¢Ç∆évÇ§ÅB\nÇËÇ®ÅF\nÇ¡ÇƒÅAÇ±Ç±Ç…Ç±ÇÒÇ»Ç±Ç∆ÇèëÇ¢ÇΩÇÁó†ãZÇ…Ç»ÇÁÇ»Ç¢ÇÊÇ§Ç»ãCÇ™Ç∑ÇÈÇØÇ«ÅB\nÇËÇ„Ç§ÅF\nÇ®Ç®ÅAÇªÇ§Ç¢Ç¶ÇŒÇªÇ§ÇæÇ»ÅBÇÕÇ¡ÇÕÇ¡ÇÕÅB\nÇËÇ®ÅF\nÇ®å„Ç™ÇÊÇÎÇµÇ¢ÇÊÇ§Ç≈ÅB\nÇËÇ„Ç§ÅF\nÇ¡ÇƒÅAñüçÀÇ©ÅAÇ±ÇÍÇÕÅBÇ†ÅAèüéËÇ…ÇµÇﬂÇÈÇ»Ç¡ÇƒÅAÇøÇÂÇ¡Ç∆Å\\Å\\\nÇËÇ®ÅF\nÇ≈ÇÕÅAÇ≤Ç´Ç∞ÇÒÇÊÇ§ÅÙ\n\n ÇËÇ„Ç§/rryu@t3.rim.or.jp",
+   "chars": 4178
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/readme.html",
+   "kind": "html",
+   "text": "REMOTE TOWN for Newton Ver 1.0\nMSX FAN 1991îN9åéçÜåfç⁄ YOSHIXéÅçÏÇÃREMOTE TOWNÇNewtonÇ…à⁄êAÇµÇΩÇ‡ÇÃÇ≈Ç∑ÅB\nésí∑Ç∆ÇµÇƒ20îNÇÃîCä˙ÇÃä‘Ç…Ç«ÇÍÇæÇØí¨Çî≠ìWÇ≥ÇπÇÁÇÍÇÈÇ©Ç∆Ç¢Ç§ÉQÅ[ÉÄÇ≈Ç∑ÅB\nÇ»Ç®ÅAå¥çÏé“ÇÃãñâ¬ìôÇÕàÍêÿéÊÇ¡ÇƒÇ¢Ç‹ÇπÇÒÅB\n\nìÆçÏämîFã@éÌ\n\t•\tMP2100\n\t•\tMP130\nì˙ñ{åÍÇégópÇµÇƒÇ¢ÇÈÇÃÇ≈ÅAì˙ñ{åÍÉtÉHÉìÉgãyÇ—ÇªÇÍÇï\\é¶Ç≈Ç´ÇÈä¬ã´Ç™ïKóvÇ≈Ç∑ÅB\nóVÇ—ï˚\näTóv\nÉvÉåÉCÉÑÅ[ÇÕésí∑Ç∆ÇµÇƒ20îNÇÃîCä˙ÇÃä‘Ç…Ç«ÇÍÇ≠ÇÁÇ¢í¨Çî≠ìWÇ≥ÇπÇÁÇÍÇÈÇ©Ç…íßêÌÇµÇ‹Ç∑ÅBéûä‘ÇÃó¨ÇÍÇÕÇ¢ÇÌÇ‰ÇÈÉ^Å[ÉìêßÇ≈ÅAÉRÉ}ÉìÉhé¿çsÇèIóπÇ∑ÇÈÇ∆1Éñåééûä‘Ç™êiÇ›í¨Ç™î≠ìWÇµÇ‹Ç∑ÅB\né˚ì¸ÇÕ3ÉñåéÇ≤Ç∆Ç…ÅAêlå˚Ç…âûÇ∂ÇΩã‡äzÇ™ì¸ÇËÇ‹Ç∑ÅB\n20îNåoÇ¬Ç∆(Ç¬Ç‹ÇË21îN1åé)Ç≈ÉQÅ[ÉÄÇ™èIóπÇµ,ê¨í∑ÉOÉâÉtÇ™ï\\é¶Ç≥ÇÍÇ‹Ç∑ÅB\nêVÇµÇ≠ÉQÅ[ÉÄÇénÇﬂÇÈèÍçáÇÕÉXÉeÅ[É^ÉXÉoÅ[Ç…Ç†ÇÈÇâüÇµÇƒÇ≠ÇæÇ≥Ç¢ÅBämîFÇ»Ç«ÇÕì¸ÇÁÇ»Ç¢ÇÃÇ≈ÅAÉQÅ[ÉÄíÜÇ…Ç§Ç¡Ç©ÇËâüÇµÇƒÇµÇ‹Ç§Ç∆écîOÇ»åãâ Ç…Ç»Ç¡ÇƒÇµÇ‹Ç§Ç©Ç‡ÇµÇÍÇ»Ç¢ÇÃÇ≈íçà”ÇµÇƒÇ≠ÇæÇ≥Ç¢ÅB\nÉRÉ}ÉìÉhé¿çs\nÇ‹Ç∏ÅAë¢ê¨ÉÅÉjÉÖÅ[Ç©ÇÁÉRÉ}ÉìÉhÇëIÇ—Ç‹Ç∑ÅBéüÇ…É}ÉbÉvè„ÇÉ^ÉbÉvÇµÇƒé¿çsèÍèäÇéwé¶ÇµÇƒÇ≠ÇæÇ≥Ç¢ÅBé¿çsÇ…Ç©Ç©ÇÈîÔópÇ™ë¢ê¨ÉÅÉjÉÖÅ[ÇÃç∂ë§Ç…ï\\é¶Ç≥ÇÍÇ‹Ç∑ÅBîÔópÇ™Åu----ÅvÇÃèÍçáÇ‚ÅAÉ^ÉbÉvÇµÇΩèäÇ…ëIëÉJÅ[É\\ÉãÇ™ï\\é¶Ç≥ÇÍÇ»Ç¢èÍçáÅAÇªÇÃÉRÉ}ÉìÉhÇÕé¿çsïsâ¬î\\Ç≈Ç∑ÅBÉ}ÉbÉvè„ÇÃëIëÉJÅ[É\\ÉãÇÇ‡Ç§àÍìxÉ^ÉbÉvÇ∑ÇÈÇ∆ÉRÉ}ÉìÉhÇ™é¿çsÇ≥ÇÍÇ‹Ç∑ÅB\nÉXÉeÅ[É^ÉXÉoÅ[Ç…Ç†ÇÈÇâüÇ∑Ç∆1Éñåééûä‘Ç™êiÇ›Ç‹Ç∑ÅB\né©ìÆê¨í∑ÉÇÅ[Éh\nÇ‚Ç¡ÇœÇËí¨Ç™ê¨í∑ÇµÇƒÇ¢Ç≠ÇÃÇÇŸÇØÅ[Ç¡Ç∆í≠ÇﬂÇÁÇÍÇ»Ç¢Ç∆Ç¬Ç‹ÇÒÇ»Ç¢Ç»ÇüÇ∆Ç¢Ç§Ç†Ç»ÇΩ(Ç∆Ç¢Ç§Ç©éÑ)ÇÃà◊Ç…ÅANewtonî≈Ç≈ÇÕé©ìÆê¨í∑ÉÇÅ[ÉhÇÇ¬ÇØÇ‹ÇµÇΩÅBÉXÉeÅ[É^ÉXÉoÅ[Ç…Ç†ÇÈÇâüÇ∑Ç∆é©ìÆê¨í∑ÉÇÅ[ÉhÇ…Ç»ÇËÅAñÒ1ï™Ç≈ÉQÅ[ÉÄíÜÇÃ1ÉñåéÇ™åoâﬂÇµÇ‹Ç∑ÅBÇ‡Ç§àÍìxâüÇ∑Ç∆éËìÆê¨í∑ÉÇÅ[ÉhÇ…ñﬂÇËÇ‹Ç∑ÅB\né©ìÆê¨í∑ÉÇÅ[ÉhíÜÇ‡ÉRÉ}ÉìÉhÇÃé¿çsÇ‚ÅAÇ…ÇÊÇÈéûä‘ÇÃêiçsÇ‡çsÇ»Ç§Ç±Ç∆Ç™èoóàÇ‹Ç∑ÅB\në¢ê¨ÉÅÉjÉÖÅ[àÍóó\nëÓín\nëÓínÇÇ¬Ç≠ÇËÇ‹Ç∑ÅBÇ±ÇÍà»äOÇÃèÍèäÇ…ÇÕâ∆ÇÕåöÇøÇ‹ÇπÇÒÅB\nîÔópÇÕëêínÇ≈200ÅAêXó—Ç≈250ÅAëºÅB\nìπòH\nìπòHÇÇ¬Ç≠ÇËÇ‹Ç∑ÅBìπòHÇ™Ç†ÇÈÇ∆é¸àÕÇÃìyínÇÃï]âøÇ™è≠Çµè„Ç™ÇËÇ‹Ç∑ÅB\nîÔópÇÕëêínÇ≈250ÅAêXó—Ç≈300ÅAëºÅB\nåˆâÄ\nåˆâÄÇÇ¬Ç≠ÇËÇ‹Ç∑ÅBé¸àÕÇÃìyínÇÃï]âøÇ™è„Ç™ÇËÇ‹Ç∑ÅB\nîÔópÇÕ350Ç©ÇÁÅB\näwçZ\näwçZÇåöÇƒÇ‹Ç∑ÅBí¨ÇÃî≠ìWë¨ìxÇ™å¸è„ÇµÅAé¸àÕÇÃìyínÇÃï]âøÇ™è„Ç™ÇËÇ‹Ç∑ÅB\nîÔópÇÕ2900Ç©ÇÁÅB\nícín\nícínÇåöê›ÇµÇ‹Ç∑ÅBêlå˚Ç™2000êlëùâ¡ÇµÇ‹Ç∑ÅB\nîÔópÇÕ1900Ç©ÇÁÅB\nÉ}ÉbÉvÉLÉÉÉâÉNÉ^àÍóó\n êXó—\nç≈èâÇ©ÇÁë∂ç›ÇµÇ‹Ç∑ÅBÇ†Ç¡ÇƒÇ‡Ç±ÇÍÇ∆Ç¢Ç¡ÇΩóòâvÇÕÇ†ÇËÇ‹ÇπÇÒÅB\n ëêín\nç≈èâÇ©ÇÁë∂ç›ÇµÇ‹Ç∑ÅBêXó—ÇÊÇËÇ‡ë¢ê¨Ç∑ÇÈÇ∆Ç´ÇÃîÔópÇ™à¿Ç≠çœÇ›Ç‹Ç∑ÅB\n ëÓín\nÇ±Ç±Ç…â∆Ç™åöÇøÇ‹Ç∑ÅB\n ìπòH\nåí èaëÿÇÃñ≥Ç¢ÅAó«Ç¢ìπòHÇ≈Ç∑ÅB\n åˆâÄ\nÇ±ÇÃí¨ÇÃèZñØÇÕêXó—ÇÊÇËÇ‡åˆâÄÇçDÇ›Ç‹Ç∑ÅB\n ê¸òH\nâÛÇπÇ‹ÇπÇÒÅBÇΩÇ‹Ç…êVÇµÇ≠âwÇ™èoóàÇΩÇËÇµÇ‹Ç∑ÅB\n âw\nç≈èâÇ…àÍÇ¬ÇæÇØë∂ç›ÇµÇ‹Ç∑ÅBâwé¸ï”ÇÃÇÃìyínÇÕç≈Ç‡ï]âøÇ™çÇÇ¢Ç≈Ç∑ÅB\n äwçZ\nçÇÇ¢ÇæÇØÇ†Ç¡ÇƒñÇ…óßÇ¬åöï®Ç≈Ç∑ÅB\n    â∆\nëÓínÇ…åöê›Ç≥ÇÍÇ‹Ç∑ÅB1å¨Ç…Ç¬Ç´êlå˚300êlÅBâÛÇ∑Ç∆êlå˚Ç™å∏ÇËÇ‹Ç∑ÅB\n ícín\nåöÇ¬Ç∆Ç†Ç¡Ç∆Ç¢Ç§ä‘Ç…ñûàıÇ…Ç»ÇÈïsévãcÇ»ícínÇ≈Ç∑ÅB\n ÉrÉã1\nâ∆Ç™î≠ìWÇ∑ÇÈÇ∆ÉrÉã1Ç…Ç»ÇËÇ‹Ç∑ÅBêlå˚1200êlÅB\n ÉrÉã2\nÉrÉã1Ç™Ç≥ÇÁÇ…î≠ìWÇ∑ÇÈÇ∆ÉrÉã2Ç…Ç»ÇËÇ‹Ç∑ÅBêlå˚3200êlÅB\n çHèÍ\nêXó—Ç‚ëêínÇ…Ç¢Ç¬ÇÃä‘Ç…Ç©Ç…èoóàÇƒÇ¢Ç‹Ç∑ÅBí¨ÇÃî≠ìWë¨ìxÇ™è„è∏ÇµÇ‹Ç∑ÅB\nÇ±ÇÃÉvÉçÉOÉâÉÄÇ…Ç¬Ç¢Çƒ\nÇ±ÇÃÉvÉçÉOÉâÉÄÇÕñ≥ï€èÿÇ≈Ç∑ÅBÇ±ÇÃÉvÉçÉOÉâÉÄÇégópÇµÇƒî≠ê∂Ç∑ÇÈÇ¢Ç©Ç»ÇÈëπäQÇ…ëŒÇµÇƒÇ‡çÏé“ÇÕê”îCÇéùÇøÇ‹ÇπÇÒÅB\nÉoÉOìôÇèCê≥Ç∑ÇÈà”éuÇÕÇ†ÇËÇ‹Ç∑Ç™ÅAà”éuÇ∆ä÷åWÇ»Ç≠çÏé“ÇÃãLâØÇ‚ãCóÕÇ™é∏ÇÌÇÍÇÈâ¬î\\ê´Ç™Ç†ÇËÇ‹Ç∑ÅB\nÇøÇ»Ç›Ç…àÍâûÇ±ÇÃÉ\\ÉtÉgÇÕÉJÉìÉpÉEÉFÉAÇ≈Ç∑ÅB\néÑÇ…Ç±ÇÍÇ©ÇÁÇ‡äÊí£Ç¡Çƒó~ÇµÇ¢Ç»Å[Ç∆évÇ§êlÇÕÉjÉtÉeÉBÉTÅ[ÉuÇÃÉAÉNÉZÉXÉMÉtÉgÇCQN01610Ç‹Ç≈ëóÇ¡ÇƒÇ≠ÇæÇ≥Ç¢ÅBëóÇ¡ÇƒÇ¢ÇΩÇæÇØÇÈÇ∆çÏé“ÇÕäÏÇ—Ç‹Ç∑ÅB\nèoóàÇÍÇŒå¥çÏé“ÇÃYOSHIXéÅÇ…ãñâ¬(Ç∆Ç¢Ç§Ç©ïÒçê)ÇéÊÇËÇΩÇ¢ÇÃÇ≈ÅAÉÅÅ[ÉãÉAÉhÉåÉXìôÇímÇ¡ÇƒÇÈï˚ÇÕå‰àÍïÒÇ≠ÇæÇ≥Ç¢ÅBçÏé“ÇÕWWWÇ≈åüçıÇµÇƒíTÇµÇΩÇÃÇ≈Ç∑Ç™ÅAÉäÉìÉNÇ™êÿÇÍÇƒÇ¢Çƒå©Ç¬ÇØÇÁÇÍÇ‹ÇπÇÒÇ≈ÇµÇΩÅB\nçƒîzïtÅAì]ç⁄Ç…Ç¬Ç¢Çƒ\nçƒîzïzÅAì]ç⁄Çãñâ¬ÇµÇ‹Ç∑ÅB\nReadmeÇ‚ÉQÅ[ÉÄíÜÇÃåæótÇñÛÇπÇÈÇÃÇ»ÇÁÇŒÅAÇªÇÍÇÁÇÉçÅ[ÉJÉâÉCÉYÇµÇƒîzïtÇµÇƒÇ‡ç\\Ç¢Ç‹ÇπÇÒÅB\nâ¸î≈óöó\n1999/10/15 Ver1.0\tÉäÉäÅ[ÉX1\n\n ÇËÇ„Ç§/rryu@t3.rim.or.jp",
+   "chars": 3502
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/readme/readme.css",
+   "kind": "text",
+   "text": "@charset \"Shift_JIS\";\n\nBODY {color: black; background: #bae6a3}\nA:link { color: #0000ff }\nA:hover { color: #5050ff }\nA:active { color: #006600 }\nA:visited { color: #000099 }\n\nH1 {\n\tfont-weight: 800;\n\tfont-size: 300%;\n\ttext-align: center;\n}\n\nH2 {\n\tfont-weight: bold;\n\tfont-size: 180%;\n\tborder-style: solid;\n\tborder-color: #000055;\n\tborder-width: 0px 0px 2px 25px;\n\tmargin: 0.5em 0em;\n\tpadding: 0.1em 0.5em\n}\n\nH3 {\n\tfont-weight: bold;\n\tfont-size: 130%;\n\tborder-style: solid;\n\tborder-color: #000055;\n\tborder-width: 0px 0px 2px 0px;\n\tmargin: 0.5em 0em;\n\tpadding: 0.1em 0.4em\n}\n\nH3 {\n\tfont-weight: bold;\n\tfont-size: 100%;\n\tmargin: 0.5em 0em;\n}\n\nP {\n\ttext-indent: 1em;\n\tline-height: 1.4em;\n}\n\nP.outline {\n\tfont-size: x-small;\n\ttext-align: center;\n}\n\nDIV.NewtonSpecific {\n\tfont-size: small;\n\tborder: dotted black 2px;\n\tmargin: 0.5em 3em;\n\tpadding: 0.5em;\n}\n\nDL {\n\tborder: double 4px #666666;\n\tbackground: #d6f0c7;\n\tmargin: 0.2em 0.5em;\n\tpadding: 0.5em;\n}\n\nDT {\n\tfont-weight: bold;\n\tfont-size:120%;\n\tborder-style: solid;\n\tborder-color: black;\n\tborder-width: 0px 0px 1px 0px;\n\tmargin: 0.2em 0em;\n}\n\nDD {\n\tfont-size: small;\n\tmargin: 0.5em;\n\tpadding: 0em 3em;\n}",
+   "chars": 1150
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/readme/unreadme.css",
+   "kind": "text",
+   "text": "@charset \"Shift_JIS\";\n\nBODY {color: black; background: #bae6a3}\nA:link { color: #0000ff }\nA:hover { color: #5050ff }\nA:active { color: #006600 }\nA:visited { color: #000099 }\n\nH1 {\n\tfont-weight: 800;\n\tfont-size: 300%;\n\ttext-align: center;\n}\n\nDL {\n\tmargin: 0.2em 0.5em;\n\tpadding: 0.5em;\n}\n\nDT {\n\tfont-weight: bold;\n\tfloat: left;\n}\n\nDD {\n\tmargin: 0em 0em 0.5em 0em;\n\tpadding: 0em;\n}",
+   "chars": 379
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/readme/unreadme.html",
+   "kind": "html",
+   "text": "ì«ÇÒÇ∂Ç·ë ñ⁄\nÇËÇ®ÅF\nÇªÇÍÇ…ÇµÇƒÇ‡Ç†Ç»ÇΩÅAÇ±ÇÒÇ»ÇÃÇ∑ÇÆÇ…à⁄êAÇ≈Ç´ÇÈÇ∆Ç©Ç¢Ç¡ÇƒÇ»Ç©Ç¡ÇΩÇ¡ÇØÅH\nÇËÇ„Ç§ÅF\nÇﬁÇ§ÅB\nÇËÇ®ÅF\nämÇ©çÏÇËénÇﬂÇΩÇÃÇÕêÊåéÇÃññà ÇæÇ¡ÇΩÇ©Ç»ÅH\nÇËÇ„Ç§ÅF\n2èTä‘íˆìxÇ≈äÆê¨ÇµÇΩÇÒÇæÇ©ÇÁè„èoóàÇ≈ÇÕÇ»Ç¢Ç©ÅBÇ§ÇÒÇ§ÇÒÅB\nÇËÇ®ÅF\nÇÒÅ`ÅHénÇﬂÇÕ1èTä‘à Çó\\íËÇµÇƒÇ»Ç©Ç¡ÇΩÇ¡ÇØÅH\nÇËÇ„Ç§ÅF\nÇ±ÇÍÇ™Ç»Ç©Ç»Ç©Ç§Ç‹Ç≠Ç¢Ç©Ç»Ç≠ÇƒÇ»Ç†ÅB\nÇËÇ®ÅF\nÇ”Ç¡ÅBÇΩÇ∆Ç¶ÇŒÅH\nÇËÇ„Ç§ÅF\nÉ}ÉbÉvÇÃï`âÊÇ∆Ç©ÅBénÇﬂÇÕëSÉ}ÉbÉvï`âÊÉãÅ[É`ÉìÇÃÇ›Ç≈çœÇ‹ÇªÇ§Ç∆évÇ¡ÇΩÇÃÇæÇ™ÅAÇ±ÇÍÇ™Ç∑Ç≤Ç‘ÇÈíxÇ¢ÅBZ80ÇÃ3.57MHzÇ≤Ç∆Ç´ÇÊÇËÇÕêîî{ëÅÇ¢ÇÕÇ∏Ç»ÇÃÇ…âΩÇ≈Ç±ÇÒÇ»Ç…íxÇ¢ÇÒÇæÇ¡ÅBÇ∂Ç¬ÇÕARMÇ≈Ç»Ç≠ÇƒZ80Ç≈Ç‡ÇÕÇ¢Ç¡ÇƒÇÈÇÒÇ∂Ç·Ç»Ç¢Ç©ÅHÇæÇ¢ÇΩÇ¢100ÉÅÉKÉVÉáÉbÉNÅIÇ∆Ç©Ç¢Ç¡ÇƒÇ‡é¿ç€ÇÕ12.5MBÅ\\Å\\\nÇËÇ®ÅF\nÇ«Ç§Ç«Ç§ÅBóéÇøíÖÇ¢ÇƒÅB\nÇËÇ„Ç§ÅF\nédï˚Ç™Ç»Ç¢ÇÃÇ≈å¥çÏÇ…Ç‡Ç†ÇÈïîï™ï`âÊÉãÅ[É`ÉìÇçÏÇ¡ÇΩÇÌÇØÇæÅBé©óRÇ…ÉNÉäÉbÉsÉìÉOóÃàÊÇéwíËÇ∑ÇÈÇ»ÇÒÇƒéñÇ™èoóàÇ»Ç¢ÇÃÇ≈ÅAÉIÉtÉXÉNÉäÅ[ÉìópÇÃÉrÉbÉgÉ}ÉbÉvÇ…ï`Ç¢ÇƒÇ©ÇÁÉrÉÖÅ[Ç…ï`âÊÇ∑ÇÈÇ±Ç∆Ç…Ç»ÇÈÇÌÇØÇæÅBÉrÉbÉgÉ}ÉbÉvÇÃíÜÇ…ÉrÉbÉgÉ}ÉbÉvÇï`Ç≠Ç±Ç∆ÇÕèoóàÇ»Ç¢ÇÃÇ≈shapeÇ…ÇµÇƒÇ©ÇÁï`Ç≠Ç±Ç∆Ç…Ç»ÇÈÅBÇªÇ±Ç‹Ç≈ÇÕÇ§Ç‹Ç≠Ç¢Ç¡ÇΩÅB\nÇËÇ„Ç§ÅF\nÇ™ÅAshapeÇï`âÊÇ∑ÇÈÇ∆Ç´ÇÃtransferModeÇ…modeMaskÇéwíËÇ∑ÇÈÇ∆MP130Ç≈ÇÕÇ»Ç∫Ç©ê^Ç¡îíÇØÇ…Ç»ÇÈÅB\nÇËÇ®ÅF\nÇ§ÇÌÇ®ÅB\nÇËÇ„Ç§ÅF\nÇ±ÇÍÇ™éÑÇÃÇ‚ÇËï˚Ç™à´Ç¢ÇÃÇ©ÅAMP130ÇÃÉoÉOÇ»ÇÃÇ©ÇÕïsñæÇæÅB\nâåàï˚ñ@ÇímÇ¡ÇƒÇ¢ÇÈêlÇ™Ç¢ÇΩÇÁíNÇ©ã≥Ç¶ÇƒÇ≠ÇæÇ≥Ç¢ÅB\nÇËÇ®ÅF\níNÇ…åæÇ¡ÇƒÇÈÇÃÇÊÅAÇ¢Ç¡ÇΩÇ¢ÅB\nÇËÇ®ÅF\nÇ∆Ç±ÇÎÇ≈ÅAÉ}ÉbÉvëIëÇ≈Ç‡Ç¬Ç‹Ç¡ÇΩÇ∆Ç¢Ç§èÓïÒÇ‡Ç†ÇÈÇÒÇæÇØÇ«ÅB\nÇËÇ„Ç§ÅF\nÇ¨Ç≠ÅB\nÇËÇ®ÅF\nÇ§Ç”Ç”ÅBÇ≥Ç¡Ç≥Ç∆îíèÛÇµÇƒäyÇ…Ç»ÇËÇ»Ç≥Ç¢ÅB\nÇËÇ„Ç§ÅF\nÇ≠Ç¡ÅBNewtonÇ…ÇÕÉJÅ[É\\ÉãÉLÅ[Ç»ÇÒÇƒñ≥Ç¢Ç©ÇÁÉ}ÉbÉvè„ÇÉ^ÉbÉvÇµÇƒíºê⁄ëIëÇ∑ÇÈÇÃÇ™Ç∑Ç∂Ç∆Ç¢Ç§Ç‡ÇÃÇæÇÎÇ§ÅB\nÇËÇ®ÅF\nÇ‹Ç†ÅAÇ∂ÇÂÅ[ÇµÇ´ÇÊÇÀÅB\nÇËÇ„Ç§ÅF\nÇæÇ©ÇÁÅAÉ^ÉbÉvà íuÇ©ÇÁÉ}ÉbÉvè„ÇÃç¿ïWÇäÑÇËèoÇ≥Ç»ÇØÇÍÇŒÇ¢ÇØÇ»Ç¢ÇÌÇØÇæÅBÇ‹Ç†Ç±ÇÍÇÕÉ}ÉbÉvï`âÊÇÃéÆÇïœå`Ç∑ÇÍÇŒÇ¢Ç¢ÇÃÇ≈ä»íPÇæÇ¡ÇΩÇÃÇæÇ™ÅAà”äOÇ»Ç∆Ç±ÇÎÇ…óéÇ∆ÇµåäÇ™ÅB\nÇËÇ®ÅF\nÇÕÇÕÅ[ÇÒÅAÉ}ÉbÉvï–Ç™ïHå`ÇæÇ¡ÇƒÇ±Ç∆çlÇ¶ÇƒÇ»Ç©Ç¡ÇΩÇ≈ÇµÇÂÅB\nÇËÇ„Ç§ÅF\nÇ§Ç§Ç¡ÅAÇ«Ç§ÇµÇƒÇªÇÍÇÅB\nÇËÇ®ÅF\nîªíËóÃàÊÇ™ãÈå`ÇæÇ©ÇÁÅAé¿ç€Ç…ëIëÇ≥ÇÍÇÈÇ∆Ç±ÇÎÇ™évÇ¡ÇΩÇ∆Ç±ÇÎÇ∆êHÇ¢à·Ç¡ÇƒÇµÇ‹Ç§ÇÌÇØÇÊÇÀÅB\nÇËÇ„Ç§ÅF\nÇªÇ§ÅAÇµÇ©Ç‡ÇªÇÃãÈå`Ç™ïHå`Ç∆î˜ñ≠Ç…Ç†Ç¡ÇƒÇ»Ç¢ÇÃÇ≈Ç‹Ç∑Ç‹Ç∑ïœÇæÇ∆Ç¢Ç§ÅB\nÇ«Ç§Ç‚Ç¡ÇƒíºÇ∑Ç©3ì˙ä‘Ç≠ÇÁÇ¢îYÇÒÇæÇºÅB\nÇËÇ®ÅF\nï Ç…Ç†Ç»ÇΩÇ™Ç¢Ç≠ÇÁîYÇ‡Ç§Ç∆Ç«Ç§Ç≈Ç‡Ç¢Ç¢ÇØÇ«ÅAåãã«Ç«Ç§ÇµÇΩÇÃÅH\nÇËÇ„Ç§ÅF\nãÈå`Ç∆ïHå`ÇÃà íuÇ™ÇøÇ·ÇÒÇ∆çáÇ§ÇÊÇ§Ç…êîílÇèCê≥ÇµÇƒÇ®ÇµÇ‹Ç¢ÅB\nÇæÇ©ÇÁÇøÇ·ÇÒÇ∆ïHå`ÇÃê^ÇÒíÜï”ÇËÇÉ^ÉbÉvÇµÇ»Ç¢Ç∆évÇ¢í ÇËÇ…ëIëÇ≥ÇÍÇ‹ÇπÇÒÅBÇ®ãCÇÇ¬ÇØÇ≠ÇæÇ≥Ç¢ÅB\nÇËÇ®ÅF\nÇæÇ©ÇÁÅAÇ¢Ç¡ÇΩÇ¢íNÇ…åæÇ¡ÇƒÇÈÇÃÇÊÅBÇµÇ©ÇµéËî≤Ç´ÇÀÇ¶ÅB\nÇËÇ„Ç§ÅF\nÇ∂Ç·Ç†Ç®Ç‹Ç¶Ç™íºÇµÇƒÇ≠ÇÍÅB\nÇËÇ®ÅF\nÇ‚ÇæÅB\nÇËÇ„Ç§ÅF\nÅcÅc\nÇËÇ®ÅF\nÇ∆Ç¢Ç§Ç©Ç‹ÇæÇ†ÇÈÇ≈ÇµÇÂÅBÇÌÇΩÇµÇÕâΩÇ≈Ç‡Ç®å©í Ç»ÇÃÇÊÅB\nÇËÇ„Ç§ÅF\nÅcÅcÇ»ÇÒÇ©Ç¢Ç∂ÇﬂÇÁÇÍÇƒÇÈÇÊÇ§Ç»ãCÇ™Ç∑ÇÈÅB\nÇËÇ®ÅF\nÇŸÇÁÇŸÇÁÇ´ÇËÇ´ÇËîíèÛÇ∑ÇÈÇÃÇÊÇ¡ÅB\nÇËÇ„Ç§ÅF\nâΩÇ≈Ç‡Ç®å©í Ç»ÇÁÇ®Ç‹Ç¶Ç™ê‡ñæÇ∑ÇÍÇŒÇ¢Ç¢Ç≈ÇÕÇ»Ç¢Ç©ÅB\nÇËÇ®ÅF\nÇ≈ÇÕâìó∂Ç»Ç≠♥\nÇËÇ®ÅF\nÇ†ÇÃÉQÅ[ÉÄÇ¡Çƒé¿ÇÕéÿã‡Ç≈Ç´ÇÈÇ≈ÇµÇÂÅB\nÇËÇ„Ç§ÅF\nÇøÇ¡ÅAÇ«Ç§ÇµÇƒÇªÇ§ìsçáÇÃà´Ç¢Ç±Ç∆ÇŒÇ©ÇËímÇ¡ÇƒÇ¢ÇÈÅH\nÇËÇ®ÅF\nÇ§Ç”Ç”Ç”ÅBÇæÇ¡ÇƒÇªÇ§Ç¢Ç§Ç∆Ç±ÇÎÇŒÇ©ÇËÇëIÇÒÇ≈ÇÈÇÒÇ≈Ç∑Ç‡ÇÃÅÙ\nÇËÇ„Ç§ÅF\nÇ»ÇÒÇƒê´äiÇÃà´Ç¢ÅB\nÇËÇ®ÅF\nï∑Ç©Ç»Ç©Ç¡ÇΩÇ±Ç∆Ç…ÇµÇƒÇ†Ç∞ÇÈÇ©ÇÁÅAÇ≥Ç¡Ç≥Ç∆ê‡ñæÇµÇƒÇøÇÂÇ§ÇæÇ¢ÇÀÅB\nÇËÇ„Ç§ÅF\nÇ‹Ç†Ç»ÇÒÇæÅAÉ}ÉbÉvÇ™ëIëÇ≥ÇÍÇ¢ÇÍÇŒÉRÉ}ÉìÉhÇé¿çsÇ≈Ç´ÇÈÇ∆Ç¢Ç§Ç”Ç§Ç…çÏÇ¡ÇΩÇÌÇØÇæÅBëIëÉãÅ[É`ÉìÇÕÇªÇÃÉRÉ}ÉìÉhÇ™é¿çsâ¬î\\Ç≈Ç†ÇÍÇŒëIëÇ∑ÇÈÇÊÇ§Ç…Ç»Ç¡ÇƒÇ¢ÇÈÇÃÇ≈ÇªÇÍÇ≈ñ‚ëËÇÕÇ»Ç¢ÇÕÇ∏ÇæÇ¡ÇΩÅB\nÇËÇ®ÅF\nÇ§Ç”Ç”ÅBÇªÇÍÇ≈ÅH\nÇËÇ„Ç§ÅF\nÇªÇÃèŒÇ¢ÇÕÇ‚ÇﬂÇÎÇ¡ÇƒÅBÇ≈ÇŸÇÍÅAëIëíÜÇ…ë¢ê¨ÉÅÉjÉÖÅ[ÇÇ≥ÇÌÇÈÇ∆àÍâûîÔópÇ∆Ç©ÇÃï\\é¶ÇÕçXêVÇ∑ÇÈÇÊÇ§Ç…ÇµÇƒÇ¢ÇΩÇÃÇæÇ™ÅAó\\éZÉIÅ[ÉoÅ[ÇÃéûÇ≈Ç‡ëIëÇÕâèúÇ≥ÇÍÇ»Ç¢ÇÒÇæÇ»ÅBÇ∑ÇÈÇ∆Ç«Ç§Ç≈Ç†ÇÎÇ§ÅB\nÇËÇ®ÅF\nÇ»Ç…Ç™Ç«Ç§Ç≈Ç†ÇÎÇ§ÅAÇÊÅBÇªÇÍÇ¡ÇƒÇ¬Ç‹ÇËÅ\\Å\\\nÇËÇ„Ç§ÅF\nÉoÉOÇæÇ»ÅBÇ∆Ç¢Ç§Ç©Ç©Ç¡Ç±ÇÊÇ≠ó†ãZÇ∆Ç¡ÇƒÇÕÇ§Ç¡ÅI\nÇËÇ®ÅF\nÇªÇÒÇ»Ç±Ç∆Ç≈Ç¢Ç¢Ç∆évÇ¡ÇƒÇÈÇÃÇ¡ÅH\nÇËÇ„Ç§ÅF\nÇ¢Ç‚ÅAÇ¢Ç´Ç»ÇËê^åïÇ≈éaÇËÇ©Ç©Ç¡ÇƒÇ≠ÇÈÇŸÇ§Ç™ÇÊÇ≠Ç»Ç¢Ç∆évÇ§Ç™ÅB\nÇ±ÇÒÇ»Ç∆Ç´ÇÃÇΩÇﬂÇ…ê^åïîíâHéÊÇËÇó˚èKÇµÇƒÇ®Ç©ÇÒÇ©Ç¡ÇΩÇÁëÂïœÇ»Ç±Ç∆Ç…Ç»Ç¡ÇƒÇ¢ÇΩÇºÅB\nÇËÇ®ÅF\nëÂè‰ïvÇÊÅBÇøÇ·ÇÒÇ∆ê^åïîíâHéÊÇËó˚èKã@Ç≈ó˚èKÇµÇΩÇµÅB\nÇËÇ„Ç§ÅF\nÅcÅcÇªÇÍÇÕÇ»ÇÒÇ©ã@äBÇÃï˚Ç™íbÇ¶ÇÁÇÍÇƒÇ»Ç¢Ç©ÅH\nÇËÇ®ÅF\nÇ§Å[ÇÒÅAÇªÇ§Ç¢Ç§ìÔÇµÇ¢Ç±Ç∆ÇÕÇÊÇ≠ï™Ç©ÇÁÇ»Ç¢ÇÌÅB\nÇËÇ„Ç§ÅF\nÇªÇ±Ç≈îYÇ‹ÇÍÇÈÇ∆éaÇÁÇÍÇ©ÇØÇΩéÑÇÃóßèÍÇ™Ç»Ç¢ÇÃÇæÇ™ÅB\nÇËÇ®ÅF\nÇªÇÒÇ»Ç‡ÇÃç≈èâÇ©ÇÁñ≥Ç¢Ç∆évÇ§ÇØÇ«ÅAÇŸÇ¡Ç∆Ç¢ÇƒÇ¢Ç¢ÇÃÅHÇªÇÍÅB\nÇËÇ„Ç§ÅF\nó\\éZÇ™É}ÉCÉiÉXÇ…Ç»Ç¡ÇƒÇ¢ÇÈä‘ÇÕâΩÇ‡èoóàÇ»Ç¢ÇµÅAó†ãZÇ∆Ç¢Ç§Ç±Ç∆Ç…Ç∑ÇÍÇŒé¿äQÇÕÇ»Ç¢Ç∆évÇ§ÅB\nÇËÇ®ÅF\nÇ¡ÇƒÅAÇ±Ç±Ç…Ç±ÇÒÇ»Ç±Ç∆ÇèëÇ¢ÇΩÇÁó†ãZÇ…Ç»ÇÁÇ»Ç¢ÇÊÇ§Ç»ãCÇ™Ç∑ÇÈÇØÇ«ÅB\nÇËÇ„Ç§ÅF\nÇ®Ç®ÅAÇªÇ§Ç¢Ç¶ÇŒÇªÇ§ÇæÇ»ÅBÇÕÇ¡ÇÕÇ¡ÇÕÅB\nÇËÇ®ÅF\nÇ®å„Ç™ÇÊÇÎÇµÇ¢ÇÊÇ§Ç≈ÅB\nÇËÇ„Ç§ÅF\nÇ¡ÇƒÅAñüçÀÇ©ÅAÇ±ÇÍÇÕÅBÇ†ÅAèüéËÇ…ÇµÇﬂÇÈÇ»Ç¡ÇƒÅAÇøÇÂÇ¡Ç∆Å\\Å\\\nÇËÇ®ÅF\nÇ≈ÇÕÅAÇ≤Ç´Ç∞ÇÒÇÊÇ§ÅÙ\n\n ÇËÇ„Ç§/rryu@t3.rim.or.jp",
+   "chars": 4178
+  },
+  {
+   "file": "remotetown2-source.sit/localize.def.u",
+   "kind": "text",
+   "text": "SetLocalizationFrame({\n\nJapanese:{\n\tlblConstMenu:\"Menu\",\n\tlblDate:\t\"Date:\",\n\tlblPopulation:\"Population:\",\n\tlblBudget:\t\"Budget:\",\n\tlblCost:\t\"Cost\",\n\tlblNew:\t\t\"New\",\n\n\tlblEndTitle:\"Game over\",\n\tlblEndMes:\t\"Try once more!\",\n\n\tlblGrowGraph:\"Statistics\",\n\n\tforest:\t\t\"Forest\",\n\tgrassLand:\t\"Grassland\",\n\thousingLand:\"Housing\",\n\troad:\t\t\"Road\",\n\tpark:\t\t\"Park\",\n\trailway:\t\"Railway\",\n\tstation:\t\"Station\",\n\tschool:\t\t\"School\",\n\thouse:\t\t\"House\",\n\testate:\t\t\"Estate\",\n\tbuilding1:\t\"Building1\",\n\tbuilding2:\t\"Building2\",\n\tfactory:\t\"Factory\",\n\n\tdateFunc: func(wt)\n\tbegin\n\t\tNumberStr(wt div 12 + 1) & \" year\"\n\t\t&& NumberStr(wt mod 12 + 1) & \" month\";\n\tend,\n\n},\n\n});\n\nDefConst('kDateFunc_En,\nfunc(wt)\nbegin\n\tNumberStr(wt div 12 + 1) & \" year\"\n\t&& NumberStr(wt mod 12 + 1) & \" month\";\nend);",
+   "chars": 767
+  },
+  {
+   "file": "remotetown2-source.sit/source/const.def",
+   "kind": "text",
+   "text": "//Constants\n\nDefConst( 'kGameSoupEnty, {name: nil,\n\tmap: nil,\n\tworldTime: nil,\n\tpopulation: nil,\n\thistory: nil,\n\tbudget: nil,\n\tcmdNo: nil,\n\tgrowRate: nil,\n\tgrowCount: nil,\n\tgrowRemainTime: nil,\n\tproceedMode: nil,\n\tgameMode: nil}\n);",
+   "chars": 231
+  },
+  {
+   "file": "remotetown2-source.sit/source/localize.def",
+   "kind": "text",
+   "text": "SetLocalizationFrame({\n\nJapanese:{\n\tlblConstMenu:\"ë¢ê¨ÉÅÉjÉÖÅ[\",\n\tlblDate:\t\"ì˙ït:\",\n\tlblPopulation:\"êlå˚:\",\n\tlblBudget:\t\"ó\\éZ:\",\n\tlblCost:\t\"îÔóp\",\n\tlblNew:\t\t\"êVãK\",\n\n\tlblEndTitle:\"îCä˙èIóπ\",\n\tlblEndMes:\t\"Ç®îÊÇÍÇ≥Ç‹Ç≈ÇµÇΩ\",\n\n\tlblGrowGraph:\"ê¨í∑ÉOÉâÉt\",\n\n\tforest:\t\t\"êXó—\",\n\tgrassLand:\t\"ëêín\",\n\thousingLand:\"ëÓín\",\n\troad:\t\t\"ìπòH\",\n\tpark:\t\t\"åˆâÄ\",\n\trailway:\t\"ê¸òH\",\n\tstation:\t\"âw\",\n\tschool:\t\t\"äwçZ\",\n\thouse:\t\t\"â∆\",\n\testate:\t\t\"ícín\",\n\tbuilding1:\t\"ÉrÉã1\",\n\tbuilding2:\t\"ÉrÉã2\",\n\tfactory:\t\"çHèÍ\",\n\n\tdateFunc: func(wt)\n\tbegin\n\t\tNumberStr(wt div 12 + 1) & \"îN\"\n\t\t&& NumberStr(wt mod 12 + 1) & \"åé\";\n\tend,\n\n},\n\n});\n\nDefConst('kDateFunc_En,\nfunc(wt)\nbegin\n\tNumberStr(wt div 12 + 1) & \"yaer\"\n\t&& NumberStr(wt mod 12 + 1) & \"month\";\nend);",
+   "chars": 724
+  },
+  {
+   "file": "remotetown2-source.sit/source/localize.def.u",
+   "kind": "text",
+   "text": "SetLocalizationFrame({\n\nJapanese:{\n\tlblConstMenu:\"\\u9020621030E130CB30E530FC\\u\",\n\tlblDate:\t\"\\u65E54ED8\\u:\",\n\tlblPopulation:\"\\u4EBA53E3\\u:\",\n\tlblBudget:\t\"\\u4E887B97\\u:\",\n\tlblCost:\t\"\\u8CBB7528\\u\",\n\tlblNew:\t\t\"\\u65B0898F\\u\",\n\n\tlblEndTitle:\"\\u4EFB671F7D424E86\\u\",\n\tlblEndMes:\t\"\\u304A75B2308C3055307E30673057305F\\u\",\n\n\tlblGrowGraph:\"\\u6210957730B030E930D5\\u\",\n\n\tforest:\t\t\"\\u68EE6797\\u\",\n\tgrassLand:\t\"\\u83495730\\u\",\n\thousingLand:\"\\u5B855730\\u\",\n\troad:\t\t\"\\u90538DEF\\u\",\n\tpark:\t\t\"\\u516C5712\\u\",\n\trailway:\t\"\\u7DDA8DEF\\u\",\n\tstation:\t\"\\u99C5\\u\",\n\tschool:\t\t\"\\u5B666821\\u\",\n\thouse:\t\t\"\\u5BB6\\u\",\n\testate:\t\t\"\\u56E35730\\u\",\n\tbuilding1:\t\"\\u30D330EB\\u1\",\n\tbuilding2:\t\"\\u30D330EB\\u2\",\n\tfactory:\t\"\\u5DE55834\\u\",\n\n\t//added by thomas\n\tlblGRate:\t\t\"Grow Rate:\",\n\tlblGCount:\t\t\"Grow Count:\",\n\tlblIncome:\t\t\"Income:\",\n\tlblExpense:\t\t\"Expenses:\",\n\n\tCityAlert:\t\t\"City Alert\",\n\tEarthquake1:\t\"Earthquake!!!  Damage in\",\n\tEarthquake2:\t\"places.  $\",\n\tEarthquake3: \t\"in damage\",\n\tFire1:\t\t\t\"Fire!!!  Damage in\",\n\n\tdateFunc: func(wt)\n\tbegin\n\t\tNumberStr(wt div 12 + 1) & \"\\u5E74\\u\"\n\t\t&& NumberStr(wt mod 12 + 1) & \"\\u6708\\u\";\n\tend,\n\n},\n\n});\n\nDefConst('kDateFunc_En,\nfunc(wt)\nbegin\n\tNumberStr(wt div 12 + 1) & \"year\"\n\t&& NumberStr(wt mod 12 + 1) & \"month\";\nend);\n\n// kCalcAction referenced by assistCalc.taskTemplate\nconstant kRemoteTownAction := '{\n      name: \"remote town action\",\n      isa: dyna_user_action,\n      lexicon: [\"set\",],\n   };\n\n// Install and Remove Scripts\n\nInstallScript := func(packageFrame)\nbegin\n  // for IA\n  packageFrame.taskTemplateID := RegTaskTemplate(packageFrame.theForm.taskTemplate);\n\n\t// nil out InstallScript to free up memory\n\tInstallScript := devInstallScript := nil;\nend;\n\nRemoveScript := func(packageFrame)\nbegin\n   // for IA\n   if packageFrame.taskTemplateID then begin\n       UnRegTaskTemplate(packageFrame.taskTemplateID);\n       packageFrame.taskTemplateID := nil;\n   end;\nend;",
+   "chars": 1877
+  },
+  {
+   "file": "remotetown2-source.sit/source/map.def",
+   "kind": "text",
+   "text": "OpenResFile(HOME & \"resource\");\n\nDefConst('kStartIcon,GetPictAsBits(\"startIcon\",nil));\nDefConst('kStopIcon,GetPictAsBits(\"stopIcon\",nil));\nDefConst('kFFIcon,GetPictAsBits(\"FFIcon\",nil));\n\nDefConst('kChipCursor,MakePixFamily(\"chipCursor\",\"chipCursor!\",{rsrcSpec: \"chipCursor-4\",bitDepth: 4}));\n\nDefConst('kMapChars,\n[\n\t{\n\t\ticon: MakePixFamily(\"mori\",\"mori!\",{rsrcSpec: \"mori-4\",bitDepth: 4}),\n\t\tvalue: 0,\n\t\tname: LocObj(\"forest\",'forest),\n\t},\n\t{\n\t\ticon: MakePixFamily(\"kusachi\",\"kusachi!\",{rsrcSpec: \"kusachi-4\",bitDepth: 4}),\n\t\tvalue: 0,\n\t\tname: LocObj(\"grassland\",'grassLand),\n\t},\n\t{\n\t\ticon: MakePixFamily(\"takuchi\",\"takuchi!\",{rsrcSpec: \"takuchi-4\",bitDepth: 4}),\n\t\tvalue: 1,\n\t\tname: LocObj(\"housing land\",'housingLand),\n\t},\n\t{\n\t\ticon: MakePixFamily(\"douro\",\"douro!\",{rsrcSpec: \"douro-4\",bitDepth: 4}),\n\t\tvalue: 3,\n\t\tname: LocObj(\"road\",'road),\n\t},\n\t{\n\t\ticon: MakePixFamily(\"kouen\",\"kouen!\",{rsrcSpec: \"kouen-4\",bitDepth: 4}),\n\t\tvalue: 18,\n\t\tname: LocObj(\"park\",'park),\n\t},\n\t{\n\t\ticon: MakePixFamily(\"senro\",\"senro!\",{rsrcSpec: \"senro-4\",bitDepth: 4}),\n\t\tvalue: 1,\n\t\tname: LocObj(\"railway\",'railway),\n\t},\n\t{\n\t\ticon: MakePixFamily(\"eki\",\"eki!\",{rsrcSpec: \"eki-4\",bitDepth: 4}),\n\t\tvalue: 30,\n\t\tname: LocObj(\"station\",'station),\n\t},\n\t{\n\t\ticon: MakePixFamily(\"gakkou\",\"gakkou!\",{rsrcSpec: \"gakkou-4\",bitDepth: 4}),\n\t\tvalue: 8,\n\t\tname: LocObj(\"school\",'school),\n\t},\n\t{\n\t\ticon: MakePixFamily(\"ie1\",\"ie1!\",{rsrcSpec: \"ie1-4\",bitDepth: 4}),\n\t\tvalue: 1,\n\t\tname: LocObj(\"house\",'house),\n\t},\n\t{\n\t\ticon: MakePixFamily(\"ie2\",\"ie2!\",{rsrcSpec: \"ie2-4\",bitDepth: 4}),\n\t\tvalue: 1,\n\t\tname: LocObj(\"house\",'house),\n\t},\n\t{\n\t\ticon: MakePixFamily(\"ie3\",\"ie3!\",{rsrcSpec: \"ie3-4\",bitDepth: 4}),\n\t\tvalue: 1,\n\t\tname: LocObj(\"house\",'house),\n\t},\n\t{\n\t\ticon: MakePixFamily(\"ie4\",\"ie4!\",{rsrcSpec: \"ie4-4\",bitDepth: 4}),\n\t\tvalue: 2,\n\t\tname: LocObj(\"house\",'house),\n\t},\n\t{\n\t\ticon: MakePixFamily(\"danchi\",\"danchi!\",{rsrcSpec: \"danchi-4\",bitDepth: 4}),\n\t\tvalue: 1,\n\t\tname: LocObj(\"estate\",'estate),\n\t},\n\t{\n\t\ticon: MakePixFamily(\"biru1\",\"biru1!\",{rsrcSpec: \"biru1-4\",bitDepth: 4}),\n\t\tvalue: 3,\n\t\tname: LocObj(\"building1\",'building1),\n\t},\n\t{\n\t\ticon: MakePixFamily(\"biru2\",\"biru2!\",{rsrcSpec: \"biru2-4\",bitDepth: 4}),\n\t\tvalue:4 ,\n\t\tname: LocObj(\"building2\",'building2),\n\t},\n\t{\n\t\ticon: MakePixFamily(\"koujyou\",\"koujyou!\",{rsrcSpec: \"koujyou-4\",bitDepth: 4}),\n\t\tvalue: 1,\n\t\tname: LocObj(\"factory\",'factory),\n\t},\n]);\n\nCloseResFile();\n\nDefConst('kBaseCost,6);\nDefConst('kCmdInfo,[\n\t{\n\t\t//[   0,    1,    2,   3,   4,   5,      6,     7,    8,    9,10,11,   12,  13,  14,     15]\n\t\t//[tree,grass,rzone,road,park,rail,station,school,house,house,  ,  ,czone,apt1,apt2,factory]\n\t\tmapChar: 2,\n\t\tcost: [250,200,  0,100,  0,  0,  0,  0,900,980,1000,1500,  0,  0,  0,  0,],\n\t},\n\t{\n\t\tmapChar: 3,\n\t\tcost: [300,250,200,  0,  0,  0,  0,  0,950,1030,1050,1550,  0,  0,  0,  0,],\n\t},\n\t{\n\t\tmapChar: 4,\n\t\tcost: [500,450,350,  0,  0,  0,  0,  0,1150,1230,1250,1750,  0,  0,  0,  0,],\n\t},\n\t{\n\t\tmapChar: 7,\n\t\tcost: [3000,2950,2900,  0,  0,  0,  0,  0,3900,3980,4000,4500,  0,  0,  0,  0,],\n\t},\n\t{\n\t\tmapChar: 12,\n\t\tcost: [2000,1950,1900,  0,  0,  0,  0,  0,2900,2980,3000,3500,  0,  0,  0,  0,],\n\t},\n\t{\n\t\tmapChar: 1,\n\t\tcost: [10,0,100,75,100,0,0,250,150,150,150,150,150,150,150,300,]\n\t},\n\t{\n\t\tmapChar: -1,\n\t\tcost: [0,  0,200,200,300,500,999,999,900,980,1000,1500,1500,3000,4000,5000,]\n\t}\n]);",
+   "chars": 3334
+  },
+  {
+   "file": "remotetown2-source.sit/source/remote-town.proj.text",
+   "kind": "text",
+   "text": "",
+   "chars": 41075,
+   "textDownload": "unpacked/799b6b8ef417/remote-town.proj.txt",
+   "textSize": 41107,
+   "preview": "// Text of project remote-town.proj written on 12/23/1999 at 3:42 PM\n// Beginning of text file localize.def.u\nSetLocalizationFrame({\n\nJapanese:{\n\tlblConstMenu:\"\\u9020621030E130CB30E530FC\\u\",\n\tlblDate:\t\"\\u65E54ED8\\u:\",\n\tlblPopulation:\"\\u4EBA53E3\\u:\",\n\tlblBudget:\t\"\\u4E887B97\\u:\",\n\tlblCost:\t\"\\u8CBB7528\\u\",\n\tlblNew:\t\t\"\\u65B0898F\\u\",\n\n\tlblEndTitle:\"\\u4EFB671F7D424E86\\u\",\n\tlblEndMes:\t\"\\u304A75B2308C3055307E30673057305F\\u\",\n\n\tlblGrowGraph:\"\\u6210957730B030E930D5\\u\",\n\n\tforest:\t\t\"\\u68EE6797\\u\",\n\tgrassLand:\t\"\\u83495730\\u\",\n\thousingLand:\"\\u5B855730\\u\",\n\troad:\t\t\"\\u90538DEF\\u\",\n\tpark:\t\t\"\\u516C5712\\u\",\n\trai"
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/localize.def.u",
+   "kind": "text",
+   "text": "SetLocalizationFrame({\n\nJapanese:{\n\tlblConstMenu:\"Menu\",\n\tlblDate:\t\"Date:\",\n\tlblPopulation:\"Population:\",\n\tlblBudget:\t\"Budget:\",\n\tlblCost:\t\"Cost\",\n\tlblNew:\t\t\"New\",\n\n\tlblEndTitle:\"Game over\",\n\tlblEndMes:\t\"Try once more!\",\n\n\tlblGrowGraph:\"Statistics\",\n\n\tforest:\t\t\"Forest\",\n\tgrassLand:\t\"Grassland\",\n\thousingLand:\"Housing\",\n\troad:\t\t\"Road\",\n\tpark:\t\t\"Park\",\n\trailway:\t\"Railway\",\n\tstation:\t\"Station\",\n\tschool:\t\t\"School\",\n\thouse:\t\t\"House\",\n\testate:\t\t\"Estate\",\n\tbuilding1:\t\"Building1\",\n\tbuilding2:\t\"Building2\",\n\tfactory:\t\"Factory\",\n\n\tdateFunc: func(wt)\n\tbegin\n\t\tNumberStr(wt div 12 + 1) & \" year\"\n\t\t&& NumberStr(wt mod 12 + 1) & \" month\";\n\tend,\n\n},\n\n});\n\nDefConst('kDateFunc_En,\nfunc(wt)\nbegin\n\tNumberStr(wt div 12 + 1) & \" year\"\n\t&& NumberStr(wt mod 12 + 1) & \" month\";\nend);",
+   "chars": 767
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/source/const.def",
+   "kind": "text",
+   "text": "//Constants\n\nDefConst( 'kGameSoupEnty, {name: nil,\n\tmap: nil,\n\tworldTime: nil,\n\tpopulation: nil,\n\thistory: nil,\n\tbudget: nil,\n\tcmdNo: nil,\n\tgrowRate: nil,\n\tgrowCount: nil,\n\tgrowRemainTime: nil,\n\tproceedMode: nil,\n\tgameMode: nil}\n);",
+   "chars": 231
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/source/localize.def",
+   "kind": "text",
+   "text": "SetLocalizationFrame({\n\nJapanese:{\n\tlblConstMenu:\"ë¢ê¨ÉÅÉjÉÖÅ[\",\n\tlblDate:\t\"ì˙ït:\",\n\tlblPopulation:\"êlå˚:\",\n\tlblBudget:\t\"ó\\éZ:\",\n\tlblCost:\t\"îÔóp\",\n\tlblNew:\t\t\"êVãK\",\n\n\tlblEndTitle:\"îCä˙èIóπ\",\n\tlblEndMes:\t\"Ç®îÊÇÍÇ≥Ç‹Ç≈ÇµÇΩ\",\n\n\tlblGrowGraph:\"ê¨í∑ÉOÉâÉt\",\n\n\tforest:\t\t\"êXó—\",\n\tgrassLand:\t\"ëêín\",\n\thousingLand:\"ëÓín\",\n\troad:\t\t\"ìπòH\",\n\tpark:\t\t\"åˆâÄ\",\n\trailway:\t\"ê¸òH\",\n\tstation:\t\"âw\",\n\tschool:\t\t\"äwçZ\",\n\thouse:\t\t\"â∆\",\n\testate:\t\t\"ícín\",\n\tbuilding1:\t\"ÉrÉã1\",\n\tbuilding2:\t\"ÉrÉã2\",\n\tfactory:\t\"çHèÍ\",\n\n\tdateFunc: func(wt)\n\tbegin\n\t\tNumberStr(wt div 12 + 1) & \"îN\"\n\t\t&& NumberStr(wt mod 12 + 1) & \"åé\";\n\tend,\n\n},\n\n});\n\nDefConst('kDateFunc_En,\nfunc(wt)\nbegin\n\tNumberStr(wt div 12 + 1) & \"yaer\"\n\t&& NumberStr(wt mod 12 + 1) & \"month\";\nend);",
+   "chars": 724
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/source/localize.def.u",
+   "kind": "text",
+   "text": "SetLocalizationFrame({\n\nJapanese:{\n\tlblConstMenu:\"\\u9020621030E130CB30E530FC\\u\",\n\tlblDate:\t\"\\u65E54ED8\\u:\",\n\tlblPopulation:\"\\u4EBA53E3\\u:\",\n\tlblBudget:\t\"\\u4E887B97\\u:\",\n\tlblCost:\t\"\\u8CBB7528\\u\",\n\tlblNew:\t\t\"\\u65B0898F\\u\",\n\n\tlblEndTitle:\"\\u4EFB671F7D424E86\\u\",\n\tlblEndMes:\t\"\\u304A75B2308C3055307E30673057305F\\u\",\n\n\tlblGrowGraph:\"\\u6210957730B030E930D5\\u\",\n\n\tforest:\t\t\"\\u68EE6797\\u\",\n\tgrassLand:\t\"\\u83495730\\u\",\n\thousingLand:\"\\u5B855730\\u\",\n\troad:\t\t\"\\u90538DEF\\u\",\n\tpark:\t\t\"\\u516C5712\\u\",\n\trailway:\t\"\\u7DDA8DEF\\u\",\n\tstation:\t\"\\u99C5\\u\",\n\tschool:\t\t\"\\u5B666821\\u\",\n\thouse:\t\t\"\\u5BB6\\u\",\n\testate:\t\t\"\\u56E35730\\u\",\n\tbuilding1:\t\"\\u30D330EB\\u1\",\n\tbuilding2:\t\"\\u30D330EB\\u2\",\n\tfactory:\t\"\\u5DE55834\\u\",\n\n\t//added by thomas\n\tlblGRate:\t\t\"Grow Rate:\",\n\tlblGCount:\t\t\"Grow Count:\",\n\tlblIncome:\t\t\"Income:\",\n\tlblExpense:\t\t\"Expenses:\",\n\n\tCityAlert:\t\t\"City Alert\",\n\tEarthquake1:\t\"Earthquake!!!  Damage in\",\n\tEarthquake2:\t\"places.  $\",\n\tEarthquake3: \t\"in damage\",\n\tFire1:\t\t\t\"Fire!!!  Damage in\",\n\n\tdateFunc: func(wt)\n\tbegin\n\t\tNumberStr(wt div 12 + 1) & \"\\u5E74\\u\"\n\t\t&& NumberStr(wt mod 12 + 1) & \"\\u6708\\u\";\n\tend,\n\n},\n\n});\n\nDefConst('kDateFunc_En,\nfunc(wt)\nbegin\n\tNumberStr(wt div 12 + 1) & \"year\"\n\t&& NumberStr(wt mod 12 + 1) & \"month\";\nend);\n\n// kCalcAction referenced by assistCalc.taskTemplate\nconstant kRemoteTownAction := '{\n      name: \"remote town action\",\n      isa: dyna_user_action,\n      lexicon: [\"set\",],\n   };\n\n// Install and Remove Scripts\n\nInstallScript := func(packageFrame)\nbegin\n  // for IA\n  packageFrame.taskTemplateID := RegTaskTemplate(packageFrame.theForm.taskTemplate);\n\n\t// nil out InstallScript to free up memory\n\tInstallScript := devInstallScript := nil;\nend;\n\nRemoveScript := func(packageFrame)\nbegin\n   // for IA\n   if packageFrame.taskTemplateID then begin\n       UnRegTaskTemplate(packageFrame.taskTemplateID);\n       packageFrame.taskTemplateID := nil;\n   end;\nend;",
+   "chars": 1877
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/source/map.def",
+   "kind": "text",
+   "text": "OpenResFile(HOME & \"resource\");\n\nDefConst('kStartIcon,GetPictAsBits(\"startIcon\",nil));\nDefConst('kStopIcon,GetPictAsBits(\"stopIcon\",nil));\nDefConst('kFFIcon,GetPictAsBits(\"FFIcon\",nil));\n\nDefConst('kChipCursor,MakePixFamily(\"chipCursor\",\"chipCursor!\",{rsrcSpec: \"chipCursor-4\",bitDepth: 4}));\n\nDefConst('kMapChars,\n[\n\t{\n\t\ticon: MakePixFamily(\"mori\",\"mori!\",{rsrcSpec: \"mori-4\",bitDepth: 4}),\n\t\tvalue: 0,\n\t\tname: LocObj(\"forest\",'forest),\n\t},\n\t{\n\t\ticon: MakePixFamily(\"kusachi\",\"kusachi!\",{rsrcSpec: \"kusachi-4\",bitDepth: 4}),\n\t\tvalue: 0,\n\t\tname: LocObj(\"grassland\",'grassLand),\n\t},\n\t{\n\t\ticon: MakePixFamily(\"takuchi\",\"takuchi!\",{rsrcSpec: \"takuchi-4\",bitDepth: 4}),\n\t\tvalue: 1,\n\t\tname: LocObj(\"housing land\",'housingLand),\n\t},\n\t{\n\t\ticon: MakePixFamily(\"douro\",\"douro!\",{rsrcSpec: \"douro-4\",bitDepth: 4}),\n\t\tvalue: 3,\n\t\tname: LocObj(\"road\",'road),\n\t},\n\t{\n\t\ticon: MakePixFamily(\"kouen\",\"kouen!\",{rsrcSpec: \"kouen-4\",bitDepth: 4}),\n\t\tvalue: 18,\n\t\tname: LocObj(\"park\",'park),\n\t},\n\t{\n\t\ticon: MakePixFamily(\"senro\",\"senro!\",{rsrcSpec: \"senro-4\",bitDepth: 4}),\n\t\tvalue: 1,\n\t\tname: LocObj(\"railway\",'railway),\n\t},\n\t{\n\t\ticon: MakePixFamily(\"eki\",\"eki!\",{rsrcSpec: \"eki-4\",bitDepth: 4}),\n\t\tvalue: 30,\n\t\tname: LocObj(\"station\",'station),\n\t},\n\t{\n\t\ticon: MakePixFamily(\"gakkou\",\"gakkou!\",{rsrcSpec: \"gakkou-4\",bitDepth: 4}),\n\t\tvalue: 8,\n\t\tname: LocObj(\"school\",'school),\n\t},\n\t{\n\t\ticon: MakePixFamily(\"ie1\",\"ie1!\",{rsrcSpec: \"ie1-4\",bitDepth: 4}),\n\t\tvalue: 1,\n\t\tname: LocObj(\"house\",'house),\n\t},\n\t{\n\t\ticon: MakePixFamily(\"ie2\",\"ie2!\",{rsrcSpec: \"ie2-4\",bitDepth: 4}),\n\t\tvalue: 1,\n\t\tname: LocObj(\"house\",'house),\n\t},\n\t{\n\t\ticon: MakePixFamily(\"ie3\",\"ie3!\",{rsrcSpec: \"ie3-4\",bitDepth: 4}),\n\t\tvalue: 1,\n\t\tname: LocObj(\"house\",'house),\n\t},\n\t{\n\t\ticon: MakePixFamily(\"ie4\",\"ie4!\",{rsrcSpec: \"ie4-4\",bitDepth: 4}),\n\t\tvalue: 2,\n\t\tname: LocObj(\"house\",'house),\n\t},\n\t{\n\t\ticon: MakePixFamily(\"danchi\",\"danchi!\",{rsrcSpec: \"danchi-4\",bitDepth: 4}),\n\t\tvalue: 1,\n\t\tname: LocObj(\"estate\",'estate),\n\t},\n\t{\n\t\ticon: MakePixFamily(\"biru1\",\"biru1!\",{rsrcSpec: \"biru1-4\",bitDepth: 4}),\n\t\tvalue: 3,\n\t\tname: LocObj(\"building1\",'building1),\n\t},\n\t{\n\t\ticon: MakePixFamily(\"biru2\",\"biru2!\",{rsrcSpec: \"biru2-4\",bitDepth: 4}),\n\t\tvalue:4 ,\n\t\tname: LocObj(\"building2\",'building2),\n\t},\n\t{\n\t\ticon: MakePixFamily(\"koujyou\",\"koujyou!\",{rsrcSpec: \"koujyou-4\",bitDepth: 4}),\n\t\tvalue: 1,\n\t\tname: LocObj(\"factory\",'factory),\n\t},\n]);\n\nCloseResFile();\n\nDefConst('kBaseCost,6);\nDefConst('kCmdInfo,[\n\t{\n\t\t//[   0,    1,    2,   3,   4,   5,      6,     7,    8,    9,10,11,   12,  13,  14,     15]\n\t\t//[tree,grass,rzone,road,park,rail,station,school,house,house,  ,  ,czone,apt1,apt2,factory]\n\t\tmapChar: 2,\n\t\tcost: [250,200,  0,100,  0,  0,  0,  0,900,980,1000,1500,  0,  0,  0,  0,],\n\t},\n\t{\n\t\tmapChar: 3,\n\t\tcost: [300,250,200,  0,  0,  0,  0,  0,950,1030,1050,1550,  0,  0,  0,  0,],\n\t},\n\t{\n\t\tmapChar: 4,\n\t\tcost: [500,450,350,  0,  0,  0,  0,  0,1150,1230,1250,1750,  0,  0,  0,  0,],\n\t},\n\t{\n\t\tmapChar: 7,\n\t\tcost: [3000,2950,2900,  0,  0,  0,  0,  0,3900,3980,4000,4500,  0,  0,  0,  0,],\n\t},\n\t{\n\t\tmapChar: 12,\n\t\tcost: [2000,1950,1900,  0,  0,  0,  0,  0,2900,2980,3000,3500,  0,  0,  0,  0,],\n\t},\n\t{\n\t\tmapChar: 1,\n\t\tcost: [10,0,100,75,100,0,0,250,150,150,150,150,150,150,150,300,]\n\t},\n\t{\n\t\tmapChar: -1,\n\t\tcost: [0,  0,200,200,300,500,999,999,900,980,1000,1500,1500,3000,4000,5000,]\n\t}\n]);",
+   "chars": 3334
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/source/remote-town.proj.text",
+   "kind": "text",
+   "text": "",
+   "chars": 41075,
+   "textDownload": "unpacked/799b6b8ef417/remote-town.proj.txt",
+   "textSize": 41107,
+   "preview": "// Text of project remote-town.proj written on 12/23/1999 at 3:42 PM\n// Beginning of text file localize.def.u\nSetLocalizationFrame({\n\nJapanese:{\n\tlblConstMenu:\"\\u9020621030E130CB30E530FC\\u\",\n\tlblDate:\t\"\\u65E54ED8\\u:\",\n\tlblPopulation:\"\\u4EBA53E3\\u:\",\n\tlblBudget:\t\"\\u4E887B97\\u:\",\n\tlblCost:\t\"\\u8CBB7528\\u\",\n\tlblNew:\t\t\"\\u65B0898F\\u\",\n\n\tlblEndTitle:\"\\u4EFB671F7D424E86\\u\",\n\tlblEndMes:\t\"\\u304A75B2308C3055307E30673057305F\\u\",\n\n\tlblGrowGraph:\"\\u6210957730B030E930D5\\u\",\n\n\tforest:\t\t\"\\u68EE6797\\u\",\n\tgrassLand:\t\"\\u83495730\\u\",\n\thousingLand:\"\\u5B855730\\u\",\n\troad:\t\t\"\\u90538DEF\\u\",\n\tpark:\t\t\"\\u516C5712\\u\",\n\trai"
+  }
+ ],
+ "images": [
+  {
+   "file": "remotetown2-source.sit/readme/chip08.gif",
+   "src": "media/2d4e43be09e6/chip08.gif"
+  },
+  {
+   "file": "remotetown2-source.sit/readme/chip09.gif",
+   "src": "media/7e58987c7c6f/chip09.gif"
+  },
+  {
+   "file": "remotetown2-source.sit/readme/logo.gif",
+   "src": "media/737488d32b63/logo.gif"
+  },
+  {
+   "file": "remotetown2-source.sit/readme/newbtn.gif",
+   "src": "media/fc6ed7edd5ff/newbtn.gif"
+  },
+  {
+   "file": "remotetown2-source.sit/readme/growbtn.gif",
+   "src": "media/056da1c8c05f/growbtn.gif"
+  },
+  {
+   "file": "remotetown2-source.sit/readme/chip15.gif",
+   "src": "media/3698061db4af/chip15.gif"
+  },
+  {
+   "file": "remotetown2-source.sit/readme/chip01.gif",
+   "src": "media/16e07a2d3acb/chip01.gif"
+  },
+  {
+   "file": "remotetown2-source.sit/readme/chip00.gif",
+   "src": "media/35f2b083be82/chip00.gif"
+  },
+  {
+   "file": "remotetown2-source.sit/readme/chip14.gif",
+   "src": "media/539339529512/chip14.gif"
+  },
+  {
+   "file": "remotetown2-source.sit/readme/chip02.gif",
+   "src": "media/0657950e464c/chip02.gif"
+  },
+  {
+   "file": "remotetown2-source.sit/readme/chip03.gif",
+   "src": "media/3a1012c5caa4/chip03.gif"
+  },
+  {
+   "file": "remotetown2-source.sit/readme/chip07.gif",
+   "src": "media/3295772a9f85/chip07.gif"
+  },
+  {
+   "file": "remotetown2-source.sit/readme/chip13.gif",
+   "src": "media/d7add7d5710c/chip13.gif"
+  },
+  {
+   "file": "remotetown2-source.sit/readme/chip12.gif",
+   "src": "media/d3f76e8ae16f/chip12.gif"
+  },
+  {
+   "file": "remotetown2-source.sit/readme/chip06.gif",
+   "src": "media/5b2729e55682/chip06.gif"
+  },
+  {
+   "file": "remotetown2-source.sit/readme/autobtn.gif",
+   "src": "media/a9c32eed2e46/autobtn.gif"
+  },
+  {
+   "file": "remotetown2-source.sit/readme/chip10.gif",
+   "src": "media/c1fd3b3ee7b3/chip10.gif"
+  },
+  {
+   "file": "remotetown2-source.sit/readme/chip04.gif",
+   "src": "media/72536b901b8e/chip04.gif"
+  },
+  {
+   "file": "remotetown2-source.sit/readme/chip05.gif",
+   "src": "media/e442775d82f6/chip05.gif"
+  },
+  {
+   "file": "remotetown2-source.sit/readme/chip11.gif",
+   "src": "media/ca25fbe65e09/chip11.gif"
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/readme/chip08.gif",
+   "src": "media/2d4e43be09e6/chip08.gif"
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/readme/chip09.gif",
+   "src": "media/7e58987c7c6f/chip09.gif"
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/readme/logo.gif",
+   "src": "media/737488d32b63/logo.gif"
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/readme/newbtn.gif",
+   "src": "media/fc6ed7edd5ff/newbtn.gif"
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/readme/growbtn.gif",
+   "src": "media/056da1c8c05f/growbtn.gif"
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/readme/chip15.gif",
+   "src": "media/3698061db4af/chip15.gif"
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/readme/chip01.gif",
+   "src": "media/16e07a2d3acb/chip01.gif"
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/readme/chip00.gif",
+   "src": "media/35f2b083be82/chip00.gif"
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/readme/chip14.gif",
+   "src": "media/539339529512/chip14.gif"
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/readme/chip02.gif",
+   "src": "media/0657950e464c/chip02.gif"
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/readme/chip03.gif",
+   "src": "media/3a1012c5caa4/chip03.gif"
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/readme/chip07.gif",
+   "src": "media/3295772a9f85/chip07.gif"
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/readme/chip13.gif",
+   "src": "media/d7add7d5710c/chip13.gif"
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/readme/chip12.gif",
+   "src": "media/d3f76e8ae16f/chip12.gif"
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/readme/chip06.gif",
+   "src": "media/5b2729e55682/chip06.gif"
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/readme/autobtn.gif",
+   "src": "media/a9c32eed2e46/autobtn.gif"
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/readme/chip10.gif",
+   "src": "media/c1fd3b3ee7b3/chip10.gif"
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/readme/chip04.gif",
+   "src": "media/72536b901b8e/chip04.gif"
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/readme/chip05.gif",
+   "src": "media/e442775d82f6/chip05.gif"
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/readme/chip11.gif",
+   "src": "media/ca25fbe65e09/chip11.gif"
+  }
+ ],
  "files": [
   {
    "file": "remotetown2.pkg",
    "size": 44668,
    "role": "package",
    "download": "unna/games/RemoteTown2/remotetown2.pkg"
+  },
+  {
+   "file": "remotetown2-source.sit",
+   "size": 116555,
+   "role": "archive",
+   "download": "added/games/RemoteTown2/remotetown2-source.sit",
+   "added": true
+  },
+  {
+   "file": "remotetown2.hqx",
+   "size": 24389,
+   "role": "archive",
+   "download": "added/games/RemoteTown2/remotetown2.hqx",
+   "added": true
+  },
+  {
+   "file": "remotetown2.sit",
+   "size": 17440,
+   "role": "archive",
+   "download": "added/games/RemoteTown2/remotetown2.sit",
+   "added": true
+  },
+  {
+   "file": "source.hqx",
+   "size": 159756,
+   "role": "archive",
+   "download": "added/games/RemoteTown2/source.hqx",
+   "added": true
+  },
+  {
+   "file": "remotetown2-source.sit/localize.def.u",
+   "size": 768,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "remotetown2-source.sit/readme.html",
+   "size": 5403,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "remotetown2-source.sit/source/about.t",
+   "size": 4768,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "remotetown2-source.sit/source/map.def",
+   "size": 3335,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "remotetown2-source.sit/source/remote-town.proj.pkg",
+   "size": 44668,
+   "role": "package",
+   "download": "unpacked/e631f6bf069e/remote-town.proj.pkg",
+   "added": true
+  },
+  {
+   "file": "remotetown2-source.sit/source/localize.def.u",
+   "size": 1881,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "remotetown2-source.sit/source/localize.def",
+   "size": 725,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "remotetown2-source.sit/source/protoExStatusBar",
+   "size": 3519,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "remotetown2-source.sit/source/Overview.t",
+   "size": 637,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "remotetown2-source.sit/source/graph.t",
+   "size": 3419,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "remotetown2-source.sit/source/remote-town.proj.text",
+   "size": 41201,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "remotetown2-source.sit/source/const.def",
+   "size": 241,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "remotetown2-source.sit/source/endPanel.t",
+   "size": 1266,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "remotetown2-source.sit/source/remote-town.proj",
+   "size": 4808,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "remotetown2-source.sit/source/waitPanel.t",
+   "size": 864,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "remotetown2-source.sit/source/resource",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "remotetown2-source.sit/source/resource.old",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "remotetown2-source.sit/source/base.t",
+   "size": 58436,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "remotetown2-source.sit/readme/chip08.gif",
+   "size": 152,
+   "role": "image",
+   "src": "media/2d4e43be09e6/chip08.gif",
+   "added": true
+  },
+  {
+   "file": "remotetown2-source.sit/readme/chip09.gif",
+   "size": 159,
+   "role": "image",
+   "src": "media/7e58987c7c6f/chip09.gif",
+   "added": true
+  },
+  {
+   "file": "remotetown2-source.sit/readme/logo.gif",
+   "size": 162,
+   "role": "image",
+   "src": "media/737488d32b63/logo.gif",
+   "added": true
+  },
+  {
+   "file": "remotetown2-source.sit/readme/newbtn.gif",
+   "size": 102,
+   "role": "image",
+   "src": "media/fc6ed7edd5ff/newbtn.gif",
+   "added": true
+  },
+  {
+   "file": "remotetown2-source.sit/readme/growbtn.gif",
+   "size": 92,
+   "role": "image",
+   "src": "media/056da1c8c05f/growbtn.gif",
+   "added": true
+  },
+  {
+   "file": "remotetown2-source.sit/readme/readme.css",
+   "size": 1152,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "remotetown2-source.sit/readme/chip15.gif",
+   "size": 184,
+   "role": "image",
+   "src": "media/3698061db4af/chip15.gif",
+   "added": true
+  },
+  {
+   "file": "remotetown2-source.sit/readme/chip01.gif",
+   "size": 147,
+   "role": "image",
+   "src": "media/16e07a2d3acb/chip01.gif",
+   "added": true
+  },
+  {
+   "file": "remotetown2-source.sit/readme/chip00.gif",
+   "size": 180,
+   "role": "image",
+   "src": "media/35f2b083be82/chip00.gif",
+   "added": true
+  },
+  {
+   "file": "remotetown2-source.sit/readme/chip14.gif",
+   "size": 196,
+   "role": "image",
+   "src": "media/539339529512/chip14.gif",
+   "added": true
+  },
+  {
+   "file": "remotetown2-source.sit/readme/chip02.gif",
+   "size": 125,
+   "role": "image",
+   "src": "media/0657950e464c/chip02.gif",
+   "added": true
+  },
+  {
+   "file": "remotetown2-source.sit/readme/unreadme.css",
+   "size": 381,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "remotetown2-source.sit/readme/chip03.gif",
+   "size": 125,
+   "role": "image",
+   "src": "media/3a1012c5caa4/chip03.gif",
+   "added": true
+  },
+  {
+   "file": "remotetown2-source.sit/readme/unreadme.html",
+   "size": 5180,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "remotetown2-source.sit/readme/chip07.gif",
+   "size": 162,
+   "role": "image",
+   "src": "media/3295772a9f85/chip07.gif",
+   "added": true
+  },
+  {
+   "file": "remotetown2-source.sit/readme/chip13.gif",
+   "size": 176,
+   "role": "image",
+   "src": "media/d7add7d5710c/chip13.gif",
+   "added": true
+  },
+  {
+   "file": "remotetown2-source.sit/readme/chip12.gif",
+   "size": 161,
+   "role": "image",
+   "src": "media/d3f76e8ae16f/chip12.gif",
+   "added": true
+  },
+  {
+   "file": "remotetown2-source.sit/readme/chip06.gif",
+   "size": 173,
+   "role": "image",
+   "src": "media/5b2729e55682/chip06.gif",
+   "added": true
+  },
+  {
+   "file": "remotetown2-source.sit/readme/autobtn.gif",
+   "size": 79,
+   "role": "image",
+   "src": "media/a9c32eed2e46/autobtn.gif",
+   "added": true
+  },
+  {
+   "file": "remotetown2-source.sit/readme/chip10.gif",
+   "size": 159,
+   "role": "image",
+   "src": "media/c1fd3b3ee7b3/chip10.gif",
+   "added": true
+  },
+  {
+   "file": "remotetown2-source.sit/readme/chip04.gif",
+   "size": 186,
+   "role": "image",
+   "src": "media/72536b901b8e/chip04.gif",
+   "added": true
+  },
+  {
+   "file": "remotetown2-source.sit/readme/chip05.gif",
+   "size": 151,
+   "role": "image",
+   "src": "media/e442775d82f6/chip05.gif",
+   "added": true
+  },
+  {
+   "file": "remotetown2-source.sit/readme/chip11.gif",
+   "size": 153,
+   "role": "image",
+   "src": "media/ca25fbe65e09/chip11.gif",
+   "added": true
+  },
+  {
+   "file": "remotetown2.hqx/remotetown2.sit",
+   "size": 17440,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "remotetown2.hqx/remotetown2.sit/remotetown2.pkg",
+   "size": 44668,
+   "role": "package",
+   "download": "unpacked/e631f6bf069e/remotetown2.pkg",
+   "added": true
+  },
+  {
+   "file": "remotetown2.sit/remotetown2.pkg",
+   "size": 44668,
+   "role": "package",
+   "download": "unpacked/e631f6bf069e/remotetown2.pkg",
+   "added": true
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx",
+   "size": 116555,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/localize.def.u",
+   "size": 768,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/readme.html",
+   "size": 5403,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/source/about.t",
+   "size": 4768,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/source/map.def",
+   "size": 3335,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/source/remote-town.proj.pkg",
+   "size": 44668,
+   "role": "package",
+   "download": "unpacked/e631f6bf069e/remote-town.proj.pkg",
+   "added": true
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/source/localize.def.u",
+   "size": 1881,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/source/localize.def",
+   "size": 725,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/source/protoExStatusBar",
+   "size": 3519,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/source/Overview.t",
+   "size": 637,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/source/graph.t",
+   "size": 3419,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/source/remote-town.proj.text",
+   "size": 41201,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/source/const.def",
+   "size": 241,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/source/endPanel.t",
+   "size": 1266,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/source/remote-town.proj",
+   "size": 4808,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/source/waitPanel.t",
+   "size": 864,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/source/resource",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/source/resource.old",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/source/base.t",
+   "size": 58436,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/readme/chip08.gif",
+   "size": 152,
+   "role": "image",
+   "src": "media/2d4e43be09e6/chip08.gif",
+   "added": true
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/readme/chip09.gif",
+   "size": 159,
+   "role": "image",
+   "src": "media/7e58987c7c6f/chip09.gif",
+   "added": true
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/readme/logo.gif",
+   "size": 162,
+   "role": "image",
+   "src": "media/737488d32b63/logo.gif",
+   "added": true
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/readme/newbtn.gif",
+   "size": 102,
+   "role": "image",
+   "src": "media/fc6ed7edd5ff/newbtn.gif",
+   "added": true
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/readme/growbtn.gif",
+   "size": 92,
+   "role": "image",
+   "src": "media/056da1c8c05f/growbtn.gif",
+   "added": true
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/readme/readme.css",
+   "size": 1152,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/readme/chip15.gif",
+   "size": 184,
+   "role": "image",
+   "src": "media/3698061db4af/chip15.gif",
+   "added": true
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/readme/chip01.gif",
+   "size": 147,
+   "role": "image",
+   "src": "media/16e07a2d3acb/chip01.gif",
+   "added": true
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/readme/chip00.gif",
+   "size": 180,
+   "role": "image",
+   "src": "media/35f2b083be82/chip00.gif",
+   "added": true
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/readme/chip14.gif",
+   "size": 196,
+   "role": "image",
+   "src": "media/539339529512/chip14.gif",
+   "added": true
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/readme/chip02.gif",
+   "size": 125,
+   "role": "image",
+   "src": "media/0657950e464c/chip02.gif",
+   "added": true
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/readme/unreadme.css",
+   "size": 381,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/readme/chip03.gif",
+   "size": 125,
+   "role": "image",
+   "src": "media/3a1012c5caa4/chip03.gif",
+   "added": true
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/readme/unreadme.html",
+   "size": 5180,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/readme/chip07.gif",
+   "size": 162,
+   "role": "image",
+   "src": "media/3295772a9f85/chip07.gif",
+   "added": true
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/readme/chip13.gif",
+   "size": 176,
+   "role": "image",
+   "src": "media/d7add7d5710c/chip13.gif",
+   "added": true
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/readme/chip12.gif",
+   "size": 161,
+   "role": "image",
+   "src": "media/d3f76e8ae16f/chip12.gif",
+   "added": true
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/readme/chip06.gif",
+   "size": 173,
+   "role": "image",
+   "src": "media/5b2729e55682/chip06.gif",
+   "added": true
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/readme/autobtn.gif",
+   "size": 79,
+   "role": "image",
+   "src": "media/a9c32eed2e46/autobtn.gif",
+   "added": true
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/readme/chip10.gif",
+   "size": 159,
+   "role": "image",
+   "src": "media/c1fd3b3ee7b3/chip10.gif",
+   "added": true
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/readme/chip04.gif",
+   "size": 186,
+   "role": "image",
+   "src": "media/72536b901b8e/chip04.gif",
+   "added": true
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/readme/chip05.gif",
+   "size": 151,
+   "role": "image",
+   "src": "media/e442775d82f6/chip05.gif",
+   "added": true
+  },
+  {
+   "file": "source.hqx/remotetown.sit.hqx/readme/chip11.gif",
+   "size": 153,
+   "role": "image",
+   "src": "media/ca25fbe65e09/chip11.gif",
+   "added": true
   }
  ],
  "notPackages": []

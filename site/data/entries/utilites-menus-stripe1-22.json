@@ -1,0 +1,1106 @@
+{
+ "id": "utilites-menus-stripe1-22",
+ "docs": [
+  {
+   "file": "stripe1.22.sit/stripe1.22/readme.html",
+   "kind": "html",
+   "text": "stripe v1.22\nSyu Tsuzuki 2000/10/20\n\n\nÇÕÇ∂ÇﬂÇ…\n\n\nÅ°stripeÇÕïWèÄÇÃÉ{É^ÉìÉoÅ[ÇÃîwåiÇÉVÉ}ÉVÉ}ÇÃÇ‡ÇÃÇ…ïœÇ¶Ç‹Ç∑ÅB\nÅ°MP2000/MP2100Ç…ÇƒìÆçÏÇµÇ‹Ç∑ÅBìÆçÏämîFÇÕMP2000ÅAMP2000upgrade+NLKÇ…ÇƒçsÇ¡ÇƒÇ¢Ç‹Ç∑ÅBNLKä¬ã´Ç≈ì‡ë†RAMÇ…ÉCÉìÉXÉgÅ[ÉãÇ∑ÇÈÇ∆ñ‚ëËÇ™Ç†ÇÈÇΩÇﬂÅAver1.21ÇÊÇËì‡ë†RAMÇ…ÉCÉìÉXÉgÅ[ÉãÇ≈Ç´Ç»Ç¢ÇÊÇ§Ç…ÇµÇƒÇ¢Ç‹Ç∑ÅB\nÅ°ver1.22ÇÊÇËPrefsÇ≈ThemeÇëIëÇ∑ÇÈÇ∆ÅAë¶ç¿Ç…ï`âÊÇ∑ÇÈÇÊÇ§Ç…Ç»ÇËÇ‹ÇµÇΩÅB\nÅ°íçà”ÅIÅIstripe1.0ÇÇ∑Ç≈Ç…ÉCÉìÉXÉgÅ[ÉãÇµÇƒÇ¢ÇÈèÍçáÅA1.2ÇÉCÉìÉXÉgÅ[ÉãÇ∑ÇÈëOÇ…1.0ÇçÌèúÇµÇƒÇ≠ÇæÇ≥Ç¢ÅB\nÅ@\n\nëÄçÏï˚ñ@\n\n\nÅ°stripeÇÉCÉìÉXÉgÅ[ÉãÇ∑ÇÈÇ∆ÅA\n\nïWèÄÇÃÉ{É^ÉìÉoÅ[Ç™\n\nÅ@Ç±ÇÒÇ»Ç©ÇÒÇ∂Ç…Ç»ÇËÇ‹Ç∑ÅB\nÅ@\n\nÅ@â°à íuÇ≈ÇÕÇ±ÇÒÇ»Ç©ÇÒÇ∂ÅB\n\nÅ°Ç¶ÅHïWèÄÇÃÉ{É^ÉìÉoÅ[ÇÃÇŸÇ§Ç™ï∂éöÇ™å©Ç‚Ç∑Ç¢ÅHÇ‹ÇüÇªÇ§Ç¢ÇÌÇ∏ÅièŒÅjNewtonÇÃâÊñ Ç≈å©ÇÈÇ∆ÇªÇÍÇŸÇ«å©Ç√ÇÁÇ≠Ç»Ç¢Ç∆évÇ§ÇÃÇ≈.....ÅB\nÅ°PrefsÇÃstripeê›íËÇ≈îwåiâÊëúÇêÿÇËë÷Ç¶ÇÈÇ±Ç∆Ç™Ç≈Ç´Ç‹Ç∑ÅBÇ®Ç®Ç∞Ç≥Ç…Ç‡ThemeÇ»Ç«Ç∆èëÇ¢ÇƒÇ‹Ç∑Ç™ÅAÇΩÇæÇÃîwåiÇ≈Ç∑ÅBÉCÉìÉXÉgÅ[ÉãéûÇ…ÇÕdefault stripeÇµÇ©ì¸Ç¡ÇƒÇ‹ÇπÇÒÅB\n\nÅ°ïtëÆÇÃThemeÉtÉ@ÉCÉãÇÉCÉìÉXÉgÅ[ÉãÇ∑ÇÈÇ∆PrefsâÊñ ÇÃëIëçÄñ⁄Ç™í«â¡Ç≥ÇÍÇ‹Ç∑ÅBÇªÇÍÇºÇÍÇÕÇ±ÇÒÇ»Ç©ÇÒÇ∂Ç≈Ç∑ÅBÇ‚Ç¡ÇœÇµå©Ç√ÇÁÇ¢Ç≈Ç∑ÇÀÅB\n\n\nÇ®ÇÌÇËÇ…\n\n\nÅ°ver1.2ÇÊÇËîwåiâÊëúÇêÿÇËë÷Ç¶ÇÁÇÍÇÈÇÊÇ§Ç…ÇµÇ‹ÇµÇΩÅBÇ¬Ç¢Ç≈Ç…é©ï™Ç≈ä»íPÇ…ThemeÇçÏê¨Ç≈Ç´ÇÈThemeSetÇ‡åˆäJÇµÇƒÇ‹Ç∑ÇÃÇ≈ÅAÇªÇøÇÁÇ≈ÉiÉCÉXÇ»îwåiÇçÏÇ¡ÇƒÇ›ÇƒÇ≠ÇæÇ≥Ç¢ÅB\nÅ°Dash BoardÇégópÇµÇƒÇ¢ÇÈèÛë‘Ç≈ÇÕÉVÉ}ÉVÉ}Ç…Ç»ÇËÇ‹ÇπÇÒÅBëºÇÃÉ{É^ÉìÉoÅ[ÇÇ¢Ç¿Ç¡ÇƒÇÈÉAÉvÉåÉbÉgÇ≈Ç‡åüèÿÇÕÇµÇƒÇ¢Ç‹ÇπÇÒÇ™É_ÉÅÇ©Ç‡ÇµÇÍÇ‹ÇπÇÒÅBÇ∆ÇËÇ†Ç¶Ç∏stripeÇÕÅuïWèÄÅvÇÃÉ{É^ÉìÉoÅ[ÇÉVÉ}ÉVÉ}Ç…Ç∑ÇÈÇæÇØÇ≈Ç∑ÅB\nÅ°Ç‡ÇµïsãÔçáìôÇ†ÇËÇ‹ÇµÇΩÇÁÉÅÅ[ÉãÇ…ÇƒímÇÁÇπÇƒÇ≠ÇæÇ≥Ç¢ÅB\nÅ°Ç»Ç®ÅAÇ±ÇÃÉ\\ÉtÉgÇÕÉtÉäÅ[ÉEÉFÉAÇ≈Ç∑ÅBîzïtÅAì]ç⁄ÅAÉrÅ[ÉÄÇ‡é©óRÇ≈Ç∑ÅB\n\n\nEmail:syut@air.linkclub.or.jp",
+   "chars": 1549
+  },
+  {
+   "file": "stripe1.22.zip/stripe1.22/readme.htm",
+   "kind": "html",
+   "text": "stripe v1.22\nSyu Tsuzuki 2000/10/20\n\n\n‚Í‚¶‚ß‚É\n\n\n¡stripe‚Í•W€‚Ìƒ{ƒ^ƒ“ƒo[‚Ì”wŒi‚ðƒVƒ}ƒVƒ}‚Ì‚à‚Ì‚É•Ï‚¦‚Ü‚·B\n¡MP2000/MP2100‚É‚Ä“®ì‚µ‚Ü‚·B“®ìŠm”F‚ÍMP2000AMP2000upgrade+NLK‚É‚Äs‚Á‚Ä‚¢‚Ü‚·BNLKŠÂ‹«‚Å“à‘ RAM‚ÉƒCƒ“ƒXƒg[ƒ‹‚·‚é‚Æ–â‘è‚ª‚ ‚é‚½‚ßAver1.21‚æ‚è“à‘ RAM‚ÉƒCƒ“ƒXƒg[ƒ‹‚Å‚«‚È‚¢‚æ‚¤‚É‚µ‚Ä‚¢‚Ü‚·B\n¡ver1.22‚æ‚èPrefs‚ÅTheme‚ð‘I‘ð‚·‚é‚ÆA‘¦À‚É•`‰æ‚·‚é‚æ‚¤‚É‚È‚è‚Ü‚µ‚½B\n¡’ˆÓIIstripe1.0‚ð‚·‚Å‚ÉƒCƒ“ƒXƒg[ƒ‹‚µ‚Ä‚¢‚éê‡A1.2‚ðƒCƒ“ƒXƒg[ƒ‹‚·‚é‘O‚É1.0‚ðíœ‚µ‚Ä‚­‚¾‚³‚¢B\n@\n\n‘€ì•û–@\n\n\n¡stripe‚ðƒCƒ“ƒXƒg[ƒ‹‚·‚é‚ÆA\n\n•W€‚Ìƒ{ƒ^ƒ“ƒo[‚ª\n\n@‚±‚ñ‚È‚©‚ñ‚¶‚É‚È‚è‚Ü‚·B\n@\n\n@‰¡ˆÊ’u‚Å‚Í‚±‚ñ‚È‚©‚ñ‚¶B\n\n¡‚¦H•W€‚Ìƒ{ƒ^ƒ“ƒo[‚Ì‚Ù‚¤‚ª•¶Žš‚ªŒ©‚â‚·‚¢H‚Ü‚Ÿ‚»‚¤‚¢‚í‚¸iÎjNewton‚Ì‰æ–Ê‚ÅŒ©‚é‚Æ‚»‚ê‚Ù‚ÇŒ©‚Ã‚ç‚­‚È‚¢‚ÆŽv‚¤‚Ì‚Å.....B\n¡Prefs‚ÌstripeÝ’è‚Å”wŒi‰æ‘œ‚ðØ‚è‘Ö‚¦‚é‚±‚Æ‚ª‚Å‚«‚Ü‚·B‚¨‚¨‚°‚³‚É‚àTheme‚È‚Ç‚Æ‘‚¢‚Ä‚Ü‚·‚ªA‚½‚¾‚Ì”wŒi‚Å‚·BƒCƒ“ƒXƒg[ƒ‹Žž‚É‚Ídefault stripe‚µ‚©“ü‚Á‚Ä‚Ü‚¹‚ñB\n\n¡•t‘®‚ÌThemeƒtƒ@ƒCƒ‹‚ðƒCƒ“ƒXƒg[ƒ‹‚·‚é‚ÆPrefs‰æ–Ê‚Ì‘I‘ð€–Ú‚ª’Ç‰Á‚³‚ê‚Ü‚·B‚»‚ê‚¼‚ê‚Í‚±‚ñ‚È‚©‚ñ‚¶‚Å‚·B‚â‚Á‚Ï‚µŒ©‚Ã‚ç‚¢‚Å‚·‚ËB\n\n\n‚¨‚í‚è‚É\n\n\n¡ver1.2‚æ‚è”wŒi‰æ‘œ‚ðØ‚è‘Ö‚¦‚ç‚ê‚é‚æ‚¤‚É‚µ‚Ü‚µ‚½B‚Â‚¢‚Å‚ÉŽ©•ª‚ÅŠÈ’P‚ÉTheme‚ðì¬‚Å‚«‚éThemeSet‚àŒöŠJ‚µ‚Ä‚Ü‚·‚Ì‚ÅA‚»‚¿‚ç‚ÅƒiƒCƒX‚È”wŒi‚ðì‚Á‚Ä‚Ý‚Ä‚­‚¾‚³‚¢B\n¡Dash Board‚ðŽg—p‚µ‚Ä‚¢‚éó‘Ô‚Å‚ÍƒVƒ}ƒVƒ}‚É‚È‚è‚Ü‚¹‚ñB‘¼‚Ìƒ{ƒ^ƒ“ƒo[‚ð‚¢‚À‚Á‚Ä‚éƒAƒvƒŒƒbƒg‚Å‚àŒŸØ‚Í‚µ‚Ä‚¢‚Ü‚¹‚ñ‚ªƒ_ƒ‚©‚à‚µ‚ê‚Ü‚¹‚ñB‚Æ‚è‚ ‚¦‚¸stripe‚Íu•W€v‚Ìƒ{ƒ^ƒ“ƒo[‚ðƒVƒ}ƒVƒ}‚É‚·‚é‚¾‚¯‚Å‚·B\n¡‚à‚µ•s‹ï‡“™‚ ‚è‚Ü‚µ‚½‚çƒ[ƒ‹‚É‚Ä’m‚ç‚¹‚Ä‚­‚¾‚³‚¢B\n¡‚È‚¨A‚±‚Ìƒ\\ƒtƒg‚ÍƒtƒŠ[ƒEƒFƒA‚Å‚·B”z•tA“]ÚAƒr[ƒ€‚àŽ©—R‚Å‚·B\n\n\nEmail:syut@air.linkclub.or.jp",
+   "chars": 1549
+  },
+  {
+   "file": "ThemeSet/themeset.sit/ThemeSet/readme.html",
+   "kind": "html",
+   "text": "ThemeSet for stripe v1.2\nSyu Tsuzuki 2000/7/23\n\n\nÇÕÇ∂ÇﬂÇ…\n\n\nÅ°ThemeSetÇÕstripe1.2ópÇÃThemeÉtÉ@ÉCÉãçÏê¨ÉZÉbÉgÇ≈Ç∑ÅB\nÅ°MP2000/MP2100Ç…ÇƒìÆçÏÇµÇ‹Ç∑ÅBìÆçÏämîFÇÕMP2000ÅAMP2000upgrade+NLKÇ…ÇƒçsÇ¡ÇƒÇ¢Ç‹Ç∑ÅB\nÅ°íçà”ÅIÅIstripe1.0ÇÇ∑Ç≈Ç…ÉCÉìÉXÉgÅ[ÉãÇµÇƒÇ¢ÇÈèÍçáÅAstripe1.2ÇÉCÉìÉXÉgÅ[ÉãÇ∑ÇÈëOÇ…stripe1.0ÇçÌèúÇµÇƒÇ≠ÇæÇ≥Ç¢ÅB\nÅ@\n\négópï˚ñ@\n\n\nÅ@ThemeSetÇÕéüÇÃ3Ç¬ÇÃÉtÉ@ÉCÉãÇ≈ç\\ê¨Ç≥ÇÍÇƒÇ¢Ç‹Ç∑ÅB\n\nÅ@Ç‹Ç∏ÇÕstripeTheme.rsrcÇäJÇ¢ÇƒâÊëúÇï“èWÇµÇ‹Ç∑ÅB\n\nÅ@ÉäÉ\\Å[ÉXÇÕPICTÉäÉ\\Å[ÉXÇÃÇ›Ç™ì¸Ç¡ÇƒÇ¢Ç‹Ç∑ÅBÇ±ÇÃPICTÉäÉ\\Å[ÉXÇäJÇ´Ç‹Ç∑ÅB\n\nÅ@PICTÉäÉ\\Å[ÉXÇÃíÜÇ…ÇÕâÊëúÇ™4Ç¬ä‹Ç‹ÇÍÇƒÇ¢Ç‹Ç∑ÅB\nID128Ç™ç∂í[\nID129Ç™è„í[\nID130Ç™âEí[\nID131Ç™â∫í[\nÅ@ÇÃäeâÊëúÇ≈Ç∑ÅB\nÅ@Ç±ÇÍÇÇªÇÍÇºÇÍäJÇ¢ÇƒëºÇÃâÊëúï“èWÉ\\ÉtÉgÇ©ÇÁâÊëúÇÉyÅ[ÉXÉgÇµÇƒÇ≠ÇæÇ≥Ç¢ÅB\nÅ@âÊëúÇÃÉTÉCÉYÇÕID128Ç∆ID130Ç™ç≈ëÂâ°46ÉsÉNÉZÉãèc320ÉsÉNÉZÉãÇ≈ÅA\nÅ@ID129Ç∆ID131ÇÕç≈ëÂâ°320ÉsÉNÉZÉãèc46ÉsÉNÉZÉãÇ≈Ç∑ÅB\nÅ@Ç±ÇÃÉTÉCÉYÇÊÇËè¨Ç≥Ç¢âÊëúÇÕÉ{É^ÉìÉoÅ[è„Ç≈ÇÕÉ^ÉCÉãèÛÇ…ï¿Ç◊Çƒï\\é¶Ç≥ÇÍÇ‹Ç∑ÅB\nÅ@âÊëúÇì¸ÇÍë÷Ç¶ÇΩÇÁï€ë∂ÇµÇƒèIóπÇµÇ‹Ç∑ÅB\n\nÅ@éüÇ…ÉvÉçÉWÉFÉNÉgÉtÉ@ÉCÉãThemeName.prjÇèCê≥ÇµÇ‹Ç∑ÅB\nÅ@Ç±ÇÃÉtÉ@ÉCÉãÇÕÅuçÏê¨Ç∑ÇÈThemeÉtÉ@ÉCÉãÇÃñºëOÅv+Åu.prjÅvÇ∆Ç¢Ç§ñºëOÇ…ïœçXÇµÇƒégópÇµÇƒÇ≠ÇæÇ≥Ç¢ÅB\nÅ@Newton ToolkitÇ…ÇƒÉvÉçÉWÉFÉNÉgÉtÉ@ÉCÉãÇäJÇ´Ç‹Ç∑ÅB\n\nÅ@ProjectÉÅÉjÉÖÅ[Ç©ÇÁProject Settings...ÇëIëÇµÇ‹Ç∑ÅB\n\nÅ@ê›íËâÊñ Ç™ï\\é¶Ç≥ÇÍÇΩÇÁÅAç∂ÇÃè„Ç©ÇÁ2î‘ñ⁄Ç…Ç†ÇÈOutput SettingsÇëIëÇµÇ‹Ç∑ÅB\n\nÅ@âEë§Ç…Ç†ÇÈName:ÇÃÇ∆Ç±ÇÎÇ™ThemeNameÇ∆Ç»Ç¡ÇƒÇ¢Ç‹Ç∑Ç™ÅA\nÅ@Ç±Ç±ÇçÏê¨Ç∑ÇÈThemeÉtÉ@ÉCÉãÇÃñºëOÇ…ïœÇ¶ÇƒÇ≠ÇæÇ≥Ç¢ÅB\nÅ@ÇªÇÃâ∫ÇÃSymbol:ÇÃÇ∆Ç±ÇÎÇ‡ìØólÇ…ThemeÉtÉ@ÉCÉãñºÇ…ïœÇ¶ÅASIGÇÕé©ï™ÇÃÉVÉOÉlÉ`ÉÉÅ[Ç…ïœÇ¶ÇƒÇ≠ÇæÇ≥Ç¢ÅB\nÅ@éüÇ…ç∂ÇÃè„Ç©ÇÁ3î‘ñ⁄ÇÃPackage SettingsÇëIëÇµÇ‹Ç∑ÅB\n\nÅ@Ç±Ç±ÇÃName:Ç‡êÊíˆÇÃName:Ç∆ìØÇ∂Ç≠ïœçXÇµÇƒÇ≠ÇæÇ≥Ç¢ÅB\nÅ@ïœçXÇµÇΩÇÁOKÇâüÇµÇƒê›íËâÊñ Çï¬Ç∂ÇƒÇ≠ÇæÇ≥Ç¢ÅB\n\nÅ@ProjectÉÅÉjÉÖÅ[Ç©ÇÁBuild PackageÇëIëÇµÇ‹Ç∑ÅB\n\nÅ@Ç±ÇÍÇ≈ThemeSetÉtÉHÉãÉ_ÇÃíÜÇ…ÅAThemeÉtÉ@ÉCÉãÇ™çÏê¨Ç≥ÇÍÇ‹Ç∑ÅB\nÅ@Ç†Ç∆ÇÕÇ±ÇÍÇMPÇ…ÉCÉìÉXÉgÅ[ÉãÇµÇƒäÆóπÇ≈Ç∑ÅB\n\n\nÇ®ÇÌÇËÇ…\n\n\nÅ°Dash BoardÇégópÇµÇƒÇ¢ÇÈèÛë‘Ç≈ÇÕÉVÉ}ÉVÉ}Ç…Ç»ÇËÇ‹ÇπÇÒÅBëºÇÃÉ{É^ÉìÉoÅ[ÇÇ¢Ç¿Ç¡ÇƒÇÈÉAÉvÉåÉbÉgÇ≈Ç‡åüèÿÇÕÇµÇƒÇ¢Ç‹ÇπÇÒÇ™É_ÉÅÇ©Ç‡ÇµÇÍÇ‹ÇπÇÒÅBÇ∆ÇËÇ†Ç¶Ç∏stripeÇÕÅuïWèÄÅvÇÃÉ{É^ÉìÉoÅ[ÇÉVÉ}ÉVÉ}Ç…Ç∑ÇÈÇæÇØÇ≈Ç∑ÅB\nÅ°Ç‡ÇµïsãÔçáìôÇ†ÇËÇ‹ÇµÇΩÇÁÉÅÅ[ÉãÇ…ÇƒímÇÁÇπÇƒÇ≠ÇæÇ≥Ç¢ÅB\nÅ°Ç»Ç®ÅAÇ±ÇÃThemeSetÇÕÉtÉäÅ[ÉEÉFÉAÇ≈Ç∑ÅBîzïtÅAì]ç⁄ÅAÉrÅ[ÉÄÇ‡é©óRÇ≈Ç∑ÅB\n\n\nEmail:syut@air.linkclub.or.jp",
+   "chars": 2155
+  },
+  {
+   "file": "ThemeSet/themeset.zip/themeset/readme.htm",
+   "kind": "html",
+   "text": "ThemeSet for stripe v1.2\nSyu Tsuzuki 2000/7/23\n\n\n‚Í‚¶‚ß‚É\n\n\n¡ThemeSet‚Ístripe1.2—p‚ÌThemeƒtƒ@ƒCƒ‹ì¬ƒZƒbƒg‚Å‚·B\n¡MP2000/MP2100‚É‚Ä“®ì‚µ‚Ü‚·B“®ìŠm”F‚ÍMP2000AMP2000upgrade+NLK‚É‚Äs‚Á‚Ä‚¢‚Ü‚·B\n¡’ˆÓIIstripe1.0‚ð‚·‚Å‚ÉƒCƒ“ƒXƒg[ƒ‹‚µ‚Ä‚¢‚éê‡Astripe1.2‚ðƒCƒ“ƒXƒg[ƒ‹‚·‚é‘O‚Éstripe1.0‚ðíœ‚µ‚Ä‚­‚¾‚³‚¢B\n@\n\nŽg—p•û–@\n\n\n@ThemeSet‚ÍŽŸ‚Ì3‚Â‚Ìƒtƒ@ƒCƒ‹‚Å\\¬‚³‚ê‚Ä‚¢‚Ü‚·B\n\n@‚Ü‚¸‚ÍstripeTheme.rsrc‚ðŠJ‚¢‚Ä‰æ‘œ‚ð•ÒW‚µ‚Ü‚·B\n\n@ƒŠƒ\\[ƒX‚ÍPICTƒŠƒ\\[ƒX‚Ì‚Ý‚ª“ü‚Á‚Ä‚¢‚Ü‚·B‚±‚ÌPICTƒŠƒ\\[ƒX‚ðŠJ‚«‚Ü‚·B\n\n@PICTƒŠƒ\\[ƒX‚Ì’†‚É‚Í‰æ‘œ‚ª4‚ÂŠÜ‚Ü‚ê‚Ä‚¢‚Ü‚·B\nID128‚ª¶’[\nID129‚ªã’[\nID130‚ª‰E’[\nID131‚ª‰º’[\n@‚ÌŠe‰æ‘œ‚Å‚·B\n@‚±‚ê‚ð‚»‚ê‚¼‚êŠJ‚¢‚Ä‘¼‚Ì‰æ‘œ•ÒWƒ\\ƒtƒg‚©‚ç‰æ‘œ‚ðƒy[ƒXƒg‚µ‚Ä‚­‚¾‚³‚¢B\n@‰æ‘œ‚ÌƒTƒCƒY‚ÍID128‚ÆID130‚ªÅ‘å‰¡46ƒsƒNƒZƒ‹c320ƒsƒNƒZƒ‹‚ÅA\n@ID129‚ÆID131‚ÍÅ‘å‰¡320ƒsƒNƒZƒ‹c46ƒsƒNƒZƒ‹‚Å‚·B\n@‚±‚ÌƒTƒCƒY‚æ‚è¬‚³‚¢‰æ‘œ‚Íƒ{ƒ^ƒ“ƒo[ã‚Å‚Íƒ^ƒCƒ‹ó‚É•À‚×‚Ä•\\Ž¦‚³‚ê‚Ü‚·B\n@‰æ‘œ‚ð“ü‚ê‘Ö‚¦‚½‚ç•Û‘¶‚µ‚ÄI—¹‚µ‚Ü‚·B\n\n@ŽŸ‚ÉƒvƒƒWƒFƒNƒgƒtƒ@ƒCƒ‹ThemeName.prj‚ðC³‚µ‚Ü‚·B\n@‚±‚Ìƒtƒ@ƒCƒ‹‚Íuì¬‚·‚éThemeƒtƒ@ƒCƒ‹‚Ì–¼‘Ov+u.prjv‚Æ‚¢‚¤–¼‘O‚É•ÏX‚µ‚ÄŽg—p‚µ‚Ä‚­‚¾‚³‚¢B\n@Newton Toolkit‚É‚ÄƒvƒƒWƒFƒNƒgƒtƒ@ƒCƒ‹‚ðŠJ‚«‚Ü‚·B\n\n@Projectƒƒjƒ…[‚©‚çProject Settings...‚ð‘I‘ð‚µ‚Ü‚·B\n\n@Ý’è‰æ–Ê‚ª•\\Ž¦‚³‚ê‚½‚çA¶‚Ìã‚©‚ç2”Ô–Ú‚É‚ ‚éOutput Settings‚ð‘I‘ð‚µ‚Ü‚·B\n\n@‰E‘¤‚É‚ ‚éName:‚Ì‚Æ‚±‚ë‚ªThemeName‚Æ‚È‚Á‚Ä‚¢‚Ü‚·‚ªA\n@‚±‚±‚ðì¬‚·‚éThemeƒtƒ@ƒCƒ‹‚Ì–¼‘O‚É•Ï‚¦‚Ä‚­‚¾‚³‚¢B\n@‚»‚Ì‰º‚ÌSymbol:‚Ì‚Æ‚±‚ë‚à“¯—l‚ÉThemeƒtƒ@ƒCƒ‹–¼‚É•Ï‚¦ASIG‚ÍŽ©•ª‚ÌƒVƒOƒlƒ`ƒƒ[‚É•Ï‚¦‚Ä‚­‚¾‚³‚¢B\n@ŽŸ‚É¶‚Ìã‚©‚ç3”Ô–Ú‚ÌPackage Settings‚ð‘I‘ð‚µ‚Ü‚·B\n\n@‚±‚±‚ÌName:‚àæ’ö‚ÌName:‚Æ“¯‚¶‚­•ÏX‚µ‚Ä‚­‚¾‚³‚¢B\n@•ÏX‚µ‚½‚çOK‚ð‰Ÿ‚µ‚ÄÝ’è‰æ–Ê‚ð•Â‚¶‚Ä‚­‚¾‚³‚¢B\n\n@Projectƒƒjƒ…[‚©‚çBuild Package‚ð‘I‘ð‚µ‚Ü‚·B\n\n@‚±‚ê‚ÅThemeSetƒtƒHƒ‹ƒ_‚Ì’†‚ÉAThemeƒtƒ@ƒCƒ‹‚ªì¬‚³‚ê‚Ü‚·B\n@‚ ‚Æ‚Í‚±‚ê‚ðMP‚ÉƒCƒ“ƒXƒg[ƒ‹‚µ‚ÄŠ®—¹‚Å‚·B\n\n\n‚¨‚í‚è‚É\n\n\n¡Dash Board‚ðŽg—p‚µ‚Ä‚¢‚éó‘Ô‚Å‚ÍƒVƒ}ƒVƒ}‚É‚È‚è‚Ü‚¹‚ñB‘¼‚Ìƒ{ƒ^ƒ“ƒo[‚ð‚¢‚À‚Á‚Ä‚éƒAƒvƒŒƒbƒg‚Å‚àŒŸØ‚Í‚µ‚Ä‚¢‚Ü‚¹‚ñ‚ªƒ_ƒ‚©‚à‚µ‚ê‚Ü‚¹‚ñB‚Æ‚è‚ ‚¦‚¸stripe‚Íu•W€v‚Ìƒ{ƒ^ƒ“ƒo[‚ðƒVƒ}ƒVƒ}‚É‚·‚é‚¾‚¯‚Å‚·B\n¡‚à‚µ•s‹ï‡“™‚ ‚è‚Ü‚µ‚½‚çƒ[ƒ‹‚É‚Ä’m‚ç‚¹‚Ä‚­‚¾‚³‚¢B\n¡‚È‚¨A‚±‚ÌThemeSet‚ÍƒtƒŠ[ƒEƒFƒA‚Å‚·B”z•tA“]ÚAƒr[ƒ€‚àŽ©—R‚Å‚·B\n\n\nEmail:syut@air.linkclub.or.jp",
+   "chars": 2155
+  },
+  {
+   "file": "stripesource.sit/stripe1.2/installscript.def",
+   "kind": "text",
+   "text": "DefConst('kTapActionFunc,\n\tfunc()\n\tbegin\n\t\tGetRoot():Notify(kNotifyQAlert,kAppName&&\"1.22\",\"©2000 Syu Tsuzuki\\n\\nsyut@air.linkclub.or.jp\\nhttp://www.linkclub.or.jp/~syut/\");\n\tend);\nSetPartFrameSlot('text,kAppName);\nSetPartFrameSlot('tapAction,kTapActionFunc);\n\n\nSetPartFrameSlot('PrefsPanel, GetLayout(\"stripepref.t\"));\n\nInstallScript := func(partFrame,removeFrame)\nbegin\n\tlocal tg:=GetRoot().buttons;\n\tlocal pref:=GetGlobalVar(kAppSymbol);\n\tlocal selectpref:=GetAppPrefs(kAppSymbol,{});\n\tlocal changed:=nil;\n\n\tif selectpref.select=nil then\n\tbegin\n\t\tselectpref.select:=\"stripe:syu\";\n\t\tchanged:=true;\n\tend;\n\telse\n\tbegin\n\t\tif IsString(selectpref.select)=nil then\n\t\tbegin\n\t\t\tselectpref.select:=\"stripe:syu\";\n\t\t\tchanged:=true;\n\t\tend;\n\tend;\n\n\tif pref=nil then\n\tbegin\n\t\tlocal bgpt:=[{\n\t\t\t\t\t\t\t\tleft:\t\tkPic[1],\n\t\t\t\t\t\t\t\ttop:\t\tkPic[0],\n\t\t\t\t\t\t\t\tright:\tkPic[1],\n\t\t\t\t\t\t\t\tbottom:kPic[0],\n\t\t\t\t\t\t}];\n\t\tlocal bgnm:=[\"default stripe\"];\n\t\tlocal bgsym:=[\"stripe:syu\"];\n\n\t\tDefGlobalVar(kAppSymbol,{bgPatterns:bgpt, bgNames:bgnm, bgSymbol:bgsym,});\n\n\t\ttg.backgrounds:=bgpt[0];\n\t\tGetRoot().buttons:Dirty();\n\tend;\n\telse\n\tbegin\n\t\tpref.bgPatterns[0]:={\n\t\t\t\t\t\t\t\t\t\t\tleft: kPic[1],\n\t\t\t\t\t\t\t\t\t\t\ttop:  kPic[0],\n\t\t\t\t\t\t\t\t\t\t\tright: kPic[1],\n\t\t\t\t\t\t\t\t\t\t\tbottom: kPic[0],\n\t\t\t\t\t\t\t\t\t\t};\n\t\tpref.bgNames[0]:=\"default stripe\";\n\t\tpref.bgSymbol[0]:=\"stripe:syu\";\n\t\tlocal bgcheck:=LSearch(pref.bgSymbol,selectpref.select,0,'|str=|,nil);\n\t\tif bgcheck<>nil then\n\t\tbegin\n\t\t\ttg.backgrounds:=pref.bgPatterns[bgcheck];\n\t\t\tGetRoot().buttons:Dirty();\n\t\tend;\n\t\telse\n\t\tbegin\n\t\t\ttg.backgrounds:=pref.bgPatterns[0];\n\t\t\tselectpref.select:=\"stripe:syu\";\n\t\t\tchanged:=true;\n\t\t\tGetRoot().buttons:Dirty();\n\t\tend;\n\tend;\n\n\tif changed then EntryChange(selectpref);\n\n\n\tif GetRoot().buttons._nlk then\n\tbegin\n\t\tif Isreadonly(GetRoot().buttons._proto.viewSetupFormScript) then\n\t\t\tGetRoot().buttons._proto:=Clone(GetRoot().buttons._proto);\n\t\tGetRoot().buttons._proto.viewSetupFormScript:=func()\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tbegin\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tself.viewBounds:=OffsetRect(displayParams.buttonBarBounds,\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t-displayParams.appAreaGlobalLeft, -displayParams.appAreaGlobalTop);\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\ttitle:=NLK_GetCurString('buttons, 0);\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\tend;\n\tend;\n\n\n\tRegPrefs(kAppSymbol,partFrame.PrefsPanel);\nend;\n\n\nRemoveScript := func(removeFrame)\nbegin\n\tUnRegPrefs(kAppSymbol);\n\tUnDefGlobalVar(kAppSymbol);\n\n\tlocal selectpref:=GetAppPrefs(kAppSymbol,{});\n\tselectpref.select:=nil;\n\tEntryChange(selectpref);\n\tGetRoot().buttons.backgrounds:=@692.backgrounds;\n\tGetRoot().buttons:Dirty();\n\tif GetRoot().buttons._nlk then\n\tbegin\n\t\tRemoveSlot(GetRoot().buttons_proto,'viewSetupFormScript);\n\tend;\n\n\tRemoveSlot(GetRoot(),kAppSymbol);\nend;\n\nSetPartFrameSlot(\n\t'DoNotInstall,\n\tfunc()\n\tbegin\n\t\tif GetVBOStore(ObjectPkgRef(kAppSymbol)) = GetStores()[0] then\n\t\tbegin\n\t\t\tGetRoot():Notify(\n\t\t\t\tkNotifyAlert,\n\t\t\t\tkAppName,\n\t\t\t\t\"Not Install this package in the internal memory.\"\n\t\t\t);\n\t\t\ttrue;\n\t\tend;\n\tend;\n);",
+   "chars": 2920
+  },
+  {
+   "file": "stripesource.sit/stripe1.2/stripe.def",
+   "kind": "text",
+   "text": "rf := OpenResFileX(HOME & \"stripe.rsrc\");\n\nDefConst('kPic,[MakePixFamily(nil,nil,{rsrcSpec :\"bottom\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,nil,{rsrcSpec :\"right\",bitDepth:4})]);\n\n\nextrasIcons:=MakeExtrasIcons([{unhilitedRsrcSpec:\"iconpic\",hilitedRsrcSpec:\"iconhi\",bitDepth:1},\n\t\t\t\t\t\t\t\t\t\t\t\t{unhilitedRsrcSpec:\"iconpic\",hilitedRsrcSpec:\"iconhi\",bitDepth:4},],\n\t\t\t\t\t\t\t\t\t\t\t\t\"iconpic\",\n\t\t\t\t\t\t\t\t\t\t\t\t\"iconpic\");\nSetPartFrameSlot('iconPro,extrasIcons.iconPro);\nSetPartFrameSlot('icon,extrasIcons.icon);\nSetPartFrameSlot( 'text, \"stripe\");\n\nCloseResFileX(rf);",
+   "chars": 550
+  },
+  {
+   "file": "ThemeSet/themeset.sit/ThemeSet/installscript.def",
+   "kind": "text",
+   "text": "OpenResFileX(HOME & \"stripeTheme.rsrc\");\n\nDefConst('kLeftPict,MakePixFamily(nil,nil,{rsrcSpec: \"left\",bitDepth: 4}));\nDefConst('kTopPict,MakePixFamily(nil,nil,{rsrcSpec: \"top\",bitDepth: 4}));\nDefConst('kRightPict,MakePixFamily(nil,nil,{rsrcSpec: \"right\",bitDepth: 4}));\nDefConst('kBottomPict,MakePixFamily(nil,nil,{rsrcSpec: \"bottom\",bitDepth: 4}));\n\nCloseResFile();\n\n\nInstallScript := func(partFrame,removeFrame)\nbegin\n\tlocal pref:=GetGlobalVar('|stripe:syu|);\n\tlocal selectpref:=GetAppPrefs('|stripe:syu|,{});\n\n\tif selectpref.select=nil then\n\tbegin\n\t\tselectpref.select:=\"stripe:syu\";\n\t\tEntryChange(selectpref);\n\tend;\n\n\tif\tpref=nil then\n\tbegin\n\t\tlocal pt:={\n\t\t\t\t\t\t\tleft:\t\tkLeftPict,\n\t\t\t\t\t\t\ttop:\t\tkTopPict,\n\t\t\t\t\t\t\tright:\tkRightPict,\n\t\t\t\t\t\t\tbottom:kBottomPict,\n\t\t\t\t\t\t};\n\t\tlocal bgpt:=[{left:nil, top:nil, right:nil, bottom:nil,},pt];\n\t\tlocal bgnm:=[\"default stripe\",kAppName];\n\t\tlocal bgsym:=[\"stripe:syu\",SPrintObject(kAppSymbol)];\n\n\t\tDefGlobalVar('|stripe:syu|,{bgPatterns:bgpt, bgNames:bgnm, bgSymbol:bgsym,});\n\tend;\n\telse\n\tbegin\n\t\tif LSearch(pref.bgSymbol,SPrintObject(kAppSymbol),0,'|str=|,nil)=nil then\n\t\tbegin\n\t\t\tlocal pt:={\n\t\t\t\t\t\t\t\tleft:\t\tkLeftPict,\n\t\t\t\t\t\t\t\ttop:\t\tkTopPict,\n\t\t\t\t\t\t\t\tright:\tkRightPict,\n\t\t\t\t\t\t\t\tbottom:kBottomPict,\n\t\t\t\t\t\t\t};\n\n\t\t\tAddArraySlot(pref.bgPatterns,pt);\n\t\t\tAddArraySlot(pref.bgNames,kAppName);\n\t\t\tAddArraySlot(pref.bgSymbol,SPrintObject(kAppSymbol));\n\t\tend;\n\tend;\nend;\n\n\nRemoveScript := func(removeFrame)\nbegin\n\tlocal pref:=GetGlobalVar('|stripe:syu|);\n\tlocal selectpref:=GetAppPrefs('|stripe:syu|,{});\n\tif\tpref<>nil then\n\tbegin\n\t\tlocal rm:=LSearch(pref.bgSymbol,SPrintObject(kAppSymbol),0,'|str=|,nil);\n\n\t\tif StrEqual(selectpref.select,SPrintObject(kAppSymbol)) then\n\t\tbegin\n\t\t\tselectpref.select:=\"stripe:syu\";\n\t\t\tEntryChange(selectpref);\n\t\t\tGetRoot().buttons.backgrounds:=pref.bgPatterns[0];\n\t\t\tGetRoot().buttons:Dirty();\n\t\tend;\n\t\tArrayRemoveCount(pref.bgPatterns,rm,1);\n\t\tArrayRemoveCount(pref.bgNames,rm,1);\n\t\tArrayRemoveCount(pref.bgSymbol,rm,1);\n\tend;\n\n\tRemoveSlot(GetRoot(),kAppSymbol);\nend;",
+   "chars": 2028
+  },
+  {
+   "file": "ThemeSet/themeset.zip/themeset/installs.def",
+   "kind": "text",
+   "text": "OpenResFileX(HOME & \"stripeTheme.rsrc\");\n\nDefConst('kLeftPict,MakePixFamily(nil,nil,{rsrcSpec: \"left\",bitDepth: 4}));\nDefConst('kTopPict,MakePixFamily(nil,nil,{rsrcSpec: \"top\",bitDepth: 4}));\nDefConst('kRightPict,MakePixFamily(nil,nil,{rsrcSpec: \"right\",bitDepth: 4}));\nDefConst('kBottomPict,MakePixFamily(nil,nil,{rsrcSpec: \"bottom\",bitDepth: 4}));\n\nCloseResFile();\n\n\nInstallScript := func(partFrame,removeFrame)\nbegin\n\tlocal pref:=GetGlobalVar('|stripe:syu|);\n\tlocal selectpref:=GetAppPrefs('|stripe:syu|,{});\n\n\tif selectpref.select=nil then\n\tbegin\n\t\tselectpref.select:=\"stripe:syu\";\n\t\tEntryChange(selectpref);\n\tend;\n\n\tif\tpref=nil then\n\tbegin\n\t\tlocal pt:={\n\t\t\t\t\t\t\tleft:\t\tkLeftPict,\n\t\t\t\t\t\t\ttop:\t\tkTopPict,\n\t\t\t\t\t\t\tright:\tkRightPict,\n\t\t\t\t\t\t\tbottom:kBottomPict,\n\t\t\t\t\t\t};\n\t\tlocal bgpt:=[{left:nil, top:nil, right:nil, bottom:nil,},pt];\n\t\tlocal bgnm:=[\"default stripe\",kAppName];\n\t\tlocal bgsym:=[\"stripe:syu\",SPrintObject(kAppSymbol)];\n\n\t\tDefGlobalVar('|stripe:syu|,{bgPatterns:bgpt, bgNames:bgnm, bgSymbol:bgsym,});\n\tend;\n\telse\n\tbegin\n\t\tif LSearch(pref.bgSymbol,SPrintObject(kAppSymbol),0,'|str=|,nil)=nil then\n\t\tbegin\n\t\t\tlocal pt:={\n\t\t\t\t\t\t\t\tleft:\t\tkLeftPict,\n\t\t\t\t\t\t\t\ttop:\t\tkTopPict,\n\t\t\t\t\t\t\t\tright:\tkRightPict,\n\t\t\t\t\t\t\t\tbottom:kBottomPict,\n\t\t\t\t\t\t\t};\n\n\t\t\tAddArraySlot(pref.bgPatterns,pt);\n\t\t\tAddArraySlot(pref.bgNames,kAppName);\n\t\t\tAddArraySlot(pref.bgSymbol,SPrintObject(kAppSymbol));\n\t\tend;\n\tend;\nend;\n\n\nRemoveScript := func(removeFrame)\nbegin\n\tlocal pref:=GetGlobalVar('|stripe:syu|);\n\tlocal selectpref:=GetAppPrefs('|stripe:syu|,{});\n\tif\tpref<>nil then\n\tbegin\n\t\tlocal rm:=LSearch(pref.bgSymbol,SPrintObject(kAppSymbol),0,'|str=|,nil);\n\n\t\tif StrEqual(selectpref.select,SPrintObject(kAppSymbol)) then\n\t\tbegin\n\t\t\tselectpref.select:=\"stripe:syu\";\n\t\t\tEntryChange(selectpref);\n\t\t\tGetRoot().buttons.backgrounds:=pref.bgPatterns[0];\n\t\t\tGetRoot().buttons:Dirty();\n\t\tend;\n\t\tArrayRemoveCount(pref.bgPatterns,rm,1);\n\t\tArrayRemoveCount(pref.bgNames,rm,1);\n\t\tArrayRemoveCount(pref.bgSymbol,rm,1);\n\tend;\n\n\tRemoveSlot(GetRoot(),kAppSymbol);\nend;",
+   "chars": 2028
+  }
+ ],
+ "images": [
+  {
+   "file": "stripe.gif",
+   "src": "media/65624863ad41/stripe.gif"
+  },
+  {
+   "file": "stripe1.22.sit/stripe1.22/image/bar1.gif",
+   "src": "media/7c699f4e5fd0/bar1.gif"
+  },
+  {
+   "file": "stripe1.22.sit/stripe1.22/image/bar3.gif",
+   "src": "media/67b6533b7be5/bar3.gif"
+  },
+  {
+   "file": "stripe1.22.sit/stripe1.22/image/bar2.gif",
+   "src": "media/ea15787f9edf/bar2.gif"
+  },
+  {
+   "file": "stripe1.22.sit/stripe1.22/image/newtonlogopic.gif",
+   "src": "media/77d27b373826/newtonlogopic.gif"
+  },
+  {
+   "file": "stripe1.22.sit/stripe1.22/image/select.gif",
+   "src": "media/abc7a8471c23/select.gif"
+  },
+  {
+   "file": "stripe1.22.sit/stripe1.22/image/bar.gif",
+   "src": "media/99eae26dca3f/bar.gif"
+  },
+  {
+   "file": "stripe1.22.sit/stripe1.22/image/icon.gif",
+   "src": "media/bd3fd822b17f/icon.gif"
+  },
+  {
+   "file": "stripe1.22.sit/stripe1.22/image/grayboardpic.gif",
+   "src": "media/fd89171184ed/grayboardpic.gif"
+  },
+  {
+   "file": "stripe1.22.sit/stripe1.22/image/mail.gif",
+   "src": "media/e8bd3b7ebdfd/mail.gif"
+  },
+  {
+   "file": "stripe1.22.sit/stripe1.22/image/newtbar.gif",
+   "src": "media/5a3c52a57b86/newtbar.gif"
+  },
+  {
+   "file": "stripe1.22.sit/stripe1.22/image/stripeboardpic.gif",
+   "src": "media/cb5ba6a5fede/stripeboardpic.gif"
+  },
+  {
+   "file": "stripe1.22.sit/stripe1.22/image/nbtitle.gif",
+   "src": "media/12155e72a196/nbtitle.gif"
+  },
+  {
+   "file": "stripe1.22.zip/stripe1.22/image/newtonlo.gif",
+   "src": "media/77d27b373826/newtonlo.gif"
+  },
+  {
+   "file": "stripe1.22.zip/stripe1.22/image/bar1.gif",
+   "src": "media/7c699f4e5fd0/bar1.gif"
+  },
+  {
+   "file": "stripe1.22.zip/stripe1.22/image/bar3.gif",
+   "src": "media/67b6533b7be5/bar3.gif"
+  },
+  {
+   "file": "stripe1.22.zip/stripe1.22/image/bar2.gif",
+   "src": "media/ea15787f9edf/bar2.gif"
+  },
+  {
+   "file": "stripe1.22.zip/stripe1.22/image/stripebo.gif",
+   "src": "media/cb5ba6a5fede/stripebo.gif"
+  },
+  {
+   "file": "stripe1.22.zip/stripe1.22/image/select.gif",
+   "src": "media/abc7a8471c23/select.gif"
+  },
+  {
+   "file": "stripe1.22.zip/stripe1.22/image/bar.gif",
+   "src": "media/99eae26dca3f/bar.gif"
+  },
+  {
+   "file": "stripe1.22.zip/stripe1.22/image/grayboar.gif",
+   "src": "media/fd89171184ed/grayboar.gif"
+  },
+  {
+   "file": "stripe1.22.zip/stripe1.22/image/icon.gif",
+   "src": "media/bd3fd822b17f/icon.gif"
+  },
+  {
+   "file": "stripe1.22.zip/stripe1.22/image/mail.gif",
+   "src": "media/e8bd3b7ebdfd/mail.gif"
+  },
+  {
+   "file": "stripe1.22.zip/stripe1.22/image/newtbar.gif",
+   "src": "media/5a3c52a57b86/newtbar.gif"
+  },
+  {
+   "file": "stripe1.22.zip/stripe1.22/image/nbtitle.gif",
+   "src": "media/12155e72a196/nbtitle.gif"
+  },
+  {
+   "file": "ThemeSet/themeset.sit/ThemeSet/image/09.gif",
+   "src": "media/936f57aaf098/09.gif"
+  },
+  {
+   "file": "ThemeSet/themeset.sit/ThemeSet/image/08.gif",
+   "src": "media/2e09e1ad166d/08.gif"
+  },
+  {
+   "file": "ThemeSet/themeset.sit/ThemeSet/image/bar.gif",
+   "src": "media/99eae26dca3f/bar.gif"
+  },
+  {
+   "file": "ThemeSet/themeset.sit/ThemeSet/image/icon.gif",
+   "src": "media/bd3fd822b17f/icon.gif"
+  },
+  {
+   "file": "ThemeSet/themeset.sit/ThemeSet/image/mail.gif",
+   "src": "media/e8bd3b7ebdfd/mail.gif"
+  },
+  {
+   "file": "ThemeSet/themeset.sit/ThemeSet/image/01.gif",
+   "src": "media/dd6bcad98af9/01.gif"
+  },
+  {
+   "file": "ThemeSet/themeset.sit/ThemeSet/image/03.gif",
+   "src": "media/7f773bcd814e/03.gif"
+  },
+  {
+   "file": "ThemeSet/themeset.sit/ThemeSet/image/02.gif",
+   "src": "media/bf34e8b812cc/02.gif"
+  },
+  {
+   "file": "ThemeSet/themeset.sit/ThemeSet/image/06.gif",
+   "src": "media/556f22c71e0e/06.gif"
+  },
+  {
+   "file": "ThemeSet/themeset.sit/ThemeSet/image/07.gif",
+   "src": "media/697e94a295af/07.gif"
+  },
+  {
+   "file": "ThemeSet/themeset.sit/ThemeSet/image/05.gif",
+   "src": "media/03c09c0806b3/05.gif"
+  },
+  {
+   "file": "ThemeSet/themeset.sit/ThemeSet/image/nbtitle.gif",
+   "src": "media/12155e72a196/nbtitle.gif"
+  },
+  {
+   "file": "ThemeSet/themeset.sit/ThemeSet/image/10.gif",
+   "src": "media/100c9635fdfc/10.gif"
+  },
+  {
+   "file": "ThemeSet/themeset.sit/ThemeSet/image/04.gif",
+   "src": "media/c9fe1fb0c689/04.gif"
+  },
+  {
+   "file": "ThemeSet/themeset.zip/themeset/image/09.gif",
+   "src": "media/936f57aaf098/09.gif"
+  },
+  {
+   "file": "ThemeSet/themeset.zip/themeset/image/08.gif",
+   "src": "media/2e09e1ad166d/08.gif"
+  },
+  {
+   "file": "ThemeSet/themeset.zip/themeset/image/bar.gif",
+   "src": "media/99eae26dca3f/bar.gif"
+  },
+  {
+   "file": "ThemeSet/themeset.zip/themeset/image/icon.gif",
+   "src": "media/bd3fd822b17f/icon.gif"
+  },
+  {
+   "file": "ThemeSet/themeset.zip/themeset/image/mail.gif",
+   "src": "media/e8bd3b7ebdfd/mail.gif"
+  },
+  {
+   "file": "ThemeSet/themeset.zip/themeset/image/01.gif",
+   "src": "media/dd6bcad98af9/01.gif"
+  },
+  {
+   "file": "ThemeSet/themeset.zip/themeset/image/03.gif",
+   "src": "media/7f773bcd814e/03.gif"
+  },
+  {
+   "file": "ThemeSet/themeset.zip/themeset/image/02.gif",
+   "src": "media/bf34e8b812cc/02.gif"
+  },
+  {
+   "file": "ThemeSet/themeset.zip/themeset/image/06.gif",
+   "src": "media/556f22c71e0e/06.gif"
+  },
+  {
+   "file": "ThemeSet/themeset.zip/themeset/image/07.gif",
+   "src": "media/697e94a295af/07.gif"
+  },
+  {
+   "file": "ThemeSet/themeset.zip/themeset/image/05.gif",
+   "src": "media/03c09c0806b3/05.gif"
+  },
+  {
+   "file": "ThemeSet/themeset.zip/themeset/image/nbtitle.gif",
+   "src": "media/12155e72a196/nbtitle.gif"
+  },
+  {
+   "file": "ThemeSet/themeset.zip/themeset/image/10.gif",
+   "src": "media/100c9635fdfc/10.gif"
+  },
+  {
+   "file": "ThemeSet/themeset.zip/themeset/image/04.gif",
+   "src": "media/c9fe1fb0c689/04.gif"
+  },
+  {
+   "file": "Themes/dot.gif",
+   "src": "media/0586c1bc724b/dot.gif"
+  },
+  {
+   "file": "Themes/grayboard.gif",
+   "src": "media/f59196b3b9ba/grayboard.gif"
+  },
+  {
+   "file": "Themes/newtbar.gif",
+   "src": "media/33b76d5cde66/newtbar.gif"
+  },
+  {
+   "file": "Themes/newtonlogo.gif",
+   "src": "media/cec7d0d9fdb1/newtonlogo.gif"
+  },
+  {
+   "file": "Themes/shadow.gif",
+   "src": "media/79caa07d852a/shadow.gif"
+  },
+  {
+   "file": "Themes/stripeboard.gif",
+   "src": "media/85d29acd6960/stripeboard.gif"
+  },
+  {
+   "file": "Themes/stripedock.gif",
+   "src": "media/ee4fcf01c95d/stripedock.gif"
+  }
+ ],
+ "files": [
+  {
+   "file": "stripe1.22.sit",
+   "size": 82764,
+   "role": "archive",
+   "download": "added/utilites/menus/Stripe1.22/stripe1.22.sit",
+   "added": true
+  },
+  {
+   "file": "stripe1.22.zip",
+   "size": 37801,
+   "role": "archive",
+   "download": "added/utilites/menus/Stripe1.22/stripe1.22.zip",
+   "added": true
+  },
+  {
+   "file": "stripesource.sit",
+   "size": 12036,
+   "role": "archive",
+   "download": "added/utilites/menus/Stripe1.22/stripesource.sit",
+   "added": true
+  },
+  {
+   "file": "stripe.gif",
+   "size": 215,
+   "role": "image",
+   "src": "media/65624863ad41/stripe.gif",
+   "download": "added/utilites/menus/Stripe1.22/stripe.gif",
+   "added": true
+  },
+  {
+   "file": "stripe1.22.sit/stripe1.22/Icon\r",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "stripe1.22.sit/stripe1.22/stripe1.22.pkg",
+   "size": 11452,
+   "role": "package",
+   "download": "unpacked/335fc4e6dbc2/stripe1.22.pkg",
+   "added": true
+  },
+  {
+   "file": "stripe1.22.sit/stripe1.22/readme.html",
+   "size": 5281,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "stripe1.22.sit/stripe1.22/image/bar1.gif",
+   "size": 4148,
+   "role": "image",
+   "src": "media/7c699f4e5fd0/bar1.gif",
+   "added": true
+  },
+  {
+   "file": "stripe1.22.sit/stripe1.22/image/bar3.gif",
+   "size": 3163,
+   "role": "image",
+   "src": "media/67b6533b7be5/bar3.gif",
+   "added": true
+  },
+  {
+   "file": "stripe1.22.sit/stripe1.22/image/bar2.gif",
+   "size": 2973,
+   "role": "image",
+   "src": "media/ea15787f9edf/bar2.gif",
+   "added": true
+  },
+  {
+   "file": "stripe1.22.sit/stripe1.22/image/newtonlogopic.gif",
+   "size": 3759,
+   "role": "image",
+   "src": "media/77d27b373826/newtonlogopic.gif",
+   "added": true
+  },
+  {
+   "file": "stripe1.22.sit/stripe1.22/image/select.gif",
+   "size": 1638,
+   "role": "image",
+   "src": "media/abc7a8471c23/select.gif",
+   "added": true
+  },
+  {
+   "file": "stripe1.22.sit/stripe1.22/image/bar.gif",
+   "size": 188,
+   "role": "image",
+   "src": "media/99eae26dca3f/bar.gif",
+   "added": true
+  },
+  {
+   "file": "stripe1.22.sit/stripe1.22/image/icon.gif",
+   "size": 969,
+   "role": "image",
+   "src": "media/bd3fd822b17f/icon.gif",
+   "added": true
+  },
+  {
+   "file": "stripe1.22.sit/stripe1.22/image/grayboardpic.gif",
+   "size": 2590,
+   "role": "image",
+   "src": "media/fd89171184ed/grayboardpic.gif",
+   "added": true
+  },
+  {
+   "file": "stripe1.22.sit/stripe1.22/image/mail.gif",
+   "size": 54,
+   "role": "image",
+   "src": "media/e8bd3b7ebdfd/mail.gif",
+   "added": true
+  },
+  {
+   "file": "stripe1.22.sit/stripe1.22/image/newtbar.gif",
+   "size": 3757,
+   "role": "image",
+   "src": "media/5a3c52a57b86/newtbar.gif",
+   "added": true
+  },
+  {
+   "file": "stripe1.22.sit/stripe1.22/image/stripeboardpic.gif",
+   "size": 2604,
+   "role": "image",
+   "src": "media/cb5ba6a5fede/stripeboardpic.gif",
+   "added": true
+  },
+  {
+   "file": "stripe1.22.sit/stripe1.22/image/nbtitle.gif",
+   "size": 3428,
+   "role": "image",
+   "src": "media/12155e72a196/nbtitle.gif",
+   "added": true
+  },
+  {
+   "file": "stripe1.22.zip/stripe1.22/stripe12.pkg",
+   "size": 11452,
+   "role": "package",
+   "download": "unpacked/335fc4e6dbc2/stripe12.pkg",
+   "added": true
+  },
+  {
+   "file": "stripe1.22.zip/stripe1.22/readme.htm",
+   "size": 5365,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "stripe1.22.zip/stripe1.22/icon",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "stripe1.22.zip/stripe1.22/image/newtonlo.gif",
+   "size": 3759,
+   "role": "image",
+   "src": "media/77d27b373826/newtonlo.gif",
+   "added": true
+  },
+  {
+   "file": "stripe1.22.zip/stripe1.22/image/bar1.gif",
+   "size": 4148,
+   "role": "image",
+   "src": "media/7c699f4e5fd0/bar1.gif",
+   "added": true
+  },
+  {
+   "file": "stripe1.22.zip/stripe1.22/image/bar3.gif",
+   "size": 3163,
+   "role": "image",
+   "src": "media/67b6533b7be5/bar3.gif",
+   "added": true
+  },
+  {
+   "file": "stripe1.22.zip/stripe1.22/image/bar2.gif",
+   "size": 2973,
+   "role": "image",
+   "src": "media/ea15787f9edf/bar2.gif",
+   "added": true
+  },
+  {
+   "file": "stripe1.22.zip/stripe1.22/image/stripebo.gif",
+   "size": 2604,
+   "role": "image",
+   "src": "media/cb5ba6a5fede/stripebo.gif",
+   "added": true
+  },
+  {
+   "file": "stripe1.22.zip/stripe1.22/image/select.gif",
+   "size": 1638,
+   "role": "image",
+   "src": "media/abc7a8471c23/select.gif",
+   "added": true
+  },
+  {
+   "file": "stripe1.22.zip/stripe1.22/image/bar.gif",
+   "size": 188,
+   "role": "image",
+   "src": "media/99eae26dca3f/bar.gif",
+   "added": true
+  },
+  {
+   "file": "stripe1.22.zip/stripe1.22/image/grayboar.gif",
+   "size": 2590,
+   "role": "image",
+   "src": "media/fd89171184ed/grayboar.gif",
+   "added": true
+  },
+  {
+   "file": "stripe1.22.zip/stripe1.22/image/icon.gif",
+   "size": 969,
+   "role": "image",
+   "src": "media/bd3fd822b17f/icon.gif",
+   "added": true
+  },
+  {
+   "file": "stripe1.22.zip/stripe1.22/image/mail.gif",
+   "size": 54,
+   "role": "image",
+   "src": "media/e8bd3b7ebdfd/mail.gif",
+   "added": true
+  },
+  {
+   "file": "stripe1.22.zip/stripe1.22/image/newtbar.gif",
+   "size": 3757,
+   "role": "image",
+   "src": "media/5a3c52a57b86/newtbar.gif",
+   "added": true
+  },
+  {
+   "file": "stripe1.22.zip/stripe1.22/image/nbtitle.gif",
+   "size": 3428,
+   "role": "image",
+   "src": "media/12155e72a196/nbtitle.gif",
+   "added": true
+  },
+  {
+   "file": "stripesource.sit/stripe1.2/stripe.rsrc",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "stripesource.sit/stripe1.2/stripe.prj",
+   "size": 1088,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "stripesource.sit/stripe1.2/.DS_Store",
+   "size": 6148,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "stripesource.sit/stripe1.2/stripepref.t",
+   "size": 3802,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "stripesource.sit/stripe1.2/stripe1.22.pkg",
+   "size": 11452,
+   "role": "package",
+   "download": "unpacked/335fc4e6dbc2/stripe1.22.pkg",
+   "added": true
+  },
+  {
+   "file": "stripesource.sit/stripe1.2/stripe.def",
+   "size": 556,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "stripesource.sit/stripe1.2/installscript.def",
+   "size": 2935,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "ThemeSet/themeset.sit",
+   "size": 114480,
+   "role": "archive",
+   "download": "added/utilites/menus/Stripe1.22/ThemeSet/themeset.sit",
+   "added": true
+  },
+  {
+   "file": "ThemeSet/themeset.zip",
+   "size": 51082,
+   "role": "archive",
+   "download": "added/utilites/menus/Stripe1.22/ThemeSet/themeset.zip",
+   "added": true
+  },
+  {
+   "file": "ThemeSet/themeset.sit/ThemeSet/Icon\r",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "ThemeSet/themeset.sit/ThemeSet/ThemeName.prj",
+   "size": 482,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "ThemeSet/themeset.sit/ThemeSet/readme.html",
+   "size": 6141,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "ThemeSet/themeset.sit/ThemeSet/installscript.def",
+   "size": 2046,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "ThemeSet/themeset.sit/ThemeSet/stripeTheme.rsrc",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "ThemeSet/themeset.sit/ThemeSet/image/09.gif",
+   "size": 3229,
+   "role": "image",
+   "src": "media/936f57aaf098/09.gif",
+   "added": true
+  },
+  {
+   "file": "ThemeSet/themeset.sit/ThemeSet/image/08.gif",
+   "size": 5994,
+   "role": "image",
+   "src": "media/2e09e1ad166d/08.gif",
+   "added": true
+  },
+  {
+   "file": "ThemeSet/themeset.sit/ThemeSet/image/bar.gif",
+   "size": 188,
+   "role": "image",
+   "src": "media/99eae26dca3f/bar.gif",
+   "added": true
+  },
+  {
+   "file": "ThemeSet/themeset.sit/ThemeSet/image/icon.gif",
+   "size": 969,
+   "role": "image",
+   "src": "media/bd3fd822b17f/icon.gif",
+   "added": true
+  },
+  {
+   "file": "ThemeSet/themeset.sit/ThemeSet/image/mail.gif",
+   "size": 54,
+   "role": "image",
+   "src": "media/e8bd3b7ebdfd/mail.gif",
+   "added": true
+  },
+  {
+   "file": "ThemeSet/themeset.sit/ThemeSet/image/01.gif",
+   "size": 1268,
+   "role": "image",
+   "src": "media/dd6bcad98af9/01.gif",
+   "added": true
+  },
+  {
+   "file": "ThemeSet/themeset.sit/ThemeSet/image/03.gif",
+   "size": 6115,
+   "role": "image",
+   "src": "media/7f773bcd814e/03.gif",
+   "added": true
+  },
+  {
+   "file": "ThemeSet/themeset.sit/ThemeSet/image/02.gif",
+   "size": 2714,
+   "role": "image",
+   "src": "media/bf34e8b812cc/02.gif",
+   "added": true
+  },
+  {
+   "file": "ThemeSet/themeset.sit/ThemeSet/image/06.gif",
+   "size": 7027,
+   "role": "image",
+   "src": "media/556f22c71e0e/06.gif",
+   "added": true
+  },
+  {
+   "file": "ThemeSet/themeset.sit/ThemeSet/image/07.gif",
+   "size": 6830,
+   "role": "image",
+   "src": "media/697e94a295af/07.gif",
+   "added": true
+  },
+  {
+   "file": "ThemeSet/themeset.sit/ThemeSet/image/05.gif",
+   "size": 3223,
+   "role": "image",
+   "src": "media/03c09c0806b3/05.gif",
+   "added": true
+  },
+  {
+   "file": "ThemeSet/themeset.sit/ThemeSet/image/nbtitle.gif",
+   "size": 3428,
+   "role": "image",
+   "src": "media/12155e72a196/nbtitle.gif",
+   "added": true
+  },
+  {
+   "file": "ThemeSet/themeset.sit/ThemeSet/image/10.gif",
+   "size": 412,
+   "role": "image",
+   "src": "media/100c9635fdfc/10.gif",
+   "added": true
+  },
+  {
+   "file": "ThemeSet/themeset.sit/ThemeSet/image/04.gif",
+   "size": 3719,
+   "role": "image",
+   "src": "media/c9fe1fb0c689/04.gif",
+   "added": true
+  },
+  {
+   "file": "ThemeSet/themeset.zip/themeset/themenam.prj",
+   "size": 482,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "ThemeSet/themeset.zip/themeset/stripeth.rsr",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "ThemeSet/themeset.zip/themeset/readme.htm",
+   "size": 6244,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "ThemeSet/themeset.zip/themeset/installs.def",
+   "size": 2123,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "ThemeSet/themeset.zip/themeset/icon",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "ThemeSet/themeset.zip/themeset/image/09.gif",
+   "size": 3229,
+   "role": "image",
+   "src": "media/936f57aaf098/09.gif",
+   "added": true
+  },
+  {
+   "file": "ThemeSet/themeset.zip/themeset/image/08.gif",
+   "size": 5994,
+   "role": "image",
+   "src": "media/2e09e1ad166d/08.gif",
+   "added": true
+  },
+  {
+   "file": "ThemeSet/themeset.zip/themeset/image/bar.gif",
+   "size": 188,
+   "role": "image",
+   "src": "media/99eae26dca3f/bar.gif",
+   "added": true
+  },
+  {
+   "file": "ThemeSet/themeset.zip/themeset/image/icon.gif",
+   "size": 969,
+   "role": "image",
+   "src": "media/bd3fd822b17f/icon.gif",
+   "added": true
+  },
+  {
+   "file": "ThemeSet/themeset.zip/themeset/image/mail.gif",
+   "size": 54,
+   "role": "image",
+   "src": "media/e8bd3b7ebdfd/mail.gif",
+   "added": true
+  },
+  {
+   "file": "ThemeSet/themeset.zip/themeset/image/01.gif",
+   "size": 1268,
+   "role": "image",
+   "src": "media/dd6bcad98af9/01.gif",
+   "added": true
+  },
+  {
+   "file": "ThemeSet/themeset.zip/themeset/image/03.gif",
+   "size": 6115,
+   "role": "image",
+   "src": "media/7f773bcd814e/03.gif",
+   "added": true
+  },
+  {
+   "file": "ThemeSet/themeset.zip/themeset/image/02.gif",
+   "size": 2714,
+   "role": "image",
+   "src": "media/bf34e8b812cc/02.gif",
+   "added": true
+  },
+  {
+   "file": "ThemeSet/themeset.zip/themeset/image/06.gif",
+   "size": 7027,
+   "role": "image",
+   "src": "media/556f22c71e0e/06.gif",
+   "added": true
+  },
+  {
+   "file": "ThemeSet/themeset.zip/themeset/image/07.gif",
+   "size": 6830,
+   "role": "image",
+   "src": "media/697e94a295af/07.gif",
+   "added": true
+  },
+  {
+   "file": "ThemeSet/themeset.zip/themeset/image/05.gif",
+   "size": 3223,
+   "role": "image",
+   "src": "media/03c09c0806b3/05.gif",
+   "added": true
+  },
+  {
+   "file": "ThemeSet/themeset.zip/themeset/image/nbtitle.gif",
+   "size": 3428,
+   "role": "image",
+   "src": "media/12155e72a196/nbtitle.gif",
+   "added": true
+  },
+  {
+   "file": "ThemeSet/themeset.zip/themeset/image/10.gif",
+   "size": 412,
+   "role": "image",
+   "src": "media/100c9635fdfc/10.gif",
+   "added": true
+  },
+  {
+   "file": "ThemeSet/themeset.zip/themeset/image/04.gif",
+   "size": 3719,
+   "role": "image",
+   "src": "media/c9fe1fb0c689/04.gif",
+   "added": true
+  },
+  {
+   "file": "Themes/dot.sit",
+   "size": 1890,
+   "role": "archive",
+   "download": "added/utilites/menus/Stripe1.22/Themes/dot.sit",
+   "added": true
+  },
+  {
+   "file": "Themes/dot.zip",
+   "size": 1916,
+   "role": "archive",
+   "download": "added/utilites/menus/Stripe1.22/Themes/dot.zip",
+   "added": true
+  },
+  {
+   "file": "Themes/grayboard.sit",
+   "size": 1945,
+   "role": "archive",
+   "download": "added/utilites/menus/Stripe1.22/Themes/grayboard.sit",
+   "added": true
+  },
+  {
+   "file": "Themes/grayboard.zip",
+   "size": 1972,
+   "role": "archive",
+   "download": "added/utilites/menus/Stripe1.22/Themes/grayboard.zip",
+   "added": true
+  },
+  {
+   "file": "Themes/newtbar.sit",
+   "size": 7735,
+   "role": "archive",
+   "download": "added/utilites/menus/Stripe1.22/Themes/newtbar.sit",
+   "added": true
+  },
+  {
+   "file": "Themes/newtbar.zip",
+   "size": 7908,
+   "role": "archive",
+   "download": "added/utilites/menus/Stripe1.22/Themes/newtbar.zip",
+   "added": true
+  },
+  {
+   "file": "Themes/newtonlogo.sit",
+   "size": 2158,
+   "role": "archive",
+   "download": "added/utilites/menus/Stripe1.22/Themes/newtonlogo.sit",
+   "added": true
+  },
+  {
+   "file": "Themes/newtonlogo.zip",
+   "size": 2117,
+   "role": "archive",
+   "download": "added/utilites/menus/Stripe1.22/Themes/newtonlogo.zip",
+   "added": true
+  },
+  {
+   "file": "Themes/shadow.sit",
+   "size": 4109,
+   "role": "archive",
+   "download": "added/utilites/menus/Stripe1.22/Themes/shadow.sit",
+   "added": true
+  },
+  {
+   "file": "Themes/shadow.zip",
+   "size": 4175,
+   "role": "archive",
+   "download": "added/utilites/menus/Stripe1.22/Themes/shadow.zip",
+   "added": true
+  },
+  {
+   "file": "Themes/stripeboard.sit",
+   "size": 2238,
+   "role": "archive",
+   "download": "added/utilites/menus/Stripe1.22/Themes/stripeboard.sit",
+   "added": true
+  },
+  {
+   "file": "Themes/stripeboard.zip",
+   "size": 2316,
+   "role": "archive",
+   "download": "added/utilites/menus/Stripe1.22/Themes/stripeboard.zip",
+   "added": true
+  },
+  {
+   "file": "Themes/stripedock.sit",
+   "size": 1938,
+   "role": "archive",
+   "download": "added/utilites/menus/Stripe1.22/Themes/stripedock.sit",
+   "added": true
+  },
+  {
+   "file": "Themes/stripedock.zip",
+   "size": 1978,
+   "role": "archive",
+   "download": "added/utilites/menus/Stripe1.22/Themes/stripedock.zip",
+   "added": true
+  },
+  {
+   "file": "Themes/dot.gif",
+   "size": 979,
+   "role": "image",
+   "src": "media/0586c1bc724b/dot.gif",
+   "download": "added/utilites/menus/Stripe1.22/Themes/dot.gif",
+   "added": true
+  },
+  {
+   "file": "Themes/dot.sit/dot.pkg",
+   "size": 7196,
+   "role": "package",
+   "download": "unpacked/dfee2a1f31f7/dot.pkg",
+   "added": true
+  },
+  {
+   "file": "Themes/dot.zip/dot.pkg",
+   "size": 7196,
+   "role": "package",
+   "download": "unpacked/dfee2a1f31f7/dot.pkg",
+   "added": true
+  },
+  {
+   "file": "Themes/grayboard.gif",
+   "size": 492,
+   "role": "image",
+   "src": "media/f59196b3b9ba/grayboard.gif",
+   "download": "added/utilites/menus/Stripe1.22/Themes/grayboard.gif",
+   "added": true
+  },
+  {
+   "file": "Themes/grayboard.sit/grayboard.pkg",
+   "size": 7308,
+   "role": "package",
+   "download": "unpacked/7e963eff1934/grayboard.pkg",
+   "added": true
+  },
+  {
+   "file": "Themes/grayboard.zip/grayboar.pkg",
+   "size": 7308,
+   "role": "package",
+   "download": "unpacked/7e963eff1934/grayboar.pkg",
+   "added": true
+  },
+  {
+   "file": "Themes/newtbar.gif",
+   "size": 1482,
+   "role": "image",
+   "src": "media/33b76d5cde66/newtbar.gif",
+   "download": "added/utilites/menus/Stripe1.22/Themes/newtbar.gif",
+   "added": true
+  },
+  {
+   "file": "Themes/newtbar.sit/newtbar.pkg",
+   "size": 33616,
+   "role": "package",
+   "download": "unpacked/d6a3d5ec301e/newtbar.pkg",
+   "added": true
+  },
+  {
+   "file": "Themes/newtbar.zip/newtbar.pkg",
+   "size": 33616,
+   "role": "package",
+   "download": "unpacked/d6a3d5ec301e/newtbar.pkg",
+   "added": true
+  },
+  {
+   "file": "Themes/newtonlogo.gif",
+   "size": 1275,
+   "role": "image",
+   "src": "media/cec7d0d9fdb1/newtonlogo.gif",
+   "download": "added/utilites/menus/Stripe1.22/Themes/newtonlogo.gif",
+   "added": true
+  },
+  {
+   "file": "Themes/newtonlogo.sit/newtonlogo.pkg",
+   "size": 4584,
+   "role": "package",
+   "download": "unpacked/464f99d67e06/newtonlogo.pkg",
+   "added": true
+  },
+  {
+   "file": "Themes/newtonlogo.zip/newtonlo.pkg",
+   "size": 4584,
+   "role": "package",
+   "download": "unpacked/464f99d67e06/newtonlo.pkg",
+   "added": true
+  },
+  {
+   "file": "Themes/shadow.gif",
+   "size": 1676,
+   "role": "image",
+   "src": "media/79caa07d852a/shadow.gif",
+   "download": "added/utilites/menus/Stripe1.22/Themes/shadow.gif",
+   "added": true
+  },
+  {
+   "file": "Themes/shadow.sit/shadow.pkg",
+   "size": 33612,
+   "role": "package",
+   "download": "unpacked/41e07acaa7fc/shadow.pkg",
+   "added": true
+  },
+  {
+   "file": "Themes/shadow.zip/shadow.pkg",
+   "size": 33612,
+   "role": "package",
+   "download": "unpacked/41e07acaa7fc/shadow.pkg",
+   "added": true
+  },
+  {
+   "file": "Themes/stripeboard.gif",
+   "size": 512,
+   "role": "image",
+   "src": "media/85d29acd6960/stripeboard.gif",
+   "download": "added/utilites/menus/Stripe1.22/Themes/stripeboard.gif",
+   "added": true
+  },
+  {
+   "file": "Themes/stripeboard.sit/stripeboard.pkg",
+   "size": 33636,
+   "role": "package",
+   "download": "unpacked/f4c8c92d0106/stripeboard.pkg",
+   "added": true
+  },
+  {
+   "file": "Themes/stripeboard.zip/stripebo.pkg",
+   "size": 33636,
+   "role": "package",
+   "download": "unpacked/f4c8c92d0106/stripebo.pkg",
+   "added": true
+  },
+  {
+   "file": "Themes/stripedock.gif",
+   "size": 960,
+   "role": "image",
+   "src": "media/ee4fcf01c95d/stripedock.gif",
+   "download": "added/utilites/menus/Stripe1.22/Themes/stripedock.gif",
+   "added": true
+  },
+  {
+   "file": "Themes/stripedock.sit/stripedock.pkg",
+   "size": 7312,
+   "role": "package",
+   "download": "unpacked/884878144461/stripedock.pkg",
+   "added": true
+  },
+  {
+   "file": "Themes/stripedock.zip/stripedo.pkg",
+   "size": 7312,
+   "role": "package",
+   "download": "unpacked/884878144461/stripedo.pkg",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

@@ -1,0 +1,43 @@
+{
+ "id": "applications-database-winelist1-0",
+ "docs": [
+  {
+   "file": "winelist-1.0.sit/wine/README.txt",
+   "kind": "text",
+   "text": "WineList 1.0\n\nWineList is a Shareware ($10.00US) Newton application for the Wine connoisseur.\nIt enables you to keep track of a multitude of wines on the basis of winery,\nvintage, type, price, rank and tasting notes.  The database WineList uses is\nimport/export compatible with Newton Connection Kit 2.0 which means you can\nup/down load wine data to/from your favorite desktop database application as\nlong as it supports tab delimited text data interchange.\n\nI have included an extensive wine database provided to me by a friend who\nhappens to be a fellow Wine lover and connoisseur.  In fact, his FileMaker\nPro Wine database was the inspiration behind WineList.  You can load this\ndata set using the supplied WineListDB program, or import your own desktop\nwine data set using Newton Connection Kit 2.0, or enter your entries directly\non the Newton.\n\nThe basic operation of the WineList program is as follows:  After starting\nthe program a list of wines sorted by Winery-Type-Vintage will be displayed. At\nthis point, you can scroll the list or tap a letter from the A-Z index to\nmove the list to a wine you wish to look at. You can also tap the \"Type\"\nlabel to have the list re-sorted by Type-Winery-Vintage.  Tapping the New button\nbrings up an empty edit view which allows you to enter a new WineList entry.\nTo view the information for a particular wine, simply tap on the wine entry in\nthe list.\n\nOnce you've selected a wine to view, the screen changes to display the\ninformation pertaining to that entry.  The information is as follows:\n\nWinery: \t\tthe winery this wine was produced by\n\nType:\t\t\tthe vintage, wine, and vineyard information for this selection\n\nTasting Notes:\tany tasting notes you may have entered\n\nPrice:\t\t\tthe price of the wine\n\nLocale:\t\t\twhere the wine comes from (ie, City, State or Region, Country)\n\nStore:\t\t\tthis field can be used to keep track of where you have\n\t\t\t\tstored the wine if you have a wine collection, or perhaps\n\t\t\t\tto indicate where you bought the wine\n\nRank:\t\t\tthis is a 0-10 scale of your personal ranking of the wine\n\nWhile you are viewing an individual WineList entry you can: Edit the entry by\ntapping the Edit button, or you can Print, Fax, Beam, Mail, Duplicate or\nDelete the entry just like in many other Newton programs.  WineList supports\nthree different print formats for Printing and Faxing: Single Entry, Summary\n(sorted) by Wine, and Summary (sorted) by Winery.\n\nTo redisplay the overview (List of Wines) all you need to do is tap the\nuniversal overview button (this is the black dot between the up and down\narrow buttons silkscreened onto every Newton device).  You may also scroll the\nentries while you are viewing an individual WineList entry.\n\nIf you use WineList, please consider sending me the ten bucks shareware fee.\nYou can send it to:\n\n\tRon Flax\n\t1892 Preston White Drive\n\tReston, VA 22091\n\tUSA\n\nThanks!\n--ron",
+   "chars": 2872
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "winelist-1.0.sit",
+   "size": 48896,
+   "role": "archive",
+   "download": "added/applications/database/WineList1.0/winelist-1.0.sit",
+   "added": true
+  },
+  {
+   "file": "winelist-1.0.sit/wine/README.txt",
+   "size": 2874,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "winelist-1.0.sit/wine/WineList.pkg",
+   "size": 75632,
+   "role": "package",
+   "download": "unpacked/92c6a03b394e/WineList.pkg",
+   "added": true
+  },
+  {
+   "file": "winelist-1.0.sit/wine/WinLstDB.pkg",
+   "size": 60132,
+   "role": "package",
+   "download": "unpacked/10818fc6e550/WinLstDB.pkg",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

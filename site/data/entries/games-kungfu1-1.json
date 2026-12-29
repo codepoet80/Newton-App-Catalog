@@ -1,0 +1,106 @@
+{
+ "id": "games-kungfu1-1",
+ "docs": [
+  {
+   "file": "kungfu1.1source.sit/kungfu1.1/Project Data",
+   "kind": "text",
+   "text": "/*----- Pict -----*/\n\nrf := OpenResFileX(HOME & \"kungfu.rsrc\");\n\nDefConst('kSnd, [GetSoundFrame(\"dam1\")\n\t\t\t\t\t\t,GetSoundFrame(\"dam2\")\n\t\t\t\t\t\t,GetSoundFrame(\"dam3\")\n\t\t\t\t\t\t,GetSoundFrame(\"blk\")\n\t\t\t\t\t\t,GetSoundFrame(\"bun1\")\n\t\t\t\t\t\t,GetSoundFrame(\"nage1\")\n\t\t\t\t\t\t,GetSoundFrame(\"nage2\")]) ;\n\nDefConst('kSPic,[MakePixFamily(nil,\"hit!\",{rsrcSpec :\"hit\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"kage!\",{rsrcSpec :\"kage\",bitDepth:4})\t]);\n\nDefConst('kPPic,[MakePixFamily(nil,\"rpiyo1!\",{rsrcSpec :\"rpiyo1\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"rpiyo2!\",{rsrcSpec :\"rpiyo2\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"lpiyo1!\",{rsrcSpec :\"lpiyo1\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"lpiyo2!\",{rsrcSpec :\"lpiyo2\",bitDepth:4})\t]);\n\nDefConst('kPic,[MakePixFamily(nil,\"rstd1!\",{rsrcSpec :\"rstd1\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"rstd2!\",{rsrcSpec :\"rstd2\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"rjmp!\",{rsrcSpec :\"rjmp\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"rsit!\",{rsrcSpec :\"rsit\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"rblk!\",{rsrcSpec :\"rblk\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"rsitb!\",{rsrcSpec :\"rsitb\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"rdam!\",{rsrcSpec :\"rdam\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"rdow!\",{rsrcSpec :\"rdow\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"rend!\",{rsrcSpec :\"rend\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"rp1!\",{rsrcSpec :\"rp1\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"rp2!\",{rsrcSpec :\"rp2\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"rk1!\",{rsrcSpec :\"rk1\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"rk2!\",{rsrcSpec :\"rk2\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"rps!\",{rsrcSpec :\"rps\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"rks!\",{rsrcSpec :\"rks\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"rpj!\",{rsrcSpec :\"rpj\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"rkj!\",{rsrcSpec :\"rkj\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"rjt!\",{rsrcSpec :\"rjt\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"rn1!\",{rsrcSpec :\"rn1\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"rn2!\",{rsrcSpec :\"rn2\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"rsp1!\",{rsrcSpec :\"rsp1\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"rsp2!\",{rsrcSpec :\"rsp2\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"rss!\",{rsrcSpec :\"rss\",bitDepth:4})\n\n\t\t\t\t\t\t,MakePixFamily(nil,\"lstd1!\",{rsrcSpec :\"lstd1\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"lstd2!\",{rsrcSpec :\"lstd2\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"ljmp!\",{rsrcSpec :\"ljmp\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"lsit!\",{rsrcSpec :\"lsit\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"lblk!\",{rsrcSpec :\"lblk\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"lsitb!\",{rsrcSpec :\"lsitb\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"ldam!\",{rsrcSpec :\"ldam\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"ldow!\",{rsrcSpec :\"ldow\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"lend!\",{rsrcSpec :\"lend\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"lp1!\",{rsrcSpec :\"lp1\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"lp2!\",{rsrcSpec :\"lp2\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"lk1!\",{rsrcSpec :\"lk1\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"lk2!\",{rsrcSpec :\"lk2\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"lps!\",{rsrcSpec :\"lps\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"lks!\",{rsrcSpec :\"lks\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"lpj!\",{rsrcSpec :\"lpj\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"lkj!\",{rsrcSpec :\"lkj\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"ljt!\",{rsrcSpec :\"ljt\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"ln1!\",{rsrcSpec :\"ln1\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"ln2!\",{rsrcSpec :\"ln2\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"lsp1!\",{rsrcSpec :\"lsp1\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"lsp2!\",{rsrcSpec :\"lsp2\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"lss!\",{rsrcSpec :\"lss\",bitDepth:4})]);\n\nDefConst('kE1Pic,[MakePixFamily(nil,\"rstd1!\",{rsrcSpec :\"e1rstd1\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"rstd2!\",{rsrcSpec :\"e1rstd2\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"rjmp!\",{rsrcSpec :\"e1rjmp\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"rsit!\",{rsrcSpec :\"e1rsit\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"rblk!\",{rsrcSpec :\"e1rblk\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"rsitb!\",{rsrcSpec :\"e1rsitb\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"rdam!\",{rsrcSpec :\"e1rdam\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"rdow!\",{rsrcSpec :\"e1rdow\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"rend!\",{rsrcSpec :\"e1rend\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"rp1!\",{rsrcSpec :\"e1rp1\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"rp2!\",{rsrcSpec :\"e1rp2\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"rk1!\",{rsrcSpec :\"e1rk1\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"rk2!\",{rsrcSpec :\"e1rk2\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"rps!\",{rsrcSpec :\"e1rps\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"rks!\",{rsrcSpec :\"e1rks\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"rpj!\",{rsrcSpec :\"e1rpj\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"rkj!\",{rsrcSpec :\"e1rkj\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"rjt!\",{rsrcSpec :\"e1rjt\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"rn1!\",{rsrcSpec :\"e1rn1\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"rn2!\",{rsrcSpec :\"e1rn2\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"rsp1!\",{rsrcSpec :\"e1rsp1\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"rsp2!\",{rsrcSpec :\"e1rsp2\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"rss!\",{rsrcSpec :\"e1rss\",bitDepth:4})\n\n\t\t\t\t\t\t,MakePixFamily(nil,\"lstd1!\",{rsrcSpec :\"e1lstd1\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"lstd2!\",{rsrcSpec :\"e1lstd2\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"ljmp!\",{rsrcSpec :\"e1ljmp\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"lsit!\",{rsrcSpec :\"e1lsit\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"lblk!\",{rsrcSpec :\"e1lblk\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"lsitb!\",{rsrcSpec :\"e1lsitb\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"ldam!\",{rsrcSpec :\"e1ldam\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"ldow!\",{rsrcSpec :\"e1ldow\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"lend!\",{rsrcSpec :\"e1lend\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"lp1!\",{rsrcSpec :\"e1lp1\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"lp2!\",{rsrcSpec :\"e1lp2\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"lk1!\",{rsrcSpec :\"e1lk1\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"lk2!\",{rsrcSpec :\"e1lk2\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"lps!\",{rsrcSpec :\"e1lps\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"lks!\",{rsrcSpec :\"e1lks\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"lpj!\",{rsrcSpec :\"e1lpj\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"lkj!\",{rsrcSpec :\"e1lkj\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"ljt!\",{rsrcSpec :\"e1ljt\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"ln1!\",{rsrcSpec :\"e1ln1\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"ln2!\",{rsrcSpec :\"e1ln2\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"lsp1!\",{rsrcSpec :\"e1lsp1\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"lsp2!\",{rsrcSpec :\"e1lsp2\",bitDepth:4})\n\t\t\t\t\t\t,MakePixFamily(nil,\"lss!\",{rsrcSpec :\"e1lss\",bitDepth:4})]);\n\nCloseResFileX(rf);\n\nconstant kaboutT:=\"ver 1.1\";\n\nconstant kTime:=200;\n\nconstant kPicCnt:=23;\n\nconstant kFlatY:=35+62;\nconstant kmaxLR:=110;",
+   "chars": 6790
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "kungfu1.1.sit",
+   "size": 62807,
+   "role": "archive",
+   "download": "added/games/KungFu1.1/kungfu1.1.sit",
+   "added": true
+  },
+  {
+   "file": "kungfu1.1.zip",
+   "size": 73973,
+   "role": "archive",
+   "download": "added/games/KungFu1.1/kungfu1.1.zip",
+   "added": true
+  },
+  {
+   "file": "kungfu1.1source.sit",
+   "size": 140255,
+   "role": "archive",
+   "download": "added/games/KungFu1.1/kungfu1.1source.sit",
+   "added": true
+  },
+  {
+   "file": "kungfu1.1.sit/kungfu1.1.pkg",
+   "size": 230616,
+   "role": "package",
+   "download": "unpacked/e419c4cb7dec/kungfu1.1.pkg",
+   "added": true
+  },
+  {
+   "file": "kungfu1.1.zip/kungfu11.pkg",
+   "size": 230616,
+   "role": "package",
+   "download": "unpacked/e419c4cb7dec/kungfu11.pkg",
+   "added": true
+  },
+  {
+   "file": "kungfu1.1source.sit/kungfu1.1/about.t",
+   "size": 5478,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "kungfu1.1source.sit/kungfu1.1/help.t",
+   "size": 3086,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "kungfu1.1source.sit/kungfu1.1/control.t",
+   "size": 11822,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "kungfu1.1source.sit/kungfu1.1/.DS_Store",
+   "size": 6148,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "kungfu1.1source.sit/kungfu1.1/kungfu.rsrc",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "kungfu1.1source.sit/kungfu1.1/kungfu.prj",
+   "size": 1354,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "kungfu1.1source.sit/kungfu1.1/kungfu.t",
+   "size": 67948,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "kungfu1.1source.sit/kungfu1.1/Project Data",
+   "size": 6815,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "kungfu1.1source.sit/kungfu1.1/kungfu1.1.pkg",
+   "size": 230616,
+   "role": "package",
+   "download": "unpacked/e419c4cb7dec/kungfu1.1.pkg",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

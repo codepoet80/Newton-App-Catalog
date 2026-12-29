@@ -6,6 +6,12 @@
    "kind": "text",
    "text": "ProofRead 1.1Last Update: March 9, 1998Copyright 1995-1998 Foundation Systems and Adam Tow\n\nAbout ProofRead\n\nProofRead is a search and replace utility for the Newton.Installing ProofRead\n\nProofRead requires the Newton 2.0 OS.Install ProofRead with Newton Backup Utility or any third-party packagedownloading program.ProofRead will install a button in the Notepad's status bar, as well as beingvisible in the Extras Drawer. Tapping on ProofRead's icon brings up a floatingview with the following:Using ProofRead\n\no Search entryline: The string to search for o Replace  entryline: The string to replace with o Correct Notes Only: Check this to  correct the current Note in the NotepadUncheck this to correct the current key view (where the caret is located).o New Note (only visible when Correct Notes Only is checked). Make a new note  from the ProofRead text.Status Bar Buttons\n\no Info Button: Tap this to see the about screen.o Correct Button: Tap this to correct the current Note or key view.o Ext Button: Select from the popup the extension you wish to use.o Hilite Button: Tap this to temporarily hilite the current key view.You can undo ProofRead operations made on the current key view but not on thoseoperations on entire notes. You may wish to check the New Note checkbox to ensurethat the original text it not modified by ProofRead.Pricing and Availability\n\nProofRead is FREE. You can always find the latest version of ProofReadat Foundation System's website: http://www.tow.com/Contacting Foundation Systems\n\nFoundation Systems is committed to creating synergy within theNewton community. Its products are dedicated to those who becomesuccessful by helping other people become successful.If you have any questions and comments regarding ProofRead, or anyother product by Foundation Systems, please contact us at:\tInternet:\tsupport@tow.com\tWWW:\t\thttp://www.tow.com/\t\tMail:\t\tFoundation Systems\nPO Box 2330\nStanford, CA 94309-2330\nUSA",
    "chars": 1941
+  },
+  {
+   "file": "proofread-1.1-source.sit.hqx/ProofRead 1.1 Code/Project Data",
+   "kind": "text",
+   "text": "constant kAppTitle := \"ProofRead 1.1\";\nconstant kSoupName := kAppString;\nconstant kButtonSymbol := kAppSymbol;\n\n\nOpenResFile(HOME&\"Resources\");\n\tkButtonIcon := GetPictAsBits(\"buttonIcon\", nil);\nCloseResFile();\n\n\nDefConst('kMyAuxButton, {_proto: protoPictureButton,\n\tdestApp: 'paperRoll,\n\ticon: kButtonIcon,\n\tviewBounds: {left: 3, top: 0, right: 16, bottom: 0},\n\n\tbuttonClickScript: func() begin\n\t\tGetRoot().(kAppSymbol):open();\n\tend,\n});\n\n\nDefConst('kSearchNReplaceItem, {\titem: \"Search & Replace\",\n\t\t\t\t\t\t\t\t\t\t\t\tappSymbol: kAppSymbol,\n\t\t\t\t\t\t\t\t\t\t\t\ttheView: 'SearchView,\n\t\t\t\t\t\t\t\t\t\t\t\tfuncSym: 'SearchReplace,\n\t\t\t\t\t\t\t\t\t\t });\n\n\n\t/*************** Preferences Frames ***************/\n\nDefConst('kDefaultPrefs, { correctNotesOnly: true,\n\t\t\t\t\t\t\t\t\tnewNote: nil,\n\t\t\t\t\t\t\t\t });\n\n\nDefConst('kDefaultPrefs2, { date: nil, regCode: nil, ownerName: nil });\n\n\n\t/*************** Notification Messages ***************/\n\nconstant kNotify_RichText := \"The text contains non-ASCII characters. ProofRead cannot continue.\";\nconstant kNotify_MissingExtension := \"The selected extension is either missing or broken,\";\nconstant kNotify_NoteNotVisible := \"The Notepad must be visible.\";\nconstant kNotify_NoKeyView := \"There is no key view selected.\";\nconstant kNotify_HiliteKeyViewOnly := \"Notes cannot be hilited, only key views\";\n\n\t/*************** Install & Remove Scripts ***************/\n\nInstallScript := func(partFrame)\nbegin\n\tRegAuxButton (kButtonSymbol, kMyAuxButton);\nend;\n\n\nRemoveScript := func(packageFrame)\nbegin\n\tUnRegAuxButton(kButtonSymbol);\nend;",
+   "chars": 1531
   }
  ],
  "images": [],
@@ -22,6 +28,51 @@
    "role": "document",
    "kind": "text",
    "download": "unna/utilites/notes_enhancements/Proofread1.1/readme.txt"
+  },
+  {
+   "file": "proofread-1.1-source.sit.hqx",
+   "size": 25636,
+   "role": "archive",
+   "download": "added/utilites/notes_enhancements/Proofread1.1/proofread-1.1-source.sit.hqx",
+   "added": true
+  },
+  {
+   "file": "proofread-1.1-source.sit.hqx/ProofRead 1.1 Code/Resources",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "proofread-1.1-source.sit.hqx/ProofRead 1.1 Code/Project Data",
+   "size": 1537,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "proofread-1.1-source.sit.hqx/ProofRead 1.1 Code/ProofRead",
+   "size": 1152,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "proofread-1.1-source.sit.hqx/ProofRead 1.1 Code/baseView.t",
+   "size": 14711,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "proofread-1.1-source.sit.hqx/ProofRead 1.1 Code/ProofRead.pkg",
+   "size": 16664,
+   "role": "package",
+   "download": "unpacked/444830de35c9/ProofRead.pkg",
+   "added": true
+  },
+  {
+   "file": "proofread-1.1-source.sit.hqx/ProofRead 1.1 Code/searchView.t",
+   "size": 3185,
+   "role": "other",
+   "added": true
   }
  ],
  "notPackages": []

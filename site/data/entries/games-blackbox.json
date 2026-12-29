@@ -1,0 +1,83 @@
+{
+ "id": "games-blackbox",
+ "docs": [
+  {
+   "file": "Black Box README.txt",
+   "kind": "text",
+   "text": "Black Box 1.0 for the Newton\nBy Christopher Colapietro\n10/6/93\n\nBlack Box for the Newton is a game based on the old Parker Brothers board game by the same name.  It's one of my all-time favorite strategy games, and I've implemented it on several other platforms.  The rules take a little time to learn, but once you get them down, it's a pretty simple game.  Be sure to look at the help sheet enclosed for a good set of samples.\n\nThe premise:\n   There are a number of balls hidden on an 8x8 grid.  You must try to find them by firing rays into the grid and observing if and where the ray exits the grid.  The balls cause the ray to either stop if it hits one, or to bounce ninety degrees if the ray passes to the side of a ball.  By examining the results, you must try to determine the locations of the balls in the least time and fewest nuber of shots possible.\n\nTo start:\n   Select the number of balls to be hidden on the grid.  You may choose between 2 and 8.  The original board game used 4.  Six or more becomes fairly difficult, and can result in arangements which are unsolveable without some amount of guesswork.  Press the new game button when ready to begin.  Note: the number of balls cannot be changed during a game.\n\nTo Play:\n   There are 32 squares surrounding the grid (8 per edge) called the edge squares.  To fire a ray into the grid, tap (a quick tap...) the edge square.  A marker will be placed in the edge square (and possibly in another as well) to indicate the results of firing the ray.  There are three possible outcomes - 1) the ray hits a ball head on - it is absorbed, and a gray marker is placed on the edge square.  2) The ray comes out at another square on the edge.  A pair of white markers with unique markings is placed in the entry and exit edge square  3) the ray exits the board in the same edge square from which it was fired - it is reflected, and a light gray marker with a U-turn shape is placed in the edge square from which the ray was fired.\n   While in the grid, the ray's path is affected by the balls hidden in the grid.  If the ray encounters a ball directly in its path, the ray gets absorbed and stops.  If the ray encounters a ball diagonally to the right or left of its path of travel, the ray will bounce 90 degrees away from the ball.  A ray may bounce multiple times before it exits the grid or gets absorbed.  If a ray bounces before it gets into the grid, it is considered to be reflected (this happens when a ball is hidden on the outermost edge of the grid).\n\n   As you gather information, you can mark where you think the balls are by touching the grid to toggle a ball on and off.  You may only place as many balls as are hidden - if you have placed all of the balls, you must remove one before placing it elsewhere.  When you think you have placed all of the balls correctly, press the guess button.  Your guess will be evaluated and scored.  If you placed a ball incorrectly, an X will be draw through it, and a ball with a spot on it will be drawn in the correct position.  Note: There is a noticeable pause after you hit the guess button while the newton evaluates your guess - I am trying to find a way to speed this up.  Your score is based on the number of balls hidden, the amount of time taken, how many ball you guessed correctly, and how many shots (of the number possible - it changes depending on the board because exit rays cover two edge squares) you took.  If you guess all of the balls correctly, the game will display the paths of the rays in the background until you quit or start a new game.\n\n   You can test your theories before guessing by touching and holding down in an edge square - this will draw the path that a ray would take according to the way you have placed the balls on the grid.  The end point of the ray will be drawn as a circle.  Remember: This shows the path according to the balls you have placed, NOT according to the balls hidden in the grid!!!   This is a good way to learn how the rays interact with the balls - try just setting some up &amp; playing with different combos.\n\n   Don't get confused by all the different shapes on the white makers - they are only there so you can tell which pairs go together.\n\n\nThis game is free.  Pass it around, but try to always include both teach-text documents with it,as it is fairly useless without them unless you already know the game.  If you like it, send me a note on Applelink, or if you have more motivation than that send me a postcard for my collection.  Any comments, good or bad, would be greatly appreciated.\n\n\nChris Colapietro\nKPMG€ExIS\n3460 W. Bayshore Rd.\nPalo Alto, CA  94303\n(415) 493-1463\nApplelink: BITPUSHER\n\nEnjoy!",
+   "chars": 4679
+  },
+  {
+   "file": "BlackBox.sit/Black Box README",
+   "kind": "text",
+   "text": "Black Box 1.0 for the Newton\nBy Christopher Colapietro\n10/6/93\n\nBlack Box for the Newton is a game based on the old Parker Brothers board game by the same name.  It's one of my all-time favorite strategy games, and I've implemented it on several other platforms.  The rules take a little time to learn, but once you get them down, it's a pretty simple game.  Be sure to look at the help sheet enclosed for a good set of samples.\n\nThe premise:\n   There are a number of balls hidden on an 8x8 grid.  You must try to find them by firing rays into the grid and observing if and where the ray exits the grid.  The balls cause the ray to either stop if it hits one, or to bounce ninety degrees if the ray passes to the side of a ball.  By examining the results, you must try to determine the locations of the balls in the least time and fewest nuber of shots possible.\n\nTo start:\n   Select the number of balls to be hidden on the grid.  You may choose between 2 and 8.  The original board game used 4.  Six or more becomes fairly difficult, and can result in arangements which are unsolveable without some amount of guesswork.  Press the new game button when ready to begin.  Note: the number of balls cannot be changed during a game.\n\nTo Play:\n   There are 32 squares surrounding the grid (8 per edge) called the edge squares.  To fire a ray into the grid, tap (a quick tap...) the edge square.  A marker will be placed in the edge square (and possibly in another as well) to indicate the results of firing the ray.  There are three possible outcomes - 1) the ray hits a ball head on - it is absorbed, and a gray marker is placed on the edge square.  2) The ray comes out at another square on the edge.  A pair of white markers with unique markings is placed in the entry and exit edge square  3) the ray exits the board in the same edge square from which it was fired - it is reflected, and a light gray marker with a U-turn shape is placed in the edge square from which the ray was fired.\n   While in the grid, the ray's path is affected by the balls hidden in the grid.  If the ray encounters a ball directly in its path, the ray gets absorbed and stops.  If the ray encounters a ball diagonally to the right or left of its path of travel, the ray will bounce 90 degrees away from the ball.  A ray may bounce multiple times before it exits the grid or gets absorbed.  If a ray bounces before it gets into the grid, it is considered to be reflected (this happens when a ball is hidden on the outermost edge of the grid).\n\n   As you gather information, you can mark where you think the balls are by touching the grid to toggle a ball on and off.  You may only place as many balls as are hidden - if you have placed all of the balls, you must remove one before placing it elsewhere.  When you think you have placed all of the balls correctly, press the guess button.  Your guess will be evaluated and scored.  If you placed a ball incorrectly, an X will be draw through it, and a ball with a spot on it will be drawn in the correct position.  Note: There is a noticeable pause after you hit the guess button while the newton evaluates your guess - I am trying to find a way to speed this up.  Your score is based on the number of balls hidden, the amount of time taken, how many ball you guessed correctly, and how many shots (of the number possible - it changes depending on the board because exit rays cover two edge squares) you took.  If you guess all of the balls correctly, the game will display the paths of the rays in the background until you quit or start a new game.\n\n   You can test your theories before guessing by touching and holding down in an edge square - this will draw the path that a ray would take according to the way you have placed the balls on the grid.  The end point of the ray will be drawn as a circle.  Remember: This shows the path according to the balls you have placed, NOT according to the balls hidden in the grid!!!   This is a good way to learn how the rays interact with the balls - try just setting some up & playing with different combos.\n\n   Don't get confused by all the different shapes on the white makers - they are only there so you can tell which pairs go together.\n\n\nThis game is free.  Pass it around, but try to always include both teach-text documents with it,as it is fairly useless without them unless you already know the game.  If you like it, send me a note on Applelink, or if you have more motivation than that send me a postcard for my collection.  Any comments, good or bad, would be greatly appreciated.\n\n\nChris Colapietro\nKPMG•ExIS\n3460 W. Bayshore Rd.\nPalo Alto, CA  94303\n(415) 493-1463\nApplelink: BITPUSHER\n\nEnjoy!",
+   "chars": 4675
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Black Box Help Sheet.hqx",
+   "size": 27297,
+   "role": "archive",
+   "download": "added/games/BlackBox/Black Box Help Sheet.hqx",
+   "added": true
+  },
+  {
+   "file": "BlackBox.sit",
+   "size": 52955,
+   "role": "archive",
+   "download": "added/games/BlackBox/BlackBox.sit",
+   "added": true
+  },
+  {
+   "file": "BlackBox.Â¹.pkg.hqx",
+   "size": 70446,
+   "role": "archive",
+   "download": "added/games/BlackBox/BlackBox.Â¹.pkg.hqx",
+   "added": true
+  },
+  {
+   "file": "Black Box Help Sheet.hqx/Black Box Help Sheet",
+   "size": 19482,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Black Box README.txt",
+   "size": 4686,
+   "role": "document",
+   "kind": "text",
+   "download": "added/games/BlackBox/Black Box README.txt",
+   "added": true
+  },
+  {
+   "file": "BlackBox.sit/BlackBox.π.pkg",
+   "size": 50632,
+   "role": "package",
+   "download": "unpacked/e40c67e2af35/BlackBox._.pkg",
+   "added": true
+  },
+  {
+   "file": "BlackBox.sit/Black Box Help Sheet",
+   "size": 19482,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "BlackBox.sit/Black Box README",
+   "size": 4679,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "BlackBox.Â¹.pkg.hqx/BlackBox.π.pkg",
+   "size": 50632,
+   "role": "package",
+   "download": "unpacked/e40c67e2af35/BlackBox._.pkg",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

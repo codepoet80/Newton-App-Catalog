@@ -26,6 +26,24 @@
    "chars": 1157
   },
   {
+   "file": "writehere-30-source.zip/WriteHere 3.0 Code/Install & Remove Scripts",
+   "kind": "text",
+   "text": "// Soup Icon Constants\n\nDefConst('kUserSoupName, \"WriteHere Clipboard\");\nDefConst('kSoupPackageName, \"Soups:\" & kPackageName);\n\nDefConst('kExtraIconParamFrame, {\tsoupNames: [kSoupName],\n\t\t\t\t\t\t\t\t\ttext: kUserSoupName,\n\t\t\t\t\t\t\t\t\townerApp: kAppSymbol,\n\t\t\t\t\t\t\t\t\tapp: kAppSymbol,\n\t\t\t\t\t\t\t\t});\n\n/* kInstallFunc\n * ------------\n * Installs the option auxillary buttons in either the\n * NotePad or the current background application. Auto-opens\n * the application if the preference is checked.\n *\n */\n\nSetPartFrameSlot('kInstallFunc, func() begin\n\tlocal prefs := GetAppPrefs(kAppSymbol, kPrefsFrame);\n\tlocal ed := GetRoot().extrasDrawer;\n\tlocal theStore := GetStores()[0];\n\n\tif prefs then begin\n\t\tif prefs.backgroundButton then RegAuxButton(kAppSymbol, kMyAuxButton);\n\t\tif prefs.notepadButton then RegAuxButton(kAppSymbol, kMyNotepadAuxButton);\n\t\tif prefs.autoOpen then AddDeferredCall(func() GetRoot().(kAppSymbol):open(), nil);\n\tend;\n\ttry begin\n\t\tlocal newtWorks := GetRoot().newtWorks;\n\n\t\tif newtWorks then begin\n\t\t\tnewtWorks:RegNewtWorksTool('|WriteHere:Paper:ATOW|, kNewtWorksTool);\n\t\t\tnewtWorks:RegNewtWorksTool('|WriteHere:DrawPaper:ATOW|, kDrawNewtWorksTool);\n\t\tend;\n\n\t\tif Length(ed:GetExtraIcons('SoupEntry, kSoupPackageName, theStore)) = 0 then\n\t\t\tcall kAddExtraIconFunc with ('SoupEntry, kExtraIconParamFrame, kSoupPackageName, theStore);\n\tend\n\tonexception |evt.ex| do nil;\n\n\tAddDeferredAction(func() GetRoot().(kAppSymbol):Open(), []);\nend);\n\n\nInstallScript := func(partFrame)\nbegin\n\tAddDeferredCall(partFrame.kInstallFunc, nil);\nend;\n\n\n\t// RemoveScript: Unregisters all auxillary buttons\n\nRemoveScript := func(packageFrame) begin\n\tif (newtWorks := GetRoot().newtWorks) then begin\n\t\tnewtWorks:UnregNewtWorksTool('|WriteHere:Paper:ATOW|);\n\t\tnewtWorks:UnregNewtWorksTool('|WriteHere:DrawPaper:ATOW|);\n\tend;\n\n\tUnRegAuxButton(EnsureInternal(kAppSymbol));\nend;\n\n\n\t// DeletionScript\n\nSetPartFrameSlot('DeletionScript, func() begin\n\tlocal ed := GetRoot().extrasDrawer;\n\tlocal theStore := GetStores()[0];\n\n\tforeach icon in ed:GetExtraIcons('SoupEntry, kSoupPackageName, theStore) do\n\t\ted:RemoveExtraIcon(icon);\n\tend\n);",
+   "chars": 2111
+  },
+  {
+   "file": "writehere-30-source.zip/WriteHere 3.0 Code/Project Data",
+   "kind": "text",
+   "text": "constant kSharewareFee := 19.95;\nconstant kVersionStr := \"3.0\";\nconstant kAppTitle := \"WriteHere\" && kVersionStr;\n\n\nconstant kGraffitiAppSymbol := '|Graffiti:PALM|;\n\n\nconstant kRegistrationType := 1;\n\n\n\t// WriteHere Demo/Shareware Information\n\nconstant kAppDemoTitle := \"WriteHere\" && kVersionStr && \"DEMO\";\nconstant kAppTitleExpired := \"DEMO EXPIRED\";\nconstant kSharewarePriceStr := \"Price: $\" & kSharewareFee;\nconstant kNotify_Shareware2 := \t\"Foundation Systems\\nPO Box 20130\\n\" &\n\t\t\t\t\t\t\t\t\"Stanford, CA 94309-0130\\n\" &\n\t\t\t\t\t\t\t\t\"http://order.kagi.com/?X1\\n\\n\" & \"Please include your NewtonID when ordering.\";\nconstant kNumDays := 30;\n\n\n\t// Error Messages\n\nconstant kNoFormatMultipleSelections := \"Cannot auto-format multiple selections\";\nconstant kMaxRegisterHeightReached := \"The register cannot be raised any higher\";\nconstant kNoClipboardEditor := \"The WriteHere Clipboard application could not be found.\";\nconstant kNoFormatParasWithInk := \"Cannot auto-format paragraphs containing ink.\";\nconstant kStylesNoChange := \"The style cannot be changed here.\";\nconstant kMessage_NoKeyView := \"An insertion point is required. Please tap in the desired input area.\";\nconstant kMessage_ScreenTooSmall := \"The screen is too small for\" && kAppName & \".\";\nconstant kCorrectorNotInstalled := \t\"Corrector+ is a utility that improves HWR. Corrector+\" &&\n\t\t\t\t\t\t\t\t\t\"is currently not installed.\\n\\nPlease point your\" &&\n\t\t\t\t\t\t\t\t\t\"web browser to http://www.tow.com/ for\" &&\n\t\t\t\t\t\t\t\t\t\"information on Corrector+.\";\n\n\n\t// Application size constants and usage constants\n\nconstant kRecognitionWindowHeight := 75;\t// height of the recognition window\nconstant kBorderSize := 8;\nconstant kMinWidth := 224;\nconstant kMinHeight := 125;\nconstant kDefaultAppHeight := 97;\nconstant kDefaultOneLineRegisterHeight := 27;\nconstant kDefaultLineHeight := 21;\nconstant kExpandedStatusBarWidth := 270;\nconstant kMaxRegisterHeight := 6;\n\nconstant kClipboardEditorSymbol := '|WriteHere Clipboard:ATOW|;\nconstant kCorrectorSymbol := '|Corrector+:ATOW|;\nconstant kInkWordStr := \"INKWORD\";\nconstant kForwardGestureLimit := 50;\nconstant kBackwardGestureLimit := -30;\n\nDefConst('kGestureFrame,\n\t{\n\t\tpunctuationPopup: \"Punctuation popup\",\n\t\tnoSpaces: \"Toggle no spaces\",\n\t\tautoDecap: \"Toggle auto-decap\",\n\t\tselectAll: \"Select all\",\n\t\tselectParagraph: \"Select paragraph\",\n\t\tforwardDelete: \"Forward delete\",\n\t\tbackspace: \"Backspace\",\n\t\tcursorRight: \"Cursor right\",\n\t\tcursorLeft: \"Cursor left\",\n\t\tspace: \"Insert space\",\n\t\tcarriageReturn: \"Carriage Return\",\n\t\ttab: \"Tab\",\n\t}\n);\n\n\nDefConst('kFontSizeArray, [ 9, 10, 12, 14, 18, 24, 36, 48, 60, 72 ]);\n\n\n\t// WriteHere Preferences Frames\n\nDefConst('kPrefsFrame, {\tuseCorrector: true,\n\t\t\t\t\t\t\tautoCorrect: true,\n\t\t\t\t\t\t\tautoDecap: true,\n\t\t\t\t\t\t\tuseRegisters: nil,\n\t\t\t\t\t\t\tautoOpen: nil,\n\t\t\t\t\t\t\tregisterHeight: 2,\n\t\t\t\t\t\t\tbackgroundButton: true,\n\t\t\t\t\t\t\tnotepadButton: true,\n\t\t\t\t\t\t\tplaySoundOnSend: nil,\n\t\t\t\t\t\t\talarmSound: nil,\n\t\t\t\t\t\t\tappWidth: 300,\n\t\t\t\t\t\t\tsendRegisters: nil,\n\t\t\t\t\t\t\tstoreInternal: true,\n\t\t\t\t\t\t\tsendClipboardStyleInfo: nil,\n\t\t\t\t\t\t\tgestureDoubleTap: 'punctuationPopup,\n\t\t\t\t\t\t\tgestureForward: 'space,\n\t\t\t\t\t\t\tgestureBackward: 'backspace,\n\n\t\t\t\t\t\t\thost: \"\",\n\t\t\t\t\t\t\tpath: \"\",\n\t\t\t\t\t\t\tport: \"80\",\n\n\t\t\t\t\t\t});\n\n\n\t// WriteHere Clipboard Soup Information\n\nconstant kSoupName := \"WriteHere:ATOW\";\n\nDefConst('kBaseSoupDef, {\tname: kSoupName,\n\t\t\t\t\t\t\t\t\tuserName: kAppName,\n\t\t\t\t\t\t\t\t\townerApp: kAppSymbol,\n\t\t\t\t\t\t\t\t\townerAppName: kAppName,\n\t\t\t\t\t\t\t\t\tuserDescr: \"This soup is used by\" && kAppName,\n\n\t\t\t\t\t\t\t\t\tindexes: [\n\t\t\t\t\t\t\t\t \t\t\t\t{\tstructure: 'slot,\n\t\t\t\t\t\t\t\t \t\t\t\t\tpath: 'uniqueID,\n\t\t\t\t\t\t\t\t\t\t\t\t\ttype: 'int,\n\t\t\t\t\t\t\t\t \t\t\t\t},\n\t\t\t\t\t\t\t\t \t\t\t\t{\tstructure: 'slot,\n\t\t\t\t\t\t\t\t \t\t\t\t\tpath: 'text,\n\t\t\t\t\t\t\t\t\t\t\t\t\ttype: 'string,\n\t\t\t\t\t\t\t\t \t\t\t\t},\n\t\t\t\t\t\t\t\t \t\t\t],\n\t\t\t\t\t\t  });\n\nDefConst('kDefaultEntry, { text: nil, styles: nil });\n\nOpenResFile(HOME&\"Resources\");\n\tkButtonIcon := GetPictAsBits(\"buttonIcon\", nil);\n\n\tkbdReturnBitmap := GetPictAsBits(\"KeyboardReturn\", nil);\n\tkbdTabBitmap := GetPictAsBits(\"KeyboardTab\", nil);\n\tkbdLeftBitmap := GetPictAsBits(\"KeyboardLeftArrow\", nil);\n\tkbdRightBitmap := GetPictAsBits(\"KeyboardRightArrow\", nil);\n\n\tDefConst('kSpaceIcon, GetPictAsBits(\"spaceIcon\", nil));\n\tDefConst('kRegisterOpenIcon, GetPictAsBits(\"registerOpen\", nil));\n\tDefConst('kRegisterCloseIcon, GetPictAsBits(\"registerClosed\", nil));\n\tDefConst('kNoteIcon, GetPictAsBits(\"noteIcon\", nil));\n\tDefConst('kTimestampIcon, GetPictAsBits(\"timestampIcon\", nil));\n\tDefConst('kDatestampIcon, GetPictAsBits(\"datestampIcon\", nil));\n\tDefConst('kClippingIcon, GetPictAsBits(\"clippingIcon\", nil));\n\tDefConst('kRemoteConnectIcon, GetPictAsBits(\"remoteConnectIcon\", nil));\n\n\n\tDefConst('kEditClipboardIcon, GetPictAsBits(\"editClipboardIcon\", nil));\n\tDefConst('kToolIcon, GetPictAsBits(\"toolIcon\", nil));\n\tDefConst('kWritingFormatIcon, GetPictAsBits(\"writingFormatIcon\", nil));\n\tDefConst('kSelectParagraphIcon, GetPictAsBits(\"selectParagraphIcon\", nil));\n\tDefConst('kSelectAllIcon, GetPictAsBits(\"selectAllIcon\", nil));\n\n\n\tDefConst('kPrefsGeneral, GetPictAsBits(\"prefsGeneral\", nil));\n\tDefConst('kPrefsDisplay, GetPictAsBits(\"prefsDisplay\", nil));\n\tDefConst('kPrefsRecognition, GetPictAsBits(\"prefsRecognition\", nil));\n\n\tDefConst('kWireless0, GetPictAsBits(\"wireless0\", nil));\n\tDefConst('kWireless1, GetPictAsBits(\"wireless1\", nil));\n\tDefConst('kWireless2, GetPictAsBits(\"wireless2\", nil));\n\tDefConst('kWireless3, GetPictAsBits(\"wireless3\", nil));\nCloseResFile();\n\n\n\t// kMyAuxButton: Open WriteHere from an app's status bar.\n\nDefConst('kMyAuxButton, {_proto: protoPictureButton,\n\tdestApp: nil,\n\ticon: kButtonIcon,\n\tviewBounds: {left: 3, top: 0, right: 16, bottom: 0},\n\n\tbuttonClickScript: func() GetRoot().(kAppSymbol):open();\n});\n\n\t// kMyNotepadAuxButton: Open WriteHere from an app's status bar.\n\nDefConst('kMyNotepadAuxButton, {_proto: protoPictureButton,\n\tdestApp: 'paperroll,\n\ticon: kButtonIcon,\n\tviewBounds: {left: 3, top: 0, right: 16, bottom: 0},\n\n\tbuttonClickScript: func() GetRoot().(kAppSymbol):open();\n});\n\n\n\t// NewtWorksTool: Frame for registering as a NewtWorks tool.\n\nDefConst('kNewtWorksTool, {\titem: kAppName, dataTypeSymbol: 'paper,\n\t\t\t\t\t\t\tCmdFunc: func(viewDefView, newtAppBase) GetRoot().(kAppSymbol):Open();\n\t\t\t\t\t\t});\n\n\nDefConst('kDrawNewtWorksTool, {\titem: kAppName, dataTypeSymbol: 'drawpaper,\n\t\t\t\t\t\t\tCmdFunc: func(viewDefView, newtAppBase) GetRoot().(kAppSymbol):Open();\n\t\t\t\t\t\t});",
+   "chars": 6356
+  },
+  {
+   "file": "writehere-30-source.zip/WriteHere 3.0 Code/Serial Port Data",
+   "kind": "text",
+   "text": "// Copyright © 1994-1995 Apple Computer, Inc. All rights reserved\n\n// Serial Port Project Data\n\nconstant kAction_Connect := 'connect;\nconstant kAction_Listen := 'listen;\n\nconstant kState_Disconnected := 0;\t// ready-to-go (default state)\nconstant kState_Listen := 1;\t\t// preparation for (asynchronous) listen\nconstant kState_Listening := 2;\t\t// in-process of (asynchronous) listen\nconstant kState_Connect := 3;\t\t// preparation for (asynchronous) connect\nconstant kState_Connecting := 4;\t// in-process of (asynchronous) connect\nconstant kState_Connected := 5;\t\t// connected (requires disconnect)\nconstant kState_Disconnecting := 6;\t// in-process of (asynchronous) disconnect\n\nconstant kMessage_Disconnected := \"Ready to connect…\";\nconstant kMessage_Listening := \"Waiting for connection...\";\nconstant kMessage_Connecting := \"Connecting...\";\nconstant kMessage_Connected := \"Connected, awaiting disconnect...\";\nconstant kMessage_Disconnecting := \"Disconnecting, please wait...\";\nconstant kMessage_ConnectFailed := \"Connection not established; no response.\";\nconstant kMessage_BufferOverrun := \"The communications data buffer was overrun and has been reset.\";\nconstant kMessage_Timeout := \"The connection seems to have timed out.\";\nconstant kMessage_PortInUse := \"Another application seems to be using the communications port.\";\nconstant kMessage_PortDoesNotExist := \"The requested communications port does not exist.\";\nconstant kMessage_OutputTooFast := \"Synchronous outputs are occuring too quickly; some data was not output.\";\n\nconstant kDisconnectMessage := \"Disconnect WriteHere\";\nconstant kConnectEstablishedMessage := \"WriteHere is now sending data through the serial port. Tap the notify icon and choose '\" & kDisconnectMessage & \"' to end the remote session.\";\nconstant kRemoteConnectString := \"Connect to Remote Computer\";\nconstant kSendRemoteCommandString := \"Send Remote Command\";\nconstant kAlreadyConnected := \"Remote connection already open. Tap the notify icon and choose '\" & kDisconnectMessage & \"' to end the remote session.\";\n\n\nconstant kStartCommandChar := Chr(1);\nconstant kStartTextChar := Chr(2);\nconstant kEndTextChar := Chr(3);\nconstant kTextEncodingChar := Chr(5);",
+   "chars": 2184
+  },
+  {
    "file": "corect26.pdf",
    "kind": "pdf",
    "text": "",
@@ -42,11 +60,24 @@
    "preview": "U’ G\n\nWH\n .\n\n\nF S\n© 1996-1998 Foundation Systems. All Rights Reserved.\nPO Box 2330\nStanford, CA 94309-2330\nhttp://www.tow.com/\nEvery effort has been made to ensure that the information presented in this manual is accurate. Foundation Systems\nis not responsible for printing or clerical errors.\nApple, Newton, MessagePad, eMate, the Light bulb logo, and Macintosh are registered trademarks of Apple\nComputer, Inc., registered in the U.S. and other countries.\nMicrosoft is a trademark, and Windows is a registered trademark of Microsoft Corp.\nMention of third-par"
   },
   {
+   "file": "writehere-30-source.zip/WriteHere 3.0 Code/Internet.f",
+   "kind": "source",
+   "text": "constant kUnitSymbol := '|XML-RPC:ATOW|;\n\nconstant kRemoteDisconnectString := \"Disconnect\";\nconstant kRemoteConnectString := \"Connect to Remote Computer\";\nconstant kSendRemoteCommandString := \"Send Remote Command\";\n\n\nconstant kMethodPost\t\t:= \"POST\";\nconstant kMethodGet\t\t\t:= \"GET\";\nconstant kCRLF\t\t\t\t:= unicodeCR & unicodeLF;\n\nconstant kHTTPVer\t\t\t:= \"HTTP/1.0\";\nconstant kUserAgent\t\t\t:= \"User-Agent: XML-RPC for Newton/1.0\";\nconstant kHost\t\t\t\t:= \"Host:\";\nconstant kXMLContentType\t:= \"Content-Type: text/xml\";\nconstant kFormBoundary\t\t:= \"AaB03x\";\nconstant kFormContentType\t:= \"Content-type: multipart/form-data, boundary=\" & kFormBoundary;\nconstant kContentLength\t\t:= \"Content-length:\";\n\nconstant kPacketSize\t\t:= 50;\n\n\nconstant kStateReady\t\t:= nil;\nconstant kStateConnected\t:= 'connected;\nconstant kStateBusy\t\t\t:= 'busy;",
+   "chars": 819
+  },
+  {
    "file": "newtonid/newtonid.txt",
    "kind": "text",
    "text": "=========================================================================\nNewtonID 2.0 for NOS 2.x\n\nFoundation Systems and Adam Tow\nLast Update: January 1, 1998\n\nCopyright (c) 1997-1998 Foundation Systems. All Rights Reserved\n=========================================================================\n\n\nWhat is NewtonID?\n=========================================================================\nNewtonID is a free application for the Newton user and developer\ncommunity that simplifies and standardizes software registration.\nIt has the following features:\n\n\t1) Universal Owner Name\n\t2) Displays the Newton's Hardware Serial Number\n\t3) Repository for software registration codes\n\nThird-party applications that key their registration codes based\non an owner card sometimes run into problems on Newtons with\nmultiple owner cards.\n\nNewtonID eliminates this problem by creating a Universal Owner\nName for handling software registration. In addition, NewtonID\ndisplays a Newton's hardware serial number. Applications that are\nNewtonID-Aware can base their software registration schemes in\nthree ways:\n\n\t1) NewtonID Owner Name\n\t2) Hardware Serial Number\n\t3) Both (1) and (2)\n\nFor more information on NewtonID, please refer to the\nNewtonID User's Guide.\n\n\nWhat's new in NewtonID 2.0?\n=========================================================================\nThe following are features added to NewtonID since version 1.8:\n\n\to Redesigned User Interface (UI)\n\to NewtonID Documentation available in Adobe Acrobat PDF format.\n\to Revised NewtonID API Documentation.\n\n\nWhat's in this package?\n=========================================================================\nIncluded in this package are the following files:\n\no newtonid.txt: Readme file for NewtonID.\no NewtonID 2.0.pkg: The NewtonID 2.0 package.\no NewtonID 2.0 Manual.pdf: The NewtonID Manual in PDF format.\n\nNOTE: To view the NewtonID documentation, you will need to install Adobe\nAcrobat for your PC. Please visit the Adobe website for more information\non Acrobat: http://www.adobe.com/acrobat\n\n\nInstallation and Usage\n=========================================================================\nPlease refer to the NewtonID User's Guide included in this archive\nfor instructions on installing and using NewtonID.\n\n\nDeveloper API\n=========================================================================\nThe Public API for NewtonID is available in the NewtonID User's Guide.\nThere is also a NewtonID Developer's Kit available from Foundation\nSystems. Please visit their website at: http://www.tow.com/ for more\ninformation on making your applications NewtonID-Aware.\n\n\nPricing and availability\n=========================================================================\nNewtonID is free for use by the Newton community, developers and users.\n\nYou can always get the latest version of NewtonID from the\nFoundation Systems website:\n\n\thttp://www.tow.com/downloads/downloads.html\n\n\nContacting Foundation Systems\n=========================================================================\nFoundation Systems is committed to creating synergy within the\nNewton community. Its products are dedicated to those who become\nsuccessful by helping other people become successful.\n\nIf you have any questions and comments regarding NewtonID, or any\nother product by Foundation Systems, please contact us at:\n\n\tInternet:\tsupport@tow.com\n\n\tWWW:\t\thttp://www.tow.com/\n\n\tMail:\t\tFoundation Systems\n\t\t\t\tPO Box 2330\n\t\t\t\tStanford, CA 94309-2330\n\t\t\t\tUSA",
    "shared": true,
    "chars": 3468
+  },
+  {
+   "file": "writehere-30-source.zip/WriteHere 3.0 Code/NIE Public API",
+   "kind": "text",
+   "text": "//\tNIE 2.0 public platform file API definitions\n//\tCopyright 1997 Apple Computer, Inc.\n//\tAll rights reserved.\n//\tby Jim Schram\n\nif not knownGlobalFunctions.InetGrabLinkVerbose\nor not globalFnHelpStrings.InetGrabLinkVerbose then\n\tbegin\n\t\tknownGlobalFunctions.DNSCancelRequests := 2;\n\t\tknownGlobalFunctions.DNSGetAddressFromName := 3;\n\t\tknownGlobalFunctions.DNSGetMailAddressFromName := 3;\n\t\tknownGlobalFunctions.DNSGetMailServerNameFromDomainName := 3;\n\t\tknownGlobalFunctions.DNSGetNameFromAddress := 3;\n\t\tknownGlobalFunctions.InetAddNewLinkEntry := 1;\n\t\tknownGlobalFunctions.InetAddNewLinkEntryInternal := 1;\n\t\tknownGlobalFunctions.InetCancelCurrentRequest := 1;\n\t\tknownGlobalFunctions.InetCancelLink := 3;\n\t\tknownGlobalFunctions.InetDisconnectLink := 3;\n\t\tknownGlobalFunctions.InetDisplayStatus := 3;\n\t\tknownGlobalFunctions.InetGetAllLinksStatus := 0;\n\t\tknownGlobalFunctions.InetGetDefaultLinkID := 0;\n\t\tknownGlobalFunctions.InetGetLinkEntry := 1;\n\t\tknownGlobalFunctions.InetGetLinkStatus := 1;\n\t\tknownGlobalFunctions.InetGrabLink := 3;\n\t\tknownGlobalFunctions.InetOpenConnectionSlip := 3;\n\t\tknownGlobalFunctions.InetReleaseLink := 3;\n\t\tknownGlobalFunctions.InetSetDefaultLinkID := 1;\n\t\tknownGlobalFunctions.InetGetExceptionError := 1;\n\t\tknownGlobalFunctions.InetGetErrorString := 1;\n\t\tknownGlobalFunctions.InetBuildStatusFrame := 6;\n\t\tknownGlobalFunctions.InetObjectToString := 1;\n\t\tknownGlobalFunctions.RegInetLinkStatusChange := 3;\n\t\tknownGlobalFunctions.UnRegInetLinkStatusChange := 1;\n\t\tknownGlobalFunctions.InetIPAddressToString := 1;\n\t\tknownGlobalFunctions.InetIPStringToAddress := 1;\n\t\tknownGlobalFunctions.InetIsSameIPAddress := 2;\n\t\tknownGlobalFunctions.InetIsSameIPAddressStr := 2;\n\t\tknownGlobalFunctions.InetIsValidIPAddress := 1;\n\t\tknownGlobalFunctions.InetIsValidIPAddressStr := 1;\n\t\tknownGlobalFunctions.InetIsZeroIPAddress := 1;\n\t\tknownGlobalFunctions.InetGetIPAddress := 1;\n\t\tknownGlobalFunctions.InetGrabLinkVerbose := 3;\n\t\tknownGlobalFunctions.InetReleaseLinkVerbose := 3;\n\n\t\tglobalFnHelpStrings.DNSCancelRequests := ['globalFn, \"(clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.DNSGetAddressFromName := ['globalFn, \"(name, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.DNSGetMailAddressFromName := ['globalFn, \"(name, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.DNSGetMailServerNameFromDomainName := ['globalFn, \"(name, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.DNSGetNameFromAddress := ['globalFn, \"(address, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetAddNewLinkEntry := ['globalFn, \"(newLinkInfo) linkID or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetAddNewLinkEntryInternal := ['globalFn, \"(newLinkInfo) linkID or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetCancelCurrentRequest := ['globalFn, \"(linkID)\", 'Run];\n\t\tglobalFnHelpStrings.InetCancelLink := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetDisconnectLink := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetDisplayStatus := ['globalFn, \"(linkID, statusView, statusFrame) statusView\", 'Run];\n\t\tglobalFnHelpStrings.InetGetAllLinksStatus := ['globalFn, \"() linksStatusFrame\", 'Run];\n\t\tglobalFnHelpStrings.InetGetDefaultLinkID := ['globalFn, \"() linkID\", 'Run];\n\t\tglobalFnHelpStrings.InetGetLinkEntry := ['globalFn, \"(linkID) linkEntry\", 'Run];\n\t\tglobalFnHelpStrings.InetGetLinkStatus := ['globalFn, \"(linkID) statusSymbol\", 'Run];\n\t\tglobalFnHelpStrings.InetGrabLink := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetOpenConnectionSlip := ['globalFn, \"(linkID, clientFrame, clientSymbol) view or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetReleaseLink := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetSetDefaultLinkID := ['globalFn, \"(linkID) linkID or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetGetExceptionError := ['globalFn, \"(exception) number\", 'Run];\n\t\tglobalFnHelpStrings.InetGetErrorString := ['globalFn, \"(error) string\", 'Run];\n\t\tglobalFnHelpStrings.InetBuildStatusFrame := ['globalFn, \"(linkID, infoStatus, infoError, infoText1, infoText2, infoText3) statusFrame\", 'Run];\n\t\tglobalFnHelpStrings.InetObjectToString := ['globalFn, \"(obj) string\", 'Run];\n\t\tglobalFnHelpStrings.RegInetLinkStatusChange := ['globalFn, \"(uniqueSymbol, clientFrame, clientSymbol) uniqueSymbol\", 'Run];\n\t\tglobalFnHelpStrings.UnRegInetLinkStatusChange := ['globalFn, \"(uniqueSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetIPAddressToString := ['globalFn, \"(address) string\", 'Run];\n\t\tglobalFnHelpStrings.InetIPStringToAddress := ['globalFn, \"(addressStr) address\", 'Run];\n\t\tglobalFnHelpStrings.InetIsSameIPAddress := ['globalFn, \"(address1, address2) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetIsSameIPAddressStr := ['globalFn, \"(addressStr1, addressStr2) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetIsValidIPAddress := ['globalFn, \"(address) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetIsValidIPAddressStr := ['globalFn, \"(addressStr) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetIsZeroIPAddress := ['globalFn, \"(address) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetGetIPAddress := ['globalFn, \"(whichAddress) address\", 'Run];\n\t\tglobalFnHelpStrings.InetGrabLinkVerbose := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetReleaseLinkVerbose := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\tend;",
+   "shared": true,
+   "chars": 5417
   },
   {
    "file": "newtonid/nid20.pdf",
@@ -187,6 +218,211 @@
    "size": 27268,
    "role": "package",
    "download": "unna/utilites/hwr_enhancements/WriteHere/newtonid/nid20.pkg"
+  },
+  {
+   "file": "writehere-30-source.zip",
+   "size": 145867,
+   "role": "archive",
+   "download": "added/utilites/hwr_enhancements/WriteHere/writehere-30-source.zip",
+   "added": true
+  },
+  {
+   "file": "writehere-30-source.zip/WriteHere 3.0 Code/PT_ScrollN",
+   "size": 2136,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "writehere-30-source.zip/WriteHere 3.0 Code/WriteHere 2.0b10 release notes",
+   "size": 977,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "writehere-30-source.zip/WriteHere 3.0 Code/main.t",
+   "size": 97223,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "writehere-30-source.zip/WriteHere 3.0 Code/protoHTTPEndpoint",
+   "size": 12008,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "writehere-30-source.zip/WriteHere 3.0 Code/Install & Remove Scripts",
+   "size": 2129,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "writehere-30-source.zip/WriteHere 3.0 Code/PT_MessageSlip",
+   "size": 789,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "writehere-30-source.zip/WriteHere 3.0 Code/.DS_Store",
+   "size": 6148,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "writehere-30-source.zip/WriteHere 3.0 Code/Internet.f",
+   "size": 820,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "writehere-30-source.zip/WriteHere 3.0 Code/status.t",
+   "size": 6396,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "writehere-30-source.zip/WriteHere 3.0 Code/aboutView.t",
+   "size": 2397,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "writehere-30-source.zip/WriteHere 3.0 Code/Resources",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "writehere-30-source.zip/WriteHere 3.0 Code/PT_keyButton",
+   "size": 1403,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "writehere-30-source.zip/WriteHere 3.0 Code/PrefsCommunications.t",
+   "size": 5136,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "writehere-30-source.zip/WriteHere 3.0 Code/NIE Public API",
+   "size": 5420,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "writehere-30-source.zip/WriteHere 3.0 Code/SendCommandView.t",
+   "size": 6728,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "writehere-30-source.zip/WriteHere 3.0 Code/PT_stylePickerButtons",
+   "size": 24215,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "writehere-30-source.zip/WriteHere 3.0 Code/Project Data",
+   "size": 6404,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "writehere-30-source.zip/WriteHere 3.0 Code/Serial Port Data",
+   "size": 2185,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "writehere-30-source.zip/WriteHere 3.0 Code/styleView.t",
+   "size": 1161,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "writehere-30-source.zip/WriteHere 3.0 Code/toolbar.t",
+   "size": 17665,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "writehere-30-source.zip/WriteHere 3.0 Code/PT_RemoteKeyboard",
+   "size": 4662,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "writehere-30-source.zip/WriteHere 3.0 Code/minimizeView.t",
+   "size": 4355,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "writehere-30-source.zip/WriteHere 3.0 Code/register.t",
+   "size": 8742,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "writehere-30-source.zip/WriteHere 3.0 Code/WriteHere",
+   "size": 16014,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "writehere-30-source.zip/WriteHere 3.0 Code/WriteHere.pkg",
+   "size": 89996,
+   "role": "package",
+   "download": "unpacked/53d70989cbb2/WriteHere.pkg",
+   "added": true
+  },
+  {
+   "file": "writehere-30-source.zip/WriteHere 3.0 Code/PT_recognitionWindow",
+   "size": 8229,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "writehere-30-source.zip/WriteHere 3.0 Code/prefsView.t",
+   "size": 18805,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "writehere-30-source.zip/WriteHere 3.0 Code/Preferences/PrefsDisplay.t",
+   "size": 6254,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "writehere-30-source.zip/WriteHere 3.0 Code/Preferences/Preferences.t",
+   "size": 1467,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "writehere-30-source.zip/WriteHere 3.0 Code/Preferences/PrefsRecognition.t",
+   "size": 9446,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "writehere-30-source.zip/WriteHere 3.0 Code/Preferences/PT_PrefsRollItem",
+   "size": 1256,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "writehere-30-source.zip/WriteHere 3.0 Code/Preferences/PrefsGeneral.t",
+   "size": 3029,
+   "role": "other",
+   "added": true
   }
  ],
  "notPackages": []

@@ -1,6 +1,43 @@
 {
  "id": "internet-nblog1-2",
- "docs": [],
+ "docs": [
+  {
+   "file": "nblog-10a10-source.hqx/nblog-10a10-source/Blogger.api",
+   "kind": "text",
+   "text": "constant kMethodNewPost :=\t\t\"blogger.newPost\";\nconstant kMethodGetUserBlogs :=\t\"blogger.getUsersBlogs\";\nconstant kMethodEditPost :=\t\t\"blogger.editPost\";\nconstant kMethodGetUserInfo :=\t\"blogger.getUserInfo\";\nconstant kMethodGetTemplate := \t\"blogger.getTemplate\";\nconstant kMethodSetTemplate :=\t\"blogger.setTemplate\";\n\nDefConst('kBloggerAPI,\n\t{\n\t\tviewClass:\tclView,\n\t\tnewPost:\tfunc(publish) begin\n\t\t\t\t\t\tif base.target then begin\n\t\t\t\t\t\t\tlocal prefs := base:PreferencesLoad();\n\t\t\t\t\t\t\tlocal dataDef := GetDataDefs('paperroll);\n\t\t\t\t\t\t\tlocal text := Clone(dataDef:TextScript(nil, base.target));\n\t\t\t\t\t\t\tlocal title := base.target.title;\n\t\t\t\t\t\t\tlocal params, message;\n\n\t\t\t\t\t\t\tif title then begin\n\t\t\t\t\t\t\t\ttitle := prefs.titleStart & title & prefs.titleClose;\n\t\t\t\t\t\t\t\ttext := title & \"\\n\" & text;\n\t\t\t\t\t\t\tend;\n\n\t\t\t\t\t\t\tparams :=\t[\n\t\t\t\t\t\t\t\t\t\t\tprefs.appkey,\n\t\t\t\t\t\t\t\t\t\t\tprefs.blogid,\n\t\t\t\t\t\t\t\t\t\t\tprefs.username,\n\t\t\t\t\t\t\t\t\t\t\tprefs.password,\n\t\t\t\t\t\t\t\t\t\t\ttext,\n\t\t\t\t\t\t\t\t\t\t\tpublish,\n\t\t\t\t\t\t\t\t\t\t];\n\n\t\t\t\t\t\t\tmessage := base.XMLRPC:CreateMessage(kMethodNewPost, params);\n\n\t\t\t\t\t\t\tbase.XMLRPC.callbackView := base;\n\t\t\t\t\t\t\tbase.XMLRPC.methodType := 'newPost;\n\t\t\t\t\t\t\tbase.XMLRPC:SendRequest(prefs.host, prefs.path, prefs.port, message);\n\t\t\t\t\t\tend;\n\t\t\t\t\tend,\n\n\t\teditPost:\tfunc(publish) begin\n\t\t\t\t\t\tlocal prefs := base:PreferencesLoad();\n\t\t\t\t\t\tlocal dataDef := GetDataDefs('paperroll);\n\t\t\t\t\t\tlocal text := Clone(dataDef:TextScript(nil, base.target));\n\t\t\t\t\t\tlocal title := base.target.title;\n\t\t\t\t\t\tlocal params, message;\n\n\t\t\t\t\t\tif title then begin\n\t\t\t\t\t\t\ttitle := prefs.titleStart & title & prefs.titleClose;\n\t\t\t\t\t\t\ttext := title & \"\\n\" & text;\n\t\t\t\t\t\tend;\n\n\t\t\t\t\t\tparams :=\t[\n\t\t\t\t\t\t\t\t\t\tprefs.appKey,\n\t\t\t\t\t\t\t\t\t\tbase.target.(kAppSymbol).postId,\n\t\t\t\t\t\t\t\t\t\tprefs.username,\n\t\t\t\t\t\t\t\t\t\tprefs.password,\n\t\t\t\t\t\t\t\t\t\ttext,\n\t\t\t\t\t\t\t\t\t\tpublish,\n\t\t\t\t\t\t\t\t\t];\n\n\t\t\t\t\t\tmessage := XMLRPC:CreateMessage(kMethodNewPost, params);\n\n\t\t\t\t\t\tbase.XMLRPC.callbackView := base;\n\t\t\t\t\t\tbase.XMLRPC.methodType :=  'editPost; //{ api: 'blogger, method: 'editPost, };\n\t\t\t\t\t\tbase.XMLRPC:SendRequest(prefs.host, prefs.path, prefs.port, message);\n\t\t\t\t\tend,\n\n\t\tgetUserBlogs:\tfunc() begin\n\t\t\t\t\t\t\tlocal prefs := base:PreferencesLoad();\n\t\t\t\t\t\t\tlocal params :=\t[\n\t\t\t\t\t\t\t\t\t\t\t\tprefs.appKey,\n\t\t\t\t\t\t\t\t\t\t\t\tprefs.username,\n\t\t\t\t\t\t\t\t\t\t\t\tprefs.password;\n\t\t\t\t\t\t\t\t\t\t\t];\n\n\t\t\t\t\t\t\tlocal message := XMLRPC:CreateMessage(kMethodGetUserBlogs, params);\n\n\t\t\t\t\t\t\tbase.XMLRPC.callbackView := base;\n\t\t\t\t\t\t\tbase.XMLRPC.methodType := 'getUserBlogs;  //{ api: 'blogger, method: 'getUserBlogs, };\n\t\t\t\t\t\t\tbase.XMLRPC:SendRequest(prefs.host, prefs.path, prefs.port, message);\n\t\t\t\t\t\tend,\n\n\t\tgetUserInfo:\tfunc() begin\n\t\t\t\t\t\t\tlocal prefs := base:PreferencesLoad();\n\t\t\t\t\t\t\tlocal params :=\t[\n\t\t\t\t\t\t\t\t\t\t\t\tprefs.appKey,\n\t\t\t\t\t\t\t\t\t\t\t\tprefs.username,\n\t\t\t\t\t\t\t\t\t\t\t\tprefs.password;\n\t\t\t\t\t\t\t\t\t\t\t];\n\n\t\t\t\t\t\t\tlocal message := XMLRPC:CreateMessage(kMethodGetUserInfo, params);\n\n\t\t\t\t\t\t\tbase.XMLRPC.callbackView := base;\n\t\t\t\t\t\t\tbase.XMLRPC.methodType := { api: 'blogger, method: 'getUserInfo, };\n\t\t\t\t\t\t\tbase.XMLRPC:SendRequest(prefs.host, prefs.path, prefs.port, message);\n\t\t\t\t\t\tend,\n\t}\n);",
+   "chars": 3059
+  },
+  {
+   "file": "nblog-10a10-source.hqx/nblog-10a10-source/Install and Remove Scripts",
+   "kind": "text",
+   "text": "InstallScript := func(partFrame) begin\n\tlocal app := GetRoot().(kAppSymbol);\n\n\t//AddDeferredAction(func() GetRoot().(kAppSymbol):InstallRouteScript(), nil);\n\n\tRegAuxButton(kAppSymbol, kMyNotepadAuxButton);\nend;\n\nRemoveScript := func(packageFrame) begin\n\tUnRegAuxButton(kAppSymbol);\n/*\n\tlocal notes := GetRoot().paperroll;\n\tlocal i;\n\n\tif notes and notes.routeScripts then begin\n\t\tfor i := 0 to Length(notes.routeScripts) by 1 do begin\n\t\t\tif notes.routeScripts[i].(kAppSymbol) exists then begin\n\t\t\t\tArrayRemoveCount(notes.routeScripts, i, 1);\n\t\t\t\tbreak;\n\t\t\tend;\n\t\tend;\n\tend;\n*/\nend;",
+   "chars": 580
+  },
+  {
+   "file": "nblog-10a10-source.hqx/nblog-10a10-source/Project Data",
+   "kind": "text",
+   "text": "constant kVersionStr := \"1.0a10\";\nconstant kAppTitle := kAppName && kVersionStr;\n\nconstant kUnitSymbol := '|XML-RPC:ATOW|;\n\nOpenResFile(HOME&\"Resources\");\n\tDefConst('kRouteIcon, GetPictAsBits(\"routeIcon\", nil));\n\n\tDefConst('kNewPostIcon, GetPictAsBits(\"newPost\", nil));\n\tDefConst('kNewPostGrayIcon, GetPictAsBits(\"newPostGray\", nil));\n\n\tDefConst('kEditPostIcon, GetPictAsBits(\"editPost\", nil));\n\tDefConst('kEditPostGrayIcon, GetPictAsBits(\"editPostGray\", nil));\n\n\tDefConst('kDeletePostIcon, GetPictAsBits(\"deletePost\", nil));\n\tDefConst('kDeletePostGrayIcon, GetPictAsBits(\"deletePostGray\", nil));\n\n\tDefConst('kGetUsersBlogsIcon, GetPictAsBits(\"getUsersBlogs\", nil));\n\tDefConst('kGetUsersBlogsGrayIcon, GetPictAsBits(\"getUsersBlogsGray\", nil));\n\n\tDefConst('kPublishIcon, GetPictAsBits(\"publish\", nil));\n\tDefConst('kPublishGrayIcon, GetPictAsBits(\"publishGray\", nil));\n\n\tDefConst('kUserInfoIcon, GetPictAsBits(\"userInfo\", nil));\n\nCloseResFile();\n\nDefConst('kRouteScriptFrame,\n\t{\n\t\ttitle:\t\t\tkAppName,\n\t\trouteScript:\tfunc(target, targetView) begin\n\t\t\t\t\t\t\tlocal app := GetRoot().(kAppSymbol);\n\n\t\t\t\t\t\t\tif Visible(app) then app:Close();\n\n\t\t\t\t\t\t\tapp.target := target;\n\t\t\t\t\t\t\tapp:Open();\n\t\t\t\t\t\tend,\n\t\ticon: kRouteIcon,\n\t\t|nBlog:ATOW|: kAppSymbol,\n\t});\n\nDeclareUnit (kUnitSymbol, 1, 0,\n\t{\n\t\tprotoXMLRPC: 0,\n\t}\n);\n\nDefConst('kDefaultPrefs,\n\t{\n\t\thost:\t\t\t\"plant.blogger.com\",\n\t\tpath:\t\t\t\"/api/RPC2\",\n\t\tport:\t\t\t\"80\",\n\t\tapi:\t\t\t'Blogger,\n\t\tusername:\t\t\"\",\n\t\tpassword:\t\t\"\",\n\t\ttitleStart:\t\t\"<b>\",\n\t\ttitleClose:\t\t\"</b><br />\",\n\t\tblogs:\t\t\t[],\n\t\tappkey:\t\t\t\"92D137CA149DFA18AA854D0D164D02951244D3\",\n\t\talwaysPublish:\ttrue,\n\t});\n\n\nDefConst('kBlogAPIArray,\n\t[\n\t\t{ item: \"Blogger\", value: 'Blogger },\n\t\t{ item: \"B2\", value: 'Blogger2 },\n\t]);\n\n\nDefConst('kPreferencesTagFrame,\n\t{\n\t\tsymbol:\t\t\t\tkAppSymbol,\n\t\ttext:\t\t\t\tLocObj(\"\", '[pathExpr: preferences, title ]),\n\t\tattributes:\t\t\t[\n\t\t\t\t\t\t\t\t{ text: LocObj(\"\", '[pathExpr: preferences, host ]), class: kAttributeTextClass, },\t\t\t\t\t\t\t\t\t\t// 0\n\t\t\t\t\t\t\t\tnil,\n\t\t\t\t\t\t\t\t{ text: LocObj(\"\", '[pathExpr: preferences, path ]), class: kAttributeTextClass, },\t\t\t\t\t\t\t\t\t\t// 2\n\t\t\t\t\t\t\t\tnil,\n\t\t\t\t\t\t\t\t{ text: LocObj(\"\", '[pathExpr: preferences, port ]), class: kAttributeTextClass, popup: [\"80\", \"8080\", \"8888\",], },\t\t// 4\n\t\t\t\t\t\t\t\tnil,\n\t\t\t\t\t\t\t\t{ text: LocObj(\"\", '[pathExpr: preferences, api ]), class: kAttributePopupClass, popup: nil, },\t\t\t\t\t\t\t// 6\n\t\t\t\t\t\t\t\tnil,\n\t\t\t\t\t\t\t\t{ text: LocObj(\"\", '[pathExpr: preferences, username ]), class: kAttributeTextClass, },\t\t\t\t\t\t\t\t\t// 8\n\t\t\t\t\t\t\t\tnil,\n\t\t\t\t\t\t\t\t{ text: LocObj(\"\", '[pathExpr: preferences, password ]), class: kAttributePasswordClass, },\t\t\t\t\t\t\t\t// 10\n\t\t\t\t\t\t\t\tnil,\n\t\t\t\t\t\t\t\t{ text: LocObj(\"\", '[pathExpr: preferences, titleStart ]), class: kAttributeTextClass, },\t\t\t\t\t\t\t\t// 12\n\t\t\t\t\t\t\t\tnil,\n\t\t\t\t\t\t\t\t{ text: LocObj(\"\", '[pathExpr: preferences, titleClose ]), class: kAttributeTextClass, },\t\t\t\t\t\t\t\t// 14\n\t\t\t\t\t\t\t\tnil,\n\t\t\t\t\t\t\t\t{ text: LocObj(\"\", '[pathExpr: preferences, alwaysPublish ]), class: kAttributeCheckboxClass, },\t\t\t\t\t\t// 16\n\t\t\t\t\t\t\t],\n\n\t\tbtnApply:\t\t\tnil,\n\t\tbtnClear:\t\t\tnil,\n\t\tbtnApplyAndClose:\tLocObj(\"\", '[pathExpr: preferences, save ]),\n\t});\n\n\nOpenResFile(HOME&\"Resources\");\n\tkButtonIcon := GetPictAsBits(\"buttonIcon\", nil);\n\nCloseResFile();\n\n\n\t// kMyNotepadAuxButton: Open WriteHere from an app's status bar.\n\nDefConst('kMyNotepadAuxButton, {_proto: protoPictureButton,\n\tdestApp: 'paperroll,\n\ticon: kButtonIcon,\n\tviewBounds: {left: 3, top: 0, right: 16, bottom: 0},\n\n\tbuttonClickScript: func() begin\n\t\tlocal app := GetRoot().(kAppSymbol);\n\n\t\tapp:toggle();\n\tend\n});",
+   "chars": 3514
+  },
+  {
+   "file": "nblog-10a10-source.hqx/nblog-10a10-source/Localization/Localization",
+   "kind": "text",
+   "text": "DefConst('SetClassReturningFunc,func(object,classSymbol)\nbegin\n\tSetClass(object,classSymbol);\n\tobject;\nend);\n\ncLocFrame :=\n{\n\tCalifornia: cLocCalifornia,\n//\tGerman: cLocGerman,\n};\n\nSetLocalizationFrame(cLocFrame);",
+   "chars": 213
+  },
+  {
+   "file": "nblog-10a10-source.hqx/nblog-10a10-source/nHTML Public API.f",
+   "kind": "source",
+   "text": "// Public API\n\nconstant kHTMLAppSymbol := '|HTML:ATOW|;\n\n\t// Attribute Classes\n\nconstant kAttributeClass :=\t\t\t\t'attribute;\nconstant kAttributeTextClass :=\t\t\t'|attribute.text|;\nconstant kAttributePasswordClass :=\t\t'|attribute.text.password|;\nconstant kAttributeNumberClass :=\t\t'|attribute.text.number|;\nconstant kAttributeCSSClass :=\t\t\t'|attribute.text.css|;\t\t// CSS Text Field with helper picker\n\nconstant kAttributeColorClass :=\t\t'|attribute.color|;\t\t\t// Color picker\nconstant kAttributeColorCSSClass :=\t\t'|attribute.color.css|;\t\t// CSS formated color picker\n\nconstant kAttributeCheckboxClass :=\t\t'|attribute.checkbox|;\nconstant kAttributeRadioClass :=\t\t'|attribute.radio|;\nconstant kAttributePopupClass :=\t\t'|attribute.popup|;\nconstant kAttributePopupMultiClass :=\t'|attribute.popup.multi|;\t// Multi-select popup list\n\n\t// Tag Classes\n\nconstant kTagClass :=\t\t\t\t\t'tag;\nconstant kTagBlockClass :=\t\t\t\t'|tag.block|;\nconstant kTagInlineClass :=\t\t\t\t'|tag.inline|;\nconstant kTagSingularClass :=\t\t\t'|tag.singular|;\nconstant kTagTextClass := \t\t\t\t'|tag.text|;\nconstant kTagEntityClass :=\t\t\t\t'|tag.entity|;\nconstant kTagListItemClass :=\t\t\t'|tag.list|;\nconstant kTagCSSClass :=\t\t\t\t'|tag.css|;\n\n\t// Function Classes\n\nconstant kFunctionClass := \t\t\t\t'function;\nconstant kFunctionButtonClass :=\t\t'|function.button|;\nconstant kFunctionInsertClass :=\t\t'|function.insert|;\n\n\n\t// Popup Constants\n\nconstant kPopupTypeBeginsWith :=\t\t'|Popup.BeginsWith|;\nconstant kPopupTypeEndsWith :=\t\t\t'|Popup.EndsWith|;\nconstant kPopupTypeAll :=\t\t\t\t'|Popup.All|;\nconstant kPopupTypeEndsWithNumberAll := '|Popup.EndsWithNumberAll|;\n\n\n\t// Button Constants\n\nconstant kButtonClass := '|button|;\nconstant kButtonTextClass := '|button.text|;\nconstant kButtonFunctionClass := '|button.text.function|;\nconstant kButtonPopupClass := '|button.popup|;",
+   "chars": 1806
+  },
+  {
+   "file": "nblog-10a10-source.hqx/nblog-10a10-source/Localization/Localization_California.f",
+   "kind": "source",
+   "text": "DefConst('cLocCalifornia,\n\t{\n\n\n\t\tpickBlog:\t\t\"\",\n\t\tpickNoBlogs:\t\"None\",\n\t\tpickChooseBlog:\t\"- Select -\",\n\n\n\t\tstatus:\t\t{\n\t\t\t\t\t\tpostID:\t\t\t\"Post #\",\n\t\t\t\t\t\tready:\t\t\t\"Ready\",\n\t\t\t\t\t\teditPost:\t\t\"updated\",\n\t\t\t\t\t\tnewPost:\t\t\"posted\",\n\t\t\t\t\t\tdeletePost:\t\t\"deleted\",\n\t\t\t\t\t\tpublish:\t\t\"Publish successful\",\n\t\t\t\t\t\tgetUsersBlogs:\t\"Blog list retrieved\",\n\n\t\t\t\t\t\tconnecting:\t\t\"Connecting\",\n\t\t\t\t\t\tdisconnecting:\t\"Disconnecting\",\n\t\t\t\t\t\treceiveData:\t\"Receiving data\",\n\t\t\t\t\t\toutputComplete:\t\"Waiting for response\",\n\t\t\t\t\t\tsendData:\t\t\"Sending data\",\n\t\t\t\t\t\thostLookup:\t\t\"Finding\",\n\n\t\t\t\t\t},\n\n\n\t\tuserInfo:\t{\n\t\t\t\t\t\ttitle:\t\t\"User Information\",\n\t\t\t\t\t\tname:\t\t\"Name:\",\n\t\t\t\t\t\tnickname:\t\"Nickname:\",\n\t\t\t\t\t\turl:\t\t\"URL:\",\n\t\t\t\t\t\temail:\t\t\"Email:\",\n\t\t\t\t\t\tuserID:\t\t\"UserID:\",\n\t\t\t\t\t},\n\n\t\tbuttons:\t{\n\t\t\t\t\t\tnewPost:\t\t\t\t\"Post\",\n\t\t\t\t\t\tnewPostAndPublish:\t\t\"Post & Publish\",\n\n\t\t\t\t\t\teditPost:\t\t\t\t\"Update\",\n\t\t\t\t\t\teditPostAndPublish:\t\t\"Update & Publish\",\n\n\t\t\t\t\t\tdeletePost:\t\t\t\t\"Delete\",\n\n\t\t\t\t\t\tgetUsersBlogs:\t\t\t\"Refresh Blog List\",\n\t\t\t\t\t\tuserInfo:\t\t\t\t\"User Info\",\n\n\t\t\t\t\t\tpublish:\t\t\t\t\"Publish\",\n\n\t\t\t\t\t},\n\n\t\tpreferences:\t{\n\t\t\t\t\t\t\ttitle:\t\t\tkAppName && \"Preferences\",\n\t\t\t\t\t\t\tsave:\t\t\t\"Save\",\n\t\t\t\t\t\t\thost:\t\t\t\"Host\",\n\t\t\t\t\t\t\tpath:\t\t\t\"Path\",\n\t\t\t\t\t\t\tport:\t\t\t\"Port\",\n\t\t\t\t\t\t\tapi:\t\t\t\"Weblog API\",\n\t\t\t\t\t\t\tusername:\t\t\"Username\",\n\t\t\t\t\t\t\tpassword:\t\t\"Password\",\n\t\t\t\t\t\t\ttitleStart:\t\t\"Title start tag\",\n\t\t\t\t\t\t\ttitleClose:\t\t\"Title close tag\",\n\t\t\t\t\t\t\talwaysPublish:\t\"Always Publish\",\n\n\t\t\t\t\t\t\tgetUsersBlogs:\t\"Do you want to update your list of blogs?\",\n\t\t\t\t\t\t},\n\n\n\t\terrors:\t\t{\n\t\t\t\t\t\tnoHost:\t\t\t\"Please enter a host.\",\n\t\t\t\t\t\tnHTMLMissing:\t\"nHTML must be installed for nBlog to work properly.\",\n\n\t\t\t\t\t},\n\n\t}\n);",
+   "chars": 1630
+  }
+ ],
  "images": [],
  "files": [
   {
@@ -20,6 +57,116 @@
    "size": 199336,
    "role": "package",
    "download": "unna/internet/NBlog1.2/nHTML.pkg"
+  },
+  {
+   "file": "nblog-10a10-source.hqx",
+   "size": 49940,
+   "role": "archive",
+   "download": "added/internet/NBlog1.2/nblog-10a10-source.hqx",
+   "added": true
+  },
+  {
+   "file": "nblog-10a10-source.hqx/nblog-10a10-source/about.t",
+   "size": 1756,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "nblog-10a10-source.hqx/nblog-10a10-source/main.t",
+   "size": 24975,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "nblog-10a10-source.hqx/nblog-10a10-source/nBlog",
+   "size": 6414,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "nblog-10a10-source.hqx/nblog-10a10-source/.DS_Store",
+   "size": 6148,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "nblog-10a10-source.hqx/nblog-10a10-source/nHTML Public API.f",
+   "size": 1810,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "nblog-10a10-source.hqx/nblog-10a10-source/protoPictureTextButton",
+   "size": 844,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "nblog-10a10-source.hqx/nblog-10a10-source/Install and Remove Scripts",
+   "size": 592,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "nblog-10a10-source.hqx/nblog-10a10-source/Blogger2.t",
+   "size": 15724,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "nblog-10a10-source.hqx/nblog-10a10-source/Resources",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "nblog-10a10-source.hqx/nblog-10a10-source/Blogger.t",
+   "size": 14766,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "nblog-10a10-source.hqx/nblog-10a10-source/nBlog.pkg",
+   "size": 30376,
+   "role": "package",
+   "download": "unpacked/d63f07d788d4/nBlog.pkg",
+   "added": true
+  },
+  {
+   "file": "nblog-10a10-source.hqx/nblog-10a10-source/Project Data",
+   "size": 3554,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "nblog-10a10-source.hqx/nblog-10a10-source/Blogger.api",
+   "size": 3142,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "nblog-10a10-source.hqx/nblog-10a10-source/Localization/.DS_Store",
+   "size": 6148,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "nblog-10a10-source.hqx/nblog-10a10-source/Localization/Localization_California.f",
+   "size": 1698,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "nblog-10a10-source.hqx/nblog-10a10-source/Localization/Localization",
+   "size": 216,
+   "role": "document",
+   "kind": "text",
+   "added": true
   }
  ],
  "notPackages": []

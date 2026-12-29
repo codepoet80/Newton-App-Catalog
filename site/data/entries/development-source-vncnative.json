@@ -1,0 +1,451 @@
+{
+ "id": "development-source-vncnative",
+ "docs": [
+  {
+   "file": "VNCNative.sit/VNCNative/Read Me",
+   "kind": "text",
+   "text": "# =========== Header ===========\n# File:\t\t\t\t\tVNCNative/Read Me\n# Project:\t\t\t\tVNC Native\n# Written by:\t\t\tPaul Guyot (pguyot@kallisys.net)\n#\n# Created on:\t\t\t10/26/2001\n# Internal version:\t\t1\n#\n# Copyright:\t\t\t© 2001 by Paul Guyot.\n# \t\t\t\t\t\tAll rights reserved worldwide.\n# ===========\n\n# =========== Change History ===========\n# 10/26/2001\tv1\t[PG]\tCreation of the file\n# ===========\n\nVNCNative is a couple of native primitive I wrote for Steve's VNC client.\nTo build them, you need MPW and the usual setup from NewtonDev on UNNA.\n(something like http://www.unna.org/unna/development/NewtonDev/)\n\nThere is no real documentation for that because I really don't have the\ntime. However, the C++ source is normally commented.\n\nAdditionally, I did some changes in this setup. There are four files:\n* NSandDDKIncludes.h\n* Objects_m.h\n* UserGlobals_m.h\n* UserTasks_m.h\nwhich are in the Gestalt sample code until I make an update of the NewtonDev\npacakge. The makefile for this project expects them to be in a folder called\nNSandDDK in your NCT folder (next to the Includes and DDKIncludes folders).\n\nIf you have any trouble, don't hesitate to contact me.\n\n## =========================================================================== ##\n## Many of the convicted thieves Parker has met began their                    ##\n## life of crime after taking college Computer Science courses.                ##\n##                 -- Roger Rapoport, \"Programs for Plunder\", Omni, March 1981 ##\n## =========================================================================== ##",
+   "chars": 1553
+  },
+  {
+   "file": "VNCNative.zip/VNCNative/Read Me",
+   "kind": "text",
+   "text": "# =========== Header ===========\n# File:\t\t\t\t\tVNCNative/Read Me\n# Project:\t\t\t\tVNC Native\n# Written by:\t\t\tPaul Guyot (pguyot@kallisys.net)\n#\n# Created on:\t\t\t10/26/2001\n# Internal version:\t\t1\n#\n# Copyright:\t\t\t© 2001 by Paul Guyot.\n# \t\t\t\t\t\tAll rights reserved worldwide.\n# ===========\n\n# =========== Change History ===========\n# 10/26/2001\tv1\t[PG]\tCreation of the file\n# ===========\n\nVNCNative is a couple of native primitive I wrote for Steve's VNC client.\nTo build them, you need MPW and the usual setup from NewtonDev on UNNA.\n(something like http://www.unna.org/unna/development/NewtonDev/)\n\nThere is no real documentation for that because I really don't have the\ntime. However, the C++ source is normally commented.\n\nAdditionally, I did some changes in this setup. There are four files:\n* NSandDDKIncludes.h\n* Objects_m.h\n* UserGlobals_m.h\n* UserTasks_m.h\nwhich are in the Gestalt sample code until I make an update of the NewtonDev\npacakge. The makefile for this project expects them to be in a folder called\nNSandDDK in your NCT folder (next to the Includes and DDKIncludes folders).\n\nIf you have any trouble, don't hesitate to contact me.\n\n## =========================================================================== ##\n## Many of the convicted thieves Parker has met began their                    ##\n## life of crime after taking college Computer Science courses.                ##\n##                 -- Roger Rapoport, \"Programs for Plunder\", Omni, March 1981 ##\n## =========================================================================== ##",
+   "chars": 1553
+  },
+  {
+   "file": "VNCNative.sit/VNCNative/Copyright",
+   "kind": "text",
+   "text": "Copyright (c) 2001 by Paul Guyot <pguyot@kallisys.net>. All rights reserved.\n\nRedistribution and use in source and binary forms, with or without modification,\nare permitted provided that the following conditions are met:\n- Redistributions of source code must retain the above copyright notice, this\n  list of conditions and the following disclaimer.\n- Redistributions in binary form must reproduce the above copyright notice, this\n  list of conditions and the following disclaimer in the documentation and/or\n  other materials provided with the distribution.\n- The name of Paul Guyot may be used to endorse or promote products derived from\n  this software without specific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS ``AS IS''\nAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED\nWARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE\nDISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDERS OR CONTRIBUTORS BE LIABLE FOR\nANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES\n(INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS\nOF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY\nTHEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING\nNEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN\nIF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.",
+   "chars": 1458
+  },
+  {
+   "file": "VNCNative.sit/VNCNative/Makefile",
+   "kind": "text",
+   "text": "# =========== Header ===========\n# File:\t\t\t\t\tMakefile\n# Project:\t\t\t\tVNC Native\n# Written by:\t\t\tPaul Guyot (pguyot@kallisys.net)\n# License:\t\t\t\tBSD-like until I find better.\n#\n# Created on:\t\t\t10/26/2001\n# Internal version:\t\t1\n#\n# Copyright:\t\t\t© 2001 by Paul Guyot.\n# \t\t\t\t\t\tAll rights reserved worldwide.\n# ===========\n\n# =========== Change History ===========\n# 10/26/2001\tv1\t[PG]\tCreation of the file\n# ===========\n\n# Makefile for some primitives for VNC client by Steve Weyer (the coolest software on\n#  NewtonOS since Waba).\n# (to be used with MPW).\n# This makefile is based on the one I developped for the ATA Support project.\n# It doesn't use the Newton C++ Toolbox build system but MPW's built-in build system.\n\n# The targets you probably want to play with (from the Build Menu -> Build…) are:\n#\tall\t\t\t# same as debug & nodebug\n#\tdebug\t\t# make dependencies and builds the debug targets\n#\tnodebug\t\t# make dependencies and builds the nodebug targets\n#\tclean\t\t# remove all binaries/objects\n# Note for MPW beginners: the current directory must be the directory of this makefile.\n\n# What we are building with this makefile:\n# a/ the VNCNative native module\n\n# ArmCpp options (from the ARM SDT Reference manual):\n# -fy:\n# Treats enumerations as signed integers. This option is off by default (no\n# forced integers).\n# -zo:\n# Generates one AOF area for each function. This can result in increased\n# code size.\n# Normally the compiler generates one AOF function for each C\n# compilation unit, and at least one AOF function for each C++\n# compilation unit.\n# This option enables the linker to remove unused functions when the\n# -remove linker option is specified.\n# -fa:\n# Checks for certain types of data flow anomalies. The compiler performs\n# data flow analysis as part of code generation. The checks enabled by this\n# option indicate when an automatic variable could have been used before\n# it has been assigned a value. The check is pessimistic and will sometimes\n# report an anomaly where there is none, especially in code like this:\n# int initialized = 0, value;\n# …\n# if (initialized) { int v = value; …\n# … value = …; initialized = 1; }\n# Here, value is read-only if initialized has been set. This is a\n# semantic deduction, not a data flow implication, so -fa reports an\n# anomaly. In general, it is useful to check all code using -fa at some stage\n# during its development.\n# -fq:\n# ? Apparently, if I remove this option, the compiler complains \"Error: junk at end of #endif line - ignored\"\n# -fc:\n# ?\n\n# Various Options:\n\nMAKEFILE\t\t\t=\tMakefile\n\n# Directories:\nObjectsDir\t\t\t=\t:Objects:\nObjectsCommonDir\t=\t:Objects:Common:\nObjectsNoDebugDir\t=\t:Objects:NoDebug:\nObjectsDebugDir\t\t=\t:Objects:Debug:\nBinariesDir\t\t\t=\t:Binaries:\nBinariesNoDebugDir\t=\t:Binaries:NoDebug:\nBinariesDebugDir\t=\t:Binaries:Debug:\n\n# Commands & options:\nLink\t\t\t\t=\tARMLink\nLinkOptionsCommon\t=\t-dupok -remove -aif -bin -rel\nLinkOptionsNoDebug\t=\nLinkOptionsDebug\t=\nLinkOptionsNTKC\t\t=\t-debug\nLinkOptionsNE2K\t\t=\nLinkOptionsRCH\t\t=\nAsm\t\t\t\t\t=\tARM6Asm\nAsmOptionsCommon\t=\nAsmOptionsNoDebug\t=\nAsmOptionsDebug\t\t=\t-g\nCPlus\t\t\t\t=\tARMCpp\nCPlusOptionsDefines\t=\t-d hasPCMCIA -d forARM\nCPlusOptionsCommon\t=\t-facqy -zo -W -cfront {CPlusOptionsDefines}\nCPlusOptionsNoDebug\t=\nCPlusOptionsDebug\t=\t-d forDebug\nCPlusOptionsNTKC\t=\t-gf\nAIFtoNTK\t\t\t=\tAIFtoNTK\nPacker\t\t\t\t=\tPacker\nPackerOptions\t\t=\t-packageid 'xxxx'\n\n# Source files: (used to build the dependencies)\n# The impl.h & .h are not there because MakeDepend doesn't handle them.\n# The .o's are not $OutOfDate because actually they'll be rarely changed if the .impl.h isn't changed.\n#\nSources\t\t\t\t=\t:Source:VNCNative.cp\n\n# Include paths:\nAsmIncludes\t\t\t=\nCPlusIncludes\t\t=\t-i \":Source:\" ∂\n\t\t\t\t\t\t-i \":Common:\" ∂\n\t\t\t\t\t\t-i \"{DDK_Includes-dir}\" ∂\n\t\t\t\t\t\t-i \"{DDK_Includes-dir}Bootstrap:\" ∂\n\t\t\t\t\t\t-i \"{DDK_Includes-dir}CLibrary:\" ∂\n\t\t\t\t\t\t-i \"{DDK_Includes-dir}CommAPI:\" ∂\n\t\t\t\t\t\t-i \"{DDK_Includes-dir}Communications:\" ∂\n\t\t\t\t\t\t-i \"{DDK_Includes-dir}Frames:\" ∂\n\t\t\t\t\t\t-i \"{DDK_Includes-dir}HAL:\" ∂\n\t\t\t\t\t\t-i \"{DDK_Includes-dir}Lantern:\" ∂\n\t\t\t\t\t\t-i \"{DDK_Includes-dir}OS600:\" ∂\n\t\t\t\t\t\t-i \"{DDK_Includes-dir}Packages:\" ∂\n\t\t\t\t\t\t-i \"{DDK_Includes-dir}Power:\" ∂\n\t\t\t\t\t\t-i \"{DDK_Includes-dir}QD:\" ∂\n\t\t\t\t\t\t-i \"{DDK_Includes-dir}Toolbox:\" ∂\n\t\t\t\t\t\t-i \"{DDK_Includes-dir}UtilityClasses:\" ∂\n\t\t\t\t\t\t-i \"{DDK_Includes-dir}PCMCIA:\" ∂\n\t\t\t\t\t\t-i \"{NCT_Includes}\" ∂\n\t\t\t\t\t\t-i \"{NCT_Includes}Frames:\" ∂\n\t\t\t\t\t\t-i \"{NCT_Includes}Utilities:\" ∂\n\t\t\t\t\t\t-i \"{NCT_Includes}:NSandDDK:\"\n\n# Libraries I'm linking with:\n\nLibrariesCommon\t\t=\t\"{NCT_Libraries}Newton Public APIs.o\"\nLibrariesNTKC\t\t=\n\n# Directory rules (where to find the source files)\n\n\"{ObjectsCommonDir}\"\tƒ \"{ObjectsCommonDir}\" :Source:\n\"{ObjectsNoDebugDir}\"\tƒ \"{ObjectsNoDebugDir}\" :Source:\n\"{ObjectsDebugDir}\"\t\tƒ \"{ObjectsDebugDir}\" :Source:\n\n# Binaries:\n\n# Binaries with the entry points:\nObjectsNTKC\t\t\t=\t\"{ObjectsCommonDir}VNCNative.exp.o\"\n\n# Other binaries\nObjectsCommon\t\t=\nObjectsNoDebug\t\t=\t\"{ObjectsNoDebugDir}VNCNative.cp.o\" ∂\n\t\t\t\t\t\t\"{ObjectsNoDebugDir}VNCNativePrimitives.cp.o\"\nObjectsDebug\t\t=\t\"{ObjectsDebugDir}VNCNative.cp.d.o\" ∂\n\t\t\t\t\t\t\"{ObjectsDebugDir}VNCNativePrimitives.cp.d.o\"\n\n# ------ Generic build rules ------\n\n# --- Common rules ---\n\n.exp.a\t\tƒ\t\t.exp\n\t\"{NCTTools}\"NCTBuildMain {depDir}{Default}.exp {targDir}{Default}.exp.a\n\n.exp.o\t\tƒ\t\t.exp.a\n\t{Asm} {depDir}{Default}.exp.a -o {targDir}{Default}.exp.o\n\n# --- No Debug rules ---\n\n.cpp.o\t\tƒ\t\t.cp\n\t{CPlus}\t{depDir}{Default}.cp {CPlusOptionsCommon} {CPlusOptionsNoDebug} {CPlusIncludes} -o {targDir}{Default}.cp.o\n\n.cp.o\t\tƒ\t\t.cp\n\t{CPlus}\t{depDir}{Default}.cp {CPlusOptionsCommon} {CPlusOptionsNoDebug} {CPlusIncludes} -o {targDir}{Default}.cp.o\n\n.a.o\t\tƒ\t\t.a\n\t{Asm} {depDir}{Default}.a {AsmOptionsCommon} {AsmOptionsNoDebug} {AsmIncludes} -o {targDir}{Default}.a.o\n\n.h.a\t\tƒ\t\t.h\n\tProtocolGen -InterfaceGlue {depDir}{Default}.h {CPlusOptionsDefines} {CPlusOptionsNoDebug} {CPlusIncludes} -stdout > {targDir}{Default}.h.a\n\n.h.o\t\tƒ\t\t.h.a\n\t{Asm} {depDir}{Default}.h.a -o {targDir}{Default}.h.o\n\n.impl.h.a\tƒ\t\t.impl.h\n\tProtocolGen -ImplementationGlue {depDir}{Default}.impl.h {CPlusOptionsDefines} {CPlusOptionsNoDebug} {CPlusIncludes} -stdout > {targDir}{Default}.impl.h.a\n\n.impl.h.o\tƒ\t\t.impl.h.a\n\t{Asm} {depDir}{Default}.impl.h.a -o {targDir}{Default}.impl.h.o\n\n.impl.a\tƒ\t\t.impl.h\n\tProtocolGen -ImplementationGlue {depDir}{Default}.impl.h -package {CPlusOptionsDefines} {CPlusOptionsNoDebug} {CPlusIncludes} -stdout > {targDir}{Default}.impl.a\n\n.impl.o\tƒ\t\t.impl.a\n\t{Asm} {depDir}{Default}.impl.a -o {targDir}{Default}.impl.o\n\n# --- Debug rules ---\n\n.cp.d.o\t\tƒ\t\t.cp\n\t{CPlus}\t{depDir}{Default}.cp {CPlusOptionsCommon} {CPlusOptionsDebug} {CPlusIncludes} -o {targDir}{Default}.cp.d.o\n\n.a.d.o\t\tƒ\t\t.a\n\t{Asm} {depDir}{Default}.a {AsmOptionsCommon} {AsmOptionsDebug} {AsmIncludes} -o {targDir}{Default}.a.d.o\n\n.h.d.a\t\tƒ\t\t.h\n\tProtocolGen -InterfaceGlue {depDir}{Default}.h {CPlusOptionsDefines} {CPlusOptionsDebug} {CPlusIncludes} -stdout > {targDir}{Default}.h.d.a\n\n.h.d.o\t\tƒ\t\t.h.d.a\n\t{Asm} {depDir}{Default}.h.d.a -o {targDir}{Default}.h.d.o\n\n.impl.h.d.a\tƒ\t\t.impl.h\n\tProtocolGen -ImplementationGlue {depDir}{Default}.impl.h {CPlusOptionsDefines} {CPlusOptionsDebug} {CPlusIncludes} -stdout > {targDir}{Default}.impl.h.d.a\n\n.impl.h.d.o\tƒ\t\t.impl.h.d.a\n\t{Asm} {depDir}{Default}.impl.h.d.a -o {targDir}{Default}.impl.h.d.o\n\n.impl.d.a\tƒ\t\t.impl.h\n\tProtocolGen -ImplementationGlue {depDir}{Default}.impl.h -package {CPlusOptionsDefines} {CPlusOptionsDebug} {CPlusIncludes} -stdout > {targDir}{Default}.impl.d.a\n\n.impl.d.o\tƒ\t\t.impl.d.a\n\t{Asm} {depDir}{Default}.impl.d.a -o {targDir}{Default}.impl.d.o\n\n# --- Specific rules ---\n# I need specific rules for the NTKC entry points. They should be compiled with -gf to make AIFtoNTK happy.\n\n\"{ObjectsNoDebugDir}VNCNative.cp.o\"\tƒ\t:Source:VNCNative.cp\n\t{CPlus}\t:Source:VNCNative.cp {CPlusOptionsCommon} {CPlusOptionsNoDebug} {CPlusOptionsNTKC} {CPlusIncludes} -o {Targ}\n\n\"{ObjectsDebugDir}VNCNative.cp.d.o\"\tƒ\t:Source:VNCNative.cp\n\t{CPlus}\t:Source:VNCNative.cp {CPlusOptionsCommon} {CPlusOptionsDebug} {CPlusOptionsNTKC} {CPlusIncludes} -o {Targ}\n\n\n# ------ General rules ------\n# These are the rules to use (with make foo)\n\nclean\t\tƒ\n\tdelete -ay -y \"{ObjectsDir}\"\n\tdelete -ay -y \"{BinariesDir}\"\n\tnewfolder \"{ObjectsDir}\"\n\tnewfolder \"{ObjectsDebugDir}\"\n\tnewfolder \"{ObjectsNoDebugDir}\"\n\tnewfolder \"{ObjectsCommonDir}\"\n\tnewfolder \"{BinariesDir}\"\n\tnewfolder \"{BinariesDebugDir}\"\n\tnewfolder \"{BinariesNoDebugDir}\"\n\nall\t\t\tƒ\tnodebug debug\nnodebug\t\tƒ\tDepNoDebug\n\tset echo 0\n\tBuildProgram\tnodebugtargets\n\tset echo 1\ndebug\t\tƒ\tDepDebug\n\tset echo 0\n\tBuildProgram\tdebugtargets\n\tset echo 1\n\nnodebugtargets\tƒ\t\"{BinariesNoDebugDir}VNCNative.ntkc\"\ndebugtargets\tƒ\t\"{BinariesDebugDir}VNCNative.ntkc\"\n\n# ------ NTKC modules ------\n\n# --- NoDebug rules ---\n\n\"{ObjectsNoDebugDir}VNCNative.ntkc\"\tƒ\t{ObjectsNTKC} {ObjectsNoDebug} {ObjectsCommon} {LibrariesCommon} {LibrariesNTKC}\n\t{Link} {LinkOptionsCommon} {LinkOptionsNoDebug} {LinkOptionsNTKC} -o {Targ} {ObjectsNTKC} {ObjectsNoDebug} {ObjectsCommon} {LibrariesCommon} {LibrariesNTKC}\n\tRename -y {Targ} \"{ObjectsNoDebugDir}VNCNative.sym\"\n\t{AIFtoNTK} {LocalAIFtoNTKOptions} -via :Source:VNCNative.exp -o {Targ} \"{ObjectsNoDebugDir}VNCNative.sym\"\n\tRez \"{NCTTools}NCTIcons.r\" -i \"{RIncludes}\" -append -o {Targ}\n\tsetfile -a C {Targ}\n\n\"{BinariesNoDebugDir}VNCNative.ntkc\"\tƒ\t\"{ObjectsNoDebugDir}VNCNative.ntkc\"\n\tduplicate -y \"{ObjectsNoDebugDir}VNCNative.ntkc\" \"{BinariesNoDebugDir}\"\n\n# --- Debug rules ---\n\n\"{ObjectsDebugDir}VNCNative.ntkc\"\tƒ\t{ObjectsNTKC} {ObjectsDebug} {ObjectsCommon} {LibrariesCommon} {LibrariesNTKC}\n\t{Link} {LinkOptionsCommon} {LinkOptionsDebug} {LinkOptionsNTKC} -o {Targ} {ObjectsNTKC} {ObjectsDebug} {ObjectsCommon} {LibrariesCommon} {LibrariesNTKC}\n\tRename -y {Targ} \"{ObjectsDebugDir}VNCNative.sym\"\n\t{AIFtoNTK} {LocalAIFtoNTKOptions} -via :Source:VNCNative.exp -o {Targ} \"{ObjectsDebugDir}VNCNative.sym\"\n\tRez \"{NCTTools}NCTIcons.r\" -i \"{RIncludes}\" -append -o {Targ}\n\tsetfile -a C {Targ}\n\n\"{BinariesDebugDir}VNCNative.ntkc\"\tƒ\t\"{ObjectsDebugDir}VNCNative.ntkc\"\n\tduplicate -y \"{ObjectsDebugDir}VNCNative.ntkc\" \"{BinariesDebugDir}\"\n\n# --- Dependencies ---\n\nDepNoDebug  ƒ  $OutOfDate\n\tMakeDepend ∂\n\t\t-append {MAKEFILE} ∂\n\t\t-ignore \"{DDK_Includes-dir}\" ∂\n\t\t-ignore \"{NCT_Includes}\" ∂\n\t\t-objdir \"{ObjectsNoDebugDir}\" ∂\n\t\t-objext .o ∂\n\t\t{CPlusIncludes} ∂\n\t\t{Sources}\nDepDebug  ƒ  $OutOfDate\n\tMakeDepend ∂\n\t\t-append {MAKEFILE} ∂\n\t\t-ignore \"{DDK_Includes-dir}\" ∂\n\t\t-ignore \"{NCT_Includes}\" ∂\n\t\t-objdir \"{ObjectsDebugDir}\" ∂\n\t\t-objext .d.o ∂\n\t\t{CPlusIncludes} ∂\n\t\t{Sources}\n\n\n## ======================================================================== ##\n## Ummm, well, OK.  The network's the network, the computer's the computer. ##\n## Sorry for the confusion.                                                 ##\n##                 -- Sun Microsystems                                      ##\n## ======================================================================== ##\n\n# The dependencies are appended here:\n#*** Dependencies: Cut here ***\n# These dependencies were produced at 22:47:17 on Mar 6 nov 2001 by MakeDepend\n\n:Objects:NoDebug:VNCNative.cp.o\tƒ  ∂\n\t:Source:VNCNative.cp ∂\n\t:Common:VNCNativeDefines.h ∂\n\tSylvester:Projets:Newton:NCT:Includes::NSandDDK:NSandDDKIncludes.h ∂\n\t:Source:VNCNative.h ∂\n\t:Source:VNCNativePrimitives.h ∂\n\tSylvester:Projets:Newton:NCT:Includes::NSandDDK:UserGlobals_m.h ∂\n\tSylvester:Projets:Newton:NCT:Includes::NSandDDK:UserTasks_m.h ∂\n\tSylvester:Projets:Newton:NCT:Includes::NSandDDK:Objects_m.h ∂\n\tSylvester:Projets:Newton:NCT:DDKIncludes:OS600:KernelTypes.h ∂\n\tSylvester:Projets:Newton:NCT:DDKIncludes:OS600:LongTime.h ∂\n\tSylvester:Projets:Newton:NCT:DDKIncludes:OS600:sharedTypes.h ∂\n\tSylvester:Projets:Newton:NCT:DDKIncludes:OS600:UserObjects.h ∂\n\tSylvester:Projets:Newton:NCT:DDKIncludes:OS600:UserGlobals.h ∂\n\tSylvester:Projets:Newton:NCT:DDKIncludes:OS600:UserPorts.h ∂\n\tSylvester:Projets:Newton:NCT:DDKIncludes:Frames:ConfigFrames.h ∂\n\tSylvester:Projets:Newton:NCT:DDKIncludes:OS600:OSErrors.h ∂\n\tSylvester:Projets:Newton:NCT:DDKIncludes:CLibrary:stdlib.h ∂\n\tSylvester:Projets:Newton:NCT:DDKIncludes:CLibrary:string.h ∂\n\tSylvester:Projets:Newton:NCT:DDKIncludes:CLibrary:stddef.h ∂\n\tSylvester:Projets:Newton:NCT:DDKIncludes:OS600:ConfigOS600.h ∂\n\tSylvester:Projets:Newton:NCT:DDKIncludes:OS600:UserSharedMem.h ∂\n\tSylvester:Projets:Newton:NCT:DDKIncludes:Toolbox:CompMath.h ∂\n\tSylvester:Projets:Newton:NCT:DDKIncludes:CLibrary:setjmp.h ∂\n\tSylvester:Projets:Newton:NCT:DDKIncludes:CLibrary:stdio.h ∂\n\tSylvester:Projets:Newton:NCT:DDKIncludes:Toolbox:ConfigToolbox.h",
+   "chars": 12553
+  },
+  {
+   "file": "VNCNative.zip/VNCNative/Copyright",
+   "kind": "text",
+   "text": "Copyright (c) 2001 by Paul Guyot <pguyot@kallisys.net>. All rights reserved.\n\nRedistribution and use in source and binary forms, with or without modification,\nare permitted provided that the following conditions are met:\n- Redistributions of source code must retain the above copyright notice, this\n  list of conditions and the following disclaimer.\n- Redistributions in binary form must reproduce the above copyright notice, this\n  list of conditions and the following disclaimer in the documentation and/or\n  other materials provided with the distribution.\n- The name of Paul Guyot may be used to endorse or promote products derived from\n  this software without specific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS ``AS IS''\nAND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED\nWARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE\nDISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDERS OR CONTRIBUTORS BE LIABLE FOR\nANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES\n(INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS\nOF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY\nTHEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING\nNEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN\nIF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.",
+   "chars": 1458
+  },
+  {
+   "file": "VNCNative.zip/VNCNative/Makefile",
+   "kind": "text",
+   "text": "# =========== Header ===========\n# File:\t\t\t\t\tMakefile\n# Project:\t\t\t\tVNC Native\n# Written by:\t\t\tPaul Guyot (pguyot@kallisys.net)\n# License:\t\t\t\tBSD-like until I find better.\n#\n# Created on:\t\t\t10/26/2001\n# Internal version:\t\t1\n#\n# Copyright:\t\t\t© 2001 by Paul Guyot.\n# \t\t\t\t\t\tAll rights reserved worldwide.\n# ===========\n\n# =========== Change History ===========\n# 10/26/2001\tv1\t[PG]\tCreation of the file\n# ===========\n\n# Makefile for some primitives for VNC client by Steve Weyer (the coolest software on\n#  NewtonOS since Waba).\n# (to be used with MPW).\n# This makefile is based on the one I developped for the ATA Support project.\n# It doesn't use the Newton C++ Toolbox build system but MPW's built-in build system.\n\n# The targets you probably want to play with (from the Build Menu -> Build…) are:\n#\tall\t\t\t# same as debug & nodebug\n#\tdebug\t\t# make dependencies and builds the debug targets\n#\tnodebug\t\t# make dependencies and builds the nodebug targets\n#\tclean\t\t# remove all binaries/objects\n# Note for MPW beginners: the current directory must be the directory of this makefile.\n\n# What we are building with this makefile:\n# a/ the VNCNative native module\n\n# ArmCpp options (from the ARM SDT Reference manual):\n# -fy:\n# Treats enumerations as signed integers. This option is off by default (no\n# forced integers).\n# -zo:\n# Generates one AOF area for each function. This can result in increased\n# code size.\n# Normally the compiler generates one AOF function for each C\n# compilation unit, and at least one AOF function for each C++\n# compilation unit.\n# This option enables the linker to remove unused functions when the\n# -remove linker option is specified.\n# -fa:\n# Checks for certain types of data flow anomalies. The compiler performs\n# data flow analysis as part of code generation. The checks enabled by this\n# option indicate when an automatic variable could have been used before\n# it has been assigned a value. The check is pessimistic and will sometimes\n# report an anomaly where there is none, especially in code like this:\n# int initialized = 0, value;\n# …\n# if (initialized) { int v = value; …\n# … value = …; initialized = 1; }\n# Here, value is read-only if initialized has been set. This is a\n# semantic deduction, not a data flow implication, so -fa reports an\n# anomaly. In general, it is useful to check all code using -fa at some stage\n# during its development.\n# -fq:\n# ? Apparently, if I remove this option, the compiler complains \"Error: junk at end of #endif line - ignored\"\n# -fc:\n# ?\n\n# Various Options:\n\nMAKEFILE\t\t\t=\tMakefile\n\n# Directories:\nObjectsDir\t\t\t=\t:Objects:\nObjectsCommonDir\t=\t:Objects:Common:\nObjectsNoDebugDir\t=\t:Objects:NoDebug:\nObjectsDebugDir\t\t=\t:Objects:Debug:\nBinariesDir\t\t\t=\t:Binaries:\nBinariesNoDebugDir\t=\t:Binaries:NoDebug:\nBinariesDebugDir\t=\t:Binaries:Debug:\n\n# Commands & options:\nLink\t\t\t\t=\tARMLink\nLinkOptionsCommon\t=\t-dupok -remove -aif -bin -rel\nLinkOptionsNoDebug\t=\nLinkOptionsDebug\t=\nLinkOptionsNTKC\t\t=\t-debug\nLinkOptionsNE2K\t\t=\nLinkOptionsRCH\t\t=\nAsm\t\t\t\t\t=\tARM6Asm\nAsmOptionsCommon\t=\nAsmOptionsNoDebug\t=\nAsmOptionsDebug\t\t=\t-g\nCPlus\t\t\t\t=\tARMCpp\nCPlusOptionsDefines\t=\t-d hasPCMCIA -d forARM\nCPlusOptionsCommon\t=\t-facqy -zo -W -cfront {CPlusOptionsDefines}\nCPlusOptionsNoDebug\t=\nCPlusOptionsDebug\t=\t-d forDebug\nCPlusOptionsNTKC\t=\t-gf\nAIFtoNTK\t\t\t=\tAIFtoNTK\nPacker\t\t\t\t=\tPacker\nPackerOptions\t\t=\t-packageid 'xxxx'\n\n# Source files: (used to build the dependencies)\n# The impl.h & .h are not there because MakeDepend doesn't handle them.\n# The .o's are not $OutOfDate because actually they'll be rarely changed if the .impl.h isn't changed.\n#\nSources\t\t\t\t=\t:Source:VNCNative.cp\n\n# Include paths:\nAsmIncludes\t\t\t=\nCPlusIncludes\t\t=\t-i \":Source:\" ∂\n\t\t\t\t\t\t-i \":Common:\" ∂\n\t\t\t\t\t\t-i \"{DDK_Includes-dir}\" ∂\n\t\t\t\t\t\t-i \"{DDK_Includes-dir}Bootstrap:\" ∂\n\t\t\t\t\t\t-i \"{DDK_Includes-dir}CLibrary:\" ∂\n\t\t\t\t\t\t-i \"{DDK_Includes-dir}CommAPI:\" ∂\n\t\t\t\t\t\t-i \"{DDK_Includes-dir}Communications:\" ∂\n\t\t\t\t\t\t-i \"{DDK_Includes-dir}Frames:\" ∂\n\t\t\t\t\t\t-i \"{DDK_Includes-dir}HAL:\" ∂\n\t\t\t\t\t\t-i \"{DDK_Includes-dir}Lantern:\" ∂\n\t\t\t\t\t\t-i \"{DDK_Includes-dir}OS600:\" ∂\n\t\t\t\t\t\t-i \"{DDK_Includes-dir}Packages:\" ∂\n\t\t\t\t\t\t-i \"{DDK_Includes-dir}Power:\" ∂\n\t\t\t\t\t\t-i \"{DDK_Includes-dir}QD:\" ∂\n\t\t\t\t\t\t-i \"{DDK_Includes-dir}Toolbox:\" ∂\n\t\t\t\t\t\t-i \"{DDK_Includes-dir}UtilityClasses:\" ∂\n\t\t\t\t\t\t-i \"{DDK_Includes-dir}PCMCIA:\" ∂\n\t\t\t\t\t\t-i \"{NCT_Includes}\" ∂\n\t\t\t\t\t\t-i \"{NCT_Includes}Frames:\" ∂\n\t\t\t\t\t\t-i \"{NCT_Includes}Utilities:\" ∂\n\t\t\t\t\t\t-i \"{NCT_Includes}:NSandDDK:\"\n\n# Libraries I'm linking with:\n\nLibrariesCommon\t\t=\t\"{NCT_Libraries}Newton Public APIs.o\"\nLibrariesNTKC\t\t=\n\n# Directory rules (where to find the source files)\n\n\"{ObjectsCommonDir}\"\tƒ \"{ObjectsCommonDir}\" :Source:\n\"{ObjectsNoDebugDir}\"\tƒ \"{ObjectsNoDebugDir}\" :Source:\n\"{ObjectsDebugDir}\"\t\tƒ \"{ObjectsDebugDir}\" :Source:\n\n# Binaries:\n\n# Binaries with the entry points:\nObjectsNTKC\t\t\t=\t\"{ObjectsCommonDir}VNCNative.exp.o\"\n\n# Other binaries\nObjectsCommon\t\t=\nObjectsNoDebug\t\t=\t\"{ObjectsNoDebugDir}VNCNative.cp.o\" ∂\n\t\t\t\t\t\t\"{ObjectsNoDebugDir}VNCNativePrimitives.cp.o\"\nObjectsDebug\t\t=\t\"{ObjectsDebugDir}VNCNative.cp.d.o\" ∂\n\t\t\t\t\t\t\"{ObjectsDebugDir}VNCNativePrimitives.cp.d.o\"\n\n# ------ Generic build rules ------\n\n# --- Common rules ---\n\n.exp.a\t\tƒ\t\t.exp\n\t\"{NCTTools}\"NCTBuildMain {depDir}{Default}.exp {targDir}{Default}.exp.a\n\n.exp.o\t\tƒ\t\t.exp.a\n\t{Asm} {depDir}{Default}.exp.a -o {targDir}{Default}.exp.o\n\n# --- No Debug rules ---\n\n.cpp.o\t\tƒ\t\t.cp\n\t{CPlus}\t{depDir}{Default}.cp {CPlusOptionsCommon} {CPlusOptionsNoDebug} {CPlusIncludes} -o {targDir}{Default}.cp.o\n\n.cp.o\t\tƒ\t\t.cp\n\t{CPlus}\t{depDir}{Default}.cp {CPlusOptionsCommon} {CPlusOptionsNoDebug} {CPlusIncludes} -o {targDir}{Default}.cp.o\n\n.a.o\t\tƒ\t\t.a\n\t{Asm} {depDir}{Default}.a {AsmOptionsCommon} {AsmOptionsNoDebug} {AsmIncludes} -o {targDir}{Default}.a.o\n\n.h.a\t\tƒ\t\t.h\n\tProtocolGen -InterfaceGlue {depDir}{Default}.h {CPlusOptionsDefines} {CPlusOptionsNoDebug} {CPlusIncludes} -stdout > {targDir}{Default}.h.a\n\n.h.o\t\tƒ\t\t.h.a\n\t{Asm} {depDir}{Default}.h.a -o {targDir}{Default}.h.o\n\n.impl.h.a\tƒ\t\t.impl.h\n\tProtocolGen -ImplementationGlue {depDir}{Default}.impl.h {CPlusOptionsDefines} {CPlusOptionsNoDebug} {CPlusIncludes} -stdout > {targDir}{Default}.impl.h.a\n\n.impl.h.o\tƒ\t\t.impl.h.a\n\t{Asm} {depDir}{Default}.impl.h.a -o {targDir}{Default}.impl.h.o\n\n.impl.a\tƒ\t\t.impl.h\n\tProtocolGen -ImplementationGlue {depDir}{Default}.impl.h -package {CPlusOptionsDefines} {CPlusOptionsNoDebug} {CPlusIncludes} -stdout > {targDir}{Default}.impl.a\n\n.impl.o\tƒ\t\t.impl.a\n\t{Asm} {depDir}{Default}.impl.a -o {targDir}{Default}.impl.o\n\n# --- Debug rules ---\n\n.cp.d.o\t\tƒ\t\t.cp\n\t{CPlus}\t{depDir}{Default}.cp {CPlusOptionsCommon} {CPlusOptionsDebug} {CPlusIncludes} -o {targDir}{Default}.cp.d.o\n\n.a.d.o\t\tƒ\t\t.a\n\t{Asm} {depDir}{Default}.a {AsmOptionsCommon} {AsmOptionsDebug} {AsmIncludes} -o {targDir}{Default}.a.d.o\n\n.h.d.a\t\tƒ\t\t.h\n\tProtocolGen -InterfaceGlue {depDir}{Default}.h {CPlusOptionsDefines} {CPlusOptionsDebug} {CPlusIncludes} -stdout > {targDir}{Default}.h.d.a\n\n.h.d.o\t\tƒ\t\t.h.d.a\n\t{Asm} {depDir}{Default}.h.d.a -o {targDir}{Default}.h.d.o\n\n.impl.h.d.a\tƒ\t\t.impl.h\n\tProtocolGen -ImplementationGlue {depDir}{Default}.impl.h {CPlusOptionsDefines} {CPlusOptionsDebug} {CPlusIncludes} -stdout > {targDir}{Default}.impl.h.d.a\n\n.impl.h.d.o\tƒ\t\t.impl.h.d.a\n\t{Asm} {depDir}{Default}.impl.h.d.a -o {targDir}{Default}.impl.h.d.o\n\n.impl.d.a\tƒ\t\t.impl.h\n\tProtocolGen -ImplementationGlue {depDir}{Default}.impl.h -package {CPlusOptionsDefines} {CPlusOptionsDebug} {CPlusIncludes} -stdout > {targDir}{Default}.impl.d.a\n\n.impl.d.o\tƒ\t\t.impl.d.a\n\t{Asm} {depDir}{Default}.impl.d.a -o {targDir}{Default}.impl.d.o\n\n# --- Specific rules ---\n# I need specific rules for the NTKC entry points. They should be compiled with -gf to make AIFtoNTK happy.\n\n\"{ObjectsNoDebugDir}VNCNative.cp.o\"\tƒ\t:Source:VNCNative.cp\n\t{CPlus}\t:Source:VNCNative.cp {CPlusOptionsCommon} {CPlusOptionsNoDebug} {CPlusOptionsNTKC} {CPlusIncludes} -o {Targ}\n\n\"{ObjectsDebugDir}VNCNative.cp.d.o\"\tƒ\t:Source:VNCNative.cp\n\t{CPlus}\t:Source:VNCNative.cp {CPlusOptionsCommon} {CPlusOptionsDebug} {CPlusOptionsNTKC} {CPlusIncludes} -o {Targ}\n\n\n# ------ General rules ------\n# These are the rules to use (with make foo)\n\nclean\t\tƒ\n\tdelete -ay -y \"{ObjectsDir}\"\n\tdelete -ay -y \"{BinariesDir}\"\n\tnewfolder \"{ObjectsDir}\"\n\tnewfolder \"{ObjectsDebugDir}\"\n\tnewfolder \"{ObjectsNoDebugDir}\"\n\tnewfolder \"{ObjectsCommonDir}\"\n\tnewfolder \"{BinariesDir}\"\n\tnewfolder \"{BinariesDebugDir}\"\n\tnewfolder \"{BinariesNoDebugDir}\"\n\nall\t\t\tƒ\tnodebug debug\nnodebug\t\tƒ\tDepNoDebug\n\tset echo 0\n\tBuildProgram\tnodebugtargets\n\tset echo 1\ndebug\t\tƒ\tDepDebug\n\tset echo 0\n\tBuildProgram\tdebugtargets\n\tset echo 1\n\nnodebugtargets\tƒ\t\"{BinariesNoDebugDir}VNCNative.ntkc\"\ndebugtargets\tƒ\t\"{BinariesDebugDir}VNCNative.ntkc\"\n\n# ------ NTKC modules ------\n\n# --- NoDebug rules ---\n\n\"{ObjectsNoDebugDir}VNCNative.ntkc\"\tƒ\t{ObjectsNTKC} {ObjectsNoDebug} {ObjectsCommon} {LibrariesCommon} {LibrariesNTKC}\n\t{Link} {LinkOptionsCommon} {LinkOptionsNoDebug} {LinkOptionsNTKC} -o {Targ} {ObjectsNTKC} {ObjectsNoDebug} {ObjectsCommon} {LibrariesCommon} {LibrariesNTKC}\n\tRename -y {Targ} \"{ObjectsNoDebugDir}VNCNative.sym\"\n\t{AIFtoNTK} {LocalAIFtoNTKOptions} -via :Source:VNCNative.exp -o {Targ} \"{ObjectsNoDebugDir}VNCNative.sym\"\n\tRez \"{NCTTools}NCTIcons.r\" -i \"{RIncludes}\" -append -o {Targ}\n\tsetfile -a C {Targ}\n\n\"{BinariesNoDebugDir}VNCNative.ntkc\"\tƒ\t\"{ObjectsNoDebugDir}VNCNative.ntkc\"\n\tduplicate -y \"{ObjectsNoDebugDir}VNCNative.ntkc\" \"{BinariesNoDebugDir}\"\n\n# --- Debug rules ---\n\n\"{ObjectsDebugDir}VNCNative.ntkc\"\tƒ\t{ObjectsNTKC} {ObjectsDebug} {ObjectsCommon} {LibrariesCommon} {LibrariesNTKC}\n\t{Link} {LinkOptionsCommon} {LinkOptionsDebug} {LinkOptionsNTKC} -o {Targ} {ObjectsNTKC} {ObjectsDebug} {ObjectsCommon} {LibrariesCommon} {LibrariesNTKC}\n\tRename -y {Targ} \"{ObjectsDebugDir}VNCNative.sym\"\n\t{AIFtoNTK} {LocalAIFtoNTKOptions} -via :Source:VNCNative.exp -o {Targ} \"{ObjectsDebugDir}VNCNative.sym\"\n\tRez \"{NCTTools}NCTIcons.r\" -i \"{RIncludes}\" -append -o {Targ}\n\tsetfile -a C {Targ}\n\n\"{BinariesDebugDir}VNCNative.ntkc\"\tƒ\t\"{ObjectsDebugDir}VNCNative.ntkc\"\n\tduplicate -y \"{ObjectsDebugDir}VNCNative.ntkc\" \"{BinariesDebugDir}\"\n\n# --- Dependencies ---\n\nDepNoDebug  ƒ  $OutOfDate\n\tMakeDepend ∂\n\t\t-append {MAKEFILE} ∂\n\t\t-ignore \"{DDK_Includes-dir}\" ∂\n\t\t-ignore \"{NCT_Includes}\" ∂\n\t\t-objdir \"{ObjectsNoDebugDir}\" ∂\n\t\t-objext .o ∂\n\t\t{CPlusIncludes} ∂\n\t\t{Sources}\nDepDebug  ƒ  $OutOfDate\n\tMakeDepend ∂\n\t\t-append {MAKEFILE} ∂\n\t\t-ignore \"{DDK_Includes-dir}\" ∂\n\t\t-ignore \"{NCT_Includes}\" ∂\n\t\t-objdir \"{ObjectsDebugDir}\" ∂\n\t\t-objext .d.o ∂\n\t\t{CPlusIncludes} ∂\n\t\t{Sources}\n\n\n## ======================================================================== ##\n## Ummm, well, OK.  The network's the network, the computer's the computer. ##\n## Sorry for the confusion.                                                 ##\n##                 -- Sun Microsystems                                      ##\n## ======================================================================== ##\n\n# The dependencies are appended here:\n#*** Dependencies: Cut here ***\n# These dependencies were produced at 22:47:17 on Mar 6 nov 2001 by MakeDepend\n\n:Objects:NoDebug:VNCNative.cp.o\tƒ  ∂\n\t:Source:VNCNative.cp ∂\n\t:Common:VNCNativeDefines.h ∂\n\tSylvester:Projets:Newton:NCT:Includes::NSandDDK:NSandDDKIncludes.h ∂\n\t:Source:VNCNative.h ∂\n\t:Source:VNCNativePrimitives.h ∂\n\tSylvester:Projets:Newton:NCT:Includes::NSandDDK:UserGlobals_m.h ∂\n\tSylvester:Projets:Newton:NCT:Includes::NSandDDK:UserTasks_m.h ∂\n\tSylvester:Projets:Newton:NCT:Includes::NSandDDK:Objects_m.h ∂\n\tSylvester:Projets:Newton:NCT:DDKIncludes:OS600:KernelTypes.h ∂\n\tSylvester:Projets:Newton:NCT:DDKIncludes:OS600:LongTime.h ∂\n\tSylvester:Projets:Newton:NCT:DDKIncludes:OS600:sharedTypes.h ∂\n\tSylvester:Projets:Newton:NCT:DDKIncludes:OS600:UserObjects.h ∂\n\tSylvester:Projets:Newton:NCT:DDKIncludes:OS600:UserGlobals.h ∂\n\tSylvester:Projets:Newton:NCT:DDKIncludes:OS600:UserPorts.h ∂\n\tSylvester:Projets:Newton:NCT:DDKIncludes:Frames:ConfigFrames.h ∂\n\tSylvester:Projets:Newton:NCT:DDKIncludes:OS600:OSErrors.h ∂\n\tSylvester:Projets:Newton:NCT:DDKIncludes:CLibrary:stdlib.h ∂\n\tSylvester:Projets:Newton:NCT:DDKIncludes:CLibrary:string.h ∂\n\tSylvester:Projets:Newton:NCT:DDKIncludes:CLibrary:stddef.h ∂\n\tSylvester:Projets:Newton:NCT:DDKIncludes:OS600:ConfigOS600.h ∂\n\tSylvester:Projets:Newton:NCT:DDKIncludes:OS600:UserSharedMem.h ∂\n\tSylvester:Projets:Newton:NCT:DDKIncludes:Toolbox:CompMath.h ∂\n\tSylvester:Projets:Newton:NCT:DDKIncludes:CLibrary:setjmp.h ∂\n\tSylvester:Projets:Newton:NCT:DDKIncludes:CLibrary:stdio.h ∂\n\tSylvester:Projets:Newton:NCT:DDKIncludes:Toolbox:ConfigToolbox.h",
+   "chars": 12553
+  },
+  {
+   "file": "VNCNative.sit/VNCNative/Source/VNCNative.exp",
+   "kind": "text",
+   "text": "VNCNative\n;  =========== Header ===========\n;  File:\t\t\t\tVNCNative.exp\n;  Project:\t\t\t\tVNC Native\n;  Written by:\t\t\tPaul Guyot (pguyot@kallisys.net)\n;  License:\t\t\t\tBSD-like until I find better.\n;\n;  Created on:\t\t\t10/26/2001\n;  Internal version:\t1\n;\n;  Copyright:\t\t\t© 2001 by Paul Guyot.\n;  \t\t\t\t\t\tAll rights reserved worldwide.\n;  ===========\n;\n;  =========== Change History ===========\n;  10/26/2001\tv1\t[PG]\tCreation of the file\n;  ===========\n;\n; Entry points.\n; FBinFill1\t-- Steve doesn't need it.\n; FBinFill2 -- idem\n; FGetPixel -- idem\n; FSetPixel -- idem\nFFillRect2\nFDrawRawRect\n\n; ====================================================================\n; I am not now, nor have I ever been, a member of the demigodic party.\n;                 -- Dennis Ritchie\n; ====================================================================",
+   "chars": 830
+  },
+  {
+   "file": "VNCNative.zip/VNCNative/Source/VNCNative.exp",
+   "kind": "text",
+   "text": "VNCNative\n;  =========== Header ===========\n;  File:\t\t\t\tVNCNative.exp\n;  Project:\t\t\t\tVNC Native\n;  Written by:\t\t\tPaul Guyot (pguyot@kallisys.net)\n;  License:\t\t\t\tBSD-like until I find better.\n;\n;  Created on:\t\t\t10/26/2001\n;  Internal version:\t1\n;\n;  Copyright:\t\t\t© 2001 by Paul Guyot.\n;  \t\t\t\t\t\tAll rights reserved worldwide.\n;  ===========\n;\n;  =========== Change History ===========\n;  10/26/2001\tv1\t[PG]\tCreation of the file\n;  ===========\n;\n; Entry points.\n; FBinFill1\t-- Steve doesn't need it.\n; FBinFill2 -- idem\n; FGetPixel -- idem\n; FSetPixel -- idem\nFFillRect2\nFDrawRawRect\n\n; ====================================================================\n; I am not now, nor have I ever been, a member of the demigodic party.\n;                 -- Dennis Ritchie\n; ====================================================================",
+   "chars": 830
+  },
+  {
+   "file": "VNCNative.sit/VNCNative/Common/VNCNativeDefines.h",
+   "kind": "source",
+   "text": "// =========== Header ===========\n// File:\t\t\t\tVNCNativeDefines.h\n// Project:\t\t\t\tVNC Native\n// Written by:\t\t\tPaul Guyot (pguyot@kallisys.net)\n// License:\t\t\t\tBSD-like until I find better.\n//\n// Created on:\t\t\t10/26/2001\n// Internal version:\t1\n//\n// Copyright:\t\t\t© 2001 by Paul Guyot.\n// \t\t\t\t\t\tAll rights reserved worldwide.\n// ===========\n\n// =========== Change History ===========\n// 10/26/2001\tv1\t[PG]\tCreation of the file\n// ===========\n\n#ifndef __VNCNATIVEDEFINES__\n#define __VNCNATIVEDEFINES__\n\n// Peinture fraîche\n\n#endif\n\t\t// __VNCNATIVEDEFINES__\n\n// ============================================================================== //\n// Today is a good day for information-gathering.  Read someone else's mail file. //\n// ============================================================================== //",
+   "chars": 806
+  },
+  {
+   "file": "VNCNative.sit/VNCNative/Source/VNCNative.cp",
+   "kind": "source",
+   "text": "",
+   "chars": 37287,
+   "textDownload": "unpacked/0570b68fea42/VNCNative.txt",
+   "textSize": 37300,
+   "preview": "// =========== Header ===========\n// File:\t\t\t\tVNCNative.cp\n// Project:\t\t\t\tVNC Native\n// Written by:\t\t\tPaul Guyot (pguyot@kallisys.net)\n// License:\t\t\t\tBSD-like until I find better.\n//\n// Created on:\t\t\t10/26/2001\n// Internal version:\t1\n//\n// Copyright:\t\t\t© 2001 by Paul Guyot.\n// \t\t\t\t\t\tAll rights reserved worldwide.\n// ===========\n\n// =========== Change History ===========\n// 10/26/2001\tv1\t[PG]\tCreation of the file\n// ===========\n\n#ifndef __VNCNATIVEDEFINES__\n\t#include \"VNCNativeDefines.h\"\n#endif\n\n#ifndef __NSANDDDKINCLUDES__\n\t#include <NSandDDKIncludes.h>\n#endif\n\n#ifndef __NEWTONERRORS_H\n\t#inclu"
+  },
+  {
+   "file": "VNCNative.sit/VNCNative/Source/VNCNative.h",
+   "kind": "source",
+   "text": "// =========== Header ===========\n// File:\t\t\t\tVNCNative.h\n// Project:\t\t\t\tVNC Native\n// Written by:\t\t\tPaul Guyot (pguyot@kallisys.net)\n// License:\t\t\t\tBSD-like until I find better.\n//\n// Created on:\t\t\t10/28/2001\n// Internal version:\t1\n//\n// Copyright:\t\t\t© 2001 by Paul Guyot.\n// \t\t\t\t\t\tAll rights reserved worldwide.\n// ===========\n\n// =========== Change History ===========\n// 10/28/2001\tv1\t[PG]\tCreation of the file\n// ===========\n\n#ifndef __VNCNATIVE__\n#define __VNCNATIVE__\n\n// SBits: the structure of the bits binary.\n// I found that in GIFLib.cp (for the NPDS GIF Server), but I can't recall know where I got it (heh, it's one year ago)\n// Maybe Steve or another developer gave it to me.\n// It's more or less compatible with the info at http://www.unna.org/unna/apple/Newton_Development/tech_info/QAs/html/newtbitm.htm\n\ntypedef struct SBits\n{\n\tLong\tfPixelOffset;\t\t// offset of the pixels\n\tShort\tfRowBytes;\t\t\t// number of bytes per row\n\tShort\tfIgnored_1;\t\t\t// ignored\n\t// rectangle - portion of bits to use--see IM I [Q&As]\n\tShort\tfTop;\t\t\t\t// top coordinate\n\tShort\tfLeft;\t\t\t\t// left\n\tShort\tfBottom;\t\t\t// bottom\n\tShort\tfRight;\t\t\t\t// right\n\tShort\tfIgnored_2;\t\t\t// ignored\n\tChar\tfIgnored_3;\t\t\t// ignored\n\tChar\tfBitsPerPixel;\t\t// number of bits per pixel.\n\tShort\tfIgnored_4;\t\t\t//\n\tShort\tfIgnored_5;\t\t\t//\n} SBits;\n\n\n#endif\n\t\t// __VNCNATIVE__\n\n// ======================================================================= //\n// Given its constituency, the only thing I expect to be \"open\" about [the //\n// Open Software Foundation] is its mouth.                                 //\n//                 -- John Gilmore                                         //\n// ======================================================================= //",
+   "chars": 1729
+  },
+  {
+   "file": "VNCNative.sit/VNCNative/Source/VNCNativePrimitives.cp",
+   "kind": "source",
+   "text": "// =========== Header ===========\n// File:\t\t\t\tVNCNativePrimitives.cp\n// Project:\t\t\t\tVNC Native\n// Written by:\t\t\tPaul Guyot (pguyot@kallisys.net)\n// License:\t\t\t\tBSD-like until I find better.\n//\n// Created on:\t\t\t10/28/2001\n// Internal version:\t1\n//\n// Copyright:\t\t\t© 2001 by Paul Guyot.\n// \t\t\t\t\t\tAll rights reserved worldwide.\n// ===========\n\n// =========== Change History ===========\n// 10/28/2001\tv1\t[PG]\tCreation of the file\n// ===========\n\n#ifndef __VNCNATIVEDEFINES__\n\t#include \"VNCNativeDefines.h\"\n#endif\n\n#ifndef __VNCNATIVEPRIMITIVES__\n\t#include \"VNCNativePrimitives.h\"\n#endif\n\n#ifndef __NSANDDDKINCLUDES__\n\t#include <NSandDDKIncludes.h>\n#endif\n\n#ifndef __NEWTONERRORS_H\n\t#include <NewtonErrors.h>\n#endif\n\n#ifndef __VNCNATIVE__\n\t#include \"VNCNative.h\"\n#endif\n\n// VNCNative.cp only includes entry points (and it's the only file compiled with the debug options AIFtoNTK wants).\n// Functions here are subroutines called from these entry points.\n// We save a couple of bytes this way.\n\n// ----------------------------------------------------------------------------\t//\n// • DoSetPixel( SBits*, long, long, long )\n// ----------------------------------------------------------------------------\t//\n// Set a pixel in a bitmap binary (in the SBits format).\n// Input:\t\t* inBitmapPtr:\t\t\tthe bitmap\n//\t\t\t\t* inXCoordinate:\t\tthe x coordinate [not checked!]\n//\t\t\t\t* inYCoordinate:\t\tthe y coordinate [not checked!]\n//\t\t\t\t* inPixelVal:\t\t\tthe value for the pixel. If it's too big, maximum value is assumed.\n// Thread safe: Yes, but you usually call it with a pointer on an NS binary.\n// Exceptions:\n//\tthrows a message if the fBitsPerPixel isn't known.\n\n// Note: use of the rectangle (fTop, fLeft, fBottom, fRight).\n// * I check that coordinates are within this rectangle.\n// That's all.\n// Working fBitsPerPixel: 1, 2, 4 & 8. Anything else leads to a message exception.\n\nvoid DoSetPixel(\n\tSBits*\tinBitmapPtr,\n\tlong\tinXCoordinate,\n\tlong\tinYCoordinate,\n\tlong\tinPixelVal )\n{\n\tchar* thePixMap = (char*) (((long) inBitmapPtr) + inBitmapPtr->fPixelOffset);\n\n\tswitch (inBitmapPtr->fBitsPerPixel)\n\t{\n\t\tcase 1:\t// one bit per pixel. 8 pixels per byte.\n\t\t{\n\t\t\tconst long theMaskInByte = 0x01 << (7 - (inXCoordinate % 8));\n\t\t\tconst long theByteOffset = (inYCoordinate * inBitmapPtr->fRowBytes) + (inXCoordinate / 8);\n\t\t\tif (inPixelVal)\t// set the bit\n\t\t\t{\n\t\t\t\tthePixMap[ theByteOffset ] |= theMaskInByte;\n\t\t\t} else {\n\t\t\t\t// unset the bit\n\t\t\t\tthePixMap[ theByteOffset ] &= ~theMaskInByte;\n\t\t\t}\n\t\t}\n\t\tbreak;\n\n\t\tcase 2:\n\t\t{\n\t\t\tconst long theMaskInByteLeftShift = (3 - (inXCoordinate % 4))*2;\n\n\t\t\tint theNewValue = inPixelVal;\n\t\t\tif (inPixelVal > 0x03)\n\t\t\t\ttheNewValue = 0x03;\t// if it's higher than what is expected, I use the max.\n\n\t\t\ttheNewValue = theNewValue << theMaskInByteLeftShift;\n\n\t\t\tconst long theByteOffset = (inYCoordinate * inBitmapPtr->fRowBytes) + (inXCoordinate / 4);\n\n\t\t\t// Then I do original & ~mask | new value.\n\t\t\tthePixMap[ theByteOffset ] =\n\t\t\t\t(thePixMap[ theByteOffset ]\n\t\t\t\t\t& ~ (0x03 << theMaskInByteLeftShift))\n\t\t\t\t\t\t|  theNewValue;\n\t\t}\n\t\tbreak;\n\n\t\tcase 4:\n\t\t{\n\t\t\tint theNewValue = inPixelVal;\n\t\t\tif (inPixelVal > 0x0F)\n\t\t\t\ttheNewValue = 0x0F;\t// if it's higher than what is expected, I use the max.\n\n\t\t\tconst long theByteOffset = (inYCoordinate * inBitmapPtr->fRowBytes) + (inXCoordinate / 2);\n\t\t\tif (inXCoordinate & 0x1)\n\t\t\t{\n\t\t\t\t// impair\n\t\t\t\tthePixMap[ theByteOffset ] = (thePixMap[ theByteOffset ] & 0xF0) | theNewValue;\n\t\t\t} else {\n\t\t\t\t// pair\n\t\t\t\tthePixMap[ theByteOffset ] = (thePixMap[ theByteOffset ] & 0x0F) | (theNewValue << 4);\n\t\t\t}\n\t\t}\n\t\tbreak;\n\n\t\tcase 8:\n\t\t{\n\t\t\tint theNewValue = inPixelVal;\n\t\t\tif (inPixelVal > 0xFF)\n\t\t\t\ttheNewValue = 0xFF;\t// if it's higher than what is expected, I use the max.\n\n\t\t\tconst long theByteOffset = (inYCoordinate * inBitmapPtr->fRowBytes) + inXCoordinate;\n\t\t\tthePixMap[ theByteOffset ] = theNewValue;\n\t\t}\n\t\tbreak;\n\n\t\tdefault:\n\t\t\t::ThrowMsg(\"Bad fBitsPerPixel\\n\");\n\t}\n}\n\n// ================================================================= //\n// UNIX was half a billion (500000000) seconds old on                //\n// Tue Nov  5 00:53:20 1985 GMT (measuring since the time(2) epoch). //\n//                 -- Andy Tannenbaum                                //\n// ================================================================= //",
+   "chars": 4278
+  },
+  {
+   "file": "VNCNative.sit/VNCNative/Source/VNCNativePrimitives.h",
+   "kind": "source",
+   "text": "// =========== Header ===========\n// File:\t\t\t\tVNCNativePrimitives.h\n// Project:\t\t\t\tVNC Native\n// Written by:\t\t\tPaul Guyot (pguyot@kallisys.net)\n// License:\t\t\t\tBSD-like until I find better.\n//\n// Created on:\t\t\t10/28/2001\n// Internal version:\t1\n//\n// Copyright:\t\t\t© 2001 by Paul Guyot.\n// \t\t\t\t\t\tAll rights reserved worldwide.\n// ===========\n\n// =========== Change History ===========\n// 10/28/2001\tv1\t[PG]\tCreation of the file\n// ===========\n\n#ifndef __VNCNATIVEPRIMITIVES__\n#define __VNCNATIVEPRIMITIVES__\n\n#ifndef __VNCNATIVEDEFINES__\n\t#include \"VNCNativeDefines.h\"\n#endif\n\n#ifndef __NSANDDDKINCLUDES__\n\t#include <NSandDDKIncludes.h>\n#endif\n\n#ifndef __VNCNATIVE__\n\t#include \"VNCNative.h\"\n#endif\n\n// Prototypes for VNCNativePrimitives.cp\n// Full comments, giving the parameters, roles & functions, are in VNCNativePrimitives.cp\n\nvoid DoSetPixel( SBits*, long, long, long );\n\n#endif\n\t\t// __VNCNATIVEPRIMITIVES__\n\n// ============= //\n// User hostile. //\n// ============= //",
+   "chars": 970
+  },
+  {
+   "file": "VNCNative.zip/VNCNative/Common/VNCNativeDefines.h",
+   "kind": "source",
+   "text": "// =========== Header ===========\n// File:\t\t\t\tVNCNativeDefines.h\n// Project:\t\t\t\tVNC Native\n// Written by:\t\t\tPaul Guyot (pguyot@kallisys.net)\n// License:\t\t\t\tBSD-like until I find better.\n//\n// Created on:\t\t\t10/26/2001\n// Internal version:\t1\n//\n// Copyright:\t\t\t© 2001 by Paul Guyot.\n// \t\t\t\t\t\tAll rights reserved worldwide.\n// ===========\n\n// =========== Change History ===========\n// 10/26/2001\tv1\t[PG]\tCreation of the file\n// ===========\n\n#ifndef __VNCNATIVEDEFINES__\n#define __VNCNATIVEDEFINES__\n\n// Peinture fraîche\n\n#endif\n\t\t// __VNCNATIVEDEFINES__\n\n// ============================================================================== //\n// Today is a good day for information-gathering.  Read someone else's mail file. //\n// ============================================================================== //",
+   "chars": 806
+  },
+  {
+   "file": "VNCNative.zip/VNCNative/Source/VNCNative.cp",
+   "kind": "source",
+   "text": "",
+   "chars": 37287,
+   "textDownload": "unpacked/0570b68fea42/VNCNative.txt",
+   "textSize": 37300,
+   "preview": "// =========== Header ===========\n// File:\t\t\t\tVNCNative.cp\n// Project:\t\t\t\tVNC Native\n// Written by:\t\t\tPaul Guyot (pguyot@kallisys.net)\n// License:\t\t\t\tBSD-like until I find better.\n//\n// Created on:\t\t\t10/26/2001\n// Internal version:\t1\n//\n// Copyright:\t\t\t© 2001 by Paul Guyot.\n// \t\t\t\t\t\tAll rights reserved worldwide.\n// ===========\n\n// =========== Change History ===========\n// 10/26/2001\tv1\t[PG]\tCreation of the file\n// ===========\n\n#ifndef __VNCNATIVEDEFINES__\n\t#include \"VNCNativeDefines.h\"\n#endif\n\n#ifndef __NSANDDDKINCLUDES__\n\t#include <NSandDDKIncludes.h>\n#endif\n\n#ifndef __NEWTONERRORS_H\n\t#inclu"
+  },
+  {
+   "file": "VNCNative.zip/VNCNative/Source/VNCNative.h",
+   "kind": "source",
+   "text": "// =========== Header ===========\n// File:\t\t\t\tVNCNative.h\n// Project:\t\t\t\tVNC Native\n// Written by:\t\t\tPaul Guyot (pguyot@kallisys.net)\n// License:\t\t\t\tBSD-like until I find better.\n//\n// Created on:\t\t\t10/28/2001\n// Internal version:\t1\n//\n// Copyright:\t\t\t© 2001 by Paul Guyot.\n// \t\t\t\t\t\tAll rights reserved worldwide.\n// ===========\n\n// =========== Change History ===========\n// 10/28/2001\tv1\t[PG]\tCreation of the file\n// ===========\n\n#ifndef __VNCNATIVE__\n#define __VNCNATIVE__\n\n// SBits: the structure of the bits binary.\n// I found that in GIFLib.cp (for the NPDS GIF Server), but I can't recall know where I got it (heh, it's one year ago)\n// Maybe Steve or another developer gave it to me.\n// It's more or less compatible with the info at http://www.unna.org/unna/apple/Newton_Development/tech_info/QAs/html/newtbitm.htm\n\ntypedef struct SBits\n{\n\tLong\tfPixelOffset;\t\t// offset of the pixels\n\tShort\tfRowBytes;\t\t\t// number of bytes per row\n\tShort\tfIgnored_1;\t\t\t// ignored\n\t// rectangle - portion of bits to use--see IM I [Q&As]\n\tShort\tfTop;\t\t\t\t// top coordinate\n\tShort\tfLeft;\t\t\t\t// left\n\tShort\tfBottom;\t\t\t// bottom\n\tShort\tfRight;\t\t\t\t// right\n\tShort\tfIgnored_2;\t\t\t// ignored\n\tChar\tfIgnored_3;\t\t\t// ignored\n\tChar\tfBitsPerPixel;\t\t// number of bits per pixel.\n\tShort\tfIgnored_4;\t\t\t//\n\tShort\tfIgnored_5;\t\t\t//\n} SBits;\n\n\n#endif\n\t\t// __VNCNATIVE__\n\n// ======================================================================= //\n// Given its constituency, the only thing I expect to be \"open\" about [the //\n// Open Software Foundation] is its mouth.                                 //\n//                 -- John Gilmore                                         //\n// ======================================================================= //",
+   "chars": 1729
+  },
+  {
+   "file": "VNCNative.zip/VNCNative/Source/VNCNativePrimitives.cp",
+   "kind": "source",
+   "text": "// =========== Header ===========\n// File:\t\t\t\tVNCNativePrimitives.cp\n// Project:\t\t\t\tVNC Native\n// Written by:\t\t\tPaul Guyot (pguyot@kallisys.net)\n// License:\t\t\t\tBSD-like until I find better.\n//\n// Created on:\t\t\t10/28/2001\n// Internal version:\t1\n//\n// Copyright:\t\t\t© 2001 by Paul Guyot.\n// \t\t\t\t\t\tAll rights reserved worldwide.\n// ===========\n\n// =========== Change History ===========\n// 10/28/2001\tv1\t[PG]\tCreation of the file\n// ===========\n\n#ifndef __VNCNATIVEDEFINES__\n\t#include \"VNCNativeDefines.h\"\n#endif\n\n#ifndef __VNCNATIVEPRIMITIVES__\n\t#include \"VNCNativePrimitives.h\"\n#endif\n\n#ifndef __NSANDDDKINCLUDES__\n\t#include <NSandDDKIncludes.h>\n#endif\n\n#ifndef __NEWTONERRORS_H\n\t#include <NewtonErrors.h>\n#endif\n\n#ifndef __VNCNATIVE__\n\t#include \"VNCNative.h\"\n#endif\n\n// VNCNative.cp only includes entry points (and it's the only file compiled with the debug options AIFtoNTK wants).\n// Functions here are subroutines called from these entry points.\n// We save a couple of bytes this way.\n\n// ----------------------------------------------------------------------------\t//\n// • DoSetPixel( SBits*, long, long, long )\n// ----------------------------------------------------------------------------\t//\n// Set a pixel in a bitmap binary (in the SBits format).\n// Input:\t\t* inBitmapPtr:\t\t\tthe bitmap\n//\t\t\t\t* inXCoordinate:\t\tthe x coordinate [not checked!]\n//\t\t\t\t* inYCoordinate:\t\tthe y coordinate [not checked!]\n//\t\t\t\t* inPixelVal:\t\t\tthe value for the pixel. If it's too big, maximum value is assumed.\n// Thread safe: Yes, but you usually call it with a pointer on an NS binary.\n// Exceptions:\n//\tthrows a message if the fBitsPerPixel isn't known.\n\n// Note: use of the rectangle (fTop, fLeft, fBottom, fRight).\n// * I check that coordinates are within this rectangle.\n// That's all.\n// Working fBitsPerPixel: 1, 2, 4 & 8. Anything else leads to a message exception.\n\nvoid DoSetPixel(\n\tSBits*\tinBitmapPtr,\n\tlong\tinXCoordinate,\n\tlong\tinYCoordinate,\n\tlong\tinPixelVal )\n{\n\tchar* thePixMap = (char*) (((long) inBitmapPtr) + inBitmapPtr->fPixelOffset);\n\n\tswitch (inBitmapPtr->fBitsPerPixel)\n\t{\n\t\tcase 1:\t// one bit per pixel. 8 pixels per byte.\n\t\t{\n\t\t\tconst long theMaskInByte = 0x01 << (7 - (inXCoordinate % 8));\n\t\t\tconst long theByteOffset = (inYCoordinate * inBitmapPtr->fRowBytes) + (inXCoordinate / 8);\n\t\t\tif (inPixelVal)\t// set the bit\n\t\t\t{\n\t\t\t\tthePixMap[ theByteOffset ] |= theMaskInByte;\n\t\t\t} else {\n\t\t\t\t// unset the bit\n\t\t\t\tthePixMap[ theByteOffset ] &= ~theMaskInByte;\n\t\t\t}\n\t\t}\n\t\tbreak;\n\n\t\tcase 2:\n\t\t{\n\t\t\tconst long theMaskInByteLeftShift = (3 - (inXCoordinate % 4))*2;\n\n\t\t\tint theNewValue = inPixelVal;\n\t\t\tif (inPixelVal > 0x03)\n\t\t\t\ttheNewValue = 0x03;\t// if it's higher than what is expected, I use the max.\n\n\t\t\ttheNewValue = theNewValue << theMaskInByteLeftShift;\n\n\t\t\tconst long theByteOffset = (inYCoordinate * inBitmapPtr->fRowBytes) + (inXCoordinate / 4);\n\n\t\t\t// Then I do original & ~mask | new value.\n\t\t\tthePixMap[ theByteOffset ] =\n\t\t\t\t(thePixMap[ theByteOffset ]\n\t\t\t\t\t& ~ (0x03 << theMaskInByteLeftShift))\n\t\t\t\t\t\t|  theNewValue;\n\t\t}\n\t\tbreak;\n\n\t\tcase 4:\n\t\t{\n\t\t\tint theNewValue = inPixelVal;\n\t\t\tif (inPixelVal > 0x0F)\n\t\t\t\ttheNewValue = 0x0F;\t// if it's higher than what is expected, I use the max.\n\n\t\t\tconst long theByteOffset = (inYCoordinate * inBitmapPtr->fRowBytes) + (inXCoordinate / 2);\n\t\t\tif (inXCoordinate & 0x1)\n\t\t\t{\n\t\t\t\t// impair\n\t\t\t\tthePixMap[ theByteOffset ] = (thePixMap[ theByteOffset ] & 0xF0) | theNewValue;\n\t\t\t} else {\n\t\t\t\t// pair\n\t\t\t\tthePixMap[ theByteOffset ] = (thePixMap[ theByteOffset ] & 0x0F) | (theNewValue << 4);\n\t\t\t}\n\t\t}\n\t\tbreak;\n\n\t\tcase 8:\n\t\t{\n\t\t\tint theNewValue = inPixelVal;\n\t\t\tif (inPixelVal > 0xFF)\n\t\t\t\ttheNewValue = 0xFF;\t// if it's higher than what is expected, I use the max.\n\n\t\t\tconst long theByteOffset = (inYCoordinate * inBitmapPtr->fRowBytes) + inXCoordinate;\n\t\t\tthePixMap[ theByteOffset ] = theNewValue;\n\t\t}\n\t\tbreak;\n\n\t\tdefault:\n\t\t\t::ThrowMsg(\"Bad fBitsPerPixel\\n\");\n\t}\n}\n\n// ================================================================= //\n// UNIX was half a billion (500000000) seconds old on                //\n// Tue Nov  5 00:53:20 1985 GMT (measuring since the time(2) epoch). //\n//                 -- Andy Tannenbaum                                //\n// ================================================================= //",
+   "chars": 4278
+  },
+  {
+   "file": "VNCNative.zip/VNCNative/Source/VNCNativePrimitives.h",
+   "kind": "source",
+   "text": "// =========== Header ===========\n// File:\t\t\t\tVNCNativePrimitives.h\n// Project:\t\t\t\tVNC Native\n// Written by:\t\t\tPaul Guyot (pguyot@kallisys.net)\n// License:\t\t\t\tBSD-like until I find better.\n//\n// Created on:\t\t\t10/28/2001\n// Internal version:\t1\n//\n// Copyright:\t\t\t© 2001 by Paul Guyot.\n// \t\t\t\t\t\tAll rights reserved worldwide.\n// ===========\n\n// =========== Change History ===========\n// 10/28/2001\tv1\t[PG]\tCreation of the file\n// ===========\n\n#ifndef __VNCNATIVEPRIMITIVES__\n#define __VNCNATIVEPRIMITIVES__\n\n#ifndef __VNCNATIVEDEFINES__\n\t#include \"VNCNativeDefines.h\"\n#endif\n\n#ifndef __NSANDDDKINCLUDES__\n\t#include <NSandDDKIncludes.h>\n#endif\n\n#ifndef __VNCNATIVE__\n\t#include \"VNCNative.h\"\n#endif\n\n// Prototypes for VNCNativePrimitives.cp\n// Full comments, giving the parameters, roles & functions, are in VNCNativePrimitives.cp\n\nvoid DoSetPixel( SBits*, long, long, long );\n\n#endif\n\t\t// __VNCNATIVEPRIMITIVES__\n\n// ============= //\n// User hostile. //\n// ============= //",
+   "chars": 970
+  },
+  {
+   "file": "VNCNative.sit/VNCNative/Objects/Common/VNCNative.exp.a",
+   "kind": "source",
+   "text": "AREA\t|@NCTBuiltMain|,REL,CODE,READONLY\n;\n; Dummy main to reference all the functions for the linker\n\tENTRY\n__NCTMain_VNCNative\n;  =========== Header ===========\n;  File:\t\t\t\tVNCNative.exp\n;  Project:\t\t\t\tVNC Native\n;  Written by:\t\t\tPaul Guyot (pguyot@kallisys.net)\n;  License:\t\t\t\tBSD-like until I find better.\n;\n;  Created on:\t\t\t10/26/2001\n;  Internal version:\t1\n;\n;  Copyright:\t\t\t© 2001 by Paul Guyot.\n;  \t\t\t\t\t\tAll rights reserved worldwide.\n;  ===========\n;\n;  =========== Change History ===========\n;  10/26/2001\tv1\t[PG]\tCreation of the file\n;  ===========\n;\n; Entry points.\n; FBinFill1\t-- Steve doesn't need it.\n; FBinFill2 -- idem\n; FGetPixel -- idem\n; FSetPixel -- idem\n\tIMPORT\tFFillRect2\n\tb\t\tFFillRect2\n\tIMPORT\tFDrawRawRect\n\tb\t\tFDrawRawRect\n; ====================================================================\n; I am not now, nor have I ever been, a member of the demigodic party.\n;                 -- Dennis Ritchie\n; ====================================================================\n\tEND",
+   "chars": 999
+  },
+  {
+   "file": "VNCNative.zip/VNCNative/Objects/Common/VNCNative.exp.a",
+   "kind": "source",
+   "text": "AREA\t|@NCTBuiltMain|,REL,CODE,READONLY\n;\n; Dummy main to reference all the functions for the linker\n\tENTRY\n__NCTMain_VNCNative\n;  =========== Header ===========\n;  File:\t\t\t\tVNCNative.exp\n;  Project:\t\t\t\tVNC Native\n;  Written by:\t\t\tPaul Guyot (pguyot@kallisys.net)\n;  License:\t\t\t\tBSD-like until I find better.\n;\n;  Created on:\t\t\t10/26/2001\n;  Internal version:\t1\n;\n;  Copyright:\t\t\t© 2001 by Paul Guyot.\n;  \t\t\t\t\t\tAll rights reserved worldwide.\n;  ===========\n;\n;  =========== Change History ===========\n;  10/26/2001\tv1\t[PG]\tCreation of the file\n;  ===========\n;\n; Entry points.\n; FBinFill1\t-- Steve doesn't need it.\n; FBinFill2 -- idem\n; FGetPixel -- idem\n; FSetPixel -- idem\n\tIMPORT\tFFillRect2\n\tb\t\tFFillRect2\n\tIMPORT\tFDrawRawRect\n\tb\t\tFDrawRawRect\n; ====================================================================\n; I am not now, nor have I ever been, a member of the demigodic party.\n;                 -- Dennis Ritchie\n; ====================================================================\n\tEND",
+   "chars": 999
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "VNCNative.sit",
+   "size": 79465,
+   "role": "archive",
+   "download": "added/development/source/VNCNative/VNCNative.sit",
+   "added": true
+  },
+  {
+   "file": "VNCNative.zip",
+   "size": 102044,
+   "role": "archive",
+   "download": "added/development/source/VNCNative/VNCNative.zip",
+   "added": true
+  },
+  {
+   "file": "VNCNative.sit/VNCNative/Icon\r",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "VNCNative.sit/VNCNative/Makefile",
+   "size": 12560,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "VNCNative.sit/VNCNative/Read Me",
+   "size": 1553,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "VNCNative.sit/VNCNative/Copyright",
+   "size": 1459,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "VNCNative.sit/VNCNative/Test/Icon\r",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "VNCNative.sit/VNCNative/Test/16 Layout",
+   "size": 142248,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "VNCNative.sit/VNCNative/Test/16 Test",
+   "size": 982,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "VNCNative.sit/VNCNative/Test/General Test",
+   "size": 984,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "VNCNative.sit/VNCNative/Test/General Layout",
+   "size": 2204,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "VNCNative.sit/VNCNative/Test/Pattern Layout",
+   "size": 142304,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "VNCNative.sit/VNCNative/Test/Pattern Test",
+   "size": 988,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "VNCNative.sit/VNCNative/Source/VNCNative.cp",
+   "size": 37524,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "VNCNative.sit/VNCNative/Source/VNCNative.exp",
+   "size": 867,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "VNCNative.sit/VNCNative/Source/VNCNativePrimitives.h",
+   "size": 970,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "VNCNative.sit/VNCNative/Source/VNCNativePrimitives.cp",
+   "size": 4297,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "VNCNative.sit/VNCNative/Source/VNCNative.h",
+   "size": 1729,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "VNCNative.sit/VNCNative/Objects/Common/VNCNative.exp.a",
+   "size": 1039,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "VNCNative.sit/VNCNative/Objects/Common/VNCNative.exp.o",
+   "size": 344,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "VNCNative.sit/VNCNative/Objects/NoDebug/VNCNative.cp.o",
+   "size": 58000,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "VNCNative.sit/VNCNative/Objects/NoDebug/VNCNative.sym",
+   "size": 32692,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "VNCNative.sit/VNCNative/Objects/NoDebug/VNCNative.ntkc",
+   "size": 3727,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "VNCNative.sit/VNCNative/Objects/NoDebug/VNCNativePrimitives.cp.o",
+   "size": 1268,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "VNCNative.sit/VNCNative/Common/VNCNativeDefines.h",
+   "size": 807,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "VNCNative.sit/VNCNative/Binaries/NoDebug/VNCNative.ntkc",
+   "size": 3727,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "VNCNative.zip/VNCNative/.DS_Store",
+   "size": 6148,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "VNCNative.zip/VNCNative/Makefile",
+   "size": 12560,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "VNCNative.zip/VNCNative/Read Me",
+   "size": 1553,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "VNCNative.zip/VNCNative/Copyright",
+   "size": 1459,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "VNCNative.zip/VNCNative/Test/16 Layout",
+   "size": 142248,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "VNCNative.zip/VNCNative/Test/16 Test",
+   "size": 982,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "VNCNative.zip/VNCNative/Test/General Test",
+   "size": 984,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "VNCNative.zip/VNCNative/Test/General Layout",
+   "size": 2204,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "VNCNative.zip/VNCNative/Test/Pattern Layout",
+   "size": 142304,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "VNCNative.zip/VNCNative/Test/Pattern Test",
+   "size": 988,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "VNCNative.zip/VNCNative/Source/VNCNative.cp",
+   "size": 37524,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "VNCNative.zip/VNCNative/Source/VNCNative.exp",
+   "size": 867,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "VNCNative.zip/VNCNative/Source/VNCNativePrimitives.h",
+   "size": 970,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "VNCNative.zip/VNCNative/Source/VNCNativePrimitives.cp",
+   "size": 4297,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "VNCNative.zip/VNCNative/Source/VNCNative.h",
+   "size": 1729,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "VNCNative.zip/VNCNative/Objects/Common/VNCNative.exp.a",
+   "size": 1039,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "VNCNative.zip/VNCNative/Objects/Common/VNCNative.exp.o",
+   "size": 344,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "VNCNative.zip/VNCNative/Objects/NoDebug/VNCNative.cp.o",
+   "size": 58000,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "VNCNative.zip/VNCNative/Objects/NoDebug/VNCNative.sym",
+   "size": 32692,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "VNCNative.zip/VNCNative/Objects/NoDebug/VNCNative.ntkc",
+   "size": 3727,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "VNCNative.zip/VNCNative/Objects/NoDebug/VNCNativePrimitives.cp.o",
+   "size": 1268,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "VNCNative.zip/VNCNative/Common/VNCNativeDefines.h",
+   "size": 807,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "VNCNative.zip/VNCNative/Binaries/NoDebug/VNCNative.ntkc",
+   "size": 3727,
+   "role": "other",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

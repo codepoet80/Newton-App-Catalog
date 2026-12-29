@@ -1,0 +1,36 @@
+{
+ "id": "games-incoming0-99b",
+ "docs": [
+  {
+   "file": "incoming-099b.hqx/Incoming!/Incoming! Release Notes",
+   "kind": "text",
+   "text": "Incoming! Release Notes\n\nIncoming! ©1993 Gravity.  All Rights Reserved.\n\nIncoming! is released as freeware, but is not public domain.\n\nThis release is 0.99.0b.\n\nIncoming! was created as a design and programming test on the Newton.  Basically what we wanted to do was see what kind of things could be done with arcade-like animation.  This game is more of a programming demo for us then anything else, but we thought other people might find it entertaining.\n\nPremise:\n\nBased on Missile Command, your mission is to defend your cities from waves of ICBM's.  This is accomplished with the defense missiles you have.  Because of tracking stations already destroyed in the war, you can only track two of your missiles at once.  This means you'll have to choose your shots wisely.  You can't let the enemy missiles get too close, or you won't be able to detonate one of your defense missiles.  Enemy missiles are intercepted by being caught in the nuclear cloud formed when you detonate one of your defense missiles.  Anything caught in these clouds is evaporated.  The enemy has ICBM's and Smart Bombs in their arsenal.  Smart Bombs know how to avoid the nuclear clouds, so unless your shot is timed correctly, you won't destroy them.  Your mission is to defend your cities as long as you can.\n\nInstructions:\n\nThe Incoming! package must be downloaded to the Newton.  Once on the Newton, the Incoming! icon will appear in the Extras Draw.  To start a game, click on the Incoming! icon.  This will open the base view of the application.  To start a new Game, click the button labeled New at the bottom of the view.  At the top of the view are the score and your defense missile count.  Your missiles get replenished after each wave has been completed.  After each wave, you are awarded 100 points for every city remaining and 10 points for every defense missile you have left over.  To destroy an enemy missile, tap where you want your defense missile to be detonated.  A nuclear cloud will be formed where you tap, and this cloud will destroy everything it comes in contact with.  To destroy an enemy missile, you have to catch the head of it in a cloud.  You can only have two nuclear clouds on screen at a time.  As the game progresses, your tracking systems get worse, and the radar \"ceiling\" starts dropping.  When this happens, you'll have less and less time to react to missiles and smart bombs.  Occasionally a bonus\ntarget will appear.  If you catch this in a cloud, you will be awarded a random  number of bonus points.\n\nPossible future enhancements:\n\n• Add support for storing high scores.\n• Add Intelligent Assistant support i.e. \"Play Incoming\"\n• Add user preferences.\n• Decrease file size.\n• Increase speed.\n\nComments on the design:\n\nAs one would expect, the Newton doesn't seem to be designed for arcade-like games with high-speed animation.  We found that it could only keep up with so many things on the screen at once before things got too slow, this is one of the reasons that we limited the game to only two clouds at a time, and only 5 enemy missiles or smart bombs on the screen at a time.  Any more targets then this and things kind of got unbearable.  All of the animation was done in the appropriate viewIdleScripts.  Maybe future Newtons will be better for games of this type, but the MessagePad can't really handle it.  Well, it wasn't meant for games anyway, but you have to at least try to do it...\n\nSend comments, suggestions, bug reports to:\n\nInternet:\n   dupuis@ctron.com\n   cleaves@ctron.com\n   gravitydevs@aol.com\nAOL:\n   GRAVITYDEV\nAppleLink:\n   GRAVITYDEVS\n\nWARNING! Do not run Incoming! on battery power.  Gravity cannot be held responsible for dead Rayovacs. :-)\n\nWatch for future commercial applications from Gravity, coming soon.\n\n\n              ---         G         R         A         V         I         T         Y         ---",
+   "chars": 3863
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "incoming-099b.hqx",
+   "size": 38877,
+   "role": "archive",
+   "download": "added/games/Incoming0.99b/incoming-099b.hqx",
+   "added": true
+  },
+  {
+   "file": "incoming-099b.hqx/Incoming!/Incoming! Release Notes",
+   "size": 3870,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "incoming-099b.hqx/Incoming!/Incoming!.pkg",
+   "size": 45156,
+   "role": "package",
+   "download": "unpacked/c5b9e46a7090/Incoming_.pkg",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

@@ -1,0 +1,43 @@
+{
+ "id": "utilites-newtonunlock2-1",
+ "docs": [
+  {
+   "file": "NewtonUnlock 2.1.zip/Newton Unlock 2.1/README.TXT",
+   "kind": "text",
+   "text": "Copyright (c)1994 Jeremy Wyld. All rights reserved.\n\n                             NewtonUnlock v2.1\n________________________________________________________________________\n   What is NewtonUnlock?\n________________________________________________________________________\n\nNewtonUnlock is a small (9k) utility which allows you to bypass the password\nprotection on a Newton.  There is also a 6k help file that may be loaded for\nonline help.\n\n________________________________________________________________________\n   How do I use NewtonUnlock?\n________________________________________________________________________\n\nLoading... You load NewtonUnlock onto your Newton in the same manner as you do\nother packages.  The NewtonUnlock Help can be loaded in the same manner.\n\nRunning... Run NewtonUnlock from the \"Extras\" drawer.  Tap the \"Remove\nPassword\" button, and it will remove the password protection.  This action can\nbe undone.  For help on using NewtonUnlock, tap the \"Help\" button next to the\nclose box.\n\nRemoving... You remove NewtonUnlock the same way that you remove other\npackages.  If you have installed many packages, I recommend using \"RemoveIt!\"\nby Allan Marcus.  If you installed NewtonUnlock onto a store other than the\ninternal store, NewtonUnlock will remove itself when you remove that store. If\nyou want to permanently remove it from that store, then you need to remove it\nthe way you remove other packages.  Remove NewtonUnlock Help in the same\nmanner.\n\n________________________________________________________________________\n   How does NewtonUnlock work?\n________________________________________________________________________\n\nIf NewtonUnlock is stored on a card, simply install the card when the Newton\nasks for the password.  Wait for the Newton to read the card, and \"poof\"\nyou're into the Newton.  If NewtonUnlock is stored on the internal RAM, do a\nreset.  The password screen will close soon after opening, and you're into\nthe Newton.  Once into your Newton, run NewtonUnlock from the \"Extras\" drawer\nand remove the password.\n\n________________________________________________________________________\n   How much does NewtonUnlock cost?\n________________________________________________________________________\n\nUse of NewtonUnlock is free of charge. Please pass it around.\n\n________________________________________________________________________\n   Who do I contact for comments and problems?\n________________________________________________________________________\n\nSend comments and bug reports to:\n\nJeremy Wyld\n\nUSMail:           1004 E. Market, Iowa City, IA 52245\nInternet:         jeremy-wyld@uiowa.edu\nNewtonMail:       jwyld@eworld.com or jwyld@online.apple.com\n\n________________________________________________________________________\n   Known Bugs\n________________________________________________________________________\n\nIf the password protection is turned on or off from inside \"Prefs\" while\nNewtonUnlock is open, the \"Remove Password\" button will not reflect the\nchanges.  This is a problem with the built-in \"Prefs\" package (hopefully\nto be fixed).  To work around this, simply close NewtonUnlock and open it\nagain.\n\nIf the screen is smaller than 130 pixels in width or 40 pixels in height,\nthe NewtonUnlock package will not run from the \"Extras\" drawer.  It will\nstill supply the functionality to get into a Newton.  To work around this,\n...mail me an idea.  I could resize the button down to something close to\nnothing.  This won't be a problem till the watch-size Newtons come out\nanyway.  :^)\n\n________________________________________________________________________\n   Version History\n________________________________________________________________________\n\nv1     - first public release\nv2.0   - added \"BroadCast\" for soup changes, help book, smaller view,\n         navigation to the password slip, undo, and checks for\n         certain slots (SleepScreen, passwordSlip, etc.).  Not released.\nv2.1   - view is now draggable, made help an auto package so people do\n         not have to install it, and added a more intuitive way of getting\n         help.  This version also places logs in the notification to allow\n         someone to check if their Newton was broken into.",
+   "chars": 4225
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "NewtonUnlock 2.1.zip",
+   "size": 10574,
+   "role": "archive",
+   "download": "added/utilites/NewtonUnlock2.1/NewtonUnlock 2.1.zip",
+   "added": true
+  },
+  {
+   "file": "NewtonUnlock 2.1.zip/Newton Unlock 2.1/NEWTUNLK.PKG",
+   "size": 9668,
+   "role": "package",
+   "download": "unpacked/4d66fac48922/NEWTUNLK.PKG",
+   "added": true
+  },
+  {
+   "file": "NewtonUnlock 2.1.zip/Newton Unlock 2.1/NUHELP.PKG",
+   "size": 6596,
+   "role": "package",
+   "download": "unpacked/d9761c10cfeb/NUHELP.PKG",
+   "added": true
+  },
+  {
+   "file": "NewtonUnlock 2.1.zip/Newton Unlock 2.1/README.TXT",
+   "size": 4225,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

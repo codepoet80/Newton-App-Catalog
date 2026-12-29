@@ -1,0 +1,43 @@
+{
+ "id": "utilites-sysbeep",
+ "docs": [
+  {
+   "file": "sysbeep.zip/SYSBEEP/README.TXT",
+   "kind": "text",
+   "text": "Newton SysBeep by DMP Systems\n-----------------------------\n\n\nWhat Does SysBeep Do ?\n---------------------\n\nSysBeep is a small program to give you a different beep sound. Two packages are included. One says \"Uh OH\", the other, \"What the Hell ?\". You may install only one package at a time. Just run it once after installing (or reseting) to activate the new sound. It overrides the normal System Beep routine.\n\nNow, when you get an alert, you will hear \"Uh Oh\" or \"What the Hell ?\", instead of the alarm sound that you selected in the Preferences Section. To cancel this new beep sound, you need to remove the package or reset your machine. If you install it in internal memory (it's about 12k), it won't holler at you when you remove a card.\n\n\nWhy a new beep sound ?\n---------------------\nJust because I got bored with the current sounds, I wrote a program to be able to use any sound that I had on my mac. Also, people seem to think more of a computer that talks rather than just a silly beep.  I complied it into the program with the Apple Newton Toolkit.  Look for the source code in the NEWTDEV section of CIS.\n\n\nWho did the Voice ?\n-----------------\n\nThe \"Uh Oh\" voice is Ashley Barnard, of the Arizona Mac Users Group.  She recorded several versions of \"Uh Oh\" and then I selected one. It was amplified, normalized & tweeked with Sample Editor 1.0.3 .\n\nThe \"What the Hell ?\" voice is by her mom , Joey Baker. It also was edited with Sample Editor 1.0.3 .\n\n\nThis program has been tested on an original Newton with OS 1.05 and on a MP110 OS 1.3 .\n\n\nDistribution:\n------------\nSysBeep may be freely distributed on any non-profit media and/or Information services (this includes disks, Compuserve, AppleLink, etc) under the condition that the package and documentation shall not be altered in any way shape or form. Commercial  distribution is prohibited.  Any company wishing to include this in a shareware type disk shall need to contact me and agree to my terms and conditions.\n\n\nThe Legal Stuff:\n----------------\n\nDISCLAIMER\n No warranty, express or implied, is made with respect to this software, including, without limitation, any implied warranties of merchantability and fitness for any particular purpose. I do not warrant that the function of the software will meet customers requirements, or will operate in the manner desired by customer or that the software shall be error free. I shall not, under any circumstance, be liable to customer or third party for any special, incidental, or consequential damages, including but not limited to the loss of data or information of any kind, loss of profit, or liability to third parties, however caused, whether by the act or negligence, of use or inability to use or otherwise. It is recognized that the equipment this software is used on contains memories or  data or other things that may be valuable to the customer or a third party. In no event shall I be liable to the customer or any third party if any such data or memory or other things are lost or changed or destroyed, regardless of the cause of any such loss or change or destruction, directly or indirectly arising from customers use misuse or inability to use the software either separately or in conjunction with other equipment.\n\nWho owns this Software:\n----------------------\nThe program in this package belongs exclusivly to me: David Pompea, DMP Systems. The program remains owned by DMP Systems. The program and documentation are Copyright © 1994 DMP Systems, all rights reserved.   This software may not be disassembled or altered. This documentation is copyrighted by DMP Systems and may not be reproduced or copied by any means including, but not limited to photocopier, computer, transcribed, verbal, mental telepathy or any other way. The SysBeep program was developed using the Newton Toolkit, which is Copyright © 1992-1993 Apple Computer, Inc.  DMP Systems accepts no responsibility or liability for the product or what it might do to your Newton.  You use this program at your own risk!  Newton and NTK are registered trademarks of Apple Computer, Inc.\n\n\nThanks for reading all the way to the end!\n\nComments & Questions to:\n\nDavid M. Pompea\nDMP Systems\n62 Brittany Circle\nRochester, NY 14618\n\nCIS: 74736,172",
+   "chars": 4243
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "sysbeep.zip",
+   "size": 19610,
+   "role": "archive",
+   "download": "added/utilites/SysBeep/sysbeep.zip",
+   "added": true
+  },
+  {
+   "file": "sysbeep.zip/SYSBEEP/SBUHOH.PKG",
+   "size": 12156,
+   "role": "package",
+   "download": "unpacked/659f3db94837/SBUHOH.PKG",
+   "added": true
+  },
+  {
+   "file": "sysbeep.zip/SYSBEEP/SBWTH.PKG",
+   "size": 13924,
+   "role": "package",
+   "download": "unpacked/84eaaf281ab2/SBWTH.PKG",
+   "added": true
+  },
+  {
+   "file": "sysbeep.zip/SYSBEEP/README.TXT",
+   "size": 4314,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

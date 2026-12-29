@@ -1,0 +1,36 @@
+{
+ "id": "utilites-rotatebook",
+ "docs": [
+  {
+   "file": "RotateBook.zip/bookpatch-3.txt",
+   "kind": "text",
+   "text": "// RotateBook\n// a patch to Copperfield (the internal NewtonBook viewer) to automatically\n// rotate the screen\n\nknownGlobalFunctions.GetOrientation := 0;\nknownGlobalFunctions.SetScreenOrientation := 1;\n\nInstallScript := func(partFrame, removeFrame)\nbegin\n\t//try\n\tGetRoot().copperfield._proto := {\n\t\t_proto: GetRoot().copperfield._proto,\n\t\tBuildDisplayParams: func()\n\t\tbegin\n    \t\tlocal pgsize;\n\t   \t\t// check the current screen dimensions vs. the size of the book\n    \t\t// I guess for sanity's sake we should also check if there is no way\n    \t\t// the book will fit in the screen - check for 120/130 vs. 2000 vs. eMate\n    \t\tpgsize := :PageSize(nil);\n    \t\tif pgsize.width > displayparams.appAreaWidth or pgsize.height > displayparams.appAreaHeight then\n    \t\tbegin\n    \t\t\t\t// we need to change the screen orientation\n    \t\t\t\t// note that we always set to a sane orientation for all\n    \t\t\t\t// platforms.  This should really all be replaced with\n    \t\t\t\t// checks for machine types etc.\n    \t\t\t\t// yes, I know that SetScreenOrientation() only works for 2.1.\n    \t\t\t\tlocal int theorientation, neworientation;\n    \t\t\t\tlocal sysinfo;\n    \t\t\t\tsysinfo := Gestalt(kGestalt_SystemInfo);\n    \t\t\t\tGetRoot():LockScreen(true);\n    \t\t\t\ttheorientation := GetOrientation();\n    \t\t\t\t// the Gestalt docs say that this is improper, but somehow I don't think Apple\n    \t\t\t\t// is going to change the values anytime soon...\n    \t\t\t\tif BeginsWith(sysinfo.ROMVersionString, \"2.0\") then\n    \t\t\t\tbegin\n    \t\t\t\t\t// only do valid orientations for 2.0 machines\n    \t\t\t\t\tif theorientation = 0 or theorientation = 2 then neworientation := 3;\n    \t\t\t\t\telse if theorientation = 1 or theorientation = 3 then neworientation := 0;\n    \t\t\t\tend;\n    \t\t\t\tif BeginsWith(sysinfo.ROMVersionString, \"2.1\") then\n    \t\t\t\tbegin\n    \t\t\t\t\tif theorientation = 0 or theorientation = 2 then neworientation := 1;\n    \t\t\t\t\tif theorientation = 1 or theorientation = 3 then neworientation := 2;\n    \t\t\t\tend;\n    \t\t\t\tSetScreenOrientation(neworientation);\n    \t\t\t\tGetRoot():LockScreen(nil);\n\t   \t\tend;\n\n\t\t\t// the rest of this code is the ROM/patched version of the function - sets up the book form etc.\n\t\t\tlocal thedisplayparams, thepagesize, isbnentry, modheight;\n\t\t\tthedisplayparams := displayParams;\n\t\t\tthepagesize := :PageSize(nil);\n\t\t\tthepagesize.width := min(thepagesize.width, thedisplayparams.appAreaWidth);\n\t\t\tthepagesize.height := min(thepagesize.height, thedisplayparams.appAreaHeight);\n\t\t\tisbnentry := :GetLibraryEntry(isbn);\n\t\t\tmodheight := thepagesize.height + 18;\n\t\t\tself.dpCu := {};\n\t\t\tif pagesShowing <> 1 then (pagesShowing := 1);\n\t\t\tif thedisplayparams.appAreaWidth >= thepagesize.width * 2 + 15 and thedisplayparams.appAreaHeight >= thepagesize.height then\n\t\t\t\t(if band(isbnentry.flags, 2) = 0 then (pagesShowing := 2));\n\t\t\tdpCu.fullBar := true;\n\t\t\tif thedisplayparams.appAreaHeight < modheight then\n\t\t\tbegin\n\t\t\t\tdpCu.fullBar := nil;\n\t\t\t\tmodheight := thedisplayparams.appAreaHeight;\n    \t\tend;\n    \t\tif thedisplayparams.appAreaWidth >= thepagesize.width and thedisplayparams.appAreaHeight >= modheight then\n    \t\tbegin\n    \t\t\tdpCu.left := (thedisplayparams.appAreaWidth - thepagesize.width - 6) div 2;\n    \t\t\tif dpCu.fullBar = nil\n    \t\t\t\tthen (dpCu.top := 0);\n    \t\t\telse begin\n    \t\t\t\tdpCu.top := thedisplayparams.appAreaHeight - thepagesize.height - 18 - 6 - 4;\n    \t\t\t\tdpCu.top := max(0, dpCu.top);\n    \t\t\t\tdpCu.top := dpCu.top div 2;\n    \t\t\tend;\n    \t\t\tif pagesShowing = 2 then\n    \t\t\tbegin\n    \t\t\t\tdpCu.left := self.dpCu.left - thepagesize.width - 15 - 6;\n    \t\t\t\tdpCu.width := thepagesize.width * 2 + 15;\n    \t\t\tend;\n    \t\t\telse (dpCu.width := thepagesize.width);\n    \t\t\tdpCu.height := modheight;\n    \t\t\tif thedisplayparams.appAreaHeight = modheight and thedisplayparams.appAreaWidth = thepagesize.width\n    \t\t\t\tthen (self.floating := nil);\n    \t\t\telse (if thedisplayparams.appAreaHeight = modheight or thedisplayparams.appAreaWidth = thepagesize.width\n    \t\t\t\tthen (self.floating := 'Partial);\n    \t\t\t\telse (self.floating := true));\n    \t\tend;\n    \t\telse begin\n    \t\t\tdpCu.left := 0;\n    \t\t\tif thedisplayparams.fullBar = nil\n    \t\t\t\tthen (dpCu.top := 0);\n    \t\t\telse (dpCu.top := thedisplayparams.appAreaHeight - thepagesize.height - 18);\n    \t\t\tself.floating := nil;\n    \t\t\tdpCu.width := thepagesize.width;\n    \t\t\tdpCu.height := modheight;\n    \t\tend;\n\n    \t\tif dpCu.left < 0\n    \t\t\tthen (dpCu.left := (displayParams.appAreaWidth - dpCu.width) div 2);\n\n    \tend\n\t}\n\t//onexception |evt.ex| do nil;\nend;\n\n\n// restore the systempatched BuildDisplayParams function\nRemoveScript := func(removeFrame)\nbegin\n\tGetRoot().copperfield._proto := {\n\t\t_proto: GetRoot().copperfield._proto,\n\t\tBuildDisplayParams: func()\n\t\tbegin\n\t\t\tinherited:BuildDisplayParams();\n\t\t\tlocal Local1;\n\t\t\tif dpCu.left < 0\n\t\t\t\tthen (dpCu.left := (displayParams.appAreaWidth - dpCu.width) div 2);\n\t\t\tLocal1 := :PageSize(nil);\n\t\t\tif Local1.width > displayParams.appAreaWidth or Local1.height > displayParams.appAreaHeight\n\t\t\tthen begin\n\t\t\t\tGetRoot():Notify(3, \"Book\", \"Book layout is larger than the screen.\");\n\t\t\t\tAddDeferredSend(self, 'Close, nil);\n\t\t\t\tdpCu := {left: 0, top: 0, width: 0, height: 0}\n\t\t\tend\n\t\tend\n\t}\nend;",
+   "chars": 5155
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "RotateBook.zip",
+   "size": 3800,
+   "role": "archive",
+   "download": "added/utilites/RotateBook/RotateBook.zip",
+   "added": true
+  },
+  {
+   "file": "RotateBook.zip/RotateBook10.pkg",
+   "size": 3800,
+   "role": "package",
+   "download": "unpacked/491b907bddc4/RotateBook10.pkg",
+   "added": true
+  },
+  {
+   "file": "RotateBook.zip/bookpatch-3.txt",
+   "size": 5296,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

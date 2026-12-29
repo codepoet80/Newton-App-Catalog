@@ -1,0 +1,49 @@
+{
+ "id": "games-knightinminefield1-0",
+ "docs": [
+  {
+   "file": "knight-10.sit/Knight1.0/readme.txt",
+   "kind": "text",
+   "text": "readme.txt for Knight in Minefield v1.0  3/3/96\n\n     ====================================\n       Knight in Minefield version 1.0\n     Copyright (c)1996, Namba One Systems\n          by Kimiko & Tetuso Namba\n            All rights reserved.\n     ====================================\n\n\n1. Introduction\n\n  This is a game program for the Newton. It's another \"Minefield\" game\n  with a few twists. The object is to reach a goal by crossing a\n  minefield, hopping like a Knight in chess game.\n\n  If you like this game, please try our \"Little Peking\" and \"RepTile\".\n  They also are freeware Newton games.\n\n\n2. Distribution of This Program\n\n  This program is freeware. You are free to give it away to your friends and\n  family members. Be sure to pass this readme file along with the program.\n\n  If you upload this program to a BBS or FTP site, please notify us by\n  sending email afterwards.\n\n\n3. Requirements\n\n  This program was tested on the MP-120 with Newton OS 1.3. It should\n  work on other models with the same OS. It should work on the OS 2.0 as\n  well, although we have not tested yet.\n\n  The program takes up about 51KB of memory and consumes about 15KB of heap.\n\n\n4. How to Play\n\n  A. Start A New Game\n\n    When you start the game for the first time, a game board appears after\n    a little pause. On the board you will see:\n\n       o Knight    -- shown as a black square\n       o Goal      -- black circle inside black square\n       o Obstacles -- grey square\n       o Empty Space -- white square.\n\n    Mines are hidden somewhere in the empty spaces. If you step on one of\n    the mines, the game is over.\n\n    Each time you press the [New Game] button on screen, you get a new board\n    configuration.\n\n  B. Moving the Knight\n\n    Your mission, as a Knight, is to reach the goal by hopping merrily\n    across the minefield. Being a Knight, you must move like a Knight --\n    two steps forward and one step sideways, two steps sideways and one step\n    forward, and so on.\n\n    You cannot land on obstacles (grey squares). They are there to bother\n    and confuse you.\n\n  C. Detecting Mines\n\n    When you come close to mines, you see a back square with a number\n    (1 thru 7) on. The digit indicates the number of mines hidden within\n    one hop range. Note that this one \"hop\" is a one \"Knight hop\". Mines\n    may NOT be hidden in the adjacent locations.\n\n    If you see numbers higher than 2, you should choose ather paths.\n\n  D. Mine Count\n\n    You can choose the number of mines on the board from the [Mine Count]\n    picker located in the upper left corner of screen.\n\n    As you request more mines, you get more obstacles and higher potential\n    score points.\n\n  E. Take a Peek\n\n    It's possible to display all mines momentarily by tapping the [Peek]\n    button located next to the [New Game] button. Your score, however, gets\n    reduced by half the current points. Don't do this too often.\n\n  F. Score Records\n\n    Top ten scores are kept. To view the records, tap [Hi Score] after pressing\n    the [i] button.\n\n  G. Undo Moves\n\n    Sorry, no undo's. Such is life.\n\n\n5. Please Donate\n\n  Writing a program and maintaining it takes a lot of efforts. If you find this\n  program interesting, please donate some money to us.  We are going to port this\n  program to OS2.0 as soon as we obtain the new MP-120. Comments, bug reports\n  and suggestions are welcome.\n\n  Ms. Kimiko Namba\n  46-11-203 Minami-cho, Itabashi,\n  Tokyo 173, Japan\n\n  phone: +81-3-3530-8058\n  fax:   +81-3-5966-9243\n  email: gcg00536@niftyserve.or.jp\n\n\n6. Update History\n\n  V1.0  03/03/96   Newly created.\n\n-- Thank you. --",
+   "chars": 3603
+  },
+  {
+   "file": "knight-10.sit/Knight1.0/能書き.txt",
+   "kind": "text",
+   "text": "readme.txt for Knight in Minefield v1.0  3/3/96\n\n     ====================================\n       Knight in Minefield version 1.0\n     Copyright (c)1996, Namba One Systems\n          by Kimiko & Tetuso Namba\n            All rights reserved.\n     ====================================\n\nÇPÅDÇÕÇ∂ÇﬂÇ…\n\nÅ@NewtonópÇ…Ç¢ÇÌÇ‰ÇÈÅuínóãÉQÅ[ÉÄÅvÇçÏÇ¡ÇƒÇ›Ç‹ÇµÇΩÅBí èÌÇÃínóãï®\nÅ@Ç∆à·Ç¡ÇƒÅAìÆÇ´ÇÕè´ä˚ÇÃÅuåjînîÚÇ—ÅvÇ…å¿ÇÁÇÍÇƒÇ¢Ç‹Ç∑ÅBâÊñ Ç…ÇÕè·\nÅ@äQï®Ç™åªÇÍÇÈÇÃÇ≈ÅAÇªÇÍÇîÇØÇ»Ç™ÇÁÉSÅ[ÉãÇ…ìûíBÇ∑ÇÍÇŒÉQÅ[ÉÄèIóπ\nÅ@Ç≈Ç∑ÅB\n\nÅ@éÑÇΩÇøÇ™çÏÇ¡ÇΩÉQÅ[ÉÄÇÕÇ±ÇÃëºÇ…Ç‡ÅAÅuè¨ñkãûÅvÅAÅuÉåÉvÉ^ÉCÉãÅvÇ™\nÅ@Ç†ÇËÇ‹Ç∑ÇÃÇ≈ÅAÇ®ééÇµâ∫Ç≥Ç¢ÅBÇ∑Ç◊ÇƒÉtÉäÅ[ÉEÉFÉAÇ≈Ç∑ÅB\n\n\nÇQÅDÉvÉçÉOÉâÉÄÇÃîzïzÇ…Ç¬Ç¢Çƒ\n\nÅ@Ç±ÇÃÉ\\ÉtÉgÇÕÉtÉäÅ[ÉEÉFÉAÇ≈Ç∑ÅBé©óRÇ…óFíBÇ‚ímêlÇ…îzïzÇµÇƒâ∫Ç≥Ç¢ÅB\nÅ@ÇµÇ©ÇµÅAÇ±ÇÃÉ\\ÉtÉgÉEÉFÉAÇîzïzÇ∑ÇÈÇ±Ç∆Ç…ÇÊÇ¡ÇƒÅAã‡ëKìIóòâvÇéÛ\nÅ@ÇØÇÈÇ±Ç∆ÇÕãñÇ≥ÇÍÇ‹ÇπÇÒÅB\n\nÅ@Ç‹ÇΩÅAëºÇÃBBSÇ‚ÉlÉbÉgÉèÅ[ÉNÉTÅ[ÉrÉXìôÇ…ì]ç⁄Ç∑ÇÈèÍçáÇÕÅAéñå„ïÒçê\nÅ@Ç≈åãç\\Ç≈Ç∑Ç©ÇÁÅAçÏé“Ç…Ç≤àÍïÒâ∫Ç≥Ç¢ÅB\n\n\nÇRÅDìÆçÏä¬ã´\n\nÅ@åªç›MP-120 (Newton OS v1.3)Ç≈ÇµÇ©ìÆçÏÇämîFÇµÇƒÇ¢Ç‹ÇπÇÒÇ™ÅAëºÇÃ\nÅ@ã@éÌÇ≈Ç‡ìÆÇ≠ÇÕÇ∏Ç≈Ç∑ÅBOS2.0Ç…ä÷ÇµÇƒÇÕïsñæÇ≈Ç∑Ç™ëΩï™ìÆÇ≠Ç≈ÇµÇÂÇ§ÅB\n\nÅ@ÉÅÉÇÉäÇÕñÒ51KBïKóvÇ≈Ç∑ÅBÇ‹ÇΩÅAÉqÅ[ÉvÇñÒ15KBè¡îÔÇ∑ÇÈÇÃÇ≈ÅAÉqÅ[\nÅ@ÉvÇ™è≠Ç»Ç¢ï˚ÇÕÅAëºÇÃÉAÉvÉäÉPÅ[ÉVÉáÉìÇçÌèúÇµÇΩï˚Ç™ó«Ç¢Ç©Ç‡ÇµÇÍ\nÅ@Ç‹ÇπÇÒÅB\n\n\nÇSÅDóVÇ—ï˚\n\nÅ@Ç`ÅDÉQÅ[ÉÄÇÃäJén\n\nÅ@Å@ÉvÉçÉOÉâÉÄÇç≈èâÇ…óßÇøÇ†Ç∞ÇÈÇ∆ÅAè≠Çµéûä‘ÇÇ®Ç¢ÇƒÇ©ÇÁÅAÉ{Å[Éh\nÅ@Å@Ç™âÊñ Ç…åªÇÍÇ‹Ç∑ÅBäGÇÃà”ñ°ÇÕà»â∫ÇÃí ÇËÇ≈Ç∑ÅB\n\nÅ@Å@Å@ÅúçïÇ¢éläpÅ@Å@Å@Å|ÉXÉ^Å[Égínì_ÅBÇ±Ç±Ç©ÇÁénÇﬂÇƒâ∫Ç≥Ç¢ÅB\nÅ@Å@Å@Åúçïä€Å@Å@Å@Å@Å@Å|ÉSÅ[Éãínì_ÅBÇ±Ç±Ç‹Ç≈ìûíBÇµÇƒâ∫Ç≥Ç¢ÅB\nÅ@Å@Å@ÅúÉOÉåÅ[ÇÃéläpÅ@Å|è·äQï®ÅBÇ±Ç±Ç…ÇÕçsÇØÇ‹ÇπÇÒÅB\nÅ@Å@Å@ÅúãÛîíÅ@Å@Å@Å@Å@Å|ínóãÇ™âBÇÍÇƒÇ¢ÇÈÇ©Ç‡ÇµÇÍÇ‹ÇπÇÒÅBÅ@\n\nÅ@Å@âÊñ â∫ÇÃÅuNew GameÅvÇÃÉ{É^ÉìÇÉNÉäÉbÉNÇ∑ÇÈìxÇ…êVÇµÇ¢ÉpÉ^Å[Éì\nÅ@Å@Ç™åªÇÍÇ‹Ç∑ÅBÇΩÇæÇµÅAÇ±ÇÃÉ{É^ÉìÇÉQÅ[ÉÄÇÃìríÜÇ≈âüÇ∑Ç∆ÅAÇªÇÍÇ‹\nÅ@Å@Ç≈ÇÃÉXÉRÉAÇ»Ç«ÇÕÇ∑Ç◊ÇƒÉNÉäÉAÇ≥ÇÍÇƒÇµÇ‹Ç¢Ç‹Ç∑ÅB\n\nÅ@ÇaÅDãÓÇÃìÆÇ©Çµï˚\n\nÅ@Å@ìÆÇ´ÇÕè´ä˚ÇÃÅuåjînîÚÇ—ÅvÇÃÇ›Ç™ãñÇ≥ÇÍÇƒÇ¢Ç‹Ç∑ÅBÇ¬Ç‹ÇËÅAëOÇ…ÇQÇ¬\nÅ@Å@â°Ç…ÇPÇ¬ÅAâ°Ç…ÇQÇ¬ÅEëOÇ…ÇPÇ¬ÇÃÇÊÇ§Ç…ìÆÇ´Ç‹Ç∑ÅBÉXÉ^Å[Égínì_Åiçï\nÅ@Å@Ç¢éläpÅjÇ©ÇÁénÇﬂÇƒâ∫Ç≥Ç¢ÅBÉSÅ[ÉãÅiçïä€ÅjÇ…ìûíBÇµÇΩéûì_Ç≈ÉQÅ[ÉÄ\nÅ@Å@èIóπÇ≈Ç∑ÅB\n\nÅ@Å@è·äQï®ÅiÉOÉåÅ[ÇÃéläpÅjÇ™ç›ÇÈÇ∆Ç±ÇÎÇ…ÇÕçsÇØÇ‹ÇπÇÒÅB\n\nÅ@ÇbÅDínóãÇÃíTím\n\nÅ@Å@ínóãÇ™ãﬂÇ≠Ç…ç›ÇÈÇ∆Ç´ÇÕÅAçïÇ¢éläpÇÃíÜÇ…êîéöÅiÇPÇ©ÇÁÇVÅjÇ™åªÇÍÇ‹\nÅ@Å@Ç∑ÅBêîéöÇ™ÅuÇPÅvÇÃèÍçáÇÕÅAàÍï‡êÊÇÃínì_Ç…ínóãÇ™ÇPå¬âBÇ≥ÇÍÇƒÇ¢ÇÈ\nÅ@Å@Ç∆åæÇ§à”ñ°Ç≈Ç∑ÅBìØólÇ…ÅuÇQÅvÇÃèÍçáÇÕínóãÇ™ÇQå¬Ç∆Ç»ÇËÇ‹Ç∑ÅB\n\nÅ@Å@ÇΩÇæÇµÅAÇ±Ç±ÇÃàÍï‡ÇÕÅuåjînîÚÇ—ÅvÇÃàÍï‡Ç≈Ç∑ÇÃÇ≈ÅAÇ∑ÇÆó◊ÇËÇ…Ç†ÇÈ\nÅ@Å@Ç∆åæÇ§à”ñ°Ç≈ÇÕÇ†ÇËÇ‹ÇπÇÒÅB\n\nÅ@ÇcÅDínóãÇÃêî\n\nÅ@Å@âBÇµÇƒÇ®Ç≠ínóãÇÃêîÇÕâÊñ ç∂è„ÇÃÅuMine CountÅvÉsÉbÉJÅ[Ç©ÇÁëIëÇ≈\nÅ@Å@Ç´Ç‹Ç∑ÅBêîÇÕÇPÇOÇ©ÇÁÇRÇOÇ‹Ç≈Ç≈Ç∑ÅBínóãÇÃêîÇëùÇ‚Ç∑Ç∆ÅAè·äQï®Ç‡\nÅ@Å@ëùÇ¶ÅAìñëRìæì_Ç‡çÇÇ≠Ç»ÇËÇ‹Ç∑ÅB\n\nÅ@ÇdÅDÉYÉãÇÇµÇƒÇ›ÇÈ\n\nÅ@Å@âÊñ â∫ÇÃÅuPeekÅvÉ{É^ÉìÇâüÇ∑Ç∆ÅAâBÇÍÇƒÇ¢ÇÈínóãÇ™ÅAè≠ÇµÇÃä‘å©Ç¶\nÅ@Å@Ç‹Ç∑ÅBÇµÇ©ÇµÅAìæì_Ç™åªç›ÇÃîºï™Ç…Ç»Ç¡ÇƒÇµÇ‹Ç§ÇÃÇ≈ÅAóêópÇÕîÇØÇ‹\nÅ@Å@ÇµÇÂÇ§ÅB\n\nÅ@ÇeÅDìæì_ãLò^\n\nÅ@Å@ÉSÅ[ÉãÇ…ìûíBÇµÇΩéûì_Ç≈ÅAÉQÅ[ÉÄÇÃìæì_Ç™ãLò^Ç≥ÇÍÇ‹Ç∑ÅBç≈çÇìæì_\nÅ@Å@ÇÃãLò^Çï\\é¶Ç∑ÇÈÇ…ÇÕâÊñ â∫ÇÃÅuiÅvÉ{É^ÉìÇâüÇµÇƒÅuHi ScoreÅvÇ\nÅ@Å@ëIëÇµÇƒâ∫Ç≥Ç¢ÅB\n\nÅ@ÇfÅDUndo\n\nÅ@Å@Undoã@î\\ÇÕÇ†ÇËÇ‹ÇπÇÒÇÃÇ≈ÅAÇ‚ÇËíºÇµÇÕÇ≈Ç´Ç‹ÇπÇÒÅB\nÅ@Å@\n\nÇTÅDéxâáÅEäÒïtÇÃÇ®äËÇ¢\n\nÅ@ÉtÉäÅ[ÉEÉFÉAÇ∆åæÇ¡ÇƒÇ‡ÅAäJî≠Ç…ÇÕÇªÇÍÇ»ÇËÇÃéûä‘Ç∆òJóÕÇ™ïKóvÇ≈Ç∑ÅB\nÅ@Ç≥ÇÁÇ…ó«Ç¢ÉvÉçÉOÉâÉÄÇ…ÇµÇƒÇ¢Ç≠ÇΩÇﬂÇ…Ç‡ÅAäFÇ≥ÇÒÇÃéxâáÅEäÒïtÇ»Ç«\nÅ@ÇÇ®äËÇ¢ÇµÇ‹Ç∑ÅBÇ≤à”å©ÅAÉoÉOÇÃïÒçêÇ‚äÒïtã‡Åiê}èëåîÅAÇ®Ç‡ÇøÇ·åîÅA\nÅ@ÉrÅ[ÉãåîìôÅjÇâ∫ãLÇÃèZèäÇ‹Ç≈Ç®äÒÇπÇ≠ÇæÇ≥Ç¢ÅB\n\nÅ@ìÔîgÅ@ìNïvÅEãMî¸éq\n\nÅ@Åß173 ìåãûìsî¬ã¥ãÊìÏí¨46-11-203\n  email: GCG00536@niftyserve.or.jp\n\n\nÇUÅDÉAÉbÉvÉfÅ[ÉgÇÃãLò^\n\n 03/03/96 Version 1.0\têVãKçÏê¨\n\n -- end of file --",
+   "chars": 3419
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "knight-10.sit",
+   "size": 35752,
+   "role": "archive",
+   "download": "added/games/KnightInMinefield1.0/knight-10.sit",
+   "added": true
+  },
+  {
+   "file": "knight-10.sit/Knight1.0/Knight10.pkg",
+   "size": 51608,
+   "role": "package",
+   "download": "unpacked/63ef71ef9e78/Knight10.pkg",
+   "added": true
+  },
+  {
+   "file": "knight-10.sit/Knight1.0/能書き.txt",
+   "size": 3424,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "knight-10.sit/Knight1.0/readme.txt",
+   "size": 3668,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

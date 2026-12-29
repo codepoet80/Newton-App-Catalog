@@ -1,0 +1,71 @@
+{
+ "id": "applications-astronomy-planetfinder1-0",
+ "docs": [
+  {
+   "file": "PlanetFinder.txt",
+   "kind": "text",
+   "text": "Planet Finder v1.0 ReadMe file\nDate: 20 October 1999\n\nArmchair astronomers, casual observers, and archaeo-astronomers will rejoice with the use of Planet Finder. No longer is it necessary to carry around printouts of an ephemeris. Now you can explore the heavens, compare ancient observations, or just find out when the Sun goes down, right in the palm of your hand. No need to perform lengthy calculations by your hand calculator - Planet Finder does it all for you.\n\nPlanet Finder’s calendar does not rely on the Operating System date system so you can browse any date in history. A word of caution though, the position algorithm (like any) gets increasingly inaccurate as the date gets very far from the present. Observations in Ptolemy’s Almagest dating 150 AD have come very close to what Planet Finder will give you. It is fair to say that the algorithms are usable for 3000 years from the present. The current algorithm is accurate to one arcminute within 300 years of the present, outside of that maybe as much as a degree? Of course Pluto is about 15 times more inaccurate since we have only been watching it for about a quarter of its orbit.\n\nPlanet Finder is an astronomical calculator for the Newton 2.x operating system. It has been tested on an MP2100, please let Prism Research know if it operates on any other machine including NOS 1.x. The application is divided into two parts, the engine (AstroLib) and the interface (Planet Finder). AstroLib is a powerful prototype of astronomy routines that can be imported into any application. Planet Finder will not operate unless AstroLib is loaded onto the Newton first.\n\nPlanet Finder is released as Honorware, i.e. if you have honor, you will pay Prism Research US$10 for the two years of research it took to put this little application together. An update will be continually released on the NewtsPrism website as long as people have honor. There are no passwords or obnoxious windows popping up. The downloaded version is the fully working version.\n\nIn the future, Prism Research intends to write other astronomy and astrology applications which utilize the existing AstroLib library of routines.\n\nQuestions on the various parts of Planet Finder may be answered by the onboard help. If not, don’t hesitate to contact Prism Research at <a href=\"mailto:newtsprism@aol.com\">newtsprism@aol.com</a>\n\nJonathan Kipling Knight\nOwner/Programmer\nPrism Research\n6940 N. Academy Blvd. PMB #332\nColorado Springs, CO 80918\n\nThe following list is the known issues which will be fixed in future versions. If your desires are not in the present version and not in this list, please e-mail your request to <a href=\"mailto:newtsprism@aol.com\">newtsprism@aol.com</a>\n\n1) No pretty icon in the Extras Drawer.\n\n2) Current the print button only prints the text to the Inspector. Future versions will route printing to a printer or the notepad.\n\n3) No calendar picker for Mayan or Quiche calendars. They are currently defaulted to the Gregorian calendar picker.\n\n4) Time and time zone are not updated consistently though most of the time it is.\n\n5) Horizon coordinates and rise/set times will drift apart when dates are far into the past (first Millennium). This issue deals with the lost significant figures in the calculations. Tough issue to solve with present algorithm.\n\n6) Not all of the help pages fit within the help window. Need some tweaking.\n\n7) The check boxes for atmospheric effects and continuous update are not saved. This may be a good thing, or it may not.",
+   "chars": 3514
+  },
+  {
+   "file": "PlanetFinder.hqx/Planet Finder v1.txt",
+   "kind": "text",
+   "text": "Planet Finder v1.0 ReadMe file\nDate: 20 October 1999\n\nArmchair astronomers, casual observers, and archaeo-astronomers will rejoice with the use of Planet Finder.  No longer is it necessary to carry around printouts of an ephemeris.  Now you can explore the heavens, compare ancient observations, or just find out when the Sun goes down, right in the palm of your hand.  No need to perform lengthy calculations by your hand calculator - Planet Finder does it all for you.\n\nPlanet Finder's calendar does not rely on the Operating System date system so you can browse any date in history.  A word of caution though, the position algorithm (like any) gets increasingly inaccurate as the date gets very far from the present.  Observations in Ptolemy's Almagest dating 150 AD have come very close to what Planet Finder will give you.  It is fair to say that the algorithms are usable for 3000 years from the present.  The current algorithm is accurate to one arcminute within 300 years of the present, outside of that maybe as much as a degree?  Of course Pluto is about 15 times more inaccurate since we have only been watching it for about a quarter of its orbit.\n\nPlanet Finder is an astronomical calculator for the Newton 2.x operating system.  It has been tested on an MP2100, please let Prism Research know if it operates on any other machine including NOS 1.x.  The application is divided into two parts, the engine (AstroLib) and the interface (Planet Finder).  AstroLib is a powerful prototype of astronomy routines that can be imported into any application.  Planet Finder will not operate unless AstroLib is loaded onto the Newton first.\n\nPlanet Finder is released as Honorware, i.e. if you have honor, you will pay Prism Research US$10 for the two years of research it took to put this little application together.  An update will be continually released at http://hometown.aol.com/NewtsPrism as long as people have honor.  There are no passwords or obnoxious windows popping up.  The downloaded version is the fully working version.\n\nIn the future, Prism Research intends to write other astronomy and astrology applications which utilize the existing AstroLib library of routines.\n\nQuestions on the various parts of Planet Finder may be answered by the onboard help.  If not, don't hesitate to contact Prism Research at NewtsPrism@aol.com.\n\nJonathan Kipling Knight\nOwner/Programmer\nPrism Research\n6940 N. Academy Blvd. PMB #332\nColorado Springs, CO 80918\n\nThe following list is the known issues which will be fixed in future versions.  If your desires are not in the present version and not in this list, please e-mail your request to NewtsPrism@aol.com.\n\n1) No pretty icon in the Extras Drawer.\n\n2) Current the print button only prints the text to the Inspector.  Future versions will route printing to a printer or the notepad.\n\n3) No calendar picker for Mayan or Quiche calendars.  They are currently defaulted to the Gregorian calendar picker.\n\n4) Time and time zone are not updated consistently though most of the time it is.\n\n5) Horizon coordinates and rise/set times will drift apart when dates are far into the past (first Millennium).  This issue deals with the lost significant figures in the calculations.  Tough issue to solve with present algorithm.\n\n6) Not all of the help pages fit within the help window.  Need some tweaking.\n\n7) The check boxes for atmospheric effects and continuous update are not saved.  This may be a good thing, or it may not.",
+   "chars": 3471
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "PlanetFinder.hqx",
+   "size": 77922,
+   "role": "archive",
+   "download": "added/applications/astronomy/PlanetFinder1.0/PlanetFinder.hqx",
+   "added": true
+  },
+  {
+   "file": "AstroLib.pkg",
+   "size": 156116,
+   "role": "package",
+   "download": "added/applications/astronomy/PlanetFinder1.0/AstroLib.pkg",
+   "added": true
+  },
+  {
+   "file": "PlanetFinder.hqx/Planet Finder v1.txt",
+   "size": 3473,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "PlanetFinder.hqx/Planet Finder.pkg",
+   "size": 44068,
+   "role": "package",
+   "download": "unpacked/01db5c70485e/Planet Finder.pkg",
+   "added": true
+  },
+  {
+   "file": "PlanetFinder.hqx/AstroLib.pkg",
+   "size": 156116,
+   "role": "package",
+   "download": "unpacked/462f5b4ff886/AstroLib.pkg",
+   "added": true
+  },
+  {
+   "file": "PlanetFinder.pkg",
+   "size": 44068,
+   "role": "package",
+   "download": "added/applications/astronomy/PlanetFinder1.0/PlanetFinder.pkg",
+   "added": true
+  },
+  {
+   "file": "PlanetFinder.txt",
+   "size": 3521,
+   "role": "document",
+   "kind": "text",
+   "download": "added/applications/astronomy/PlanetFinder1.0/PlanetFinder.txt",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

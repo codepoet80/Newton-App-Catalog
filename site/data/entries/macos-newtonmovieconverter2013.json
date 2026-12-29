@@ -1,0 +1,65 @@
+{
+ "id": "macos-newtonmovieconverter2013",
+ "docs": [
+  {
+   "file": "Movie Converter 2013.sit.hqx/Movie Converter 2013/ReadMe",
+   "kind": "text",
+   "text": "11/01/02\n\nNewton Movie Converter is designed to produce movies in the format designed by Lee Moon and Brad Tober.\n\nThe following are the instructions for running the program:\n\n1. Install NTK if you do not already have it. See below.\n2. Launch Newton Movie Converter by double-clicking it,\n   or by dropping a QuickTime movie on the icon.\n3. Select your QuickTime movie if prompted.\n4. Select image size, frame rate and audio encoding. Press Save.\n5. Choose output folder when prompted.\n   DO NOT save to your Movie Converter folder!\n6. Program will run a long time, and show the number of seconds\n   converted as a progress indicator. Then NTK will launch.\n7. Change the movie name and options as desired, then\n   use CMD-1/CMD-2 in NTK to build and install the package.\n\nUse Balloon Help for more info.\n\nYou might need to increase memory allocation for Movie Converter and/or NTK.\nFor a 1.8MB movie, I set the NTK memory to 24MB, with 8MB of main heap and 4MB of build heap.  If you run out of memory when launching NTK, try exiting Movie Converter and then launching NTK by double clicking the project file.\n\n\nDownloading NTK\n\nI am using the complete development archive from UNNA (32MB):\nhttp://www.unna.org/unna/development/NewtonDev/NewtonDev.sit\n\nYou might be able to use just the NTK part:\nhttp://www.unna.org/unna/apple/development/NTK/macntk/NTK164.sea.hqx\nbut I am not sure that it is complete.\n\nIn either case, make sure to adjust your memory settings for NTK in the\nFinder and in the NTK Prefs.\n\n\nMinimum System Requirements:\n\nNewton: NOS 2.1 only (MP2k or eMate)\n\nMac: You need a Mac that can run NTK.\nOne user got Newton Movie Converter to run on a PowerMac 6100 with OS 8.1, 40MB RAM, 61MB virtual by setting the minimum memory size  to 49800K.\n\n\nTroubleshooting\n\nTry converting a smaller movie; you will need a lot of space on the Newt,\nbecause the Newt apparently compresses the movie *after* it is uploaded.\nAs far as the memory requirements on the Mac, you might try reducing the\nmemory settings for Movie Converter\n\n\nVersion History\n\n10/24/02 Beta 1\n10/25/02 Beta 2\n11/01/02 RC 1\n11/29/02 RC 2   Added progress dialog\n\n\nCredits:\n\n* Paul Guyot, for the MovieToSound Plugin:\nhttp://www.kallisys.com/files/mac/MovieToSound.sit.hqx\n\n* Lee Moon and Brad Tober for creating and enhancing the Newton Movie Player\n\n* and the entire Newton Community for Keeping the Green.\n\n\nLicense\nCopyright (c) 2002, Eric Schneck\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:\n\n    * Redistributions of source code must retain the above copyright notice and the following disclaimer.\n    * Redistributions in binary form must reproduce the above copyright notice and the following disclaimer in the documentation and/or other materials provided with the distribution.\n    * Neither the name of Eric M. Schneck, Inc. nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission.\n\nTHIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDERS OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.",
+   "chars": 3835
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "Movie Converter 2013.sit.hqx",
+   "size": 1408647,
+   "role": "archive",
+   "download": "added/macos/NewtonMovieConverter2013/Movie Converter 2013.sit.hqx",
+   "added": true
+  },
+  {
+   "file": "Movie Converter 2013.sit.hqx/Movie Converter 2013/Newton Movie 2013",
+   "size": 100798,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Movie Converter 2013.sit.hqx/Movie Converter 2013/Movie Layout",
+   "size": 9308,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Movie Converter 2013.sit.hqx/Movie Converter 2013/Movie",
+   "size": 944,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Movie Converter 2013.sit.hqx/Movie Converter 2013/Sound Resources.rsrc",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Movie Converter 2013.sit.hqx/Movie Converter 2013/ReadMe",
+   "size": 3842,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "Movie Converter 2013.sit.hqx/Movie Converter 2013/Newton Movie Converter.rb",
+   "size": 591896,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "Movie Converter 2013.sit.hqx/Movie Converter 2013/Plugins/MovieToSound",
+   "size": 0,
+   "role": "other",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

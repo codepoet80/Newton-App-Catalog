@@ -1,0 +1,498 @@
+{
+ "id": "internet-newtchatfull",
+ "docs": [
+  {
+   "file": "NewtChat.zip/NewtChat/thumb backup nov 9/toc stuffs",
+   "kind": "text",
+   "text": "buddystatus : 0,   //0 = offline      //italics\n               //1 = online       //plain text\n                //2 = new message  //bold\n\n\n'SendFLAPON\n   send literal string \"FLAPON\\r\\n\\r\\n\"\n   get FLAP FLAPON from server (10 bytes)\n      HEADER\n        * (asterisk)\n        1 (frame type)\n        2 byte sequence number (store)\n        2 byte data length (4)\n      DATA\n        4 byte flap version number\n\n'SendFLAPSignOn\n   send flap signon message\n     HEADER\n       *\n       1\n       2 byte sequence number (start at 1)\n       2 byte data length\n     DATA\n       4 byte flap version (1)\n       2 byte TLV tag (1?)\n       2 byte username length\n       N bytes username, no spaces or caps, not null terminated\n\n'SendTocSignOn\n   send toc_signon\n     HEADER\n       *\n       2\n       2 byte sequence num (2)\n       2 byte data len including null termination\n     DATA\n       \"toc_signon login.oscar.aol.com 5190 <User Name> <Roasted Password> english newtchat1<null terminator>\"\n\n   get server SIGNON\n     HEADER\n       *\n       2\n       2 byte num\n       2 byte len\n     DATA\n       \"SIGN_ON:TOC1.0\"\n\n'SendInitDone\n   send toc_init_done\n     HEADER\n       *\n       2\n       2 byte num\n       2 byte len\n     DATA\n       \"toc_init_done<null>\"\n\n'Chatting\n    receive header\n    use len to get rest of data\n    messages:\n      IM_IN:<Source User>:<Auto Response T/F?>:<Message>\n      UPDATE_BUDDY:<Buddy User>:<Online? T/F>:<Evil Amount>:<Signon Time>:<IdleTime>:<UC>\n      ERROR:<Error Code>:Var args\n\n    send messages\n      toc_send_im <Destination User> <Message> [auto]\n      toc_add_buddy <Buddy User 1> [<Buddy User2> [<Buddy User 3> [...]]]\n      toc_remove_buddy <Buddy User 1> [<Buddy User2> [<Buddy User 3> [...]]]",
+   "chars": 1723
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/thumb final vers 1.0/toc stuffs",
+   "kind": "text",
+   "text": "buddystatus : 0,   //0 = offline      //italics\n               //1 = online       //plain text\n                //2 = new message  //bold\n\n\n'SendFLAPON\n   send literal string \"FLAPON\\r\\n\\r\\n\"\n   get FLAP FLAPON from server (10 bytes)\n      HEADER\n        * (asterisk)\n        1 (frame type)\n        2 byte sequence number (store)\n        2 byte data length (4)\n      DATA\n        4 byte flap version number\n\n'SendFLAPSignOn\n   send flap signon message\n     HEADER\n       *\n       1\n       2 byte sequence number (start at 1)\n       2 byte data length\n     DATA\n       4 byte flap version (1)\n       2 byte TLV tag (1?)\n       2 byte username length\n       N bytes username, no spaces or caps, not null terminated\n\n'SendTocSignOn\n   send toc_signon\n     HEADER\n       *\n       2\n       2 byte sequence num (2)\n       2 byte data len including null termination\n     DATA\n       \"toc_signon login.oscar.aol.com 5190 <User Name> <Roasted Password> english newtchat1<null terminator>\"\n\n   get server SIGNON\n     HEADER\n       *\n       2\n       2 byte num\n       2 byte len\n     DATA\n       \"SIGN_ON:TOC1.0\"\n\n'SendInitDone\n   send toc_init_done\n     HEADER\n       *\n       2\n       2 byte num\n       2 byte len\n     DATA\n       \"toc_init_done<null>\"\n\n'Chatting\n    receive header\n    use len to get rest of data\n    messages:\n      IM_IN:<Source User>:<Auto Response T/F?>:<Message>\n      UPDATE_BUDDY:<Buddy User>:<Online? T/F>:<Evil Amount>:<Signon Time>:<IdleTime>:<UC>\n      ERROR:<Error Code>:Var args\n\n    send messages\n      toc_send_im <Destination User> <Message> [auto]\n      toc_add_buddy <Buddy User 1> [<Buddy User2> [<Buddy User 3> [...]]]\n      toc_remove_buddy <Buddy User 1> [<Buddy User2> [<Buddy User 3> [...]]]",
+   "chars": 1723
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/Thumb OSCAR/oscar stuffs",
+   "kind": "text",
+   "text": "* password is xored with these bytes:  F3,26,81,C4,39,86,DB,92,71,A3,B9,E6,53,7A,95,7C\n\n\nFLAP HEADER   6 BYTES\n  *\n  1 byte channel  1=connect  2=data   3 = flap error\n  2 byte sequence num (2)\n  2 byte data len\n\nSNAC HEADER  10 BYTES\n  2 byte family: in this doc SNAC XX,YY stands for family XX subtype YY\n  2 byte subtype\n  2 byte flags: use 0000 where not specified\n  4 byte request-id: used only for client-server requests\n            it seems that the most significant bit has a special meaning,\n            and if it is set the server disconnects you\n\nTLV    type     length     value\n      2 bytes  2 bytes    n bytes\n\n\nSTRINGS never null terminated\n\n\nGet Header\nGet Data\n  Use family/subtype to decode and exe\n\n0xFAMILY      0xTYPE        FUNCTION\n\n1             2   s<-c       Client Ready\n1             3   s->c       Host Ready\n1             6   s<-c       req rate info\n1             7   s->c       Rate response\n1             8   s<-c       Rate ack\n1            14   s<-c       Set privacy flags\n1             e   s<-c       req personal info\n1             f   s->c       personal info\n\n2             4   s<-c       set personal info (no caps)\n\n3             2   s<-c       req buddy rights\n3             3   s->c       buddy rights (ignore)\n3             4   s<-c       add buddy\n3             5   s<-c       remove buddy\n3             b   s->c       online buddy\n3             c   s->c       offline buddy\n\n4             2   s<-c       initial icbm\n4             4   s<-c       req icbm rights\n4             5   s->c       icbm rights (ignore)\n4             6   s<-c       send im\n4             7   s->c       get im  (depends on class)\n\n9             2   s<-c       req bos rights\n9             3   s->c       bos info (ignore)\n9             4   s<-c       unknown\n9             7   s<-c       unknown\n\n\nAIM SIGNON\nConnect to login.oscar.aol.com\nGET  connection ack\nSEND Authorization request  (name, pass, info)\nGET  auth response   (new server, cookie)\n\nConnect to new server\nGET  connection ack\nSEND signon - cookie\nGET  Host ready\n\nSEND rate req\nGET  rate info\nSEND rate ack\n\nSEND privacy flags\n\nSEND user info req\nGET  user info response\n\nSEND more rights request stuff\n\nSEND all buddies\nSEND user info (caps)\nSEND initial icbm\nSEND client ready  close connect window\n\noncoming buddy\noffgoing buddy\nsend im\nreceive im\n\nadd buddy\nremove buddy\n\n\nICQ\nget offline messages\nrefuse all direct connections\nignore roster\ndifferent send / rcv messages",
+   "chars": 2464
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/thumb vers 1.1/toc stuffs",
+   "kind": "text",
+   "text": "buddystatus : 0,   //0 = offline      //italics\n               //1 = online       //plain text\n                //2 = new message  //bold\n\n\n'SendFLAPON\n   send literal string \"FLAPON\\r\\n\\r\\n\"\n   get FLAP FLAPON from server (10 bytes)\n      HEADER\n        * (asterisk)\n        1 (frame type)\n        2 byte sequence number (store)\n        2 byte data length (4)\n      DATA\n        4 byte flap version number\n\n'SendFLAPSignOn\n   send flap signon message\n     HEADER\n       *\n       1\n       2 byte sequence number (start at 1)\n       2 byte data length\n     DATA\n       4 byte flap version (1)\n       2 byte TLV tag (1?)\n       2 byte username length\n       N bytes username, no spaces or caps, not null terminated\n\n'SendTocSignOn\n   send toc_signon\n     HEADER\n       *\n       2\n       2 byte sequence num (2)\n       2 byte data len including null termination\n     DATA\n       \"toc_signon login.oscar.aol.com 5190 <User Name> <Roasted Password> english newtchat1<null terminator>\"\n\n   get server SIGNON\n     HEADER\n       *\n       2\n       2 byte num\n       2 byte len\n     DATA\n       \"SIGN_ON:TOC1.0\"\n\n'SendInitDone\n   send toc_init_done\n     HEADER\n       *\n       2\n       2 byte num\n       2 byte len\n     DATA\n       \"toc_init_done<null>\"\n\n'Chatting\n    receive header\n    use len to get rest of data\n    messages:\n      IM_IN:<Source User>:<Auto Response T/F?>:<Message>\n      UPDATE_BUDDY:<Buddy User>:<Online? T/F>:<Evil Amount>:<Signon Time>:<IdleTime>:<UC>\n      ERROR:<Error Code>:Var args\n\n    send messages\n      toc_send_im <Destination User> <Message> [auto]\n      toc_add_buddy <Buddy User 1> [<Buddy User2> [<Buddy User 3> [...]]]\n      toc_remove_buddy <Buddy User 1> [<Buddy User2> [<Buddy User 3> [...]]]",
+   "chars": 1723
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/Thumb-11/oscar stuffs",
+   "kind": "text",
+   "text": "* password is xored with these bytes:  F3,26,81,C4,39,86,DB,92,71,A3,B9,E6,53,7A,95,7C\nAFAIK at the moment the server does not saves passwords longer than 8 chars\n\n\nFLAP HEADER   6 BYTES\n  *\n  1 byte channel  1=connect  2=data   3 = flap error\n  2 byte sequence num (2)\n  2 byte data len\n\nSNAC HEADER  10 BYTES\n  2 byte family: in this doc SNAC XX,YY stands for family XX subtype YY\n  2 byte subtype\n  2 byte flags: use 0000 where not specified\n  4 byte request-id: used only for client-server requests\n            it seems that the most significant bit has a special meaning,\n            and if it is set the server disconnects you\n\nTLV    type     length     value\n      2 bytes  2 bytes    n bytes\n\n\nSTRINGS never null terminated\n\n\nGet Header\nGet Data\n  Use family/subtype to decode and exe\n\n0xFAMILY      0xTYPE        FUNCTION\n\n1             2   s<-c       Client Ready\n1             3   s->c       Host Ready\n1             6   s<-c       req rate info\n1             7   s->c       Rate response\n1             8   s<-c       Rate ack\n1            14   s<-c       Set privacy flags\n1             e   s<-c       req personal info\n1             f   s->c       personal info\n\n2             4   s<-c       set personal info (no caps)\n\n3             2   s<-c       req buddy rights\n3             3   s->c       buddy rights (ignore)\n3             4   s<-c       add buddy\n3             5   s<-c       remove buddy\n3             b   s->c       online buddy\n3             c   s->c       offline buddy\n\n4             2   s<-c       initial icbm\n4             4   s<-c       req icbm rights\n4             5   s->c       icbm rights (ignore)\n4             6   s<-c       send im\n4             7   s->c       get im  (depends on class)\n\n9             2   s<-c       req bos rights\n9             3   s->c       bos info (ignore)\n9             4   s<-c       unknown\n9             7   s<-c       unknown\n\n\nAIM SIGNON\nConnect to login.oscar.aol.com\nGET  connection ack\nSEND Authorization request  (name, pass, info)\nGET  auth response   (new server, cookie)\n\nConnect to new server\nGET  connection ack\nSEND signon - cookie\nGET  Host ready\n\nSEND rate req\nGET  rate info\nSEND rate ack\n\nSEND privacy flags\n\nSEND user info req\nGET  user info response\n\nSEND more rights request stuff\n\nSEND all buddies\nSEND user info (caps)\nSEND initial icbm\nSEND client ready  close connect window\n\noncoming buddy\noffgoing buddy\nsend im\nreceive im\n\nadd buddy\nremove buddy\n\n\nICQ\nget offline messages\nrefuse all direct connections\nignore roster\ndifferent send / rcv messages",
+   "chars": 2540
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/Thumb-11/toc stuffs",
+   "kind": "text",
+   "text": "buddystatus : 0,   //0 = offline      //italics\n               //1 = online       //plain text\n                //2 = new message  //bold\n\n\n'SendFLAPON\n   send literal string \"FLAPON\\r\\n\\r\\n\"\n   get FLAP FLAPON from server (10 bytes)\n      HEADER\n        * (asterisk)\n        1 (frame type)\n        2 byte sequence number (store)\n        2 byte data length (4)\n      DATA\n        4 byte flap version number\n\n'SendFLAPSignOn\n   send flap signon message\n     HEADER\n       *\n       1\n       2 byte sequence number (start at 1)\n       2 byte data length\n     DATA\n       4 byte flap version (1)\n       2 byte TLV tag (1?)\n       2 byte username length\n       N bytes username, no spaces or caps, not null terminated\n\n'SendTocSignOn\n   send toc_signon\n     HEADER\n       *\n       2\n       2 byte sequence num (2)\n       2 byte data len including null termination\n     DATA\n       \"toc_signon login.oscar.aol.com 5190 <User Name> <Roasted Password> english newtchat1<null terminator>\"\n\n   get server SIGNON\n     HEADER\n       *\n       2\n       2 byte num\n       2 byte len\n     DATA\n       \"SIGN_ON:TOC1.0\"\n\n'SendInitDone\n   send toc_init_done\n     HEADER\n       *\n       2\n       2 byte num\n       2 byte len\n     DATA\n       \"toc_init_done<null>\"\n\n'Chatting\n    receive header\n    use len to get rest of data\n    messages:\n      IM_IN:<Source User>:<Auto Response T/F?>:<Message>\n      UPDATE_BUDDY:<Buddy User>:<Online? T/F>:<Evil Amount>:<Signon Time>:<IdleTime>:<UC>\n      ERROR:<Error Code>:Var args\n\n    send messages\n      toc_send_im <Destination User> <Message> [auto]\n      toc_add_buddy <Buddy User 1> [<Buddy User2> [<Buddy User 3> [...]]]\n      toc_remove_buddy <Buddy User 1> [<Buddy User2> [<Buddy User 3> [...]]]",
+   "chars": 1723
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/thumb backup nov 9/NIE Public API",
+   "kind": "text",
+   "text": "//\tNIE 2.0 public platform file API definitions\n//\tCopyright 1997 Apple Computer, Inc.\n//\tAll rights reserved.\n//\tby Jim Schram\n\nif not knownGlobalFunctions.InetGrabLinkVerbose\nor not globalFnHelpStrings.InetGrabLinkVerbose then\n\tbegin\n\t\tknownGlobalFunctions.DNSCancelRequests := 2;\n\t\tknownGlobalFunctions.DNSGetAddressFromName := 3;\n\t\tknownGlobalFunctions.DNSGetMailAddressFromName := 3;\n\t\tknownGlobalFunctions.DNSGetMailServerNameFromDomainName := 3;\n\t\tknownGlobalFunctions.DNSGetNameFromAddress := 3;\n\t\tknownGlobalFunctions.InetAddNewLinkEntry := 1;\n\t\tknownGlobalFunctions.InetAddNewLinkEntryInternal := 1;\n\t\tknownGlobalFunctions.InetCancelCurrentRequest := 1;\n\t\tknownGlobalFunctions.InetCancelLink := 3;\n\t\tknownGlobalFunctions.InetDisconnectLink := 3;\n\t\tknownGlobalFunctions.InetDisplayStatus := 3;\n\t\tknownGlobalFunctions.InetGetAllLinksStatus := 0;\n\t\tknownGlobalFunctions.InetGetDefaultLinkID := 0;\n\t\tknownGlobalFunctions.InetGetLinkEntry := 1;\n\t\tknownGlobalFunctions.InetGetLinkStatus := 1;\n\t\tknownGlobalFunctions.InetGrabLink := 3;\n\t\tknownGlobalFunctions.InetOpenConnectionSlip := 3;\n\t\tknownGlobalFunctions.InetReleaseLink := 3;\n\t\tknownGlobalFunctions.InetSetDefaultLinkID := 1;\n\t\tknownGlobalFunctions.InetGetExceptionError := 1;\n\t\tknownGlobalFunctions.InetGetErrorString := 1;\n\t\tknownGlobalFunctions.InetBuildStatusFrame := 6;\n\t\tknownGlobalFunctions.InetObjectToString := 1;\n\t\tknownGlobalFunctions.RegInetLinkStatusChange := 3;\n\t\tknownGlobalFunctions.UnRegInetLinkStatusChange := 1;\n\t\tknownGlobalFunctions.InetIPAddressToString := 1;\n\t\tknownGlobalFunctions.InetIPStringToAddress := 1;\n\t\tknownGlobalFunctions.InetIsSameIPAddress := 2;\n\t\tknownGlobalFunctions.InetIsSameIPAddressStr := 2;\n\t\tknownGlobalFunctions.InetIsValidIPAddress := 1;\n\t\tknownGlobalFunctions.InetIsValidIPAddressStr := 1;\n\t\tknownGlobalFunctions.InetIsZeroIPAddress := 1;\n\t\tknownGlobalFunctions.InetGetIPAddress := 1;\n\t\tknownGlobalFunctions.InetGrabLinkVerbose := 3;\n\t\tknownGlobalFunctions.InetReleaseLinkVerbose := 3;\n\n\t\tglobalFnHelpStrings.DNSCancelRequests := ['globalFn, \"(clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.DNSGetAddressFromName := ['globalFn, \"(name, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.DNSGetMailAddressFromName := ['globalFn, \"(name, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.DNSGetMailServerNameFromDomainName := ['globalFn, \"(name, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.DNSGetNameFromAddress := ['globalFn, \"(address, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetAddNewLinkEntry := ['globalFn, \"(newLinkInfo) linkID or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetAddNewLinkEntryInternal := ['globalFn, \"(newLinkInfo) linkID or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetCancelCurrentRequest := ['globalFn, \"(linkID)\", 'Run];\n\t\tglobalFnHelpStrings.InetCancelLink := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetDisconnectLink := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetDisplayStatus := ['globalFn, \"(linkID, statusView, statusFrame) statusView\", 'Run];\n\t\tglobalFnHelpStrings.InetGetAllLinksStatus := ['globalFn, \"() linksStatusFrame\", 'Run];\n\t\tglobalFnHelpStrings.InetGetDefaultLinkID := ['globalFn, \"() linkID\", 'Run];\n\t\tglobalFnHelpStrings.InetGetLinkEntry := ['globalFn, \"(linkID) linkEntry\", 'Run];\n\t\tglobalFnHelpStrings.InetGetLinkStatus := ['globalFn, \"(linkID) statusSymbol\", 'Run];\n\t\tglobalFnHelpStrings.InetGrabLink := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetOpenConnectionSlip := ['globalFn, \"(linkID, clientFrame, clientSymbol) view or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetReleaseLink := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetSetDefaultLinkID := ['globalFn, \"(linkID) linkID or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetGetExceptionError := ['globalFn, \"(exception) number\", 'Run];\n\t\tglobalFnHelpStrings.InetGetErrorString := ['globalFn, \"(error) string\", 'Run];\n\t\tglobalFnHelpStrings.InetBuildStatusFrame := ['globalFn, \"(linkID, infoStatus, infoError, infoText1, infoText2, infoText3) statusFrame\", 'Run];\n\t\tglobalFnHelpStrings.InetObjectToString := ['globalFn, \"(obj) string\", 'Run];\n\t\tglobalFnHelpStrings.RegInetLinkStatusChange := ['globalFn, \"(uniqueSymbol, clientFrame, clientSymbol) uniqueSymbol\", 'Run];\n\t\tglobalFnHelpStrings.UnRegInetLinkStatusChange := ['globalFn, \"(uniqueSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetIPAddressToString := ['globalFn, \"(address) string\", 'Run];\n\t\tglobalFnHelpStrings.InetIPStringToAddress := ['globalFn, \"(addressStr) address\", 'Run];\n\t\tglobalFnHelpStrings.InetIsSameIPAddress := ['globalFn, \"(address1, address2) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetIsSameIPAddressStr := ['globalFn, \"(addressStr1, addressStr2) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetIsValidIPAddress := ['globalFn, \"(address) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetIsValidIPAddressStr := ['globalFn, \"(addressStr) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetIsZeroIPAddress := ['globalFn, \"(address) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetGetIPAddress := ['globalFn, \"(whichAddress) address\", 'Run];\n\t\tglobalFnHelpStrings.InetGrabLinkVerbose := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetReleaseLinkVerbose := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\tend;",
+   "shared": true,
+   "chars": 5417
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/thumb final vers 1.0/NIE Public API",
+   "kind": "text",
+   "text": "//\tNIE 2.0 public platform file API definitions\n//\tCopyright 1997 Apple Computer, Inc.\n//\tAll rights reserved.\n//\tby Jim Schram\n\nif not knownGlobalFunctions.InetGrabLinkVerbose\nor not globalFnHelpStrings.InetGrabLinkVerbose then\n\tbegin\n\t\tknownGlobalFunctions.DNSCancelRequests := 2;\n\t\tknownGlobalFunctions.DNSGetAddressFromName := 3;\n\t\tknownGlobalFunctions.DNSGetMailAddressFromName := 3;\n\t\tknownGlobalFunctions.DNSGetMailServerNameFromDomainName := 3;\n\t\tknownGlobalFunctions.DNSGetNameFromAddress := 3;\n\t\tknownGlobalFunctions.InetAddNewLinkEntry := 1;\n\t\tknownGlobalFunctions.InetAddNewLinkEntryInternal := 1;\n\t\tknownGlobalFunctions.InetCancelCurrentRequest := 1;\n\t\tknownGlobalFunctions.InetCancelLink := 3;\n\t\tknownGlobalFunctions.InetDisconnectLink := 3;\n\t\tknownGlobalFunctions.InetDisplayStatus := 3;\n\t\tknownGlobalFunctions.InetGetAllLinksStatus := 0;\n\t\tknownGlobalFunctions.InetGetDefaultLinkID := 0;\n\t\tknownGlobalFunctions.InetGetLinkEntry := 1;\n\t\tknownGlobalFunctions.InetGetLinkStatus := 1;\n\t\tknownGlobalFunctions.InetGrabLink := 3;\n\t\tknownGlobalFunctions.InetOpenConnectionSlip := 3;\n\t\tknownGlobalFunctions.InetReleaseLink := 3;\n\t\tknownGlobalFunctions.InetSetDefaultLinkID := 1;\n\t\tknownGlobalFunctions.InetGetExceptionError := 1;\n\t\tknownGlobalFunctions.InetGetErrorString := 1;\n\t\tknownGlobalFunctions.InetBuildStatusFrame := 6;\n\t\tknownGlobalFunctions.InetObjectToString := 1;\n\t\tknownGlobalFunctions.RegInetLinkStatusChange := 3;\n\t\tknownGlobalFunctions.UnRegInetLinkStatusChange := 1;\n\t\tknownGlobalFunctions.InetIPAddressToString := 1;\n\t\tknownGlobalFunctions.InetIPStringToAddress := 1;\n\t\tknownGlobalFunctions.InetIsSameIPAddress := 2;\n\t\tknownGlobalFunctions.InetIsSameIPAddressStr := 2;\n\t\tknownGlobalFunctions.InetIsValidIPAddress := 1;\n\t\tknownGlobalFunctions.InetIsValidIPAddressStr := 1;\n\t\tknownGlobalFunctions.InetIsZeroIPAddress := 1;\n\t\tknownGlobalFunctions.InetGetIPAddress := 1;\n\t\tknownGlobalFunctions.InetGrabLinkVerbose := 3;\n\t\tknownGlobalFunctions.InetReleaseLinkVerbose := 3;\n\n\t\tglobalFnHelpStrings.DNSCancelRequests := ['globalFn, \"(clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.DNSGetAddressFromName := ['globalFn, \"(name, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.DNSGetMailAddressFromName := ['globalFn, \"(name, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.DNSGetMailServerNameFromDomainName := ['globalFn, \"(name, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.DNSGetNameFromAddress := ['globalFn, \"(address, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetAddNewLinkEntry := ['globalFn, \"(newLinkInfo) linkID or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetAddNewLinkEntryInternal := ['globalFn, \"(newLinkInfo) linkID or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetCancelCurrentRequest := ['globalFn, \"(linkID)\", 'Run];\n\t\tglobalFnHelpStrings.InetCancelLink := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetDisconnectLink := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetDisplayStatus := ['globalFn, \"(linkID, statusView, statusFrame) statusView\", 'Run];\n\t\tglobalFnHelpStrings.InetGetAllLinksStatus := ['globalFn, \"() linksStatusFrame\", 'Run];\n\t\tglobalFnHelpStrings.InetGetDefaultLinkID := ['globalFn, \"() linkID\", 'Run];\n\t\tglobalFnHelpStrings.InetGetLinkEntry := ['globalFn, \"(linkID) linkEntry\", 'Run];\n\t\tglobalFnHelpStrings.InetGetLinkStatus := ['globalFn, \"(linkID) statusSymbol\", 'Run];\n\t\tglobalFnHelpStrings.InetGrabLink := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetOpenConnectionSlip := ['globalFn, \"(linkID, clientFrame, clientSymbol) view or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetReleaseLink := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetSetDefaultLinkID := ['globalFn, \"(linkID) linkID or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetGetExceptionError := ['globalFn, \"(exception) number\", 'Run];\n\t\tglobalFnHelpStrings.InetGetErrorString := ['globalFn, \"(error) string\", 'Run];\n\t\tglobalFnHelpStrings.InetBuildStatusFrame := ['globalFn, \"(linkID, infoStatus, infoError, infoText1, infoText2, infoText3) statusFrame\", 'Run];\n\t\tglobalFnHelpStrings.InetObjectToString := ['globalFn, \"(obj) string\", 'Run];\n\t\tglobalFnHelpStrings.RegInetLinkStatusChange := ['globalFn, \"(uniqueSymbol, clientFrame, clientSymbol) uniqueSymbol\", 'Run];\n\t\tglobalFnHelpStrings.UnRegInetLinkStatusChange := ['globalFn, \"(uniqueSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetIPAddressToString := ['globalFn, \"(address) string\", 'Run];\n\t\tglobalFnHelpStrings.InetIPStringToAddress := ['globalFn, \"(addressStr) address\", 'Run];\n\t\tglobalFnHelpStrings.InetIsSameIPAddress := ['globalFn, \"(address1, address2) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetIsSameIPAddressStr := ['globalFn, \"(addressStr1, addressStr2) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetIsValidIPAddress := ['globalFn, \"(address) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetIsValidIPAddressStr := ['globalFn, \"(addressStr) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetIsZeroIPAddress := ['globalFn, \"(address) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetGetIPAddress := ['globalFn, \"(whichAddress) address\", 'Run];\n\t\tglobalFnHelpStrings.InetGrabLinkVerbose := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetReleaseLinkVerbose := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\tend;",
+   "shared": true,
+   "chars": 5417
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/Thumb OSCAR/NIE Public API",
+   "kind": "text",
+   "text": "//\tNIE 2.0 public platform file API definitions\n//\tCopyright 1997 Apple Computer, Inc.\n//\tAll rights reserved.\n//\tby Jim Schram\n\nif not knownGlobalFunctions.InetGrabLinkVerbose\nor not globalFnHelpStrings.InetGrabLinkVerbose then\n\tbegin\n\t\tknownGlobalFunctions.DNSCancelRequests := 2;\n\t\tknownGlobalFunctions.DNSGetAddressFromName := 3;\n\t\tknownGlobalFunctions.DNSGetMailAddressFromName := 3;\n\t\tknownGlobalFunctions.DNSGetMailServerNameFromDomainName := 3;\n\t\tknownGlobalFunctions.DNSGetNameFromAddress := 3;\n\t\tknownGlobalFunctions.InetAddNewLinkEntry := 1;\n\t\tknownGlobalFunctions.InetAddNewLinkEntryInternal := 1;\n\t\tknownGlobalFunctions.InetCancelCurrentRequest := 1;\n\t\tknownGlobalFunctions.InetCancelLink := 3;\n\t\tknownGlobalFunctions.InetDisconnectLink := 3;\n\t\tknownGlobalFunctions.InetDisplayStatus := 3;\n\t\tknownGlobalFunctions.InetGetAllLinksStatus := 0;\n\t\tknownGlobalFunctions.InetGetDefaultLinkID := 0;\n\t\tknownGlobalFunctions.InetGetLinkEntry := 1;\n\t\tknownGlobalFunctions.InetGetLinkStatus := 1;\n\t\tknownGlobalFunctions.InetGrabLink := 3;\n\t\tknownGlobalFunctions.InetOpenConnectionSlip := 3;\n\t\tknownGlobalFunctions.InetReleaseLink := 3;\n\t\tknownGlobalFunctions.InetSetDefaultLinkID := 1;\n\t\tknownGlobalFunctions.InetGetExceptionError := 1;\n\t\tknownGlobalFunctions.InetGetErrorString := 1;\n\t\tknownGlobalFunctions.InetBuildStatusFrame := 6;\n\t\tknownGlobalFunctions.InetObjectToString := 1;\n\t\tknownGlobalFunctions.RegInetLinkStatusChange := 3;\n\t\tknownGlobalFunctions.UnRegInetLinkStatusChange := 1;\n\t\tknownGlobalFunctions.InetIPAddressToString := 1;\n\t\tknownGlobalFunctions.InetIPStringToAddress := 1;\n\t\tknownGlobalFunctions.InetIsSameIPAddress := 2;\n\t\tknownGlobalFunctions.InetIsSameIPAddressStr := 2;\n\t\tknownGlobalFunctions.InetIsValidIPAddress := 1;\n\t\tknownGlobalFunctions.InetIsValidIPAddressStr := 1;\n\t\tknownGlobalFunctions.InetIsZeroIPAddress := 1;\n\t\tknownGlobalFunctions.InetGetIPAddress := 1;\n\t\tknownGlobalFunctions.InetGrabLinkVerbose := 3;\n\t\tknownGlobalFunctions.InetReleaseLinkVerbose := 3;\n\n\t\tglobalFnHelpStrings.DNSCancelRequests := ['globalFn, \"(clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.DNSGetAddressFromName := ['globalFn, \"(name, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.DNSGetMailAddressFromName := ['globalFn, \"(name, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.DNSGetMailServerNameFromDomainName := ['globalFn, \"(name, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.DNSGetNameFromAddress := ['globalFn, \"(address, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetAddNewLinkEntry := ['globalFn, \"(newLinkInfo) linkID or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetAddNewLinkEntryInternal := ['globalFn, \"(newLinkInfo) linkID or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetCancelCurrentRequest := ['globalFn, \"(linkID)\", 'Run];\n\t\tglobalFnHelpStrings.InetCancelLink := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetDisconnectLink := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetDisplayStatus := ['globalFn, \"(linkID, statusView, statusFrame) statusView\", 'Run];\n\t\tglobalFnHelpStrings.InetGetAllLinksStatus := ['globalFn, \"() linksStatusFrame\", 'Run];\n\t\tglobalFnHelpStrings.InetGetDefaultLinkID := ['globalFn, \"() linkID\", 'Run];\n\t\tglobalFnHelpStrings.InetGetLinkEntry := ['globalFn, \"(linkID) linkEntry\", 'Run];\n\t\tglobalFnHelpStrings.InetGetLinkStatus := ['globalFn, \"(linkID) statusSymbol\", 'Run];\n\t\tglobalFnHelpStrings.InetGrabLink := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetOpenConnectionSlip := ['globalFn, \"(linkID, clientFrame, clientSymbol) view or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetReleaseLink := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetSetDefaultLinkID := ['globalFn, \"(linkID) linkID or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetGetExceptionError := ['globalFn, \"(exception) number\", 'Run];\n\t\tglobalFnHelpStrings.InetGetErrorString := ['globalFn, \"(error) string\", 'Run];\n\t\tglobalFnHelpStrings.InetBuildStatusFrame := ['globalFn, \"(linkID, infoStatus, infoError, infoText1, infoText2, infoText3) statusFrame\", 'Run];\n\t\tglobalFnHelpStrings.InetObjectToString := ['globalFn, \"(obj) string\", 'Run];\n\t\tglobalFnHelpStrings.RegInetLinkStatusChange := ['globalFn, \"(uniqueSymbol, clientFrame, clientSymbol) uniqueSymbol\", 'Run];\n\t\tglobalFnHelpStrings.UnRegInetLinkStatusChange := ['globalFn, \"(uniqueSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetIPAddressToString := ['globalFn, \"(address) string\", 'Run];\n\t\tglobalFnHelpStrings.InetIPStringToAddress := ['globalFn, \"(addressStr) address\", 'Run];\n\t\tglobalFnHelpStrings.InetIsSameIPAddress := ['globalFn, \"(address1, address2) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetIsSameIPAddressStr := ['globalFn, \"(addressStr1, addressStr2) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetIsValidIPAddress := ['globalFn, \"(address) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetIsValidIPAddressStr := ['globalFn, \"(addressStr) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetIsZeroIPAddress := ['globalFn, \"(address) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetGetIPAddress := ['globalFn, \"(whichAddress) address\", 'Run];\n\t\tglobalFnHelpStrings.InetGrabLinkVerbose := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetReleaseLinkVerbose := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\tend;",
+   "shared": true,
+   "chars": 5417
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/thumb vers 1.1/NIE Public API",
+   "kind": "text",
+   "text": "//\tNIE 2.0 public platform file API definitions\n//\tCopyright 1997 Apple Computer, Inc.\n//\tAll rights reserved.\n//\tby Jim Schram\n\nif not knownGlobalFunctions.InetGrabLinkVerbose\nor not globalFnHelpStrings.InetGrabLinkVerbose then\n\tbegin\n\t\tknownGlobalFunctions.DNSCancelRequests := 2;\n\t\tknownGlobalFunctions.DNSGetAddressFromName := 3;\n\t\tknownGlobalFunctions.DNSGetMailAddressFromName := 3;\n\t\tknownGlobalFunctions.DNSGetMailServerNameFromDomainName := 3;\n\t\tknownGlobalFunctions.DNSGetNameFromAddress := 3;\n\t\tknownGlobalFunctions.InetAddNewLinkEntry := 1;\n\t\tknownGlobalFunctions.InetAddNewLinkEntryInternal := 1;\n\t\tknownGlobalFunctions.InetCancelCurrentRequest := 1;\n\t\tknownGlobalFunctions.InetCancelLink := 3;\n\t\tknownGlobalFunctions.InetDisconnectLink := 3;\n\t\tknownGlobalFunctions.InetDisplayStatus := 3;\n\t\tknownGlobalFunctions.InetGetAllLinksStatus := 0;\n\t\tknownGlobalFunctions.InetGetDefaultLinkID := 0;\n\t\tknownGlobalFunctions.InetGetLinkEntry := 1;\n\t\tknownGlobalFunctions.InetGetLinkStatus := 1;\n\t\tknownGlobalFunctions.InetGrabLink := 3;\n\t\tknownGlobalFunctions.InetOpenConnectionSlip := 3;\n\t\tknownGlobalFunctions.InetReleaseLink := 3;\n\t\tknownGlobalFunctions.InetSetDefaultLinkID := 1;\n\t\tknownGlobalFunctions.InetGetExceptionError := 1;\n\t\tknownGlobalFunctions.InetGetErrorString := 1;\n\t\tknownGlobalFunctions.InetBuildStatusFrame := 6;\n\t\tknownGlobalFunctions.InetObjectToString := 1;\n\t\tknownGlobalFunctions.RegInetLinkStatusChange := 3;\n\t\tknownGlobalFunctions.UnRegInetLinkStatusChange := 1;\n\t\tknownGlobalFunctions.InetIPAddressToString := 1;\n\t\tknownGlobalFunctions.InetIPStringToAddress := 1;\n\t\tknownGlobalFunctions.InetIsSameIPAddress := 2;\n\t\tknownGlobalFunctions.InetIsSameIPAddressStr := 2;\n\t\tknownGlobalFunctions.InetIsValidIPAddress := 1;\n\t\tknownGlobalFunctions.InetIsValidIPAddressStr := 1;\n\t\tknownGlobalFunctions.InetIsZeroIPAddress := 1;\n\t\tknownGlobalFunctions.InetGetIPAddress := 1;\n\t\tknownGlobalFunctions.InetGrabLinkVerbose := 3;\n\t\tknownGlobalFunctions.InetReleaseLinkVerbose := 3;\n\n\t\tglobalFnHelpStrings.DNSCancelRequests := ['globalFn, \"(clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.DNSGetAddressFromName := ['globalFn, \"(name, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.DNSGetMailAddressFromName := ['globalFn, \"(name, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.DNSGetMailServerNameFromDomainName := ['globalFn, \"(name, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.DNSGetNameFromAddress := ['globalFn, \"(address, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetAddNewLinkEntry := ['globalFn, \"(newLinkInfo) linkID or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetAddNewLinkEntryInternal := ['globalFn, \"(newLinkInfo) linkID or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetCancelCurrentRequest := ['globalFn, \"(linkID)\", 'Run];\n\t\tglobalFnHelpStrings.InetCancelLink := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetDisconnectLink := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetDisplayStatus := ['globalFn, \"(linkID, statusView, statusFrame) statusView\", 'Run];\n\t\tglobalFnHelpStrings.InetGetAllLinksStatus := ['globalFn, \"() linksStatusFrame\", 'Run];\n\t\tglobalFnHelpStrings.InetGetDefaultLinkID := ['globalFn, \"() linkID\", 'Run];\n\t\tglobalFnHelpStrings.InetGetLinkEntry := ['globalFn, \"(linkID) linkEntry\", 'Run];\n\t\tglobalFnHelpStrings.InetGetLinkStatus := ['globalFn, \"(linkID) statusSymbol\", 'Run];\n\t\tglobalFnHelpStrings.InetGrabLink := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetOpenConnectionSlip := ['globalFn, \"(linkID, clientFrame, clientSymbol) view or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetReleaseLink := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetSetDefaultLinkID := ['globalFn, \"(linkID) linkID or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetGetExceptionError := ['globalFn, \"(exception) number\", 'Run];\n\t\tglobalFnHelpStrings.InetGetErrorString := ['globalFn, \"(error) string\", 'Run];\n\t\tglobalFnHelpStrings.InetBuildStatusFrame := ['globalFn, \"(linkID, infoStatus, infoError, infoText1, infoText2, infoText3) statusFrame\", 'Run];\n\t\tglobalFnHelpStrings.InetObjectToString := ['globalFn, \"(obj) string\", 'Run];\n\t\tglobalFnHelpStrings.RegInetLinkStatusChange := ['globalFn, \"(uniqueSymbol, clientFrame, clientSymbol) uniqueSymbol\", 'Run];\n\t\tglobalFnHelpStrings.UnRegInetLinkStatusChange := ['globalFn, \"(uniqueSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetIPAddressToString := ['globalFn, \"(address) string\", 'Run];\n\t\tglobalFnHelpStrings.InetIPStringToAddress := ['globalFn, \"(addressStr) address\", 'Run];\n\t\tglobalFnHelpStrings.InetIsSameIPAddress := ['globalFn, \"(address1, address2) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetIsSameIPAddressStr := ['globalFn, \"(addressStr1, addressStr2) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetIsValidIPAddress := ['globalFn, \"(address) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetIsValidIPAddressStr := ['globalFn, \"(addressStr) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetIsZeroIPAddress := ['globalFn, \"(address) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetGetIPAddress := ['globalFn, \"(whichAddress) address\", 'Run];\n\t\tglobalFnHelpStrings.InetGrabLinkVerbose := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetReleaseLinkVerbose := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\tend;",
+   "shared": true,
+   "chars": 5417
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/Thumb-11/NIE Public API",
+   "kind": "text",
+   "text": "//\tNIE 2.0 public platform file API definitions\n//\tCopyright 1997 Apple Computer, Inc.\n//\tAll rights reserved.\n//\tby Jim Schram\n\nif not knownGlobalFunctions.InetGrabLinkVerbose\nor not globalFnHelpStrings.InetGrabLinkVerbose then\n\tbegin\n\t\tknownGlobalFunctions.DNSCancelRequests := 2;\n\t\tknownGlobalFunctions.DNSGetAddressFromName := 3;\n\t\tknownGlobalFunctions.DNSGetMailAddressFromName := 3;\n\t\tknownGlobalFunctions.DNSGetMailServerNameFromDomainName := 3;\n\t\tknownGlobalFunctions.DNSGetNameFromAddress := 3;\n\t\tknownGlobalFunctions.InetAddNewLinkEntry := 1;\n\t\tknownGlobalFunctions.InetAddNewLinkEntryInternal := 1;\n\t\tknownGlobalFunctions.InetCancelCurrentRequest := 1;\n\t\tknownGlobalFunctions.InetCancelLink := 3;\n\t\tknownGlobalFunctions.InetDisconnectLink := 3;\n\t\tknownGlobalFunctions.InetDisplayStatus := 3;\n\t\tknownGlobalFunctions.InetGetAllLinksStatus := 0;\n\t\tknownGlobalFunctions.InetGetDefaultLinkID := 0;\n\t\tknownGlobalFunctions.InetGetLinkEntry := 1;\n\t\tknownGlobalFunctions.InetGetLinkStatus := 1;\n\t\tknownGlobalFunctions.InetGrabLink := 3;\n\t\tknownGlobalFunctions.InetOpenConnectionSlip := 3;\n\t\tknownGlobalFunctions.InetReleaseLink := 3;\n\t\tknownGlobalFunctions.InetSetDefaultLinkID := 1;\n\t\tknownGlobalFunctions.InetGetExceptionError := 1;\n\t\tknownGlobalFunctions.InetGetErrorString := 1;\n\t\tknownGlobalFunctions.InetBuildStatusFrame := 6;\n\t\tknownGlobalFunctions.InetObjectToString := 1;\n\t\tknownGlobalFunctions.RegInetLinkStatusChange := 3;\n\t\tknownGlobalFunctions.UnRegInetLinkStatusChange := 1;\n\t\tknownGlobalFunctions.InetIPAddressToString := 1;\n\t\tknownGlobalFunctions.InetIPStringToAddress := 1;\n\t\tknownGlobalFunctions.InetIsSameIPAddress := 2;\n\t\tknownGlobalFunctions.InetIsSameIPAddressStr := 2;\n\t\tknownGlobalFunctions.InetIsValidIPAddress := 1;\n\t\tknownGlobalFunctions.InetIsValidIPAddressStr := 1;\n\t\tknownGlobalFunctions.InetIsZeroIPAddress := 1;\n\t\tknownGlobalFunctions.InetGetIPAddress := 1;\n\t\tknownGlobalFunctions.InetGrabLinkVerbose := 3;\n\t\tknownGlobalFunctions.InetReleaseLinkVerbose := 3;\n\n\t\tglobalFnHelpStrings.DNSCancelRequests := ['globalFn, \"(clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.DNSGetAddressFromName := ['globalFn, \"(name, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.DNSGetMailAddressFromName := ['globalFn, \"(name, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.DNSGetMailServerNameFromDomainName := ['globalFn, \"(name, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.DNSGetNameFromAddress := ['globalFn, \"(address, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetAddNewLinkEntry := ['globalFn, \"(newLinkInfo) linkID or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetAddNewLinkEntryInternal := ['globalFn, \"(newLinkInfo) linkID or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetCancelCurrentRequest := ['globalFn, \"(linkID)\", 'Run];\n\t\tglobalFnHelpStrings.InetCancelLink := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetDisconnectLink := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetDisplayStatus := ['globalFn, \"(linkID, statusView, statusFrame) statusView\", 'Run];\n\t\tglobalFnHelpStrings.InetGetAllLinksStatus := ['globalFn, \"() linksStatusFrame\", 'Run];\n\t\tglobalFnHelpStrings.InetGetDefaultLinkID := ['globalFn, \"() linkID\", 'Run];\n\t\tglobalFnHelpStrings.InetGetLinkEntry := ['globalFn, \"(linkID) linkEntry\", 'Run];\n\t\tglobalFnHelpStrings.InetGetLinkStatus := ['globalFn, \"(linkID) statusSymbol\", 'Run];\n\t\tglobalFnHelpStrings.InetGrabLink := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetOpenConnectionSlip := ['globalFn, \"(linkID, clientFrame, clientSymbol) view or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetReleaseLink := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetSetDefaultLinkID := ['globalFn, \"(linkID) linkID or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetGetExceptionError := ['globalFn, \"(exception) number\", 'Run];\n\t\tglobalFnHelpStrings.InetGetErrorString := ['globalFn, \"(error) string\", 'Run];\n\t\tglobalFnHelpStrings.InetBuildStatusFrame := ['globalFn, \"(linkID, infoStatus, infoError, infoText1, infoText2, infoText3) statusFrame\", 'Run];\n\t\tglobalFnHelpStrings.InetObjectToString := ['globalFn, \"(obj) string\", 'Run];\n\t\tglobalFnHelpStrings.RegInetLinkStatusChange := ['globalFn, \"(uniqueSymbol, clientFrame, clientSymbol) uniqueSymbol\", 'Run];\n\t\tglobalFnHelpStrings.UnRegInetLinkStatusChange := ['globalFn, \"(uniqueSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetIPAddressToString := ['globalFn, \"(address) string\", 'Run];\n\t\tglobalFnHelpStrings.InetIPStringToAddress := ['globalFn, \"(addressStr) address\", 'Run];\n\t\tglobalFnHelpStrings.InetIsSameIPAddress := ['globalFn, \"(address1, address2) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetIsSameIPAddressStr := ['globalFn, \"(addressStr1, addressStr2) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetIsValidIPAddress := ['globalFn, \"(address) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetIsValidIPAddressStr := ['globalFn, \"(addressStr) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetIsZeroIPAddress := ['globalFn, \"(address) true or nil\", 'Run];\n\t\tglobalFnHelpStrings.InetGetIPAddress := ['globalFn, \"(whichAddress) address\", 'Run];\n\t\tglobalFnHelpStrings.InetGrabLinkVerbose := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\t\tglobalFnHelpStrings.InetReleaseLinkVerbose := ['globalFn, \"(linkID, clientFrame, clientSymbol)\", 'Run];\n\tend;",
+   "shared": true,
+   "chars": 5417
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "NewtChat.zip",
+   "size": 248638,
+   "role": "archive",
+   "download": "added/internet/NewtChatFull/NewtChat.zip",
+   "added": true
+  },
+  {
+   "file": "NewtChat.pkg",
+   "size": 59640,
+   "role": "package",
+   "download": "added/internet/NewtChatFull/NewtChat.pkg",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/.DS_Store",
+   "size": 12292,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/thumb backup nov 9/Main.t",
+   "size": 53981,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/thumb backup nov 9/Thumb.rsrc",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/thumb backup nov 9/.DS_Store",
+   "size": 6148,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/thumb backup nov 9/Thumb",
+   "size": 3390,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/thumb backup nov 9/ThumbEndpointFSM",
+   "size": 4717,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/thumb backup nov 9/unitState",
+   "size": 219,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/thumb backup nov 9/ThumbFSM",
+   "size": 76668,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/thumb backup nov 9/Thumb.pkg",
+   "size": 57972,
+   "role": "package",
+   "download": "unpacked/c80efbaf2748/Thumb.pkg",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/thumb backup nov 9/NIE Public API",
+   "size": 5420,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/thumb backup nov 9/ThumbResults.t",
+   "size": 1607,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/thumb backup nov 9/unitFSM",
+   "size": 12739,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/thumb backup nov 9/unitEvent",
+   "size": 215,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/thumb backup nov 9/toc stuffs",
+   "size": 1735,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/Thumb OSCAR/Main.t",
+   "size": 58992,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/Thumb OSCAR/oscar stuffs",
+   "size": 2484,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/Thumb OSCAR/Thumb.rsrc",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/Thumb OSCAR/.DS_Store",
+   "size": 6148,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/Thumb OSCAR/Thumb",
+   "size": 3390,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/Thumb OSCAR/ThumbEndpointFSM",
+   "size": 4717,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/Thumb OSCAR/unitState",
+   "size": 219,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/Thumb OSCAR/ThumbFSM",
+   "size": 76668,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/Thumb OSCAR/Thumb.pkg",
+   "size": 59640,
+   "role": "package",
+   "download": "unpacked/b28fcce94bdd/Thumb.pkg",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/Thumb OSCAR/NIE Public API",
+   "size": 5420,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/Thumb OSCAR/ThumbResults.t",
+   "size": 1607,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/Thumb OSCAR/unitFSM",
+   "size": 12739,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/Thumb OSCAR/unitEvent",
+   "size": 215,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/Thumb-11/Main.t",
+   "size": 58992,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/Thumb-11/oscar stuffs",
+   "size": 2560,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/Thumb-11/Thumb.rsrc",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/Thumb-11/.DS_Store",
+   "size": 6148,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/Thumb-11/Thumb",
+   "size": 3390,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/Thumb-11/ThumbEndpointFSM",
+   "size": 4717,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/Thumb-11/unitState",
+   "size": 219,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/Thumb-11/ThumbFSM",
+   "size": 76668,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/Thumb-11/Thumb.pkg",
+   "size": 59640,
+   "role": "package",
+   "download": "unpacked/b28fcce94bdd/Thumb.pkg",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/Thumb-11/NIE Public API",
+   "size": 5420,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/Thumb-11/ThumbResults.t",
+   "size": 1607,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/Thumb-11/unitFSM",
+   "size": 12739,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/Thumb-11/unitEvent",
+   "size": 215,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/Thumb-11/toc stuffs",
+   "size": 1735,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/thumb vers 1.1/Main.t",
+   "size": 58968,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/thumb vers 1.1/Thumb.rsrc",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/thumb vers 1.1/.DS_Store",
+   "size": 6148,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/thumb vers 1.1/Thumb",
+   "size": 3390,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/thumb vers 1.1/ThumbEndpointFSM",
+   "size": 4717,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/thumb vers 1.1/unitState",
+   "size": 219,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/thumb vers 1.1/ThumbFSM",
+   "size": 76668,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/thumb vers 1.1/NIE Public API",
+   "size": 5420,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/thumb vers 1.1/ThumbResults.t",
+   "size": 1607,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/thumb vers 1.1/unitFSM",
+   "size": 12739,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/thumb vers 1.1/unitEvent",
+   "size": 215,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/thumb vers 1.1/toc stuffs",
+   "size": 1735,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/thumb final vers 1.0/Main.t",
+   "size": 58968,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/thumb final vers 1.0/Thumb.rsrc",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/thumb final vers 1.0/.DS_Store",
+   "size": 6148,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/thumb final vers 1.0/Thumb",
+   "size": 3390,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/thumb final vers 1.0/ThumbEndpointFSM",
+   "size": 4717,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/thumb final vers 1.0/unitState",
+   "size": 219,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/thumb final vers 1.0/ThumbFSM",
+   "size": 76668,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/thumb final vers 1.0/NIE Public API",
+   "size": 5420,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/thumb final vers 1.0/ThumbResults.t",
+   "size": 1607,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/thumb final vers 1.0/unitFSM",
+   "size": 12739,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/thumb final vers 1.0/unitEvent",
+   "size": 215,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "NewtChat.zip/NewtChat/thumb final vers 1.0/toc stuffs",
+   "size": 1735,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

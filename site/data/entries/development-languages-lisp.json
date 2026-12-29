@@ -1,0 +1,359 @@
+{
+ "id": "development-languages-lisp",
+ "docs": [
+  {
+   "file": "LittleLisp1.01/LittleLisp1.01.zip/ReadMe.txt",
+   "kind": "text",
+   "text": "This archive contains the complete set of development and release files\nfor LittleLisp 1.01.\n\nI hope that between the HTML docs and code comments, there will be enough\ninformation to enable further development of LittleLisp, if so desired.\n\nThis software is released free of charge, and may be freely redistributed,\nbut note the disclaimer in the HTML docs re: the use of LittleLisp.\n\nThe kinds of files contained herein are:\n\n o Release packages.\n\n o Zip files containing docs and packages.\n\n o Windows Newton Toolkit 1.6.1 files (.NTK and .LYT) which constitute the source.\n\n o The NTK project exported as a text file (LittleLisp.txt).\n\n o Lambda symbol BMP files used for the animated LittleLisp icon.\n\nThe last time I looked, there was no way to convert a Windows NTK file to a\nMac NTK file, only vice versa. If still true and you only have access to Mac\nNTK, I apologise. At worst, you will have to reconstruct the project (.NTK)\nand layout (.LYT) files manually, and populate the appropriate frames with\ncode, as detailed in the exported LittleLisp.txt file.\n\nAs you will be able to see by scanning through LittleLisp.txt, much of the\nimportant code can be found as frames attached to slots in LittleLispMainView,\nsuch as lexer, reader, writer, and especially evaluate, which is (metaphorically\nspeaking) the \"mother of all frames\" and is essentially the heart of the interpreter.\nThe ViewSetupFormScript of LittleLispMainView sets up important working variables. A\ngood way to see how the traditional Read-Eval-Print loop works in LittleLisp is to look\nat the evalButton frame code. Other button frames are also instructive, eg loadButton.\n\nIf you have questions, feel free to contact me. In particular, if you want more\ninformation about the design of LittleLisp, please tell me, and I will provide\nyou with something more formal than this rather short ReadMe file. Moreover, if you\nwant more code comments in particular places, let me know.\n\nBest regards\n\nDavid Benn\n\ndjbenn@ozemail.com.au\nhttp://members.ozemail.com.au/~djbenn/\n\nJanuary 1 2002, Adelaide",
+   "chars": 2063
+  },
+  {
+   "file": "LISP0.5/LISP.zip/LISP 0.5/README.TXT",
+   "kind": "text",
+   "text": "NEWTON LISP 0.5\n\nLISP 0.5 for the Newton is an interpreter for a subset of the LISP language.  LISP is a functional list-processing language that supports recursion.  It is the language of choice for artificial intelligence applications, and later dialects such as Common LISP and Scheme are currently in active use.  The version of LISP implemented by this package is approximately a subset of any modern LISP.\n\nWe assume here that the reader is familiar with some dialect of LISP or has found a textbook to explain the rudiments.  The LISP application has an output box, some input lines below it, and at the bottom, on the status bar, the buttons \"About\" and \"Eval\", plus two keys for typing left and right parentheses conveniently.  The Eval button evaluates an S-expression written in the input area, and prints the value in the output box.  It is also possible to define functions and constants in a Newton Notes folder and cause them to be read in.\n\nS-expressions are, as usual, atoms or lists.  Atom names are delimited by parentheses, blanks, commas, or carriage returns.   Atom names are not case-sensitive.  Numbers will be recognized as such.  Dotted pairs are not supported.\n\nThe following functions are built in:  atom, append, car, cdr, cond, cons, csetq, equal, eval, input, list, member, null, print, quote, plus, minus, times, div, mod, lessp, zerop.  They all correspond to functions usually provided in LISP except for input.\n\nEvaluating (input <filename>) causes input to be taken from the named Notes folder. The input function does not evaluate its argument, so if LISP S-expressions are placed in a Notes folder named \"Lisp\", for example, then (input lisp) will read in those S-expressions.  Only the first S-expression in each note in that folder will be read in, so you must start a new note after each definition.\n\nUse csetq to define functions and constants.  For example, (csetq foo (quote (lambda (x) (car x)))) will define foo to be a synonym for car.  An atom can have only one value; if that value is a lambda-expression it can be used as a function.  The constants t and nil have themselves as values, and so do all numbers.\n\nFinal parentheses may be omitted from the input line and from definitions in notes.  Thus, \"(csetq foo (quote (lambda (x) (car x\" is enough to define foo, and \"(foo (quote (a b)\" is enough to evaluate it on (a b).  If more than one S-expression appears on an input line, only the first will be evaluated, and anything following it will be ignored.  Double-tap on incorrect input to bring up the keyboard.\n\nNo errors will be caught by LISP.  Mistakes like trying to take car of an atom or calling a function with too few arguments will result in a Newton error notification.\n\nFUNCTION SUMMARY\n\nExamples or explanations are given below for each built-in function.\n(\"=>\" means \"evaluates to\"):\n\n(atom (quote x)) => t, (atom 3) => t, (atom (quote (a))) => nil.\n(append (quote (x)) (quote (y))) => (x y).\n(car (quote (a b))) => a.\n(cdr (quote (a b))) => (b).\n(cond (nil t) (t 2)) => 2.\n(cons t (quote (a))) => (t a).\n(csetq foo (quote bar)) => foo, side effect: foo => bar.\n(equal 1 2) => nil, (equal (quote (b)) (cdr (quote (a b)))) => t.\n(eval (quote (quote a))) => a.\n(input name) evaluates S-expressions in Notes folder \"name\" and its value is a list of the values of those S-expressons (in reverse order).\n(list t nil) => (t nil).\n(member t (quote (t nil))) => t, (member nil (quote (t))) => nil.\n(null t) => nil, (null nil) => t.\n(print (quote foo)) prints foo in the output box on the next available line.\n(quote a) => a.\n(plus 1 2) => 3.\n(minus 1) => -1.\n(minus 4 2) => 2.\n(times 2 3) => 6.\n(div 7 2) => 3.\n(mod 7 2) => 1.\n(lessp 2 2) => nil, (lessp 1 2) => t.\n(zerop 0) => t, (zerop 1) => nil.\n\nEXAMPLES\n\nThe function \"last\" finds the last element of a list:\n\n(csetq last (quote (lambda (x) (cond\n((atom x) nil)\n((null (cdr x)) (car x))\n(t (last (cdr x)))))))\n\n(last (quote (a b)))  => b.\n\nThe function \"mapcar\" applies the one-argument function named as its first argument to each element of the list given as its second argument, returning the list of values.\n\n(csetq mapcar (quote (lambda (f x) (cond\n((atom x) nil)\n(t (cons (eval (list f (list (quote quote) (car x))))\n          (mapcar f (cdr x)))))))\n\n(mapcar (quote car) (quote ((a) (b)))) => (a b).\n\nDISTRIBUTION\n\nLISP 0.5 is freeware and unrestricted, except that this README file must be distributed with it.  It was written by Jonathan Millen (JKMillen@aol.com) and the help of Phil Torrone (PDC Phil on AOL) is gratefully acknowledged.",
+   "chars": 4561
+  },
+  {
+   "file": "LittleLisp1.01/LittleLisp1.01.zip/LittleLisp.txt",
+   "kind": "text",
+   "text": "",
+   "chars": 123245,
+   "textDownload": "unpacked/2bc3cd1331d9/LittleLisp.txt",
+   "textSize": 123246,
+   "preview": "// Text of project\nC:\\dev\\Newton\\MyProjects\\LittleLisp\\version 1.01\\LittleLisp.ntk written on:\n01/01/02 23:04:19\n// Beginning of file LittleLispOutput.lyt\noutputView :=\n    {viewBounds: {left: -1, top: 68, bottom: 236, right: 213},\n     SetText:\n       func(string txt)\n       begin\n       \t// Set the floating window's static text value and update the view.\n       \tSetValue(theText, 'text, txt);\n       end,\n     GetText:\n       func()\n       begin\n       \t// Return the value of the floating window's text field.\n       \tGetVariable(theText, 'text);\n       end,\n     _proto: @180\n    };\n\ntheText :"
+  },
+  {
+   "file": "LISP0.5/LISP.zip/LISP 0.5/COMMENTS.TXT",
+   "kind": "text",
+   "text": "LISP 0.5 - LISP 0.5 for the Newton is an interpreter for a subset of the LISP language. LISP is a functional list-processing language that supports recursion. It is the language of choice for artificial intelligence applications, and later dialects such as Common LISP and Scheme are currently in active use. The version of LISP implemented by this package is approximately a subset of any modern LISP. We assume that the user is familiar with some dialect of LISP or has found a textbook to explain the rudiments. Includes 22 built-in functions, including integer arithmetic and the ability to load definitions from Notes folders. Freeware.",
+   "chars": 641
+  },
+  {
+   "file": "LittleLisp1.01/LittleLisp1.01.zip/LittleLispDocs.zip/index.html",
+   "kind": "html",
+   "text": "This site is part of the\nApple Newton Web Ring.\nClick on the icon to go to another\nApple Newton Web Site\n\nAdd your Newton Site to the Web Ring!\n\nLittleLisp version 1.01\nCopyright © David Benn 1998-2000\n\n\nContents\n\t•\tWhat is LittleLisp?\n\t•\tWhy was LittleLisp developed?\n\t•\tGetting LittleLisp\n\t•\tMailing List\n\t•\tInterface\n\t•\tSpecial Forms\n\t•\tBuilt-in Functions\n\t•\tExamples\n\t•\tDisclaimer\n\t•\tReferences and Further Reading\n\t•\tRevision History\n\t•\tFinal Word\n\nWhat is LittleLisp?\nLittleLisp is a Lisp interpreter for the Newton PDA that I have been developing on and off since late 1996 in my limited spare time. It requires NewtOS 2.0 or higher and was developed under Windows 95 with NTK 1.6.1 tethered to a MessagePad 130 running NewtOS 2.0. The language includes graphics extensions and the ability to invoke NewtonScript functions.\nCurrently, lists, real numbers, symbols (atoms), and strings are supported. There is a function for creating frames but they are not yet first class values. Dotted pairs are not supported.\nLittleLisp is a lexically scoped Lisp dialect with higher order functions which has been influenced by Scheme, Common Lisp, and XLisp-Plus. I have yet to make up my mind as to whether I should convert it to LittleScheme or even LittleCommonLisp (probably a contradiction in terms). A modern dialect of APL, J, also influenced me, hence the REPEAT special form and SEQ function (see Special Forms and Built-in Functions).\nThe name \"LittleLisp\" derives from at least 3 sources:\n\t•\tFriedman and Felleisen's The Little Lisper\n\t•\tIt's a little implementation\n\t•\tThe Newton is a little machine.\n\nContents\n\nWhy was LittleLisp developed?\nI spend too much time at desktop computers but I love to program, so I thought it would be great to be able to sit under a tree or on a sofa (with The Little Lisper :) and fool around with some recreational programming. I've become increasingly interested in functional and alternate paradigms in recent years and I've always wanted to write a Lisp system. It was a great way to learn NewtonScript, not to mention the obvious semantic similarities between Lisp and NewtonScript. I also thought that another programming language for the Newton wouldn't hurt, so in the spirit of Newt and NS BASIC, LittleLisp was born. J.K. Millen wrote a Lisp interpreter for the Newton around 1994 which looks good, but LittleLisp is less minimalistic. I have tried to include a useful set of functions and special forms, providing an interface to NewtonScript for less commonly used functions.\nContents\n\nGetting LittleLisp\nYou need to download the LittleLisp package and optionally this documentation (in HTML or Newton Book formats) for offline browsing. Both are available as Zip and Stuffit archives. In addition, the raw LittleLisp and book package files are provided for download if your platform can't handle the archives.\n\n\t•\tDownload the LittleLisp package as a Zip archive.\n\t•\tDownload the LittleLisp package as a Stuffit archive.\n\t•\tDownload the LittleLisp package as a package file.\n\t•\n\t•\tDownload the docs in Newton Book format as a Zip archive.\n\t•\tDownload the docs in Newton Book format as a Stuffit archive.\n\t•\tDownload the docs in Newton Book format as a package file, formatted for MP 120/130.\n\t•\tDownload the docs in Newton Book format as a package file, formatted for MP 2000.\n\t•\tDownload the docs in Newton Book format as a package file, formatted for eMate.\n\t•\n\t•\tDownload the docs in HTML format as a Zip archive.\n\t•\tDownload the docs in HTML format as a Stuffit archive.\n\nLet me know if you have download problems.\nLittleLisp 1.01 is freeware.\nContents\n\nMailing List\nA LittleLisp mailing list was created on August 28 1999. This mailing list exists for the purpose of disseminating information about LittleLisp. You'll find out about new versions here first.\nThe list is intended to be a forum to which you can send bug reports, comments, or example LittleLisp code, ask questions and basically talk about any aspect of LittleLisp.\n\nClick to subscribe to LittleLisp\nContents\n\nInterface\nLittleLisp's interface consists of an input area at the top, several popup menus on the lower left, and various buttons on the lower right. When output is required (corresponding to the PRINT in Lisp's READ-EVAL-PRINT loop (REPL)) a slip opens to display it. This is scrollable via the Newton's scroll arrows. When graphics output is required, another slip opens. Note that there is no support yet for a rotated screen. Apart from this, please let me know if there is a problem with what you see on your Newton, or if you have suggestions for improving the interface. See also some possible improvements in Final Word.\nThe menus are: Symbol Bindings - which is dynamically updated with function and variable definitions, Useful Constants, Graphics, Numeric, String, General, and Special Forms.\nThere is a Clear button which clears the input area, a Print? checkbox which turns output slip opening on or off (useful if your program is doing graphics), an Eval button which evaluates the expression(s) in the input area and produces some sort of output. Note that if a program generates an error, the output slip will open irrespective of Print?'s setting. If you don't close the output slip between evaluations, future evaluations are appended.\nThe Load button pops up a menu of Note files from which you can select. When one is selected, all the code (hopefully) in that note file is evaluated. The Store button stores the input area's content as a note in the specified file. The Notes button launches the Notes application.\nThe Break? checkbox is used to specify whether a progress slip with a stop button should be invoked during evaluation. Note that during a Load operation (see above), such a slip is always invoked.\nThere are convenience buttons for ( ) ' \". The ] button balances parentheses to the end of the input area. There is also a button which creates a new line and moves the input point to it, indenting according to the number of open parentheses. The ; character introduces a one-line comment. The # character introduces the NewtonScript function prefix (e.g. (#Atan n) would apply the NewtonScript function Atan to n. There is an on-screen keyboard button and LittleLisp will of course accept input from an attached keyboard. Also, don't feel constrained by the ASCII character set. You can use any valid Unicode character as long as you can input it! (e.g. click the option key on the on-screen QWERTY keyboard).\nHere's what LittleLisp looks like:\n\n\nThese screen shots show a function definition and the result of that function's application to 20.\nContents\n\nSpecial Forms\nHere is a list and brief description of each special form. Some knowledge of Lisp is assumed. Note that the case of Lisp symbols is immaterial.\n(and expr1 ... exprN)\nReturn nil upon encountering the first expression which evaluates to nil , otherwise return the final value. Expressions are evaluated and tested from left to right.\n(begin expr1 ... exprN)\nEvaluate each expression in turn, returning the last.\n(cond (expr1 [expr2]) (expr3 [expr4]) ...)\nOne or more lists each containing one or two expressions are expected. The first expression in each list is evaluated and if non-nil, the second expression (or the first if only one is present) is evaluated and returned. nil is returned if no lists are supplied or if no first expression evaluates to non-nil. If there are either zero or more than two expressions in a cond clause, an error is generated.\n(defun name ([formal-arglist]) expr1 [expr2 ...])\nCreate a named function. This is syntactic sugar for (setq name (lambda ...))\n(error object)\nAbort the current read-eval-print loop with an error message. Results prior to this are also output. I have categorised this as a special form since it changes the flow of control.\n(frame ((symbol1 expr1) (symbol2 expr2) ...))\nConstruct a NewtonScript frame instance from a list of bindings. There is currently no other support for frames.\n(if condition expr1 expr2)\nReturn expr1 if condition is true (non-nil) otherwise nil or expr2 if present. If condition is false and expr2 is absent, nil is returned. Only one of expr1 or expr2 is evaluated. The only differences in Scheme are that #f represents false, rather than nil, and in the case where condition is false and expr2 is absent, the return value is undefined.\n(lambda ([formal-arglist]) expr1 [expr2 ...])\nCreate an anonymous function/closure. This can be applied immediately or bound to a name via setq, a function parameter, or let*.\n(let* ((symbol1 expr1) (symbol2 expr2) ...) expr3 [expr4 ...])\nThis is the same as Scheme's lexical binding let* special form. Symbols are bound from left to right and the scope of a binding is the portion of the let* expression to the right of that binding. The expressions after the binding pairs are evaluated from left to right and the final value is returned.\n(or expr1 ... exprN)\nReturn the first non-nil value, otherwise nil . Expressions are evaluated and tested from left to right.\n(quote expr)\nReturn expr unevaluated. 'expr is equivalent, and is converted during the read stage of the REPL to (quote expr). If you have code which constructs code involving this form, use quote, not '.\n(repeat N expr)\nEvaluate expression N times and return the result as an N-element list.\n(setq symbol expr)\nBind an expression to a global or local (function parameter or let* binding) variable.\n(while cond-expr expr1 ... exprN)\nEvaluate each expression (1..N) from left to right while the conditional expression is non-nil.\nContents\n\nBuilt-in Functions\nHere is a list and brief description of each function. Some knowledge of Lisp is assumed. Note that the case of Lisp symbols is immaterial.\nGeneral primitives.\n(append [list1 ... listN])\nThe contents of each list are appended together to form a new list. If no arguments are supplied, nil is returned.\n(apply func arg-list)\nApply the function to the argument list. Function symbols may optionally be quoted, e.g.\n  (apply + '(1 2 3))\n  (apply '+ '(1 2 3))\nbut this is not necessary since all functions (including built-ins) are first class. A typical use is to pass an arbitrary function to another function in order to apply it to one or more arguments. If the function is preceded by # it is presumed to be a NewtonScript function.\n(car list)\nReturn the head of a non-empty list.\n(cdr list)\nReturn the tail of a list.\n(cons expr list)\nReturn a new list where the first argument is at the head, and the second argument constitutes the rest of the list.\n(eval expr)\nInvoke the interpreter on an expression. The latter is evaluated in the current environment.\n(length list)\nReturn the length of a list.\n(list expr1 ...)\nCreate a new list consisting of one or more expressions of any type.\n(map func arg-list1 ...)\nThe function (func) is applied to as many arguments as there are argument lists. Arguments for each invocation of func are taken from the same position in each argument list. All argument lists must have the same length in this implementation. A list containing the results is returned.\n(member expr list)\nReturn the first sublist of list whose car is expr. If expr is not found, nil is returned. The test for equality is equal?, ie. structural equivalence.\n(not expr)\nIf the single argument evaluates to nil , t is returned, otherwise nil is returned.\n(nth n list)\nReturns the Nth element of the list where 1 <= n <= (length list). It is equivalent to:\n  (defun nth (n L)\n     (cond ((null? L) '())\n\t   ((= n 1) (car L))\n\t   (t (nth (- n 1) (cdr L))))))\n(seq n)\nReturns a list of the integers 0..n-1.\n(set-nth! n list expr)\nSets the Nth element of the list to the specified value, where 1 <= n <= (length list)\nGeneral predicates.\n(atom? expr)\nReturn t if expr is an atom (symbol, number, t , nil ), otherwise nil .\n(eq? expr1 expr2)\nReturn t if expr1 and expr2 evaluate to identical symbols, numbers, or references, or if they both evaluate to t or nil . Otherwise nil is the result.\n(equal? expr1 expr2)\nReturn t if expr1 and expr2 are structurally identical, otherwise nil . equal? would return t where eq? would, but unlike eq? , two lists whose references were different, but whose structure was identical would cause equal? to return t .\n(list? expr)\nReturn t if expr is a list (note that nil is considered to be a list and an atom), otherwise nil .\n(null? expr)\nReturn t if expr is the empty list or nil , otherwise return nil .\nNumeric primitives.\n+, -, *, /\nAll work with one or more arguments, e.g. (/ 2) => 0.5\n=, >, <\nAll work with one or more arguments, e.g. (< 1 2 3 4) => t\ncos, log, log10, pow, sin, sqrt, tan\npow takes two arguments while the others take one, e.g.\n(pow 2 3) => 8\nArguments to trigonometric functions are taken to be in radians.\n(random n)\nGenerates a random number from 0..n-1.\nGraphics primitives. These are mostly Turtle Graphics commands with all but plot and draw-shape affecting the (imaginary and invisible) turtle's location and orientation.\n(draw-shape shape-object [style-frame])\nDraw a shape on LittleLisp's graphics view where shape-object is the return value from a NewtonScript shape-creation function, e.g. (draw-shape (#MakeOval 10 10 50 50)). The drawing is clipped to the graphics view and added to the refresh list. This function does NOT affect the turtle's position. Note: if you use this function, it is assumed that you know enough NewtonScript to understand what a shape object and style frame are, that you have access to NewtonScript programming documentation, and that you pass appropriate values. See also Calling NewtonScript from LittleLisp.\n(home)\nReset the turtle to its home position and direction, in the center of the graphics view and pointing upward.\n(line-to x y)\nMove the turtle's pen to (x,y), drawing from the current position to there.\n(move-to x y)\nMove the turtle's pen to (x,y) without drawing.\n(plot x y)\nPlot a pixel at (x,y) but do NOT change the turtle's position.\n(turn degrees)\nRotate the turtle left (minus) or right by the specified amount.\n(walk steps)\nMove the turtle by the specified amount in the current direction.\nString primitives, similar to those found in Scheme (albeit a subset).\n(read-string)\nPermit entry of a string via a modal input slip.\n(string expr1 ... exprN)\nConstruct a string from its arguments.\n(string? expr)\nReturn t if expr is a string, otherwise nil .\n(string-copy string)\nMake a copy of the supplied string.\n(string-length string)\nReturn the number of characters in the specified string.\n(string->number string)\nReturn a number given a string, or nil if the string does not represent a valid number or the count of digits on either side of the decimal point exceeds 63. Examples of valid numbers are:\n  1, 1.2, -12,345.78\n(substring string start end)\nReturns a string corresponding to the specified portion of the string. start and end must be integers satisfying 0 <= start <= end <= (string-length string)\n(write-string string notepad-filename)\nWrite a string to the specified Notepad file. Both arguments are strings. The file must already exist.\nI/O primitives other than read-string and write-string.\n(ask message-string button-string1 ... button-stringN)\nDisplay a message and the specified buttons in a notifier, returning the number (from 1 to N) of the clicked button.\n(display expr)\nDisplay the expression in a slip in human-readable manner.\nContents\n\nExamples\nTurtle Graphics\n; Draw a tree\n; Try n=20\n(defun tree (n)\n   (cond ((not (< n 5))\n          (begin\n            (turn 30) (walk n)\n            (tree (* n 0.75))\n            (walk (- n)) (turn (- 60))\n            (walk n) (tree (* n 0.75))\n            (walk (- n)) (turn 30)))))\n\n; Draw arbitrary regular polygon\n; d = side length. Try d=40, sides=5\n(defun poly (d sides)\n   (do-poly d sides (/ 360 sides)))\n\n(defun do-poly (d sides angle)\n  (cond ((> sides 0)\n         (begin\n\t   (walk d) (turn angle)\n              (do-poly d (- sides 1) angle)))))\n\n; Draw flower with sides of length len\n(defun flower (len)\n   (let* ((fourside (lambda (len n)\n                (cond ((> n 0) (begin\n                    (walk len) (turn 30)\n                    (walk len) (turn 150)\n                    (fourside len (- n 1)))))))\n          (do-flower (lambda (len) (begin\n              (fourside 40 2) (turn 20)))))\n              (repeat 18 (do-flower 40))))\n\n; The Dragon Curve\n; Try depth = 8, side = 5\n(defun dragon (depth side)\n   (cond ((= depth 0) (walk (/ side 2)))\n            ((> depth 0) (begin\n              (dragon (- depth 1) side)\n\t      (turn 90)\n\t      (dragon (- (- depth 1)) side)))\n        (t (begin\n              (dragon (- (+ depth 1)) side)\n\t      (turn 270)\n\t      (dragon (+ depth 1) side)))))\n\n; Draw a donut\n(defun torus ()\n   (repeat 36\n      (begin\n        (repeat 36\n\t(begin (walk 8) (turn 10)))\n\t(walk 3)\n\t(turn 10))))\n\n; Draw a star with sides of length len\n(defun star (len)\n (move-to 100 150)\n   (repeat 12\n      (begin\n         (walk len)\n         (turn 150))))\n\n; Try n = 3\n(defun boxit (n)\n   (cond ((= n 0) (walk 2))\n             (t (let* ((M (- n 1))\n\t               (lt90 (- 90)))\n\t\t  (boxit m) (turn lt90)\n\t\t  (boxit M) (turn 90)\n\t\t  (boxit M) (turn 90)\n\t\t  (boxit m) (turn lt90)\n\t\t  (boxit M)))))\n\n\nLambda Calculus\n; 3 simple combinators: true, false, if.\n; Pierce 1995\n\n(setq True\n   (lambda (tr) (lambda (f) tr)))\n(setq False\n   (lambda (tr) (lambda (f) f)))\n(setq myIf (lambda (l)\n   (lambda (M)\n      (lambda (n) ((l m) n)))))\n\n; A test of 'if'.\n(((myIf false) 'M) 'N)\n\nOther Graphics\n; Chaos from a simple equation\n; Try k=0.5..2, x=0.1, i=0, n=200, step=4\n(defun kx (k x i n step)\n   (move-to 0 100)\n   (let* ((draw (lambda (x i)\n               (cond ((not (> i n))\n                     (let* ((x (-(* k x x) 1))\n                           (ampl(+(* x 25)100)))\n                       (line-to i ampl)\n                       (draw x (+ i step))))))))\n            (draw x i)))\n\n; Draw a Sierpinski triangle\n; Try times = 200\n(defun sierpinski (times)\n   (let* ((XX '(50 170 110))\n             (yy '(50 50 150))\n             (x 110) (y 50))\n    (repeat times\n      (let* ((posn (+ 1 (random 2))))\n      (setq x (/ (+ x (nth posn xx)) 2))\n      (setq y (/ (+ y (nth posn yy)) 2))\n      (plot x y)))))\n\nMath\n; Approximate PI.\n; Try n = 500 but enable Break!\n; More iterations are required for an accurate value of PI.\n(defun pi (n)\n   (let* ((4* (lambda (x) (* X 4)))\n             (1+ (lambda (x) (+ x 1)))\n             (3+ (lambda (X) (+ x 3)))\n             (terms (map 4* (seq n)))\n             (first (map 1+ terms))\n             (second (map 3+ terms)))\n (* (apply +\n   (map / (map * first second))) 8)))\n\nCalling NewtonScript from LittleLisp\n; Sort numbers in ascending order\n(setq x (repeat 5 (random 50)))\n(defun sort(y)(#Sort y '< nil))\n(sort x)\nx\n\n; Get a frame slot's value.\n(#GetVariable (frame ((x 2))) 'x)\n\n; Draw an ellipse with a pen size of 5 pixels.\n; Notice that real numbers must be converted to integers here.\n(draw-shape\n   (#MakeOval (#floor 10) (#floor 10) (#floor 50) (#floor 80))\n   (frame ((pensize (#floor 5)))))\n\nMiscellaneous\n; A counter object\n(defun mkCounter (n)\n   (lambda ()\n         (setq n (+ n 1))))\n(setq Counter (mkCounter 5))\n(repeat 7 (counter))\n\n\n; Simple random sentence generator.\n; Norvig, p 36.\n(defun sentence ()\n        (append (noun-phrase)\n                  (verb-phrase)))\n\n(defun noun-phrase ()\n        (append (article) (noun)))\n\n(defun verb-phrase ()\n        (append (verb)\n                  (noun-phrase)))\n\n(defun article ()\n        (one-of '(the a)))\n\n(defun noun ()\n     (one-of\n        '(man ball woman table)))\n\n(defun verb ()\n     (one-of\n          '(hit took saw liked)))\n\n(defun random-elt (choices)\n  (nth (+ (random (length choices)) 1)\n          choices))\n\n(defun one-of (set)\n   (list (random-elt set)))\n\n(sentence)\n\n\n; Rule-based version of above sentence generator.\n; This one's somewhat slower. Norvig, p 39.\n(defun rule-rhs (rule)\n   (cdr (cdr rule)))\n\n(defun rewrites (category)\n   (rule-rhs\n     (assoc\n        category *grammar*)))\n\n(defun assoc (sym alist)\n   (cond ((null? alist) nil)\n         ((eq? sym (car (car alist)))\n          (car alist))\n         (t (assoc\n\t      sym\n              (cdr alist)))))\n\n(defun generate (phrase)\n   (cond ((list? phrase)\n          (merge\n             (map generate\n                  phrase)))\n         ((rewrites phrase)\n          (generate\n             (random-elt\n                (rewrites phrase))))\n         (t (list phrase))))\n\n(defun merge (L)\n   (cond ((null? L) '())\n         ((atom? (car L))\n          (cons (car L)\n                (merge (cdr L))))\n         (t (append\n               (merge (car L))\n               (merge (cdr L))))))\n\n(setq *simple-grammar*\n   '((sentence -> (noun-phrase verb-phrase))\n     (noun-phrase -> (article noun))\n     (verb-phrase -> (verb noun-phrase))\n     (article -> the a)\n     (noun -> man ball woman table)\n     (verb -> hit took saw liked)))\n\n(setq *grammar* *simple-grammar*)\n\n(generate 'sentence)\nContents\n\nDisclaimer\nAlthough every care has been taken in the development and testing of LittleLisp, the author will not be held liable for damages caused either directly or indirectly as a result of its use. Nor is its suitability guaranteed for any particular purpose.\nContents\n\nReferences and Further Reading\nA good starting point for learning more about Lisp is Daniel P. Friedman and Matthias Felleisen's The Little Lisper (MIT Press, 1987). Its more recent incarnation is as The Little Schemer (MIT Press, 1995), and its sequel: The Seasoned Schemer (MIT Press, 1996).\nYou can find out more about Scheme from The MIT Scheme page from where you can obtain, among other things, the latest version of the definitive Revised Report on Scheme. There are lots of good books about Scheme, among them Brian Harvey and Matthew Wright's Simply Scheme: Introducing Computer Science (MIT Press, 1994), and Harold Abelson, Gerald Jay Sussman and Julie Sussman's Structure and Interpretation of Computer Programs (MIT Press, 1985). These are as much about Computer Science in general, as they are about Scheme.\nThe definitive reference for Common Lisp is Common Lisp the Language by Guy L. Steele Jr (Digital Press, 1984). Mine is an old copy. You can download Common Lisp the Language, 2nd Edition in various formats.\nI've always been fascinated by Turtle Graphics (TG), hence the inclusion of TG commands in LittleLisp. It's also interesting to note that Logo is often considered to be a dialect of Lisp. I implemented TG in my ACE BASIC compiler and wrote a paper describing a TG implementation for Ken Iverson's J language. The definitive reference for TG is Harold Abelson and Andrea diSessa's Turtle Geometry: The Computer as a Medium for Exploring Mathematics (MIT Press, 1992).\nThe examples make reference to Pierce (Lambda Calculus) and Norvig (Miscellaneous). The first is a 1995 paper by Benjamin C. Pierce entitled Foundational Calculi for Programming Languages which was at that time (December 22 1995) supposed to appear in the CRC Handbook of Computer Science and Engineering, but I don't know if it did. The portion of the paper of interest here is that concerning the Lambda Calculus. There are plenty of references which treat this topic, e.g. Daniel P. Friedman, Mitchell Wand, and Christopher T. Haynes' Essentials of Programming Languages (MIT Press, 1992), and Ravi Sethi's Programming Languages: Concepts and Constructs (Addison Wesley, 1996). Peter Norvig's Paradigms of Artificial Intelligence Programming: Case Studies in Common Lisp (Morgan Kaufmann, 1992) was used as a reference for the sentence generation example code.\nContents\n\nRevision History\nVersion 0.9 to 1.0ß\nBug fixes\n\t1\tmap and apply: too many evaluations were occurring.\n\t2\tIf the head of a list was a list, it was not being correctly evaluated.\n\t3\tDivision-by-zero was not being detected in all cases.\n\t4\tExceptions are now used internally to prevent incorrect error handling.\n\t5\tSome objects weren't being cloned when they should have been and could be mutated as a result.\n\t6\tItems in popup menus are now sorted.\n\t7\tBuilt-in functions are now first class so do not need to be quoted (but still may be) when passed around.\n\t8\tThe graphics view now refreshes when obscured.\n\t9\tThe turtle wasn't being homed when the graphics view was closed.\n\t10\t(random N) produced values in the range 0..N instead of 0..N-1.\n\t11\tThe behaviour of member was incorrect. It was searching too deeply.\n\t12\tnil was not being handled correctly by some built-in functions.\n\nFeatures\n\t1\tThe output slip now scrolls.\n\t2\tA comment character (\";\") - has been added.\n\t3\tThe input area may be stored as a note.\n\t4\tLoading of notes is now accompanied by a progress slip.\n\t5\tThe Notes application can be invoked from LittleLisp.\n\t6\tA user break facility was added.\n\t7\tSome popup menus were rearranged for consistency and ease of use.\n\t8\trand was renamed random to be Scheme compliant.\n\t9\tdraw-shape was added to provide a more general graphics capability than is provided by the other built-in functions.\n\t10\tmember? was converted to member to be compliant with other Lisp dialects.\n\t11\tAn info button and popup menu was added.\n\t12\tThe while and error special forms were added.\n\t13\tThe ask, display, list? nth, and set-nth! functions were added.\n\t14\tScheme-like string functions were added.\n\nVersion 1.0ß to 1.01\nBug fixes\n\t1\tIt wasn't possible to copy from the output slip. It is now.\n\t2\tThe eval function was inadvertently mapped to a non-existent handler as a result of an untested late change in 1.0ß.\n\t3\tFixed function application error message.\n\nFeatures\n\t1\tAdded if special form.\n\t2\tAdded write-string function.\n\t3\tMade Newton Book accessible from LittleLisp's info menu..\n\nContents\n\nFinal Word\nAlthough I currently have fairly limited spare time due to: i) being in the final year of a Master's degree and ii) to the recent arrival of our first son, the following are some of my thoughts for future LittleLisp releases, in no particular order:\n\t•\tInterface improvements:\n\t◦\tAn interface better suited to devices other than the MP 120/130;\n\t◦\tUndo (Stop Press - I just realised that this comes for free via the Newton's Undo button);\n\t◦\tKeyboard shortcuts, e.g. for Eval;\n\t◦\tScrollable input area;\n\t◦\tBetter Pretty Printing;\n\t•\tPreferences;\n\t•\tImproved speed; LittleLisp currently uses NewtonScript arrays and frames to represent Lisp code. There is scope for optimisation here. Another option would be to compile LittleLisp code to NewtonScript and execute that. Of course, this already happens when calling NewtonScript from LittleLisp;\n\t•\tFrames as first class values;\n\t•\tSupport for sound generation;\n\t•\tSaving LittleLisp's environment between sessions and/or providing for an init script;\n\t•\tMore built-in functions, depending upon feedback;\n\t•\tFixing bugs, of course; LittleLisp has been fairly well sanity tested, but I need your help to test it in normal use;\n\t•\tLots of other stuff!\n\nI'd like to thank Mark Zimmerman for his early attention to LittleLisp and his excellent suggestions. Thanks also to Laurent Cheno for converting the beta docs to Newton Book format, and Gary Moody for the 1.01 version of the Newton Book.\nPlease feel free to tell me what you're doing with LittleLisp. If you write interesting programs, I'd love to see them and maybe include them in this document or make them available elsewhere.\nDirect any bug reports, questions or comments to me via e-mail and I'll respond as soon as I can. You can also reach me by phone on +61 8 8266 6508 [home] or +61 8 8203 3682 [work].\nEnjoy!\nDavid Benn, Adelaide, South Australia, April 2000\nContents",
+   "chars": 27597
+  }
+ ],
+ "images": [
+  {
+   "file": "LittleLisp1.01/LittleLisp1.01.zip/lambda2.bmp",
+   "src": "media/2246f0959d0a/lambda2.png"
+  },
+  {
+   "file": "LittleLisp1.01/LittleLisp1.01.zip/LittleLispDocs.zip/screenshots/treegfx.gif",
+   "src": "media/5cad987b8fe1/treegfx.gif"
+  },
+  {
+   "file": "LittleLisp1.01/LittleLisp1.01.zip/LittleLispDocs.zip/screenshots/treecode.gif",
+   "src": "media/148cc6010cd4/treecode.gif"
+  },
+  {
+   "file": "LittleLisp1.01/LittleLisp1.01.zip/LittleLispDocs.zip/gfx/joinList.gif",
+   "src": "media/926735ab9c78/joinList.gif"
+  },
+  {
+   "file": "LittleLisp1.01/LittleLisp1.01.zip/LittleLispDocs.zip/gfx/lambda.gif",
+   "src": "media/3886c087f361/lambda.gif"
+  },
+  {
+   "file": "LittleLisp1.01/LittleLisp1.01.zip/LittleLispDocs.zip/gfx/newtonroger.gif",
+   "src": "media/b81f61efdd6e/newtonroger.gif"
+  },
+  {
+   "file": "LittleLisp1.01/LittleLisp1.01.zip/LittleLispDocs.zip/gfx/sparks.gif",
+   "src": "media/3e9498feab75/sparks.gif"
+  },
+  {
+   "file": "LittleLisp1.01/LittleLisp1.01.zip/LittleLispDocs.zip/gfx/webring.gif",
+   "src": "media/04e97596b648/webring.gif"
+  },
+  {
+   "file": "LittleLisp1.01/LittleLisp1.01.zip/LittleLispDocs.zip/gfx/HomeBut.GIF",
+   "src": "media/e3680af72776/HomeBut.GIF"
+  },
+  {
+   "file": "LittleLisp1.01/LittleLisp1.01.zip/LittleLispDocs.zip/gfx/rightArrow.gif",
+   "src": "media/64ef384266f3/rightArrow.gif"
+  },
+  {
+   "file": "LittleLisp1.01/LittleLisp1.01.zip/lambda1.bmp",
+   "src": "media/0e7258bbe2d4/lambda1.png"
+  }
+ ],
+ "files": [
+  {
+   "file": "LISP0.5/LISP.zip",
+   "size": 11499,
+   "role": "archive",
+   "download": "added/development/languages/Lisp/LISP0.5/LISP.zip",
+   "added": true
+  },
+  {
+   "file": "LISP0.5/LISP.zip/LISP 0.5/COMMENTS.TXT",
+   "size": 641,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "LISP0.5/LISP.zip/LISP 0.5/README.TXT",
+   "size": 4565,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "LISP0.5/LISP.zip/LISP 0.5/LISP.PKG",
+   "size": 17884,
+   "role": "package",
+   "download": "unpacked/2b44e9c11f39/LISP.PKG",
+   "added": true
+  },
+  {
+   "file": "LittleLisp1.01/LittleLisp1.01.zip",
+   "size": 343135,
+   "role": "archive",
+   "download": "added/development/languages/Lisp/LittleLisp1.01/LittleLisp1.01.zip",
+   "added": true
+  },
+  {
+   "file": "LittleLisp1.01/LittleLispDocs.zip",
+   "size": 92964,
+   "role": "archive",
+   "download": "added/development/languages/Lisp/LittleLisp1.01/LittleLispDocs.zip",
+   "added": true
+  },
+  {
+   "file": "LittleLisp1.01/LittleLisp.pkg",
+   "size": 52336,
+   "role": "package",
+   "download": "added/development/languages/Lisp/LittleLisp1.01/LittleLisp.pkg",
+   "added": true
+  },
+  {
+   "file": "LittleLisp1.01/LittleLisp1.01.zip/LittleLispOutput.lyt",
+   "size": 1584,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "LittleLisp1.01/LittleLisp1.01.zip/LittleLisp.pkg",
+   "size": 52336,
+   "role": "package",
+   "download": "unpacked/e6b0b6f439a3/LittleLisp.pkg",
+   "added": true
+  },
+  {
+   "file": "LittleLisp1.01/LittleLisp1.01.zip/LittleLisp.lyt",
+   "size": 195336,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "LittleLisp1.01/LittleLisp1.01.zip/LittleLisp.ntk",
+   "size": 4519,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "LittleLisp1.01/LittleLisp1.01.zip/LittleLisp.zip",
+   "size": 21098,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "LittleLisp1.01/LittleLisp1.01.zip/LittleLisp.zip/LittleLisp.pkg",
+   "size": 51924,
+   "role": "package",
+   "download": "unpacked/d68be24c55e7/LittleLisp.pkg",
+   "added": true
+  },
+  {
+   "file": "LittleLisp1.01/LittleLisp1.01.zip/lambda2.bmp",
+   "size": 150,
+   "role": "image",
+   "src": "media/2246f0959d0a/lambda2.png",
+   "added": true
+  },
+  {
+   "file": "LittleLisp1.01/LittleLisp1.01.zip/LittleLispDocs.zip",
+   "size": 42605,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "LittleLisp1.01/LittleLisp1.01.zip/LittleLispDocs.zip/index.html",
+   "size": 38855,
+   "role": "document",
+   "kind": "html",
+   "added": true
+  },
+  {
+   "file": "LittleLisp1.01/LittleLisp1.01.zip/LittleLispDocs.zip/screenshots/treegfx.gif",
+   "size": 5044,
+   "role": "image",
+   "src": "media/5cad987b8fe1/treegfx.gif",
+   "added": true
+  },
+  {
+   "file": "LittleLisp1.01/LittleLisp1.01.zip/LittleLispDocs.zip/screenshots/treecode.gif",
+   "size": 6502,
+   "role": "image",
+   "src": "media/148cc6010cd4/treecode.gif",
+   "added": true
+  },
+  {
+   "file": "LittleLisp1.01/LittleLisp1.01.zip/LittleLispDocs.zip/gfx/joinList.gif",
+   "size": 2651,
+   "role": "image",
+   "src": "media/926735ab9c78/joinList.gif",
+   "added": true
+  },
+  {
+   "file": "LittleLisp1.01/LittleLisp1.01.zip/LittleLispDocs.zip/gfx/lambda.gif",
+   "size": 684,
+   "role": "image",
+   "src": "media/3886c087f361/lambda.gif",
+   "added": true
+  },
+  {
+   "file": "LittleLisp1.01/LittleLisp1.01.zip/LittleLispDocs.zip/gfx/newtonroger.gif",
+   "size": 10211,
+   "role": "image",
+   "src": "media/b81f61efdd6e/newtonroger.gif",
+   "added": true
+  },
+  {
+   "file": "LittleLisp1.01/LittleLisp1.01.zip/LittleLispDocs.zip/gfx/sparks.gif",
+   "size": 4125,
+   "role": "image",
+   "src": "media/3e9498feab75/sparks.gif",
+   "added": true
+  },
+  {
+   "file": "LittleLisp1.01/LittleLisp1.01.zip/LittleLispDocs.zip/gfx/webring.gif",
+   "size": 2204,
+   "role": "image",
+   "src": "media/04e97596b648/webring.gif",
+   "added": true
+  },
+  {
+   "file": "LittleLisp1.01/LittleLisp1.01.zip/LittleLispDocs.zip/gfx/HomeBut.GIF",
+   "size": 592,
+   "role": "image",
+   "src": "media/e3680af72776/HomeBut.GIF",
+   "added": true
+  },
+  {
+   "file": "LittleLisp1.01/LittleLisp1.01.zip/LittleLispDocs.zip/gfx/rightArrow.gif",
+   "size": 1180,
+   "role": "image",
+   "src": "media/64ef384266f3/rightArrow.gif",
+   "added": true
+  },
+  {
+   "file": "LittleLisp1.01/LittleLisp1.01.zip/lambda1.bmp",
+   "size": 150,
+   "role": "image",
+   "src": "media/0e7258bbe2d4/lambda1.png",
+   "added": true
+  },
+  {
+   "file": "LittleLisp1.01/LittleLisp1.01.zip/GfxOutput.lyt",
+   "size": 2369,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "LittleLisp1.01/LittleLisp1.01.zip/ReadMe.txt",
+   "size": 2119,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "LittleLisp1.01/LittleLisp1.01.zip/LLisp1.01-1X0.PKG",
+   "size": 113920,
+   "role": "package",
+   "download": "unpacked/166e962bdf21/LLisp1.01-1X0.PKG",
+   "added": true
+  },
+  {
+   "file": "LittleLisp1.01/LittleLisp1.01.zip/LittleLispBook.zip",
+   "size": 96418,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "LittleLisp1.01/LittleLisp1.01.zip/LittleLispBook.zip/LLisp1.01-1X0.PKG",
+   "size": 113920,
+   "role": "package",
+   "download": "unpacked/166e962bdf21/LLisp1.01-1X0.PKG",
+   "added": true
+  },
+  {
+   "file": "LittleLisp1.01/LittleLisp1.01.zip/LittleLispBook.zip/LLisp1.01-2K.PKG",
+   "size": 135616,
+   "role": "package",
+   "download": "unpacked/11c777fdc761/LLisp1.01-2K.PKG",
+   "added": true
+  },
+  {
+   "file": "LittleLisp1.01/LittleLisp1.01.zip/LittleLispBook.zip/LLisp1.01-eM.PKG",
+   "size": 129056,
+   "role": "package",
+   "download": "unpacked/47fdac9c6254/LLisp1.01-eM.PKG",
+   "added": true
+  },
+  {
+   "file": "LittleLisp1.01/LittleLisp1.01.zip/LLisp1.01-2K.PKG",
+   "size": 135616,
+   "role": "package",
+   "download": "unpacked/11c777fdc761/LLisp1.01-2K.PKG",
+   "added": true
+  },
+  {
+   "file": "LittleLisp1.01/LittleLisp1.01.zip/LLisp1.01-eM.PKG",
+   "size": 129056,
+   "role": "package",
+   "download": "unpacked/47fdac9c6254/LLisp1.01-eM.PKG",
+   "added": true
+  },
+  {
+   "file": "LittleLisp1.01/LittleLisp1.01.zip/LittleLisp.txt",
+   "size": 130747,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "LittleLisp1.01/LittleLisp1.01.zip/InputDialog.lyt",
+   "size": 1595,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "LittleLisp1.01/LittleLispDocs.zip/LLisp1.01-1X0.pkg",
+   "size": 113920,
+   "role": "package",
+   "download": "unpacked/166e962bdf21/LLisp1.01-1X0.pkg",
+   "added": true
+  },
+  {
+   "file": "LittleLisp1.01/LittleLispDocs.zip/LLisp1.01-2K.pkg",
+   "size": 135616,
+   "role": "package",
+   "download": "unpacked/11c777fdc761/LLisp1.01-2K.pkg",
+   "added": true
+  },
+  {
+   "file": "LittleLisp1.01/LittleLispDocs.zip/LLisp1.01-eM.pkg",
+   "size": 129056,
+   "role": "package",
+   "download": "unpacked/47fdac9c6254/LLisp1.01-eM.pkg",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

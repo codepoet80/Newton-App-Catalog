@@ -1,0 +1,509 @@
+{
+ "id": "applications-hypernewt-2-64-source",
+ "docs": [
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Localization/Localization",
+   "kind": "text",
+   "text": "DefConst('SetClassReturningFunc,func(object,classSymbol)\nbegin\n\tSetClass(object,classSymbol);\n\tobject;\nend);\n\ncLocFrame :=\n{\n\tCalifornia: cLocCalifornia,\n\tGerman: cLocGerman,\n};\n\nSetLocalizationFrame(cLocFrame);",
+   "chars": 211
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Text Files/Install&Remove Scripts",
+   "kind": "text",
+   "text": "/* InstallScript\n * -------------\n * Register the HyperLink transport and install the Notepad patch.\n *\n */\n\nInstallScript := func(partFrame) begin\n\tlocal prefs := try GetAppPrefs(kAppSymbol, nil) onexception |evt.ex| do prefs := {};\n\n\tpartFrame.removeFrame := (partFrame.theForm):NewtInstallScript(partFrame.theForm);\n\n\t\t// Register the HyperLink Transport\n\n\tRegTransport(kHyperLinkTransportSymbol, partFrame.(kHyperLinkTransportSymbol));\n\n\t\t// Patch Notepad if the pref 'replaceNotepad is checked and HyperNewt is on the internal store\n\n\tif prefs and prefs.(kAppSymbol).replaceNotepad and GetPkgRef(kAppString, GetStores()[0]) then begin\n\t\tlocal notes := GetView(GetRoot().paperroll);\n\t\tlocal notesProto := GetRoot().paperroll._proto;\n\t\tlocal HyperNewt := Clone(partFrame.theForm);\n\n\t\tif notes then GetRoot().paperroll:_Close();\n\t\tHyperNewt.(EnsureInternal('tag)) := kAppSymbol;\n\t\tHyperNewt.(EnsureInternal('_proto)) := notesProto;\n\t\tGetRoot().paperroll.(EnsureInternal('_proto)) := HyperNewt;\n\n\t\tif notes then GetRoot().paperroll:_Open();\n\n\t\tAddDeferredCall(func() GetRoot().paperroll:Install(), nil);\n\tend;\n\telse if prefs and prefs.(kAppSymbol).replaceNotepad and not GetPkgRef(kAppString, GetStores()[0]) then begin\n\t\tprefs.(kAppSymbol).replaceNotepad := nil;\n\t\tEntryChange(prefs);\n\t\tGetRoot():Notify(kNotifyQAlert, kAppTitle, LocObj(\"\", '[pathExpr: messages, storeHyperNewtInternal]));\n\t\tAddDeferredCall(func() GetRoot().(kAppSymbol):Install(), nil);\n\tend;\n\telse AddDeferredCall(func() GetRoot().(kAppSymbol):Install(), nil);\nend;\n\n\n/* RemoveScript\n * ------------\n * Remove the notepad patch if necessary.\n *\n */\n\nRemoveScript := func(partFrame) begin\n\tlocal removeFrame := partFrame.removeFrame;\n\tlocal prefs := try GetAppPrefs(kAppSymbol, nil) onexception |evt.ex| do prefs := {};\n\tlocal button := GetRoot().(kMinimizeViewSymbol);\n\n\tcall removeFrame.NewtRemoveScript with (removeFrame);\n\n\n\t\t// Remove the Universal HyperNewt button\n\n\tif button and Visible(button) then button:Close();\n\tRemoveSlot(GetRoot(), kMinimizeViewSymbol);\n\n\n\t\t// Unregister soups and store changes\n\n\tUnRegSoupChange(ROM_paperrollSoupName, kSoupChangedSymbol);\n\tUnRegSoupChange(kHNDirectorySoupName, kSoupChangedSymbol);\n\tUnRegStoreChange(kStoreChangedSymbol);\n\tUnRegUnionSoup(kHNDirectorySoupName, kAppSymbol);\n\tUnRegUnionSoup(kRecentsSoupName, kAppSymbol);\n\n\n\t\t// Unregister HyperLink Transport\n\n\tUnRegTransport(EnsureInternal(kHyperLinkTransportSymbol));\n\n\n\t\t// Unpatch Notepad\n\n\tif prefs.(kAppSymbol).replaceNotepad then begin\n\t\tlocal notes := GetRoot().paperroll;\n\t\tlocal notesProto := notes._proto;\n\t\tlocal notesOpen := GetView(notes);\n\n\t\tif notesOpen then notes:_Close();\n\n\t\twhile notesProto.tag do begin\n\t\t\tif HasSlot(notesProto, 'tag) and notesProto.tag = kAppSymbol then begin\n\t\t\t\tnotes._proto := notes._proto._proto;\n\t\t\t\tbreak;\n\t\t\tend;\n\t\t\tnotes := notesProto;\n\t\t\tnotesProto := notesProto._proto;\n\t\t\tnotesProto;\n\t\tend;\n\n\t\t\t// Reboot the Newton\n\n\t\tAddDeferredCall(func() AsyncConfirm(LocObj(\"\", '[pathExpr: messages, reboot]), 'okCancelDefaultOk, func(val)\n\t\t\tif val then Reboot()), nil);\n\tend;\nend;",
+   "chars": 3090
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Text Files/Project Data",
+   "kind": "text",
+   "text": "constant kVersion := 2.63;\nconstant kVersionStr := \"\" & kVersion & \"\";\nconstant kAppTitle := \"HyperNewt\" && kVersionStr;\n\n\nconstant kSharewareFee := 0;\n\n\n\t// Stationery & Transport Constants\n\nconstant kHLDataSymbol := '|HyperLink:HyperNewt:ATOW|;\nconstant kHyperLinkTransportSymbol := '|HyperLink:Transport:HyperNewt:ATOW|;\nconstant kDirectoryDataSymbol := '|Directory:HyperNewt:ATOW|;\nconstant kStationeryDataSymbol := '|Stationery:HyperNewt:ATOW|;\n\n\n\t// Change Symbol Constants\n\nconstant kSoupChangedSymbol := '|SoupChanged:HyperNewt:ATOW|;\nconstant kStoreChangedSymbol := '|StoreChanged:HyperNewt:ATOW|;\nconstant kFolderChangedSymbol := '|FolderChanged:HyperNewt:ATOW|;\n\n\n\t// Application Constants\n\nconstant kRootID := 'root;\nconstant kOverviewItemIndent := 40;\n\n\n\t// Scrolling Constants\n\nconstant kMaxScrollSpeed := 15;\nconstant kMaxPixelScrollSpeed := 30;\n\n\n\t// HyperNewt Button Constants\n\nconstant kMinimizeViewSymbol :=  '|Minimize:HyperNewt:ATOW|;\n\n\n\t// HyperLink Manager Constants\n\nconstant kHyperLinkManagerAppSymbol := '|HyperLink Manager:ATOW|;\n\n\n\t// Progress Slip Constants\n\nconstant kDefaultProgressOptionsFrame := '{ closebox: nil, primary: nil, barber: true, gauge: 0 };\n\n\n/* kGetCorrectAppFunc\n * ------------------\n * Determines which app to send messages to, the patched Notepad application or\n * HyperNewt.\n *\n */\n\nDefConst('kGetCorrectAppFunc, func() begin\n\tlocal root := GetRoot();\n\n\troot.(if root.(kAppSymbol):PrefsLookup('replaceNotepad) then 'paperroll else kAppSymbol);\nend);",
+   "chars": 1501
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/HyperLink Stationery/HyperLink.f",
+   "kind": "source",
+   "text": "constant kHyperLinkManagerSoupName := \"HyperLink Manager\";\n\n/* kDefaultHyperLinkStationeryFrame\n * --------------------------------\n * Frame that will be used for all HyperLink stationery entries.\n *\n */\n\nDefConst('kDefaultHyperLinkStationeryFrame,\n\t{\n\t\tclass: kHLDataSymbol,\n\t\theight: 80,\n\t\ticon: nil,\n\t\ttimeStamp: nil,\n\t\ttitle: nil,\n\t\tviewStationery: kHLDataSymbol,\n\t});\n\nDefConst('kHLDataInfoFrame,\n\t'{\n\t\thyperlink: nil,\n\t\tsoupName: nil,\n\t\tappSymbol: nil,\n\t}\n);",
+   "chars": 464
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Localization/Localization_California.f",
+   "kind": "source",
+   "text": "DefConst('cLocCalifornia,\n\t{\n\t\tappAll: \"All Items\",\n\n\t\tappObject: {\n\t\t\t\t\t\tsingular: \"Note\",\n\t\t\t\t\t\tplural: \"Notes\",\n\t\t\t\t\t},\n\n\n\t\tabbreviations:\t{\n\t\t\t\t\t\t\trecents: \" R\",\n\t\t\t\t\t\t},\n\n\t\trecents:\t{\n\t\t\t\t\t\ttitle: \"Recents\",\n\t\t\t\t\t\tclear: \"Clear recents\",\n\t\t\t\t\t\tclearFavorites: \"Clear favorites\",\n\t\t\t\t\t},\n\n\t\tbuttons:\t{\n\t\t\t\t\t\tsortButtonText: \"Sort\",\n\n\t\t\t\t\t\tnew: \" New\",\n\n\t\t\t\t\t\tnewDirectory: \"New Directory\",\n\t\t\t\t\t\tnewDirectoryItem: \"Directory\",\n\n\t\t\t\t\t\tgotoButtonText: \"Goto\",\n\n\t\t\t\t\t\ttitleButtonText: \" Title\",\n\n\t\t\t\t\t\trecentsButtonText: \" Recents\",\n\t\t\t\t\t},\n\n\n\t\tshowPicker: {\n\t\t\t\t\t\ttitle: \"Show\",\n\t\t\t\t\t\toneLine: \"One-line display\",\n\t\t\t\t\t\ttwoLine: \"Two-line display\",\n\t\t\t\t\t\tshowDate: \"Date\",\n\t\t\t\t\t\tshowLabels: \"Label\",\n\t\t\t\t\t\tshowStore: \"Store name\",\n\t\t\t\t\t\tshowTitlesOnly: \"Short title\",\n\t\t\t\t\t},\n\n\t\tdialogs: {\n\t\t\t\t\t\t// Goto Directory Dialog Box\n\n\t\t\t\t\tgotoDirectory: \"Goto Directory\",\n\t\t\t\t\tgotoButton: \"Goto\",\n\n\n\t\t\t\t\t\t// Move Items Dialog Box\n\n\t\t\t\t\tmoveItems: \"Move Items\",\n\t\t\t\t\tmoveItemsButton: \"Move\",\n\t\t\t\t\tmoveItemsProgress: \"Moving selected items\",\n\t\t\t\t\tmoveItemsStore: \"Store\",\n\t\t\t\t\tmoveItemsDontMove: \"Don't move\",\n\n\t\t\t\t\t\t// HyperLink Dialog Box\n\n\t\t\t\t\thyperLink: \"Create HyperLinks\",\n\t\t\t\t\thyperLinkButton: \"Create\",\n\n\n\t\t\t\t\t\t// New Directory Dialog Box\n\n\t\t\t\t\tnewDirectory: \"New Directory\",\n\t\t\t\t\tnewDirectoryButton: \"New\",\n\t\t\t\t\tnewDirectoryInputLineTitle: \"Title\",\n\t\t\t\t\tnewDirectorySortingPickerLabel: \"Sort by\",\n\t\t\t\t},\n\n\n\t\tdirectoryInfo:\t{\n\t\t\t\t\t\t\ttitle: \"Directory Information\",\n\t\t\t\t\t\t\tinputLineTitle: \"Title\",\n\t\t\t\t\t\t\tnone: \"None\",\n\t\t\t\t\t\t\tdefault: \"Default\",\n\t\t\t\t\t\t\toverview: \"Overview\",\n\t\t\t\t\t\t\tstationery: \"Stationery\",\n\t\t\t\t\t\t\topenToPickerLabel: \"Open to\",\n\t\t\t\t\t\t},\n\n\n\t\tsorting:\t{\n\t\t\t\t\t\ttitle: \"Title\",\n\t\t\t\t\t\ttimestamp: \"Date\",\n\t\t\t\t\t\tclass: \"Stationery\",\n\t\t\t\t\t},\n\n\n\t\tstructure:\t{\n\t\t\t\t\t\trootname: \"Root\",\n\t\t\t\t\t\tdirectory: \"Directory\",\n\t\t\t\t\t},\n\n\t\tdirectoryTab:\t{\n\t\t\t\t\t\t\tnoSubdirectories: \"No subdirectories\",\n\t\t\t\t\t\t},\n\n\n\t\tfiling: {\n\t\t\t\t\tnothing: \"There is nothing to file\",\n\n\t\t\t\t\tfilingTitle: \"HyperNewt Filing\",\n\n\t\t\t\t\tstoreChange: \"File data onto\",\n\t\t\t\t\tstoreChangeMsg: \"File all data within the selected directories or just the directory onto the new store?\",\n\t\t\t\t\tstoreChangeDirectory: \"Directory\",\n\t\t\t\t\tstoreChangeAll: \"All data\",\n\t\t\t\t},\n\n\n\t\trouting: {\n\t\t\t\t\tduplicateSingular: \"Duplicate Directory\",\n\t\t\t\t\tduplicatePlural: \"Duplicate Directories\",\n\t\t\t\t\tduplicateTitle: \"Copy\",\n\n\t\t\t\t\tdelete: \"Delete\",\n\t\t\t\t\tdeleting: \"Deleting directories\",\n\t\t\t\t\tdeleteDirectories: \"Delete all selected directories? All items and subdirectories will be deleted. (Can't Undo)\",\n\t\t\t\t\tdeletingItems: \"Deleting items\",\n\n\t\t\t\t\talias: \"Alias\",\n\t\t\t\t\tcreatingAlias: \"Creating directory aliases\",\n\n\t\t\t\t\trename: \"Rename\",\n\n\t\t\t\t\taddToFavorites: \"Add to favorites\",\n\t\t\t\t\tremoveFromFavorites: \"Remove from favorites\",\n\n\t\t\t\t\tmapDirectories: \"Processing directories\",\n\t\t\t\t\tmapEntries: \"Processing entries\",\n\n\t\t\t\t\tinfo: \"Info\",\n\t\t\t\t},\n\n\t\tHyperLinkButton: {\n\t\t\t\t\t\t\taddHyperLink: \"Add HyperLinks\",\n\t\t\t\t\t\t\tdeleteHyperLink: \"Delete HyperLinks\",\n\t\t\t\t\t\t},\n\n\n\t\tHyperLinkManager:\t{\n\t\t\t\t\t\t\t\ttitle: \"HyperLink Manager\",\n\t\t\t\t\t\t\t\tHLMNotInstalled: \"The HyperLink Manager application is not installed or is frozen.\",\n\t\t\t\t\t\t\t\tnoHLMSoup: \"The HyperLink Manager soup could not be found.\",\n\t\t\t\t\t\t\t\tnoHLM: \"A HyperLink Manager for this data could not be found. Please contact the publisher of this app about supporting HyperNewt.\",\n\t\t\t\t\t\t\t\tnotFound: \"The data referenced by this HyperLink could not be found. It may have been deleted or moved to another store.\",\n\t\t\t\t\t\t\t\tcreationError: \"An error occurred while try to create the HyperLink.\",\n\t\t\t\t\t\t\t},\n\n\t\tmessages: {\n\t\t\t\t\t\tnothingSelected: \"Nothing is selected.\",\n\t\t\t\t\t\treboot: \"You must restart your Newton to use the Notepad application after removing HyperNewt.\",\n\t\t\t\t\t\tusePatchedNotepad: \"You have selected to patch the Notepad application with HyperNewt. Please open the Notepad app to use HyperNewt.\",\n\t\t\t\t\t\treplaceNotepad: \"Would you like to replace your Notepad with HyperNewt? Your Newton will restart if you tap Yes.\",\n\t\t\t\t\t\trestartToMakeChanges: \"You must restart your Newton for this change to take effect.\",\n\n\t\t\t\t\t\tdirNotFound: \"The directory could not be found.\",\n\t\t\t\t\t\trecentNotFound: \"The recent item could not be found.\",\n\n\t\t\t\t\t\tupdatingSoups: \"Updating soups\",\n\t\t\t\t\t\tupdatingNotes: \"Updating notes\",\n\n\t\t\t\t\t\tstoreHyperNewtInternal: \"To replace the built-in Notepad app, HyperNewt must be on the internal store\",\n\n\t\t\t\t},\n\n\t\tHyperLink: {\n\t\t\t\t\t\t\t// HyperLink DataDef and ViewDef Localization Constants\n\n\t\t\t\t\t\tdescription: \"HyperLink by Foundation Systems\",\n\t\t\t\t\t\ttitle: \"Unlinked HyperLink\",\n\t\t\t\t\t\tname: \"HyperLink\",\n\t\t\t\t\t\tplural: \"HyperLinks\",\n\t\t\t\t\t\tLinkInTitle: \"HyperLink in the: \",\n\t\t\t\t\t\tSoupName: \"Soup\",\n\t\t\t\t\t\tGoToHyperLinkButtonTitle: \"Go to HyperLink\",\n\t\t\t\t\t\tapplicationName: \"Application.\",\n\n\n\t\t\t\t\t\t\t// Application Loc Constants\n\n\t\t\t\t\t\tcreating: \"Creating HyperLinks\",\n\n\n\t\t\t\t\t\t\t// Error messages and alerts\n\n\t\t\t\t\t\tappNotFound: \"The application to which the HyperLinked entry belongs could not be found: \",\n\t\t\t\t\t\tunableToDeleteHyperLinkedData: \"The hyperlinked data was not deleted. Either the data could not be found or can't be deleted.\",\n\t\t\t\t\t\tHLMDoesNotSupportDeleting: \"The HyperLink Manager for this data does not support deleting hyperlinked data.\",\n\t\t\t\t\t\tdeleteHyperLinkedData: \"Do you want to try to delete the data referenced by this hyperlink?\",\n\t\t\t\t\t\tdeletedHyperLinkedData: \"The hyperlinked data was found and deleted.\",\n\t\t\t\t\t},\n\n\n\t\tUtilities: {\n\t\t\t\t\t\ttitle: \"HyperNewt Utilities\",\n\n\n\t\t\t\t\t\t\t// Import Notes\n\n\t\t\t\t\t\timportNotes: \"Import Notes\",\n\n\n\t\t\t\t\t\t\t// Move Notes to Root\n\n\t\t\t\t\t\tmakeRootItems: \"Move Notes to Root\",\n\t\t\t\t\t\tMoveToRootMessage: \"Move all notes to the root directory.\",\n\t\t\t\t\t\tMoveToRootStatus: \"Moving notes to root directory\",\n\n\n\t\t\t\t\t\t\t// Find Lost Notes\n\n\t\t\t\t\t\tFindLostNotes: \"Find Lost Notes\",\n\t\t\t\t\t\tFindLostNotesMessage: \"Move any notes whose parent directories are missing to the root directory.\",\n\t\t\t\t\t\tFindLostNotesStatus: \"Finding lost notes\",\n\n\n\t\t\t\t\t\t\t// Information\n\n\t\t\t\t\t\thyperNewtInfo: \"Information\",\n\t\t\t\t\t\thypernewtinfoNotes: \"Notes\",\n\t\t\t\t\t\thypernewtinfoTotaling: \" totaling\",\n\t\t\t\t\t\thyperNewtInfoDirectories: \"Directories\",\n\n\n\t\t\t\t\t\t\t// Remove HyperLinks\n\n\t\t\t\t\t\tdeleteHyperLinks: \"Remove HyperLinks\",\n\t\t\t\t\t\tdeleteHyperLinksMessage: \"Delete all HyperLinks entries.\",\n\t\t\t\t\t\tdeleteHyperLinksStatus: \"Removing HyperLinks\",\n\n\n\t\t\t\t\t\t\t// Deinstall\n\n\t\t\t\t\t\tdeleteHyperNewt: \"Deinstall\",\n\t\t\t\t\t\tokToDeinstall: \"Prepare HyperNewt for deinstallation and removal.\",\n\t\t\t\t\t\tdeinstallHyperNewt: \"Removing HyperNewt information\",\n\t\t\t\t\t\tremovingIndexes: \"Removing HyperNewt indexes\",\n\t\t\t\t\t\tfinishedMsg: \"You may now delete HyperNewt from your system.\",\n\t\t\t\t\t},\n\n\n\t\tpreferences: {\n\t\t\t\t\t\ttitle: \"HyperNewt Preferences\",\n\n\t\t\t\t\t\t\t// General Prefs\n\n\t\t\t\t\t\tgeneral: \"General\",\n\t\t\t\t\t\treplaceNotepad: \"Replace Notepad app with HyperNewt\",\n\t\t\t\t\t\tdisplayWithNotepad: \"Display notes using the Notepad app\",\n\t\t\t\t\t\tsuperNewButton: \"Show other data types in New button\",\n\t\t\t\t\t\tautoPopupTitle: \"Open header slip when creating new notes\",\n\t\t\t\t\t\tdontCloseOnOpenHyperLinks: \"Stay open when opening HyperLinks\",\n\t\t\t\t\t\tdeleteHyperLinkedData: \"Delete linked data with HyperLinks\",\n\t\t\t\t\t\tupdateNotesAtStartup: \"Import notes at startup (slower)\",\n\t\t\t\t\t\tshowHyperNewtButton: \"Display HyperNewt button\",\n\t\t\t\t\t\tbuttonWhere: \"Location\",\n\t\t\t\t\t\tbuttonTopRight: \"Top-right\",\n\t\t\t\t\t\tbuttonTopLeft: \"Top-left\",\n\t\t\t\t\t\tbuttonBottomRight: \"Bottom-right\",\n\t\t\t\t\t\tbuttonBottomLeft: \"Bottom-left\",\n\t\t\t\t\t\tscroller: \"Toolbar scrolls by\",\n\t\t\t\t\t\tpixels: \"pixels\",\n\n\t\t\t\t\t\t\t// Directory Prefs\n\n\t\t\t\t\t\tdirectory: \"Directory\",\n\t\t\t\t\t\tdefaultSorter: \"Default sorter\",\n\t\t\t\t\t\tautoShowFolderOverview: \"Always open to overview\",\n\t\t\t\t\t\trenameWhenDuplicating: \"Rename directories after duplicating\",\n\t\t\t\t\t\tascending: \"Ascending\",\n\t\t\t\t\t\tdescending: \"Descending\",\n\t\t\t\t\t\tsortOrder: \"Sort order\",\n\n\t\t\t\t\t\t\t// Overview Prefs\n\n\t\t\t\t\t\toverview: \"Overview\",\n\t\t\t\t\t\tautoOpenHyperLinks: \"Open HyperLinks from overview\",\n\t\t\t\t\t\toverviewFont: \"Overview font\",\n\t\t\t\t\t\toverviewFontSize: \"Overview font size\",\n\t\t\t\t\t\toverviewFontStyle: \"Overview font style\",\n\t\t\t\t\t\thyperlinkfont: \"HyperLink Style\",\n\t\t\t\t\t\tplain: \"Plain\",\n\t\t\t\t\t\tbold: \"Bold\",\n\t\t\t\t\t\titalic: \"Italic\",\n\t\t\t\t\t\tunderline: \"Underline\",\n\t\t\t\t\t\tbolditalic: \"Bold Italic\",\n\t\t\t\t\t\tboldunderline: \"Bold Underline\",\n\n\n\t\t\t\t\t\t\t// Display Prefs\n\n\t\t\t\t\t\tdisplay: \"Display\",\n\t\t\t\t\t\tleftHanded: \"Left handed\",\n\n\t\t\t\t\t\tshowCheckAllButton: \"Display Check All button\",\n\t\t\t\t\t\tshowTitleButton: \"Display Notes Title button\",\n\t\t\t\t\t\tshowGotoButton: \"Display Goto Directory button\",\n\t\t\t\t\t\tnavToolbarInDirectoryTab: \"Display toolbar in directory tab\",\n\t\t\t\t\t\tshowClockInDirectoryTab: \"Display clock in directory tab\",\n\n\t\t\t\t\t\tHideDirectoryTab: \"Hide directory tab\",\n\t\t\t\t\t\tHideStandardFiling: \"Hide folder tab\",\n\t\t\t\t\t\tremoveKeyboardIcon: \"Hide keyboard button in status bar\",\n\t\t\t\t\t\tremoveRecToggle: \"Hide recToggle in status bar\",\n\n\t\t\t\t\t\tabbreviateButtons: \"Abbreviate title, recent, goto buttons\",\n\n\n\t\t\t\t\t\t\t// Recent Prefs\n\n\t\t\t\t\t\trecents: \"Recents\",\n\t\t\t\t\t\tuseRecents: \"Keep track of recently visited items\",\n\t\t\t\t\t\tshowRecentsButton: \"Show status bar button instead of tab\",\n\t\t\t\t\t\trecentDirectories: \"Recent Directories\",\n\t\t\t\t\t\trecentItems: \"Recent Items\",\n\t\t\t\t\t\trecentHyperLinks: \"Recent HyperLinks\",\n\n\t\t\t\t\t\t\t// Storage Prefs\n\n\t\t\t\t\t\tstorage: \"Storage\",\n\t\t\t\t\t\tstoreInternal: \"Always store new notes internally\",\n\t\t\t\t\t\tstoreDirectoriesInternal: \"Always store new directories internally\",\n\t\t\t\t\t\tstoreRecentsInternal: \"Always store new recents internally\",\n\n\n\t\t\t\t\t\t\t// Power Prefs\n\n\t\t\t\t\t\tpowerPrefs: \"Power Preferences\",\n\n\n\t\t\t\t\t\t\t// Misc Prefs\n\n\t\t\t\t\t\tshowToolbar: \"Show Toolbar\",\n\t\t\t\t\t\thideToolbar: \"Hide Toolbar\",\n\t\t\t\t\t},\n\n\t}\n);",
+   "chars": 9702
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Localization/Localization_German.f",
+   "kind": "source",
+   "text": "/* $Id: Localization_German.f,v 1.4 1998/06/23 19:26:28 fackel Exp $ */\n\n/* 1998/06/23\n * - Shortcut for Recents-Button is \"R\", but it should be \"K\" in German\n *\n * - There are slips/messages that have button \"Cancel\". This must be \"Abbrechen\".\n *\n * - HyperLink Manager isn't localized. These are the translations you need:\n *    \"Install Default HLMs\" -> \"Standard-HLMs installieren\"\n *    \"Delete\"               -> \"Löschen\"\n *\n * - BUG: When I create a new folder which is sorted at the first position of the\n *        current directory list, the list isn't updated correctly (the new directory\n *        doesn't appear).\n *        Example: Have a folder which contains the child folder called \"Bingo\".\n *        If I create a new folder \"Alfonso\", this folder doesn't appear.\n *\n * - BUG: I get exception \"|evt.ex.fr;type.ref.frame|(-48205)\" when trying to\n *        scroll (using the arrows in the MP's tool bar) in a notes folder without\n *        any entrys.\n */\n\n/* 1998/06/20\n * No suitable (short) translation found for:\n *   recents -    I'm not happy with the translation for this one (there is\n *                nothing short in my minde for this term)\n *   soup -       I think thisone is a technical thing -- not important to be\n *                translated (and a direct translation would sound rather\n *                funny)\n *   toolbar -    not translated, has a long translation: \"Werkzeugleiste\"\n *\n * Strings I found in the application that do not have a corresponding\n * localization slot below:\n * - \"pixels\" in the Preferences-Display-Toolbar scrolls by...\n *   (Translation: \"Pixel\")\n * - \"All Items\" in the folder tab (Translation: \"Alle Einträge\")\n *\n * Possible problems:\n * - look for FIXME below for items I had problems with\n * - some labels might be to long\n *\n * Other notes not related to translation:\n * - The option \"Always open to overview\" doesn't work on my MP2100\n * - see my proposal for Preferences-Display below\n *\n */\n\nDefConst('cLocGerman,\n{\n\tappAll: \"Alle Einträge\",\n\n\tappObject: \t{\n\t\tsingular: \"Notiz\",\n\t\tplural: \"Notizen\",\n\t},\n\n\n\tabbreviations: {\n\t\t\t\t\t\trecents: \" K\",\n\t\t\t\t\t},\n\n\trecents: \t{\n\t\ttitle: \"Kürzlich\",\n\t\tclear: \"Kürzliche Einträge löschen\",\n\t\tclearFavorites: \"Favoriten löschen\",\n\t},\n\n\tbuttons:\t{\n\t\tsortButtonText: \"Sortieren nach\",\n\t\tnew: \" Neu\",\n\t\tnewDirectory: \"Neues Verzeichnis\",\n\t\tnewDirectoryItem: \"Verzeichnis\",\n\t\tgotoButtonText: \"Gehe zu\",\n\t\ttitleButtonText: \" Titel\",\n\t\trecentsButtonText: \" Kürzlich\",\n\t},\n\n\tshowPicker: \t{\n\t\ttitle: \"Zeige\",\n\t\toneLine: \"Eine Zeile\",\n\t\ttwoLine: \"Zwei Zeilen\",\n\t\tshowDate: \"Datum\",\n\t\tshowLabels: \"Ordner\",\n\t\tshowStore: \"Speicher\",\n\t\tshowTitlesOnly: \"Kurztitel\",\n\t},\n\n\tdialogs: \t{\n\t\t// Goto Directory Dialog Box\n\t\tgotoDirectory: \"Gehe zu Verzeichnis\",\n\t\tgotoButton: \"Gehe zu\",\n\n\t\t// Move Items Dialog Box\n\t\tmoveItems: \"Einträge verschieben\",\n\t\tmoveItemsButton: \"Verschieben\",\n\t\tmoveItemsProgress: \"Verschiebe markierte Einträge\",\n\t\tmoveItemsStore: \"Speicher\",\n\t\tmoveItemsDontMove: \"Nicht verschieben\",\n\n\t\t// HyperLink Dialog Box\n\t\thyperLink: \"HyperLinks erzeugen\",\n\t\thyperLinkButton: \"Erzeugen\",\n\n\t\t// New Directory Dialog Box\n\t\tnewDirectory: \"Neues Verzeichnis\",\n\t\tnewDirectoryButton: \"Neu\",\n\t\tnewDirectoryInputLineTitle: \"Titel\",\n\t\tnewDirectorySortingPickerLabel: \"Sortieren nach\",\n\t},\n\n\tdirectoryInfo:\t{\n\t\ttitle: \"Verzeichnisinformation\",\n\t},\n\n\tsorting:\t{\n\t\ttitle: \"Titel\",\n\t\ttimestamp: \"Datum\",\n\t\tclass: \"Anwendung\",\n\t},\n\n\tstructure:\t{\n\t\trootname: \"Wurzel\",\n\t\tdirectory: \"Verzeichnis\",\n\t},\n\n\tdirectoryTab:\t{\n\t\tnoSubdirectories: \"Keine Unterverzeichnisse\",\n\t},\n\n\n\tfiling: {\n\t\tnothing: \"Es sind keine Daten zum Ablegen aktiviert.\",\n\t\tfilingTitle: \"HyperNewt-Ablage\",\n\t\tstoreChange: \"Ablegen auf\",\n\t\tstoreChangeMsg: \"Alle Daten in den markierten Verzeichnissen auf diesen Speicher ablegen, oder nur das Verzeichnis?\",\n\t\tstoreChangeDirectory: \"Verzeichnis\",\n\t\tstoreChangeAll: \"Alle Daten\",\n\t},\n\n\trouting: {\n\t\tduplicateSingular: \"Duplizieren\",\n\t\tduplicatePlural: \"Duplizieren\",\n\t\tduplicateTitle: \"Kopie\",\n\t\tdelete: \"Löschen\",\n\t\tdeleting: \"Lösche Verzeichnisse\",\n\t\tdeleteDirectories: \"Alle markierten Verzeichnisse löschen? Alle Einträge und Unterverzeichnisse werden gelöscht. (Kann nicht storniert werden)\",\n\t\tdeletingItems: \"Lösche Einträge\",\n\t\talias: \"Alias\",\n\t\tcreatingAlias: \"Erzeuge Aliase\",\n\t\trename: \"Umbenennen\",\n\t\taddToFavorites: \"Zu Favoriten hinzufügen\",\n\t\tremoveFromFavorites: \"Aus Favoriten löschen\",\n\t\tmapDirectories: \"Bearbeite Verzeichnisse\",\n\t\tmapEntries: \"Bearbeite Einträge\",\n\t\tinfo: \"Info\",\n\t},\n\n\tHyperLinkButton: {\n\t\taddHyperLink: \"HyperLinks hinzufügen\",\n\t\tdeleteHyperLink: \"HyperLinks löschen\",\n\t},\n\n\tHyperLinkManager:\t{\n\t\ttitle: \"HyperLink Manager\",\n\t\tHLMNotInstalled: \"Der HyperLink-Manager ist eingefroren oder nicht installiert.\",\n\t\tnoHLMSoup: \"Die HyperLink-Manager-Soup konnte nicht gefunden werden.\",\n\t\tnoHLM: \"Ein HyperLink-Manager für diese Daten konnte nicht gefunden werden. Bitte setzen Sie sich mit dem Hersteller dieser Anwendung für eine HyperNewt-Unterstützung in Verbindung.\",\n\t\tnotFound: \"Die Daten, auf die der Hyperlink verweist, konnten nicht gefunden werden. Sie könnten gelöscht oder auf einen anderen Speicher abgelegt worden sein.\",\n\t\tcreationError: \"Während dem Erzeugen des HyperLinks ist ein Fehler aufgetreten.\",\n\t},\n\n\tmessages: {\n\t\tnothingSelected: \"Es ist nichts ausgewählt.\",\n\t\treboot: \"Sie müssen Ihren Newton neu starten, um den Notizblock nach dem Entfernen von HyperNewt benutzen zu können.\",\n\t\tusePatchedNotepad: \"Sie haben sich entschieden, den Notizblock mit HyperNewt zu verknüpfen. Bitte öffnen Sie den Notizblock, um HyperNewt zu benutzen.\",\n\t\treplaceNotepad: \"Möchten Sie den Notizblock mit HyperNewt ersetzen? Ihr Newton wird neu gestartet, wenn Sie zustimmen.\",\n\t\trestartToMakeChanges: \"Sie müssen Ihren Newton neu starten, damit die Änderung in Kraft tritt.\",\n\t\tdirNotFound: \"Das Verzeichnis konnte nicht gefunden werden.\",\n\t\trecentNotFound: \"Der kürzlich besuchte Eintrag konnte nicht gefunden werden.\",\n\t\tupdatingSoups: \"Aktualisiere Soups\",\n \t\tupdatingNotes: \"Aktualisiere Notizen\",\n\t\tstoreHyperNewtInternal: \"Um den Notizblock zu ersetzen, muß HyperNewt auf dem internen Speicher abgelegt sein.\",\n\t},\n\n\tHyperLink: {\n\t\t// HyperLink DataDef and ViewDef Localization Constants\n\t\tdescription: \"HyperLink von Foundation Systems\",\n\t\ttitle: \"Unverbundener HyperLink\",\n\t\tname: \"HyperLink\",\n\t\tplural: \"HyperLinks\",\n\t\tLinkInTitle: \"HyperLink in der: \",\n\t\tSoupName: \"Soup\",\n\t\tGoToHyperLinkButtonTitle: \"Gehe zum HyperLink\",\n\t\tapplicationName: \"Anwendung.\",\n\n\t\t// Application Loc Constants\n\t\tcreating: \"Erzeuge HyperLinks\",\n\n\t\t// Error messages and alerts\n\t\tappNotFound: \"Die Anwendung, auf die der HyperLink verweist, konnte nicht gefunden werden: \",\n\t\tunableToDeleteHyperLinkedData: \"Die Daten, auf die der HyperLink verweist, sind nicht gelöscht worden. Sie konnten nicht gefunden oder können nicht gelöscht werden.\",\n\t\tHLMDoesNotSupportDeleting: \"Der HyperLink-Manager für diese Daten ünterstützt nicht das Löschen der Daten.\",\n\t\tdeleteHyperLinkedData: \"Möchten Sie versuchen, die Daten zu löschen, auf die der HyperLink verweist?\",\n\t\tdeletedHyperLinkedData: \"Die Daten, auf die der HyperLink verweist, wurden gefunden und gelöscht.\",\n\t},\n\n\tUtilities: {\n\t\ttitle: \"HyperNewt Werkzeuge\",\n\n\t\t// Import Notes\n\t\timportNotes: \"Notizen importieren\",\n\n\t\t// Move Notes to Root\n\t\tmakeRootItems: \"Notizen zur Wurzel verschieben\",\n\t\tMoveToRootMessage: \"Alle Notizen in das Wurzelverzeichnis verschieben?\",\n\t\tMoveToRootStatus: \"Verschiebe Notizen in das Wurzelverzeichnis\",\n\n\t\t// Find Lost Notes\n\t\tFindLostNotes: \"Verlorene Notizen suchen\",\n\t\tFindLostNotesMessage: \"Sollen alle Notizen, deren übergeordnete Verzeichnisse fehlen, in das Wurzelverzeichnis verschoben werden?\",\n\t\tFindLostNotesStatus: \"Suche verlorene Notizen\",\n\n\t\t// Information\n\t\thyperNewtInfo: \"Information\",\n\t\thypernewtinfoNotes: \"Notizen\",\n\t\thypernewtinfoTotaling: \" belegen\",\n\t\thyperNewtInfoDirectories: \"Verzeichnisse\",\n\n\t\t// Remove HyperLinks\n\t\tdeleteHyperLinks: \"HyperLinks entfernen\",\n\t\tdeleteHyperLinksMessage: \"Sollen alle HyperLinks gelöscht werden?\",\n\t\tdeleteHyperLinksStatus: \"Lösche HyperLinks\",\n\n\t\t// Deinstall\n\t\tdeleteHyperNewt: \"Deinstallieren\",\n\t\tokToDeinstall: \"Soll HyperNewt für die Deinstallation vorbereitet werden?\",\n\t\tdeinstallHyperNewt: \"Lösche HyperNewt-Informationen\",\n\t\tremovingIndexes: \"Lösche HyperNewt-Indizes\",\n\t\tfinishedMsg: \"Sie können jetzt HyperNewt von Ihrem System löschen.\",\n\t},\n\n\tpreferences: {\n\t\ttitle: \"HyperNewt Einstellungen\",\n\n\t\t// General Prefs\n\t\tgeneral: \"Allgemeines\",\n\t\treplaceNotepad: \t\t\"Notizen mit HyperNewt ersetzen\",\n\t\tdisplayWithNotepad: \t\t\"Notizen mit dem Notizblock anzeigen\",\n\t\tsuperNewButton: \t\t\"Andere Datentypen in Neu-Taste zeigen\",\n\t\tautoPopupTitle: \t\t\"Für neue Notizen Objektinfos öffnen\",\n\t\tdontCloseOnOpenHyperLinks: \t\"Öffnen von HyperLinks beendet nicht\",\n\t\tdeleteHyperLinkedData: \t\t\"Daten mit den HyperLinks löschen\",\n\t\tupdateNotesAtStartup: \t\t\"Notizen beim Start importieren\",\n\t\tshowHyperNewtButton: \t\t\"HyperNewt-Button anzeigen\",\n\t\tbuttonWhere: \"Plazierung\",\n\t\tbuttonTopRight: \"Oben rechts\",\n\t\tbuttonTopLeft: \"Oben links\",\n\t\tbuttonBottomRight: \"Unten rechts\",\n\t\tbuttonBottomLeft: \"Unten links\",\n\t\tscroller: \"Toolbar scrollt \",\n\t\tpixels: \"Pixel\",\n\n\t\t// Directory Prefs\n\t\tdirectory: \"Verzeichnisse\",\n\t\tdefaultSorter: \"Sortieren nach \",\n\t\tautoShowFolderOverview: \"Immer in der Übersicht öffnen\",\n\t\trenameWhenDuplicating: \"Duplizierte Verzeichnisse umbenennen\",\n\t\tascending: \"Aufsteigend\",\n\t\tdescending: \"Absteigend\",\n\t\tsortOrder: \"Sortierfolge\",\n\n\t\t// Overview Prefs\n\t\toverview: \"Übersicht\",\n\t\tautoOpenHyperLinks: \"HyperLinks aus der Übersicht öffnen\",\n\t\toverviewFont: \"Schriftart\",\n\t\toverviewFontSize: \"Schriftgröße\",\n\t\toverviewFontStyle: \"Schriftstil\",\n\t\thyperlinkfont: \"HyperLink-Stil\",\n\t\tplain: \"Normal\",\n\t\tbold: \"Fett\",\n\t\titalic: \"Kursiv\",\n\t\tunderline: \"Unterstrichen\",\n\t\tbolditalic: \"Fett kursiv\",\n\t\tboldunderline: \"Fett unterstichen\",\n\n\t\t// Display Prefs\n\t\tdisplay: \"Anzeige\",\n\t\tleftHanded: \"Linkshändig\",\n\t\tshowCheckAllButton: \"Alle auswählen-Taste anzeigen\",\n\t\tshowTitleButton: \"Titel-Taste anzeigen\",\n\t\tshowGotoButton: \"Gehe zu-Taste anzeigen\",\n\t\tnavToolbarInDirectoryTab: \"Toolbar im Verzeichnisreiter anzeigen\",\n\t\tshowClockInDirectoryTab: \"Uhrzeit im Verzeichnisreiter anzeigen\",\n\t\tHideDirectoryTab: \"Verzeichnisreiter verbergen\",\n\t\tHideStandardFiling: \"Ordnerreiter verbergen\",\n\t\tremoveKeyboardIcon: \"Tastatur-Taste in Statuszeile verbergen\",\n\t\tremoveRecToggle: \"Erkennungstaste in Statuszeile verbergen\",\n\t\tabbreviateButtons: \"Titel-, Kürzlich-, Gehe zu-Tasten abkürzen\",\n\n\t\t// Recent Prefs\n\t\trecents: \"Kürzlich besuchte Einträge\",\n\t\tuseRecents: \"Kürzlich besuchte Einträge merken\",\n\t\tshowRecentsButton: \"Taste in Statuszeile statt Reiter anzeigen\",\n\t\trecentDirectories: \"Verzeichnisse\",\n\t\trecentItems: \"Einträge\",\n\t\trecentHyperLinks: \"HyperLinks\",\n\n\t\t// Storage Prefs\n\t\tstorage: \"Speicher\",\n\t\tstoreInternal: \"Neue Notizen intern speichern\",\n\t\tstoreDirectoriesInternal: \"Neue Verzeichnisse intern speichern\",\n\t\tstoreRecentsInternal: \"Neue kürzliche Einträge intern speichern\",\n\n\t\t// Power Prefs\n\t\tpowerPrefs: \"Sonstige Einstellungen\",\n\n\t\t// Misc Prefs\n\t\tshowToolbar: \"Toolbar anzeigen\",\n\t\thideToolbar: \"Toolbar verbergen\",\n\t},\n});",
+   "chars": 11229
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Text Files/Buttons.f",
+   "kind": "source",
+   "text": "DefConst('kMyNewtInfoButton,\n\t{\n\t\t_proto: newtInfoButton,\n\t\tDoInfoAux:func(auxArray,index) begin\n\t\t\tif index = 0 then BuildContext(GetLayout(\"Utilities.t\")):Open();\n\t\t\telse if index = 1 then begin\n\t\t\t\tif GetRoot().(kHyperLinkManagerAppSymbol) then\n\t\t\t\t\tGetRoot().(kHyperLinkManagerAppSymbol):Open();\n\t\t\t\telse GetRoot():Notify(kNotifyAlert, kAppTitle, LocObj(\"\", '[pathExpr: HyperLinkManager, HLMNotInstalled]));\n\t\t\tend;\n\t\t\telse if index = 2 then begin\n\t\t\t\t:ShowToolbar(not :PrefsLookup('showToolbar));\n\t\t\tend;\n\t\tend,\n\t\tGenInfoAuxItems: func() begin\n\t\t\tlocal arr := [ LocObj(\"\", '[pathExpr: Utilities, title]), LocObj(\"\", '[pathExpr: HyperLinkManager, title]) ];\n\n\t\t\tif :PrefsLookup('showToolbar) then\n\t\t\t\tAddArraySlot(arr,  LocObj(\"\", '[pathExpr: preferences, hideToolbar]));\n\t\t\telse AddArraySlot(arr,  LocObj(\"\", '[pathExpr: preferences, showToolbar]));\n\n\t\t\tarr;\n\t\tend,\n\t\tviewSetupDoneScript: func() begin\n\t\t\tinherited:?viewSetupDoneScript();\n\t\t\tnewtAppBase._infoKeyButton := self;\n\t\tend,\n\t\tviewQuitScript: func() begin\n\t\t\tinherited:?viewQuitScript();\n\t\t\tRemoveSlot(newtAppBase, '_infoKeyButton);\n\t\tend,\n\t}\n);\n\n\n/* kMyNewtNewStationeryButton\n * --------------------------\n * Get the new picker to recognize stationery registered\n * with notes, as well as to add the new directory item.\n *\n */\n\nDefConst('kMyNewtNewStationeryButton,\n\t{\n\t\t_proto: newtNewStationeryButton,\n\n\t\tBuildPopup: func() begin\n\t\t\tlocal popupAdditionArray, statAdditionArray;\n\n\t\t\tinherited:?BuildPopup();\n\n\t\t\tstatAdditionArray := [ 'directory,  nil, ];\n\t\t\tpopupAdditionArray := [ { item: LocObj(\"\", '[pathExpr: buttons, newDirectoryItem]), icon: kDirectoryIcon, indent: 24, },\n\t\t\t \t\t\t\t\t'pickSeparator, ];\n\n\t\t\tArrayMunger(popupAdditionArray, Length(popupAdditionArray), nil, popup, 0, nil);\n\t\t\tArrayMunger(statAdditionArray, Length(statAdditionArray), nil, statArray, 0, nil);\n\n\t\t\tpopup := popupAdditionArray;\n\t\t\tstatArray := statAdditionArray;\n\t\tend,\n\n\t\tStatScript: func(stationeryItem) begin\n\t\t\tif stationeryItem = 'Directory then :NewDirectory(nil, newtAppBase);\n\t\t\telse begin\n\t\t\t\tif :PrefsLookup('displayWithNotepad) and not :PrefsLookup('replaceNotepad) then begin\n\t\t\t\t\tlocal notepad := GetRoot().paperroll;\n\t\t\t\t\tlocal entry, directoryID;\n\n\t\t\t\t\tif not Visible(notepad) then\n\t\t\t\t\t\tnotepad:Open();\n\t\t\t\t\tnotepad:MoveBehind(nil);\n\n\t\t\t\t\tentry := notepad:AddEntryFromStationery(stationeryItem.symbol);\n\t\t\t\t\tdirectoryID := :DirectoryInfo('directoryID);\n\n\t\t\t\t\tif not directoryID then\n\t\t\t\t\t\tdirectoryID := kRootID;\n\t\t\t\t\tentry.(kAppSymbol).parentID := directoryID;\n\t\t\t\t\tEntryChangeXmit(entry, kAppSymbol);\n\t\t\t\tend;\n\t\t\t\telse begin\n\t\t\t\t\tinherited:?StatScript(stationeryItem);\n\n\t\t\t\t\tif :PrefsLookup('autoPopupTitle) then AddDeferredCall(func(context) begin\n\t\t\t\t\t\tlocal entryView := context:GetTargetView();\n\n\t\t\t\t\t\tif entryView.theHeaderView.popIt then\n\t\t\t\t\t\t\tentryView.theHeaderView:Popit(true);\n\t\t\t\t\tend, [self] );\n\t\t\t\tend;\n\t\t\tend;\n\t\tend,\n\t}\n);",
+   "chars": 2907
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Text Files/icons.f",
+   "kind": "source",
+   "text": "// Icon Constants\n\nOpenResFile(HOME&\"Resources\");\n\tDefConst('kAppIcon, GetPictAsBits(\"appIconBW\", nil));\n\n\t\t// Preferences\n\n\tDefConst('kPrefsDefaultIcon, GetPictAsBits(\"defaultPrefIcon\", nil));\n\tDefConst('kPrefsGeneral, GetPictAsBits(\"PrefsGeneral\", nil));\n\tDefConst('kPrefsDirectory, GetPictAsBits(\"PrefsDirectory\", nil));\n\tDefConst('kPrefsDisplay, GetPictAsBits(\"PrefsDisplay\", nil));\n\tDefConst('kPrefsOverview, GetPictAsBits(\"PrefsOverview\", nil));\n\tDefConst('kPrefsRecent, GetPictAsBits(\"PrefsRecent\", nil));\n\tDefConst('kPrefsStorage, GetPictAsBits(\"PrefsStorage\", nil));\n\tDefConst('kPrefsPowerUser, GetPictAsBits(\"PrefsPowerUser\", nil));\n\n\n\t\t// Recents Picker\n\n\tDefConst('kClearIcon, GetPictAsBits(\"clearIcon\", nil));\n\n\n\t\t// HyperNewt Utilities\n\n\tDefConst('kImportNotes, GetPictAsBits(\"ImportNotes\", nil));\n\tDefConst('kFindLostItems, GetPictAsBits(\"FindLostItems\", nil));\n\tDefConst('kMakeNotesRootItems, GetPictAsBits(\"MakeNotesRootItems\", nil));\n\tDefConst('kDeleteHyperLinks, GetPictAsBits(\"DeleteHyperLinks\", nil));\n\tDefConst('kDeleteHyperNewtInfo, GetPictAsBits(\"DeleteHyperNewtInfo\", nil));\n\tDefConst('kHyperNewtInfo, GetPictAsBits(\"HyperNewtInfo\", nil));\n\n\n\t\t// Move Items Dialog\n\n\tDefConst('kMoveIntoFolderIcon, GetPictAsBits(\"moveIntoFolderIcon\", nil));\n\n\n\t\t// PT_DirectoryTab\n\n\tDefConst('kDiamondPicker, GetPictAsBits(\"diamondPicker\", nil));\n\tDefConst('kRightTab, GetPictAsBits(\"RightTab\", nil));\n\tDefConst('kLeftTab, GetPictAsBits(\"LeftTab\", nil));\n\tDefConst('kNoSubDirectoriesIcon, GetPictAsBits(\"directoryAliasIcon\", nil));\n\n\n\t\t// HyperLinks\n\n\tDefConst('kHyperLinkIcon, GetPictAsBits(\"HyperLinkIcon\", nil));\n\tDefConst('kHyperlinkStatusIcon, GetPictAsBits(\"hyperlinkStatusIcon\", nil));\n\n\t\t// PT_toolbar\n\n\tDefConst('kScrollDown, GetPictAsBits(\"ScrollDown\", nil));\n\tDefConst('kScrollUp, GetPictAsBits(\"ScrollUp\", nil));\n\n\n\t\t// Overview\n\n\tDefConst('kDragLeftIcon, GetPictAsBits(\"DragLeftIcon\", nil));\n\tDefConst('kDragRightIcon, GetPictAsBits(\"DragRightIcon\", nil));\n\n\n\t\t// PT_DirectoryOverview\n\n\tDefConst('kUpDirectoryIcon, GetPictAsBits(\"UpDirectoryIcon\", nil));\n\tDefConst('kDirectoryAliasIcon, GetPictAsBits(\"directoryAliasIcon\", nil));\n\tDefConst('kDirectoryAliasCardIcon, GetPictAsBits(\"directoryAliasCardIcon\", nil));\n\tDefConst('kDirectoryIcon, GetPictAsBits(\"folderIcon\", nil));\n\tDefConst('kDirectoryCardIcon, GetPictAsBits(\"directoryCardIcon\", nil));\n\tDefConst('kNoUpDirectoryIcon, GetPictAsBits(\"noUpDirectoryIcon\", nil));\n\tDefConst('kOpenDirectoryIcon, GetPictAsBits(\"openDirectoryIcon\", nil));\n\n\n\t\t// Routing\n\n\tDefConst('kFavoritesIcon, GetPictAsBits(\"favoritesIcon\", nil));\n\tDefConst('kDirectoryRenameIcon, GetPictAsBits(\"directoryRenameIcon\", nil));\n\n\n\t\t// myRollEntryView.t\n\n\tDefConst('kDirectoryFilingIcon, GetPictAsBits(\"filingIcon\", nil));\n\tDefConst('kDirectoryFilingIcon2, GetPictAsBits(\"directoryFiling\", nil));\n\nCloseResFile();",
+   "chars": 2857
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Text Files/KeyCommands.f",
+   "kind": "source",
+   "text": "// Info Key Commands\n\nDefConst('kMyInfoKeyCommand, {\n\tchar: $i,\n\tmodifiers: kCommandModifier,\n\tkeyMessage: '_Info,\n\tname: \"Info\",\n\tcategory: \"Viewing\",\n});\n\n\nDefConst('kMyDirectoryInfoKeyCommand, {\n\tchar: $i,\n\tmodifiers: kCommandModifier+kShiftModifier,\n\tkeyMessage: '_DirectoryInfo,\n\tname: \"Dir. Info\",\n\tcategory: \"Viewing\",\n});\n\n\t// Filing Key Commands\n\nDefConst('kMyMoveItemsKeyCommand, {\n\tchar: $m,\n\tmodifiers: kCommandModifier+kShiftModifier,\n\tkeyMessage: '_MoveItems,\n\tname: \"Move Item\",\n\tcategory: \"Filing\",\n});\n\nDefConst('kMyMoveDirectoriesKeyCommand, {\n\tchar: $m,\n\tmodifiers: kCommandModifier,\n\tkeyMessage: '_MoveDirectoryItems,\n\tname: \"Move Dir.\",\n\tcategory: \"Filing\",\n});\n\nDefConst('kMyDirectoryKeyCommand, {\n\tchar: $d,\n\tmodifiers: kCommandModifier+kShiftModifier,\n\tkeyMessage: '_Directory,\n\tname: \"Directory\",\n\tcategory: \"Filing\",\n});\n\n\n\t// Routing Key Commands\n\nDefConst('kMyDirectoryRoutingKeyCommand, {\n\tchar: $r,\n\tmodifiers: kCommandModifier+kShiftModifier,\n\tkeyMessage: '_DirectoryRouting,\n\tname: \"Dir. Routing\",\n\tcategory: \"Routing\",\n});\n\n\n\t// Overview Key Commands\n\nDefConst('kMySortKeyCommand, {\n\tchar: $s,\n\tmodifiers: kCommandModifier+kOptionModifier,\n\tkeyMessage: '_Sort,\n\tname: \"Sort\",\n\tcategory: \"Viewing\",\n});\n\nDefConst('kMyShowKeyCommand, {\n\tchar: $s,\n\tmodifiers: kCommandModifier,\n\tkeyMessage: '_Show,\n\tname: \"Show\",\n\tcategory: \"Viewing\",\n});\n\n\n\t// Directory Dialog Boxes\n\nDefConst('kMyDirectoryNewKeyCommand, {\n\tchar: $n,\n\tmodifiers: kCommandModifier,\n\tkeyMessage: '_NewDirectory,\n\tname: \"New Directory\",\n\tcategory: \"Creating\",\n});\n\n\nDefConst('kMyGotoDirectoryKeyCommand, {\n\tchar: $g,\n\tmodifiers: kCommandModifier,\n\tkeyMessage: '_Goto,\n\tname: \"Goto Dir.\",\n\tcategory: \"Viewing\",\n});\n\n\nDefConst('kMyDirectoryUpKeyCommand, {\n\tchar: kUpArrowKey,\n\tmodifiers: 0,\n\tkeyMessage: '_PrevDirectory,\n});\n\n\nDefConst('kMyDirectoryDownKeyCommand, {\n\tchar: kDownArrowKey,\n\tmodifiers: 0,\n\tkeyMessage: '_NextDirectory,\n});\n\n\nDefConst('kMyDirectoryBackKeyCommand, {\n\tchar: kLeftArrowKey,\n\tmodifiers: 0,\n\tkeyMessage: '_BackDirectory,\n});\n\n\nDefConst('kMyDirectoryChooseKeyCommand, {\n\tchar: kRightArrowKey,\n\tmodifiers: 0,\n\tkeyMessage: '_ChooseDirectory,\n});\n\n\nDefConst('kMySwitchKeyViewsKeyCommand, {\n\tchar: kTabKey,\n\tmodifiers: kCommandModifier,\n\tkeyMessage: '_SwitchKeyView,\n});\n\n\nDefConst('kMyRecentsKeyCommand, {\n\tchar: $t,\n\tmodifiers: kCommandModifier,\n\tkeyMessage: '_Recents,\n\tname: \"Recents\",\n\tcategory: \"Viewing\",\n});\n\nDefConst('kMyHyperLinksButtonKeyCommand, {\n\tchar: $h,\n\tmodifiers: kCommandModifier,\n\tkeyMessage: '_HyperLinksButton,\n\tname: \"HyperLinks\",\n\tcategory: \"Routing\",\n});",
+   "chars": 2595
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Text Files/NewtSoup Definitions.f",
+   "kind": "source",
+   "text": "/**\n ** HyperNewt Newt Soup Definitions\n ** ------------------------------------\n ** Contains the soup definitions and constants for the HyperSoup\n ** which is an enhancement to the built-in Notes soup.\n **\n **/\n\nDefConst('kDefaultStationeryFrame,\n\t{\n\t\tclass: 'paperroll,\n\t\theight: 224,\n\n\t\ttimeStamp: nil,\n\t\ttitle: nil,\n\t\tviewStationery: nil,\n\t});\n\nDefConst('kNotesSoup,\n\t{\n\t\t_proto: newtSoup,\n\t\tsoupName: ROM_paperRollSoupName,\n\t\tsoupIndices: [\n\t\t\t{\tstructure: 'multislot, path: [[ pathExpr: kAppSymbol, 'parentID ], 'timeStamp], type: ['symbol, 'int ] },\n\t\t\t{\tstructure: 'multiSlot, path: [[ pathExpr: kAppSymbol, 'parentID ], 'title], type: ['symbol, 'string ] },\n\t\t\t{\tstructure: 'multiSlot, path: [[ pathExpr: kAppSymbol, 'parentID ], 'class], type: ['symbol, 'symbol ] },\n\t\t],\n\n\t\tsoupQuery: { type: 'index, indexPath: [[ pathExpr: kAppSymbol, 'parentID ], 'timeStamp ], indexValidTest: func(arr) arr[0] = kRootID },\n\t\tsoupDescr: \"The Notepad soup\",\n\n\t\tCreateBlankEntry: func() begin\n\t\t\tlocal app := call kGetCorrectAppFunc with ();\n\t\t\tlocal parentID := app:DirectoryInfo('directoryID);\n\t\t\tlocal newEntry := Clone(kDefaultStationeryFrame);\n\n\t\t\tnewEntry.timeStamp := Time();\n\t\t\tnewEntry.title := \"\";\n\t\t\tnewEntry.labels := if app.labelsFilter = '_all then nil else Clone(app.labelsFilter);\n\t\t\tnewEntry.(kAppSymbol).parentID := if parentID then parentID else kRootID;\n\n\t\t\treturn newEntry;\n\t\tend,\n\t}\n);\n\n\n/**\n ** HyperNewt Directory Soup Definitions\n ** ------------------------------------\n ** Contains the soup definitions and constants for the HyperNewt Directory Soup,\n ** which contains all the directories used in the HyperNewt hierarchy.\n **\n **/\n\n\n\t// HyperNewt Directory Soup Constants\n\nconstant kHNDirectorySoupName := \"Hyper Newt Indexes\";\n\nDefConst('kDefaultDirectoryFrame,\n\t{\n\t\tclass: kDirectoryDataSymbol,\n\n\t\tparentID: nil,\n\t\tdirectoryID: nil,\n\n\t\tsorter: 'timeStamp,\n\n\t\ttitle: nil,\n\t\ttimestamp: nil,\n\t\tviewStationery: nil,\n\t});\n\n\n/* kHyperIndexSoupDef\n * ------------------\n * Soup definition for the union soup that will contain all of the\n * directories. We index the entries on the slot 'directoryID and\n * the multiSlot, [ 'parentID, 'title ].\n *\n */\n\nDefConst('kHyperIndexSoupDef,\n\t{\tname: kHNDirectorySoupName,\n\t\tuserName: \"HN Directories\",\n\t\townerApp: kAppSymbol,\n\t\townerAppName: kAppName,\n\t\tuserDescr: \"This soup is used by\" && kAppName,\n\n\t\tindexes:\t[\n\t\t\t\t\t\t{\tstructure: 'slot, path: 'directoryID, type: 'symbol },\n\t\t\t\t\t\t{\tstructure: 'multiSlot, path: ['parentID, 'title], type: ['symbol, 'string] },\n\t\t\t\t\t],\n  }\n);",
+   "chars": 2537
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Text Files/Preferences.f",
+   "kind": "source",
+   "text": "// kRootDirectoryFrame: Frame that identifies the root frame\n\nDefConst('kRootDirectoryFrame,\n\t{\n\t\tparentID: nil,\n\t\tdirectoryID: 'root,\n\t\tsorter: 'timeStamp,\n\t\talias: nil,\n\t\ttitle: LocObj(\"\", '[pathExpr: structure, rootname]),\n\t}\n);\n\n\n/* kDefaultPrefs\n * -------------\n * This is the default preferences frame that will be stored in the application.\n *\n */\n\nDefConst('kDefaultPrefs,\n\t{\n\t\t\t// Root Directory Information Frame\n\n\t\ttitle: LocObj(\"\", '[pathExpr: structure, rootname]),\n\t\tsorter: 'timeStamp,\n\t\tdate: nil,\n\n\n\t\t\t// Storage Prefs\n\n\t\tstoreDirectoriesInternal: nil,\n\t\tstoreRecentsInternal: nil,\n\n\n\t\t\t// General Prefs\n\n\t\treplaceNotepad: nil,\n\t\tdisplayWithNotepad: nil,\n\t\tsuperNewButton: nil,\n\t\tautoPopupTitle: nil,\n\t\tdontCloseOnOpenHyperLinks: nil,\n\t\tdeleteHyperLinkedData: nil,\n\t\tupdateNotesAtStartup: true,\n\n\t\t\t// Directory Prefs\n\n\t\tdefaultSorter: 'timestamp,\n\t\trenameWhenDuplicating: nil,\n\n\n\t\t\t// Display Prefs\n\n\t\tpixelsToScroll: 50,\n\t\tshowHyperNewtButton:true,\n\t\tbuttonWhere: 0,\n\t\tshowGotoButton: nil,\n\t\tshowTitleButton: nil,\n\t\tshowCheckAllButton: true,\n\t\thideDirectoryTab: nil,\n\t\thideStandardFiling: nil,\n\t\tremoveKeyboardIcon: nil,\n\t\tremoveRecToggle: nil,\n\n\n\t\t\t// Overview Prefs\n\n\t\tautoOpenHyperLinks: true,\n\t\tautoShowFolderOverview: nil,\n\t\tHyperLinkFontStyle: kFaceNormal,\n\t\toverviewFont: ROM_fontSystem10Bold,\n\n\n\t\t\t// Recents Prefs\n\n\t\tuseRecents: nil,\n\t\tshowRecentsButton: nil,\n\t\tnumRecentHyperLinks: 5,\n\t\tnumRecentDirectories: 5,\n\t\tnumRecentItems: 5,\n\n\n\t\t\t// Show Picker Prefs\n\n\t\tshowTitlesOnly: nil,\n\t\tshowDate: true,\n\t\tshowLabels: true,\n\t\tshowStore: true,\n\t\toverviewNumLines: 2,\n\n\n\t\t\t// Miscellaneous Prefs\n\n\t\toverviewSize: 40,\n\t\toverviewSizeLandscape: 40,\n\t\toverviewSizePortrait: 40,\n\t\tshowToolbar: true,\n\n\t\t\t// VERSION STRING NEEDED HERE!!!!!\n\n\t\tversion: 2.61,\n\t}\n);",
+   "chars": 1782
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Text Files/Recents.f",
+   "kind": "source",
+   "text": "constant kRecentsSoupName := \"HyperNewt Recents\";\n\n/* kHyperIndexSoupDef\n * ------------------\n * Soup definition for the union soup that will contain all of the\n * directories. We index the entries on the slot 'directoryID and\n * the multiSlot, [ 'parentID, 'title ].\n *\n */\n\nDefConst('kRecentsSoupDef,\n\t{\tname: kRecentsSoupName,\n\t\tuserName: \"HN Recents\",\n\t\townerApp: kAppSymbol,\n\t\townerAppName: kAppName,\n\t\tuserDescr: \"This soup is used by\" && kAppName,\n\t\tindexes:\t[ { structure: 'slot, path: 'class, type: 'symbol }, ],\n  }\n);\n\n\nDefConst('kRecentsPickActionScript, func(itemSelected)\nbegin\n\tlocal recent := ResolveEntryAlias(labelCommands[itemSelected].alias);\n\n\tif itemSelected = Length(self.labelCommands) - 2 then begin\n\t\tlocal recentsSoup := GetUnionSoupAlways(kRecentsSoupName);\n\t\tlocal cursor := recentsSoup:Query({ type: 'index, validTest: func(recent) not recent.favorite } );\n\t\tlocal e := cursor:entry();\n\n\t\twhile e do begin\n\t\t\tentryremovefromsoup(e);\n\t\t\te := cursor:reset();\n\t\tend;\n\tend;\n\telse if itemSelected = Length(self.labelCommands) - 1 then begin\n\t\tlocal recentsSoup := GetUnionSoupAlways(kRecentsSoupName);\n\t\tlocal cursor := recentsSoup:Query({ type: 'index, validTest: func(recent) recent.favorite } );\n\t\tlocal e := cursor:entry();\n\n\t\twhile e do begin\n\t\t\tentryremovefromsoup(e);\n\t\t\te := cursor:reset();\n\t\tend;\n\tend;\n\telse begin\n\t\tif recent then begin\n\t\t\tlocal class := ClassOf(recent);\n\t\t\tlocal directory;\n\n\t\t\tif class = kDirectoryDataSymbol then :GotoDirectory(recent.directoryID);\n\t\t\telse if class = kHLDataSymbol then :GotoHyperLink(recent, nil);\n\t\t\telse if :PrefsLookup('displayWithNotepad) and not :PrefsLookup('replaceNotepad) then\n\t\t\t\t:DefaultShowHyperLink(recent, 'paperroll);\n\t\t\telse begin\n\t\t\t\ttry\tif :GotoDirectory(recent.(kAppSymbol).parentID) then newtAppBase:ShowFoundItem(recent, {})\n\t\t\t\tonexception |evt.ex| do nil;\n\t\t\tend;\n\t\tend;\n\t\telse GetRoot():Notify(kNotifyAlert, kAppTitle, LocObj(\"\", '[pathExpr: messages, recentNotFound]));\n\tend;\n\tinherited:?pickActionScript(itemSelected);\t\t// this method is defined internally\nend);\n\n\nDefConst('kRecentsPopupSetupFunc, func() begin\n\tlocal recentsSoup := GetUnionSoupAlways(kRecentsSoupName);\n\tlocal cursor := recentsSoup:Query({type: 'index, indexPath: 'class});\n\tlocal recent := cursor:entry();\n\tlocal entry, dataDef, class, title, icon;\n\tlocal removeArr := [];\n\tlocal recentItem;\n\tlocal lastClass;\n\tlocal dataDef := GetDataDefs(kHLDataSymbol);\n\n\tself.labelCommands := [];\n\n\twhile recent do begin\n\t\tentry := ResolveEntryAlias(recent.alias);\n\n\t\tif entry then begin\n\t\t\tclass := ClassOf(recent);\n\n\t\t\tif lastClass and (class = kDirectoryDataSymbol and lastClass <> kDirectoryDataSymbol) or\n\t\t\t   (class = kHLDataSymbol and lastClass <> kHLDataSymbol) or\n\t\t\t   (class = 'stationery and lastClass <> 'stationery) then AddArraySlot(labelCommands, 'pickSeparator);\n\t\t\tlastClass := Clone(class);\n\n\t\t\tif class = kDirectoryDataSymbol then begin\n\t\t\t\ticon := kDirectoryIcon;\n\t\t\t\ttitle := Clone(entry.title);\n\t\t\tend;\n\t\t\telse if class = kHLDataSymbol then begin\n\t\t\t\ttitle := dataDef:StringExtract(entry, 1);\n\t\t\t\ticon := dataDef:IconExtract(entry);\n\t\t\tend;\n\t\t\telse begin\n\t\t\t\tdataDef := GetEntryDataDef(entry);\n\t\t\t\ticon := datadef.icon;\n\t\t\t\ttitle := datadef:?stringExtract(entry, 1);\n\t\t\tend;\n\n\t\t\tif recent.favorite then\n\t\t\t\ttitle := \"•\" && title;\n\n\t\t\tAddArraySlot(labelCommands, { icon: icon, indent: 30, item: title, alias: recent.alias });\n\t\tend;\n\t\telse AddArraySlot(removeArr, recent);\n\n\t\trecent := cursor:next();\n\tend;\n\n\tif Length(labelCommands) <> 0 then begin\n\t\tAddArraySlot(labelCommands, 'pickSeparator);\n\t\tAddArraySlot(labelCommands, { icon: kClearIcon, indent: 30, item: LocObj(\"\",'[pathExpr: recents, clear]) });\n\t\tAddArraySlot(labelCommands, { icon: kClearIcon, indent: 30, item: LocObj(\"\",'[pathExpr: recents, clearFavorites]) });\n\tend;\n\n\tif Length(labelCommands) > 0 and labelCommands[0] = 'pickSeparator then RemoveSlot(labelCommands, 0);\n\n\tforeach recent in removeArr do begin\n\t\tif not recent.favorite then\n\t\t\tEntryRemoveFromSoup(recent);\n\tend;\n\n\tif :PrefsLookup('showRecentsButton) then begin\n\t\tself.popup := labelCommands;\n\t\tinherited:?ButtonClickScript();\n\tend;\n\telse labelCommands;\nend);",
+   "chars": 4171
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Layouts/HL List Picker/HL ListPicker Def.f",
+   "kind": "source",
+   "text": "//used to define the pickerDef at compile time.  May include all of the slots for the pickerDef.\n//In the listPicker.pickerDef proto to this DataDef.\n\nDefConst('kMyHyperLinkSoupDataDef,{\n\t\t _proto: protoNameRefDataDef,\t\t// required\n\t\t validationFrame: nil,\t\t\t\t// used if editing will be supported\n\t\t primaryPath: 'title,\t\t\t\t// uses the path in an item for the sort order\n\t\t class: '|nameRef.hyperlinks|,\n\t\t name: \"HyperLinks\",\n\n\t\tGet: func(item, fieldPath, format) begin\n\t\t\tif item then begin\n\t\t\t\tlocal entry := if EntryFromObj(item) then EntryFromObj(item) else item;\n\t\t\t\tlocal class := ClassOf(entry);\n\t\t\t\tlocal dataDef, icon, title;\n\n\t\t\t\tif class <> 'nameRef then\n\t\t\t\t\tdataDef := GetEntryDataDef(entry);\n\n\t\t\t\tif fieldPath = 'theIcon then begin\n\t\t\t\t\tif class = 'nameRef then icon := entry.icon;\n\t\t\t\t\telse if dataDef then begin\n\t\t\t\t\t\tif IsFunction(dataDef.IconExtract) then icon := dataDef:IconExtract(entry);\n\t\t\t\t\t\telse if dataDef.overviewIcon then icon := dataDef.overviewIcon;\n\t\t\t\t\t\telse if dataDef.icon then icon := dataDef.icon;\n\t\t\t\t\tend;\n\n\t\t\t\t\tif not icon then icon := @381;\n\n\t\t\t\t\tOffsetShape(MakeShape(Clone(icon)), -2,2);\n\t\t\t\tend;\n\t\t\t\telse if fieldPath = 'strTitle then begin\n\t\t\t\t\tif class = 'nameRef then title := entry.title;\n\t\t\t\t\telse if dataDef and dataDef.StringExtract then title := dataDef:StringExtract(entry, 1);\n\n\t\t\t\t\tif title then Clone(title) else \"\";\n\t\t\t\tend;\n\t\t\t\telse inherited:Get(item,fieldPath,format);\n\t\t\tend;\n\t\t\telse inherited:Get(item,fieldPath,format);\n\t\tend,\n\t\tcolumns:\n\t\t\t[\t{ fieldPath: 'theIcon, tapWidth: 38, doRowHilite: true, },\n\t\t\t\t{ fieldPath: 'strTitle, tapWidth: -1, doRowHilite: true,},\n\t\t\t],\n});\n\nDefConst('kHyperLinksQuerySpec,\n\t{\n\t\ttype:\t\t\t'index,\n\t\tindexPath:\t\t[[pathExpr: kAppSymbol, 'parentID], 'class],\n\t\tindexValidTest:\tfunc(arr) arr[1] = kHLDataSymbol,\n\t}\n);",
+   "chars": 1808
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "HyperNewt 2.64 Code.zip",
+   "size": 200762,
+   "role": "archive",
+   "download": "added/applications/HyperNewt-2.64-source/HyperNewt 2.64 Code.zip",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/HyperNewt 2.64",
+   "size": 18956,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/.DS_Store",
+   "size": 6148,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Resources",
+   "size": 0,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Protos/PT_DirectoryFilingButton",
+   "size": 1301,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Protos/PT_GotoButton",
+   "size": 818,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Protos/PT_NewDirectoryButton",
+   "size": 1590,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Protos/PT_PrefsOverview",
+   "size": 8780,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Protos/.DS_Store",
+   "size": 8196,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Protos/PT_toolbar",
+   "size": 5536,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Protos/PT_navigationToolbar",
+   "size": 11055,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Protos/PT_TitleButton",
+   "size": 3362,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Protos/PT_newButton",
+   "size": 13525,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Protos/PT_CheckAllButton",
+   "size": 2001,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Protos/PT_RecentsPicker",
+   "size": 5199,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Protos/PT_DirectoryOverview",
+   "size": 22330,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Protos/PT_DirectoryTab",
+   "size": 8786,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Protos/PT_HyperLinkButton",
+   "size": 3700,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Protos/PT_PrefsRollItem",
+   "size": 1308,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Protos/PT_DirectoryToolbar",
+   "size": 4667,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Protos/PT_DirectoryDialog",
+   "size": 7106,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Protos/PT_UtilitiesText",
+   "size": 327,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Protos/PT_HyperNewtFilingButton",
+   "size": 2338,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Protos/PT_recentsButton",
+   "size": 1667,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Protos/PT_clock",
+   "size": 2938,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Text Files/Install&Remove Scripts",
+   "size": 3133,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Text Files/.DS_Store",
+   "size": 6148,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Text Files/icons.f",
+   "size": 2887,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Text Files/KeyCommands.f",
+   "size": 2604,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Text Files/Preferences.f",
+   "size": 1828,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Text Files/NewtSoup Definitions.f",
+   "size": 2555,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Text Files/Project Data",
+   "size": 1504,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Text Files/Buttons.f",
+   "size": 2944,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Text Files/Recents.f",
+   "size": 4207,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Layouts/about.t",
+   "size": 2490,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Layouts/main.t",
+   "size": 106711,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Layouts/.DS_Store",
+   "size": 6148,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Layouts/Utilities.t",
+   "size": 18952,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Layouts/registrationNagger.t",
+   "size": 5428,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Layouts/minimizeView.t",
+   "size": 3574,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Layouts/DirectoryInfo.t",
+   "size": 7713,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Layouts/Preferences/PrefsDisplay.t",
+   "size": 6360,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Layouts/Preferences/PrefsStorage.t",
+   "size": 2477,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Layouts/Preferences/PrefsRecents.t",
+   "size": 3836,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Layouts/Preferences/PrefsDirectory.t",
+   "size": 2720,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Layouts/Preferences/PrefsPowerUser.t",
+   "size": 4681,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Layouts/Preferences/PrefsGeneral.t",
+   "size": 3953,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Layouts/Preferences/PrefsView.t",
+   "size": 1802,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Layouts/Preferences/PrefsOverview.t",
+   "size": 9741,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Layouts/Directory Dialogs/NewDirectoryDialog.t",
+   "size": 8291,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Layouts/Directory Dialogs/GotoDirectoryDialog.t",
+   "size": 2080,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Layouts/Directory Dialogs/MoveItemsDialog.t",
+   "size": 12643,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Layouts/HL List Picker/HL ListPicker.t",
+   "size": 4580,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Layouts/HL List Picker/HL ListPicker Def.f",
+   "size": 1841,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Layouts/Default:Overview/Stationery Overview.t",
+   "size": 25105,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Layouts/Default:Overview/myRollEntryView.t",
+   "size": 4401,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Layouts/Default:Overview/Directory Overview.t",
+   "size": 23467,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Layouts/Default:Overview/Overview.t",
+   "size": 1647,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Layouts/Default:Overview/Default.t",
+   "size": 2781,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Localization/.DS_Store",
+   "size": 6148,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Localization/Localization_California.f",
+   "size": 10149,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Localization/Localization_German.f",
+   "size": 11234,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/Localization/Localization",
+   "size": 214,
+   "role": "document",
+   "kind": "text",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/HyperLink Stationery/HyperLinkDialog.t",
+   "size": 2054,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/HyperLink Stationery/HyperLink ViewDef.t",
+   "size": 4232,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/HyperLink Stationery/HyperLinkTransport.t",
+   "size": 2599,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/HyperLink Stationery/HyperLink DataDef.t",
+   "size": 7057,
+   "role": "other",
+   "added": true
+  },
+  {
+   "file": "HyperNewt 2.64 Code.zip/HyperNewt 2.64 Code/HyperLink Stationery/HyperLink.f",
+   "size": 465,
+   "role": "document",
+   "kind": "source",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

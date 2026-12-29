@@ -5,6 +5,7 @@
    "file": "ArchiveTransport-2.sea.hqx/ArchiveTransport - 2/ArchiveTransport.text",
    "kind": "text",
    "text": "",
+   "shared": true,
    "chars": 64198,
    "textDownload": "unpacked/622bd305d2cc/ArchiveTransport.txt",
    "textSize": 64227,
@@ -14,12 +15,14 @@
    "file": "ArchiveTransport-2.sea.hqx/ArchiveTransport - 2/Constants",
    "kind": "text",
    "text": "/*\n**      Newton Developer Technical Support Sample Code\n**\n**      ArchiveTransport, a transport example\n**\n**      by Ryan Robertson and J. Christopher Bell, Newton Developer Technical Support\n**\n**      Copyright © 1994-6 by Apple Computer, Inc.  All rights reserved.\n**\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation is 100% yours.  You are not\n**      permitted to modify and redistribute the source as \"DTS Sample Code.\"\n**      If you are going to re-distribute the source, we require that you\n**      make it clear in the source that the code was descended from\n**      Apple-provided sample code, but that you've made changes.\n*/\n\nconstant kSoupName \t\t\t:= \"ArchiveTransportSoup:DTS\";\n\nconstant kActionTitle\t\t:= \"Archive\";\n\nconstant kMessage_NeedsRecipient := \"You must choose a recipient in the 'to' field.\";\n\n// The delay between \"status\" messages for the status dialogs (see the Endpoint layout for more info)\n// Due to a bug in AddDelayedSend and AddDelayedCall, this delay must be > 0.\nconstant kDelayTime\t\t\t:= 500;\n\nconstant kSpinTime\t\t\t:= 500; // time to wait when spinning barber pole dialogs\n\n// This is the viewIdleScript for our barber pole dialog. Self will be the barber view.\n// See the transport's GoGoGadgetBarberPole slot...\nDefConst('kSpinBarberIdleFunc,\n\tfunc()\n\t\tbegin\n\t\t\tinherited:?viewIdleScript();\t\t\t// for future compatibility\n\t\t\t:UpdateIndicator( barberValueFrame ); \t// spin the barber\n\t\t\treturn kSpinTime; \t\t\t\t\t\t// idle for 0.5 seconds\n\t\tend);",
+   "shared": true,
    "chars": 1622
   },
   {
    "file": "ArchiveTransport-2.sea.hqx/ArchiveTransport - 2/Install:Remove Scripts",
    "kind": "text",
    "text": "/*\n**      Newton Developer Technical Support Sample Code\n**\n**      ArchiveTransport, a Newton transport example\n**\n**      by Ryan Robertson and J. Christopher Bell, Newton Developer Technical Support\n**\n**      Copyright © 1994-6 by Apple Computer, Inc.  All rights reserved.\n**\n**      You may incorporate this sample code into your applications without\n**      restriction.  This sample code has been provided \"AS IS\" and the\n**      responsibility for its operation is 100% yours.  You are not\n**      permitted to modify and redistribute the source as \"DTS Sample Code.\"\n**      If you are going to re-distribute the source, we require that you\n**      make it clear in the source that the code was descended from\n**      Apple-provided sample code, but that you've made changes.\n*/\n\npartData := {};\n\nInstallScript := func(partFrame,removeFrame)\n\tbegin\n\t\t// A reference to the transport is stuffed into the partFrame in the\n\t\t// AfterScript of the \"MyTransport\" layout.\n\t\tRegTransport(kAppSymbol, partFrame.partData.(kAppSymbol));\n\tend;\n\nRemoveScript := func(removeFrame)\n\tbegin\n\t\tUnregTransport(kAppSymbol);\n\tend;\n\nSetPartFrameSlot( 'DeletionScript,\n\tfunc()\n\t\tbegin\n\t\t\t// The DeletionScript is called whenever a new version of the project\n\t\t\t// package is downloaded with NTK. During development we want to keep our\n\t\t\t// transport preferences persistent over multiple downloads, so we only call\n\t\t\t// DeleteTransport if kDebugOn is nil.  The kDebugOn flag is true when we\n\t\t\t// check \"Compile for Debugging\" in our project's settings.\n\t\t\tif NOT kDebugOn then\n\t\t\t\tDeleteTransport(kAppSymbol);\n\t\tend;);",
+   "shared": true,
    "chars": 1609
   }
  ],
