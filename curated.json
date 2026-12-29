@@ -1873,5 +1873,29 @@
   "title": "Foundation Systems Register",
   "kind": "application",
   "note": "It does not make codes: it is where you enter one you have."
+ },
+ "games-zorki": {
+  "title": "Zork I: The Great Underground Empire",
+  "kind": "application",
+  "requires": [
+   "games-yazi1"
+  ],
+  "note": "Needs YAZI. Open YAZI, tap the [i] button and choose Zork. Install only one Zork at a time: all three packages have the same name, so each replaces the last. Microsoft released the source under the MIT License in November 2025; Zork is still a trademark."
+ },
+ "games-zorkii": {
+  "title": "Zork II: The Wizard of Frobozz",
+  "kind": "application",
+  "requires": [
+   "games-yazi1"
+  ],
+  "note": "Needs YAZI. Open YAZI, tap the [i] button and choose Zork. Install only one Zork at a time: all three packages have the same name, so each replaces the last. Microsoft released the source under the MIT License in November 2025; Zork is still a trademark."
+ },
+ "games-zorkiii": {
+  "title": "Zork III: The Dungeon Master",
+  "kind": "application",
+  "requires": [
+   "games-yazi1"
+  ],
+  "note": "Needs YAZI. Open YAZI, tap the [i] button and choose Zork. Install only one Zork at a time: all three packages have the same name, so each replaces the last. Microsoft released the source under the MIT License in November 2025; Zork is still a trademark."
  }
 }

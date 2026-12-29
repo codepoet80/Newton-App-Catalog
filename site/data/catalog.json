@@ -173612,7 +173612,10 @@
    "description": "A text adventure interpreter that plays Z-machine game data files on the Newton. It includes a Mini Zork game file.",
    "descriptionSource": "about",
    "requiredBy": [
-    "games-gusssdeath"
+    "games-gusssdeath",
+    "games-zorki",
+    "games-zorkii",
+    "games-zorkiii"
    ]
   },
   {
@@ -297743,6 +297746,228 @@
     "title"
    ],
    "description": "Find words by drawing a line through neighbouring letters in a grid. Version 3.0, shareware by Ted Ling and SRL Data, 1997.",
+   "descriptionSource": "hand"
+  },
+  {
+   "id": "games-zorki",
+   "path": "games/ZorkI",
+   "category": [
+    "games"
+   ],
+   "folder": "ZorkI",
+   "packages": [
+    {
+     "file": "ZORK1.PKG",
+     "sha1": "4fd2088d721c4a24738f4edc7e9ac1cb068ddb85",
+     "size": 94240,
+     "name": "Zork:GMad",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "Created by PkgStuff.  Data may be under separate copyrights.",
+     "created": "1996-06-22",
+     "autoRemove": false,
+     "copyProtected": true,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "added/games/ZorkI/ZORK1.PKG",
+     "role": "main"
+    }
+   ],
+   "docs": [
+    {
+     "file": "LICENSE.txt",
+     "kind": "text",
+     "shared": true,
+     "chars": 1065
+    }
+   ],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-29",
+   "provenance": "From newtoncity.org, December 2026.",
+   "title": "Zork I: The Great Underground Empire",
+   "appSymbols": [],
+   "kind": "application",
+   "compat": {
+    "minOS": "1.x",
+    "os1": true,
+    "os20": true,
+    "os21": true,
+    "mp100": true,
+    "mp120_20": true,
+    "mp2000": true,
+    "emate": true,
+    "viewSize": null,
+    "basis": "inferred"
+   },
+   "signatures": [],
+   "summary": "MIT License Copyright (c) 2025 Microsoft Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to\u2026",
+   "requires": [
+    "games-yazi1"
+   ],
+   "note": "Needs YAZI. Open YAZI, tap the [i] button and choose Zork. Install only one Zork at a time: all three packages have the same name, so each replaces the last. Microsoft released the source under the MIT License in November 2025; Zork is still a trademark.",
+   "curated": [
+    "kind",
+    "note",
+    "requires",
+    "title"
+   ],
+   "description": "The 1980s classic: start by a white house and a small mailbox, then hunt for treasure in the Great Underground Empire. Infocom's own 1984 release.",
+   "descriptionSource": "hand"
+  },
+  {
+   "id": "games-zorkii",
+   "path": "games/ZorkII",
+   "category": [
+    "games"
+   ],
+   "folder": "ZorkII",
+   "packages": [
+    {
+     "file": "ZORK2.PKG",
+     "sha1": "726f946d473ea206d12859cba36c20fc6f9dc57f",
+     "size": 94240,
+     "name": "Zork:GMad",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "Created by PkgStuff.  Data may be under separate copyrights.",
+     "created": "1996-06-22",
+     "autoRemove": false,
+     "copyProtected": true,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "added/games/ZorkII/ZORK2.PKG",
+     "role": "main"
+    }
+   ],
+   "docs": [
+    {
+     "file": "LICENSE.txt",
+     "kind": "text",
+     "shared": true,
+     "chars": 1065
+    }
+   ],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-29",
+   "provenance": "From newtoncity.org, December 2026.",
+   "title": "Zork II: The Wizard of Frobozz",
+   "appSymbols": [],
+   "kind": "application",
+   "compat": {
+    "minOS": "1.x",
+    "os1": true,
+    "os20": true,
+    "os21": true,
+    "mp100": true,
+    "mp120_20": true,
+    "mp2000": true,
+    "emate": true,
+    "viewSize": null,
+    "basis": "inferred"
+   },
+   "signatures": [],
+   "summary": "MIT License Copyright (c) 2025 Microsoft Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to\u2026",
+   "requires": [
+    "games-yazi1"
+   ],
+   "note": "Needs YAZI. Open YAZI, tap the [i] button and choose Zork. Install only one Zork at a time: all three packages have the same name, so each replaces the last. Microsoft released the source under the MIT License in November 2025; Zork is still a trademark.",
+   "curated": [
+    "kind",
+    "note",
+    "requires",
+    "title"
+   ],
+   "description": "The second Zork text adventure, in which the unpredictable Wizard of Frobozz keeps getting in the way. Infocom's own 1984 release.",
+   "descriptionSource": "hand"
+  },
+  {
+   "id": "games-zorkiii",
+   "path": "games/ZorkIII",
+   "category": [
+    "games"
+   ],
+   "folder": "ZorkIII",
+   "packages": [
+    {
+     "file": "ZORK3.PKG",
+     "sha1": "10d6f7c8d195178a38a91fd9411809860c1c5a9e",
+     "size": 94240,
+     "name": "Zork:GMad",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "Created by PkgStuff.  Data may be under separate copyrights.",
+     "created": "1996-06-22",
+     "autoRemove": false,
+     "copyProtected": true,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "auto"
+      }
+     ],
+     "download": "added/games/ZorkIII/ZORK3.PKG",
+     "role": "main"
+    }
+   ],
+   "docs": [
+    {
+     "file": "LICENSE.txt",
+     "kind": "text",
+     "shared": true,
+     "chars": 1065
+    }
+   ],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-29",
+   "provenance": "From newtoncity.org, December 2026.",
+   "title": "Zork III: The Dungeon Master",
+   "appSymbols": [],
+   "kind": "application",
+   "compat": {
+    "minOS": "1.x",
+    "os1": true,
+    "os20": true,
+    "os21": true,
+    "mp100": true,
+    "mp120_20": true,
+    "mp2000": true,
+    "emate": true,
+    "viewSize": null,
+    "basis": "inferred"
+   },
+   "signatures": [],
+   "summary": "MIT License Copyright (c) 2025 Microsoft Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to\u2026",
+   "requires": [
+    "games-yazi1"
+   ],
+   "note": "Needs YAZI. Open YAZI, tap the [i] button and choose Zork. Install only one Zork at a time: all three packages have the same name, so each replaces the last. Microsoft released the source under the MIT License in November 2025; Zork is still a trademark.",
+   "curated": [
+    "kind",
+    "note",
+    "requires",
+    "title"
+   ],
+   "description": "The last of the Zork text adventures, a sparser and more puzzling journey to the Dungeon Master. Infocom's own 1984 release.",
    "descriptionSource": "hand"
   },
   {
