@@ -6,7 +6,7 @@ The site (`site/`) is static: `index.html`, `app.js` and `style.css` read `site/
 
 ## Building the data
 
-1. Mirror UNNA (`../unna-mirror/fetch.py`): the 2006 torrent snapshot, fetched politely from unna.dillernet.com.
+1. Mirror UNNA (`../unna-mirror/fetch.py`): the 2006 torrent snapshot of unna.org.
 2. Extract:
    ```sh
    tools/extract.py

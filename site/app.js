@@ -2,7 +2,7 @@
 (function () {
   'use strict';
 
-  var UNNA = 'http://unna.dillernet.com/unna/';
+  var UNNA = 'http://www.unna.org/';
   // A capable browser lists everything that matches at once; a small or old
   // one (a phone saving data, an old machine, someday a Newton) gets pages.
   function capable() {
@@ -170,22 +170,37 @@
     return esc(p.file);
   }
 
-  // a file at UNNA: the file itself, the archive it came out of, or the folder it is in
-  function unnaLink(e, f) {
-    var file = f.file;
+  // what UNNA has filed elsewhere than the 2006 copy, or this catalog, has it
+  var MOVED = {
+    'books/Entertainment/AltTvMst3kEpisodeGuide/': 'books/Entertainment/MST3kEpisodes/',
+    'games/Puzzle/Puzzle.pkg': 'games/Puzzle/Puzzle/Puzzle.pkg',
+    'games/Puzzle/readme.txt': 'games/Puzzle/Puzzle/readme.txt',
+    'graphics/NewtonRoger/': 'graphics/',
+    'macos/Packager/': 'macos/',
+    'unix/Get4KDEAddressbook/': 'unix/',
+    'utilites/names_enhancements/AffiliatePlus/': 'utilites/names_enhancements/AffiliatePlus1.1/',
+    'utilites/names_enhancements/URLHelper/': 'utilites/names_enhancements/URLHelper1.0/',
+    'utilites/patches/nobday.pkg': 'utilites/patches/NoBdayPartyUtility/nobday.pkg',
+    'utilites/system_enhancements/Extra-Extras/': 'utilites/system_enhancements/Extra-Extras1.2/'
+  };
+
+  function unnaPath(path) {
+    for (var k in MOVED) if (path.indexOf(k) === 0) { path = MOVED[k] + path.slice(k.length); break; }
+    return path.replace(/\/$/, '').split('/').map(encodeURIComponent).join('/');
+  }
+
+  // a file at UNNA: the file itself, or the archive it came out of (one of
+  // FILES, the entry's files). view.php shows folders only
+  function unnaLink(e, f, files) {
     if (e.origin === 'added' || f.added) {
       if (!e.atUnna) return 'not in UNNA\'s archive';
-      return '<a href="' + esc('http://www.unna.org/view.php?/' + e.path.split('/').map(encodeURIComponent).join('/')) + '">at unna.org</a>';
+      return '<a href="' + esc(UNNA + 'view.php?/' + unnaPath(e.path + '/')) + '">at unna.org</a>';
     }
-    var parts = file.split('/'), isArchive = /\.(sit|hqx|sea|zip|bin|cpt|gz|tar|lha|lzh)$/i;
-    var keep = 1;
-    while (keep < parts.length && !isArchive.test(parts[keep - 1])) keep++;
-    var rel = parts.slice(0, keep).join('/');
-    var full = e.path + '/' + rel;
-    var url = keep < parts.length || isArchive.test(rel) || parts.length === 1 ?
-      UNNA + full.split('/').map(encodeURIComponent).join('/') :
-      'http://unna.dillernet.com/view.php?/' + full;
-    return '<a href="' + esc(url) + '">' + esc(rel) + '</a>';
+    var stored = /^unna\//, at = stored.test(f.download || '') ? f : files.filter(function (x) {
+      return x.role === 'archive' && stored.test(x.download || '') && f.file.indexOf(x.file + '/') === 0;
+    })[0];
+    var path = at ? at.download.slice(5) : e.path + '/' + f.file;   // else unwrapped from MacBinary: it lies there itself
+    return '<a href="' + esc(UNNA + 'unna/' + unnaPath(path)) + '">' + esc((at || f).file) + '</a>';
   }
 
   function fileURL(path) {
@@ -346,7 +361,7 @@
           var what = f.role === 'document' ? DOC_KINDS[f.kind] || 'document' : f.role;
           var link = f.download ? '<a href="' + esc(fileURL(f.download)) + '">' + esc(f.file) + '</a>' :
             f.src ? '<a href="data/' + esc(f.src) + '">' + esc(f.file) + '</a>' : esc(f.file);
-          more += '<tr><td>' + link + '</td><td>' + esc(what) + '</td><td>' + size(f.size) + '</td><td>' + unnaLink(e, f) + '</td></tr>';
+          more += '<tr><td>' + link + '</td><td>' + esc(what) + '</td><td>' + size(f.size) + '</td><td>' + unnaLink(e, f, files) + '</td></tr>';
         });
         more += '</table>';
       }
