@@ -812,25 +812,32 @@ def together():
     return set(cur.get('_together', []))
 
 
-def versions(roots):
+def versions(roots, loose):
     """curated.json's _versions: folders that are versions of one software,
     newest first, shown as one entry: {"drivers/ata/ATASupport":
-    ["ATASupport1.0RC6.1", ...]}. Takes them out of ROOTS and returns their
-    groups. The newest one gives the title, kind, compat and icon."""
+    ["ATASupport1.0RC6.1", ...]}. An archive lying in the category folder
+    itself (LOOSE: its groups by path) is named with its extension. Takes them
+    out of ROOTS and LOOSE and returns their groups. The newest one gives the
+    title, kind, compat and icon."""
     cur = json.load(open(CURATED)) if os.path.exists(CURATED) else {}
     out = []
     for name, folders in cur.get('_versions', {}).items():
         parent, base = os.path.split(name)
-        found = [f for f in folders if parent + '/' + f in roots]
+        found = [f for f in folders if parent + '/' + f in roots or parent + '/' + f in loose]
         for f in sorted(set(folders) - set(found)):
-            print('curated.json: _versions: no folder %s/%s' % (parent, f), file=sys.stderr)
+            print('curated.json: _versions: no folder or archive %s/%s' % (parent, f), file=sys.stderr)
         if not found:
             continue
-        recs = []
+        recs, former = [], []
         for i, f in enumerate(found):
-            release = f[len(base):].strip(' -_') if f.startswith(base) else f
-            for r in roots.pop(parent + '/' + f):
-                r = prefixed(r, f)
+            if parent + '/' + f in roots:
+                label, items = f, [prefixed(r, f) for r in roots.pop(parent + '/' + f)]
+                former.append(slug(parent + '/' + f))
+            else:   # its files already lie under the archive's name
+                label, items = ARCHIVE_EXT.sub('', f), [loose.pop(parent + '/' + f)]
+                former.append(slug(parent + '/' + items[0]['key']))
+            release = label[len(base):].strip(' -_') if label.startswith(base) else label
+            for r in items:
                 for pk in r['packages']:
                     pk['release'] = release or f
                     pk['_older'] = i > 0
@@ -839,7 +846,7 @@ def versions(roots):
                 recs.append(r)
         g = merge(parent, base, recs)
         g['id'] = slug(name)
-        g['formerIds'] = [slug(parent + '/' + f) for f in found if slug(parent + '/' + f) != g['id']]
+        g['formerIds'] = [x for x in former if x != g['id']]
         out.append(g)
     return out
 
@@ -960,7 +967,11 @@ def main():
     cache.save()
     print('read %d of %d folders; the others have not changed' % (cache.read, len(cache.new)))
     # 2. group into entries
-    groups = versions(roots)
+    by_file = {}   # loose files of the category folders, one group per package or archive
+    for rec in loose:
+        for g in split_by_stem(rec):
+            by_file[g['path'] + '/' + g['packages'][0]['file'].split('/')[0]] = g
+    groups = versions(roots, by_file)
     for top, recs in roots.items():
         if top.startswith('books/'):
             # a book folder per folder that holds books; docs-only folders join their parent
@@ -981,8 +992,7 @@ def main():
                 groups.extend(split_books(g))
         else:
             groups.append(merge(top, os.path.basename(top), recs))
-    for rec in loose:
-        groups.extend(split_by_stem(rec))
+    groups.extend(by_file.values())
     entries = []
     ids = set()
     for g in groups:

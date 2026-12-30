@@ -1,6 +1,7 @@
 {
  "source": "UNNA (unna.org), 2006 snapshot, and software added since",
  "developers": {
+  "clli": "Richard C. L. Li",
   "PYTHIA": "PYTHIA GmbH",
   "JR": "JR",
   "PIEDTS": "Apple Computer, Inc.",
@@ -497,7 +498,6 @@
   "MDH": "Michael Herman",
   "SPOYD": "Steve Boyd",
   "FritzW": "Fritz W\u00fcthrich",
-  "clli": "Richard C. L. Li",
   "P&M Consulting": "P&M Consulting. ",
   "HGP": "HGP",
   "NDBS": "Joseph Scarpa",
@@ -1067,6 +1067,239 @@
    "descriptionSource": "hand"
   },
   {
+   "id": "unix-unixnpi",
+   "path": "unix",
+   "category": [
+    "unix"
+   ],
+   "folder": "unixnpi",
+   "packages": [
+    {
+     "file": "unixnpi-1.1.3.tar.gz/unixnpi-1.1.3/template/StatusMonitor.pkg",
+     "sha1": "9092155bfe6b4e83d4580528e6c4d06d39ce5a44",
+     "size": 4812,
+     "name": "StatusMonitor:clli",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a9 1995-97, Richard C. L. Li",
+     "created": "1997-11-18",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "form",
+       "app": "StatusMonitor:clli",
+       "title": "Status Monitor",
+       "viewSize": [
+        240,
+        320
+       ],
+       "viewJustify": 0
+      }
+     ],
+     "download": "unpacked/9092155bfe6b/StatusMonitor.pkg",
+     "release": "1.1.3",
+     "role": "main"
+    },
+    {
+     "file": "unixnpi1.1.tar.gz/unixnpi1.1/template/StatusMonitor.pkg",
+     "sha1": "9092155bfe6b4e83d4580528e6c4d06d39ce5a44",
+     "size": 4812,
+     "name": "StatusMonitor:clli",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a9 1995-97, Richard C. L. Li",
+     "created": "1997-11-18",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "form",
+       "app": "StatusMonitor:clli",
+       "title": "Status Monitor",
+       "viewSize": [
+        240,
+        320
+       ],
+       "viewJustify": 0
+      }
+     ],
+     "download": "unpacked/9092155bfe6b/StatusMonitor.pkg",
+     "release": "1.1",
+     "role": "part"
+    }
+   ],
+   "docs": [
+    {
+     "file": "unixnpi-1.1.3.tar.gz/unixnpi-1.1.3/README",
+     "kind": "text",
+     "chars": 3591
+    },
+    {
+     "file": "unixnpi-1.1.3.tar.gz/unixnpi-1.1.3/template/README",
+     "kind": "text",
+     "chars": 3326
+    },
+    {
+     "file": "unixnpi1.1.tar.gz/unixnpi1.1/template/README",
+     "kind": "text",
+     "chars": 3326
+    },
+    {
+     "file": "unixnpi-1.1.3.tar.gz/unixnpi-1.1.3/CHANGELOG",
+     "kind": "text",
+     "chars": 779
+    },
+    {
+     "file": "unixnpi-1.1.3.tar.gz/unixnpi-1.1.3/COPYING",
+     "kind": "text",
+     "chars": 18000
+    },
+    {
+     "file": "unixnpi-1.1.3.tar.gz/unixnpi-1.1.3/fastserial.nwt",
+     "kind": "text",
+     "chars": 1687
+    },
+    {
+     "file": "unixnpi-1.1.3.tar.gz/unixnpi-1.1.3/INSTALL",
+     "kind": "text",
+     "chars": 314
+    },
+    {
+     "file": "unixnpi-1.1.3.tar.gz/unixnpi-1.1.3/Makefile",
+     "kind": "text",
+     "chars": 200
+    },
+    {
+     "file": "unixnpi-1.1.3.tar.gz/unixnpi-1.1.3/template/unixnpi.rc",
+     "kind": "text",
+     "chars": 35
+    },
+    {
+     "file": "unixnpi-1.1.3.tar.gz/unixnpi-1.1.3/template/CVS/Entries",
+     "kind": "text",
+     "chars": 145
+    },
+    {
+     "file": "unixnpi-1.1.3.tar.gz/unixnpi-1.1.3/template/CVS/Repository",
+     "kind": "text",
+     "chars": 16
+    },
+    {
+     "file": "unixnpi-1.1.3.tar.gz/unixnpi-1.1.3/template/CVS/Root",
+     "kind": "text",
+     "chars": 58
+    },
+    {
+     "file": "unixnpi1.1.tar.gz/unixnpi1.1/fastserial.nwt",
+     "kind": "text",
+     "chars": 1687
+    },
+    {
+     "file": "unixnpi1.1.tar.gz/unixnpi1.1/Makefile",
+     "kind": "text",
+     "chars": 307
+    },
+    {
+     "file": "unixnpi1.1.tar.gz/unixnpi1.1/template/unixnpi.rc",
+     "kind": "text",
+     "chars": 35
+    },
+    {
+     "file": "unixnpi-1.1.3.tar.gz/unixnpi-1.1.3/newtmnp.c",
+     "kind": "source",
+     "chars": 8394
+    },
+    {
+     "file": "unixnpi-1.1.3.tar.gz/unixnpi-1.1.3/newtmnp.h",
+     "kind": "source",
+     "chars": 731
+    },
+    {
+     "file": "unixnpi-1.1.3.tar.gz/unixnpi-1.1.3/unixnpi.c",
+     "kind": "source",
+     "chars": 4872
+    },
+    {
+     "file": "unixnpi1.1.tar.gz/unixnpi1.1/encrypt.c",
+     "kind": "source",
+     "chars": 124
+    },
+    {
+     "file": "unixnpi1.1.tar.gz/unixnpi1.1/encrypt.h",
+     "kind": "source",
+     "chars": 64
+    },
+    {
+     "file": "unixnpi1.1.tar.gz/unixnpi1.1/newtmnp.c",
+     "kind": "source",
+     "chars": 8415
+    },
+    {
+     "file": "unixnpi1.1.tar.gz/unixnpi1.1/newtmnp.h",
+     "kind": "source",
+     "chars": 731
+    },
+    {
+     "file": "unixnpi1.1.tar.gz/unixnpi1.1/unixnpi.c",
+     "kind": "source",
+     "chars": 5808
+    }
+   ],
+   "images": 0,
+   "archives": [
+    {
+     "file": "unixnpi-1.1.3.tar.gz",
+     "unpacked": true
+    },
+    {
+     "file": "unixnpi1.1.tar.gz",
+     "unpacked": true
+    }
+   ],
+   "notPackages": [],
+   "formerIds": [
+    "unix-unixnpi113tar",
+    "unix-unixnpi11tar"
+   ],
+   "title": "UnixNPI",
+   "appSymbols": [
+    "StatusMonitor:clli"
+   ],
+   "kind": "desktop",
+   "compat": {
+    "minOS": "2.0",
+    "os1": false,
+    "os20": true,
+    "os21": true,
+    "mp100": false,
+    "mp120_20": true,
+    "mp2000": true,
+    "emate": true,
+    "viewSize": [
+     240,
+     320
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "clli"
+   ],
+   "summary": "UnixNPI 1.1.3, a package installer for UN*X systems originally written by Richard C.I. Li modified and maintained by: Chayim I. Kirshen <ckirshen@linuxppc.org> Victor Rehorst <chuma@chuma.org> The original UnixNPI homepage is at: http://www.ee.cityu.edu.hk/~clli/unixnpi.html The new UnixNPI homepage is at: http://unixnpi.sourceforge.net Below is a modified version of the original README file\u2026",
+   "icon": "icons/unix-unixnpi.png",
+   "genericIcon": false,
+   "curated": [
+    "kind",
+    "title"
+   ],
+   "description": "A package installer for Linux and other Unix systems: it sends packages to a Newton over a serial connection, with the Newton\u2019s own Connection application. Version 1.1.3, and the earlier 1.1.",
+   "descriptionSource": "hand"
+  },
+  {
    "id": "apple-connection-utils-formac",
    "path": "apple/connection_utils/ForMac",
    "category": [
@@ -1151,7 +1384,7 @@
    "notPackages": [],
    "updatedOn": "2026-12-29",
    "provenance": "From newtoncity.org, December 2026.",
-   "title": "For Mac",
+   "title": "Newton Connection for Macintosh",
    "appSymbols": [],
    "kind": "desktop",
    "signatures": [],
@@ -1159,10 +1392,11 @@
    "note": "The beta of Newton Connection Utilities is there as floppy disk images. Not tested. Its Read Me says that it expired on October 31, 1997.",
    "curated": [
     "kind",
-    "note"
+    "note",
+    "title"
    ],
-   "description": "Apple's Newton Backup Utility and Newton Package Installer for Macintosh, which connect a MessagePad to the computer to back up its data, restore it, and install packages.",
-   "descriptionSource": "about"
+   "description": "Apple\u2019s software for connecting a Newton to a Macintosh: Newton Connection Kit, the later Newton Connection Utilities, Newton Backup Utility and Newton Package Installer.",
+   "descriptionSource": "hand"
   },
   {
    "id": "apple-connection-utils-forpc",
@@ -1543,7 +1777,7 @@
    ],
    "updatedOn": "2026-12-29",
    "provenance": "In the folder \u201cNewtonConnectionUtilites/Beta 1.0 (February 1997)\u201d: the original floppy disks, as images. From the PascalG Software Museum\u2019s Apple Newton Software Collection, at the Internet Archive (archive.org/details/apple-newton-software-collection.-7z), December 2026.",
-   "title": "NDV",
+   "title": "Newton Connection for Windows",
    "appSymbols": [
     "DataViewer1.2:PYTHIA"
    ],
@@ -1572,10 +1806,11 @@
    "note": "The beta of Newton Connection Utilities is there as floppy disk images. Not tested. The Mac beta expired on October 31, 1997, and this one may have too.",
    "curated": [
     "kind",
-    "note"
+    "note",
+    "title"
    ],
-   "description": "The German edition of Newton Connection Kit 2.0 for Windows, which exchanges information between a Newton and a PC, with a Newton Data Viewer for working with lists and other Newton data.",
-   "descriptionSource": "about"
+   "description": "Apple\u2019s software for connecting a Newton to a Windows PC: Newton Connection Kit, with its German edition, the later Newton Connection Utilities, and Newton Package Installer.",
+   "descriptionSource": "hand"
   },
   {
    "id": "apple-development-bookmaker",
@@ -198405,7 +198640,7 @@
     }
    ],
    "notPackages": [],
-   "title": "PICT palette",
+   "title": "Pict2Pkg 0.23",
    "appSymbols": [
     "PICTpal:Nagoya-u",
     "aloha:p2p023",
@@ -198438,7 +198673,8 @@
    "icon": "icons/macos-pict2pkg0-23.png",
    "genericIcon": false,
    "curated": [
-    "kind"
+    "kind",
+    "title"
    ],
    "description": "A Mac application that converts a PICT file or clipboard image into a Newton package that works on Newton OS 1.x and 2.0.",
    "descriptionSource": "about"
@@ -423255,279 +423491,6 @@
    ],
    "description": "A tracker-music (MOD) file packaged for playback on the Newton.",
    "descriptionSource": "title"
-  },
-  {
-   "id": "unix-unixnpi113tar",
-   "path": "unix",
-   "category": [
-    "unix"
-   ],
-   "folder": "unixnpi-1.1.3.tar",
-   "packages": [
-    {
-     "file": "unixnpi-1.1.3.tar.gz/unixnpi-1.1.3/template/StatusMonitor.pkg",
-     "sha1": "9092155bfe6b4e83d4580528e6c4d06d39ce5a44",
-     "size": 4812,
-     "name": "StatusMonitor:clli",
-     "signature": "package1",
-     "version": 1,
-     "copyright": "\u00a9 1995-97, Richard C. L. Li",
-     "created": "1997-11-18",
-     "autoRemove": false,
-     "copyProtected": false,
-     "parts": [
-      {
-       "type": "form",
-       "kind": "frames",
-       "info": "form",
-       "app": "StatusMonitor:clli",
-       "title": "Status Monitor",
-       "viewSize": [
-        240,
-        320
-       ],
-       "viewJustify": 0
-      }
-     ],
-     "download": "unpacked/9092155bfe6b/StatusMonitor.pkg",
-     "role": "main"
-    }
-   ],
-   "docs": [
-    {
-     "file": "unixnpi-1.1.3.tar.gz/unixnpi-1.1.3/README",
-     "kind": "text",
-     "chars": 3591
-    },
-    {
-     "file": "unixnpi-1.1.3.tar.gz/unixnpi-1.1.3/template/README",
-     "kind": "text",
-     "chars": 3326
-    },
-    {
-     "file": "unixnpi-1.1.3.tar.gz/unixnpi-1.1.3/CHANGELOG",
-     "kind": "text",
-     "chars": 779
-    },
-    {
-     "file": "unixnpi-1.1.3.tar.gz/unixnpi-1.1.3/COPYING",
-     "kind": "text",
-     "chars": 18000
-    },
-    {
-     "file": "unixnpi-1.1.3.tar.gz/unixnpi-1.1.3/fastserial.nwt",
-     "kind": "text",
-     "chars": 1687
-    },
-    {
-     "file": "unixnpi-1.1.3.tar.gz/unixnpi-1.1.3/INSTALL",
-     "kind": "text",
-     "chars": 314
-    },
-    {
-     "file": "unixnpi-1.1.3.tar.gz/unixnpi-1.1.3/Makefile",
-     "kind": "text",
-     "chars": 200
-    },
-    {
-     "file": "unixnpi-1.1.3.tar.gz/unixnpi-1.1.3/template/unixnpi.rc",
-     "kind": "text",
-     "chars": 35
-    },
-    {
-     "file": "unixnpi-1.1.3.tar.gz/unixnpi-1.1.3/template/CVS/Entries",
-     "kind": "text",
-     "chars": 145
-    },
-    {
-     "file": "unixnpi-1.1.3.tar.gz/unixnpi-1.1.3/template/CVS/Repository",
-     "kind": "text",
-     "chars": 16
-    },
-    {
-     "file": "unixnpi-1.1.3.tar.gz/unixnpi-1.1.3/template/CVS/Root",
-     "kind": "text",
-     "chars": 58
-    },
-    {
-     "file": "unixnpi-1.1.3.tar.gz/unixnpi-1.1.3/newtmnp.c",
-     "kind": "source",
-     "chars": 8394
-    },
-    {
-     "file": "unixnpi-1.1.3.tar.gz/unixnpi-1.1.3/newtmnp.h",
-     "kind": "source",
-     "chars": 731
-    },
-    {
-     "file": "unixnpi-1.1.3.tar.gz/unixnpi-1.1.3/unixnpi.c",
-     "kind": "source",
-     "chars": 4872
-    }
-   ],
-   "images": 0,
-   "archives": [
-    {
-     "file": "unixnpi-1.1.3.tar.gz",
-     "unpacked": true
-    }
-   ],
-   "notPackages": [],
-   "title": "Status Monitor",
-   "appSymbols": [
-    "StatusMonitor:clli"
-   ],
-   "kind": "desktop",
-   "compat": {
-    "minOS": "2.0",
-    "os1": false,
-    "os20": true,
-    "os21": true,
-    "mp100": false,
-    "mp120_20": true,
-    "mp2000": true,
-    "emate": true,
-    "viewSize": [
-     240,
-     320
-    ],
-    "basis": "inferred"
-   },
-   "signatures": [
-    "clli"
-   ],
-   "summary": "UnixNPI 1.1.3, a package installer for UN*X systems originally written by Richard C.I. Li modified and maintained by: Chayim I. Kirshen <ckirshen@linuxppc.org> Victor Rehorst <chuma@chuma.org> The original UnixNPI homepage is at: http://www.ee.cityu.edu.hk/~clli/unixnpi.html The new UnixNPI homepage is at: http://unixnpi.sourceforge.net Below is a modified version of the original README file\u2026",
-   "icon": "icons/unix-unixnpi113tar.png",
-   "genericIcon": false,
-   "curated": [
-    "kind"
-   ],
-   "description": "A Newton package installer for Linux and Unix systems, which uploads packages to a MessagePad over a serial connection using its built-in Connection application, with a Status Monitor test package.",
-   "descriptionSource": "about"
-  },
-  {
-   "id": "unix-unixnpi11tar",
-   "path": "unix",
-   "category": [
-    "unix"
-   ],
-   "folder": "unixnpi1.1.tar",
-   "packages": [
-    {
-     "file": "unixnpi1.1.tar.gz/unixnpi1.1/template/StatusMonitor.pkg",
-     "sha1": "9092155bfe6b4e83d4580528e6c4d06d39ce5a44",
-     "size": 4812,
-     "name": "StatusMonitor:clli",
-     "signature": "package1",
-     "version": 1,
-     "copyright": "\u00a9 1995-97, Richard C. L. Li",
-     "created": "1997-11-18",
-     "autoRemove": false,
-     "copyProtected": false,
-     "parts": [
-      {
-       "type": "form",
-       "kind": "frames",
-       "info": "form",
-       "app": "StatusMonitor:clli",
-       "title": "Status Monitor",
-       "viewSize": [
-        240,
-        320
-       ],
-       "viewJustify": 0
-      }
-     ],
-     "download": "unpacked/9092155bfe6b/StatusMonitor.pkg",
-     "role": "main"
-    }
-   ],
-   "docs": [
-    {
-     "file": "unixnpi1.1.tar.gz/unixnpi1.1/template/README",
-     "kind": "text",
-     "chars": 3326
-    },
-    {
-     "file": "unixnpi1.1.tar.gz/unixnpi1.1/fastserial.nwt",
-     "kind": "text",
-     "chars": 1687
-    },
-    {
-     "file": "unixnpi1.1.tar.gz/unixnpi1.1/Makefile",
-     "kind": "text",
-     "chars": 307
-    },
-    {
-     "file": "unixnpi1.1.tar.gz/unixnpi1.1/template/unixnpi.rc",
-     "kind": "text",
-     "chars": 35
-    },
-    {
-     "file": "unixnpi1.1.tar.gz/unixnpi1.1/encrypt.c",
-     "kind": "source",
-     "chars": 124
-    },
-    {
-     "file": "unixnpi1.1.tar.gz/unixnpi1.1/encrypt.h",
-     "kind": "source",
-     "chars": 64
-    },
-    {
-     "file": "unixnpi1.1.tar.gz/unixnpi1.1/newtmnp.c",
-     "kind": "source",
-     "chars": 8415
-    },
-    {
-     "file": "unixnpi1.1.tar.gz/unixnpi1.1/newtmnp.h",
-     "kind": "source",
-     "chars": 731
-    },
-    {
-     "file": "unixnpi1.1.tar.gz/unixnpi1.1/unixnpi.c",
-     "kind": "source",
-     "chars": 5808
-    }
-   ],
-   "images": 0,
-   "archives": [
-    {
-     "file": "unixnpi1.1.tar.gz",
-     "unpacked": true
-    }
-   ],
-   "notPackages": [],
-   "title": "Status Monitor",
-   "appSymbols": [
-    "StatusMonitor:clli"
-   ],
-   "kind": "desktop",
-   "compat": {
-    "minOS": "2.0",
-    "os1": false,
-    "os20": true,
-    "os21": true,
-    "mp100": false,
-    "mp120_20": true,
-    "mp2000": true,
-    "emate": true,
-    "viewSize": [
-     240,
-     320
-    ],
-    "basis": "inferred"
-   },
-   "signatures": [
-    "clli"
-   ],
-   "summary": "Introduction To upload a Newton package to your favorite MessagePad, you need a Newton Package Installer. The package installer supplied by Apple can only support MacOS and Windows. For Linux users, installing a Newton package is rather clumsy, you need to reboot your machine to startup Windows and reboot again after you have finished. To enable a user to upload Newton packages under a Linux\u2026",
-   "icon": "icons/unix-unixnpi11tar.png",
-   "genericIcon": false,
-   "curated": [
-    "kind"
-   ],
-   "description": "A Newton package installer for Linux and Unix systems, which uploads packages to a MessagePad over a serial connection using its built-in Connection application, with a Status Monitor test package.",
-   "descriptionSource": "about"
   },
   {
    "id": "utilites-easterdate",

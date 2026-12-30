@@ -3003,11 +3003,13 @@
  },
  "apple-connection-utils-forpc": {
   "note": "The beta of Newton Connection Utilities is there as floppy disk images. Not tested. The Mac beta expired on October 31, 1997, and this one may have too.",
-  "kind": "desktop"
+  "kind": "desktop",
+  "title": "Newton Connection for Windows"
  },
  "apple-connection-utils-formac": {
   "note": "The beta of Newton Connection Utilities is there as floppy disk images. Not tested. Its Read Me says that it expired on October 31, 1997.",
-  "kind": "desktop"
+  "kind": "desktop",
+  "title": "Newton Connection for Macintosh"
  },
  "applications-gradepoint1-51": {
   "roles": {
@@ -5555,6 +5557,10 @@
    "ATASupport1.0b8",
    "ATASupport1.0b1",
    "ATASupport0.1a1"
+  ],
+  "unix/unixnpi": [
+   "unixnpi-1.1.3.tar.gz",
+   "unixnpi1.1.tar.gz"
   ]
  },
  "drivers-ata-atasupport": {
@@ -5616,15 +5622,14 @@
   "kind": "document"
  },
  "macos-pict2pkg0-23": {
-  "kind": "desktop"
+  "kind": "desktop",
+  "title": "Pict2Pkg 0.23"
  },
  "macos-newtondiltester": {
   "kind": "desktop"
  },
- "unix-unixnpi113tar": {
-  "kind": "desktop"
- },
- "unix-unixnpi11tar": {
+ "unix-unixnpi": {
+  "title": "UnixNPI",
   "kind": "desktop"
  }
 }

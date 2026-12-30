@@ -83,7 +83,8 @@ And settings, whose keys start with `_`:
 - `_versions`: folders that are versions of one software, newest first, shown as
   one entry: `{"drivers/ata/ATASupport": ["ATASupport1.0RC6.1", ...]}`. The
   newest gives the title, compatibility and icon; the packages of the others
-  get the role `alt`. Links to the entries they used to be still work.
+  get the role `alt`. An archive lying loose in a category folder is named with
+  its extension (`"unix/unixnpi": ["unixnpi-1.1.3.tar.gz", ...]`). Links to the entries they used to be still work.
 - `_collections`: folders of unrelated software side by side (Apple's sample
   code): each item in them becomes an entry of its own.
 - `_developers`: names for package signatures, where the copyright notices do
