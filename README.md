@@ -58,6 +58,11 @@ Results from a real Newton, for apps the emulator could not open, are kept by ha
 Hand corrections by entry id, laid over the generated catalog on every run of
 `extract.py`. Any field may be set (`title`, `kind`, `compat`...); besides:
 
+- `kind`: worked out from the Newton packages (`application`, `book`, `driver`...).
+  An entry without any is `desktop` (software for a Mac, PC or Unix) under
+  `macos`, `windows` and `unix`, `source` under `development/source`, and
+  `document` elsewhere; set `kind` where that is wrong, and `disc` for an image
+  or copy of a disk or CD.
 - `description`: shown above the readme as the entry's About text.
 - `alsoIn`: more categories the entry shows under (`["games"]`).
 - `note`: one line shown on the entry page. `[words](http://...)` makes a link.

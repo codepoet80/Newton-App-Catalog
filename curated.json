@@ -124,7 +124,7 @@
  },
  "apple-development-examples-samplecodewin": {
   "title": "Newton 2.0 Sample Code (Windows NTK source)",
-  "kind": "document"
+  "kind": "source"
  },
  "apple-development-examples-animations": {
   "title": "Newton Developer Movies"
@@ -724,7 +724,8 @@
   "title": "StarCore Product Usability List"
  },
  "apple-software-newton-demo": {
-  "title": "Newton Store Demo"
+  "title": "Newton Store Demo",
+  "kind": "desktop"
  },
  "apple-software-newtonmessagingenabler1-2": {
   "title": "Newton Messaging Enabler"
@@ -742,7 +743,8 @@
   "title": "GPS Sim"
  },
  "applications-hypernewt-2-64-source": {
-  "title": "HyperNewt 2.64 Source Code"
+  "title": "HyperNewt 2.64 Source Code",
+  "kind": "source"
  },
  "applications-linebox1-23": {
   "title": "LineBox"
@@ -826,7 +828,8 @@
   "title": "UPN"
  },
  "applications-database-notion1-1windowsdisk": {
-  "title": "Notion 1.1 Windows Disk"
+  "title": "Notion 1.1 Windows Disk",
+  "kind": "disc"
  },
  "applications-database-winecellar1-0": {
   "title": "WineCellar"
@@ -889,7 +892,7 @@
  },
  "development-source-enroutesource": {
   "title": "EnRoute Source Code",
-  "kind": "document"
+  "kind": "source"
  },
  "development-source-minimizer": {
   "title": "Minimizer",
@@ -898,7 +901,8 @@
   }
  },
  "development-source-rompicturesandsounds": {
-  "title": "ROM Pictures, Sounds and Magic Pointers"
+  "title": "ROM Pictures, Sounds and Magic Pointers",
+  "kind": "data"
  },
  "development-source-vncnative": {
   "title": "VNCNative"
@@ -907,7 +911,8 @@
   "title": "XML-RPC"
  },
  "development-tools-etchasketch1-0a22": {
-  "title": "EtchASketch 1.0a22"
+  "title": "EtchASketch 1.0a22",
+  "kind": "desktop"
  },
  "development-tools-nil": {
   "title": "NIL"
@@ -1137,7 +1142,7 @@
  },
  "macos-packageinspector": {
   "title": "Package Inspector",
-  "kind": "document"
+  "kind": "desktop"
  },
  "macos-packager": {
   "title": "Packager"
@@ -1338,7 +1343,7 @@
  },
  "windows-newtondiltester": {
   "title": "Newton DIL Tester for Windows",
-  "kind": "document"
+  "kind": "desktop"
  },
  "sounds-7li7km": {
   "title": "Sound: 7LI7K~M"
@@ -1390,7 +1395,7 @@
  },
  "apple-development-ntk": {
   "title": "NTK",
-  "kind": "document",
+  "kind": "desktop",
   "note": "Includes sample projects for Windows, with their packages."
  },
  "development-source-twovu": {
@@ -1762,7 +1767,7 @@
  },
  "development-source-patchsources": {
   "title": "Year 2010 patch source code",
-  "kind": "document",
+  "kind": "source",
   "note": "WARNING: the packages inside are build results, not releases. Do not install them: use the finished patch for your model.",
   "compat": {
    "minOS": "2.1",
@@ -1779,16 +1784,16 @@
  },
  "development-tools-newtongcctools": {
   "title": "Newton GCC Tools",
-  "kind": "document",
+  "kind": "desktop",
   "note": "NewtonOS2.1Glue.sit has the link libraries for calling Newton OS 2.1 itself, one for each model."
  },
  "development-tools-rdcl0-1": {
   "title": "RDCL 0.1",
-  "kind": "document"
+  "kind": "desktop"
  },
  "development-source-40hzexperiments": {
   "title": "40Hz experiments",
-  "kind": "document"
+  "kind": "source"
  },
  "applications-pim-project80": {
   "roles": {
@@ -1840,7 +1845,7 @@
  },
  "games-textadventures-z5": {
   "title": "Text adventures for the Z-machine, version 5",
-  "kind": "document",
+  "kind": "data",
   "note": "These do not play on a Newton today: YAZI answers “can only play V1 to V3 games”. They are kept for when a newer interpreter comes along. The story file inside each package is complete, and the same games play on a computer with Frotz. The authors distribute nearly all of them through the Interactive Fiction Archive (ifarchive.org); the Scott Adams games are shareware that may be freely downloaded.",
   "compat": {
    "minOS": null,
@@ -2016,7 +2021,7 @@
  },
  "development-source-nsbasicsource": {
   "title": "NS BASIC source",
-  "kind": "document"
+  "kind": "source"
  },
  "development-languages-newtcard1-0": {
   "title": "NewtCard 1.0",
@@ -2045,55 +2050,54 @@
  },
  "development-source-newtcardsource": {
   "title": "NewtCard source",
-  "kind": "document"
+  "kind": "source"
  },
  "development-source-newtscapesource": {
   "title": "NewtsCape source",
-  "kind": "document"
+  "kind": "source"
  },
  "development-source-newtdevelopmentenvironmentsource": {
   "title": "Newt Development Environment source",
-  "kind": "document"
+  "kind": "source"
  },
  "development-source-newtvncsource": {
-  "title": "newtVNC source",
-  "kind": "document"
+  "title": "newtVNC source"
  },
  "development-source-sloupsource": {
-  "title": "Sloup source",
-  "kind": "document"
+  "title": "Sloup source"
  },
  "development-source-wabasource": {
   "title": "Waba source",
-  "kind": "document"
+  "kind": "source"
  },
  "development-source-cryptosource": {
-  "title": "Crypto source",
-  "kind": "document"
+  "title": "Crypto source"
  },
  "development-tools-ntx": {
-  "title": "NTX"
+  "title": "NTX",
+  "kind": "desktop"
  },
  "development-documentation-newtonpapers": {
   "title": "Papers on NewtonScript and the Newton"
  },
  "apple-software-welcometonewton2-0cd": {
   "title": "Welcome to Newton 2.0 (CD)",
-  "note": "A 416 MB download. The disc uses the old Mac OS Standard format, which recent versions of macOS no longer open; use an older Mac or an emulator."
+  "note": "A 416 MB download. The disc uses the old Mac OS Standard format, which recent versions of macOS no longer open; use an older Mac or an emulator.",
+  "kind": "disc"
  },
  "apple-software-newton96cd": {
   "title": "Newton 96 (CD)",
-  "kind": "document",
+  "kind": "disc",
   "note": "The disc image is a 7-Zip archive. The demos and shareware are also here one by one."
  },
  "apple-software-2100cdrom-german": {
   "title": "MessagePad 2100 CD (German)",
-  "kind": "document",
+  "kind": "disc",
   "note": "The full disc image, plus the Newton packages and manuals one by one."
  },
  "apple-software-emateconnectivitycd": {
   "title": "eMate Connectivity CD",
-  "kind": "document",
+  "kind": "disc",
   "note": "The programs in parts 1 to 4 are for the Macintosh of the time."
  },
  "apple-documentation-newton2-0booklet": {
@@ -2101,7 +2105,7 @@
  },
  "sounds-1-800-newton": {
   "title": "1-800-Newton",
-  "kind": "document"
+  "kind": "data"
  },
  "utilites-patches-lanternpatch1-0": {
   "title": "Lantern Patch 1.0",
@@ -2967,22 +2971,18 @@
  },
  "windows-softprintpack1-2": {
   "title": "Soft Print Pack 1.2 for Windows",
-  "kind": "document",
   "note": "Not tested: it runs on the computer, not the Newton."
  },
  "windows-printlink": {
   "title": "PrintLink for Windows",
-  "kind": "document",
   "note": "Not tested: it runs on the computer, not the Newton."
  },
  "windows-rcu": {
   "title": "RCU for Windows",
-  "kind": "document",
   "note": "Not tested: it runs on the computer, not the Newton."
  },
  "unix-newtonlink1-28": {
   "title": "Newtonlink 1.28 for Unix",
-  "kind": "document",
   "note": "Not tested: it runs on the computer, not the Newton. Version 1.29 is in the catalog too."
  },
  "applications-pim-act1-06": {
@@ -3002,10 +3002,12 @@
   "title": "Action Names"
  },
  "apple-connection-utils-forpc": {
-  "note": "The beta of Newton Connection Utilities is there as floppy disk images. Not tested. The Mac beta expired on October 31, 1997, and this one may have too."
+  "note": "The beta of Newton Connection Utilities is there as floppy disk images. Not tested. The Mac beta expired on October 31, 1997, and this one may have too.",
+  "kind": "desktop"
  },
  "apple-connection-utils-formac": {
-  "note": "The beta of Newton Connection Utilities is there as floppy disk images. Not tested. Its Read Me says that it expired on October 31, 1997."
+  "note": "The beta of Newton Connection Utilities is there as floppy disk images. Not tested. Its Read Me says that it expired on October 31, 1997.",
+  "kind": "desktop"
  },
  "applications-gradepoint1-51": {
   "roles": {
@@ -5561,5 +5563,68 @@
  },
  "games-goldteeatbighorn": {
   "title": "The Gold Tee at Bighorn"
+ },
+ "apple-development-dil2-0": {
+  "kind": "desktop"
+ },
+ "apple-software-newtonpress": {
+  "kind": "desktop"
+ },
+ "applications-pdfconv-java": {
+  "kind": "desktop"
+ },
+ "applications-paperback": {
+  "kind": "desktop"
+ },
+ "applications-medical-mednoteslink1-8": {
+  "kind": "desktop"
+ },
+ "utilites-outlink": {
+  "kind": "desktop"
+ },
+ "development-tools-romsymboldumper": {
+  "kind": "desktop"
+ },
+ "apple-development-examples-dils-cdil-archive": {
+  "kind": "source"
+ },
+ "apple-development-examples-dils-fdil-archive": {
+  "kind": "source"
+ },
+ "applications-medical-handlink-source": {
+  "kind": "source"
+ },
+ "development-tools-globaldata": {
+  "kind": "source"
+ },
+ "apple-software-2100cdrom": {
+  "kind": "disc"
+ },
+ "development-debugger-images": {
+  "kind": "data"
+ },
+ "macos-newtonsoundset1-1": {
+  "kind": "data"
+ },
+ "applications-database-filepad1-61": {
+  "kind": "application"
+ },
+ "utilites-names-enhancements-actionnames": {
+  "kind": "other"
+ },
+ "macos-osxloginpic": {
+  "kind": "document"
+ },
+ "macos-pict2pkg0-23": {
+  "kind": "desktop"
+ },
+ "macos-newtondiltester": {
+  "kind": "desktop"
+ },
+ "unix-unixnpi113tar": {
+  "kind": "desktop"
+ },
+ "unix-unixnpi11tar": {
+  "kind": "desktop"
  }
 }

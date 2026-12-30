@@ -419,6 +419,17 @@ def kind_of(pkgs):
     return 'other'
 
 
+def kind_without_packages(category):
+    """An entry with no Newton package: software for another computer, source
+    code or documents, by where it is filed. curated.json has the exceptions,
+    and what is a disk or CD ('disc')."""
+    if category[0] in ('macos', 'windows', 'unix'):
+        return 'desktop'
+    if category[:2] == ['development', 'source']:
+        return 'source'
+    return 'document'
+
+
 def compat_of(pkgs):
     """Which Newtons the entry should run on, from what the packages say.
     Inferred, not tested: 'tested' is added when the emulator ran it."""
@@ -1014,7 +1025,7 @@ def main():
         entry['title'], title_pkg = choose_title(entry['folder'], lead)
         entry['appSymbols'] = sorted({p['app'] for pk in pkgs for p in pk['parts'] if p.get('app')})
         # the kind of the package the title came from, else of all the main ones
-        entry['kind'] = kind_of([title_pkg] if title_pkg else main_packages(entry['folder'], lead)) if pkgs else 'document'
+        entry['kind'] = kind_of([title_pkg] if title_pkg else main_packages(entry['folder'], lead)) if pkgs else kind_without_packages(cat)
         for pk in pkgs:
             pk['role'] = package_role(pk, entry['kind'], title_pkg, entry['folder'])
             if pk['role'] == 'part' and title_pkg is None:

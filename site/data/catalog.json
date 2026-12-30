@@ -1153,11 +1153,12 @@
    "provenance": "From newtoncity.org, December 2026.",
    "title": "For Mac",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "desktop",
    "signatures": [],
    "summary": "\uf8ff Newton Connection Utilities for Macintosh Operating System This document contains the latest information on the Newton\u2122 Connection Utilities for the Macintosh\u2122 operating system, beta version 1.0b6, released on February 20, 1997. This version expires on 10/31/97. Be sure to read this information to use the Newton Connection Utilities (NCU) beta software effectively. You\u2019ll also find information\u2026",
    "note": "The beta of Newton Connection Utilities is there as floppy disk images. Not tested. Its Read Me says that it expired on October 31, 1997.",
    "curated": [
+    "kind",
     "note"
    ],
    "description": "Apple's Newton Backup Utility and Newton Package Installer for Macintosh, which connect a MessagePad to the computer to back up its data, restore it, and install packages.",
@@ -1546,7 +1547,7 @@
    "appSymbols": [
     "DataViewer1.2:PYTHIA"
    ],
-   "kind": "application",
+   "kind": "desktop",
    "compat": {
     "minOS": "1.x",
     "os1": true,
@@ -1570,6 +1571,7 @@
    "genericIcon": false,
    "note": "The beta of Newton Connection Utilities is there as floppy disk images. Not tested. The Mac beta expired on October 31, 1997, and this one may have too.",
    "curated": [
+    "kind",
     "note"
    ],
    "description": "The German edition of Newton Connection Kit 2.0 for Windows, which exchanges information between a Newton and a PC, with a Newton Data Viewer for working with lists and other Newton data.",
@@ -5257,9 +5259,12 @@
    "notPackages": [],
    "title": "DIL",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "desktop",
    "signatures": [],
    "summary": "C H A P T E R Figure 2-0 Listing 2-0 Table 2-0 2 CDIL Interface 2 The Communications Desktop Integration Library (CDIL) is a small library for Windows and Macintosh applications that need to communicate with Newton OS devices. Operations are provided via a C language application program interface (API). The data exchanged is free-form. That is, the CDIL does not impose any sort of data format,\u2026",
+   "curated": [
+    "kind"
+   ],
    "description": "Desktop Integration Library 2.0, a C library for Windows and Macintosh programs that communicate with Newton devices, with documentation and sample tools.",
    "descriptionSource": "about"
   },
@@ -5871,9 +5876,12 @@
    "notPackages": [],
    "title": "CDIL Archive",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "source",
    "signatures": [],
    "summary": "NAME SOUPDRNK CODE PRELOAD MOVEABLE DISCARDABLE DATA PRELOAD MOVEABLE MULTIPLE HEAPSIZE 4096 EXPORTS",
+   "curated": [
+    "kind"
+   ],
    "description": "Sample code for the Communications Desktop Integration Library, with Macintosh and Windows archive exercises and solutions for moving Newton data to a desktop computer.",
    "descriptionSource": "files"
   },
@@ -6130,9 +6138,12 @@
    "notPackages": [],
    "title": "FDIL Archive",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "source",
    "signatures": [],
    "summary": "NAME SOUPDRNK CODE PRELOAD MOVEABLE DISCARDABLE DATA PRELOAD MOVEABLE MULTIPLE HEAPSIZE 4096 EXPORTS",
+   "curated": [
+    "kind"
+   ],
    "description": "Sample code for the File-based Desktop Integration Library, with Macintosh and Windows archive exercises and solutions for moving Newton data to a desktop computer.",
    "descriptionSource": "files"
   },
@@ -12317,7 +12328,7 @@
    "notPackages": [],
    "title": "Newton 2.0 Sample Code (Windows NTK source)",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "source",
    "compat": {
     "minOS": "1.x",
     "os1": true,
@@ -24424,7 +24435,7 @@
     "slimFaxPicker:DTS",
     "slimPeoplePicker:DTS"
    ],
-   "kind": "document",
+   "kind": "desktop",
    "compat": {
     "minOS": "2.0",
     "os1": false,
@@ -29150,9 +29161,12 @@
    "notPackages": [],
    "title": "2100CDROM",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "disc",
    "signatures": [],
    "summary": "This is a generic ISO image of the MessagePad Upgrade CD (aka \"2100 CDROM\"). It was made with WinISO 5.3, and should be usable by most CD burning software. It should create a Hybrid CD with both Windows and Mac filesystems present. IF YOU ARE LOOKING FOR THE ACTUAL FILES from the 2100 CDROM, the have been fully incorporated into the archive. Look for them in an appropriate category and you will\u2026",
+   "curated": [
+    "kind"
+   ],
    "description": "A disc image of the MessagePad Upgrade CD for the MessagePad 2100, readable on both Windows and Mac.",
    "descriptionSource": "about"
   },
@@ -30419,9 +30433,12 @@
    "provenance": "Version in the folder \u201cForPC/Updater, July 1998\u201d: from Tucows\u2019 Newton software, kept by the Internet Archive (archive.org/details/tucows_32914_Newton_Press_Updater), December 2026.",
    "title": "Newton Press",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "desktop",
    "signatures": [],
    "summary": "[Startup] AppName=Newton Press",
+   "curated": [
+    "kind"
+   ],
    "description": "Newton Press for Mac and Windows, desktop software for printing and publishing from a Newton, with its updater and manual.",
    "descriptionSource": "files"
   },
@@ -47679,9 +47696,12 @@
    ],
    "title": "PDFConv-Java",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "desktop",
    "signatures": [],
    "summary": "- requires JDK 1.3 or 1.4 - may require a SUN JDK (writing images uses com.sun.* packages) - see run.bat for calling the application - size of output images will be determined by page size of PDF - 72dpi is used - command line parameters: -source name of source file -basename base name of output files -maxwidth maximum width of output images -maxheigth maximum height of output images -scalefactor\u2026",
+   "curated": [
+    "kind"
+   ],
    "description": "A Java command-line tool that converts PDF pages into images (PICT or JPEG) at a chosen size, for preparing PDF content for the Newton.",
    "descriptionSource": "about"
   },
@@ -47727,9 +47747,12 @@
    "notPackages": [],
    "title": "Paperback",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "desktop",
    "signatures": [],
    "summary": "Announcing... Paperback 1.02 for Macintosh and Paperback 1.00 for Microsoft Windows Paperback takes pure text files and generates a Newton Package file from them... allowing you to create Newton books straight from your text, without the NTK, for free! Paperback can be found on newton.uiowa.edu (look first in the /submissions directory) or on AOL, or eWorld, or CompuServe, or many other places.\u2026",
+   "curated": [
+    "kind"
+   ],
    "description": "A free desktop utility for Macintosh and Windows that turns plain text files into Newton book packages, with no need for NTK.",
    "descriptionSource": "about",
    "requiredBy": [
@@ -72039,9 +72062,12 @@
    "notPackages": [],
    "title": "File Pad",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "application",
    "signatures": [],
    "summary": null,
+   "curated": [
+    "kind"
+   ],
    "description": "An archive of a FilePad 1.6.1 installer for the Newton.",
    "descriptionSource": "title"
   },
@@ -81128,9 +81154,12 @@
    "notPackages": [],
    "title": "Hand Link-source",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "source",
    "signatures": [],
    "summary": "// example of how to dump soup contents DumpNameSoup := func() begin local theSoup, c, val; // get soup theSoup := GetUnionSoup(\"General:Drugs:VI:Med\"); // create a cursor (no index spec means use default order, all entries) local c := theSoup:Query({}); // while valid entries, dump the name information out val := c:Entry(); while val do begin // modify this as you wish print(val.class);\u2026",
+   "curated": [
+    "kind"
+   ],
    "description": "The NewtonScript project source for HandLink, a patient management application, including views, templates and example code.",
    "descriptionSource": "files"
   },
@@ -82851,9 +82880,12 @@
    "notPackages": [],
    "title": "Med Notes Link",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "desktop",
    "signatures": [],
    "summary": "Version 1.8 corrects a bug in 1.7 that prevented use of the WordList import/export. The progam was looking in the wrong folder. 1.8 fixes the behavior to match the instructions. This version of MedNotesLink requires a modification to the folders if you already have an older version. This version is the single user version but can be delivered in either 1,3, 5, 8, or 10 user versions. The folder\u2026",
+   "curated": [
+    "kind"
+   ],
    "description": "A demo of a program for linking Newton medical notes to a desktop computer, with word lists, a user guide and sample patient data.",
    "descriptionSource": "files"
   },
@@ -128539,9 +128571,12 @@
    "notPackages": [],
    "title": "Debugger Images",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "data",
    "signatures": [],
    "summary": "Debugger Images for Hammer and Newtsbug In this directory, you'll find debugger images for the two low-level debuggers of the Newton. Newtsbug needs a ROM image which is the AIF made out of the source of the ROM, with more or less symbols exported. Hammer needs the same image plus a high image which is the ROM Extension 0 of your Newton or very similar (type: rex0, creator: HMR6). Hammer will\u2026",
+   "curated": [
+    "kind"
+   ],
    "description": "A collection of ROM debugger images for the Newton's low-level debuggers Hammer and Newtsbug.",
    "descriptionSource": "about"
   },
@@ -161302,7 +161337,7 @@
    "notPackages": [],
    "title": "x",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "source",
    "signatures": [],
    "summary": "x10.nwt (also needs x10.bit (for a bitmap graphic)) ---------------------------------------------------- 5/29/95 version 0.9 by William H. Ball (bball@mailstorm.dot.gov) Distributed under GNU CopyLeft. You may modify and distribute this code, but not claim it for your own. Newton owners with CP290 interfaces, Newt and a Newton are encouraged to improve, build, extract and distribute this app in\u2026",
    "description": "Source code for a NewtonScript X10 home-automation program for Newtons with a CP290 interface, built using Newt and Slurpee.",
@@ -161546,9 +161581,12 @@
    "notPackages": [],
    "title": "Global Data",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "source",
    "signatures": [],
    "summary": "// =========== Header =========== // File: Readme.txt // About GlblData.f // Written by: Paul Guyot (pguyot@kallisys.net) // // Created on: 03/19/2001 // Internal version: 1 // =========== // =========== Change History =========== // 03/19/2001 v1 [PG] Creation of the file // =========== The file GlblData.f should be filed next to the NTK.EXE application. It is based on Tactile's globalData for\u2026",
+   "curated": [
+    "kind"
+   ],
    "description": "A file for the Windows Newton Toolkit that lets you evaluate NewtonScript expressions in the Inspector without a connected Newton.",
    "descriptionSource": "about"
   },
@@ -161881,9 +161919,12 @@
    "notPackages": [],
    "title": "ROMSymbol Dumper",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "desktop",
    "signatures": [],
    "summary": "This is a simple utility I wrote to dump all the debug symbols from the Newton MP2K ROM image. The ROM file can be found on UNNA and usually is called something like \"Senior CirrusNoDebug image\" Generated symbols can also be demangled (-d switch) so the function names and signatures are clearly visible. The symbols can also be sorted by type,name (-n switch) or by value (-x switch). The output\u2026",
+   "curated": [
+    "kind"
+   ],
    "description": "A command-line utility that dumps the debug symbols from a MessagePad 2000 ROM image, with options to demangle names and sort them.",
    "descriptionSource": "about"
   },
@@ -197700,7 +197741,7 @@
    "notPackages": [],
    "title": "Newton Backup Express",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "desktop",
    "signatures": [],
    "summary": null,
    "description": "A Macintosh backup utility for the Newton, distributed as a Mac archive.",
@@ -197991,7 +198032,7 @@
    "atUnna": true,
    "title": "Newton DILTester",
    "appSymbols": [],
-   "kind": "extension",
+   "kind": "desktop",
    "compat": {
     "minOS": "2.1",
     "os1": false,
@@ -198006,6 +198047,9 @@
    },
    "signatures": [],
    "summary": "Notes on RB plugin and Test application for accessing Newton 2.x OS data using Apple's DIL 2.0 Disclaimers ----------- The RB plugin was originally written and is copyrighted by Thomas Tempelmann, in January 2001. This software, including its source code, is free for anyone's use as long as the software using this code is available for free, too. In case the software using this software is\u2026",
+   "curated": [
+    "kind"
+   ],
    "description": "A Mac test application and plugin that reads Newton 2.x data using Apple's DIL 2.0, with a TCP/IP dock transport package for the Newton.",
    "descriptionSource": "about"
   },
@@ -198040,9 +198084,12 @@
    "notPackages": [],
    "title": "Newton Sound Set",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "data",
    "signatures": [],
    "summary": "Newton Sound Set 1.1 made from Newton MassagePad130 \u00c7\u00b1\u00c7\u00c3\u00c5u\u00c9T\u00c9E\u00c9\u00ec\u00c9h\u00c9Z\u00c9b\u00c9g\u00c5v\u00c7\u00d5\u00c9t\u00c9\u00e4\u00c5[\u00c9E\u00c9F\u00c9A\u00c7\u2248\u00c7\u2211\u00c5B \u00c7\u2264\u00e0\u201d\u00e5\u00a9\u00c5E\u00c7\u2264\u00e4\u00db\u00f1]\u00c7\u2122\u00c7\u2020\u00c7\u00cb\u00c7\u2039\u00c7\u00b5\u00c7\u03a9\u00c7\u00c1\u00c5A\u00e2\u222b\u00e3L\u00c7\u00c3\u00c9\u00c5\u00c5[\u00c9\u00e3\u00c9A\u00c9h\u00c9\u00e5\u00c9X\u00c7\u2039\u00c7\u2248\u00c5B QWR01402@nifty.ne.jp \u00ec\u00c6\u00e7\u00cf\u00e4\u00ac\u00e3\u00b4 MacOS 8.5 , 8.5.1 (8.6\u00f1\u00a2\u00e4m\u00eeF) \u00c5i\u00c9A\u00c9s\u00c9A\u00c9\u00e2\u00c9\u00ec\u00c9X\u00e3@\u00ee\\\u00e4g\u00ed\u00a3\u00c5A\u00e3y\u00c7\u2014\u00c9R\u00c9\u00ec\u00c9g\u00c9\u00e7\u00c5[\u00c9\u00e3\u00c9p\u00c9l\u00c9\u00e3\u00c7\u2122\u00c9C\u00c9\u00ec\u00c9X\u00c9g\u00c5[\u00c9\u00e3\u00c7\u2265\u00c7\u00cd\u00c7\u0192\u00c7\u00a2\u00c7\u00c8\u00c7\u00b1\u00c7\u2206\u00c5B\u00c5j \u00c5E\u00f1{\u00c9\\\u00c9t\u00c9g\u00c9E\u00c9F\u00c9A\u00c7\u00c3\u00ed\u00f2\u00e7\u00cf\u00e5\u2020\u00c7\u00d5\u00e7\u00cf\u00e9\u201c\u00c7\u2122\u00ef\u20ac\u00f3L\u00c7\u00b5\u00c7\u2039\u00c7\u2211\u00c5B \u00c5E\u00f1{\u00c9\\\u00c9t\u00c9g\u00c9E\u00c9F\u00c9A\u00c5A\u00c7\u2039\u00c7\u03a9\u00ecY\u00eft\u00c9h\u00c9L\u00c9\u00d6\u00c9\u00c5\u00c9\u00ec\u00c9g\u00c7\u00c3\u00e9g\u00f3p\u00c5A\u2026",
+   "curated": [
+    "kind"
+   ],
    "description": "A Macintosh collection of sounds made from a MessagePad 130, released as freeware with a Japanese readme.",
    "descriptionSource": "about"
   },
@@ -198091,7 +198138,7 @@
    "notPackages": [],
    "title": "Newtourage",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "desktop",
    "signatures": [],
    "summary": "Newtourage 0.4b1 delcannsoft@yahoo.com DelCann Software www.zbzoom.net/~jdpizzo Thank you for downloading the latest beta of Newtourage. Newtourage will allow you to synchronize your Newton\u2019s Names Application with Microsoft Entourage (part of Microsoft Office:mac 2001). Newtourage is now shareware ($25 USD). It will (or at least should) expire 30 days after you first use it. In the mean time,\u2026",
    "description": "A Mac program that synchronizes the Newton's Names app with Microsoft Entourage, shipped with a user's guide.",
@@ -198120,6 +198167,9 @@
    "kind": "document",
    "signatures": [],
    "summary": "Description: A login picture for Mac OS X; just drop this into Mac HD/Library/User Pictures Submitted by: Jeffrey McMurtrie jeffrey.mcmurtrie@rogersDELETETHIS.com",
+   "curated": [
+    "kind"
+   ],
    "description": "A MessagePad 2000 picture for use as a Mac OS X login picture.",
    "descriptionSource": "about"
   },
@@ -198143,7 +198193,7 @@
    "notPackages": [],
    "title": "PALMEDIAImage Transfer",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "desktop",
    "signatures": [],
    "summary": "PALMEDIA Image Transfer version 1.3\u00a91996 Lee Moon. All rights reserved. PALMEDIA Image Transfer Documentation Version 1.35/4/96The PALMEDIA Image Transfer HyperCard stack allows you to send Slurpee formatted images to your Newton MessagePad. This stack can be used instead of a communications program for transferring Slurpee files from the Mac to the Newton. PALMEDIA Image Transfer has been tested\u2026",
    "description": "A HyperCard stack that sends Slurpee-format images from a Mac to a Newton MessagePad, as an alternative to a communications program.",
@@ -198168,7 +198218,7 @@
    "notPackages": [],
    "title": "PALMEDIATransfer 2.3beta",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "desktop",
    "signatures": [],
    "summary": null,
    "description": "A beta of a Macintosh transfer utility, distributed as a Mac archive.",
@@ -198364,7 +198414,7 @@
     "runner3:p2p023",
     "runner4:p2p023"
    ],
-   "kind": "application",
+   "kind": "desktop",
    "compat": {
     "minOS": "1.x",
     "os1": true,
@@ -198387,6 +198437,9 @@
    "summary": "=============================== ----- Pict2Pkg Ver 0.23 ------ =============================== Copyright(C) 1995-96 by Nobuo Kawaguchi kawaguti@nuie.nagoya-u.ac.jp Pict2Pkg is an easy to use application that converts a PICT file (or any image from the Clipboard) into a Newton package. The created package can then be installed on any Newton PDA. The resulting packages work in both the Newton 1.x\u2026",
    "icon": "icons/macos-pict2pkg0-23.png",
    "genericIcon": false,
+   "curated": [
+    "kind"
+   ],
    "description": "A Mac application that converts a PICT file or clipboard image into a Newton package that works on Newton OS 1.x and 2.0.",
    "descriptionSource": "about"
   },
@@ -215014,9 +215067,12 @@
    "notPackages": [],
    "title": "Out Link",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "desktop",
    "signatures": [],
    "summary": "[BootStrap] File1=1,,setup1.ex_,setup1.exe,$(WinPath),,,1/16/1997 1:00:00,164864,5.0.0.3716,\"\",\"\",\"\" File2=1,,VB5StKit.dl_,VB5StKit.dll,$(WinSysPath),,$(Shared),1/16/1997 1:00:00,29696,5.0.37.16,\"\",\"\",\"\" File3=1,,MSVBVM50.dl_,MSVBVM50.dll,$(WinSysPathSysFile),$(DLLSelfRegister),,7/19/1997 11:55:40,1347344,5.1.43.19,\"\",\"\",\"\"\u2026",
+   "curated": [
+    "kind"
+   ],
    "description": "A Windows program distributed as setup files.",
    "descriptionSource": "title"
   },
@@ -239165,9 +239221,12 @@
    ],
    "title": "Action Names",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "other",
    "signatures": [],
    "summary": null,
+   "curated": [
+    "kind"
+   ],
    "description": "A package of user fields for Names, in a Newton package inside a zip archive.",
    "descriptionSource": "title"
   },
@@ -254351,7 +254410,7 @@
    "notPackages": [],
    "title": "ACROBAT",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "desktop",
    "signatures": [],
    "summary": null,
    "description": "Adobe Acrobat Reader installers for Windows 3.x and 32-bit Windows, for viewing PDF documentation.",
@@ -254492,7 +254551,7 @@
    "notPackages": [],
    "title": "EZ 2TV",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "desktop",
    "signatures": [],
    "summary": "EZTwin 95 Instruciton - How to install manually using 64K memory windows ======================================================================== Please follow this installation procedure. You will need to do it manually because we still did not have an installation diskette for this latest version. Sorry for the inconvenience. 1. If your computer is running at 800x600 resolution, then change\u2026",
    "description": "Windows driver files and installation notes for the EZ TV card, a PCMCIA TV card for PCs.",
@@ -254512,7 +254571,7 @@
    "notPackages": [],
    "title": "Expense Plus Receiver",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "desktop",
    "signatures": [],
    "summary": null,
    "description": "A Windows installer for a receiver program that works with Expense Plus.",
@@ -254543,7 +254602,7 @@
    "notPackages": [],
    "title": "Newt Share",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "desktop",
    "signatures": [],
    "summary": "NewtShare by Andre Beckedorf (BECKEDORF.NET) WARRANTY DISCLAIMER ------------------- THE SOFTWARE IS PROVIDED AS IS WITHOUT WARRANTY OF ANY KIND. TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, BECKEDORF.NET FURTHER DISCLAIMS ALL WARRANTIES, INCLUDING WITHOUT LIMITATION ANY IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. THE ENTIRE RISK ARISING OUT\u2026",
    "description": "A Windows program for sharing files with a Newton.",
@@ -254692,7 +254751,7 @@
    "notPackages": [],
    "title": "amd",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "desktop",
    "signatures": [],
    "summary": "ADVANCED MICRO DEVICES NON-VOLATILE MEMORY DIVISION EMBEDDED Flash Card Device Driver Sample Code V2.20- March 1996 COPYRIGHT AMD 1996 Disclaimer ---------- AMD provides this code \"as is\" without warranty or support of any kind, either expressed or implied, including but not limited to the implied warranties of merchantability or fitness for any particular purpose. Contents -------- This disk\u2026",
    "description": "AMD's sample code and a formatter tool for working with its flash memory cards on a PC, including a device driver sample.",
@@ -254713,7 +254772,7 @@
    "notPackages": [],
    "title": "intel",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "desktop",
    "signatures": [],
    "summary": null,
    "description": "A set of DOS/Windows utilities for working with Intel flash memory cards, such as formatting and diagnostics.",
@@ -255741,7 +255800,7 @@
     "TDKSelector:Apple",
     "newtWorks"
    ],
-   "kind": "document",
+   "kind": "disc",
    "compat": {
     "minOS": "2.0",
     "os1": false,
@@ -256535,10 +256594,11 @@
    "atUnna": true,
    "title": "Newton Store Demo",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "desktop",
    "signatures": [],
    "summary": null,
    "curated": [
+    "kind",
     "title"
    ],
    "description": "The Macintosh demonstration of the Newton that ran in shops, a Macromedia projector. Reported to work on Mac OS 8.6 and 9.",
@@ -257839,7 +257899,7 @@
     "TrashPak:ALLAN",
     "qfig:donv"
    ],
-   "kind": "document",
+   "kind": "disc",
    "compat": {
     "minOS": "2.0",
     "os1": false,
@@ -258348,11 +258408,12 @@
    "provenance": "From newtoncity.org, December 2026.",
    "title": "Welcome to Newton 2.0 (CD)",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "disc",
    "signatures": [],
    "summary": null,
    "note": "A 416 MB download. The disc uses the old Mac OS Standard format, which recent versions of macOS no longer open; use an older Mac or an emulator.",
    "curated": [
+    "kind",
     "note",
     "title"
    ],
@@ -258925,7 +258986,7 @@
     "WorksPractice:Newton",
     "eMateTour:Newton"
    ],
-   "kind": "document",
+   "kind": "disc",
    "compat": {
     "minOS": "2.0",
     "os1": false,
@@ -262168,10 +262229,11 @@
    "provenance": "From UNNA's incoming uploads (www.unna.org/incoming), which were never filed in its archive.",
    "title": "HyperNewt 2.64 Source Code",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "source",
    "signatures": [],
    "summary": "DefConst('SetClassReturningFunc,func(object,classSymbol) begin SetClass(object,classSymbol); object; end); cLocFrame := { California: cLocCalifornia, German: cLocGerman, }; SetLocalizationFrame(cLocFrame);",
    "curated": [
+    "kind",
     "title"
    ],
    "description": "The Newton Toolkit source code of HyperNewt 2.64, with its English and German text.",
@@ -276743,10 +276805,11 @@
    "provenance": "From UNNA's incoming uploads (www.unna.org/incoming), which were never filed in its archive.",
    "title": "Notion 1.1 Windows Disk",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "disc",
    "signatures": [],
    "summary": null,
    "curated": [
+    "kind",
     "title"
    ],
    "description": "An image of the Windows installation floppy for Notion 1.1, the Newton list keeper.",
@@ -298640,7 +298703,7 @@
     "Project:SIG",
     "TRex Test:40Hz"
    ],
-   "kind": "document",
+   "kind": "source",
    "compat": {
     "minOS": "2.1",
     "os1": false,
@@ -298756,11 +298819,10 @@
    "provenance": "From newtoncity.org, December 2026.",
    "title": "Crypto source",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "source",
    "signatures": [],
    "summary": "Crypto 1.1 release (1998), documentation and examples: https://communicrossings.com/html/newton/cryptdoc.htm source contains NTK project, layout and resource fork files -- thanks to Sylvain Pilet. http://message-pad.net released under MIT open source license",
    "curated": [
-    "kind",
     "title"
    ],
    "description": "The source of Crypto, the cryptogram game. By Steve Weyer, released as open source in 2021.",
@@ -302001,7 +302063,7 @@
     "ageTest:LRT",
     "sigTst:SIG"
    ],
-   "kind": "document",
+   "kind": "source",
    "compat": {
     "minOS": "2.1",
     "os1": false,
@@ -308814,7 +308876,7 @@
     "test",
     "visualDesigner:nsbasic"
    ],
-   "kind": "document",
+   "kind": "source",
    "compat": {
     "minOS": "2.1",
     "os1": false,
@@ -310913,7 +310975,7 @@
     "dino:stk",
     "math land:stk"
    ],
-   "kind": "document",
+   "kind": "source",
    "compat": {
     "minOS": "2.1",
     "os1": false,
@@ -311971,7 +312033,7 @@
    "provenance": "From newtoncity.org, December 2026.",
    "title": "Newt Development Environment source",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "source",
    "compat": {
     "minOS": "2.1",
     "os1": false,
@@ -315567,7 +315629,7 @@
     "helpURL:TKnollSys",
     "modPlayer:RSM"
    ],
-   "kind": "document",
+   "kind": "source",
    "compat": {
     "minOS": "2.1",
     "os1": false,
@@ -315894,7 +315956,7 @@
    "provenance": "From 40hz.org, December 2026. By Eckhart K\u00f6ppen.",
    "title": "Year 2010 patch source code",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "source",
    "compat": {
     "minOS": "2.1",
     "os1": false,
@@ -315994,10 +316056,11 @@
    "provenance": "From UNNA's incoming uploads (www.unna.org/incoming), which were never filed in its archive.",
    "title": "ROM Pictures, Sounds and Magic Pointers",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "data",
    "signatures": [],
    "summary": "/* Magic Pointers @0 through @399 as decompiled by nsScribe v1.16 and chARM v1.0 on 8/6/99 from an MP2100 NOS 2.1 This is one of two parts for decompiling of Table 0 (@0 - @4095). Constants are in front of all the Magic Pointers and may need rearranging to be in the proper order for compiling. */ printDepth := 100;printLength := 80000; local obj,sym,str,base,low,high,old,val; gc(); low := 0; high\u2026",
    "curated": [
+    "kind",
     "title"
    ],
    "description": "The pictures, icons and sounds stored in the MessagePad 2100, extracted with BinHexer and Translator, and its magic pointers as decompiled by nsScribe.",
@@ -316074,11 +316137,10 @@
    "provenance": "From newtoncity.org, December 2026.",
    "title": "Sloup source",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "source",
    "signatures": [],
    "summary": "# sloup Sloup 2.2 release (2000), documentation and examples:<br/> https://communicrossings.com/html/newton/sloup.htm<br/> https://communicrossings.com/html/newton/regsloup.htm source contains NTK project, layout and resource fork files<br/> -- thanks to Sylvain Pilet. http://message-pad.net released under MIT open source license",
    "curated": [
-    "kind",
     "title"
    ],
    "description": "The source of Sloup, the soup browser. By Steve Weyer, released as open source in 2021.",
@@ -316216,7 +316278,7 @@
    "provenance": "From UNNA's incoming uploads (www.unna.org/incoming), which were never filed in its archive.",
    "title": "VNCNative",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "source",
    "signatures": [],
    "summary": "# =========== Header =========== # File: VNCNative/Read Me # Project: VNC Native # Written by: Paul Guyot (pguyot@kallisys.net) # # Created on: 10/26/2001 # Internal version: 1 # # Copyright: \u00a9 2001 by Paul Guyot. # All rights reserved worldwide. # =========== # =========== Change History =========== # 10/26/2001 v1 [PG] Creation of the file # =========== VNCNative is a couple of native primitive\u2026",
    "curated": [
@@ -323397,7 +323459,7 @@
     "aM:waba",
     "wabatester:waba"
    ],
-   "kind": "document",
+   "kind": "source",
    "compat": {
     "minOS": "2.1",
     "os1": false,
@@ -323716,11 +323778,10 @@
    "provenance": "From newtoncity.org, December 2026.",
    "title": "newtVNC source",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "source",
    "signatures": [],
    "summary": "# newtvnc newtVNC 3.3 release (2001), documentation and examples:<br/> https://communicrossings.com/html/newton/vnc.htm<br/> source contains NTK project, layout and resource fork files<br/> -- thanks to Sylvain Pilet. http://message-pad.net released under MIT open source license",
    "curated": [
-    "kind",
     "title"
    ],
    "description": "The source of newtVNC, which shows a computer's screen on the Newton. By Steve Weyer, released as open source in 2021.",
@@ -324011,10 +324072,11 @@
    "provenance": "From UNNA's incoming uploads (www.unna.org/incoming), which were never filed in its archive.",
    "title": "EtchASketch 1.0a22",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "desktop",
    "signatures": [],
    "summary": "Yes, here it is... EtchASketch. Finaly, after coding all those Newton Apps by hand, there is a tool that you could have used. Well, not really, after all it was just release :-) This is the first release of EtchASketch with the McNTP authoring tool. Bugs are expected, but things seem reasonably robust. Please inform me of *ANY* bugs and/or feature requests. You should mail them to:\u2026",
    "curated": [
+    "kind",
     "title"
    ],
    "description": "An early alpha of an interface builder for the Newton from inside Apple, written in Lisp for the Macintosh.",
@@ -324838,10 +324900,11 @@
    "provenance": "From newtoncity.org, December 2026.",
    "title": "NTX",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "desktop",
    "signatures": [],
    "summary": null,
    "curated": [
+    "kind",
     "title"
    ],
    "description": "A Newton Toolkit for Mac OS X, to build Newton packages on a newer Mac.",
@@ -326116,7 +326179,7 @@
    "provenance": "From 40hz.org, December 2026. By Eckhart K\u00f6ppen.",
    "title": "Newton GCC Tools",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "desktop",
    "signatures": [],
    "summary": "#!/bin/sh toolserver -i `basename $0` $*",
    "note": "NewtonOS2.1Glue.sit has the link libraries for calling Newton OS 2.1 itself, one for each model.",
@@ -327772,7 +327835,7 @@
    "provenance": "Version 0.1, from 40hz.org, December 2026. By Eckhart K\u00f6ppen.",
    "title": "RDCL 0.1",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "desktop",
    "signatures": [],
    "summary": "require \"rdcl/link/dock_cmds/dock_cmd.rb\" require \"rdcl/nsobjects/ns_object.rb\" require \"rdcl/nsobjects/ns_symbol.rb\" require \"rdcl/nsobjects/ns_string.rb\" require \"rdcl/nsobjects/ns_integer.rb\" require \"rdcl/nsobjects/ns_array.rb\" require \"rdcl/nsobjects/ns_plainarray.rb\" require \"rdcl/nsobjects/ns_frame.rb\" module RDCL class DockCmdDesktopInfo < DockCmd attr_accessor :session_type attr_accessor\u2026",
    "curated": [
@@ -349408,7 +349471,7 @@
    "provenance": "From newtoncity.org, December 2026.",
    "title": "Text adventures for the Z-machine, version 5",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "data",
    "compat": {
     "minOS": null,
     "os1": false,
@@ -354025,7 +354088,7 @@
    "atUnna": true,
    "title": "IrDA Package Installer",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "desktop",
    "signatures": [],
    "summary": "IrDA Package Installer 0.1.2 (c) J. VERNET 04/2005 This app tries to send Newton Package to a Newton 2X00 MessagePad, using the IrDA protocol. It works on my PowerBook Wallstreet under Mac OS 9.2.2 and may work on any Macintosh with an IrDA port (PowerBook G3, early iMacs). It's based on Thomas Tempelmann's works, the Newton DIL Tester. As I never got DIL Tester working on my PowerBook, I spent a\u2026",
    "curated": [
@@ -354057,7 +354120,7 @@
    "atUnna": true,
    "title": "Keyspan USA-28 Driver",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "desktop",
    "signatures": [],
    "summary": null,
    "curated": [
@@ -354168,7 +354231,7 @@
    "provenance": "Version 0.1.1, written by codepoet in December 2026, under the GNU GPL 2 or later. Newer versions and source code: github.com/codepoet80/Keyspan-Serial",
    "title": "Keyspan Serial",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "desktop",
    "signatures": [],
    "summary": "# Keyspan Serial Runs old Keyspan USB serial adapters on a current Mac. macOS has no driver for them any more; this menu bar app does the job without a system extension, so there is nothing to install or allow, and no restart. | Adapter | Sockets | State | |---|---|---| | USA-19H, USA-19HS | 1 \u00d7 DB9 | tried with a real USA-19H | | USA-28X | 2 \u00d7 Mac mini-DIN-8 | tried with a real one | | USA-28XA,\u2026",
    "firstPublished": 2026,
@@ -354207,7 +354270,7 @@
    "provenance": "From UNNA's incoming uploads (www.unna.org/incoming), which were never filed in its archive.",
    "title": "Keyspan USA-28XG Driver",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "desktop",
    "signatures": [],
    "summary": null,
    "curated": [
@@ -354239,7 +354302,7 @@
    "atUnna": true,
    "title": "Mac PKG Fixer",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "desktop",
    "signatures": [],
    "summary": null,
    "curated": [
@@ -354277,7 +354340,7 @@
    "atUnna": true,
    "title": "NESPackager",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "desktop",
    "signatures": [],
    "summary": "NESPackager - compile a package for Newtendo from a ROM file (stdin). NES Packager [options] [--] [path] -h|-? display this help. -n name name of ROM. (example: Mario.nes) -o - send the result to stdout. -o path send the result to a file. (example: Mario.pkg) To use NES Packager type the command below into Terminal and replacing the <output.pkg> and <ROMfile.nes> with the appropriate values.\u2026",
    "curated": [
@@ -354304,7 +354367,7 @@
    "atUnna": true,
    "title": "NewTen",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "desktop",
    "signatures": [],
    "summary": null,
    "curated": [
@@ -354351,7 +354414,7 @@
    "provenance": "From UNNA's incoming uploads (www.unna.org/incoming), which were never filed in its archive.",
    "title": "NewTen for Intel Macs",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "desktop",
    "signatures": [],
    "summary": "APPLNTen",
    "curated": [
@@ -354389,7 +354452,7 @@
    "atUnna": true,
    "title": "Newton Movie Converter 2013",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "desktop",
    "signatures": [],
    "summary": "11/01/02 Newton Movie Converter is designed to produce movies in the format designed by Lee Moon and Brad Tober. The following are the instructions for running the program: 1. Install NTK if you do not already have it. See below. 2. Launch Newton Movie Converter by double-clicking it, or by dropping a QuickTime movie on the icon. 3. Select your QuickTime movie if prompted. 4. Select image size,\u2026",
    "curated": [
@@ -354589,7 +354652,7 @@
    "provenance": "From UNNA's incoming uploads (www.unna.org/incoming), which were never filed in its archive.",
    "title": "Package Inspector",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "desktop",
    "compat": {
     "minOS": "2.1",
     "os1": false,
@@ -354629,7 +354692,7 @@
    "atUnna": true,
    "title": "Packager",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "desktop",
    "signatures": [],
    "summary": null,
    "curated": [
@@ -354733,7 +354796,7 @@
    "provenance": "From newtoncity.org, December 2026.",
    "title": "1-800-Newton",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "data",
    "signatures": [],
    "summary": null,
    "curated": [
@@ -354767,7 +354830,7 @@
    "atUnna": true,
    "title": "Get4KDEAddressbook",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "desktop",
    "signatures": [],
    "summary": "#======================================================================= # Newtonlink - transfer data between a Apple Newton Message Pad and # Unix applications # # Copyright (C) 1996-1998 The Newtonlink Developers # (newtonlink@newton.bawue.de) # # This program is free software; you can redistribute it and/or modify # it under the terms of the GNU General Public License as published by # the\u2026",
    "curated": [
@@ -355080,12 +355143,11 @@
    "provenance": "From Tucows\u2019 Newton software, kept by the Internet Archive (archive.org/details/tucows_32933_Newtonlink), December 2026.",
    "title": "Newtonlink 1.28 for Unix",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "desktop",
    "signatures": [],
    "summary": "#======================================================================= # Newtonlink - transfer data between a Apple Newton Message Pad and # Unix applications # # Copyright (C) 1996-1998 The Newtonlink Developers # (newtonlink@newton.bawue.de) # # This program is free software; you can redistribute it and/or modify # it under the terms of the GNU General Public License as published by # the\u2026",
    "note": "Not tested: it runs on the computer, not the Newton. Version 1.29 is in the catalog too.",
    "curated": [
-    "kind",
     "note",
     "title"
    ],
@@ -385666,7 +385728,7 @@
    "atUnna": true,
    "title": "Newton DIL Tester for Windows",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "desktop",
    "compat": {
     "minOS": "2.1",
     "os1": false,
@@ -385716,12 +385778,11 @@
    "provenance": "From Tucows\u2019 Newton software, kept by the Internet Archive (archive.org/details/tucows_32980_PrintLink), December 2026.",
    "title": "PrintLink for Windows",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "desktop",
    "signatures": [],
    "summary": "[BootStrap] File1=1,,setup1.ex_,setup1.exe,$(WinPath),,,1/16/1997 0:00:00,164864,5.0.0.3716,\"\",\"\",\"\" File2=1,,VB5StKit.dl_,VB5StKit.dll,$(WinSysPath),,$(Shared),1/16/1997 0:00:00,29696,5.0.37.16,\"\",\"\",\"\" File3=1,,MSVBVM50.dl_,MSVBVM50.dll,$(WinSysPathSysFile),$(DLLSelfRegister),,7/19/1997 16:55:40,1347344,5.1.43.19,\"\",\"\",\"\"\u2026",
    "note": "Not tested: it runs on the computer, not the Newton.",
    "curated": [
-    "kind",
     "note",
     "title"
    ],
@@ -385745,12 +385806,11 @@
    "provenance": "From Tucows\u2019 Newton software, kept by the Internet Archive (archive.org/details/tucows_32978_RCU_for_Windows), December 2026.",
    "title": "RCU for Windows",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "desktop",
    "signatures": [],
    "summary": null,
    "note": "Not tested: it runs on the computer, not the Newton.",
    "curated": [
-    "kind",
     "note",
     "title"
    ],
@@ -385785,12 +385845,11 @@
    "provenance": "From Tucows\u2019 Newton software, kept by the Internet Archive (archive.org/details/tucows_162909_Soft_Print_Pack), December 2026.",
    "title": "Soft Print Pack 1.2 for Windows",
    "appSymbols": [],
-   "kind": "document",
+   "kind": "desktop",
    "signatures": [],
    "summary": "[Bootstrap] SetupTitle=Install SetupText=Copying Files, please stand by. CabFile=SoftPrintPack.CAB Spawn=Setup1.exe Uninstal=st6unst.exe TmpDir=msftqws.pdw Cabs=1 [Bootstrap Files] File1=@VB6STKIT.DLL,$(WinSysPathSysFile),,,5/31/99 11:00:00 PM,101888,6.0.84.50 File2=@COMCAT.DLL,$(WinSysPathSysFile),$(DLLSelfRegister),,5/30/98 11:00:00 PM,22288,4.71.1460.1\u2026",
    "note": "Not tested: it runs on the computer, not the Newton.",
    "curated": [
-    "kind",
     "note",
     "title"
    ],
@@ -423318,7 +423377,7 @@
    "appSymbols": [
     "StatusMonitor:clli"
    ],
-   "kind": "application",
+   "kind": "desktop",
    "compat": {
     "minOS": "2.0",
     "os1": false,
@@ -423340,6 +423399,9 @@
    "summary": "UnixNPI 1.1.3, a package installer for UN*X systems originally written by Richard C.I. Li modified and maintained by: Chayim I. Kirshen <ckirshen@linuxppc.org> Victor Rehorst <chuma@chuma.org> The original UnixNPI homepage is at: http://www.ee.cityu.edu.hk/~clli/unixnpi.html The new UnixNPI homepage is at: http://unixnpi.sourceforge.net Below is a modified version of the original README file\u2026",
    "icon": "icons/unix-unixnpi113tar.png",
    "genericIcon": false,
+   "curated": [
+    "kind"
+   ],
    "description": "A Newton package installer for Linux and Unix systems, which uploads packages to a MessagePad over a serial connection using its built-in Connection application, with a Status Monitor test package.",
    "descriptionSource": "about"
   },
@@ -423439,7 +423501,7 @@
    "appSymbols": [
     "StatusMonitor:clli"
    ],
-   "kind": "application",
+   "kind": "desktop",
    "compat": {
     "minOS": "2.0",
     "os1": false,
@@ -423461,6 +423523,9 @@
    "summary": "Introduction To upload a Newton package to your favorite MessagePad, you need a Newton Package Installer. The package installer supplied by Apple can only support MacOS and Windows. For Linux users, installing a Newton package is rather clumsy, you need to reboot your machine to startup Windows and reboot again after you have finished. To enable a user to upload Newton packages under a Linux\u2026",
    "icon": "icons/unix-unixnpi11tar.png",
    "genericIcon": false,
+   "curated": [
+    "kind"
+   ],
    "description": "A Newton package installer for Linux and Unix systems, which uploads packages to a MessagePad over a serial connection using its built-in Connection application, with a Status Monitor test package.",
    "descriptionSource": "about"
   },

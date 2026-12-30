@@ -122,7 +122,7 @@ def main():
     if not ids:
         sys.exit('extract.py made no entry of %s' % path)
     same_apps(catalog, ids)
-    kinds = sorted({e['kind'] for e in catalog['entries']} - {'document'})
+    kinds = sorted({e['kind'] for e in catalog['entries']} - {'document', 'desktop', 'source', 'disc'})
     subprocess.call([py, os.path.join(HERE, 'screenshots.py'), os.path.join(REPO, 'site', 'data'),
                      '--kinds', ','.join(kinds), '--only'] + ids)
     desc = json.load(open(os.path.join(REPO, 'descriptions.json')))

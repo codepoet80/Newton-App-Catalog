@@ -24,7 +24,8 @@
   };
   var KINDS = {
     application: 'Application', book: 'Book', extension: 'Extension', driver: 'Driver',
-    font: 'Font', dictionary: 'Dictionary', data: 'Data', document: 'Document', other: 'Other'
+    font: 'Font', dictionary: 'Dictionary', data: 'Data', document: 'Document',
+    desktop: 'Desktop software', source: 'Source code', disc: 'Disk or CD', other: 'Other'
   };
 
   // config.json: packageHost, the base URL the packages are served from (Azure);
@@ -85,13 +86,15 @@
   }
 
   // without an icon of its own, the one the Newton draws for it in Extras:
-  // an open book for a book, a package for anything else
-  var DEFAULT_ICONS = { book: 'icons/book.png', document: 'icons/document.svg' };
+  // an open book for a book, a package for anything else. What is not for the
+  // Newton itself gets a picture of what it is
+  var DEFAULT_ICONS = { book: 'icons/book.png', document: 'icons/document.svg',
+    desktop: 'icons/desktop.svg', source: 'icons/source.svg', disc: 'icons/disc.svg' };
 
   function iconHTML(e, cls) {
     if (e.icon) return '<img class="icon ' + (cls || '') + '" src="data/' + esc(e.icon) + '" alt="" loading="lazy" decoding="async">';
     var src = DEFAULT_ICONS[e.kind] || 'icons/package.png';
-    var title = e.kind === 'document' ? 'Documents only' : 'No icon of its own: the Newton shows this one';
+    var title = e.kind === 'document' ? 'Documents only' : e.kind in DEFAULT_ICONS && e.kind !== 'book' ? KINDS[e.kind] : 'No icon of its own: the Newton shows this one';
     return '<img class="icon default ' + (cls || '') + '" src="' + src + '" alt="" title="' + title + '" loading="lazy">';
   }
 

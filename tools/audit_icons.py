@@ -57,7 +57,8 @@ def main():
         if found and not e.get('icon'):
             missing.append((e['id'], e['title'], sorted(set(found))))
         if not e.get('icon'):
-            fallback[{'book': 'book icon'}.get(e['kind'], 'page icon' if e['kind'] == 'document' else 'package icon')
+            fallback[{'book': 'book icon'}.get(e['kind'], {k: k + ' icon' for k in ('desktop', 'source', 'disc')}.get(
+                e['kind'], 'page icon' if e['kind'] == 'document' else 'package icon'))
                      + ' (' + e['kind'] + ')'] += 1
     print('%d entries, %d with an icon of their own' % (len(entries), sum(1 for e in entries if e.get('icon'))))
     print('\nentries whose packages have an icon the catalog lacks: %d' % len(missing))
