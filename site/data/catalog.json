@@ -29656,6 +29656,7 @@
     "drivers-printer-lprdriver",
     "games-newtongammon",
     "internet-nhttplib3-5",
+    "internet-newtcasts",
     "internet-newtchatfull",
     "internet-newtonhotline",
     "internet-raissa1-2",
@@ -349907,8 +349908,8 @@
    "packages": [
     {
      "file": "Windfall.pkg",
-     "sha1": "41f1f24b4a2215eba7b059c1a48d3237edbcdbf2",
-     "size": 97848,
+     "sha1": "7b6cadc5a61c18d20c043deae95d95e9ab6e95d5",
+     "size": 97896,
      "name": "Windfall:codepoet80",
      "signature": "package0",
      "version": 1,
@@ -351608,6 +351609,102 @@
     "internet-raissa1-2",
     "internet-web-browsers-courier1-1-1"
    ]
+  },
+  {
+   "id": "internet-newtcasts",
+   "path": "internet/NewtCasts",
+   "category": [
+    "internet"
+   ],
+   "folder": "NewtCasts",
+   "packages": [
+    {
+     "file": "NewtCasts.pkg",
+     "sha1": "5be849dcd7415643331cc6f8379cb7d947dc9949",
+     "size": 52160,
+     "name": "NewtCasts:codepoet80",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "2026 codepoet80",
+     "created": "2026-12-30",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "Newton Toolkit 1.2; platform file Newton 2.1 1.2b2",
+       "platform": "Newton 2.1 1.2b2",
+       "app": "NewtCasts:codepoet80",
+       "title": "NewtCasts",
+       "viewSize": [
+        320,
+        434
+       ]
+      }
+     ],
+     "download": "added/internet/NewtCasts/NewtCasts.pkg",
+     "role": "main"
+    }
+   ],
+   "docs": [
+    {
+     "file": "ReadMe.txt",
+     "kind": "text",
+     "chars": 581
+    }
+   ],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-30",
+   "provenance": "Written for the MessagePad 2000/2100. Source code: github.com/codepoet80/NewtCasts",
+   "title": "NewtCasts",
+   "appSymbols": [
+    "NewtCasts:codepoet80"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "2.1",
+    "os1": false,
+    "os20": false,
+    "os21": true,
+    "mp100": false,
+    "mp120_20": false,
+    "mp2000": true,
+    "emate": false,
+    "viewSize": [
+     320,
+     434
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "codepoet80"
+   ],
+   "summary": "NewtCasts A podcast player for the MessagePad 2000 and 2100 (Newton OS 2.1). Search or browse for podcasts, follow the ones you like, and listen over Wi-Fi or Ethernet. It remembers where you stopped. A server finds the podcasts and converts the sound to a format the Newton can decode, and the Newton streams it, so an episode takes no room on the store. It needs Newton Internet Enabler 2 and a\u2026",
+   "icon": "icons/internet-newtcasts.png",
+   "genericIcon": false,
+   "requires": [
+    "apple-software-internet"
+   ],
+   "firstPublished": 2026,
+   "screenshots": [
+    "screenshots/internet-newtcasts-author1.png",
+    "screenshots/internet-newtcasts-author2.png",
+    "screenshots/internet-newtcasts-author3.png"
+   ],
+   "curated": [
+    "compat",
+    "firstPublished",
+    "kind",
+    "requires",
+    "screenshots",
+    "title"
+   ],
+   "description": "A podcast player. Search or browse for podcasts, follow the ones you like, and stream episodes over Wi-Fi or Ethernet; it remembers where you stopped. A server converts the sound to a format the Newton can decode. A new app, written in 2026 for the MessagePad 2000 and 2100.",
+   "descriptionSource": "hand"
   },
   {
    "id": "internet-newtchatfull",
