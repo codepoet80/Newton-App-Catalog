@@ -84,6 +84,7 @@ ul.installs { padding-left: 20px; }
 p.needs { background: #eef3ea; border: 1px solid #b9cfac; border-radius: 8px; padding: 8px 12px; }
 .tile .matched { font-size: 11px; color: #6b5d2e; margin-top: 2px; }
 .lead { display: flex; gap: 24px; align-items: flex-start; flex-wrap: wrap; margin: 12px 0; }
+.shots img.photo { width: 480px; max-width: 100%; box-sizing: border-box; image-rendering: auto; }
 .lead .shots { margin: 0; flex: none; max-width: 100%; }
 .reveal { width: 240px; height: 360px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; font: inherit; color: inherit; background: none; border: 1px dashed var(--line); border-radius: 4px; cursor: pointer; }
 .reveal span { text-decoration: underline; }
@@ -154,3 +155,4 @@ header .navlink + .navlink { margin-left: 14px; }
 p.doclinks { margin: 8px 14px 12px; font-size: 14px; font-weight: 600; }
 .row-nav[hidden] { display: none; }
 .row-nav button:disabled { opacity: .35; cursor: default; border-color: var(--line); color: var(--ink); }
+.card .shot.photo { object-fit: contain; object-position: 50% 50%; image-rendering: auto; }

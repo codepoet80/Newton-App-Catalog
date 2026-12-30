@@ -257,7 +257,7 @@
       // curated.json's contentNote, such as "Contains nudity": shown only when asked for
       if (e.contentNote) return '<button type="button" class="reveal" data-src="data/' + esc(s) + '"><strong>' +
         esc(e.contentNote) + '</strong><span>Show the screenshot</span></button>';
-      return '<img src="data/' + esc(s) + '" alt="screenshot">';
+      return '<img src="data/' + esc(s) + '"' + (/\.jpg$/.test(s) ? ' class="photo" alt="photo"' : ' alt="screenshot"') + '>';   // a .jpg is a photo, of hardware
     }).join('') + '</div>' : '';
     var blurb = e.description ? '<div class="blurb"><p>' + esc(e.description) + '</p>' +
       (e.descriptionSource && e.descriptionSource !== 'about' && e.descriptionSource !== 'hand' ?
@@ -506,7 +506,7 @@
 
   function cardHTML(it) {
     var e = it.e, shot = !e.contentNote && e.screenshots && e.screenshots[0];
-    var art = shot ? '<img class="shot" src="data/' + esc(shot) + '" alt="" loading="lazy">'
+    var art = shot ? '<img class="shot' + (/\.jpg$/.test(shot) ? ' photo' : '') + '" src="data/' + esc(shot) + '" alt="" loading="lazy">'
       : '<div class="noshot">' + iconHTML(e) + '</div>';
     var text = it.blurb || e.description || e.summary || '';
     return '<a class="card" href="#/app/' + encodeURIComponent(e.id) + '">' + art +
