@@ -339165,6 +339165,113 @@
    "descriptionSource": "files"
   },
   {
+   "id": "games-newtoncaper",
+   "path": "games/NewtonCaper",
+   "category": [
+    "games"
+   ],
+   "folder": "NewtonCaper",
+   "packages": [
+    {
+     "file": "NewtonCaper_1.0.0.pkg",
+     "sha1": "b8cc1d04fb47090c3fc2bfdf65a81098aa2af1fa",
+     "size": 108824,
+     "name": "NewtonCaper:fstltna",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "(C) 2026 Marisa Giancarla",
+     "created": "2026-12-30",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit applica",
+       "app": "NewtonCaper:fstltna",
+       "title": "NewtonCaper",
+       "viewSize": [
+        240,
+        320
+       ],
+       "viewJustify": 0
+      }
+     ],
+     "download": "added/games/NewtonCaper/NewtonCaper_1.0.0.pkg",
+     "role": "main"
+    }
+   ],
+   "docs": [
+    {
+     "file": "ReadMe-Credits.txt",
+     "kind": "text",
+     "chars": 827
+    },
+    {
+     "file": "README.md",
+     "kind": "text",
+     "chars": 4609
+    },
+    {
+     "file": "LICENSE.txt",
+     "kind": "text",
+     "shared": true,
+     "chars": 35128,
+     "textDownload": "unpacked/0ab3587a6a9d/LICENSE.txt",
+     "textSize": 35128
+    }
+   ],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-30",
+   "provenance": "Version 1.0.0, from the author's GitHub releases, December 2026; also at newtoncity.org. By Marisa Giancarla, under the GNU GPL 3.0. Source code: github.com/fstltna/NewtonCaper",
+   "title": "NewtonCaper",
+   "appSymbols": [
+    "NewtonCaper:fstltna"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "2.1",
+    "os1": false,
+    "os20": false,
+    "os21": true,
+    "mp100": false,
+    "mp120_20": false,
+    "mp2000": true,
+    "emate": false,
+    "viewSize": [
+     240,
+     320
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "fstltna"
+   ],
+   "summary": "NewtonCaper 1.0.0 A mystery game of questions, cards and deduction, in the family of Clue. For the MessagePad 2000 and 2100 (Newton OS 2.1). By Marisa Giancarla. ORIGINAL SOURCE This is a copy. The original, and any newer version, is at Newton City: https://newtoncity.org/index.php/downloads/2208-our-apps/2220-newtoncaper Source code: https://github.com/fstltna/NewtonCaper FILES\u2026",
+   "icon": "icons/games-newtoncaper.png",
+   "genericIcon": false,
+   "firstPublished": 2026,
+   "screenshots": [
+    "screenshots/games-newtoncaper.png",
+    "screenshots/games-newtoncaper-author1.png",
+    "screenshots/games-newtoncaper-author2.png",
+    "screenshots/games-newtoncaper-author3.png"
+   ],
+   "note": "The author would like to hear how it runs on a real MessagePad 2000 or 2100. The first picture is from the Einstein emulator, the others from the author's test simulator.",
+   "curated": [
+    "compat",
+    "firstPublished",
+    "note",
+    "screenshots",
+    "title"
+   ],
+   "description": "A mystery in the family of Clue, aboard an airship. The Storm Pearl has vanished: work out who took it, what it is hidden in and where, before two to four rival detectives do. Three levels, and a notebook that fills in what you learn. A new game, written in 2026 for the MessagePad 2000 and 2100.",
+   "descriptionSource": "hand"
+  },
+  {
    "id": "games-newtondelve",
    "path": "games/NewtonDelve",
    "category": [
@@ -339868,14 +339975,14 @@
    "folder": "NewtonRx",
    "packages": [
     {
-     "file": "NewtonRx_0.5.0.pkg",
-     "sha1": "1a732b2d4571019c0cc19586cf186412fb8cfad2",
-     "size": 93952,
+     "file": "NewtonRx_0.5.1.pkg",
+     "sha1": "f1a78fc21317056c2cf2b458938e76398213ff14",
+     "size": 94664,
      "name": "NewtonRx:fstltna",
      "signature": "package0",
      "version": 1,
      "copyright": "(C) 2026 Marisa Giancarla",
-     "created": "2026-12-29",
+     "created": "2026-12-30",
      "autoRemove": false,
      "copyProtected": false,
      "parts": [
@@ -339892,7 +339999,7 @@
        "viewJustify": 0
       }
      ],
-     "download": "added/games/NewtonRx/NewtonRx_0.5.0.pkg",
+     "download": "added/games/NewtonRx/NewtonRx_0.5.1.pkg",
      "role": "main"
     }
    ],
@@ -339900,12 +340007,12 @@
     {
      "file": "ReadMe-Credits.txt",
      "kind": "text",
-     "chars": 825
+     "chars": 827
     },
     {
      "file": "README.md",
      "kind": "text",
-     "chars": 3542
+     "chars": 3762
     },
     {
      "file": "LICENSE.txt",
@@ -339921,7 +340028,7 @@
    "notPackages": [],
    "origin": "added",
    "addedOn": "2026-12-29",
-   "provenance": "Version 0.5.0, from the author's GitHub releases, December 2026; also at newtoncity.org. By Marisa Giancarla, under the GNU GPL 3.0. Source code: github.com/fstltna/NewtonRx",
+   "provenance": "Version 0.5.1, from the author's GitHub repository, December 2026; also at newtoncity.org. By Marisa Giancarla, under the GNU GPL 3.0. Source code: github.com/fstltna/NewtonRx",
    "title": "NewtonRx",
    "appSymbols": [
     "NewtonRx:fstltna"
@@ -339945,7 +340052,7 @@
    "signatures": [
     "fstltna"
    ],
-   "summary": "NewtonRx 0.5.0 Doctor Hollywood, a falling-pieces game on the lines of Dr. Mario. A test version. For the MessagePad 2000 and 2100 (Newton OS 2.1). By Marisa Giancarla. ORIGINAL SOURCE This is a copy. The original, and any newer version, is at Newton City: https://newtoncity.org/index.php/downloads/2208-our-apps/2219-newtonrx Source code: https://github.com/fstltna/NewtonRx FILES\u2026",
+   "summary": "NewtonRx 0.5.1 Doctor Hollywood, a falling-pieces game on the lines of Dr. Mario. A test version. For the MessagePad 2000 and 2100 (Newton OS 2.1). By Marisa Giancarla. ORIGINAL SOURCE This is a copy. The original, and any newer version, is at Newton City: https://newtoncity.org/index.php/downloads/2208-our-apps/2219-newtonrx Source code: https://github.com/fstltna/NewtonRx FILES\u2026",
    "icon": "icons/games-newtonrx.png",
    "genericIcon": false,
    "firstPublished": 2026,
@@ -339954,7 +340061,7 @@
     "screenshots/games-newtonrx-author3.png",
     "screenshots/games-newtonrx-author4.png"
    ],
-   "note": "A test version: the author would like to hear how it runs on a real MessagePad 2000 or 2100, above all its speed. The pictures are her own, from her test simulator.",
+   "note": "A test version. On a real MessagePad 2000, a tester found that 0.5.0 played well with the buttons; 0.5.1 makes the pen easier to control. The pictures are the author's own, from a test simulator.",
    "curated": [
     "compat",
     "firstPublished",
@@ -354101,9 +354208,9 @@
      "chars": 3276
     },
     {
-     "file": "KeyspanSerial-0.1-source.zip/Keyspan-Serial-0.1/README.md",
+     "file": "KeyspanSerial-0.1.1-source.zip/Keyspan-Serial-0.1.1/README.md",
      "kind": "text",
-     "chars": 3276
+     "chars": 3422
     },
     {
      "file": "LICENSE.txt",
@@ -354111,62 +354218,62 @@
      "chars": 17963
     },
     {
-     "file": "KeyspanSerial-0.1-source.zip/Keyspan-Serial-0.1/.gitignore",
+     "file": "KeyspanSerial-0.1.1-source.zip/Keyspan-Serial-0.1.1/.gitignore",
      "kind": "text",
      "chars": 34
     },
     {
-     "file": "KeyspanSerial-0.1-source.zip/Keyspan-Serial-0.1/LICENSE",
+     "file": "KeyspanSerial-0.1.1-source.zip/Keyspan-Serial-0.1.1/LICENSE",
      "kind": "text",
      "chars": 17963
     },
     {
-     "file": "KeyspanSerial-0.1-source.zip/Keyspan-Serial-0.1/Makefile",
+     "file": "KeyspanSerial-0.1.1-source.zip/Keyspan-Serial-0.1.1/Makefile",
      "kind": "text",
-     "chars": 1994
+     "chars": 2089
     },
     {
-     "file": "KeyspanSerial-0.1-source.zip/Keyspan-Serial-0.1/LICENSES/InnoSys.txt",
+     "file": "KeyspanSerial-0.1.1-source.zip/Keyspan-Serial-0.1.1/LICENSES/InnoSys.txt",
      "kind": "text",
      "chars": 3288
     },
     {
-     "file": "KeyspanSerial-0.1-source.zip/Keyspan-Serial-0.1/LICENSES/libusb-LGPL-2.1.txt",
+     "file": "KeyspanSerial-0.1.1-source.zip/Keyspan-Serial-0.1.1/LICENSES/libusb-LGPL-2.1.txt",
      "kind": "text",
      "chars": 26427
     },
     {
-     "file": "KeyspanSerial-0.1-source.zip/Keyspan-Serial-0.1/src/main.m",
+     "file": "KeyspanSerial-0.1.1-source.zip/Keyspan-Serial-0.1.1/src/main.m",
      "kind": "text",
      "chars": 11121
     },
     {
-     "file": "KeyspanSerial-0.1-source.zip/Keyspan-Serial-0.1/tests/cable.py",
+     "file": "KeyspanSerial-0.1.1-source.zip/Keyspan-Serial-0.1.1/tests/cable.py",
      "kind": "text",
      "chars": 4551
     },
     {
-     "file": "KeyspanSerial-0.1-source.zip/Keyspan-Serial-0.1/tests/unplug.py",
+     "file": "KeyspanSerial-0.1.1-source.zip/Keyspan-Serial-0.1.1/tests/unplug.py",
      "kind": "text",
      "chars": 877
     },
     {
-     "file": "KeyspanSerial-0.1-source.zip/Keyspan-Serial-0.1/tools/get-libusb.sh",
+     "file": "KeyspanSerial-0.1.1-source.zip/Keyspan-Serial-0.1.1/tools/get-libusb.sh",
      "kind": "text",
      "chars": 457
     },
     {
-     "file": "KeyspanSerial-0.1.zip/Keyspan Serial.app/Contents/_CodeSignature/CodeResources",
+     "file": "KeyspanSerial-0.1.1.zip/Keyspan Serial.app/Contents/_CodeSignature/CodeResources",
      "kind": "text",
-     "chars": 2199
+     "chars": 2445
     },
     {
-     "file": "KeyspanSerial-0.1-source.zip/Keyspan-Serial-0.1/src/keyspan.c",
+     "file": "KeyspanSerial-0.1.1-source.zip/Keyspan-Serial-0.1.1/src/keyspan.c",
      "kind": "source",
      "chars": 20474
     },
     {
-     "file": "KeyspanSerial-0.1-source.zip/Keyspan-Serial-0.1/src/keyspan.h",
+     "file": "KeyspanSerial-0.1.1-source.zip/Keyspan-Serial-0.1.1/src/keyspan.h",
      "kind": "source",
      "chars": 1149
     }
@@ -354174,18 +354281,18 @@
    "images": 0,
    "archives": [
     {
-     "file": "KeyspanSerial-0.1-source.zip",
+     "file": "KeyspanSerial-0.1.1-source.zip",
      "unpacked": true
     },
     {
-     "file": "KeyspanSerial-0.1.zip",
+     "file": "KeyspanSerial-0.1.1.zip",
      "unpacked": true
     }
    ],
    "notPackages": [],
    "origin": "added",
    "addedOn": "2026-12-29",
-   "provenance": "Version 0.1, written by codepoet in December 2026, under the GNU GPL 2 or later. Newer versions and source code: github.com/codepoet80/Keyspan-Serial",
+   "provenance": "Version 0.1.1, written by codepoet in December 2026, under the GNU GPL 2 or later. Newer versions and source code: github.com/codepoet80/Keyspan-Serial",
    "title": "Keyspan Serial",
    "appSymbols": [],
    "kind": "document",

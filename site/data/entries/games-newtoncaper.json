@@ -1,0 +1,62 @@
+{
+ "id": "games-newtoncaper",
+ "docs": [
+  {
+   "file": "ReadMe-Credits.txt",
+   "kind": "text",
+   "text": "NewtonCaper 1.0.0\nA mystery game of questions, cards and deduction, in the family of Clue.\nFor the MessagePad 2000 and 2100 (Newton OS 2.1).\n\nBy Marisa Giancarla.\n\nORIGINAL SOURCE\nThis is a copy. The original, and any newer version, is at Newton City:\n  https://newtoncity.org/index.php/downloads/2208-our-apps/2220-newtoncaper\nSource code:\n  https://github.com/fstltna/NewtonCaper\n\nFILES\n  NewtonCaper_1.0.0.pkg\n  README.md    the author's own readme: how to play, and how to build it\n  LICENSE.txt  the license\n\nLICENSE\nFree software under the GNU General Public License, version 3. You may use,\nshare and change it under the terms in LICENSE.txt. The packages here are\nexactly as the author published them.\n\nCopied from the author's GitHub releases in December 2026 for the Newton App\nCatalog, https://www.newtonarchive.org/",
+   "chars": 827
+  },
+  {
+   "file": "README.md",
+   "kind": "text",
+   "text": "# NewtonCaper\n\nVersion 1.0.0. See [CHANGELOG.md](CHANGELOG.md) for what changed in each version.\n\nA mystery for the MessagePad 2000/2100 (Newton OS 2.1). The Storm Pearl has vanished aboard the airship *Halcyon*. Find out who took it, what it is hidden in and where that is stashed, before two to four rival detectives do.\n\nIt is a game of questions, cards and deduction in the family of the classic whodunit board games. The story, people, things, deck plan, pictures and sounds are its own.\n\n![Moving, asking and the end of a game, from the test simulator](screenshots.png)\n\n## Rules\n\nThere are 22 cards: 7 people, 7 things and 8 places. One of each kind is the answer. The others are dealt to the detectives.\n\n- Roll, then tap a marked square or place. A lift joins the bridge and the engines, and works with any roll.\n- On entering a place, ask about it together with a person and a thing of your choice.\n- The others answer in turn. The first who holds any of the three cards has to show one, and only the detective who asked sees which.\n- You cannot ask in the same place twice running.\n- On your turn you can charge: name all three. If you are wrong, you lose. A rival who is wrong only answers from then on.\n\n| People | Things | Places |\n|---|---|---|\n| Bram, the stoker | Cello | Bridge |\n| Odile, the singer | Teapot | Archive |\n| Fitch, the juggler | Hatbox | Aviary |\n| Ingrid, the botanist | Birdcage | Theater |\n| Tobias, the clockmaker | Globe | Engines |\n| Zuri, the mapmaker | Loaf | Mailroom |\n| Pascal, the baker | Umbrella | Sail loft |\n| | | Baths |\n\n## Playing\n\nYou are the star. **New** picks the level and the number of rivals. When a rival asks and you hold several of the cards, tap the one to show. Tap the deck to hurry the rivals.\n\n**Notes** opens the notebook. Tap a box for a cross (no), a dot (yes) or a question mark. Your own cards, the cards you are shown and everybody who had nothing to show are marked for you; the last can be switched off in Prefs. The same window is used to pick the cards for a question or a charge. **Log** lists all the questions.\n\nThe game in progress and the results are kept. The **i** button has Help, About and Prefs.\n\nThe rivals know only what a player in their seat would. Easy ones often don't listen, and may guess. Medium ones miss about half of what others say. Hard ones hear everything, count hands and remember every card that was shown.\n\nThere is no game for several people on one Newton.\n\n## Installing\n\nInstall `NewtonCaper.pkg` (about 109 KB) like any other package. It works with the screen upright or sideways.\n\n## Files\n\n`NewtonCaper.pkg` is the package. `NewtonCaper.ns` and `NewtonCaper.f` (Mac line ends, for NTK) are joined from `src/` by `python3 pkg/join.py`: change things in `src/`. `tools/` makes the pictures, the sounds and the icon. `tests/` has a simulated Newton.\n\n## Building with NTK 1.6.4\n\n1. **File > New Project**, then **Project > Settings**: Application Name `NewtonCaper`, Application Symbol `NewtonCaper:fstltna`, Platform `Newton 2.1`.\n2. Add `NewtonCaper.f` to the project.\n3. **File > New Layout**, draw one plain **clView**, save it as `NewtonCaper.lyt`, add it and mark it as the main layout. Keep `NewtonCaper.f` above it.\n4. Give the clView an **afterScript** slot:\n\n   ```\n   foreach slot, val in kNcBase do thisView.(slot) := val;\n   ```\n\n5. For the icon, copy `icon/NewtonCaper Icons` with its `.rsrc` and `.finf` entries into the BasiliskII shared folder and add it to the project.\n6. **Project > Build Package**.\n\n## Building without NTK\n\nBuild [tntk](https://github.com/ekoeppen/tntk) with `pkg/newt0-fixes.patch` applied, as in NewtonGo's README, then:\n\n    python3 pkg/build.py ../tntk/build/tntk ../tntk/examples/native\n\n## What's been tested\n\n`python3 tests/test_game.py` plays whole games with the pen in a simulated Newton. It checks the moves against a second copy of the deck, that whatever a rival concludes is true and never uses cards it hasn't seen, and that a game survives closing at every stage. With `-p` it tests the compiled package.\n\nA whole game has been played in Einstein, and it works there upright and sideways.\n\n**Not tested yet:** a real Newton, and building in NTK. Please look out for:\n\n- whether the names on the deck and in the notebook are centered and fit in the Newton's own font\n- whether the notebook fits the screen, upright and sideways, and its boxes are easy to hit\n- whether the rivals' turns go by at a good speed\n- turning the screen, and switching the Newton off, in the middle of a game\n\n## License\n\nGPL v3, see `LICENSE`. (C) 2026 Marisa Giancarla",
+   "chars": 4609
+  },
+  {
+   "file": "LICENSE.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 35128,
+   "textDownload": "unpacked/0ab3587a6a9d/LICENSE.txt",
+   "textSize": 35128,
+   "preview": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU General Public License is a free, copyleft license for\nsoftware and other kinds of works.\n\n  The licenses for most software and other practical works are designed\nto take away your freedom to share and change the works.  By contrast,\nthe GNU General Public License is intended to guara"
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "LICENSE.txt",
+   "size": 35149,
+   "role": "document",
+   "kind": "text",
+   "download": "added/games/NewtonCaper/LICENSE.txt",
+   "added": true
+  },
+  {
+   "file": "NewtonCaper_1.0.0.pkg",
+   "size": 108824,
+   "role": "package",
+   "download": "added/games/NewtonCaper/NewtonCaper_1.0.0.pkg",
+   "added": true
+  },
+  {
+   "file": "README.md",
+   "size": 4610,
+   "role": "document",
+   "kind": "text",
+   "download": "added/games/NewtonCaper/README.md",
+   "added": true
+  },
+  {
+   "file": "ReadMe-Credits.txt",
+   "size": 828,
+   "role": "document",
+   "kind": "text",
+   "download": "added/games/NewtonCaper/ReadMe-Credits.txt",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

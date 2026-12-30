@@ -5459,6 +5459,25 @@
    "3.0/MOREFOLD.PKG": "alt"
   }
  },
+ "games-newtoncaper": {
+  "title": "NewtonCaper",
+  "compat": {
+   "minOS": "2.1",
+   "os1": false,
+   "os20": false,
+   "mp100": false,
+   "mp120_20": false,
+   "emate": false
+  },
+  "firstPublished": 2026,
+  "screenshots": [
+   "screenshots/games-newtoncaper.png",
+   "screenshots/games-newtoncaper-author1.png",
+   "screenshots/games-newtoncaper-author2.png",
+   "screenshots/games-newtoncaper-author3.png"
+  ],
+  "note": "The author would like to hear how it runs on a real MessagePad 2000 or 2100. The first picture is from the Einstein emulator, the others from the author's test simulator."
+ },
  "games-newtonruse": {
   "title": "NewtonRuse",
   "compat": {
@@ -5493,7 +5512,7 @@
    "screenshots/games-newtonrx-author3.png",
    "screenshots/games-newtonrx-author4.png"
   ],
-  "note": "A test version: the author would like to hear how it runs on a real MessagePad 2000 or 2100, above all its speed. The pictures are her own, from her test simulator."
+  "note": "A test version. On a real MessagePad 2000, a tester found that 0.5.0 played well with the buttons; 0.5.1 makes the pen easier to control. The pictures are the author's own, from a test simulator."
  },
  "macos-keyspanserial": {
   "title": "Keyspan Serial",
