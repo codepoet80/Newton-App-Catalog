@@ -523,6 +523,550 @@
  },
  "entries": [
   {
+   "id": "drivers-ata-atasupport",
+   "path": "drivers/ata",
+   "category": [
+    "drivers",
+    "ata"
+   ],
+   "folder": "ATASupport",
+   "packages": [
+    {
+     "file": "ATASupport1.0RC6.1/ATA-Support-1.0RC6.1-Demo.pkg",
+     "sha1": "15eb400465044f9979c02067c1d40614a6426558",
+     "size": 128608,
+     "name": "ATA Installer:Kallisys",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "Copyright 2001-03 by Paul Guyot. All rights reserved worldwide.",
+     "created": "2003-10-28",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": ":Objects:NoDebug:ATAInstaller.sym@0x00013AC0",
+       "title": "ATA Installer",
+       "iconPro": true
+      }
+     ],
+     "download": "unna/drivers/ata/ATASupport1.0RC6.1/ATA-Support-1.0RC6.1-Demo.pkg",
+     "release": "1.0RC6.1",
+     "role": "installer"
+    },
+    {
+     "file": "ATASupport1.0RC6.1/ATA-Support-1.0RC6.1-Full.pkg",
+     "sha1": "c0a6ab928afcfe65827f1e79ef90fff653269028",
+     "size": 134404,
+     "name": "ATA Installer:Kallisys",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "Copyright 2001-03 by Paul Guyot. All rights reserved worldwide.",
+     "created": "2003-10-28",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": ":Objects:NoDebug:ATAInstaller.sym@0x00014184",
+       "title": "ATA Installer",
+       "iconPro": true
+      }
+     ],
+     "download": "unna/drivers/ata/ATASupport1.0RC6.1/ATA-Support-1.0RC6.1-Full.pkg",
+     "release": "1.0RC6.1",
+     "role": "installer"
+    },
+    {
+     "file": "ATASupport1.0RC5/ATA Support-1.0RC5-Demo.pkg",
+     "sha1": "e304789c471578d316707036748b87669ccbca74",
+     "size": 125480,
+     "name": "ATA Installer:Kallisys",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "Copyright 2001 by Paul Guyot. All rights reserved worldwide.",
+     "created": "2003-02-06",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": ":Objects:NoDebug:ATAInstaller.sym@0x000130B8",
+       "title": "ATA Installer",
+       "iconPro": true
+      }
+     ],
+     "download": "unna/drivers/ata/ATASupport1.0RC5/ATA Support-1.0RC5-Demo.pkg",
+     "release": "1.0RC5",
+     "role": "alt"
+    },
+    {
+     "file": "ATASupport1.0RC5/ATA Support-1.0RC5-Full.pkg",
+     "sha1": "552a63939c3b3c70816e90df668cc8b8d5bd6dca",
+     "size": 130444,
+     "name": "ATA Installer:Kallisys",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "Copyright 2001 by Paul Guyot. All rights reserved worldwide.",
+     "created": "2003-02-06",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": ":Objects:NoDebug:ATAInstaller.sym@0x00013650",
+       "title": "ATA Installer",
+       "iconPro": true
+      }
+     ],
+     "download": "unna/drivers/ata/ATASupport1.0RC5/ATA Support-1.0RC5-Full.pkg",
+     "release": "1.0RC5",
+     "role": "alt"
+    },
+    {
+     "file": "ATASupport1.0RC4/ATA Support-1.0RC4-Demo.pkg",
+     "sha1": "df78cd3c5abc3c344dff58b0da6e7fb607ba129e",
+     "size": 121344,
+     "name": "ATA Installer:Kallisys",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "Copyright 2001 by Paul Guyot. All rights reserved worldwide.",
+     "created": "2002-12-21",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": ":Objects:NoDebug:ATAInstaller.sym@0x00012150",
+       "title": "ATA Installer",
+       "iconPro": true
+      }
+     ],
+     "download": "unna/drivers/ata/ATASupport1.0RC4/ATA Support-1.0RC4-Demo.pkg",
+     "release": "1.0RC4",
+     "role": "alt"
+    },
+    {
+     "file": "ATASupport1.0RC4/ATA Support-1.0RC4-Full.pkg",
+     "sha1": "4a84c9a96e0c6ffb1c9ae31bd9f2f7cde555bc2b",
+     "size": 126340,
+     "name": "ATA Installer:Kallisys",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "Copyright 2001 by Paul Guyot. All rights reserved worldwide.",
+     "created": "2002-12-21",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": ":Objects:NoDebug:ATAInstaller.sym@0x00012710",
+       "title": "ATA Installer",
+       "iconPro": true
+      }
+     ],
+     "download": "unna/drivers/ata/ATASupport1.0RC4/ATA Support-1.0RC4-Full.pkg",
+     "release": "1.0RC4",
+     "role": "alt"
+    },
+    {
+     "file": "ATASupport1.0RC2/ATA Support-1.0RC2-Demo.pkg",
+     "sha1": "78319bb7604aef371ea9e1249288d2a64907f689",
+     "size": 113824,
+     "name": "ATA Installer:Kallisys",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "Copyright 2001 by Paul Guyot. All rights reserved worldwide.",
+     "created": "2002-10-15",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": ":Objects:NoDebug:ATAInstaller.sym@0x00010524",
+       "title": "ATA Installer",
+       "iconPro": true
+      }
+     ],
+     "download": "unna/drivers/ata/ATASupport1.0RC2/ATA Support-1.0RC2-Demo.pkg",
+     "release": "1.0RC2",
+     "role": "alt"
+    },
+    {
+     "file": "ATASupport1.0RC2/ATA Support-1.0RC2-Full.pkg",
+     "sha1": "3434d0a158e828c194366faee02941018cc0e41a",
+     "size": 117672,
+     "name": "ATA Installer:Kallisys",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "Copyright 2001 by Paul Guyot. All rights reserved worldwide.",
+     "created": "2002-10-12",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": ":Objects:NoDebug:ATAInstaller.sym@0x00010984",
+       "title": "ATA Installer",
+       "iconPro": true
+      }
+     ],
+     "download": "unna/drivers/ata/ATASupport1.0RC2/ATA Support-1.0RC2-Full.pkg",
+     "release": "1.0RC2",
+     "role": "alt"
+    },
+    {
+     "file": "ATASupport1.0b9/ATA Support-1.0b9.pkg",
+     "sha1": "a7930075a2a84b9148b44979bff0c22f3bd9e091",
+     "size": 97296,
+     "name": "ATA Installer:Kallisys",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "Copyright 2001 by Paul Guyot. All rights reserved worldwide.",
+     "created": "2001-10-23",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": ":Objects:NoDebug:ATAInstaller.sym@0x0000D620",
+       "title": "ATA Installer",
+       "iconPro": true
+      }
+     ],
+     "download": "unna/drivers/ata/ATASupport1.0b9/ATA Support-1.0b9.pkg",
+     "release": "1.0b9",
+     "role": "alt"
+    },
+    {
+     "file": "ATASupport1.0b8/ATA Support-1.0b8-log.pkg",
+     "sha1": "0becfd84dd3d21a2140202d456803e25d909b332",
+     "size": 110388,
+     "name": "ATA Installer:Kallisys",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "Copyright 2001 by Paul Guyot. All rights reserved worldwide.",
+     "created": "2001-10-08",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": ":Objects:NoDebug:ATAInstaller.sym@0x00010938",
+       "title": "ATA Installer",
+       "iconPro": true
+      }
+     ],
+     "download": "unna/drivers/ata/ATASupport1.0b8/ATA Support-1.0b8-log.pkg",
+     "release": "1.0b8",
+     "role": "alt"
+    },
+    {
+     "file": "ATASupport1.0b8/ATA Support-1.0b8.pkg",
+     "sha1": "d1f9146032185de46830b1c09cfb54331796a023",
+     "size": 95628,
+     "name": "ATA Installer:Kallisys",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "Copyright 2001 by Paul Guyot. All rights reserved worldwide.",
+     "created": "2001-10-08",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": ":Objects:NoDebug:ATAInstaller.sym@0x0000CF9C",
+       "title": "ATA Installer",
+       "iconPro": true
+      }
+     ],
+     "download": "unna/drivers/ata/ATASupport1.0b8/ATA Support-1.0b8.pkg",
+     "release": "1.0b8",
+     "role": "alt"
+    },
+    {
+     "file": "ATASupport1.0b1/ATA Support.pkg",
+     "sha1": "069bca2d6e2b56af280f1be0b5dc809bcc1d781b",
+     "size": 110136,
+     "name": "ATA Support:Kallisys",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a9 2000-2001 by Paul Guyot. All rights reserved worldwide.",
+     "created": "2001-07-03",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": ":ObjectsNoDebug:ATAInterface.sym@0x00001E10",
+       "title": "ATA Support Demo",
+       "iconPro": true
+      },
+      {
+       "type": "cdhl",
+       "kind": "protocol",
+       "info": "TATACardHandler"
+      }
+     ],
+     "download": "unna/drivers/ata/ATASupport1.0b1/ATA Support.pkg",
+     "release": "1.0b1",
+     "role": "alt"
+    },
+    {
+     "file": "ATASupport0.1a1/ATA Support.pkg",
+     "sha1": "61f6a81225cc2973b2a7e23f82677514a150c8d8",
+     "size": 64140,
+     "name": "ATA Support:Kallisys",
+     "signature": "package1",
+     "version": 1,
+     "copyright": "\u00a9 2000-2001 by Paul Guyot. All rights reserved worldwide.",
+     "created": "2001-01-24",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": ":Objects:ATAInterface.sym@0x0000103C",
+       "title": "ATA Support Demo",
+       "iconPro": true
+      },
+      {
+       "type": "cdhl",
+       "kind": "protocol",
+       "info": "TATACardHandler"
+      },
+      {
+       "type": "\u0000\u0000\u0000\u0000",
+       "kind": "protocol",
+       "info": "Newton Toolkit 1.6.4; platform file Newton 2.1 v5",
+       "platform": "Newton 2.1"
+      }
+     ],
+     "download": "unna/drivers/ata/ATASupport0.1a1/ATA Support.pkg",
+     "release": "0.1a1",
+     "role": "alt"
+    }
+   ],
+   "docs": [
+    {
+     "file": "ATASupport1.0b9/Documentation/introduction.html",
+     "kind": "html",
+     "chars": 4565
+    },
+    {
+     "file": "ATASupport1.0RC6.1/Documentation.txt",
+     "kind": "text",
+     "chars": 261
+    },
+    {
+     "file": "ATASupport1.0RC6.1/Known bugs.txt",
+     "kind": "text",
+     "chars": 412
+    },
+    {
+     "file": "ATASupport1.0RC5/Documentation.txt",
+     "kind": "text",
+     "chars": 261
+    },
+    {
+     "file": "ATASupport1.0RC5/Known bugs.txt",
+     "kind": "text",
+     "chars": 619
+    },
+    {
+     "file": "ATASupport1.0RC5/Warning.txt",
+     "kind": "text",
+     "chars": 392
+    },
+    {
+     "file": "ATASupport1.0RC4/Documentation.txt",
+     "kind": "text",
+     "chars": 261
+    },
+    {
+     "file": "ATASupport1.0RC4/Known bugs.txt",
+     "kind": "text",
+     "chars": 507
+    },
+    {
+     "file": "ATASupport1.0RC4/Warning.txt",
+     "kind": "text",
+     "chars": 379
+    },
+    {
+     "file": "ATASupport1.0RC2/Documentation.txt",
+     "kind": "text",
+     "chars": 261
+    },
+    {
+     "file": "ATASupport1.0RC2/Known bugs.txt",
+     "kind": "text",
+     "chars": 482
+    },
+    {
+     "file": "ATASupport1.0RC2/Warning.txt",
+     "kind": "text",
+     "chars": 286
+    },
+    {
+     "file": "ATASupport1.0b9/Known bugs.txt",
+     "kind": "text",
+     "chars": 4936
+    },
+    {
+     "file": "ATASupport1.0b9/Warning.txt",
+     "kind": "text",
+     "chars": 801
+    },
+    {
+     "file": "ATASupport1.0b9/Documentation/advanced.html",
+     "kind": "html",
+     "chars": 354
+    },
+    {
+     "file": "ATASupport1.0b9/Documentation/contact.html",
+     "kind": "html",
+     "chars": 327
+    },
+    {
+     "file": "ATASupport1.0b9/Documentation/demo.html",
+     "kind": "html",
+     "chars": 332
+    },
+    {
+     "file": "ATASupport1.0b9/Documentation/developers.html",
+     "kind": "html",
+     "chars": 347
+    },
+    {
+     "file": "ATASupport1.0b9/Documentation/first-contact.html",
+     "kind": "html",
+     "chars": 352
+    },
+    {
+     "file": "ATASupport1.0b9/Documentation/index.html",
+     "kind": "html",
+     "chars": 1151
+    },
+    {
+     "file": "ATASupport1.0b9/Documentation/installation.html",
+     "kind": "html",
+     "chars": 5268
+    },
+    {
+     "file": "ATASupport1.0b9/Documentation/partitionning.html",
+     "kind": "html",
+     "chars": 333
+    },
+    {
+     "file": "ATASupport1.0b9/Documentation/stores.html",
+     "kind": "html",
+     "chars": 339
+    },
+    {
+     "file": "ATASupport1.0b9/Documentation/supported-devices.html",
+     "kind": "html",
+     "chars": 537
+    },
+    {
+     "file": "ATASupport1.0b9/Documentation/troubleshooting.html",
+     "kind": "html",
+     "chars": 335
+    },
+    {
+     "file": "ATASupport1.0b9/Documentation/welcome.html",
+     "kind": "html",
+     "chars": 2277
+    },
+    {
+     "file": "ATASupport1.0b8/Changes.txt",
+     "kind": "text",
+     "chars": 8808
+    },
+    {
+     "file": "ATASupport1.0b8/Known bugs.txt",
+     "kind": "text",
+     "chars": 4050
+    },
+    {
+     "file": "ATASupport1.0b8/Warning.txt",
+     "kind": "text",
+     "chars": 625
+    },
+    {
+     "file": "ATASupport1.0b1/Changes.txt",
+     "kind": "text",
+     "chars": 2533
+    },
+    {
+     "file": "ATASupport1.0b1/knownbugs.txt",
+     "kind": "text",
+     "chars": 644
+    },
+    {
+     "file": "ATASupport1.0b1/Warning.txt",
+     "kind": "text",
+     "chars": 741
+    },
+    {
+     "file": "ATASupport0.1a1/Warning.txt",
+     "kind": "text",
+     "chars": 660
+    }
+   ],
+   "images": 9,
+   "archives": [],
+   "notPackages": [],
+   "formerIds": [
+    "drivers-ata-atasupport1-0rc6-1",
+    "drivers-ata-atasupport1-0rc5",
+    "drivers-ata-atasupport1-0rc4",
+    "drivers-ata-atasupport1-0rc2",
+    "drivers-ata-atasupport1-0b9",
+    "drivers-ata-atasupport1-0b8",
+    "drivers-ata-atasupport1-0b1",
+    "drivers-ata-atasupport0-1a1"
+   ],
+   "title": "ATA Support",
+   "appSymbols": [],
+   "kind": "driver",
+   "compat": {
+    "minOS": "2.0",
+    "os1": false,
+    "os20": true,
+    "os21": true,
+    "mp100": false,
+    "mp120_20": true,
+    "mp2000": true,
+    "emate": true,
+    "viewSize": null,
+    "basis": "inferred"
+   },
+   "signatures": [],
+   "summary": "Use ATA Cards with your Newton TOC | Welcome | Introduction | Installation | Supported Devices | First Contact | Partitionning | Stores | Advanced | Troubleshooting | Demo | Developers | Contact | Change History What is ATA Support? ATA Support is a software which provides support for ATA cards on NewtonOS. It lets you use such cards to store data as on linear cards (i.e. the cards that normally\u2026",
+   "icon": "icons/drivers-ata-atasupport.png",
+   "genericIcon": false,
+   "curated": [
+    "kind",
+    "title"
+   ],
+   "description": "A driver that lets the Newton store data on ATA storage cards, such as CompactFlash, which it can split into partitions. The newest version here is 1.0RC6.1, as a demo limited to 4 MB and a full version that needs a registration code; earlier alphas, betas and release candidates are included.",
+   "descriptionSource": "hand"
+  },
+  {
    "id": "apple-connection-utils-formac",
    "path": "apple/connection_utils/ForMac",
    "category": [
@@ -162140,786 +162684,6 @@
    "icon": "icons/development-tools-viewframe1-3b.png",
    "genericIcon": false,
    "description": "A beta of a NewtonScript development environment that runs on the Newton itself, with an editor, evaluator, stepper and a programmer's keyboard.",
-   "descriptionSource": "about"
-  },
-  {
-   "id": "drivers-ata-atasupport0-1a1",
-   "path": "drivers/ata/ATASupport0.1a1",
-   "category": [
-    "drivers",
-    "ata"
-   ],
-   "folder": "ATASupport0.1a1",
-   "packages": [
-    {
-     "file": "ATA Support.pkg",
-     "sha1": "61f6a81225cc2973b2a7e23f82677514a150c8d8",
-     "size": 64140,
-     "name": "ATA Support:Kallisys",
-     "signature": "package1",
-     "version": 1,
-     "copyright": "\u00a9 2000-2001 by Paul Guyot. All rights reserved worldwide.",
-     "created": "2001-01-24",
-     "autoRemove": false,
-     "copyProtected": false,
-     "parts": [
-      {
-       "type": "auto",
-       "kind": "frames",
-       "info": ":Objects:ATAInterface.sym@0x0000103C",
-       "title": "ATA Support Demo",
-       "iconPro": true
-      },
-      {
-       "type": "cdhl",
-       "kind": "protocol",
-       "info": "TATACardHandler"
-      },
-      {
-       "type": "\u0000\u0000\u0000\u0000",
-       "kind": "protocol",
-       "info": "Newton Toolkit 1.6.4; platform file Newton 2.1 v5",
-       "platform": "Newton 2.1"
-      }
-     ],
-     "download": "unna/drivers/ata/ATASupport0.1a1/ATA Support.pkg",
-     "role": "main"
-    }
-   ],
-   "docs": [
-    {
-     "file": "Warning.txt",
-     "kind": "text",
-     "chars": 660
-    }
-   ],
-   "images": 0,
-   "archives": [],
-   "notPackages": [],
-   "title": "ATA Support Demo",
-   "appSymbols": [],
-   "kind": "driver",
-   "compat": {
-    "minOS": "2.1",
-    "os1": false,
-    "os20": false,
-    "os21": true,
-    "mp100": false,
-    "mp120_20": false,
-    "mp2000": true,
-    "emate": true,
-    "viewSize": null,
-    "basis": "inferred"
-   },
-   "signatures": [],
-   "summary": "# Header # File: Warning# Project: ATA Support# Written by: Paul Guyot (pguyot@kallisys.net)## Created on: 01/24/2001# Internal version: 1## Copyright: \u00a9 2001 by Paul Guyot.# All rights reserved worldwide.# # Change History # 01/24/2001 v1 [PG] Creation of the file# ATA Support 0.1a1 is not for the faint of heart. It's very likely that you could lose your data using it.It is an alpha release.\u2026",
-   "icon": "icons/drivers-ata-atasupport0-1a1.png",
-   "genericIcon": false,
-   "description": "An early alpha driver adding ATA storage card support to the Newton; the included warning says it may cause data loss.",
-   "descriptionSource": "about"
-  },
-  {
-   "id": "drivers-ata-atasupport1-0rc2",
-   "path": "drivers/ata/ATASupport1.0RC2",
-   "category": [
-    "drivers",
-    "ata"
-   ],
-   "folder": "ATASupport1.0RC2",
-   "packages": [
-    {
-     "file": "ATA Support-1.0RC2-Demo.pkg",
-     "sha1": "78319bb7604aef371ea9e1249288d2a64907f689",
-     "size": 113824,
-     "name": "ATA Installer:Kallisys",
-     "signature": "package1",
-     "version": 1,
-     "copyright": "Copyright 2001 by Paul Guyot. All rights reserved worldwide.",
-     "created": "2002-10-15",
-     "autoRemove": false,
-     "copyProtected": false,
-     "parts": [
-      {
-       "type": "auto",
-       "kind": "frames",
-       "info": ":Objects:NoDebug:ATAInstaller.sym@0x00010524",
-       "title": "ATA Installer",
-       "iconPro": true
-      }
-     ],
-     "download": "unna/drivers/ata/ATASupport1.0RC2/ATA Support-1.0RC2-Demo.pkg",
-     "role": "installer"
-    },
-    {
-     "file": "ATA Support-1.0RC2-Full.pkg",
-     "sha1": "3434d0a158e828c194366faee02941018cc0e41a",
-     "size": 117672,
-     "name": "ATA Installer:Kallisys",
-     "signature": "package1",
-     "version": 1,
-     "copyright": "Copyright 2001 by Paul Guyot. All rights reserved worldwide.",
-     "created": "2002-10-12",
-     "autoRemove": false,
-     "copyProtected": false,
-     "parts": [
-      {
-       "type": "auto",
-       "kind": "frames",
-       "info": ":Objects:NoDebug:ATAInstaller.sym@0x00010984",
-       "title": "ATA Installer",
-       "iconPro": true
-      }
-     ],
-     "download": "unna/drivers/ata/ATASupport1.0RC2/ATA Support-1.0RC2-Full.pkg",
-     "role": "installer"
-    }
-   ],
-   "docs": [
-    {
-     "file": "Known bugs.txt",
-     "kind": "text",
-     "chars": 482
-    },
-    {
-     "file": "Warning.txt",
-     "kind": "text",
-     "chars": 286
-    },
-    {
-     "file": "Documentation.txt",
-     "kind": "text",
-     "shared": true,
-     "chars": 261
-    }
-   ],
-   "images": 0,
-   "archives": [],
-   "notPackages": [],
-   "title": "ATASupport 1.0RC",
-   "appSymbols": [],
-   "kind": "extension",
-   "compat": {
-    "minOS": "2.0",
-    "os1": false,
-    "os20": true,
-    "os21": true,
-    "mp100": false,
-    "mp120_20": true,
-    "mp2000": true,
-    "emate": true,
-    "viewSize": null,
-    "basis": "inferred"
-   },
-   "signatures": [],
-   "summary": "Please see http://www.kallisys.com/newton/ata/ for the latest list of known bugs.As I write this, there are five known bugs:* The driver doesn't work with some cards * No Partition is printed twice in some circumstances * The software requires too much RAM.* Under some circumstances, the store gets corrupted (please report that if you experience it as well)* The eMate restarts when it's closed\u2026",
-   "icon": "icons/drivers-ata-atasupport1-0rc2.png",
-   "genericIcon": false,
-   "description": "A release candidate of a driver extension that lets the Newton use ATA storage cards, with demo and full versions.",
-   "descriptionSource": "files"
-  },
-  {
-   "id": "drivers-ata-atasupport1-0rc4",
-   "path": "drivers/ata/ATASupport1.0RC4",
-   "category": [
-    "drivers",
-    "ata"
-   ],
-   "folder": "ATASupport1.0RC4",
-   "packages": [
-    {
-     "file": "ATA Support-1.0RC4-Demo.pkg",
-     "sha1": "df78cd3c5abc3c344dff58b0da6e7fb607ba129e",
-     "size": 121344,
-     "name": "ATA Installer:Kallisys",
-     "signature": "package1",
-     "version": 1,
-     "copyright": "Copyright 2001 by Paul Guyot. All rights reserved worldwide.",
-     "created": "2002-12-21",
-     "autoRemove": false,
-     "copyProtected": false,
-     "parts": [
-      {
-       "type": "auto",
-       "kind": "frames",
-       "info": ":Objects:NoDebug:ATAInstaller.sym@0x00012150",
-       "title": "ATA Installer",
-       "iconPro": true
-      }
-     ],
-     "download": "unna/drivers/ata/ATASupport1.0RC4/ATA Support-1.0RC4-Demo.pkg",
-     "role": "installer"
-    },
-    {
-     "file": "ATA Support-1.0RC4-Full.pkg",
-     "sha1": "4a84c9a96e0c6ffb1c9ae31bd9f2f7cde555bc2b",
-     "size": 126340,
-     "name": "ATA Installer:Kallisys",
-     "signature": "package1",
-     "version": 1,
-     "copyright": "Copyright 2001 by Paul Guyot. All rights reserved worldwide.",
-     "created": "2002-12-21",
-     "autoRemove": false,
-     "copyProtected": false,
-     "parts": [
-      {
-       "type": "auto",
-       "kind": "frames",
-       "info": ":Objects:NoDebug:ATAInstaller.sym@0x00012710",
-       "title": "ATA Installer",
-       "iconPro": true
-      }
-     ],
-     "download": "unna/drivers/ata/ATASupport1.0RC4/ATA Support-1.0RC4-Full.pkg",
-     "role": "installer"
-    }
-   ],
-   "docs": [
-    {
-     "file": "Known bugs.txt",
-     "kind": "text",
-     "chars": 507
-    },
-    {
-     "file": "Warning.txt",
-     "kind": "text",
-     "chars": 379
-    },
-    {
-     "file": "Documentation.txt",
-     "kind": "text",
-     "shared": true,
-     "chars": 261
-    }
-   ],
-   "images": 0,
-   "archives": [],
-   "notPackages": [],
-   "title": "ATASupport 1.0RC",
-   "appSymbols": [],
-   "kind": "extension",
-   "compat": {
-    "minOS": "2.0",
-    "os1": false,
-    "os20": true,
-    "os21": true,
-    "mp100": false,
-    "mp120_20": true,
-    "mp2000": true,
-    "emate": true,
-    "viewSize": null,
-    "basis": "inferred"
-   },
-   "signatures": [],
-   "summary": "Please see http://www.kallisys.com/newton/ata/ for the latest list of known bugs.As I write this, there are five known bugs:* The eMate sometimes restarts when it's closed with an ATA card in.* Some cards that worked with beta 14 no longer work since RC1.* Some cards don't work (timeouts, -10059 errors, etc.)* MP3 installation with iTunes plug-in doesn't work (error #-17)* The interface with the\u2026",
-   "icon": "icons/drivers-ata-atasupport1-0rc4.png",
-   "genericIcon": false,
-   "description": "A release candidate of a driver extension that lets the Newton use ATA storage cards, with demo and full versions.",
-   "descriptionSource": "files"
-  },
-  {
-   "id": "drivers-ata-atasupport1-0rc5",
-   "path": "drivers/ata/ATASupport1.0RC5",
-   "category": [
-    "drivers",
-    "ata"
-   ],
-   "folder": "ATASupport1.0RC5",
-   "packages": [
-    {
-     "file": "ATA Support-1.0RC5-Demo.pkg",
-     "sha1": "e304789c471578d316707036748b87669ccbca74",
-     "size": 125480,
-     "name": "ATA Installer:Kallisys",
-     "signature": "package1",
-     "version": 1,
-     "copyright": "Copyright 2001 by Paul Guyot. All rights reserved worldwide.",
-     "created": "2003-02-06",
-     "autoRemove": false,
-     "copyProtected": false,
-     "parts": [
-      {
-       "type": "auto",
-       "kind": "frames",
-       "info": ":Objects:NoDebug:ATAInstaller.sym@0x000130B8",
-       "title": "ATA Installer",
-       "iconPro": true
-      }
-     ],
-     "download": "unna/drivers/ata/ATASupport1.0RC5/ATA Support-1.0RC5-Demo.pkg",
-     "role": "installer"
-    },
-    {
-     "file": "ATA Support-1.0RC5-Full.pkg",
-     "sha1": "552a63939c3b3c70816e90df668cc8b8d5bd6dca",
-     "size": 130444,
-     "name": "ATA Installer:Kallisys",
-     "signature": "package1",
-     "version": 1,
-     "copyright": "Copyright 2001 by Paul Guyot. All rights reserved worldwide.",
-     "created": "2003-02-06",
-     "autoRemove": false,
-     "copyProtected": false,
-     "parts": [
-      {
-       "type": "auto",
-       "kind": "frames",
-       "info": ":Objects:NoDebug:ATAInstaller.sym@0x00013650",
-       "title": "ATA Installer",
-       "iconPro": true
-      }
-     ],
-     "download": "unna/drivers/ata/ATASupport1.0RC5/ATA Support-1.0RC5-Full.pkg",
-     "role": "installer"
-    }
-   ],
-   "docs": [
-    {
-     "file": "Known bugs.txt",
-     "kind": "text",
-     "chars": 619
-    },
-    {
-     "file": "Warning.txt",
-     "kind": "text",
-     "chars": 392
-    },
-    {
-     "file": "Documentation.txt",
-     "kind": "text",
-     "shared": true,
-     "chars": 261
-    }
-   ],
-   "images": 0,
-   "archives": [],
-   "notPackages": [],
-   "title": "ATASupport 1.0RC",
-   "appSymbols": [],
-   "kind": "extension",
-   "compat": {
-    "minOS": "2.0",
-    "os1": false,
-    "os20": true,
-    "os21": true,
-    "mp100": false,
-    "mp120_20": true,
-    "mp2000": true,
-    "emate": true,
-    "viewSize": null,
-    "basis": "inferred"
-   },
-   "signatures": [],
-   "summary": "Please see http://www.kallisys.com/newton/ata/ for the latest list of known bugs.As I write this, there are three known bugs:* The eMate sometimes restarts when it's closed with an ATA card in.* Some cards that worked with beta 14 no longer work since RC1.* Some cards don't work (timeouts, -10059 errors, etc.)Additionally, there is probably a bug in the debugging code that prevents me from\u2026",
-   "icon": "icons/drivers-ata-atasupport1-0rc5.png",
-   "genericIcon": false,
-   "description": "A release candidate of a driver extension that lets the Newton use ATA storage cards, with demo and full versions.",
-   "descriptionSource": "files"
-  },
-  {
-   "id": "drivers-ata-atasupport1-0rc6-1",
-   "path": "drivers/ata/ATASupport1.0RC6.1",
-   "category": [
-    "drivers",
-    "ata"
-   ],
-   "folder": "ATASupport1.0RC6.1",
-   "packages": [
-    {
-     "file": "ATA-Support-1.0RC6.1-Demo.pkg",
-     "sha1": "15eb400465044f9979c02067c1d40614a6426558",
-     "size": 128608,
-     "name": "ATA Installer:Kallisys",
-     "signature": "package1",
-     "version": 1,
-     "copyright": "Copyright 2001-03 by Paul Guyot. All rights reserved worldwide.",
-     "created": "2003-10-28",
-     "autoRemove": false,
-     "copyProtected": false,
-     "parts": [
-      {
-       "type": "auto",
-       "kind": "frames",
-       "info": ":Objects:NoDebug:ATAInstaller.sym@0x00013AC0",
-       "title": "ATA Installer",
-       "iconPro": true
-      }
-     ],
-     "download": "unna/drivers/ata/ATASupport1.0RC6.1/ATA-Support-1.0RC6.1-Demo.pkg",
-     "role": "installer"
-    },
-    {
-     "file": "ATA-Support-1.0RC6.1-Full.pkg",
-     "sha1": "c0a6ab928afcfe65827f1e79ef90fff653269028",
-     "size": 134404,
-     "name": "ATA Installer:Kallisys",
-     "signature": "package1",
-     "version": 1,
-     "copyright": "Copyright 2001-03 by Paul Guyot. All rights reserved worldwide.",
-     "created": "2003-10-28",
-     "autoRemove": false,
-     "copyProtected": false,
-     "parts": [
-      {
-       "type": "auto",
-       "kind": "frames",
-       "info": ":Objects:NoDebug:ATAInstaller.sym@0x00014184",
-       "title": "ATA Installer",
-       "iconPro": true
-      }
-     ],
-     "download": "unna/drivers/ata/ATASupport1.0RC6.1/ATA-Support-1.0RC6.1-Full.pkg",
-     "role": "installer"
-    }
-   ],
-   "docs": [
-    {
-     "file": "Known bugs.txt",
-     "kind": "text",
-     "chars": 412
-    },
-    {
-     "file": "Documentation.txt",
-     "kind": "text",
-     "shared": true,
-     "chars": 261
-    }
-   ],
-   "images": 0,
-   "archives": [],
-   "notPackages": [],
-   "title": "ATASupport 1.0RC",
-   "appSymbols": [],
-   "kind": "extension",
-   "compat": {
-    "minOS": "2.0",
-    "os1": false,
-    "os20": true,
-    "os21": true,
-    "mp100": false,
-    "mp120_20": true,
-    "mp2000": true,
-    "emate": true,
-    "viewSize": null,
-    "basis": "inferred"
-   },
-   "signatures": [],
-   "summary": "Please see http://www.kallisys.com/newton/ata/ for the latest list of known bugs.As I write this, there are two known bugs:* The eMate sometimes restarts when it's closed with an ATA card in.* There might be an incompatibility with Newtscape and Inkspot, a -10061 error when the default store is an ATA store (to confirm).Please report to <pguyot@kallisys.net> any other bug that you might\u2026",
-   "icon": "icons/drivers-ata-atasupport1-0rc6-1.png",
-   "genericIcon": false,
-   "description": "A release candidate of a driver extension that lets the Newton use ATA storage cards, with demo and full versions.",
-   "descriptionSource": "files"
-  },
-  {
-   "id": "drivers-ata-atasupport1-0b1",
-   "path": "drivers/ata/ATASupport1.0b1",
-   "category": [
-    "drivers",
-    "ata"
-   ],
-   "folder": "ATASupport1.0b1",
-   "packages": [
-    {
-     "file": "ATA Support.pkg",
-     "sha1": "069bca2d6e2b56af280f1be0b5dc809bcc1d781b",
-     "size": 110136,
-     "name": "ATA Support:Kallisys",
-     "signature": "package1",
-     "version": 1,
-     "copyright": "\u00a9 2000-2001 by Paul Guyot. All rights reserved worldwide.",
-     "created": "2001-07-03",
-     "autoRemove": false,
-     "copyProtected": false,
-     "parts": [
-      {
-       "type": "auto",
-       "kind": "frames",
-       "info": ":ObjectsNoDebug:ATAInterface.sym@0x00001E10",
-       "title": "ATA Support Demo",
-       "iconPro": true
-      },
-      {
-       "type": "cdhl",
-       "kind": "protocol",
-       "info": "TATACardHandler"
-      }
-     ],
-     "download": "unna/drivers/ata/ATASupport1.0b1/ATA Support.pkg",
-     "role": "main"
-    }
-   ],
-   "docs": [
-    {
-     "file": "Changes.txt",
-     "kind": "text",
-     "chars": 2533
-    },
-    {
-     "file": "knownbugs.txt",
-     "kind": "text",
-     "chars": 644
-    },
-    {
-     "file": "Warning.txt",
-     "kind": "text",
-     "chars": 741
-    }
-   ],
-   "images": 0,
-   "archives": [],
-   "notPackages": [],
-   "title": "ATA Support Demo",
-   "appSymbols": [],
-   "kind": "driver",
-   "compat": {
-    "minOS": "2.0",
-    "os1": false,
-    "os20": true,
-    "os21": true,
-    "mp100": false,
-    "mp120_20": true,
-    "mp2000": true,
-    "emate": true,
-    "viewSize": null,
-    "basis": "inferred"
-   },
-   "signatures": [],
-   "summary": "# Header # File: Changes# Project: ATA Support# Written by: Paul Guyot (pguyot@kallisys.net)## Created on: 02/27/2001# Internal version: 1## Copyright: \u00a9 2001 by Paul Guyot.# All rights reserved worldwide.# # Change History # 02/27/2001 v1 [PG] Creation of the file# ATA Support 1.0b1* The software can now unmount stores (and the whole mounted store registrar has been redesigned)* The graphical\u2026",
-   "icon": "icons/drivers-ata-atasupport1-0b1.png",
-   "genericIcon": false,
-   "description": "A beta driver that lets the Newton use ATA storage cards, with a graphical interface for mounting and unmounting stores.",
-   "descriptionSource": "about"
-  },
-  {
-   "id": "drivers-ata-atasupport1-0b8",
-   "path": "drivers/ata/ATASupport1.0b8",
-   "category": [
-    "drivers",
-    "ata"
-   ],
-   "folder": "ATASupport1.0b8",
-   "packages": [
-    {
-     "file": "ATA Support-1.0b8-log.pkg",
-     "sha1": "0becfd84dd3d21a2140202d456803e25d909b332",
-     "size": 110388,
-     "name": "ATA Installer:Kallisys",
-     "signature": "package1",
-     "version": 1,
-     "copyright": "Copyright 2001 by Paul Guyot. All rights reserved worldwide.",
-     "created": "2001-10-08",
-     "autoRemove": false,
-     "copyProtected": false,
-     "parts": [
-      {
-       "type": "auto",
-       "kind": "frames",
-       "info": ":Objects:NoDebug:ATAInstaller.sym@0x00010938",
-       "title": "ATA Installer",
-       "iconPro": true
-      }
-     ],
-     "download": "unna/drivers/ata/ATASupport1.0b8/ATA Support-1.0b8-log.pkg",
-     "role": "installer"
-    },
-    {
-     "file": "ATA Support-1.0b8.pkg",
-     "sha1": "d1f9146032185de46830b1c09cfb54331796a023",
-     "size": 95628,
-     "name": "ATA Installer:Kallisys",
-     "signature": "package1",
-     "version": 1,
-     "copyright": "Copyright 2001 by Paul Guyot. All rights reserved worldwide.",
-     "created": "2001-10-08",
-     "autoRemove": false,
-     "copyProtected": false,
-     "parts": [
-      {
-       "type": "auto",
-       "kind": "frames",
-       "info": ":Objects:NoDebug:ATAInstaller.sym@0x0000CF9C",
-       "title": "ATA Installer",
-       "iconPro": true
-      }
-     ],
-     "download": "unna/drivers/ata/ATASupport1.0b8/ATA Support-1.0b8.pkg",
-     "role": "installer"
-    }
-   ],
-   "docs": [
-    {
-     "file": "Changes.txt",
-     "kind": "text",
-     "chars": 8808
-    },
-    {
-     "file": "Known bugs.txt",
-     "kind": "text",
-     "chars": 4050
-    },
-    {
-     "file": "Warning.txt",
-     "kind": "text",
-     "chars": 625
-    }
-   ],
-   "images": 0,
-   "archives": [],
-   "notPackages": [],
-   "title": "ATASupport",
-   "appSymbols": [],
-   "kind": "extension",
-   "compat": {
-    "minOS": "2.0",
-    "os1": false,
-    "os20": true,
-    "os21": true,
-    "mp100": false,
-    "mp120_20": true,
-    "mp2000": true,
-    "emate": true,
-    "viewSize": null,
-    "basis": "inferred"
-   },
-   "signatures": [],
-   "summary": "# Header # File: Changes# Project: ATA Support# Written by: Paul Guyot (pguyot@kallisys.net)## Created on: 02/27/2001# Internal version: 1## Copyright: \u00a9 2001 by Paul Guyot.# All rights reserved worldwide.# # Change History # 02/27/2001 v1 [PG] Creation of the file# ATA Support 1.0b8* There was a bug in the driver which I fixed. It does solve some weird time outs (which may explain the\u2026",
-   "icon": "icons/drivers-ata-atasupport1-0b8.png",
-   "genericIcon": false,
-   "description": "A beta extension that lets the Newton use ATA storage cards; this version fixes driver timeouts and includes a debug-log variant.",
-   "descriptionSource": "about"
-  },
-  {
-   "id": "drivers-ata-atasupport1-0b9",
-   "path": "drivers/ata/ATASupport1.0b9",
-   "category": [
-    "drivers",
-    "ata"
-   ],
-   "folder": "ATASupport1.0b9",
-   "packages": [
-    {
-     "file": "ATA Support-1.0b9.pkg",
-     "sha1": "a7930075a2a84b9148b44979bff0c22f3bd9e091",
-     "size": 97296,
-     "name": "ATA Installer:Kallisys",
-     "signature": "package1",
-     "version": 1,
-     "copyright": "Copyright 2001 by Paul Guyot. All rights reserved worldwide.",
-     "created": "2001-10-23",
-     "autoRemove": false,
-     "copyProtected": false,
-     "parts": [
-      {
-       "type": "auto",
-       "kind": "frames",
-       "info": ":Objects:NoDebug:ATAInstaller.sym@0x0000D620",
-       "title": "ATA Installer",
-       "iconPro": true
-      }
-     ],
-     "download": "unna/drivers/ata/ATASupport1.0b9/ATA Support-1.0b9.pkg",
-     "role": "installer"
-    }
-   ],
-   "docs": [
-    {
-     "file": "Documentation/introduction.html",
-     "kind": "html",
-     "chars": 4565
-    },
-    {
-     "file": "Known bugs.txt",
-     "kind": "text",
-     "chars": 4936
-    },
-    {
-     "file": "Warning.txt",
-     "kind": "text",
-     "chars": 801
-    },
-    {
-     "file": "Documentation/advanced.html",
-     "kind": "html",
-     "chars": 354
-    },
-    {
-     "file": "Documentation/contact.html",
-     "kind": "html",
-     "chars": 327
-    },
-    {
-     "file": "Documentation/demo.html",
-     "kind": "html",
-     "chars": 332
-    },
-    {
-     "file": "Documentation/developers.html",
-     "kind": "html",
-     "chars": 347
-    },
-    {
-     "file": "Documentation/first-contact.html",
-     "kind": "html",
-     "chars": 352
-    },
-    {
-     "file": "Documentation/index.html",
-     "kind": "html",
-     "chars": 1151
-    },
-    {
-     "file": "Documentation/installation.html",
-     "kind": "html",
-     "chars": 5268
-    },
-    {
-     "file": "Documentation/partitionning.html",
-     "kind": "html",
-     "chars": 333
-    },
-    {
-     "file": "Documentation/stores.html",
-     "kind": "html",
-     "chars": 339
-    },
-    {
-     "file": "Documentation/supported-devices.html",
-     "kind": "html",
-     "chars": 537
-    },
-    {
-     "file": "Documentation/troubleshooting.html",
-     "kind": "html",
-     "chars": 335
-    },
-    {
-     "file": "Documentation/welcome.html",
-     "kind": "html",
-     "chars": 2277
-    }
-   ],
-   "images": 9,
-   "archives": [],
-   "notPackages": [],
-   "title": "ATASupport",
-   "appSymbols": [],
-   "kind": "extension",
-   "compat": {
-    "minOS": "2.0",
-    "os1": false,
-    "os20": true,
-    "os21": true,
-    "mp100": false,
-    "mp120_20": true,
-    "mp2000": true,
-    "emate": true,
-    "viewSize": null,
-    "basis": "inferred"
-   },
-   "signatures": [],
-   "summary": "Use ATA Cards with your Newton TOC | Welcome | Introduction | Installation | Supported Devices | First Contact | Partitionning | Stores | Advanced | Troubleshooting | Demo | Developers | Contact | Change History What is ATA Support? ATA Support is a software which provides support for ATA cards on NewtonOS. It lets you use such cards to store data as on linear cards (i.e. the cards that normally\u2026",
-   "icon": "icons/drivers-ata-atasupport1-0b9.png",
-   "genericIcon": false,
-   "description": "A beta extension that lets the Newton store data on ATA cards, which can be partitioned so unneeded stores are left unmounted to save memory.",
    "descriptionSource": "about"
   },
   {

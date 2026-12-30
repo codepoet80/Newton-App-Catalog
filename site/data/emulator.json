@@ -20220,20 +20220,6 @@
    "ZLib:Kallisys"
   ]
  },
- "drivers-ata-atasupport0-1a1": {
-  "id": "drivers-ata-atasupport0-1a1",
-  "when": "2026-12-27",
-  "rom": "717006 (MessagePad 2000, Newton 2.1)",
-  "installs": [
-   {
-    "package": "ATA Support:Kallisys",
-    "installed": true
-   }
-  ],
-  "installed": [
-   "ATA Support:Kallisys"
-  ]
- },
  "applications-pim-contactmaster": {
   "id": "applications-pim-contactmaster",
   "when": "2026-12-27",
@@ -25315,31 +25301,6 @@
   "screenshot": "screenshots/books-fiction-poetry-sherlock-holmes-the-golden-pince-nez-sit-hqx-iching.png",
   "unchangedScreen": true
  },
- "drivers-ata-atasupport1-0rc2": {
-  "id": "drivers-ata-atasupport1-0rc2",
-  "when": "2026-12-27",
-  "rom": "717006 (MessagePad 2000, Newton 2.1)",
-  "installs": [
-   {
-    "package": "ATA Installer:Kallisys",
-    "installed": true,
-    "messages": [
-     "Installing ATA Support requires to reboot after installation is complete. Do you want to continue?"
-    ]
-   },
-   {
-    "package": "ATA Installer:Kallisys",
-    "installed": false,
-    "error": "emu: ATA Installer:Kallisys did not install (no package on the store)"
-   }
-  ],
-  "installed": [
-   "ATA Installer:Kallisys"
-  ],
-  "messages": [
-   "Installing ATA Support requires to reboot after installation is complete. Do you want to continue?"
-  ]
- },
  "development-source-kidscard": {
   "id": "development-source-kidscard",
   "when": "2026-12-27",
@@ -25355,31 +25316,6 @@
   "opened": true,
   "openedAs": "?",
   "screenshot": "screenshots/development-source-kidscard.png"
- },
- "drivers-ata-atasupport1-0rc4": {
-  "id": "drivers-ata-atasupport1-0rc4",
-  "when": "2026-12-27",
-  "rom": "717006 (MessagePad 2000, Newton 2.1)",
-  "installs": [
-   {
-    "package": "ATA Installer:Kallisys",
-    "installed": true,
-    "messages": [
-     "Installing ATA Support requires to reboot after installation is complete. Do you want to continue?"
-    ]
-   },
-   {
-    "package": "ATA Installer:Kallisys",
-    "installed": false,
-    "error": "emu: ATA Installer:Kallisys did not install (no package on the store)"
-   }
-  ],
-  "installed": [
-   "ATA Installer:Kallisys"
-  ],
-  "messages": [
-   "Installing ATA Support requires to reboot after installation is complete. Do you want to continue?"
-  ]
  },
  "development-source-nbattleship1-4": {
   "id": "development-source-nbattleship1-4",
@@ -25405,26 +25341,6 @@
   "screenshot": "screenshots/development-source-nbattleship1-4.png",
   "unchangedScreen": true
  },
- "drivers-ata-atasupport1-0b1": {
-  "id": "drivers-ata-atasupport1-0b1",
-  "when": "2026-12-27",
-  "rom": "717006 (MessagePad 2000, Newton 2.1)",
-  "installs": [
-   {
-    "package": "ATA Support:Kallisys",
-    "installed": true,
-    "messages": [
-     "\u0005ATA Support Beta This software isn't finished. There may be several bugs left. Use it at your own risk.  Please get the latest version from Kallisys website as soon as it is available."
-    ]
-   }
-  ],
-  "installed": [
-   "ATA Support:Kallisys"
-  ],
-  "messages": [
-   "\u0005ATA Support Beta This software isn't finished. There may be several bugs left. Use it at your own risk.  Please get the latest version from Kallisys website as soon as it is available."
-  ]
- },
  "drivers-ethernet-ambicom": {
   "id": "drivers-ethernet-ambicom",
   "when": "2026-12-27",
@@ -25445,33 +25361,8 @@
    "\u0005Error Card driver can't be activated because NIE seems no to be installed! Please install NIE 2.0 with EtherNet support!"
   ]
  },
- "drivers-ata-atasupport1-0rc5": {
-  "id": "drivers-ata-atasupport1-0rc5",
-  "when": "2026-12-27",
-  "rom": "717006 (MessagePad 2000, Newton 2.1)",
-  "installs": [
-   {
-    "package": "ATA Installer:Kallisys",
-    "installed": true,
-    "messages": [
-     "Installing ATA Support requires to reboot after installation is complete. Do you want to continue?"
-    ]
-   },
-   {
-    "package": "ATA Installer:Kallisys",
-    "installed": false,
-    "error": "emu: ATA Installer:Kallisys did not install (no package on the store)"
-   }
-  ],
-  "installed": [
-   "ATA Installer:Kallisys"
-  ],
-  "messages": [
-   "Installing ATA Support requires to reboot after installation is complete. Do you want to continue?"
-  ]
- },
- "drivers-ata-atasupport1-0rc6-1": {
-  "id": "drivers-ata-atasupport1-0rc6-1",
+ "drivers-ata-atasupport": {
+  "id": "drivers-ata-atasupport",
   "when": "2026-12-27",
   "rom": "717006 (MessagePad 2000, Newton 2.1)",
   "installs": [
@@ -25542,51 +25433,6 @@
   ],
   "messages": [
    "\u0005Error! Unable to activate netwave as Lantern is not in the system"
-  ]
- },
- "drivers-ata-atasupport1-0b9": {
-  "id": "drivers-ata-atasupport1-0b9",
-  "when": "2026-12-27",
-  "rom": "717006 (MessagePad 2000, Newton 2.1)",
-  "installs": [
-   {
-    "package": "ATA Installer:Kallisys",
-    "installed": true,
-    "messages": [
-     "Installing ATA Support requires to reboot after installation is complete. Do you want to continue?"
-    ]
-   }
-  ],
-  "installed": [
-   "ATA Installer:Kallisys"
-  ],
-  "messages": [
-   "Installing ATA Support requires to reboot after installation is complete. Do you want to continue?"
-  ]
- },
- "drivers-ata-atasupport1-0b8": {
-  "id": "drivers-ata-atasupport1-0b8",
-  "when": "2026-12-27",
-  "rom": "717006 (MessagePad 2000, Newton 2.1)",
-  "installs": [
-   {
-    "package": "ATA Installer:Kallisys",
-    "installed": true,
-    "messages": [
-     "Installing ATA Support requires to reboot after installation is complete. Do you want to continue?"
-    ]
-   },
-   {
-    "package": "ATA Installer:Kallisys",
-    "installed": false,
-    "error": "emu: ATA Installer:Kallisys did not install (no package on the store)"
-   }
-  ],
-  "installed": [
-   "ATA Installer:Kallisys"
-  ],
-  "messages": [
-   "Installing ATA Support requires to reboot after installation is complete. Do you want to continue?"
   ]
  },
  "drivers-ethernet-ne2kplus": {

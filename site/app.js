@@ -158,7 +158,8 @@
   }
 
   function version(p) {
-    return p.version ? String(p.version) : '';
+    // release: from the folder's name, where one entry holds several versions
+    return p.release || (p.version ? String(p.version) : '');
   }
 
   function downloadLink(e, p) {
@@ -229,6 +230,7 @@
   function renderDetail(id) {
     var e = byId[id];
     if (!e) { location.hash = '#/browse'; return; }
+    if (e.id !== id) { location.replace('#/app/' + encodeURIComponent(e.id)); return; }   // an entry since merged into this one
     var c = e.compat;
     var h = '<a class="back" href="#/browse">&larr; All software</a>';
     h += '<div class="head">' + iconHTML(e) + '<div><h1>' + esc(e.title) + '</h1>' +
@@ -592,6 +594,7 @@
     developers = data.developers || {};
     entries.forEach(function (e) {
       byId[e.id] = e;
+      (e.formerIds || []).forEach(function (id) { byId[id] = e; });
       (e.packages || []).forEach(function (p) { (bySha[p.sha1] = bySha[p.sha1] || []).push(e); });
       (e.signatures || []).forEach(function (s) { if (developers[s]) (bySig[s] = bySig[s] || []).push(e); });
     });

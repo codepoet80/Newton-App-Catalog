@@ -4459,37 +4459,9 @@
   "text": "A beta of a NewtonScript development environment that runs on the Newton itself, with an editor, evaluator, stepper and a programmer's keyboard.",
   "source": "about"
  },
- "drivers-ata-atasupport0-1a1": {
-  "text": "An early alpha driver adding ATA storage card support to the Newton; the included warning says it may cause data loss.",
-  "source": "about"
- },
- "drivers-ata-atasupport1-0b1": {
-  "text": "A beta driver that lets the Newton use ATA storage cards, with a graphical interface for mounting and unmounting stores.",
-  "source": "about"
- },
- "drivers-ata-atasupport1-0b8": {
-  "text": "A beta extension that lets the Newton use ATA storage cards; this version fixes driver timeouts and includes a debug-log variant.",
-  "source": "about"
- },
- "drivers-ata-atasupport1-0b9": {
-  "text": "A beta extension that lets the Newton store data on ATA cards, which can be partitioned so unneeded stores are left unmounted to save memory.",
-  "source": "about"
- },
- "drivers-ata-atasupport1-0rc2": {
-  "text": "A release candidate of a driver extension that lets the Newton use ATA storage cards, with demo and full versions.",
-  "source": "files"
- },
- "drivers-ata-atasupport1-0rc4": {
-  "text": "A release candidate of a driver extension that lets the Newton use ATA storage cards, with demo and full versions.",
-  "source": "files"
- },
- "drivers-ata-atasupport1-0rc5": {
-  "text": "A release candidate of a driver extension that lets the Newton use ATA storage cards, with demo and full versions.",
-  "source": "files"
- },
- "drivers-ata-atasupport1-0rc6-1": {
-  "text": "A release candidate of a driver extension that lets the Newton use ATA storage cards, with demo and full versions.",
-  "source": "files"
+ "drivers-ata-atasupport": {
+  "text": "A driver that lets the Newton store data on ATA storage cards, such as CompactFlash, which it can split into partitions. The newest version here is 1.0RC6.1, as a demo limited to 4 MB and a full version that needs a registration code; earlier alphas, betas and release candidates are included.",
+  "source": "hand"
  },
  "drivers-ethernet-3com": {
   "text": "An Ethernet driver for 3Com 3C589 PC Cards, for use with the Newton's network support.",

@@ -746,8 +746,9 @@ def to_storage(d, out, budget):
 
 
 def doc_order(d):
-    """Readmes first, then documents near the top, manuals (PDF), source last."""
-    return (d['kind'] == 'source', not README.search(d['file']), d['kind'] == 'pdf', d['file'].count('/'), d['file'].lower())
+    """Readmes first, then documents near the top, manuals (PDF), source last;
+    of several versions, the newest one's before the others'."""
+    return (d['kind'] == 'source', not README.search(d['file']), d['kind'] == 'pdf', d.get('_age', 0), d['file'].count('/'), d['file'].lower())
 
 
 def short(text, limit=400):
@@ -798,6 +799,38 @@ def together():
     """curated.json's _together: book folders that are one work in several parts."""
     cur = json.load(open(CURATED)) if os.path.exists(CURATED) else {}
     return set(cur.get('_together', []))
+
+
+def versions(roots):
+    """curated.json's _versions: folders that are versions of one software,
+    newest first, shown as one entry: {"drivers/ata/ATASupport":
+    ["ATASupport1.0RC6.1", ...]}. Takes them out of ROOTS and returns their
+    groups. The newest one gives the title, kind, compat and icon."""
+    cur = json.load(open(CURATED)) if os.path.exists(CURATED) else {}
+    out = []
+    for name, folders in cur.get('_versions', {}).items():
+        parent, base = os.path.split(name)
+        found = [f for f in folders if parent + '/' + f in roots]
+        for f in sorted(set(folders) - set(found)):
+            print('curated.json: _versions: no folder %s/%s' % (parent, f), file=sys.stderr)
+        if not found:
+            continue
+        recs = []
+        for i, f in enumerate(found):
+            release = f[len(base):].strip(' -_') if f.startswith(base) else f
+            for r in roots.pop(parent + '/' + f):
+                r = prefixed(r, f)
+                for pk in r['packages']:
+                    pk['release'] = release or f
+                    pk['_older'] = i > 0
+                for d in r['docs']:
+                    d['_age'] = i
+                recs.append(r)
+        g = merge(parent, base, recs)
+        g['id'] = slug(name)
+        g['formerIds'] = [slug(parent + '/' + f) for f in found if slug(parent + '/' + f) != g['id']]
+        out.append(g)
+    return out
 
 
 def addition(info, path, file):
@@ -916,7 +949,7 @@ def main():
     cache.save()
     print('read %d of %d folders; the others have not changed' % (cache.read, len(cache.new)))
     # 2. group into entries
-    groups = []
+    groups = versions(roots)
     for top, recs in roots.items():
         if top.startswith('books/'):
             # a book folder per folder that holds books; docs-only folders join their parent
@@ -946,15 +979,21 @@ def main():
         if not pkgs and not g['docs'] and not g['images'] and not g['files']:
             continue
         path = g['path']
-        eid = slug(path + ('/' + g['key'] if g.get('key') else ''))
+        eid = g.get('id') or slug(path + ('/' + g['key'] if g.get('key') else ''))
         while eid in ids:
             eid += '-2'
         ids.add(eid)
         parts = path.split('/')
-        cat = parts if g.get('key') else parts[:-1] or parts
+        cat = parts if g.get('key') or g.get('id') else parts[:-1] or parts
         entry = {'id': eid, 'path': path, 'category': cat, 'folder': g['folder'],
                  'packages': pkgs, 'docs': sorted(g['docs'], key=doc_order),
                  'images': g['images'], 'archives': g['archives'], 'notPackages': g['notPackages'], 'files': g['files']}
+        if g.get('formerIds'):
+            entry['formerIds'] = g['formerIds']   # links to these still work
+        for d in entry['docs']:
+            d.pop('_age', None)
+        # of several versions, the newest speaks for the entry
+        lead = [pk for pk in pkgs if not pk.get('_older')] or pkgs
         # additions: a whole entry, or files added to one the 2006 copy has. A book
         # or a loose file shares its folder with others, so only its packages count
         shared = pkgs and (path.startswith('books/') or g.get('key'))
@@ -972,26 +1011,28 @@ def main():
             entry['provenance'] = info.get('source')
             if info.get('unna'):
                 entry['atUnna'] = True   # filed at UNNA after the 2006 copy
-        entry['title'], title_pkg = choose_title(entry['folder'], pkgs)
+        entry['title'], title_pkg = choose_title(entry['folder'], lead)
         entry['appSymbols'] = sorted({p['app'] for pk in pkgs for p in pk['parts'] if p.get('app')})
         # the kind of the package the title came from, else of all the main ones
-        entry['kind'] = kind_of([title_pkg] if title_pkg else main_packages(entry['folder'], pkgs)) if pkgs else 'document'
+        entry['kind'] = kind_of([title_pkg] if title_pkg else main_packages(entry['folder'], lead)) if pkgs else 'document'
         for pk in pkgs:
             pk['role'] = package_role(pk, entry['kind'], title_pkg, entry['folder'])
             if pk['role'] == 'part' and title_pkg is None:
                 pk['role'] = 'main'
+            if pk.pop('_older', False) and pk['role'] in ('main', 'installer'):
+                pk['role'] = 'alt'
         if pkgs:
-            entry['compat'] = compat_of(pkgs)
+            entry['compat'] = compat_of(lead)
         entry['signatures'] = sorted({s.split(':', 1)[1] for s in entry['appSymbols'] if ':' in s})
         primary = next((d for d in entry['docs'] if d['text'] and d['kind'] != 'source'), None)
         entry['summary'] = short(primary['text']) if primary else None
         # the icon of the package the title came from, else the first one
         icon = None
-        for pk in pkgs:
+        for pk in lead:
             if any((p.get('title') or pk['name']) == entry['title'] for p in pk['parts']) and pk.get('_icon'):
                 icon = pk['_icon']
                 break
-        icon = icon or next((pk['_icon'] for pk in main_packages(entry['folder'], pkgs) if pk.get('_icon')), None)
+        icon = icon or next((pk['_icon'] for pk in main_packages(entry['folder'], lead) if pk.get('_icon')), None)
         for pk in pkgs:
             pk.pop('_icon', None)
         if icon:

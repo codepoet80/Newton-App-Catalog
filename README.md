@@ -75,6 +75,10 @@ And settings, whose keys start with `_`:
 
 - `_together`: book folders that are one work in several parts, kept as one
   entry instead of one per title.
+- `_versions`: folders that are versions of one software, newest first, shown as
+  one entry: `{"drivers/ata/ATASupport": ["ATASupport1.0RC6.1", ...]}`. The
+  newest gives the title, compatibility and icon; the packages of the others
+  get the role `alt`. Links to the entries they used to be still work.
 - `_collections`: folders of unrelated software side by side (Apple's sample
   code): each item in them becomes an entry of its own.
 - `_developers`: names for package signatures, where the copyright notices do
