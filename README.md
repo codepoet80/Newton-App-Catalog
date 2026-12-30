@@ -65,6 +65,8 @@ Hand corrections by entry id, laid over the generated catalog on every run of
   `{"Game2000.pkg": "alt"}` (`alt`: another complete version of the software).
 - `firstPublished`: the year new software first came out (`2026`). From 2026 on
   it gets the "New" badge; a new version of older software does not.
+- `screenshots`: pictures to show instead of the emulator's, such as the
+  author's own: paths under `site/data` (`["screenshots/x.png"]`).
 - `requires`: what the software needs installed: entry ids, or the name of
   software that is not in the archive (any text with a space). The entries
   named get a "Needed by" link back.

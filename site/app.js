@@ -674,7 +674,7 @@
       var r = runs[e.id];
       if (!r) return;
       e.run = r;
-      if (r.screenshot && r.opened) e.screenshots = [r.screenshot];
+      if (r.screenshot && r.opened && !e.screenshots) e.screenshots = [r.screenshot];   // curated.json's own come first
       if (e.compat && r.opened) {
         e.compat.tested = { mp2000: true };
       }

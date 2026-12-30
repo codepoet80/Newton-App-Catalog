@@ -5458,5 +5458,46 @@
   "roles": {
    "3.0/MOREFOLD.PKG": "alt"
   }
+ },
+ "games-newtonruse": {
+  "title": "NewtonRuse",
+  "compat": {
+   "minOS": "2.1",
+   "os1": false,
+   "os20": false,
+   "mp100": false,
+   "mp120_20": false,
+   "emate": false
+  },
+  "firstPublished": 2026,
+  "screenshots": [
+   "screenshots/games-newtonruse-author1.png",
+   "screenshots/games-newtonruse-author2.png",
+   "screenshots/games-newtonruse-author3.png"
+  ],
+  "note": "The pictures are the author's own, from her test simulator."
+ },
+ "games-newtonrx": {
+  "title": "NewtonRx",
+  "compat": {
+   "minOS": "2.1",
+   "os1": false,
+   "os20": false,
+   "mp100": false,
+   "mp120_20": false,
+   "emate": false
+  },
+  "firstPublished": 2026,
+  "screenshots": [
+   "screenshots/games-newtonrx-author2.png",
+   "screenshots/games-newtonrx-author3.png",
+   "screenshots/games-newtonrx-author4.png"
+  ],
+  "note": "A test version: the author would like to hear how it runs on a real MessagePad 2000 or 2100, above all its speed. The pictures are her own, from her test simulator."
+ },
+ "macos-keyspanserial": {
+  "title": "Keyspan Serial",
+  "firstPublished": 2026,
+  "note": "For a Mac with Intel or Apple silicon and macOS 11 or later. A test version. Newer versions are on [GitHub](https://github.com/codepoet80/Keyspan-Serial/releases)."
  }
 }

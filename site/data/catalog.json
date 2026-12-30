@@ -339754,6 +339754,218 @@
    "descriptionSource": "hand"
   },
   {
+   "id": "games-newtonruse",
+   "path": "games/NewtonRuse",
+   "category": [
+    "games"
+   ],
+   "folder": "NewtonRuse",
+   "packages": [
+    {
+     "file": "NewtonRuse_1.0.0.pkg",
+     "sha1": "afcbeec46ee0fac406ea93ca387fdaec18dfaf3f",
+     "size": 97392,
+     "name": "NewtonRuse:fstltna",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "(C) 2026 Marisa Giancarla",
+     "created": "2026-12-29",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit applica",
+       "app": "NewtonRuse:fstltna",
+       "title": "NewtonRuse",
+       "viewSize": [
+        240,
+        320
+       ],
+       "viewJustify": 0
+      }
+     ],
+     "download": "added/games/NewtonRuse/NewtonRuse_1.0.0.pkg",
+     "role": "main"
+    }
+   ],
+   "docs": [
+    {
+     "file": "ReadMe-Credits.txt",
+     "kind": "text",
+     "chars": 810
+    },
+    {
+     "file": "README.md",
+     "kind": "text",
+     "chars": 4227
+    },
+    {
+     "file": "LICENSE.txt",
+     "kind": "text",
+     "shared": true,
+     "chars": 35128,
+     "textDownload": "unpacked/0ab3587a6a9d/LICENSE.txt",
+     "textSize": 35128
+    }
+   ],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-29",
+   "provenance": "Version 1.0.0, from the author's GitHub releases, December 2026; also at newtoncity.org. By Marisa Giancarla, under the GNU GPL 3.0. Source code: github.com/fstltna/NewtonRuse",
+   "title": "NewtonRuse",
+   "appSymbols": [
+    "NewtonRuse:fstltna"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "2.1",
+    "os1": false,
+    "os20": false,
+    "os21": true,
+    "mp100": false,
+    "mp120_20": false,
+    "mp2000": true,
+    "emate": false,
+    "viewSize": [
+     240,
+     320
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "fstltna"
+   ],
+   "summary": "NewtonRuse 1.0.0 A game of bluff on the lines of Stratego, at a masked ball. For the MessagePad 2000 and 2100 (Newton OS 2.1). By Marisa Giancarla. ORIGINAL SOURCE This is a copy. The original, and any newer version, is at Newton City: https://newtoncity.org/index.php/downloads/2208-our-apps/2218-newtonruse Source code: https://github.com/fstltna/NewtonRuse FILES NewtonRuse_1.0.0.pkg README.md\u2026",
+   "icon": "icons/games-newtonruse.png",
+   "genericIcon": false,
+   "firstPublished": 2026,
+   "screenshots": [
+    "screenshots/games-newtonruse-author1.png",
+    "screenshots/games-newtonruse-author2.png",
+    "screenshots/games-newtonruse-author3.png"
+   ],
+   "note": "The pictures are the author's own, from her test simulator.",
+   "curated": [
+    "compat",
+    "firstPublished",
+    "note",
+    "screenshots",
+    "title"
+   ],
+   "description": "A game of bluff on the lines of Stratego, at a masked ball. Line up 24 masked figures, then find the rival music box before the rivals find yours. Play against the Newton at three levels, or against a friend by handing the Newton over. A new game, written in 2026 for the MessagePad 2000 and 2100.",
+   "descriptionSource": "hand"
+  },
+  {
+   "id": "games-newtonrx",
+   "path": "games/NewtonRx",
+   "category": [
+    "games"
+   ],
+   "folder": "NewtonRx",
+   "packages": [
+    {
+     "file": "NewtonRx_0.5.0.pkg",
+     "sha1": "1a732b2d4571019c0cc19586cf186412fb8cfad2",
+     "size": 93952,
+     "name": "NewtonRx:fstltna",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "(C) 2026 Marisa Giancarla",
+     "created": "2026-12-29",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit applica",
+       "app": "NewtonRx:fstltna",
+       "title": "NewtonRx",
+       "viewSize": [
+        240,
+        320
+       ],
+       "viewJustify": 0
+      }
+     ],
+     "download": "added/games/NewtonRx/NewtonRx_0.5.0.pkg",
+     "role": "main"
+    }
+   ],
+   "docs": [
+    {
+     "file": "ReadMe-Credits.txt",
+     "kind": "text",
+     "chars": 825
+    },
+    {
+     "file": "README.md",
+     "kind": "text",
+     "chars": 3542
+    },
+    {
+     "file": "LICENSE.txt",
+     "kind": "text",
+     "shared": true,
+     "chars": 35128,
+     "textDownload": "unpacked/0ab3587a6a9d/LICENSE.txt",
+     "textSize": 35128
+    }
+   ],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-29",
+   "provenance": "Version 0.5.0, from the author's GitHub releases, December 2026; also at newtoncity.org. By Marisa Giancarla, under the GNU GPL 3.0. Source code: github.com/fstltna/NewtonRx",
+   "title": "NewtonRx",
+   "appSymbols": [
+    "NewtonRx:fstltna"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "2.1",
+    "os1": false,
+    "os20": false,
+    "os21": true,
+    "mp100": false,
+    "mp120_20": false,
+    "mp2000": true,
+    "emate": false,
+    "viewSize": [
+     240,
+     320
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "fstltna"
+   ],
+   "summary": "NewtonRx 0.5.0 Doctor Hollywood, a falling-pieces game on the lines of Dr. Mario. A test version. For the MessagePad 2000 and 2100 (Newton OS 2.1). By Marisa Giancarla. ORIGINAL SOURCE This is a copy. The original, and any newer version, is at Newton City: https://newtoncity.org/index.php/downloads/2208-our-apps/2219-newtonrx Source code: https://github.com/fstltna/NewtonRx FILES\u2026",
+   "icon": "icons/games-newtonrx.png",
+   "genericIcon": false,
+   "firstPublished": 2026,
+   "screenshots": [
+    "screenshots/games-newtonrx-author2.png",
+    "screenshots/games-newtonrx-author3.png",
+    "screenshots/games-newtonrx-author4.png"
+   ],
+   "note": "A test version: the author would like to hear how it runs on a real MessagePad 2000 or 2100, above all its speed. The pictures are her own, from her test simulator.",
+   "curated": [
+    "compat",
+    "firstPublished",
+    "note",
+    "screenshots",
+    "title"
+   ],
+   "description": "A falling-pieces puzzle on the lines of Dr. Mario, the Newton version of Doctor Hollywood. Terrible movies are full of plot holes, and you patch them by joining four or more frames of the same genre. Twelve films, then endless sequels. A new game, written in 2026 for the MessagePad 2000 and 2100.",
+   "descriptionSource": "hand"
+  },
+  {
    "id": "games-numchart1-0",
    "path": "games/NumChart1.0",
    "category": [
@@ -353873,6 +354085,121 @@
    ],
    "description": "Driver for the Keyspan USA-28 USB to serial adapter, for Mac OS 8.6 and 9.",
    "descriptionSource": "about"
+  },
+  {
+   "id": "macos-keyspanserial",
+   "path": "macos/KeyspanSerial",
+   "category": [
+    "macos"
+   ],
+   "folder": "KeyspanSerial",
+   "packages": [],
+   "docs": [
+    {
+     "file": "README.md",
+     "kind": "text",
+     "chars": 3276
+    },
+    {
+     "file": "KeyspanSerial-0.1-source.zip/Keyspan-Serial-0.1/README.md",
+     "kind": "text",
+     "chars": 3276
+    },
+    {
+     "file": "LICENSE.txt",
+     "kind": "text",
+     "chars": 17963
+    },
+    {
+     "file": "KeyspanSerial-0.1-source.zip/Keyspan-Serial-0.1/.gitignore",
+     "kind": "text",
+     "chars": 34
+    },
+    {
+     "file": "KeyspanSerial-0.1-source.zip/Keyspan-Serial-0.1/LICENSE",
+     "kind": "text",
+     "chars": 17963
+    },
+    {
+     "file": "KeyspanSerial-0.1-source.zip/Keyspan-Serial-0.1/Makefile",
+     "kind": "text",
+     "chars": 1994
+    },
+    {
+     "file": "KeyspanSerial-0.1-source.zip/Keyspan-Serial-0.1/LICENSES/InnoSys.txt",
+     "kind": "text",
+     "chars": 3288
+    },
+    {
+     "file": "KeyspanSerial-0.1-source.zip/Keyspan-Serial-0.1/LICENSES/libusb-LGPL-2.1.txt",
+     "kind": "text",
+     "chars": 26427
+    },
+    {
+     "file": "KeyspanSerial-0.1-source.zip/Keyspan-Serial-0.1/src/main.m",
+     "kind": "text",
+     "chars": 11121
+    },
+    {
+     "file": "KeyspanSerial-0.1-source.zip/Keyspan-Serial-0.1/tests/cable.py",
+     "kind": "text",
+     "chars": 4551
+    },
+    {
+     "file": "KeyspanSerial-0.1-source.zip/Keyspan-Serial-0.1/tests/unplug.py",
+     "kind": "text",
+     "chars": 877
+    },
+    {
+     "file": "KeyspanSerial-0.1-source.zip/Keyspan-Serial-0.1/tools/get-libusb.sh",
+     "kind": "text",
+     "chars": 457
+    },
+    {
+     "file": "KeyspanSerial-0.1.zip/Keyspan Serial.app/Contents/_CodeSignature/CodeResources",
+     "kind": "text",
+     "chars": 2199
+    },
+    {
+     "file": "KeyspanSerial-0.1-source.zip/Keyspan-Serial-0.1/src/keyspan.c",
+     "kind": "source",
+     "chars": 20474
+    },
+    {
+     "file": "KeyspanSerial-0.1-source.zip/Keyspan-Serial-0.1/src/keyspan.h",
+     "kind": "source",
+     "chars": 1149
+    }
+   ],
+   "images": 0,
+   "archives": [
+    {
+     "file": "KeyspanSerial-0.1-source.zip",
+     "unpacked": true
+    },
+    {
+     "file": "KeyspanSerial-0.1.zip",
+     "unpacked": true
+    }
+   ],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-29",
+   "provenance": "Version 0.1, written by codepoet in December 2026, under the GNU GPL 2 or later. Newer versions and source code: github.com/codepoet80/Keyspan-Serial",
+   "title": "Keyspan Serial",
+   "appSymbols": [],
+   "kind": "document",
+   "signatures": [],
+   "summary": "# Keyspan Serial Runs old Keyspan USB serial adapters on a current Mac. macOS has no driver for them any more; this menu bar app does the job without a system extension, so there is nothing to install or allow, and no restart. | Adapter | Sockets | State | |---|---|---| | USA-19H, USA-19HS | 1 \u00d7 DB9 | tried with a real USA-19H | | USA-28X | 2 \u00d7 Mac mini-DIN-8 | tried with a real one | | USA-28XA,\u2026",
+   "firstPublished": 2026,
+   "note": "For a Mac with Intel or Apple silicon and macOS 11 or later. A test version. Newer versions are on [GitHub](https://github.com/codepoet80/Keyspan-Serial/releases).",
+   "curated": [
+    "firstPublished",
+    "note",
+    "title"
+   ],
+   "description": "Runs old Keyspan USB serial adapters (USA-19H and USA-28X) on a current Mac, to connect a Newton. macOS has no driver for them any more; this menu bar app does the job without a system extension. Tried with a MessagePad 130 and a MessagePad 2100. New in 2026.",
+   "descriptionSource": "hand"
   },
   {
    "id": "macos-keyspanusa28xg",

@@ -1,0 +1,62 @@
+{
+ "id": "games-newtonrx",
+ "docs": [
+  {
+   "file": "ReadMe-Credits.txt",
+   "kind": "text",
+   "text": "NewtonRx 0.5.0\nDoctor Hollywood, a falling-pieces game on the lines of Dr. Mario. A test version.\nFor the MessagePad 2000 and 2100 (Newton OS 2.1).\n\nBy Marisa Giancarla.\n\nORIGINAL SOURCE\nThis is a copy. The original, and any newer version, is at Newton City:\n  https://newtoncity.org/index.php/downloads/2208-our-apps/2219-newtonrx\nSource code:\n  https://github.com/fstltna/NewtonRx\n\nFILES\n  NewtonRx_0.5.0.pkg\n  README.md    the author's own readme: how to play, and how to build it\n  LICENSE.txt  the license\n\nLICENSE\nFree software under the GNU General Public License, version 3. You may use,\nshare and change it under the terms in LICENSE.txt. The packages here are\nexactly as the author published them.\n\nCopied from the author's GitHub releases in December 2026 for the Newton App\nCatalog, https://www.newtonarchive.org/",
+   "chars": 825
+  },
+  {
+   "file": "README.md",
+   "kind": "text",
+   "text": "# NewtonRx\n\nVersion 0.5.0, **a test version**. See [CHANGELOG.md](CHANGELOG.md) for what changed in each version.\n\n[Dr. Hollywood](https://github.com/fstltna/DoctorHollywood) for the MessagePad 2000/2100 (Newton OS 2.1). Terrible movies are full of plot holes, and you are the script doctor. Made for the upright screen; it fits sideways too.\n\n![The title, two films in progress and a finished one, from the test simulator](screenshots.png)\n\n## Rules\n\n- Four or more touching frames of the same genre, in any shape, make a sequence and clear. Plot holes (six-sided) count as frames.\n- Plot holes stay where they are. Loose frames drop, and can set off chain reactions for multiplied takings.\n- Every six patched holes earn a Director's Cut (three at most). Landed flat it clears a row, upright it clears a column.\n- If the reel jams up to the top, production is halted.\n\nThere are twelve films, then endless sequels. Horror joins the other three genres in the fourth film. Each genre has its own symbol and its own shade of gray.\n\n## Controls\n\n| Pen on the reel | Button | Key | Action |\n|---|---|---|---|\n| Drag sideways | Arrows (hold to repeat) | Left, Right | Move the scene |\n| Drag down | | Down | Lower it |\n| Tap | Turn | Up or X | Turn right |\n| | | Z | Turn left |\n| Flick down | Drop | Space | Drop at once |\n| | Stripes | C | Swap the scene for a Director's Cut |\n| | Pause | P | Pause |\n\nReturn presses the first button of a card. The **i** button has Help, About and Prefs (sound). A film in progress is kept when you close NewtonRx and waits for you, paused. It also pauses when the Newton wakes from sleep.\n\nThere is no music.\n\n## Installing\n\nInstall `NewtonRx.pkg` (about 94 KB) like any other package.\n\n## Files\n\n`NewtonRx.pkg` is the package. `NewtonRx.ns` and `NewtonRx.f` (Mac line ends, for NTK) are joined from `src/` by `python3 pkg/join.py`: change things in `src/`. `tools/` makes the pictures, the sounds and the icon, `tests/` has a simulated Newton.\n\n## Building with NTK 1.6.4\n\n1. **File > New Project**, then **Project > Settings**: Application Name `NewtonRx`, Application Symbol `NewtonRx:fstltna`, Platform `Newton 2.1`.\n2. Add `NewtonRx.f` to the project.\n3. **File > New Layout**, draw one plain **clView**, save it as `NewtonRx.lyt`, add it and mark it as the main layout. Keep `NewtonRx.f` above it.\n4. Give the clView an **afterScript** slot:\n\n   ```\n   foreach slot, val in kRxBase do thisView.(slot) := val;\n   ```\n\n5. For the icon, copy `icon/NewtonRx Icons` with its `.rsrc` and `.finf` entries into the BasiliskII shared folder and add it to the project.\n6. **Project > Build Package**.\n\n## Building without NTK\n\nBuild [tntk](https://github.com/ekoeppen/tntk) with `pkg/newt0-fixes.patch` applied, as in NewtonGo's README, then:\n\n    python3 pkg/build.py ../tntk/build/tntk ../tntk/examples/native\n\n## What's been tested\n\n`python3 tests/test_game.py` plays whole films in a simulated Newton with keys, pen and buttons, and checks every scene against a second copy of the rules. With `-p` it plays the compiled package.\n\n**Not tested yet:** Einstein, a real Newton, and building in NTK. Please look out for:\n\n- whether the scene follows the pen without lagging, and whether taps, drags and flicks are told apart\n- whether the four shades are easy to tell apart, with and without the backlight\n- whether the arrow keys work\n- whether sound makes the game stutter\n- turning the screen, and switching the Newton off, in the middle of a film\n\n## License\n\nGPL v3, see `LICENSE`. (C) 2026 Marisa Giancarla",
+   "chars": 3542
+  },
+  {
+   "file": "LICENSE.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 35128,
+   "textDownload": "unpacked/0ab3587a6a9d/LICENSE.txt",
+   "textSize": 35128,
+   "preview": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU General Public License is a free, copyleft license for\nsoftware and other kinds of works.\n\n  The licenses for most software and other practical works are designed\nto take away your freedom to share and change the works.  By contrast,\nthe GNU General Public License is intended to guara"
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "LICENSE.txt",
+   "size": 35149,
+   "role": "document",
+   "kind": "text",
+   "download": "added/games/NewtonRx/LICENSE.txt",
+   "added": true
+  },
+  {
+   "file": "NewtonRx_0.5.0.pkg",
+   "size": 93952,
+   "role": "package",
+   "download": "added/games/NewtonRx/NewtonRx_0.5.0.pkg",
+   "added": true
+  },
+  {
+   "file": "README.md",
+   "size": 3543,
+   "role": "document",
+   "kind": "text",
+   "download": "added/games/NewtonRx/README.md",
+   "added": true
+  },
+  {
+   "file": "ReadMe-Credits.txt",
+   "size": 826,
+   "role": "document",
+   "kind": "text",
+   "download": "added/games/NewtonRx/ReadMe-Credits.txt",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}
