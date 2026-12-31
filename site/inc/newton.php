@@ -95,6 +95,7 @@ function newton_sections(array $e, array $more): void {
         echo '<h2>', $heading, "</h2>\n";
         foreach (array_slice($items, 0, LIST_START, true) as $i => $x) echo $write($x, $i);
         if (count($items) > LIST_START) echo '<p><a href="', part_url($e, $name), '">All ', count($items), "</a></p>\n";
+        if ($name === 'packages') echo '<p><a href="install.php">How to install</a>', "</p>\n";
     }
 }
 

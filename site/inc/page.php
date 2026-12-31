@@ -34,7 +34,7 @@ function is_oboe(): bool { return strpos($_SERVER['HTTP_USER_AGENT'] ?? '', 'Obo
      byte, and without it a Newton can't tell that it has the whole page */
 function finish(string $html): string {
     $base = rtrim(str_replace('\\', '/', dirname($_SERVER['SCRIPT_NAME'] ?? '/')), '/') . '/';
-    $html = preg_replace('/ (href|action)="(?:\.\/|(?=(?:app|browse|dev|pkg|wanted)\.php|data\/))/', ' $1="' . $base, $html) ?? $html;
+    $html = preg_replace('/ (href|action)="(?:\.\/|(?=(?:app|browse|dev|install|pkg|wanted)\.php|data\/))/', ' $1="' . $base, $html) ?? $html;
     if (no_forms()) $html = preg_replace(['/<\/(h1|h2|summary)>/', '/(?<!<br>|<\/p>|<\/div>|\s)(\s*<\/div>)/'], ['<br></$1>', '<br>$1'], $html) ?? $html;
     if (newton()) $html = for_newton($html, $base);
     if (no_forms()) {
