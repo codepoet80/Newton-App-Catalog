@@ -162,7 +162,7 @@ if ($compat) {
 
 // the screenshot, with the short description beside it
 if ($shots || $about !== '') {
-    echo '<div class="lead">';
+    echo '<div class="lead', count($shots) === 1 ? ' one' : '', '">';
     if ($shots) {
         echo '<div class="shots">';
         foreach ($shots as $s) {

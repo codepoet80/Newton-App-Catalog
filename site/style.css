@@ -184,15 +184,20 @@ header .navlinks { float: right; }
 .head { overflow: hidden; }
 .head .icon { float: left; margin: 4px 18px 0 0; }
 .lead { overflow: hidden; }
-.lead .shots { float: left; margin-right: 24px; }
-.lead .blurb { overflow: hidden; }
+.shots img { margin: 0 8px 8px 0; vertical-align: top; }
+/* the words beside a single screenshot; under several, or in a narrow window */
+@media (min-width: 760px) {
+  .lead.one .shots { float: left; margin-right: 16px; }
+  .lead.one .blurb { overflow: hidden; }
+}
 .reveal { display: inline-block; text-align: center; }
 @media (max-width: 820px) { .hero { min-height: 0; } .hero-text { margin-right: 0; } }
 
 /* ------------------------------------------------ and with it */
 @supports (display: grid) {
-  header .navlinks, .row-nav, .head .icon, .lead .shots { float: none; }
-  .badge, .chips a, .head .icon, .lead .shots { margin: 0; }
+  header .navlinks, .row-nav, .head .icon, .lead.one .shots { float: none; }
+  .shots img { margin: 0; }
+  .badge, .chips a, .head .icon, .lead .shots, .lead.one .shots { margin: 0; }
   .hero { position: static; min-height: 0; }
   .collage { position: relative; right: auto; top: auto; width: auto; }
   .hero-text { margin-right: 0; }
