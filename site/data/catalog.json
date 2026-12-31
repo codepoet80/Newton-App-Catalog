@@ -164099,7 +164099,7 @@
     }
    ],
    "notPackages": [],
-   "title": "ICVC",
+   "title": "IC/VC 0.5.2",
    "appSymbols": [],
    "kind": "extension",
    "compat": {
@@ -164116,8 +164116,11 @@
    },
    "signatures": [],
    "summary": "constant kiCalendarFormatSymbol := '|iCalendarFormat:ICVC:40Hz|; DefConst ('kDayOfWeek, 0); DefConst ('kDateInMonth, 2); DefConst ('kDateInYear, 3); DefConst ('kPeriod, 4); DefConst ('kiCalendarFormat, { _proto: protoRoutingFormat, symbol: kiCalendarFormatSymbol, title: \"iCalendar\", versionString: \"VERSION:2.0\", storeAlias: nil, dataTypes: [ 'text ], SetupItem: func (item, targetInfoFrame) begin\u2026",
-   "description": "An extension adding an iCalendar routing format to the Newton, with NewtonScript source included.",
-   "descriptionSource": "files"
+   "curated": [
+    "title"
+   ],
+   "description": "Installs packages that arrive in the In Box, such as those downloaded with Oboe. Also sends and receives names and dates as vCard, iCalendar and vCalendar. Small, and needs no other packages.",
+   "descriptionSource": "hand"
   },
   {
    "id": "drivers-irda-neo0-7-1",
@@ -330083,11 +330086,13 @@
    "summary": "OpenResFile (home & \"Resources\"); DefConst ('kUpdateIcon, GetPictAsBits (\"Update\", nil)); DefConst ('kICVCIcon, GetPictAsBits (\"ICVC\", nil)); DefConst ('kCalendarIcon, GetPictAsBits (\"Calendar Icon\", nil)); CloseResFile (); constant kCalSymbol := '|Cal:IC/VC:40hz|; constant kAppClasses := '|Classes:IC/VC:40hz|; constant kTransportSymbol := '|IC/VC:40hz|; constant kTransportName := \"IC/VC\";\u2026",
    "icon": "icons/drivers-irda-icvc2-6.png",
    "genericIcon": false,
+   "note": "Takes about 85 KB of working memory for as long as it is installed. If it gives an error when it is activated, use [IC/VC 0.5.2](http://www.newtonarchive.org/app.php?id=drivers-irda-icvc0-5-2), which takes next to none.",
    "requires": [
     "internet-nhttplib3-5",
     "internet-ntox1-9"
    ],
    "curated": [
+    "note",
     "requires",
     "title"
    ],

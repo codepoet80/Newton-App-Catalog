@@ -1620,8 +1620,12 @@
    "internet-ntox1-9"
   ]
  },
+ "drivers-irda-icvc0-5-2": {
+  "title": "IC/VC 0.5.2"
+ },
  "drivers-irda-icvc2-6": {
   "title": "IC/VC 2.6",
+  "note": "Takes about 85 KB of working memory for as long as it is installed. If it gives an error when it is activated, use [IC/VC 0.5.2](http://www.newtonarchive.org/app.php?id=drivers-irda-icvc0-5-2), which takes next to none.",
   "requires": [
    "internet-nhttplib3-5",
    "internet-ntox1-9"
