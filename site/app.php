@@ -170,7 +170,7 @@ if ($shots || $about !== '') {
             if (!empty($e['contentNote'])) {
                 echo '<a class="reveal" href="data/', esc($s), '"><strong>', esc($e['contentNote']), '</strong> <span>Show the screenshot</span></a>';
             } else {   // a .jpg is a photo, of hardware
-                echo '<img src="data/', esc($s), '"', substr($s, -4) === '.jpg' ? ' class="photo" alt="photo"' : ' alt="screenshot"', '>';
+                echo '<img src="data/', esc($s), '"', dims('data/' . $s, substr($s, -4) === '.jpg' ? 480 : 240, 720), substr($s, -4) === '.jpg' ? ' class="photo" alt="photo"' : ' alt="screenshot"', '>';
             }
         }
         echo '</div>';
@@ -208,7 +208,7 @@ if (isset($run['installs'])) {
         // an untouched NotePad says nothing: leave it out
         $screen = !empty($run['screenshot']) && empty($run['unchangedScreen']) ? $run['screenshot'] : null;
         echo '<h2>Emulator Compatibility</h2><p class="sub">Did not open in Einstein (MessagePad 2000, Newton 2.1)', $why !== '' ? ': ' . esc($why) : '', '.',
-            $screen ? ' This is what the screen showed:' : '', '</p>', $screen ? '<div class="shots"><img src="data/' . esc($screen) . '" alt="emulator screen"></div>' : '', "\n";
+            $screen ? ' This is what the screen showed:' : '', '</p>', $screen ? '<div class="shots"><img src="data/' . esc($screen) . '"' . dims('data/' . $screen, 240, 720) . ' alt="emulator screen"></div>' : '', "\n";
     }
 }
 $damaged = count(array_filter($packages, function ($p) { return !empty($p['damaged']); }));
@@ -256,7 +256,7 @@ if ($packages) {
 if (!empty($more['images'])) {
     echo '<h2>Images</h2><div class="gallery">';
     foreach ($more['images'] as $i) {
-        echo '<a href="data/', esc($i['src']), '"><img src="data/', esc($i['src']), '" alt="" title="', esc($i['file']), '" loading="lazy"></a>';
+        echo '<a href="data/', esc($i['src']), '"><img src="data/', esc($i['src']), '"', dims('data/' . $i['src'], 300, 200), ' alt="" title="', esc($i['file']), '" loading="lazy"></a>';
     }
     echo "</div>\n";
 }

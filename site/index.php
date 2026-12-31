@@ -22,7 +22,7 @@ function card(array $e): string {
     $text = $e['blurb'] ?? $e['text'] ?? '';
     return '<a class="card" href="' . entry_url($e['id']) . '">' .
         ($shot ? '<div class="crop' . (substr($shot, -4) === '.jpg' ? ' whole' : '') . '"><img class="shot' .
-                (substr($shot, -4) === '.jpg' ? ' photo' : '') . '" src="data/' . esc($shot) . '" alt=""></div>'
+                (substr($shot, -4) === '.jpg' ? ' photo' : '') . '" src="data/' . esc($shot) . '"' . dims('data/' . $shot, 200, 300) . ' alt=""></div>'
             : '<div class="noshot">' . icon($e) . '</div>') .
         '<div class="card-body"><div class="card-title">' . icon($e, 'small') . '<span>' . esc($e['title']) . '</span></div>' .
         '<div class="card-sub">' . esc(KINDS[$e['kind']] ?? $e['kind']) . ' · ' . esc($e['category']) . '</div>' .
@@ -68,7 +68,7 @@ page_top(['home' => true]);
 </div>
 <div class="collage">
 <?php foreach ($collage as $i => $e): ?>
-  <a href="<?= entry_url($e['id']) ?>" class="c<?= $i ?>" title="<?= esc($e['title']) ?>"><img src="data/<?= esc($e['shot']) ?>" alt="<?= esc($e['title']) ?>"></a>
+  <a href="<?= entry_url($e['id']) ?>" class="c<?= $i ?>" title="<?= esc($e['title']) ?>"><img src="data/<?= esc($e['shot']) ?>"<?= dims('data/' . $e['shot'], 180, 270) ?> alt="<?= esc($e['title']) ?>"></a>
 <?php endforeach ?>
 </div></div>
 <?= row('New in the catalog', $new, $automatic ? 'browse.php?origin=added' : '') ?>

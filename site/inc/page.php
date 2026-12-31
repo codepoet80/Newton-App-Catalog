@@ -103,15 +103,25 @@ function back_link(): string {
 function entry_url(string $id): string { return 'app.php?id=' . rawurlencode($id); }
 function plural(int $n, string $one, string $many): string { return $n . ' ' . ($n === 1 ? $one : $many); }
 
+/* width="..." height="..." for a picture, scaled down to fit in a box: the
+   browsers that don't get their sizes from style.css (Netscape) need them. */
+function dims(string $file, int $width, int $height): string {
+    $size = @getimagesize(site_file($file));
+    if (!$size || !$size[0] || !$size[1]) return '';
+    $scale = min(1, $width / $size[0], $height / $size[1]);
+    return ' width="' . max(1, round($size[0] * $scale)) . '" height="' . max(1, round($size[1] * $scale)) . '"';
+}
+
 /* Without an icon of its own, the one the Newton draws for it in Extras: an
    open book for a book, a package for anything else. What is not for the
    Newton itself gets a picture of what it is. */
 function icon(array $e, string $class = ''): string {
-    if (!empty($e['icon'])) return '<img class="icon ' . $class . '" src="data/' . esc($e['icon']) . '" alt="" loading="lazy" decoding="async">';
+    [$w, $h] = $class === 'small' ? [20, 20] : [60, 42];
+    if (!empty($e['icon'])) return '<img class="icon ' . $class . '" src="data/' . esc($e['icon']) . '"' . dims('data/' . $e['icon'], $w, $h) . ' alt="" loading="lazy" decoding="async">';
     $own = in_array($e['kind'], ['book', 'document', 'desktop', 'source', 'disc'], true);
     $title = $e['kind'] === 'document' ? 'Documents only' :
         ($own && $e['kind'] !== 'book' ? KINDS[$e['kind']] : 'No icon of its own: the Newton shows this one');
-    return '<img class="icon default ' . $class . '" src="icons/' . ($own ? $e['kind'] : 'package') . '.png" alt="" title="' . $title . '" loading="lazy">';
+    return '<img class="icon default ' . $class . '" src="icons/' . ($own ? $e['kind'] : 'package') . '.png"' . dims('icons/' . ($own ? $e['kind'] : 'package') . '.png', $w, $h) . ' alt="" title="' . $title . '" loading="lazy">';
 }
 
 /* $q, $role: the search and the "includes" filter, to name the package that
