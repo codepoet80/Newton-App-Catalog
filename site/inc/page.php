@@ -18,7 +18,7 @@ function param(string $name): string {
 function asset(string $file): string { return $file . '?v=' . @filemtime(site_file($file)); }
 
 /* The top of a page. $page: title, description, path (its address), and for a
-   link preview image (under the site), alt, and noindex. */
+   link preview image (under the site), its size and alt, and noindex. */
 function page_top(array $page = []): void {
     header('Content-Type: text/html; charset=utf-8');
     $name = $page['title'] ?? NAME;
@@ -26,7 +26,7 @@ function page_top(array $page = []): void {
     $about = $page['description'] ?? ABOUT;
     $url = SITE . ($page['path'] ?? '');
     $image = $page['image'] ?? null;
-    $size = $image ? @getimagesize(site_file($image)) : [1200, 630];
+    $size = $page['size'] ?? ($image ? @getimagesize(site_file($image)) : [1200, 630]);
     $alt = $image ? $page['alt'] : 'The Newton App Catalog: a MessagePad logo beside screenshots of Super Newtris, Deep Green chess and Lathe';
     $tags = ['og:type' => 'website', 'og:site_name' => NAME, 'og:title' => $name, 'og:description' => $about, 'og:url' => $url,
         'og:image' => SITE . ($image ?? 'og-image.png')];
@@ -52,7 +52,7 @@ function page_top(array $page = []): void {
 <?php foreach ($tags as $k => $v): ?>
 <meta property="<?= $k ?>" content="<?= esc($v) ?>">
 <?php endforeach ?>
-<meta name="twitter:card" content="<?= $image ? 'summary' : 'summary_large_image' ?>">
+<meta name="twitter:card" content="<?= $size && $size[0] >= 1200 ? 'summary_large_image' : 'summary' ?>">
 <link rel="icon" href="favicon.ico" sizes="32x32">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="<?= asset('style.css') ?>">

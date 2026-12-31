@@ -111,13 +111,21 @@ $shots = $e['screenshots'] ?? [];
 $kind = KINDS[$e['kind']] ?? $e['kind'];
 $about = $e['description'] ?? '';
 
-$preview = $shots && empty($e['contentNote']) ? 'data/' . $shots[0] : null;
+// the picture for link previews: drawn by preview.php where PHP has GD, else the screenshot itself
+$shot = $shots && empty($e['contentNote']) ? 'data/' . $shots[0] : null;
+$preview = $shot;
+if (function_exists('imagecreatetruecolor') && ($shot || !empty($e['icon']))) {
+    $made = array_map(function ($f) { return (int)@filemtime(site_file($f)); },
+        array_filter(['preview.php', $shot, !empty($e['icon']) ? 'data/' . $e['icon'] : null]));
+    $preview = 'preview.php?id=' . rawurlencode($e['id']) . '&v=' . max($made);   // v: sites keep a picture until its address changes
+}
 page_top([
     'title' => $e['title'],
     'description' => $about !== '' ? excerpt($about, 280) : $e['title'] . ': ' . lower($kind) . ' for the Apple Newton, in the Newton App Catalog.',
     'path' => entry_url($e['id']),
     'image' => $preview,
-    'alt' => ($preview && substr($preview, -4) === '.jpg' ? 'Photo of ' : 'Screenshot of ') . $e['title'],
+    'size' => $preview !== $shot ? [1200, 630] : null,
+    'alt' => ($shot ? (substr($shot, -4) === '.jpg' ? 'Photo of ' : 'Screenshot of ') : 'Icon of ') . $e['title'],
 ]);
 ?>
 <main>

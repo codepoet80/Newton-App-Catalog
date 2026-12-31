@@ -53,6 +53,7 @@ Results from a real Newton, for apps the emulator could not open, are kept by ha
 - `tools/upload.py`: sends the packages to Azure (standard library only, SharedKey auth).
 - `site/`: the web catalog.
   - `index.php` (home), `browse.php` (search and filters), `app.php?id=` (an entry), `dev.php?sig=` (a developer), `pkg.php?sha1=` (a package file), `wanted.php`.
+  - `preview.php?id=`: draws an entry's picture for link previews, the screenshot with the icon as a badge. It needs PHP's GD extension; without it, previews show the plain screenshot.
   - `inc/data.php`: prepares the data. The first page asked for after a data file changes reads the whole catalog once and keeps a compact copy in the server's temporary folder; there is nothing to build or clear.
   - `inc/page.php`: the frame around every page, tiles, icons, link preview tags.
   - `site.js`: conveniences only (results as you type, arrows on the home page's rows). `old-links.js` sends on the addresses the site used to have (`/#/app/<id>`).
