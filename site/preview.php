@@ -1,6 +1,7 @@
 <?php
 /* The picture for an entry's link previews: preview.php?id=games-windfall
-   The middle of the screenshot, close up, with the icon as a badge on it. */
+   The middle of the screenshot, close up, with the icon as a badge
+   on it and the catalog's name. */
 require __DIR__ . '/inc/page.php';
 
 const WIDTH = 1200;
@@ -57,6 +58,11 @@ if ($icon && $i = load($icon)) {
     $scale = max(1, 2 * floor($size * 0.76 / max($w, $h) / 2));   // whole pixels, so that it stays sharp
     imagecopyresized($im, $i, (int)($x + ($size - $w * $scale) / 2), (int)($y + ($size - $h * $scale) / 2), 0, 0,
         (int)($w * $scale), (int)($h * $scale), $w, $h);
+}
+
+// the catalog's name and logo, in the upper left corner: a picture, so that no font is needed
+if ($label = @imagecreatefrompng(site_file('preview-label.png'))) {
+    imagecopy($im, $label, 60, 60, 0, 0, imagesx($label), imagesy($label));
 }
 
 $out = imagecreatetruecolor(WIDTH, HEIGHT);
