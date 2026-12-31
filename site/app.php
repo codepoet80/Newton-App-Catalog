@@ -239,10 +239,10 @@ if ($packages) {
         if ($n) $flags[] = 'also included with ' . plural($n, 'other entry', 'other entries');
         $role = $p['role'] ?? 'main';
         $parts = explode('/', $p['file']);
-        echo '<tr><td>', !empty($p['download']) ? '<a href="' . esc(file_url($p['download'])) . '" download>' . esc(end($parts)) . '</a>' : esc($p['file']),
-            '</td><td>', esc($p['name']), $role !== 'main' ? ' <span class="role">' . esc(ROLES[$role] ?? $role) . '</span>' : '',
+        echo '<tr><td class="long">', !empty($p['download']) ? '<a href="' . esc(file_url($p['download'])) . '" download>' . esc(end($parts)) . '</a>' : esc($p['file']),
+            '</td><td class="long">', esc($p['name']), $role !== 'main' ? ' <span class="role">' . esc(ROLES[$role] ?? $role) . '</span>' : '',
             '</td><td>', esc(version($p)), '</td><td>', esc($p['created'] ?? ''), '</td><td>', size_text($p['size']), "</td></tr>\n",
-            '<tr><td></td><td colspan="4" class="mono">', !empty($p['copyright']) ? esc($p['copyright']) . '<br>' : '', esc(implode(' · ', $flags)), '<br>',
+            '<tr><td class="blank"></td><td colspan="4" class="mono long">', !empty($p['copyright']) ? esc($p['copyright']) . '<br>' : '', esc(implode(' · ', $flags)), '<br>',
             implode('<br>', array_map('part', $p['parts'])), '<br>SHA-1 ', esc($p['sha1']);
         if ($n) {
             echo '<div class="also">Also included with ', links($also),
@@ -268,8 +268,8 @@ if (!empty($more['files'])) {
     echo '<h2>All files</h2><table class="files"><tr><th>File</th><th>What</th><th>Size</th><th>Original at UNNA</th></tr>', "\n";
     foreach ($more['files'] as $f) {
         $url = !empty($f['download']) ? file_url($f['download']) : (!empty($f['src']) ? 'data/' . $f['src'] : null);
-        echo '<tr><td>', $url ? '<a href="' . esc($url) . '">' . esc($f['file']) . '</a>' : esc($f['file']), '</td><td>',
-            esc($f['role'] === 'document' ? DOC_KINDS[$f['kind'] ?? ''] ?? 'document' : $f['role']), '</td><td>', size_text($f['size']), '</td><td>',
+        echo '<tr><td class="long">', $url ? '<a href="' . esc($url) . '">' . esc($f['file']) . '</a>' : esc($f['file']), '</td><td>',
+            esc($f['role'] === 'document' ? DOC_KINDS[$f['kind'] ?? ''] ?? 'document' : $f['role']), '</td><td>', size_text($f['size']), '</td><td class="long">',
             unna_link($e, $f, $more['files']), "</td></tr>\n";
     }
     echo "</table>\n";

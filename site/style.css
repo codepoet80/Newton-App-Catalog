@@ -159,6 +159,18 @@ p.doclinks { margin: 8px 14px 12px; font-size: 14px; font-weight: 600; }
 .card .shot.photo { image-rendering: auto; }
 /* a phone: the filters are as tall as half the screen, so they scroll away */
 @media (max-width: 600px) { #filters { position: static; } }
+/* and the tables fit: file names may break anywhere, and what is said about a
+   package goes under its file name */
+#detail { word-wrap: break-word; }
+@media (max-width: 600px) {
+  table.files { font-size: 13px; }
+  table.files th, table.files td { padding: 6px 4px; }
+  table.files .long { word-break: break-word; overflow-wrap: anywhere; }
+  table.files .blank { display: none; }
+  .head > div { min-width: 0; }
+  .head h1 { overflow-wrap: anywhere; }
+}
+@media (max-width: 360px) { table.files { font-size: 12px; } table.files th, table.files td { padding: 6px 3px; } }
 
 /* ------------------------------------------------ browsers without grid
    Such as the TouchPad's, from 2011: words, floats and fixed widths. */

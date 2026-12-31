@@ -20,7 +20,7 @@ foreach (catalog('list') as $row) {
     foreach ($e['packages'] as $p) {
         if (empty($p['damaged'])) continue;
         echo '<tr><td>', $first ? icon($e) : '', '</td><td>', $first ? '<a href="' . entry_url($e['id']) . '">' . esc($e['title']) . '</a><div class="sub">' .
-            esc(KINDS[$e['kind']] ?? $e['kind']) . ' · ' . esc(implode(' / ', $e['category'])) . '</div>' : '', '</td><td>', esc($p['file']),
+            esc(KINDS[$e['kind']] ?? $e['kind']) . ' · ' . esc(implode(' / ', $e['category'])) . '</div>' : '', '</td><td class="long">', esc($p['file']),
             !empty($p['name']) ? '<div class="sub">' . esc($p['name']) . '</div>' : '', '</td><td>', esc($p['damaged']), "</td></tr>\n";
         $first = false;
     }
