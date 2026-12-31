@@ -3,7 +3,8 @@
    inside @supports, which browsers without that layout skip. */
 header, main, footer, section, details, summary { display: block; }
 summary { display: list-item; }
-* { box-sizing: border-box; }
+* { -webkit-box-sizing: border-box; -moz-box-sizing: border-box; box-sizing: border-box; }
+.check { vertical-align: -1px; }
 body {
   margin: 0;
   font: 15px/1.45 -apple-system, "Helvetica Neue", Helvetica, Arial, sans-serif;
@@ -174,7 +175,7 @@ p.doclinks { margin: 8px 14px 12px; font-size: 14px; font-weight: 600; }
 
 /* ------------------------------------------------ browsers without grid
    Such as the TouchPad's, from 2011: words, floats and fixed widths. */
-header .navlinks { float: right; }
+header .navlinks { float: right; margin-top: 6px; }
 .badge, .chips a { display: inline-block; margin: 0 2px 4px 0; }
 .hero { position: relative; min-height: 340px; }
 .collage { position: absolute; right: 0; top: 28px; width: 360px; }
@@ -191,7 +192,19 @@ header .navlinks { float: right; }
 .crop.whole .shot { display: inline; margin: 0; vertical-align: middle; }
 .card .noshot { height: 249px; padding: 90px 0 0; text-align: center; }
 .card-body { height: 146px; overflow: hidden; }
-.tile { min-height: 154px; }
+/* as many tiles in a line as the grid would have, and the icons in a box of
+   one height, so that the titles line up */
+.tile { min-height: 134px; }
+.tile .picture { height: 42px; line-height: 40px; }
+.tile .picture .icon { vertical-align: middle; }
+@media (min-width: 352px) { .tile { width: 48.4%; margin: 0 .3% 12px; } }
+@media (min-width: 514px) { .tile { width: 31.7%; margin: 0 .3% 12px; } }
+@media (min-width: 676px) { .tile { width: 23.60%; margin: 0 .3% 12px; } }
+@media (min-width: 838px) { .tile { width: 18.70%; margin: 0 .3% 12px; } }
+@media (min-width: 1000px) { .tile { width: 15.42%; margin: 0 .3% 12px; } }
+@media (min-width: 1162px) { .tile { width: 13.04%; margin: 0 .3% 12px; } }
+@media (min-width: 1324px) { .tile { width: 11.25%; margin: 0 .3% 12px; } }
+@media (min-width: 960px) { #detail .tile { width: 18.3%; } }
 .card-title .icon.small { vertical-align: middle; margin-right: 6px; }
 .head { overflow: hidden; }
 .head .icon { float: left; margin: 4px 18px 0 0; }
@@ -209,6 +222,7 @@ header .navlinks { float: right; }
 @supports (display: grid) {
   header .navlinks, .row-nav, .head .icon, .lead.one .shots { float: none; }
   .shots img { margin: 0; }
+  header .navlinks { margin-top: 0; margin-left: auto; }
   .badge, .chips a, .head .icon, .lead .shots, .lead.one .shots { margin: 0; }
   .hero { position: static; min-height: 0; }
   .collage { position: relative; right: auto; top: auto; width: auto; }
@@ -221,7 +235,9 @@ header .navlinks { float: right; }
   .crop.whole .shot { display: block; }
   .card .noshot { height: auto; padding: 0; }
   .card-body { height: auto; }
-  .tile { min-height: 132px; }
+  .tile, #detail .tile { min-height: 132px; width: auto; margin: 0; }
+  .tile .picture { height: auto; line-height: inherit; }
+  .tile .picture .icon { display: block; }
   .card-title .icon.small { margin: 0; }
   .head, .lead { overflow: visible; }
   #filters input { flex: 1 1 260px; }

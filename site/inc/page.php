@@ -133,13 +133,13 @@ function tile(array $e, string $q = '', string $role = ''): string {
             if ($role !== '' ? $p[1] === $role : strpos(lower($p[0]), lower($q)) !== false) { $matched = $p; break; }
         }
     }
-    return '<a class="tile" href="' . entry_url($e['id']) . '">' . icon($e) .
+    return '<a class="tile" href="' . entry_url($e['id']) . '"><div class="picture">' . icon($e) . '</div>' .
         '<div class="title">' . esc($e['title']) . (($e['firstPublished'] ?? 0) >= 2026 ?
             ' <span class="added" title="First published in ' . esc($e['firstPublished']) . '">new</span>' : '') . '</div>' .
         ($matched ? '<div class="matched">includes ' . esc($matched[0]) .
             ($matched[1] !== '' && $matched[1] !== 'part' ? ' (' . esc(ROLES[$matched[1]] ?? $matched[1]) . ')' : '') . '</div>' : '') .
         '<div class="sub">' . esc(KINDS[$e['kind']] ?? $e['kind']) . (isset($e['minOS']) ? ' · ' . esc($e['minOS']) . '+' : '') .
-        (isset($e['tested']) ? ' · <span title="' . esc($e['tested']) . '">&#10003;</span>' : '') . "</div></a>\n";
+        (isset($e['tested']) ? ' · <img src="icons/tested.png" class="check" width="11" height="11" alt="tested" title="' . esc($e['tested']) . '">' : '') . "</div></a>\n";
 }
 
 function size_text($n): string {

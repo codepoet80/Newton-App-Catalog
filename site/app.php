@@ -230,7 +230,7 @@ if ($packages) {
     echo '<h2>Packages</h2><table class="files"><tr><th>Package</th><th>Name</th><th>Version</th><th>Date</th><th>Size</th></tr>', "\n";
     foreach ($packages as $p) {
         $flags = [];
-        if (!empty($p['damaged'])) $flags[] = '⚠ damaged in the archive: ' . $p['damaged'];
+        if (!empty($p['damaged'])) $flags[] = 'damaged in the archive: ' . $p['damaged'];
         $flags[] = $p['signature'] === 'package1' ? 'Newton 2.x format' : 'Newton 1.x format';
         if (!empty($p['autoRemove'])) $flags[] = 'removes itself after installing';
         if (!empty($p['copyProtected'])) $flags[] = 'copy-protected';
