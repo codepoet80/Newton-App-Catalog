@@ -46,7 +46,7 @@
   // The home page's rows: arrows, when the row is wider than the screen.
   each(document.querySelectorAll('.row'), function (row) {
     var strip = row.querySelector('.strip');
-    if (!strip.scrollBy) return;
+    if (!(window.CSS && CSS.supports && CSS.supports('display', 'grid'))) strip.className += ' line';
     var nav = document.createElement('span');
     nav.className = 'row-nav';
     nav.innerHTML = '<button type="button" aria-label="Scroll left">&#8249;</button>' +
@@ -54,7 +54,11 @@
     row.querySelector('.row-head').appendChild(nav);
     var buttons = nav.children;
     each(buttons, function (b, i) {
-      b.onclick = function () { strip.scrollBy({ left: (i ? 0.9 : -0.9) * strip.clientWidth, behavior: 'smooth' }); };
+      b.onclick = function () {
+        var by = (i ? 0.9 : -0.9) * strip.clientWidth;
+        if (strip.scrollBy && 'scrollBehavior' in strip.style) strip.scrollBy({ left: by, behavior: 'smooth' });
+        else strip.scrollLeft += by;
+      };
     });
     function update() {
       var max = strip.scrollWidth - strip.clientWidth;
