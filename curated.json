@@ -5467,6 +5467,41 @@
    "3.0/MOREFOLD.PKG": "alt"
   }
  },
+ "games-newtondab": {
+  "title": "NewtonDaB",
+  "compat": {
+   "minOS": "2.1",
+   "os1": false,
+   "os20": false,
+   "mp100": false,
+   "mp120_20": false,
+   "emate": false
+  },
+  "firstPublished": 2026,
+  "screenshots": [
+   "screenshots/games-newtondab-author1.png",
+   "screenshots/games-newtondab-author2.png"
+  ],
+  "note": "The pictures are the author's own, from a test simulator. Not tried on a real Newton yet."
+ },
+ "utilites-newtondrift": {
+  "title": "NewtonDrift",
+  "kind": "application",
+  "compat": {
+   "minOS": "2.1",
+   "os1": false,
+   "os20": false,
+   "mp100": false,
+   "mp120_20": false,
+   "emate": false
+  },
+  "firstPublished": 2026,
+  "screenshots": [
+   "screenshots/utilites-newtondrift-author1.png",
+   "screenshots/utilites-newtondrift.png"
+  ],
+  "note": "A test version, not tried on a real Newton yet. DriftMoonlightMail.pkg adds the saver with the owl, and needs NewtonDrift.pkg."
+ },
  "games-newtoncaper": {
   "title": "NewtonCaper",
   "compat": {

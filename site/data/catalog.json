@@ -339353,6 +339353,111 @@
    "descriptionSource": "hand"
   },
   {
+   "id": "games-newtondab",
+   "path": "games/NewtonDaB",
+   "category": [
+    "games"
+   ],
+   "folder": "NewtonDaB",
+   "packages": [
+    {
+     "file": "NewtonDaB_1.0.0.pkg",
+     "sha1": "4ab899032aa616b04b9215f6d4d4f6be5710c4eb",
+     "size": 51400,
+     "name": "NewtonDaB:fstltna",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "(C) 2026 Marisa Giancarla",
+     "created": "2026-12-30",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit applica",
+       "app": "NewtonDaB:fstltna",
+       "title": "NewtonDaB",
+       "viewSize": [
+        240,
+        320
+       ],
+       "viewJustify": 0
+      }
+     ],
+     "download": "added/games/NewtonDaB/NewtonDaB_1.0.0.pkg",
+     "role": "main"
+    }
+   ],
+   "docs": [
+    {
+     "file": "ReadMe-Credits.txt",
+     "kind": "text",
+     "chars": 800
+    },
+    {
+     "file": "README.md",
+     "kind": "text",
+     "chars": 3390
+    },
+    {
+     "file": "LICENSE.txt",
+     "kind": "text",
+     "shared": true,
+     "chars": 35128,
+     "textDownload": "unpacked/0ab3587a6a9d/LICENSE.txt",
+     "textSize": 35128
+    }
+   ],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-31",
+   "provenance": "Version 1.0.0, from the author's GitHub releases, December 2026; also at newtoncity.org. By Marisa Giancarla, under the GNU GPL 3.0. Source code: github.com/fstltna/NewtonDaB",
+   "title": "NewtonDaB",
+   "appSymbols": [
+    "NewtonDaB:fstltna"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "2.1",
+    "os1": false,
+    "os20": false,
+    "os21": true,
+    "mp100": false,
+    "mp120_20": false,
+    "mp2000": true,
+    "emate": false,
+    "viewSize": [
+     240,
+     320
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "fstltna"
+   ],
+   "summary": "NewtonDaB 1.0.0 Dots and Boxes, against the Newton or another person. For the MessagePad 2000 and 2100 (Newton OS 2.1). By Marisa Giancarla. ORIGINAL SOURCE This is a copy. The original, and any newer version, is at Newton City: https://newtoncity.org/index.php/downloads/2208-our-apps/2221-newtondab Source code: https://github.com/fstltna/NewtonDaB FILES NewtonDaB_1.0.0.pkg README.md the author's\u2026",
+   "icon": "icons/games-newtondab.png",
+   "genericIcon": false,
+   "firstPublished": 2026,
+   "screenshots": [
+    "screenshots/games-newtondab-author1.png",
+    "screenshots/games-newtondab-author2.png"
+   ],
+   "note": "The pictures are the author's own, from a test simulator. Not tried on a real Newton yet.",
+   "curated": [
+    "compat",
+    "firstPublished",
+    "note",
+    "screenshots",
+    "title"
+   ],
+   "description": "Dots and Boxes: take turns drawing lines, close a box to claim it and draw again. Three sizes of board, against the Newton at three levels or against another person. A new game, written in 2026 for the MessagePad 2000 and 2100.",
+   "descriptionSource": "hand"
+  },
+  {
    "id": "games-newtondelve",
    "path": "games/NewtonDelve",
    "category": [
@@ -362477,6 +362582,138 @@
     "title"
    ],
    "description": "A HyperLink Manager for NewtNotes documents. It lets HyperNewt link to them. By Adam Tow (Foundation Systems).",
+   "descriptionSource": "hand"
+  },
+  {
+   "id": "utilites-newtondrift",
+   "path": "utilites/NewtonDrift",
+   "category": [
+    "utilites"
+   ],
+   "folder": "NewtonDrift",
+   "packages": [
+    {
+     "file": "DriftMoonlightMail.pkg",
+     "sha1": "a9c2cd3ea13c7cc0562ff9c7ef078d29e34b0aa1",
+     "size": 52328,
+     "name": "DriftMoonlightMail:fstltna",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "(C) 2026 Marisa Giancarla",
+     "created": "2026-12-31",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "A Newton Toolkit applica"
+      }
+     ],
+     "download": "added/utilites/NewtonDrift/DriftMoonlightMail.pkg",
+     "role": "part"
+    },
+    {
+     "file": "NewtonDrift.pkg",
+     "sha1": "0c66c3a641a7cc3aa94aa1a10c921d46caba13db",
+     "size": 27696,
+     "name": "NewtonDrift:fstltna",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "(C) 2026 Marisa Giancarla",
+     "created": "2026-12-31",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit applica",
+       "app": "NewtonDrift:fstltna",
+       "title": "NewtonDrift",
+       "viewSize": [
+        240,
+        280
+       ],
+       "viewJustify": 80
+      }
+     ],
+     "download": "added/utilites/NewtonDrift/NewtonDrift.pkg",
+     "role": "main"
+    }
+   ],
+   "docs": [
+    {
+     "file": "ReadMe-Credits.txt",
+     "kind": "text",
+     "chars": 963
+    },
+    {
+     "file": "README.md",
+     "kind": "text",
+     "chars": 5313
+    },
+    {
+     "file": "SAVERS.md",
+     "kind": "text",
+     "chars": 3301
+    },
+    {
+     "file": "LICENSE.txt",
+     "kind": "text",
+     "shared": true,
+     "chars": 35128,
+     "textDownload": "unpacked/0ab3587a6a9d/LICENSE.txt",
+     "textSize": 35128
+    }
+   ],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2026-12-31",
+   "provenance": "Version 0.6.1, from the author's GitHub releases, December 2026; also at newtoncity.org. By Marisa Giancarla, under the GNU GPL 3.0. Source code: github.com/fstltna/NewtonDrift",
+   "title": "NewtonDrift",
+   "appSymbols": [
+    "NewtonDrift:fstltna"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "2.1",
+    "os1": false,
+    "os20": false,
+    "os21": true,
+    "mp100": false,
+    "mp120_20": false,
+    "mp2000": true,
+    "emate": false,
+    "viewSize": [
+     240,
+     280
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "fstltna"
+   ],
+   "summary": "NewtonDrift 0.6.1 A screen saver, with more savers as packages of their own. For the MessagePad 2000 and 2100 (Newton OS 2.1). By Marisa Giancarla. ORIGINAL SOURCE This is a copy. The original, and any newer version, is at Newton City: https://newtoncity.org/index.php/downloads/2208-our-apps/2222-newtondrift Source code: https://github.com/fstltna/NewtonDrift FILES NewtonDrift.pkg the screen\u2026",
+   "icon": "icons/utilites-newtondrift.png",
+   "genericIcon": false,
+   "firstPublished": 2026,
+   "screenshots": [
+    "screenshots/utilites-newtondrift-author1.png",
+    "screenshots/utilites-newtondrift.png"
+   ],
+   "note": "A test version, not tried on a real Newton yet. DriftMoonlightMail.pkg adds the saver with the owl, and needs NewtonDrift.pkg.",
+   "curated": [
+    "compat",
+    "firstPublished",
+    "kind",
+    "note",
+    "screenshots",
+    "title"
+   ],
+   "description": "A screen saver that takes more savers as packages of their own. Fly through the stars, or watch an owl carry the night post over a sleeping town. It can start by itself when the Newton is left idle. New in 2026, for the MessagePad 2000 and 2100.",
    "descriptionSource": "hand"
   },
   {
