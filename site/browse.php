@@ -2,7 +2,7 @@
 /* The list of everything, with search and filters, in pages. */
 require __DIR__ . '/inc/page.php';
 
-const PER_PAGE = 120;
+define('PER_PAGE', newton() ? 40 : 120);
 $meta = catalog('meta');
 
 $f = [];
@@ -49,6 +49,12 @@ foreach (CURATION as $k => $label) $curation[$k] = $label . ' (' . $meta['curati
 $title = $f['q'] !== '' ? 'Search: ' . $f['q'] : ($f['category'] !== '' ? 'Browse ' . $f['category'] : 'Browse');
 page_top(['title' => $title, 'path' => list_url($f, $page), 'noindex' => $f['q'] !== '' || $f['curation'] !== '']);
 ?>
+<?php if (newton()): ?>
+<?php if (!no_forms()): ?>
+<form action="browse.php" method="get"><input name="q" type="text" value="<?= esc($f['q']) ?>"> <button type="submit">Search</button></form>
+<?php endif ?>
+<p><?php foreach ($categories as $c) echo '<a href="browse.php?category=', rawurlencode($c), '">', esc($c), "</a>\n"; ?></p>
+<?php else: ?>
 <form id="filters" action="browse.php" method="get">
   <input name="q" type="search" value="<?= esc($f['q']) ?>" placeholder="Search titles, descriptions, authors" autocomplete="off">
   <?= select('device', 'Runs on', 'Any Newton', ['mp100' => 'MessagePad 100–130 (Newton 1.x)', 'mp120_20' => 'MessagePad 120/130 (Newton 2.0)',
@@ -61,6 +67,7 @@ page_top(['title' => $title, 'path' => list_url($f, $page), 'noindex' => $f['q']
       'added' => 'Added since (' . $meta['added'] . ')'], $f['origin']) ?>
   <button type="submit">Search</button>
 </form>
+<?php endif ?>
 <main id="results">
 <p id="count"><?= count($found) ?> of <?= $meta['total'] ?><?= $pages > 1 ? ', page ' . $page . ' of ' . $pages : '' ?></p>
 <div class="grid">

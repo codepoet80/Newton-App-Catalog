@@ -53,8 +53,14 @@ function links(array $pairs): string {
     }, $pairs));
 }
 
+/* A document's text, its lines ended with <br> for browsers that don't get
+   "white-space: pre-wrap" from the style sheet. */
+function lines(string $s): string { return str_replace(["\r\n", "\r", "\n"], '<br>', esc($s)); }
+
 function badge(bool $on, string $label, bool $tested = false): string {
-    return '<span class="badge ' . ($tested ? 'tested' : ($on ? 'yes' : 'no')) . '">' . esc($label) . "</span>\n";
+    // the words in "plain" are for browsers without the style sheet, which crosses out what is not
+    return '<span class="badge ' . ($tested ? 'tested' : ($on ? 'yes' : 'no')) . '">' . ($on ? '' : '<span class="plain">not </span>') . esc($label) .
+        '<span class="plain">' . ($tested ? ' (tested)' : '') . "<br></span></span>\n";
 }
 
 function document(array $d, bool $open): string {
@@ -63,13 +69,13 @@ function document(array $d, bool $open): string {
     $h = '<details class="doc"' . ($open ? ' open' : '') . '><summary>' . esc($d['file']) . ' <span class="sub">' . esc(DOC_KINDS[$d['kind']] ?? $d['kind']) .
         ($download ? ' · <a href="' . $download . '">' . ($pdf ? 'open PDF' : 'download') . '</a>' : '') . '</span></summary>';
     if (($d['text'] ?? '') !== '') {
-        $h .= '<div class="desc">' . esc($d['text']) . '</div>';
+        $h .= '<div class="desc">' . lines($d['text']) . '<br></div>';
     } elseif (isset($d['preview'])) {
         // a long document: a file to open, with its first lines here
         $links = [];
         if (!empty($d['textDownload'])) $links[] = '<a href="' . esc(file_url($d['textDownload'])) . '">Read the full text</a> (' . size_text($d['textSize']) . ')';
         if ($download) $links[] = '<a href="' . $download . '">' . ($pdf ? 'Open the PDF' : 'Download the original') . '</a>';
-        $h .= ($d['preview'] !== '' ? '<div class="desc preview">' . esc($d['preview']) . '…</div>' : '') . '<p class="doclinks">' . implode(' · ', $links) . '</p>';
+        $h .= ($d['preview'] !== '' ? '<div class="desc preview">' . lines($d['preview']) . '…<br></div>' : '') . '<p class="doclinks">' . implode(' · ', $links) . '</p>';
     } else {
         $h .= '<p class="sub">No text could be read from this file.</p>';
     }
@@ -103,6 +109,13 @@ if ($e['id'] !== $id) {   // an entry since merged into this one
 }
 // the documents, pictures and files; the id is one the catalog has, so it is safe in a path
 $more = read_json(site_file('data/entries/' . $e['id'] . '.json')) ?? [];
+if (newton()) {
+    require __DIR__ . '/inc/newton.php';
+    if (param('part') !== '') {
+        newton_part($e, $more, param('part'), (int)param('page'));
+        exit;
+    }
+}
 $compat = $e['compat'] ?? null;
 $run = $e['run'] ?? [];
 $real = $e['real'] ?? null;
@@ -215,6 +228,11 @@ $damaged = count(array_filter($packages, function ($p) { return !empty($p['damag
 if ($damaged) {
     echo '<p class="warning">', $damaged === count($packages) ? 'This copy is damaged' : $damaged . ' of its packages are damaged',
         " in the archive (part of the file is missing or garbled), so it may not install. A good copy is wanted.</p>\n";
+}
+
+if (newton()) {
+    newton_sections($e, $more);
+    $packages = $more = [];
 }
 
 $docs = $more['docs'] ?? [];

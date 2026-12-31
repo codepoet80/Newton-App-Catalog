@@ -10,8 +10,71 @@ function esc($s): string { return htmlspecialchars((string)$s, ENT_QUOTES | ENT_
 
 /* A parameter from the address, always a string. */
 function param(string $name): string {
-    $v = $_GET[$name] ?? '';
+    $v = $_GET[$name] ?? $_GET['amp;' . $name] ?? '';   // amp;: Courier asks for a link just as it is written
     return is_string($v) ? trim($v) : '';
+}
+
+/* A Newton's browser (Courier, Oboe, NetHopper, Newt's Cape): it gets the same
+   pages with shorter lists, a plain search box, and pictures it can show. */
+function newton(): bool {
+    return no_forms() || preg_match('/Newton|NetHopper|Newt.?s ?Cape/i', $_SERVER['HTTP_USER_AGENT']);
+}
+
+/* Courier, on the Newton, has no forms. It doesn't say what it is, but
+   everything else does. */
+function no_forms(): bool { return ($_SERVER['HTTP_USER_AGENT'] ?? '') === ''; }
+
+/* The last step for every page, for the oldest browsers:
+   - letters outside ASCII as numbers, which they know better than UTF-8
+   - whole paths in links, as Courier follows no others
+   - a line break at the end of headings and blocks, for Courier
+   - the length up front: Cloudflare may cut the connection right after the last
+     byte, and without it a Newton can't tell that it has the whole page */
+function finish(string $html): string {
+    $base = rtrim(str_replace('\\', '/', dirname($_SERVER['SCRIPT_NAME'] ?? '/')), '/') . '/';
+    $html = preg_replace('/ (href|action)="(?:\.\/|(?=(?:app|browse|dev|pkg|wanted)\.php|data\/))/', ' $1="' . $base, $html) ?? $html;
+    if (no_forms()) $html = preg_replace(['/<\/(h1|h2|summary)>/', '/(?<!<br>|<\/p>|<\/div>|\s)(\s*<\/div>)/'], ['<br></$1>', '<br>$1'], $html) ?? $html;
+    if (newton()) $html = for_newton($html, $base);
+    if (no_forms()) {
+        /* Courier keeps the pages it has shown, and tells them apart by the first
+           39 characters of the address only: a link starts with a code of its own,
+           /?1a2b3c4/app.php?id=..., which index.php takes off again. */
+        $html = preg_replace_callback('/ href="' . preg_quote($base, '/') . '((?:app|browse|dev|pkg)\.php\?[^"]+)"/', function ($m) use ($base) {
+            $to = html_entity_decode($m[1], ENT_QUOTES);
+            return ' href="' . $base . '?' . str_pad(base_convert(substr(md5($to), 0, 9), 16, 36), 7, '0', STR_PAD_LEFT) . '/' . $to . '"';
+        }, $html) ?? $html;
+        // nor does it decode &amp; in one
+        $html = preg_replace_callback('/ href="[^"]*&amp;[^"]*"/', function ($m) { return str_replace('&amp;', '&', $m[0]); }, $html) ?? $html;
+    }
+    if (function_exists('mb_encode_numericentity')) $html = mb_encode_numericentity($html, [0x80, 0x10FFFF, 0, 0x1FFFFF], 'UTF-8');
+    send_length(strlen($html));
+    return $html;
+}
+
+function send_length(int $n): void {
+    if (headers_sent() || ini_get('zlib.output_compression')) return;
+    header('Content-Length: ' . $n);
+    // keeps Cloudflare from changing it on the way, which loses the length
+    if (newton()) header('Cache-Control: no-transform');
+}
+
+function for_newton(string $html, string $base): string {
+    $html = strtr($html, ['&larr; ' => '', ' &rarr;' => '', '×' => 'x', 'type="search"' => 'type="text"']);
+    $html = preg_replace('/<button type="submit">([^<]*)<\/button>/', '<input type="submit" value="$1">', $html) ?? $html;
+    // only the title is the link: Oboe drops a link that holds blocks
+    $html = preg_replace_callback('/<a class="(?:tile|card)"( href="[^"]+")>(.*?)<\/a>/s', function ($m) {
+        if (!preg_match('/<div class="(?:card-)?title">(.*?)<br><\/div>(.*)$/s', $m[2], $x)) return $m[0];
+        $rest = preg_replace(['/<img [^>]*alt="tested"[^>]*>/', '/<\/(?:div|p)>/', '/<[^>]*>/', '/\s*\n\s*/'], ['tested', "\n", '', "\n"], $x[2]);
+        return '<p><a' . $m[1] . '>' . trim(strip_tags($x[1])) . '</a><br>' . str_replace("\n", '<br>', trim($rest)) . '</p>';
+    }, $html) ?? $html;
+    // Oboe shows small GIFs only: an entry's screenshots, and no icons
+    return preg_replace_callback('/<img [^>]*>/', function ($m) use ($base) {
+        if (strpos($m[0], 'alt="tested"')) return 'tested';
+        if (preg_match('/src="data\/(screenshots\/[^"]+)".* alt="(screenshot|photo|emulator screen)"/', $m[0], $x)) {
+            return '<img src="' . $base . 'gif.php?f=' . $x[1] . '" alt="' . $x[2] . '"><br>';
+        }
+        return preg_match('/src="data\/media\/.* title="([^"]+)"/', $m[0], $x) ? $x[1] . '<br>' : '';
+    }, $html) ?? $html;
 }
 
 /* style.css?v=..., so that a changed file is fetched again */
@@ -21,6 +84,7 @@ function asset(string $file): string { return $file . '?v=' . @filemtime(site_fi
    link preview image (under the site), its size and alt, and noindex. */
 function page_top(array $page = []): void {
     header('Content-Type: text/html; charset=utf-8');
+    ob_start('finish');
     $name = $page['title'] ?? NAME;
     $title = $name === NAME ? NAME : $name . ' - ' . NAME;
     $about = $page['description'] ?? ABOUT;
@@ -135,11 +199,11 @@ function tile(array $e, string $q = '', string $role = ''): string {
     }
     return '<a class="tile" href="' . entry_url($e['id']) . '"><div class="picture">' . icon($e) . '</div>' .
         '<div class="title">' . esc($e['title']) . (($e['firstPublished'] ?? 0) >= 2026 ?
-            ' <span class="added" title="First published in ' . esc($e['firstPublished']) . '">new</span>' : '') . '</div>' .
+            ' <span class="added" title="First published in ' . esc($e['firstPublished']) . '">new</span>' : '') . '<br></div>' .
         ($matched ? '<div class="matched">includes ' . esc($matched[0]) .
-            ($matched[1] !== '' && $matched[1] !== 'part' ? ' (' . esc(ROLES[$matched[1]] ?? $matched[1]) . ')' : '') . '</div>' : '') .
+            ($matched[1] !== '' && $matched[1] !== 'part' ? ' (' . esc(ROLES[$matched[1]] ?? $matched[1]) . ')' : '') . '<br></div>' : '') .
         '<div class="sub">' . esc(KINDS[$e['kind']] ?? $e['kind']) . (isset($e['minOS']) ? ' · ' . esc($e['minOS']) . '+' : '') .
-        (isset($e['tested']) ? ' · <img src="icons/tested.png" class="check" width="11" height="11" alt="tested" title="' . esc($e['tested']) . '">' : '') . "</div></a>\n";
+        (isset($e['tested']) ? ' · <img src="icons/tested.png" class="check" width="11" height="11" alt="tested" title="' . esc($e['tested']) . '">' : '') . "<br></div></a>\n";
 }
 
 function size_text($n): string {
@@ -160,6 +224,7 @@ function file_url(string $path): string {
         $proxy = strtolower($_SERVER['HTTP_X_FORWARDED_PROTO'] ?? '');
         if ($proxy === '' && preg_match('/"scheme":"(https?)"/', $_SERVER['HTTP_CF_VISITOR'] ?? '', $m)) $proxy = $m[1];
         if ($proxy === '' && !empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off') $proxy = 'https';
+        if (newton()) $proxy = 'http';
         if ($proxy === 'https' || $proxy !== 'http') $host = preg_replace('/^http:/', $proxy === 'https' ? 'https:' : '', $host);
     }
     return $host === '' ? 'data/' . $path : $host . '/' . $path;
