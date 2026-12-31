@@ -2,7 +2,7 @@
 /* The list of everything, with search and filters, in pages. */
 require __DIR__ . '/inc/page.php';
 
-define('PER_PAGE', newton() ? 40 : 120);
+define('PER_PAGE', newton() ? 15 : 120);
 $meta = catalog('meta');
 
 $f = [];
@@ -53,7 +53,6 @@ page_top(['title' => $title, 'path' => list_url($f, $page), 'noindex' => $f['q']
 <?php if (!no_forms()): ?>
 <form action="browse.php" method="get"><input name="q" type="text" value="<?= esc($f['q']) ?>"> <button type="submit">Search</button></form>
 <?php endif ?>
-<p><?php foreach ($categories as $c) echo '<a href="browse.php?category=', rawurlencode($c), '">', esc($c), "</a>\n"; ?></p>
 <?php else: ?>
 <form id="filters" action="browse.php" method="get">
   <input name="q" type="search" value="<?= esc($f['q']) ?>" placeholder="Search titles, descriptions, authors" autocomplete="off">
@@ -77,7 +76,7 @@ page_top(['title' => $title, 'path' => list_url($f, $page), 'noindex' => $f['q']
 <p class="pages">
 <?php if ($page > 1): ?><a href="<?= esc(list_url($f, $page - 1)) ?>" rel="prev">&larr; Previous</a>
 <?php endif;
-for ($i = 1; $i <= $pages; $i++) echo $i === $page ? "<strong>$i</strong>\n" : '<a href="' . esc(list_url($f, $i)) . "\">$i</a>\n";
+for ($i = 1; $i <= $pages && !newton(); $i++) echo $i === $page ? "<strong>$i</strong>\n" : '<a href="' . esc(list_url($f, $i)) . "\">$i</a>\n";
 if ($page < $pages): ?><a href="<?= esc(list_url($f, $page + 1)) ?>" rel="next">Next &rarr;</a>
 <?php endif ?>
 </p>

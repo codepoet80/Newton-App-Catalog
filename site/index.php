@@ -52,21 +52,24 @@ if ($automatic) {   // the latest additions
     $new = array_slice($new, 0, 12);
 }
 $collage = array_filter(!empty($home['hero']) ? home_items($home['hero'], $rows) : $featured, function ($e) { return isset($e['shot']); });
-$collage = newton() ? [] : array_slice($collage, 0, 3);
+$collage = array_slice($collage, 0, 3);
 
 page_top(['home' => true]);
+if (newton()) {   // a real one runs out of memory on the whole page
+    require __DIR__ . '/inc/newton.php';
+    newton_home($meta, $new, $featured);
+    exit;
+}
 ?>
 <main>
 <div id="home">
 <div class="hero"><div class="hero-text">
   <img src="logo.png" alt="" class="hero-logo" width="72" height="72"><h1>Newton App Catalog</h1>
   <p class="intro"><?= esc($home['intro'] ?? '') ?></p>
-<?php if (!no_forms()): ?>
   <form id="homeSearch" action="browse.php" method="get" role="search">
     <input name="q" type="search" placeholder="Search <?= number_format($meta['total']) ?> titles, descriptions and authors" autocomplete="off">
     <button type="submit">Search</button>
   </form>
-<?php endif ?>
   <div class="chips">
 <?php foreach (array_slice($meta['categories'], 0, 8, true) as $c => $n): ?>
     <a href="browse.php?category=<?= rawurlencode($c) ?>"><?= esc($c) ?> <span><?= $n ?></span></a>

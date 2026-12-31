@@ -3,12 +3,15 @@
    out of memory on long ones: documents are read in parts, and packages,
    documents and files are listed some at a time.
      app.php?id=...&part=doc3&page=2     the document's second page
-     app.php?id=...&part=packages&page=2 */
+     app.php?id=...&part=packages&page=2
+     app.php?id=...&part=screens         its screenshots, one to a page */
 
-const DOC_PAGE = 5000;    // characters
-const DOC_START = 1500;   // as much of the first document as the entry's own page shows
-const LIST_PAGE = 20;
-const LIST_START = 8;
+const DOC_PAGE = 2500;    // characters
+const DOC_START = 500;   // as much of the first document as the entry's own page shows
+const LIST_PAGE = 12;
+const LIST_START = 4;
+const HOME_NEW = 8;
+const HOME_FEATURED = 6;
 
 /* A text cut between words. */
 function pages(string $s, int $max): array {
@@ -58,6 +61,21 @@ function newton_lists(array $e, array $more): array {
     ];
 }
 
+/* The home page: names only. */
+function newton_home(array $meta, array $new, array $featured): void {
+    $names = function (array $items) {
+        return implode('<br>', array_map(function ($e) { return '<a href="' . entry_url($e['id']) . '">' . esc($e['title']) . '</a>'; }, $items));
+    };
+    echo "<main>\n";
+    if (!no_forms()) echo '<form action="browse.php" method="get"><input name="q" type="text"> <button type="submit">Search</button></form>', "\n";
+    echo '<p>', number_format($meta['total']), " titles:\n", implode("\n", array_map(function ($c) {
+        return '<a href="browse.php?category=' . rawurlencode($c) . '">' . esc($c) . '</a>';
+    }, array_keys($meta['categories']))), "</p>\n";
+    echo '<h2>New</h2><p>', $names(array_slice($new, 0, HOME_NEW)), "</p>\n";
+    echo '<h2>Featured</h2><p>', $names(array_slice($featured, 0, HOME_FEATURED)), "</p>\n</main>\n";
+    page_bottom();
+}
+
 /* The entry's own page. */
 function newton_sections(array $e, array $more): void {
     foreach ($more['docs'] ?? [] as $i => $d) {
@@ -84,13 +102,16 @@ function newton_sections(array $e, array $more): void {
 function newton_part(array $e, array $more, string $part, int $page): void {
     $lists = newton_lists($e, $more);
     $doc = preg_match('/^doc(\d+)$/', $part, $m) ? $more['docs'][(int)$m[1]] ?? null : null;
+    if ($part === 'screens' && !empty($e['screenshots'])) $lists['screens'] = ['Screenshots', $e['screenshots'], function ($s) {
+        return '<p><img src="data/' . esc($s) . '" alt="screenshot"></p>' . "\n";
+    }];
     if (!$doc && !isset($lists[$part])) not_found('There is no such page in this entry.');
     if ($doc) {
         $heading = $doc['file'];
         $pages = pages(($doc['text'] ?? '') !== '' ? $doc['text'] : ($doc['preview'] ?? ''), DOC_PAGE);
     } else {
         [$heading, $items, $write] = $lists[$part];
-        $pages = array_chunk($items, LIST_PAGE, true);
+        $pages = array_chunk($items, $part === 'screens' ? 1 : LIST_PAGE, true);
     }
     $page = max(1, min($page, count($pages)));
     page_top(['title' => $heading . ' - ' . $e['title'], 'description' => '', 'path' => entry_url($e['id']), 'noindex' => true]);

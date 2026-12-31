@@ -176,7 +176,10 @@ if ($compat) {
 // the screenshot, with the short description beside it
 if ($shots || $about !== '') {
     echo '<div class="lead', count($shots) === 1 ? ' one' : '', '">';
-    if ($shots) {
+    if ($shots && newton()) {
+        echo '<p><a href="', part_url($e, 'screens'), '">', count($shots) > 1 ? count($shots) . ' screenshots' : 'Screenshot', '</a>',
+            !empty($e['contentNote']) ? ' (' . esc($e['contentNote']) . ')' : '', "</p>\n";
+    } elseif ($shots) {
         echo '<div class="shots">';
         foreach ($shots as $s) {
             // curated.json's contentNote, such as "Contains nudity": shown only when asked for
@@ -219,7 +222,7 @@ if (isset($run['installs'])) {
         $open = $run['open'] ?? '';
         $why = !empty($run['error']) ? $run['error'] : (!empty($run['installErrors']) ? 'did not install' : ($open !== '' && $open !== 'true' ? $open : ''));
         // an untouched NotePad says nothing: leave it out
-        $screen = !empty($run['screenshot']) && empty($run['unchangedScreen']) ? $run['screenshot'] : null;
+        $screen = !newton() && !empty($run['screenshot']) && empty($run['unchangedScreen']) ? $run['screenshot'] : null;
         echo '<h2>Emulator Compatibility</h2><p class="sub">Did not open in Einstein (MessagePad 2000, Newton 2.1)', $why !== '' ? ': ' . esc($why) : '', '.',
             $screen ? ' This is what the screen showed:' : '', '</p>', $screen ? '<div class="shots"><img src="data/' . esc($screen) . '"' . dims('data/' . $screen, 240, 720) . ' alt="emulator screen"></div>' : '', "\n";
     }

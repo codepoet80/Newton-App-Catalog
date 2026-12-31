@@ -11,6 +11,16 @@ page_top(['title' => 'Wanted', 'path' => 'wanted.php',
 <h1>Wanted</h1>
 <p>UNNA's copies of these packages are damaged: part of the file is missing or garbled, so they will not install,
 or will not work once installed. If you have a good copy (from an old disk, a backup or another archive), please send it in.</p>
+<?php
+if (newton()) {
+    foreach (catalog('list') as $row) {
+        if (in_array('damaged', $row['curation'] ?? [], true)) echo '<p><a href="', entry_url($row['id']), '">', esc($row['title']), '</a><br>', esc($row['category']), "</p>\n";
+    }
+    echo "</div></main>\n";
+    page_bottom();
+    exit;
+}
+?>
 <table class="files"><tr><th></th><th>Software</th><th>Package</th><th>What is wrong</th></tr>
 <?php
 foreach (catalog('list') as $row) {

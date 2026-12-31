@@ -1,12 +1,12 @@
 <?php
-/* A screenshot as a small GIF in 16 grays, for the Newton's own browsers:
+/* A screenshot or icon as a small GIF in 16 grays, for the Newton's own browsers:
    gif.php?f=screenshots/games-windfall.png */
 require __DIR__ . '/inc/page.php';
 
 const MAX_BYTES = 16000;   // Oboe takes 16 KB
 
 $file = param('f');
-if (!preg_match('/^screenshots\/[A-Za-z0-9._-]+\.(png|jpg)$/', $file) || !is_file(site_file('data/' . $file))) {
+if (!preg_match('/^(?:screenshots|icons)\/[A-Za-z0-9._-]+\.(png|jpg)$/', $file) || !is_file(site_file('data/' . $file))) {
     http_response_code(404);
     exit;
 }
@@ -22,6 +22,7 @@ function gif($im, int $width, int $grays): string {
     $w = min($width, imagesx($im));
     $h = (int)round(imagesy($im) * $w / imagesx($im));
     $small = imagecreatetruecolor($w, $h);
+    imagefill($small, 0, 0, 0xFFFFFF);   // an icon's background is clear
     imagecopyresampled($small, $im, 0, 0, 0, 0, $w, $h, imagesx($im), imagesy($im));
     $gif = imagecreate($w, $h);
     $step = 255 / ($grays - 1);

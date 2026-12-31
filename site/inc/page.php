@@ -71,10 +71,12 @@ function for_newton(string $html, string $base): string {
         $rest = preg_replace(['/<img [^>]*alt="tested"[^>]*>/', '/<\/(?:div|p)>/', '/<[^>]*>/', '/\s*\n\s*/'], ['tested', "\n", '', "\n"], $x[2]);
         return '<p><a' . $m[1] . '>' . trim(strip_tags($x[1])) . '</a><br>' . str_replace("\n", '<br>', trim($rest)) . '</p>';
     }, $html) ?? $html;
-    // Oboe shows small GIFs only: an entry's screenshots, and no icons
+    // Oboe reads none of these, and a real Newton has little memory to spare
+    if (is_oboe()) $html = preg_replace('/<(?:meta|link) [^>]*>\n?|<script [^>]*><\/script>\n?|<!DOCTYPE html>\n/', '', $html) ?? $html;
+    // Oboe shows small GIFs only, and one to a page: an entry's icon, or a screenshot on a page of its own
     return preg_replace_callback('/<img [^>]*>/', function ($m) use ($base) {
         if (strpos($m[0], 'alt="tested"')) return 'tested';
-        if (preg_match('/src="data\/(screenshots\/[^"]+)".* alt="(screenshot|photo|emulator screen)"/', $m[0], $x)) {
+        if (preg_match('/src="data\/((?:screenshots|icons)\/[^"]+)".* alt="(screenshot|photo|)"/', $m[0], $x)) {
             return '<img src="' . $base . 'gif.php?f=' . $x[1] . '" alt="' . $x[2] . '"><br>';
         }
         return preg_match('/src="data\/media\/.* title="([^"]+)"/', $m[0], $x) ? $x[1] . '<br>' : '';
@@ -131,7 +133,9 @@ function page_top(array $page = []): void {
 <body>
 <header>
   <a href="./" class="brand"><img src="logo.png" alt="" class="logo" width="26" height="26"> Newton App Catalog</a>
+<?php if (!newton()): ?>
   <span class="tagline">Software for the Apple Newton</span>
+<?php endif ?>
   <span class="navlinks"><a href="browse.php" class="navlink">Browse</a>
   <a href="wanted.php" class="navlink">Wanted (<?= catalog('meta')['wanted'] ?>)</a></span>
 </header>
@@ -139,6 +143,10 @@ function page_top(array $page = []): void {
 }
 
 function page_bottom(): void {
+    if (newton()) {
+        echo "</body>\n</html>\n";
+        return;
+    }
     ?>
 <footer>
   Packages and documents are from UNNA, the United Network of Newton Archives, at <a href="http://www.unna.org/">unna.org</a>
