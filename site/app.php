@@ -82,6 +82,26 @@ function document(array $d, bool $open): string {
     return $h . "</details>\n";
 }
 
+/* Each package once: an archive often holds the same file several times, loose
+   and in an archive within. "copies" are the other places it was found. */
+function unique_packages(array $packages): array {
+    $out = [];
+    foreach ($packages as $p) {
+        $k = $p['sha1'] . ' ' . ($p['release'] ?? '');
+        if (!isset($out[$k])) {
+            $out[$k] = $p + ['copies' => []];
+            continue;
+        }
+        // the one with a role of its own stands for them all
+        $rank = function ($p) { return ['main' => 0, 'part' => 2][$p['role'] ?? 'main'] ?? 1; };
+        $old = $out[$k];
+        [$keep, $other] = $rank($p) < $rank($old) ? [$p, $old] : [$old, $p];
+        $keep['copies'] = array_merge($old['copies'], [$other['file']]);
+        $out[$k] = $keep;
+    }
+    return array_values($out);
+}
+
 function part(array $x): string {
     $bits = [$x['type']];
     if (!empty($x['app'])) $bits[] = 'app ' . $x['app'];
@@ -109,6 +129,7 @@ if ($e['id'] !== $id) {   // an entry since merged into this one
 }
 // the documents, pictures and files; the id is one the catalog has, so it is safe in a path
 $more = read_json(site_file('data/entries/' . $e['id'] . '.json')) ?? [];
+$e['packages'] = unique_packages($e['packages'] ?? []);
 if (newton()) {
     require __DIR__ . '/inc/newton.php';
     if (param('part') !== '') {
@@ -207,11 +228,12 @@ if ($real) {
 if (isset($run['installs'])) {
     // extensions, drivers, fonts: installed, not opened
     echo '<h2>Emulator Compatibility</h2><p class="sub">Installed in Einstein (MessagePad 2000, Newton 2.1):</p><ul class="installs">';
+    $said = [];
     foreach ($run['installs'] as $i) {
-        echo '<li>', esc($i['package']), ': ', !empty($i['installed']) ? 'installed' : '<strong>not installed</strong>',
-            !empty($i['messages']) ? '<blockquote class="said">' . implode('<br>', array_map('esc', $i['messages'])) . '</blockquote>' : '', '</li>';
+        $said[] = '<li>' . esc($i['package']) . ': ' . (!empty($i['installed']) ? 'installed' : '<strong>not installed</strong>') .
+            (!empty($i['messages']) ? '<blockquote class="said">' . implode('<br>', array_map('esc', $i['messages'])) . '</blockquote>' : '') . '</li>';
     }
-    echo "</ul>\n";
+    echo implode('', array_unique($said)), "</ul>\n";
 } else {
     if (!empty($run['messages'])) {
         echo '<h2>The Newton said</h2>';
@@ -265,6 +287,10 @@ if ($packages) {
             '</td><td>', esc(version($p)), '</td><td>', esc($p['created'] ?? ''), '</td><td>', size_text($p['size']), "</td></tr>\n",
             '<tr><td class="blank"></td><td colspan="4" class="mono long">', !empty($p['copyright']) ? esc($p['copyright']) . '<br>' : '', esc(implode(' · ', $flags)), '<br>',
             implode('<br>', array_map('part', $p['parts'])), '<br>SHA-1 ', esc($p['sha1']);
+        if ($p['copies']) {
+            $others = count($p['copies']) - 3;
+            echo '<div class="also">The same file is also here as ', esc(implode(', ', array_slice($p['copies'], 0, 3))), $others > 0 ? " and $others more" : '', '</div>';
+        }
         if ($n) {
             echo '<div class="also">Also included with ', links($also),
                 $n > count($also) ? ' and <a href="pkg.php?sha1=' . esc($p['sha1']) . '">' . ($n - count($also)) . ' more</a>' : '', '</div>';
