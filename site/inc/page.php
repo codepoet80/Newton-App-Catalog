@@ -24,6 +24,8 @@ function newton(): bool {
    everything else does. */
 function no_forms(): bool { return ($_SERVER['HTTP_USER_AGENT'] ?? '') === ''; }
 
+function is_oboe(): bool { return strpos($_SERVER['HTTP_USER_AGENT'] ?? '', 'Oboe') !== false; }
+
 /* The last step for every page, for the oldest browsers:
    - letters outside ASCII as numbers, which they know better than UTF-8
    - whole paths in links, as Courier follows no others
@@ -56,6 +58,8 @@ function send_length(int $n): void {
     header('Content-Length: ' . $n);
     // keeps Cloudflare from changing it on the way, which loses the length
     if (newton()) header('Cache-Control: no-transform');
+    // and nginx, which compresses text/html and nothing else unless told to; Oboe takes this type as well
+    if (is_oboe() && !preg_grep('/^Content-Type: image/i', headers_list())) header('Content-Type: application/xhtml+xml; charset=utf-8');
 }
 
 function for_newton(string $html, string $base): string {
