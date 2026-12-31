@@ -172,7 +172,14 @@ header .navlinks { float: right; }
 .row-head h2 { display: inline; }
 .row-nav { float: right; }
 .row-nav button { border-radius: 16px; padding: 0; }
-.card .noshot { padding: 60px 0; text-align: center; }
+/* cards of one height: the picture cut to 248px, a photo in the middle of it */
+.crop { height: 248px; overflow: hidden; background: #fff; border-bottom: 1px solid #d6d0bf; }
+.crop .shot { border: 0; margin-top: -6px; }
+.crop.whole { line-height: 246px; }
+.crop.whole .shot { display: inline; margin: 0; vertical-align: middle; }
+.card .noshot { height: 249px; padding: 90px 0 0; text-align: center; }
+.card-body { height: 146px; overflow: hidden; }
+.tile { min-height: 154px; }
 .card-title .icon.small { vertical-align: middle; margin-right: 6px; }
 .head { overflow: hidden; }
 .head .icon { float: left; margin: 4px 18px 0 0; }
@@ -191,7 +198,13 @@ header .navlinks { float: right; }
   .hero-text { margin-right: 0; }
   #homeSearch input { width: auto; }
   #homeSearch button { padding: 0 20px; }
-  .card .noshot { padding: 0; }
+  .crop { height: auto; border: 0; }
+  .crop .shot { border-bottom: 1px solid #d6d0bf; margin: 0; }
+  .crop.whole { line-height: inherit; }
+  .crop.whole .shot { display: block; }
+  .card .noshot { height: auto; padding: 0; }
+  .card-body { height: auto; }
+  .tile { min-height: 132px; }
   .card-title .icon.small { margin: 0; }
   .head, .lead { overflow: visible; }
   #filters input { flex: 1 1 260px; }

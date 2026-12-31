@@ -21,7 +21,8 @@ function card(array $e): string {
     $shot = $e['shot'] ?? null;
     $text = $e['blurb'] ?? $e['text'] ?? '';
     return '<a class="card" href="' . entry_url($e['id']) . '">' .
-        ($shot ? '<img class="shot' . (substr($shot, -4) === '.jpg' ? ' photo' : '') . '" src="data/' . esc($shot) . '" alt="">'
+        ($shot ? '<div class="crop' . (substr($shot, -4) === '.jpg' ? ' whole' : '') . '"><img class="shot' .
+                (substr($shot, -4) === '.jpg' ? ' photo' : '') . '" src="data/' . esc($shot) . '" alt=""></div>'
             : '<div class="noshot">' . icon($e) . '</div>') .
         '<div class="card-body"><div class="card-title">' . icon($e, 'small') . '<span>' . esc($e['title']) . '</span></div>' .
         '<div class="card-sub">' . esc(KINDS[$e['kind']] ?? $e['kind']) . ' · ' . esc($e['category']) . '</div>' .
