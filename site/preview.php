@@ -1,7 +1,6 @@
 <?php
 /* The picture for an entry's link previews: preview.php?id=games-windfall
-   Social sites cut pictures to a wide strip, or to a square from its middle, so
-   the whole screenshot stands in the middle, with the icon as a badge on it. */
+   The middle of the screenshot, close up, with the icon as a badge on it. */
 require __DIR__ . '/inc/page.php';
 
 const WIDTH = 1200;
@@ -39,18 +38,13 @@ imagefilledrectangle($im, 0, 0, 2 * WIDTH, 2 * HEIGHT, $paper);
 
 $badge = [WIDTH - 260, HEIGHT - 260, 520];   // x, y, size: alone, in the middle
 if ($shot && $s = load($shot)) {
+    // the middle of it, as wide as the picture: the strip that social sites show of a tall screenshot
     $w = imagesx($s);
     $h = imagesy($s);
-    $scale = min(2 * 580 / $h, 2 * 900 / $w);
-    $sw = (int)($w * $scale);
-    $sh = (int)($h * $scale);
-    $x = (int)(WIDTH - $sw / 2);
-    $y = (int)(HEIGHT - $sh / 2);
-    imagefilledrectangle($im, $x + 12, $y + 12, $x + $sw + 12, $y + $sh + 12, $shade);
-    imagefilledrectangle($im, $x - 4, $y - 4, $x + $sw + 3, $y + $sh + 3, $line);
-    imagecopyresampled($im, $s, $x, $y, 0, 0, $sw, $sh, $w, $h);
-    // over the lower right corner, and still inside a square cut from the middle
-    $badge = [min($x + $sw - 130, WIDTH + HEIGHT - 290), $y + $sh - 290, 260];
+    $cw = min($w, $h * WIDTH / HEIGHT);
+    $ch = $cw * HEIGHT / WIDTH;
+    imagecopyresampled($im, $s, 0, 0, (int)(($w - $cw) / 2), (int)(($h - $ch) / 2), 2 * WIDTH, 2 * HEIGHT, (int)$cw, (int)$ch);
+    $badge = [2 * WIDTH - 440, 2 * HEIGHT - 440, 380];   // the lower right corner
 }
 if ($icon && $i = load($icon)) {
     [$x, $y, $size] = $badge;
