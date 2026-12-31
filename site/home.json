@@ -1,5 +1,5 @@
 {
- "_about": "The home page, edited by hand: the site reads this file as it is, so a change shows on the next reload. intro: the paragraph under the title. hero: the three screenshots in the collage at the top (entry ids; by default the first featured ones with a screenshot). featured and new: entry ids (from the entry's address, #/app/<id>), in the order shown, each a string or {\"id\": ..., \"blurb\": \"...\"} to say something other than the entry's description. An empty new list shows the latest additions (additions.json) instead.",
+ "_about": "The home page, edited by hand: the site reads this file as it is, so a change shows on the next reload. intro: the paragraph under the title. hero: the three screenshots in the collage at the top (entry ids; by default the first featured ones with a screenshot). featured and new: entry ids (from the entry's address, app.php?id=<id>), in the order shown, each a string or {\"id\": ..., \"blurb\": \"...\"} to say something other than the entry's description. An empty new list shows the latest additions (additions.json) instead.",
  "intro": "Visually explore the UNNA (United Network of Newton Archives) with nearly every program, book and font made for Apple's Newton in the archive, Plus new packages from Newton Archive.",
  "hero": [
   "games-supernewtris2-0",

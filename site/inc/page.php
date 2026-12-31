@@ -1,0 +1,156 @@
+<?php
+/* What every page shares: the frame around it, and tiles, icons and links. */
+require __DIR__ . '/data.php';
+
+const SITE = 'https://www.newtonarchive.org/';   // for link previews, which need whole addresses
+const NAME = 'Newton App Catalog';
+const ABOUT = 'Visually explore the United Network of Newton Archives: nearly every program, book and font made for Apple’s Newton, plus new packages from Newton Archive. Each is described, searchable, and tested in an emulator.';
+
+function esc($s): string { return htmlspecialchars((string)$s, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8'); }
+
+/* A parameter from the address, always a string. */
+function param(string $name): string {
+    $v = $_GET[$name] ?? '';
+    return is_string($v) ? trim($v) : '';
+}
+
+/* style.css?v=..., so that a changed file is fetched again */
+function asset(string $file): string { return $file . '?v=' . @filemtime(site_file($file)); }
+
+/* The top of a page. $page: title, description, path (its address), and for a
+   link preview image (under the site), alt, and noindex. */
+function page_top(array $page = []): void {
+    header('Content-Type: text/html; charset=utf-8');
+    $name = $page['title'] ?? NAME;
+    $title = $name === NAME ? NAME : $name . ' - ' . NAME;
+    $about = $page['description'] ?? ABOUT;
+    $url = SITE . ($page['path'] ?? '');
+    $image = $page['image'] ?? null;
+    $size = $image ? @getimagesize(site_file($image)) : [1200, 630];
+    $alt = $image ? $page['alt'] : 'The Newton App Catalog: a MessagePad logo beside screenshots of Super Newtris, Deep Green chess and Lathe';
+    $tags = ['og:type' => 'website', 'og:site_name' => NAME, 'og:title' => $name, 'og:description' => $about, 'og:url' => $url,
+        'og:image' => SITE . ($image ?? 'og-image.png')];
+    if ($size) $tags += ['og:image:width' => $size[0], 'og:image:height' => $size[1]];
+    $tags['og:image:alt'] = $alt;
+    ?>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title><?= esc($title) ?></title>
+<meta name="description" content="<?= esc($about) ?>">
+<?php if (!empty($page['noindex'])): ?>
+<meta name="robots" content="noindex">
+<?php else: ?>
+<link rel="canonical" href="<?= esc($url) ?>">
+<?php endif ?>
+<meta name="theme-color" content="#1d1d1b">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<?php foreach ($tags as $k => $v): ?>
+<meta property="<?= $k ?>" content="<?= esc($v) ?>">
+<?php endforeach ?>
+<meta name="twitter:card" content="<?= $image ? 'summary' : 'summary_large_image' ?>">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="<?= asset('style.css') ?>">
+<?php if (!empty($page['home'])): ?>
+<script src="<?= asset('old-links.js') ?>"></script>
+<?php endif ?>
+</head>
+<body>
+<header>
+  <a href="./" class="brand"><img src="logo.png" alt="" class="logo" width="26" height="26"> Newton App Catalog</a>
+  <span class="tagline">Software for the Apple Newton</span>
+  <span class="navlinks"><a href="browse.php" class="navlink">Browse</a>
+  <a href="wanted.php" class="navlink">Wanted (<?= catalog('meta')['wanted'] ?>)</a></span>
+</header>
+<?php
+}
+
+function page_bottom(): void {
+    ?>
+<footer>
+  Packages and documents are from UNNA, the United Network of Newton Archives, at <a href="http://www.unna.org/">unna.org</a>
+  (a 2006 snapshot, and files added there since), and software added since. Compatibility is
+  inferred from each package unless marked as tested.
+</footer>
+<script src="<?= asset('site.js') ?>"></script>
+</body>
+</html>
+<?php
+}
+
+function not_found(string $what): void {
+    http_response_code(404);
+    page_top(['title' => 'Not found', 'noindex' => true]);
+    echo '<main><div id="detail">', back_link(), '<h1>Not found</h1><p>', esc($what), '</p></div></main>';
+    page_bottom();
+    exit;
+}
+
+/* "All software", or the filtered list the reader came from. */
+function back_link(): string {
+    $from = parse_url($_SERVER['HTTP_REFERER'] ?? '') ?: [];
+    $here = preg_replace('/:\d+$/', '', $_SERVER['HTTP_HOST'] ?? '');
+    $list = ($from['host'] ?? '') === $here && basename($from['path'] ?? '') === 'browse.php' && !empty($from['query']);
+    return '<a class="back" href="browse.php' . ($list ? '?' . esc($from['query']) : '') . '">&larr; ' .
+        ($list ? 'Back to the list' : 'All software') . '</a>';
+}
+
+function entry_url(string $id): string { return 'app.php?id=' . rawurlencode($id); }
+function plural(int $n, string $one, string $many): string { return $n . ' ' . ($n === 1 ? $one : $many); }
+
+/* Without an icon of its own, the one the Newton draws for it in Extras: an
+   open book for a book, a package for anything else. What is not for the
+   Newton itself gets a picture of what it is. */
+function icon(array $e, string $class = ''): string {
+    if (!empty($e['icon'])) return '<img class="icon ' . $class . '" src="data/' . esc($e['icon']) . '" alt="" loading="lazy" decoding="async">';
+    $own = in_array($e['kind'], ['book', 'document', 'desktop', 'source', 'disc'], true);
+    $title = $e['kind'] === 'document' ? 'Documents only' :
+        ($own && $e['kind'] !== 'book' ? KINDS[$e['kind']] : 'No icon of its own: the Newton shows this one');
+    return '<img class="icon default ' . $class . '" src="icons/' . ($own ? $e['kind'] : 'package') . '.png" alt="" title="' . $title . '" loading="lazy">';
+}
+
+/* $q, $role: the search and the "includes" filter, to name the package that
+   matched when the title did not. */
+function tile(array $e, string $q = '', string $role = ''): string {
+    $matched = null;
+    if ($q !== '' && strpos(lower($e['title']), lower($q)) === false) {
+        foreach ($e['others'] ?? [] as $p) {
+            if ($role !== '' ? $p[1] === $role : strpos(lower($p[0]), lower($q)) !== false) { $matched = $p; break; }
+        }
+    }
+    return '<a class="tile" href="' . entry_url($e['id']) . '">' . icon($e) .
+        '<div class="title">' . esc($e['title']) . (($e['firstPublished'] ?? 0) >= 2026 ?
+            ' <span class="added" title="First published in ' . esc($e['firstPublished']) . '">new</span>' : '') . '</div>' .
+        ($matched ? '<div class="matched">includes ' . esc($matched[0]) .
+            ($matched[1] !== '' && $matched[1] !== 'part' ? ' (' . esc(ROLES[$matched[1]] ?? $matched[1]) . ')' : '') . '</div>' : '') .
+        '<div class="sub">' . esc(KINDS[$e['kind']] ?? $e['kind']) . (isset($e['minOS']) ? ' · ' . esc($e['minOS']) . '+' : '') .
+        (isset($e['tested']) ? ' · <span title="' . esc($e['tested']) . '">&#10003;</span>' : '') . "</div></a>\n";
+}
+
+function size_text($n): string {
+    return $n >= 1048576 ? number_format($n / 1048576, 1) . ' MB' : ($n >= 1024 ? round($n / 1024) . ' KB' : $n . ' bytes');
+}
+
+// release: from the folder's name, where one entry holds several versions
+function version(array $p): string { return (string)(($p['release'] ?? '') ?: (($p['version'] ?? '') ?: '')); }
+
+/* A package or document, served from the package host (Azure) when there is one.
+   packageHost is plain HTTP, for Newtons; a page loaded over HTTPS takes the
+   same files over HTTPS, as browsers block plain downloads from it. Behind a
+   proxy (Cloudflare) that says nothing, "//host" leaves it to the browser. */
+function file_url(string $path): string {
+    static $host = null;
+    if ($host === null) {
+        $host = rtrim((read_json(site_file('config.json')) ?? [])['packageHost'] ?? '', '/');
+        $proxy = strtolower($_SERVER['HTTP_X_FORWARDED_PROTO'] ?? '');
+        if ($proxy === '' && preg_match('/"scheme":"(https?)"/', $_SERVER['HTTP_CF_VISITOR'] ?? '', $m)) $proxy = $m[1];
+        if ($proxy === '' && !empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off') $proxy = 'https';
+        if ($proxy === 'https' || $proxy !== 'http') $host = preg_replace('/^http:/', $proxy === 'https' ? 'https:' : '', $host);
+    }
+    return $host === '' ? 'data/' . $path : $host . '/' . $path;
+}

@@ -2,7 +2,7 @@
 
 A catalog of Apple Newton software, in the spirit of the webOS App Museum: every title from the United Network of Newton Archives (UNNA), with metadata read from the packages themselves, Extras icons, screenshots taken in the Einstein emulator, and device compatibility.
 
-The site (`site/`) is static: `index.html`, `app.js` and `style.css` read `site/data/catalog.json` (and `emulator.json`), so it can be hosted anywhere. An on-device browser for the Newton is planned.
+The site (`site/`) is a few plain PHP pages that read `site/data/catalog.json` (and `emulator.json`): no database, no framework, no build step. The pages work without JavaScript, so old machines can use them, and each entry has its own address and link preview. An on-device browser for the Newton is planned.
 
 ## Building the data
 
@@ -52,6 +52,11 @@ Results from a real Newton, for apps the emulator could not open, are kept by ha
 - `tools/screenshots.py`: runs the apps in Einstein (screenshots repacked as 4-bit PNGs by `tools/pngpack.py`). Apps that did not open keep what the screen showed (often an error or a registration dialog), shown separately on the site. It uses its own Einstein, built by `tools/build_einstein.sh`: the one in `../Einstein` plus `tools/einstein-owner-name.patch`, so the screens show "Newton User" and never your name. Without it, the tool stops.
 - `tools/upload.py`: sends the packages to Azure (standard library only, SharedKey auth).
 - `site/`: the web catalog.
+  - `index.php` (home), `browse.php` (search and filters), `app.php?id=` (an entry), `dev.php?sig=` (a developer), `pkg.php?sha1=` (a package file), `wanted.php`.
+  - `inc/data.php`: prepares the data. The first page asked for after a data file changes reads the whole catalog once and keeps a compact copy in the server's temporary folder; there is nothing to build or clear.
+  - `inc/page.php`: the frame around every page, tiles, icons, link preview tags.
+  - `site.js`: conveniences only (results as you type, arrows on the home page's rows). `old-links.js` sends on the addresses the site used to have (`/#/app/<id>`).
+  - `style.css`: the plain rule first, the modern one after it, so that old browsers get a simple page.
 
 ## curated.json
 
@@ -160,16 +165,16 @@ same app (another version?), and runs the emulator for the new entry. Then:
 `site/home.json`, edited by hand and read by the site as it is (no rebuild):
 `intro` (the paragraph under the title), `hero` (the three screenshots in the
 collage), `featured` and `new` (entry ids in the order shown; an entry's id is
-in its address, `#/app/<id>`). An item can be `{"id": ..., "blurb": "..."}`
+in its address, `app.php?id=<id>`). An item can be `{"id": ..., "blurb": "..."}`
 to say something other than the entry's description. An empty `new` shows the
 latest additions from `additions.json`. The full list with filters is at
-`#/browse`; the home page's search and category links open it filtered
-(`#/browse?q=chess`, `#/browse?category=games`).
+`browse.php`; the home page's search and category links open it filtered
+(`browse.php?q=chess`, `browse.php?category=games`).
 
 ## Deploying
 
-The site is `site/`: static files, no server code, no build step. On the web
-server:
+The site is `site/`: PHP 7.4 or later with its standard extensions (128 MB
+`memory_limit` is enough), no build step. On the web server:
 
 ```sh
 git clone https://github.com/codepoet80/Newton-App-Catalog.git
@@ -178,7 +183,19 @@ git -C Newton-App-Catalog pull   # to update
 ```
 
 Downloads come from the storage container in `site/config.json`, so the
-server needs nothing else. Turn on gzip for `.json` (the catalog is 7 MB,
-under 1 MB compressed). Rebuilding the data (`extract.py`, `screenshots.py`)
+server needs nothing else. For nginx, the site's `server` block needs PHP and
+`index.php` as an index page (the socket's name depends on the PHP version):
+
+```nginx
+index index.php index.html;
+location ~ \.php$ {
+    try_files $uri =404;
+    include fastcgi_params;
+    fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
+    fastcgi_pass unix:/run/php/php-fpm.sock;
+}
+```
+
+To try it locally: `php -S localhost:8000 -t site`. Rebuilding the data (`extract.py`, `screenshots.py`)
 needs the UNNA mirror, the additions and the tools in `Newton-Toolkit`; the
 server doesn't.
