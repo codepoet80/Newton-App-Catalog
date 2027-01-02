@@ -18,13 +18,13 @@ What goes where in the container, laid out as the mirror is:
 The site links a file that lies loose in the mirror to its own path, and only
 what came out of an archive to unpacked/. unpacked/ is content-addressed: a
 name never changes and is never sent twice. A file under unna/ or added/
-already there with another size is reported, and replaced only with --update.
+already there with other contents is reported, and replaced only with --update.
 
 The container is listed first, so a run sends only what is missing. Then
 site/config.json gets packageHost = public_host, so the site's download
 links point at the container.
 """
-import argparse, base64, json, mimetypes, os, socket, sys, time, urllib.error, urllib.parse, urllib.request
+import argparse, base64, hashlib, json, mimetypes, os, socket, sys, time, urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -62,7 +62,7 @@ class Container:
             time.sleep(2 ** (attempt + 1))
 
     def listing(self, prefix=''):
-        """{name: size} of every blob under prefix."""
+        """{name: (size, MD5 in base64 or None)} of every blob under prefix."""
         out, marker = {}, None
         while True:
             q = {'restype': 'container', 'comp': 'list', 'maxresults': '5000'}
@@ -72,7 +72,8 @@ class Container:
                 q['marker'] = marker
             root = ET.fromstring(self._call('GET', query=q))
             for b in root.iter('Blob'):
-                out[b.findtext('Name')] = int(b.findtext('Properties/Content-Length') or 0)
+                out[b.findtext('Name')] = (int(b.findtext('Properties/Content-Length') or 0),
+                                           b.findtext('Properties/Content-MD5') or None)
             marker = root.findtext('NextMarker')
             if not marker:
                 return out
@@ -102,6 +103,16 @@ class Container:
         self._call('PUT', name, query={'comp': 'blocklist'}, body=xml.encode(), headers=props)
 
 
+def differs(path, size, there):
+    """Another size, or the same size with other contents. Azure has no MD5 of files sent in blocks."""
+    if there[0] != size:
+        return True
+    if not there[1]:
+        return False
+    with open(path, 'rb') as f:
+        return base64.b64encode(hashlib.file_digest(f, 'md5').digest()).decode() != there[1]
+
+
 def walk(top, prefix):
     """(blob name, local path) for every file under top, without what macOS leaves behind."""
     for dp, dn, fn in os.walk(top):
@@ -116,7 +127,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('--dry-run', action='store_true', help='say what would be sent; send nothing')
     ap.add_argument('--only', default='added,unna,unpacked', help='comma-separated: added,unna,unpacked')
-    ap.add_argument('--update', action='store_true', help='replace files under unna/ or added/ whose size changed')
+    ap.add_argument('--update', action='store_true', help='replace files under unna/ or added/ that have changed')
     a = ap.parse_args()
     if not os.path.exists(CONFIG):
         sys.exit('no config.json: copy example-config.json to config.json and fill it in')
@@ -137,13 +148,13 @@ def main():
             size = os.path.getsize(path)
             if name not in have:
                 todo.append((name, path, size))
-            elif have[name] != size and not immutable:
+            elif not immutable and differs(path, size, have[name]):
                 changed.append((name, path, size))
         if changed:
-            print('%s: %d already there with another size%s' % (
+            print('%s: %d already there, but different%s' % (
                 key, len(changed), '' if a.update else ' (--update to replace):'))
             for name, _, size in changed[:20]:
-                print('   %s: %d here, %d there' % (name, size, have[name]))
+                print('   %s: %d here, %d there' % (name, size, have[name][0]))
             if a.update:
                 todo += changed
         total = sum(s for _, _, s in todo)
