@@ -272811,6 +272811,124 @@
    "descriptionSource": "hand"
   },
   {
+   "id": "applications-communications-faxrx",
+   "path": "applications/communications/FaxRx",
+   "category": [
+    "applications",
+    "communications"
+   ],
+   "folder": "FaxRx",
+   "packages": [
+    {
+     "file": "FaxRx.pkg",
+     "sha1": "f3252aa5f4bbdb7600666ff3943c7c151fb37079",
+     "size": 48144,
+     "name": "FaxRx:DFX",
+     "signature": "package0",
+     "version": 5,
+     "copyright": "2026",
+     "created": null,
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "Built with nsc.py (FaxRx project)",
+       "app": "FaxRx:DFX",
+       "title": "Fax Rx",
+       "viewSize": [
+        236,
+        300
+       ]
+      }
+     ],
+     "download": "added/applications/communications/FaxRx/FaxRx.pkg",
+     "role": "main"
+    }
+   ],
+   "docs": [
+    {
+     "file": "ReadMe-Credits.txt",
+     "kind": "text",
+     "chars": 1068
+    },
+    {
+     "file": "README.md",
+     "kind": "text",
+     "chars": 12060
+    },
+    {
+     "file": "how-it-works.md",
+     "kind": "text",
+     "chars": 5030
+    },
+    {
+     "file": "LICENSE.txt",
+     "kind": "text",
+     "chars": 1070
+    },
+    {
+     "file": "newtload-usage.md",
+     "kind": "text",
+     "chars": 1468
+    },
+    {
+     "file": "newtload.py",
+     "kind": "text",
+     "chars": 8013
+    }
+   ],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2027-01-02",
+   "provenance": "Version 5, from the author's GitHub repository, January 2027. By David Ferguson, under the MIT License. Source code: github.com/davidferguson/newton-fax-rx",
+   "title": "Fax Rx",
+   "appSymbols": [
+    "FaxRx:DFX"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "1.x",
+    "os1": true,
+    "os20": false,
+    "os21": false,
+    "mp100": true,
+    "mp120_20": false,
+    "mp2000": false,
+    "emate": false,
+    "viewSize": [
+     236,
+     300
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "DFX"
+   ],
+   "summary": "Fax Rx, version 5 Receives faxes on a MessagePad with Newton OS 1.x and a Class 1 fax modem. By David Ferguson. He says it was written with AI, directed by him and tested on a real MessagePad 110. ORIGINAL SOURCE This is a copy. The original, any newer version, the source code and the fax testing tool are at: https://github.com/davidferguson/newton-fax-rx FILES FaxRx.pkg the app README.md the\u2026",
+   "icon": "icons/applications-communications-faxrx.png",
+   "genericIcon": false,
+   "firstPublished": 2027,
+   "screenshots": [
+    "screenshots/applications-communications-faxrx-author1.png",
+    "screenshots/applications-communications-faxrx-author2.png"
+   ],
+   "note": "For Newton OS 1.x only. The author tested it on a real MessagePad 110 (Newton OS 1.2) with a Global Village TelePort Gold II modem, and on no other model. The pictures are the author's own, from an emulator. We have not tested it: our emulator runs Newton OS 2.1. To update from an older version, remove that first.",
+   "curated": [
+    "compat",
+    "firstPublished",
+    "kind",
+    "note",
+    "screenshots",
+    "title"
+   ],
+   "description": "Receives faxes, which the first Newtons could only send. Connect a Class 1 fax modem to the serial port, tap Answer now or let it wait for a ring, then read the pages on the Newton and tap to zoom in. A new app for Newton OS 1.x, from January 2027.",
+   "descriptionSource": "hand"
+  },
+  {
    "id": "applications-communications-fixe-mailaddress1-0",
    "path": "applications/communications/FixE-MailAddress1.0",
    "category": [

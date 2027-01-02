@@ -5645,6 +5645,26 @@
    "screenshots/internet-newtcasts-author3.png"
   ]
  },
+ "applications-communications-faxrx": {
+  "title": "Fax Rx",
+  "kind": "application",
+  "compat": {
+   "minOS": "1.x",
+   "os1": true,
+   "os20": false,
+   "os21": false,
+   "mp100": true,
+   "mp120_20": false,
+   "mp2000": false,
+   "emate": false
+  },
+  "firstPublished": 2027,
+  "screenshots": [
+   "screenshots/applications-communications-faxrx-author1.png",
+   "screenshots/applications-communications-faxrx-author2.png"
+  ],
+  "note": "For Newton OS 1.x only. The author tested it on a real MessagePad 110 (Newton OS 1.2) with a Global Village TelePort Gold II modem, and on no other model. The pictures are the author's own, from an emulator. We have not tested it: our emulator runs Newton OS 2.1. To update from an older version, remove that first."
+ },
  "_versions": {
   "drivers/ata/ATASupport": [
    "ATASupport1.0RC6.1",
