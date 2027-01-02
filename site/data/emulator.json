@@ -43482,7 +43482,7 @@
  },
  "utilites-newtondrift": {
   "id": "utilites-newtondrift",
-  "when": "2026-12-31",
+  "when": "2027-01-02",
   "rom": "717006 (MessagePad 2000, Newton 2.1)",
   "app": "NewtonDrift:fstltna",
   "installed": [
@@ -43511,5 +43511,57 @@
   "opened": true,
   "openedAs": "?",
   "screenshot": "screenshots/games-newtondab.png"
+ },
+ "games-newtonrealms": {
+  "id": "games-newtonrealms",
+  "when": "2027-01-02",
+  "rom": "717006 (MessagePad 2000, Newton 2.1)",
+  "app": "NewtonRealms:fstltna",
+  "installed": [
+   "NewtonRealms:fstltna"
+  ],
+  "open": "true",
+  "windows": [
+   "?",
+   "?"
+  ],
+  "opened": true,
+  "openedAs": "?",
+  "screenshot": "screenshots/games-newtonrealms.png"
+ },
+ "games-newtonspin": {
+  "id": "games-newtonspin",
+  "when": "2027-01-02",
+  "rom": "717006 (MessagePad 2000, Newton 2.1)",
+  "app": "NewtonSpin:fstltna",
+  "installed": [
+   "NewtonSpin:fstltna"
+  ],
+  "open": "true",
+  "pressed": [
+   "Cancel"
+  ],
+  "windows": [
+   "?"
+  ],
+  "opened": true,
+  "openedAs": "?",
+  "screenshot": "screenshots/games-newtonspin.png"
+ },
+ "games-newtongambit": {
+  "id": "games-newtongambit",
+  "when": "2027-01-02",
+  "rom": "717006 (MessagePad 2000, Newton 2.1)",
+  "app": "NewtonGambit:fstltna",
+  "installed": [
+   "NewtonGambit:fstltna"
+  ],
+  "open": "true",
+  "windows": [
+   "?"
+  ],
+  "opened": true,
+  "openedAs": "?",
+  "screenshot": "screenshots/games-newtongambit.png"
  }
 }

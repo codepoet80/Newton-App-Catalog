@@ -339652,6 +339652,112 @@
    "descriptionSource": "hand"
   },
   {
+   "id": "games-newtongambit",
+   "path": "games/NewtonGambit",
+   "category": [
+    "games"
+   ],
+   "folder": "NewtonGambit",
+   "packages": [
+    {
+     "file": "NewtonGambit_0.4.0.pkg",
+     "sha1": "fc54910bf6d141cb45bcdc5ac08ccd7f23487b1d",
+     "size": 985568,
+     "name": "NewtonGambit:fstltna",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "(C) 2026 Marisa Giancarla",
+     "created": "2027-01-01",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit applica",
+       "app": "NewtonGambit:fstltna",
+       "title": "NewtonGambit",
+       "viewSize": [
+        240,
+        320
+       ],
+       "viewJustify": 0
+      }
+     ],
+     "download": "added/games/NewtonGambit/NewtonGambit_0.4.0.pkg",
+     "role": "main"
+    }
+   ],
+   "docs": [
+    {
+     "file": "ReadMe-Credits.txt",
+     "kind": "text",
+     "chars": 822
+    },
+    {
+     "file": "README.md",
+     "kind": "text",
+     "chars": 5019
+    },
+    {
+     "file": "LICENSE.txt",
+     "kind": "text",
+     "shared": true,
+     "chars": 35128,
+     "textDownload": "unpacked/0ab3587a6a9d/LICENSE.txt",
+     "textSize": 35128
+    }
+   ],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2027-01-02",
+   "provenance": "Version 0.4.0, from the author's GitHub releases, January 2027; also at newtoncity.org. By Marisa Giancarla, under the GNU GPL 3.0. Source code: github.com/fstltna/NewtonGambit",
+   "title": "NewtonGambit",
+   "appSymbols": [
+    "NewtonGambit:fstltna"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "2.1",
+    "os1": false,
+    "os20": false,
+    "os21": true,
+    "mp100": false,
+    "mp120_20": false,
+    "mp2000": true,
+    "emate": false,
+    "viewSize": [
+     240,
+     320
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "fstltna"
+   ],
+   "summary": "NewtonGambit 0.4.0 Chess with animated duels, against the Newton or another person. For the MessagePad 2000 and 2100 (Newton OS 2.1). By Marisa Giancarla. ORIGINAL SOURCE This is a copy. The original, and any newer version, is at Newton City: https://newtoncity.org/index.php/downloads/2208-our-apps/2224-newtongambit Source code: https://github.com/fstltna/NewtonGambit FILES NewtonGambit_0.4.0.pkg\u2026",
+   "icon": "icons/games-newtongambit.png",
+   "genericIcon": false,
+   "firstPublished": 2026,
+   "screenshots": [
+    "screenshots/games-newtongambit-author1.png",
+    "screenshots/games-newtongambit-author2.png",
+    "screenshots/games-newtongambit-author3.png"
+   ],
+   "note": "Work in progress, and not tried on a real Newton yet. The package takes about 1 MB, so a memory card helps. The pictures are the author's own, from a test simulator.",
+   "curated": [
+    "compat",
+    "firstPublished",
+    "note",
+    "screenshots",
+    "title"
+   ],
+   "description": "Chess in the style of Battle Chess: every capture is an animated duel, with an attack of its own for each kind of piece. Play a friend, or the Newton at four levels, with hints and undo. A new game, still being worked on, for the MessagePad 2000 and 2100.",
+   "descriptionSource": "hand"
+  },
+  {
    "id": "games-newtongammon",
    "path": "games/NewtonGammon",
    "category": [
@@ -340047,6 +340153,114 @@
    "descriptionSource": "hand"
   },
   {
+   "id": "games-newtonrealms",
+   "path": "games/NewtonRealms",
+   "category": [
+    "games"
+   ],
+   "folder": "NewtonRealms",
+   "packages": [
+    {
+     "file": "NewtonRealms_1.0.0.pkg",
+     "sha1": "21cbc3fa0bfe7be01750d6985f2979f9bbc66ce6",
+     "size": 126272,
+     "name": "NewtonRealms:fstltna",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "(C) 2026 Marisa Giancarla",
+     "created": "2026-12-31",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit applica",
+       "app": "NewtonRealms:fstltna",
+       "title": "NewtonRealms",
+       "viewSize": [
+        240,
+        320
+       ],
+       "viewJustify": 0
+      }
+     ],
+     "download": "added/games/NewtonRealms/NewtonRealms_1.0.0.pkg",
+     "role": "main"
+    }
+   ],
+   "docs": [
+    {
+     "file": "ReadMe-Credits.txt",
+     "kind": "text",
+     "chars": 816
+    },
+    {
+     "file": "README.md",
+     "kind": "text",
+     "chars": 4443
+    },
+    {
+     "file": "LICENSE.txt",
+     "kind": "text",
+     "shared": true,
+     "chars": 35128,
+     "textDownload": "unpacked/0ab3587a6a9d/LICENSE.txt",
+     "textSize": 35128
+    }
+   ],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2027-01-02",
+   "provenance": "Version 1.0.0, from the author's GitHub releases, January 2027; also at newtoncity.org. By Marisa Giancarla, under the GNU GPL 3.0. Source code: github.com/fstltna/NewtonRealms",
+   "title": "NewtonRealms",
+   "appSymbols": [
+    "NewtonRealms:fstltna"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "2.1",
+    "os1": false,
+    "os20": false,
+    "os21": true,
+    "mp100": false,
+    "mp120_20": false,
+    "mp2000": true,
+    "emate": false,
+    "viewSize": [
+     240,
+     320
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "fstltna"
+   ],
+   "summary": "NewtonRealms 1.0.0 A fantasy realm-trading board game for two to six players. For the MessagePad 2000 and 2100 (Newton OS 2.1). By Marisa Giancarla. ORIGINAL SOURCE This is a copy. The original, and any newer version, is at Newton City: https://newtoncity.org/index.php/downloads/2208-our-apps/2223-newtonrealms Source code: https://github.com/fstltna/NewtonRealms FILES NewtonRealms_1.0.0.pkg\u2026",
+   "icon": "icons/games-newtonrealms.png",
+   "genericIcon": false,
+   "firstPublished": 2026,
+   "screenshots": [
+    "screenshots/games-newtonrealms-author1.png",
+    "screenshots/games-newtonrealms-author2.png",
+    "screenshots/games-newtonrealms-author3.png",
+    "screenshots/games-newtonrealms-author4.png",
+    "screenshots/games-newtonrealms.png"
+   ],
+   "note": "Most of the pictures are the author's own, from a test simulator. Not tried on a real Newton yet.",
+   "curated": [
+    "compat",
+    "firstPublished",
+    "note",
+    "screenshots",
+    "title"
+   ],
+   "description": "A fantasy board game in the family of Monopoly. Claim realms, collect rent, build towers and castles, trade and bid, and mind the dragon. Two to six heroes, each with a talent, played by people or the Newton. A new game, written in 2026 for the MessagePad 2000 and 2100.",
+   "descriptionSource": "hand"
+  },
+  {
    "id": "games-newtonruse",
    "path": "games/NewtonRuse",
    "category": [
@@ -340256,6 +340470,112 @@
     "title"
    ],
    "description": "A falling-pieces puzzle on the lines of Dr. Mario, the Newton version of Doctor Hollywood. Terrible movies are full of plot holes, and you patch them by joining four or more frames of the same genre. Twelve films, then endless sequels. A new game, written in 2026 for the MessagePad 2000 and 2100.",
+   "descriptionSource": "hand"
+  },
+  {
+   "id": "games-newtonspin",
+   "path": "games/NewtonSpin",
+   "category": [
+    "games"
+   ],
+   "folder": "NewtonSpin",
+   "packages": [
+    {
+     "file": "NewtonSpin_1.0.0.pkg",
+     "sha1": "f069a01451f4374b880951ce4e5964f3069d95ef",
+     "size": 135728,
+     "name": "NewtonSpin:fstltna",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "(C) 2027 Marisa Giancarla",
+     "created": "2027-01-02",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "form",
+       "kind": "frames",
+       "info": "A Newton Toolkit applica",
+       "app": "NewtonSpin:fstltna",
+       "title": "NewtonSpin",
+       "viewSize": [
+        240,
+        320
+       ],
+       "viewJustify": 0
+      }
+     ],
+     "download": "added/games/NewtonSpin/NewtonSpin_1.0.0.pkg",
+     "role": "main"
+    }
+   ],
+   "docs": [
+    {
+     "file": "ReadMe-Credits.txt",
+     "kind": "text",
+     "chars": 800
+    },
+    {
+     "file": "README.md",
+     "kind": "text",
+     "chars": 4342
+    },
+    {
+     "file": "LICENSE.txt",
+     "kind": "text",
+     "shared": true,
+     "chars": 35128,
+     "textDownload": "unpacked/0ab3587a6a9d/LICENSE.txt",
+     "textSize": 35128
+    }
+   ],
+   "images": 0,
+   "archives": [],
+   "notPackages": [],
+   "origin": "added",
+   "addedOn": "2027-01-02",
+   "provenance": "Version 1.0.0, from the author's GitHub releases, January 2027; also at newtoncity.org. By Marisa Giancarla, under the GNU GPL 3.0. Source code: github.com/fstltna/NewtonSpin",
+   "title": "NewtonSpin",
+   "appSymbols": [
+    "NewtonSpin:fstltna"
+   ],
+   "kind": "application",
+   "compat": {
+    "minOS": "2.1",
+    "os1": false,
+    "os20": false,
+    "os21": true,
+    "mp100": false,
+    "mp120_20": false,
+    "mp2000": true,
+    "emate": false,
+    "viewSize": [
+     240,
+     320
+    ],
+    "basis": "inferred"
+   },
+   "signatures": [
+    "fstltna"
+   ],
+   "summary": "NewtonSpin 1.0.0 Spin the wheel, pick letters and solve the puzzle. For the MessagePad 2000 and 2100 (Newton OS 2.1). By Marisa Giancarla. ORIGINAL SOURCE This is a copy. The original, and any newer version, is at Newton City: https://newtoncity.org/index.php/downloads/2208-our-apps/2225-newtonspin Source code: https://github.com/fstltna/NewtonSpin FILES NewtonSpin_1.0.0.pkg README.md the\u2026",
+   "icon": "icons/games-newtonspin.png",
+   "genericIcon": false,
+   "firstPublished": 2027,
+   "screenshots": [
+    "screenshots/games-newtonspin-author1.png",
+    "screenshots/games-newtonspin-author2.png",
+    "screenshots/games-newtonspin-author3.png"
+   ],
+   "note": "The pictures are the author's own, from a test simulator. Not tried on a real Newton yet.",
+   "curated": [
+    "compat",
+    "firstPublished",
+    "note",
+    "screenshots",
+    "title"
+   ],
+   "description": "Spin the wheel, pick letters and solve the puzzle, in the style of Wheel of Fortune. 1060 puzzles in 12 categories, for one to three players, any of them people or the Newton. A new game for the MessagePad 2000 and 2100, from January 2027.",
    "descriptionSource": "hand"
   },
   {
@@ -362593,8 +362913,29 @@
    "folder": "NewtonDrift",
    "packages": [
     {
+     "file": "DriftLife.pkg",
+     "sha1": "2d86c07b5127310008c0f4883130165f4162f354",
+     "size": 7168,
+     "name": "DriftLife:fstltna",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "(C) 2026 Marisa Giancarla",
+     "created": "2026-12-31",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "A Newton Toolkit applica"
+      }
+     ],
+     "download": "added/utilites/NewtonDrift/DriftLife.pkg",
+     "role": "part"
+    },
+    {
      "file": "DriftMoonlightMail.pkg",
-     "sha1": "a9c2cd3ea13c7cc0562ff9c7ef078d29e34b0aa1",
+     "sha1": "253fd4a455cc3d973b92ee01a1c26fecc82d5768",
      "size": 52328,
      "name": "DriftMoonlightMail:fstltna",
      "signature": "package0",
@@ -362614,9 +362955,51 @@
      "role": "part"
     },
     {
+     "file": "DriftNightClock.pkg",
+     "sha1": "f37b6468eebf42e65c481acbeb274b420d0a3989",
+     "size": 21000,
+     "name": "DriftNightClock:fstltna",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "(C) 2026 Marisa Giancarla",
+     "created": "2026-12-31",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "A Newton Toolkit applica"
+      }
+     ],
+     "download": "added/utilites/NewtonDrift/DriftNightClock.pkg",
+     "role": "part"
+    },
+    {
+     "file": "DriftPendulum.pkg",
+     "sha1": "02d140b9b02e534e670430e0203d21243bda755f",
+     "size": 6064,
+     "name": "DriftPendulum:fstltna",
+     "signature": "package0",
+     "version": 1,
+     "copyright": "(C) 2026 Marisa Giancarla",
+     "created": "2026-12-31",
+     "autoRemove": false,
+     "copyProtected": false,
+     "parts": [
+      {
+       "type": "auto",
+       "kind": "frames",
+       "info": "A Newton Toolkit applica"
+      }
+     ],
+     "download": "added/utilites/NewtonDrift/DriftPendulum.pkg",
+     "role": "part"
+    },
+    {
      "file": "NewtonDrift.pkg",
-     "sha1": "0c66c3a641a7cc3aa94aa1a10c921d46caba13db",
-     "size": 27696,
+     "sha1": "59524582c0835ed879a03908fc53bb263afb7275",
+     "size": 28128,
      "name": "NewtonDrift:fstltna",
      "signature": "package0",
      "version": 1,
@@ -362646,17 +363029,17 @@
     {
      "file": "ReadMe-Credits.txt",
      "kind": "text",
-     "chars": 963
+     "chars": 1073
     },
     {
      "file": "README.md",
      "kind": "text",
-     "chars": 5313
+     "chars": 5813
     },
     {
      "file": "SAVERS.md",
      "kind": "text",
-     "chars": 3301
+     "chars": 3742
     },
     {
      "file": "LICENSE.txt",
@@ -362672,7 +363055,7 @@
    "notPackages": [],
    "origin": "added",
    "addedOn": "2026-12-31",
-   "provenance": "Version 0.6.1, from the author's GitHub releases, December 2026; also at newtoncity.org. By Marisa Giancarla, under the GNU GPL 3.0. Source code: github.com/fstltna/NewtonDrift",
+   "provenance": "Version 0.7.0, from the author's GitHub releases, January 2027; also at newtoncity.org. By Marisa Giancarla, under the GNU GPL 3.0. Source code: github.com/fstltna/NewtonDrift",
    "title": "NewtonDrift",
    "appSymbols": [
     "NewtonDrift:fstltna"
@@ -362696,15 +363079,18 @@
    "signatures": [
     "fstltna"
    ],
-   "summary": "NewtonDrift 0.6.1 A screen saver, with more savers as packages of their own. For the MessagePad 2000 and 2100 (Newton OS 2.1). By Marisa Giancarla. ORIGINAL SOURCE This is a copy. The original, and any newer version, is at Newton City: https://newtoncity.org/index.php/downloads/2208-our-apps/2222-newtondrift Source code: https://github.com/fstltna/NewtonDrift FILES NewtonDrift.pkg the screen\u2026",
+   "summary": "NewtonDrift 0.7.0 A screen saver, with more savers as packages of their own. For the MessagePad 2000 and 2100 (Newton OS 2.1). By Marisa Giancarla. ORIGINAL SOURCE This is a copy. The original, and any newer version, is at Newton City: https://newtoncity.org/index.php/downloads/2208-our-apps/2222-newtondrift Source code: https://github.com/fstltna/NewtonDrift FILES NewtonDrift.pkg the screen\u2026",
    "icon": "icons/utilites-newtondrift.png",
    "genericIcon": false,
    "firstPublished": 2026,
    "screenshots": [
     "screenshots/utilites-newtondrift-author1.png",
+    "screenshots/utilites-newtondrift-author2.png",
+    "screenshots/utilites-newtondrift-author3.png",
+    "screenshots/utilites-newtondrift-author4.png",
     "screenshots/utilites-newtondrift.png"
    ],
-   "note": "A test version, not tried on a real Newton yet. DriftMoonlightMail.pkg adds the saver with the owl, and needs NewtonDrift.pkg.",
+   "note": "A test version, not tried on a real Newton yet. Install NewtonDrift.pkg first; the other packages add a saver each: Moonlight Mail, Night Clock, Life and Pendulum.",
    "curated": [
     "compat",
     "firstPublished",
@@ -362713,7 +363099,7 @@
     "screenshots",
     "title"
    ],
-   "description": "A screen saver that takes more savers as packages of their own. Fly through the stars, or watch an owl carry the night post over a sleeping town. It can start by itself when the Newton is left idle. New in 2026, for the MessagePad 2000 and 2100.",
+   "description": "A screen saver that takes more savers as packages of their own. Fly through the stars, watch an owl carry the night post over a sleeping town, or choose a night clock, Life or a drawing pendulum. It can start by itself when the Newton is left idle. New in 2026, for the MessagePad 2000 and 2100.",
    "descriptionSource": "hand"
   },
   {

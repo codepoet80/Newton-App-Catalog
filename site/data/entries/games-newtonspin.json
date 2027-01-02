@@ -1,0 +1,62 @@
+{
+ "id": "games-newtonspin",
+ "docs": [
+  {
+   "file": "ReadMe-Credits.txt",
+   "kind": "text",
+   "text": "NewtonSpin 1.0.0\nSpin the wheel, pick letters and solve the puzzle.\nFor the MessagePad 2000 and 2100 (Newton OS 2.1).\n\nBy Marisa Giancarla.\n\nORIGINAL SOURCE\nThis is a copy. The original, and any newer version, is at Newton City:\n  https://newtoncity.org/index.php/downloads/2208-our-apps/2225-newtonspin\nSource code:\n  https://github.com/fstltna/NewtonSpin\n\nFILES\n  NewtonSpin_1.0.0.pkg\n  README.md    the author's own readme: how to play, and how to build it\n  LICENSE.txt  the license\n\nLICENSE\nFree software under the GNU General Public License, version 3. You may use,\nshare and change it under the terms in LICENSE.txt. The packages here are\nexactly as the author published them.\n\nCopied from the author's GitHub releases in January 2027 for the Newton App\nCatalog, https://www.newtonarchive.org/",
+   "chars": 800
+  },
+  {
+   "file": "README.md",
+   "kind": "text",
+   "text": "# NewtonSpin\n\nVersion 1.0.0. See [CHANGELOG.md](CHANGELOG.md) for what changed in each version.\n\nSpin the wheel, pick letters and solve the puzzle. A word game for the MessagePad 2000/2100 (Newton OS 2.1), for one to three players. Any of them can be people sharing one Newton, or the Newton itself. It has 1060 puzzles in 12 categories.\n\n![Picking a letter, solving, and the screen sideways](screenshots.png)\n\n## Rules\n\n- Spin, then pick a consonant. Each one in the puzzle pays what the wheel says, and you go on. If it isn't there, the next player takes over.\n- A vowel costs $250, however many there are. If there are none you have still paid, and your turn is over.\n- Solve the puzzle to bank the money you made on it, or $500 if that is more. The others lose theirs.\n- **Bankrupt** takes your money for this puzzle and your turn. Banked money is safe.\n- **Lose** ends your turn.\n- **Free** gives you a free spin. It is used by itself the next time a letter or an answer is wrong or you land on Lose, and you go on.\n- The most money after the last round wins.\n\nPlaying alone, six misses lose a puzzle. The best total is kept for each length of game.\n\n## Playing\n\n**New** picks who plays (tap a seat to change it between Human, Newton and Empty), 1, 3, 5 or 7 rounds, and how well the Newton plays.\n\nTap the wheel or **Spin**, or flick the wheel to send the ball around once more. To solve, tap the letters for the gray boxes, then **Done**. Tap the puzzle to hurry the Newton.\n\nThe **i** button has Help, About and Prefs (sound, and slow, normal or fast play). The game is kept when you close it, at any point.\n\nThe Newton picks by how common letters are, not by looking at the puzzle. When few enough letters are hidden it has a chance to be told the answer, which stands in for recognizing it. The level sets how early that can happen.\n\nEvery wedge of the wheel is equally likely, however you flick it.\n\n## Installing\n\nInstall `NewtonSpin.pkg` (about 136 KB) like any other package. It works with the screen upright or sideways.\n\n## Adding puzzles\n\nAdd lines to `data/puzzles.txt`, then run `python3 tools/make_puzzles.py`, which also checks that they fit, and build. A line beginning with `#` starts a category. Puzzles take about 50 bytes each. None comes back until the rest of its category has been used.\n\n## Files\n\n`NewtonSpin.pkg` is the package. `NewtonSpin.ns` and `NewtonSpin.f` (Mac line ends, for NTK) are joined from `src/` by `python3 pkg/join.py`: change things in `src/`. `tools/` makes the puzzles, the wheel, the sounds and the icon. `tests/` has a simulated Newton.\n\n## Building with NTK 1.6.4\n\n1. **File > New Project**, then **Project > Settings**: Application Name `NewtonSpin`, Application Symbol `NewtonSpin:fstltna`, Platform `Newton 2.1`.\n2. Add `NewtonSpin.f` to the project.\n3. **File > New Layout**, draw one plain **clView**, save it as `NewtonSpin.lyt`, add it and mark it as the main layout. Keep `NewtonSpin.f` above it.\n4. Give the clView an **afterScript** slot:\n\n   ```\n   foreach slot, val in kNsBase do thisView.(slot) := val;\n   ```\n\n5. For the icon, copy `icon/NewtonSpin Icons` with its `.rsrc` and `.finf` entries into the BasiliskII shared folder and add it to the project.\n6. **Project > Build Package**.\n\n## Building without NTK\n\nBuild [tntk](https://github.com/ekoeppen/tntk) with `pkg/newt0-fixes.patch` applied, as in NewtonGo's README, then:\n\n    python3 pkg/build.py ../tntk/build/tntk ../tntk/examples/native\n\n## What's been tested\n\n`python3 tests/test_game.py` plays whole games with the pen in a simulated Newton. It checks every rule, that the wheel is fair, that every puzzle fits, and closing and reopening at every stage. With `-p` it tests the compiled package.\n\nOn [newton-re](https://github.com/dparnell/newton-re) the package has been installed, its screens looked at upright and sideways, and a three-round game between three Newton players finished (`tests/run.ns`).\n\nVersion 0.5.0 was also played by hand, and worked well.\n\n**Not tested yet:** a real Newton, and building in NTK. Please look out for:\n\n- whether the ball runs smoothly, and for a good time\n- whether flicking the wheel feels right\n- whether the letters are easy to hit\n- turning the screen, and switching the Newton off, in the middle of a game\n\n## License\n\nGPL v3, see `LICENSE`. (C) 2027 Marisa Giancarla",
+   "chars": 4342
+  },
+  {
+   "file": "LICENSE.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 35128,
+   "textDownload": "unpacked/0ab3587a6a9d/LICENSE.txt",
+   "textSize": 35128,
+   "preview": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU General Public License is a free, copyleft license for\nsoftware and other kinds of works.\n\n  The licenses for most software and other practical works are designed\nto take away your freedom to share and change the works.  By contrast,\nthe GNU General Public License is intended to guara"
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "LICENSE.txt",
+   "size": 35149,
+   "role": "document",
+   "kind": "text",
+   "download": "added/games/NewtonSpin/LICENSE.txt",
+   "added": true
+  },
+  {
+   "file": "NewtonSpin_1.0.0.pkg",
+   "size": 135728,
+   "role": "package",
+   "download": "added/games/NewtonSpin/NewtonSpin_1.0.0.pkg",
+   "added": true
+  },
+  {
+   "file": "README.md",
+   "size": 4343,
+   "role": "document",
+   "kind": "text",
+   "download": "added/games/NewtonSpin/README.md",
+   "added": true
+  },
+  {
+   "file": "ReadMe-Credits.txt",
+   "size": 801,
+   "role": "document",
+   "kind": "text",
+   "download": "added/games/NewtonSpin/ReadMe-Credits.txt",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

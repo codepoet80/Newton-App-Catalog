@@ -1,0 +1,62 @@
+{
+ "id": "games-newtongambit",
+ "docs": [
+  {
+   "file": "ReadMe-Credits.txt",
+   "kind": "text",
+   "text": "NewtonGambit 0.4.0\nChess with animated duels, against the Newton or another person.\nFor the MessagePad 2000 and 2100 (Newton OS 2.1).\n\nBy Marisa Giancarla.\n\nORIGINAL SOURCE\nThis is a copy. The original, and any newer version, is at Newton City:\n  https://newtoncity.org/index.php/downloads/2208-our-apps/2224-newtongambit\nSource code:\n  https://github.com/fstltna/NewtonGambit\n\nFILES\n  NewtonGambit_0.4.0.pkg\n  README.md    the author's own readme: how to play, and how to build it\n  LICENSE.txt  the license\n\nLICENSE\nFree software under the GNU General Public License, version 3. You may use,\nshare and change it under the terms in LICENSE.txt. The packages here are\nexactly as the author published them.\n\nCopied from the author's GitHub releases in January 2027 for the Newton App\nCatalog, https://www.newtonarchive.org/",
+   "chars": 822
+  },
+  {
+   "file": "README.md",
+   "kind": "text",
+   "text": "# NewtonGambit\n\nVersion 0.4.0, work in progress. See [CHANGELOG.md](CHANGELOG.md).\n\nChess with animated duels for the MessagePad 2000/2100 (Newton OS 2.1): the Newton version of [HollyGambit](https://github.com/fstltna/HollyGambit).\n\n![The board and a duel, in newton-re](screenshots.png)\n\n## What's in it so far\n\n- Chess against the Newton (Easy, Medium, Hard or Expert) or a friend, with castling, en passant, promotion, checkmate and all the usual draws\n- A duel for every capture: 60 pairings, with an attack of its own for each kind of piece\n- Hints, undo, turning the board, and a game that is kept when you close it\n\n## Playing\n\nTap a fighter, then a marked square. Tap a duel to skip it. **New** starts a game or shows any duel without playing for it. The **i** button has Help, About and Prefs (duels and sound on or off).\n\n## Please try on a real Newton\n\n- After a duel, **About** says how many milliseconds each picture took to draw. The duel is planned for about 90 ms a picture.\n- After a move of the Newton's, About also says how many positions it looked at in a second, and how much memory is free. Something like 20,000 a second is expected on a 2100.\n- How long it takes after a move until you can tap again.\n- Whether the two armies are easy to tell apart on the real screen, and whether the gray smears in the leap.\n\nThe package is about 1 MB, a good part of the 4 MB of a 2100. A memory card helps.\n\n## Files\n\n`NewtonGambit.pkg` is the package. `NewtonGambit.ns` and `NewtonGambit.f` (Mac line ends, for NTK) are joined from `src/` by `python3 pkg/join.py`: change things in `src/`. `tools/` makes the pictures, the duels, the sounds and the icon.\n\n## The computer player\n\n`engine/engine.c` is compiled for the 2100's StrongARM by `python3 engine/build.py`, which writes `src/engine.ns`. It needs Debian's `gcc-arm-none-eabi`; the result is included, so this is only for changing it. It looks ahead with an alpha-beta search and works in slices of about a fifth of a second, so that the pen still answers. Its 41 KB of memory (20 KB if there is no room) are on the heap while the game is open.\n\n| Level | Looks ahead | Thinks for at most |\n|---|---|---|\n| Easy | 1 move, with some whims | 3 seconds |\n| Medium | 2 moves, with a few whims | 3 seconds |\n| Hard | as far as it gets | 3 seconds |\n| Expert | as far as it gets | 10 seconds |\n\n## Adding a duel\n\n`tools/make_tiles.py` draws the fighters with HollyGambit's own code and works out each duel step by step; the Newton only shows the steps. `python3 tools/make_tiles.py ../HollyGambit preview-folder` also writes animated previews (`-all` for every pairing).\n\n- Each kind of piece has one attack, a function like `rook_attacks`, that works on any victim. The victims' poses are in a table, and the Newton puts the two together.\n- Duels between pawns and knights are made for the two fighters, like `knight_takes_pawn`. To do the same for a special pair, add its function to `duels` and choose it in `DuelFor` in `src/base1.ns` and `StartDuel` in `src/base2.ns`.\n\nThe pictures take about 815 KB. They stay in the package; a duel uses about 28 KB of heap while it is on.\n\n## Building with NTK 1.6.4\n\n1. **File > New Project**, then **Project > Settings**: Application Name `NewtonGambit`, Application Symbol `NewtonGambit:fstltna`, Platform `Newton 2.1`.\n2. Add `NewtonGambit.f` to the project.\n3. **File > New Layout**, draw one plain **clView**, save it as `NewtonGambit.lyt`, add it and mark it as the main layout. Keep `NewtonGambit.f` above it.\n4. Give the clView an **afterScript** slot:\n\n   ```\n   foreach slot, val in kGbBase do thisView.(slot) := val;\n   ```\n\n5. For the icon, copy `icon/NewtonGambit Icons` with its `.rsrc` and `.finf` entries into the BasiliskII shared folder and add it to the project.\n6. **Project > Build Package**.\n\n## Building without NTK\n\nBuild [tntk](https://github.com/ekoeppen/tntk) with `pkg/newt0-fixes.patch` applied, as in NewtonGo's README, then:\n\n    python3 pkg/build.py ../tntk/build/tntk ../tntk/examples/native\n\n## What's been tested\n\n`python3 tests/test_game.py` runs in a simulated Newton. It compares the legal moves with python-chess in thousands of positions, plays whole games with the pen, and tries duels that are skipped, interrupted or short of memory. It also plays the computer player at every level, with hints, undo and little memory. With `-p` it tests the compiled package. `tests/engine.py` runs the ARM code itself on an emulated processor (unicorn) or the same code compiled for the PC; the two agree exactly.\n\nOn [newton-re](https://github.com/dparnell/newton-re) the package has been installed and duels and the computer player tried upright (`tests/run.ns`). Version 0.1.0 has been seen running in Einstein, at 8 ms a picture.\n\nIn Einstein, version 0.3.0 works, the computer player included: 27,500 positions a second on a PC.\n\n**Not tested yet:** the duels of 0.4.0 in Einstein, a real Newton, and building in NTK.\n\n## License\n\nGPL v3, see `LICENSE`. (C) 2026 Marisa Giancarla",
+   "chars": 5019
+  },
+  {
+   "file": "LICENSE.txt",
+   "kind": "text",
+   "text": "",
+   "shared": true,
+   "chars": 35128,
+   "textDownload": "unpacked/0ab3587a6a9d/LICENSE.txt",
+   "textSize": 35128,
+   "preview": "GNU GENERAL PUBLIC LICENSE\n                       Version 3, 29 June 2007\n\n Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>\n Everyone is permitted to copy and distribute verbatim copies\n of this license document, but changing it is not allowed.\n\n                            Preamble\n\n  The GNU General Public License is a free, copyleft license for\nsoftware and other kinds of works.\n\n  The licenses for most software and other practical works are designed\nto take away your freedom to share and change the works.  By contrast,\nthe GNU General Public License is intended to guara"
+  }
+ ],
+ "images": [],
+ "files": [
+  {
+   "file": "LICENSE.txt",
+   "size": 35149,
+   "role": "document",
+   "kind": "text",
+   "download": "added/games/NewtonGambit/LICENSE.txt",
+   "added": true
+  },
+  {
+   "file": "NewtonGambit_0.4.0.pkg",
+   "size": 985568,
+   "role": "package",
+   "download": "added/games/NewtonGambit/NewtonGambit_0.4.0.pkg",
+   "added": true
+  },
+  {
+   "file": "README.md",
+   "size": 5020,
+   "role": "document",
+   "kind": "text",
+   "download": "added/games/NewtonGambit/README.md",
+   "added": true
+  },
+  {
+   "file": "ReadMe-Credits.txt",
+   "size": 823,
+   "role": "document",
+   "kind": "text",
+   "download": "added/games/NewtonGambit/ReadMe-Credits.txt",
+   "added": true
+  }
+ ],
+ "notPackages": []
+}

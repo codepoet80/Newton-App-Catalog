@@ -5467,6 +5467,62 @@
    "3.0/MOREFOLD.PKG": "alt"
   }
  },
+ "games-newtonrealms": {
+  "title": "NewtonRealms",
+  "compat": {
+   "minOS": "2.1",
+   "os1": false,
+   "os20": false,
+   "mp100": false,
+   "mp120_20": false,
+   "emate": false
+  },
+  "firstPublished": 2026,
+  "screenshots": [
+   "screenshots/games-newtonrealms-author1.png",
+   "screenshots/games-newtonrealms-author2.png",
+   "screenshots/games-newtonrealms-author3.png",
+   "screenshots/games-newtonrealms-author4.png",
+   "screenshots/games-newtonrealms.png"
+  ],
+  "note": "Most of the pictures are the author's own, from a test simulator. Not tried on a real Newton yet."
+ },
+ "games-newtongambit": {
+  "title": "NewtonGambit",
+  "compat": {
+   "minOS": "2.1",
+   "os1": false,
+   "os20": false,
+   "mp100": false,
+   "mp120_20": false,
+   "emate": false
+  },
+  "firstPublished": 2026,
+  "screenshots": [
+   "screenshots/games-newtongambit-author1.png",
+   "screenshots/games-newtongambit-author2.png",
+   "screenshots/games-newtongambit-author3.png"
+  ],
+  "note": "Work in progress, and not tried on a real Newton yet. The package takes about 1 MB, so a memory card helps. The pictures are the author's own, from a test simulator."
+ },
+ "games-newtonspin": {
+  "title": "NewtonSpin",
+  "compat": {
+   "minOS": "2.1",
+   "os1": false,
+   "os20": false,
+   "mp100": false,
+   "mp120_20": false,
+   "emate": false
+  },
+  "firstPublished": 2027,
+  "screenshots": [
+   "screenshots/games-newtonspin-author1.png",
+   "screenshots/games-newtonspin-author2.png",
+   "screenshots/games-newtonspin-author3.png"
+  ],
+  "note": "The pictures are the author's own, from a test simulator. Not tried on a real Newton yet."
+ },
  "games-newtondab": {
   "title": "NewtonDaB",
   "compat": {
@@ -5498,9 +5554,12 @@
   "firstPublished": 2026,
   "screenshots": [
    "screenshots/utilites-newtondrift-author1.png",
+   "screenshots/utilites-newtondrift-author2.png",
+   "screenshots/utilites-newtondrift-author3.png",
+   "screenshots/utilites-newtondrift-author4.png",
    "screenshots/utilites-newtondrift.png"
   ],
-  "note": "A test version, not tried on a real Newton yet. DriftMoonlightMail.pkg adds the saver with the owl, and needs NewtonDrift.pkg."
+  "note": "A test version, not tried on a real Newton yet. Install NewtonDrift.pkg first; the other packages add a saver each: Moonlight Mail, Night Clock, Life and Pendulum."
  },
  "games-newtoncaper": {
   "title": "NewtonCaper",
